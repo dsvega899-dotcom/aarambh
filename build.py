@@ -40,7 +40,8 @@ CONTENT = os.path.join(ROOT, "content", "entries")
 FILES = os.path.join(ROOT, "files")
 STATIC = os.path.join(ROOT, "static")
 OUT = ROOT  # GitHub Pages serves the repository root
-GENERATED = ["index.html", "404.html", "assets", "notes", "subjects", "search", "feedback", "about", "privacy", "search-index.json",
+GENERATED = ["index.html", "404.html", "assets", "notes", "subjects", "search", "feedback", "about", "privacy", "quiz", "notices", "search-index.json",
+             "quizzes.json", "notices.json",
              "manifest.webmanifest", "sw.js",
              "sitemap.xml", "robots.txt", ".nojekyll"]
 
@@ -309,8 +310,10 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
   <nav class="topnav" aria-label="Main">
     <a href="{root}subjects/">Subjects</a>
     <a href="{root}search/?kind=question">Questions</a>
+    <a href="{root}quiz/" class="nav-quiz">Quiz</a>
     <a href="{root}search/">Search</a>
     <a href="{root}feedback/">Feedback</a>
+    <a href="{root}notices/" class="bell" aria-label="Notifications"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="bell-n" data-bell hidden></span></a>
     <button class="install-btn" type="button" data-install hidden>Install app</button>
   </nav>
 </header>
@@ -327,6 +330,7 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
   </div>
 </footer>
 <script src="{root}assets/site.js?v={ASSET_V}" defer></script>
+<script src="{root}assets/quiz.js?v={ASSET_V}" defer></script>
 {''.join('<script src="%sassets/%s" defer></script>' % (root, s) for s in scripts)}
 </body>
 </html>
@@ -687,6 +691,79 @@ PRIVACY = """<p><em>Last updated: 20 December 2026</em></p>
 <p>To ask for a review of yours to be removed, or for any privacy question, leave a message on the <a href="../feedback/">Feedback</a> page with the details, and it will be handled.</p>"""
 
 
+def load_quizzes():
+    folder = os.path.join(ROOT, "content", "quizzes")
+    out, problems = [], []
+    if not os.path.isdir(folder):
+        return out, problems
+    for name in sorted(os.listdir(folder)):
+        if not name.endswith(".json"):
+            continue
+        where = "content/quizzes/" + name
+        try:
+            with open(os.path.join(folder, name), encoding="utf-8") as f:
+                qz = json.load(f)
+        except Exception as ex:
+            problems.append(f"{where}: not valid JSON ({ex})")
+            continue
+        if qz.get("date") != name[:-5]:
+            problems.append(f"{where}: date must match the file name")
+        qs = qz.get("questions", [])
+        if len(qs) != 5:
+            problems.append(f"{where}: needs exactly 5 questions, has {len(qs)}")
+        for i, q in enumerate(qs, 1):
+            if len(q.get("options", [])) != 4 or not isinstance(q.get("answer"), int) or not 0 <= q["answer"] <= 3:
+                problems.append(f"{where}: question {i} needs 4 options and an answer from 0 to 3")
+            if not q.get("q") or not q.get("explain"):
+                problems.append(f"{where}: question {i} needs text and an explanation")
+        out.append(qz)
+    return out, problems
+
+
+def load_notices():
+    path = os.path.join(ROOT, "content", "notices.json")
+    if not os.path.exists(path):
+        return []
+    with open(path, encoding="utf-8") as f:
+        items = json.load(f)
+    return sorted(items, key=lambda n: n.get("date", ""), reverse=True)
+
+
+def build_quiz_page(cfg):
+    root = "../"
+    body = f"""<div class="wrap page-head">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>Quiz Arena</span></nav>
+  <p class="eyebrow">Daily practice</p>
+  <h1>Quiz Arena</h1>
+  <p class="lede">Five Prelims-style questions every day. Each answer locks as soon as you choose it, so your score is real.</p>
+</div>
+<div class="wrap arena" id="arena">
+  <section class="ar-stats" id="arStats" aria-label="Your progress"></section>
+  <section class="qz-panel" id="arToday"><p class="empty">Loading today's quiz…</p></section>
+  <section class="ar-past"><h2>Past quizzes</h2><div class="ar-list" id="arPast"></div></section>
+  <p class="foot-small ar-note">Your answers are saved on this device only. No account needed.</p>
+</div>"""
+    return page(cfg, path="quiz/", title="Quiz Arena: daily UPSC practice",
+                description="Daily 5-question UPSC Prelims quiz with explanations, progress and streaks. Free, no sign-up.",
+                body=body, depth=1, body_class="is-arena")
+
+
+def build_notices_page(cfg, notices):
+    root = "../"
+    items = "".join(
+        f'''<li class="nt" data-notice="{ESC(n["id"])}"><span class="nt-dot" aria-hidden="true"></span>
+<div><p class="nt-date">{fmt_date(n.get("date",""))}</p><h2>{ESC(n["title"])}</h2><p>{ESC(n.get("text",""))}</p>
+{f'<a class="more" href="{root}{ESC(n["link"])}">Open</a>' if n.get("link") else ""}</div></li>''' for n in notices)
+    body = f"""<div class="wrap page-head">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>Notifications</span></nav>
+  <h1>Notifications</h1>
+  <p class="lede">News, new features and important updates from Prep Library.</p>
+</div>
+<div class="wrap fb-wrap"><ul class="nt-list">{items or '<li class="empty">No notices yet.</li>'}</ul></div>"""
+    return page(cfg, path="notices/", title="Notifications", description="Updates and notices from Prep Library.",
+                body=body, depth=1, body_class="is-notices")
+
+
 def build_404(cfg):
     body = """<div class="wrap page-head nf">
   <p class="eyebrow">404</p>
@@ -867,6 +944,13 @@ def build(check=False):
               build_entry(cfg, e, same[k - 1] if k > 0 else None, same[k + 1] if k + 1 < len(same) else None))
     write("search/index.html", build_search(cfg))
     write("feedback/index.html", build_feedback(cfg))
+    quizzes, qproblems = load_quizzes()
+    problems += qproblems
+    notices = load_notices()
+    write("quizzes.json", json.dumps(quizzes, ensure_ascii=False))
+    write("notices.json", json.dumps(notices, ensure_ascii=False))
+    write("quiz/index.html", build_quiz_page(cfg))
+    write("notices/index.html", build_notices_page(cfg, notices))
     write("about/index.html", build_simple(cfg, "about", "About Prep Library",
           "What Prep Library is, how its notes are made, and who it is for.", ABOUT))
     write("privacy/index.html", build_simple(cfg, "privacy", "Privacy policy",
@@ -881,7 +965,7 @@ def build(check=False):
     write("search-index.json", json.dumps(index, ensure_ascii=False))
 
     today = dt.date.today().isoformat()
-    urls = [("", today), ("subjects/", today), ("search/", today), ("feedback/", today), ("about/", today), ("privacy/", today)]
+    urls = [("", today), ("subjects/", today), ("search/", today), ("feedback/", today), ("about/", today), ("privacy/", today), ("quiz/", today), ("notices/", today)]
     urls += [("subjects/%s/" % s["slug"], today) for s in cfg["subjects"]]
     urls += [("notes/%s/" % e["id"], e["updated"] or e["date"]) for e in entries]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']

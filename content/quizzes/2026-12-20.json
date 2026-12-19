@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-20",
+  "title": "Mixed GS: Law, Culture, Polity, History, Economy",
+  "questions": [
+    {"q": "Which law replaced the Indian Evidence Act, 1872 from 1 July 2024?",
+     "options": ["Bharatiya Nyaya Sanhita, 2023", "Bharatiya Nagarik Suraksha Sanhita, 2023", "Bharatiya Sakshya Adhiniyam, 2023", "Information Technology Act, 2000"],
+     "answer": 2, "subject": "law-basics",
+     "explain": "The Bharatiya Sakshya Adhiniyam (BSA) replaced the Evidence Act. The BNS replaced the IPC and the BNSS replaced the CrPC."},
+    {"q": "The 'tribhanga' (three bends) posture is a hallmark of which classical dance?",
+     "options": ["Kathak", "Odissi", "Kuchipudi", "Manipuri"],
+     "answer": 1, "subject": "indian-dance",
+     "explain": "Odissi from Odisha is known for the tribhanga and chowk postures, inspired by temple sculpture."},
+    {"q": "In which case did the Supreme Court lay down the 'basic structure' doctrine?",
+     "options": ["Golaknath (1967)", "Kesavananda Bharati (1973)", "Minerva Mills (1980)", "Maneka Gandhi (1978)"],
+     "answer": 1, "subject": "polity",
+     "explain": "Kesavananda Bharati (1973) held that Parliament can amend any part of the Constitution but cannot destroy its basic structure."},
+    {"q": "Which city was the imperial centre of the Mauryan Empire?",
+     "options": ["Taxila", "Ujjain", "Pataliputra", "Tosali"],
+     "answer": 2, "subject": "ancient-history",
+     "explain": "Pataliputra was the capital. Taxila, Ujjain, Tosali and Suvarnagiri were provincial capitals named in Ashoka's edicts."},
+    {"q": "Under India's flexible inflation targeting framework adopted in 2016, the CPI inflation target is:",
+     "options": ["2% with a band of 1% to 3%", "4% with a band of 2% to 6%", "5% with a band of 3% to 7%", "6% with a band of 4% to 8%"],
+     "answer": 1, "subject": "economy",
+     "explain": "The target set under the amended RBI Act is 4% CPI inflation, with a tolerance band of 2% to 6%. The Monetary Policy Committee works towards it."}
+  ]
+}

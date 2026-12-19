@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-21",
+  "title": "Mixed GS: History, Art, Society, Dance",
+  "questions": [
+    {"q": "The Revolt of 1857 broke out at Meerut on:",
+     "options": ["29 March 1857", "10 May 1857", "1 November 1858", "15 August 1857"],
+     "answer": 1, "subject": "modern-history",
+     "explain": "Sepoys revolted at Meerut on 10 May 1857 and marched to Delhi. Mangal Pandey's attack at Barrackpore was on 29 March 1857."},
+    {"q": "The Brihadeeswara temple at Thanjavur was built by:",
+     "options": ["Rajaraja I", "Rajendra I", "Narasimhavarman I", "Krishna I"],
+     "answer": 0, "subject": "art-and-culture",
+     "explain": "The Chola king Rajaraja I built it. It is part of the UNESCO World Heritage Site 'Great Living Chola Temples'."},
+    {"q": "Who introduced the concept of 'Sanskritisation'?",
+     "options": ["G.S. Ghurye", "M.N. Srinivas", "Louis Dumont", "Rajni Kothari"],
+     "answer": 1, "subject": "sociology",
+     "explain": "M.N. Srinivas used Sanskritisation for lower castes adopting the customs of higher castes to rise in status."},
+    {"q": "Sattriya dance was introduced by which Vaishnava saint?",
+     "options": ["Chaitanya Mahaprabhu", "Srimanta Sankardeva", "Ramananda", "Vallabhacharya"],
+     "answer": 1, "subject": "indian-dance",
+     "explain": "Srimanta Sankardeva created Sattriya in the sattras (monasteries) of Assam. It was recognised as a classical dance in 2000."},
+    {"q": "'Operation Polo' (September 1948) led to the integration of which princely state?",
+     "options": ["Junagadh", "Hyderabad", "Jammu & Kashmir", "Manipur"],
+     "answer": 1, "subject": "post-independence-india",
+     "explain": "Operation Polo integrated Hyderabad. Junagadh joined after a plebiscite in February 1948."}
+  ]
+}

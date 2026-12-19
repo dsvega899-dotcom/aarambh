@@ -44,3 +44,13 @@ Short and plain, for a student on a phone:
 
 ## 5. On "publish"
 Merge the branch into `main` (fast-forward), push, wait about a minute, open the live site in a browser to confirm the new pages load, then confirm with the links.
+
+## Step 2b: Daily quiz (every night)
+Add `content/quizzes/<tomorrow's date>.json` (tomorrow in IST) with exactly 5 questions: 4 options each,
+`answer` = index 0-3 of the correct option, a short `explain`, a `subject` slug. Mix subjects, Prelims level,
+facts must be certain. The site shows the newest quiz dated on or before today, so it goes live at midnight IST
+once published. `build.py --check` validates the format. Mention the quiz topics in the report.
+
+## Notices
+Notices live in `content/notices.json` (id, date, title, text, optional link). Add one only when the owner asks
+or when a real new feature/section goes live. New notices show once in the popup, then stay in Notifications.
