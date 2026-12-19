@@ -40,7 +40,7 @@ CONTENT = os.path.join(ROOT, "content", "entries")
 FILES = os.path.join(ROOT, "files")
 STATIC = os.path.join(ROOT, "static")
 OUT = ROOT  # GitHub Pages serves the repository root
-GENERATED = ["index.html", "404.html", "assets", "notes", "subjects", "search", "feedback", "search-index.json",
+GENERATED = ["index.html", "404.html", "assets", "notes", "subjects", "search", "feedback", "about", "privacy", "search-index.json",
              "manifest.webmanifest", "sw.js",
              "sitemap.xml", "robots.txt", ".nojekyll"]
 
@@ -315,6 +315,7 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
   <div class="foot-in">
     <p class="foot-name">{ESC(cfg['site_name'])}</p>
     <p>{ESC(cfg['tagline'])}. Free to read, download and share for study.</p>
+    <p class="foot-links"><a href="{root}about/">About</a><a href="{root}privacy/">Privacy policy</a><a href="{root}feedback/">Feedback</a></p>
     <p class="foot-small">Notes are prepared for exam revision. Check figures and dates against your standard references (NCERTs, Laxmikanth, Spectrum, the Constitution text) before relying on them.</p>
   </div>
 </footer>
@@ -619,6 +620,45 @@ def build_feedback(cfg):
                 description="Reviews and feedback from students using " + cfg["site_name"] + ".", body=body, depth=1)
 
 
+def build_simple(cfg, slug, title, description, html_body):
+    root = "../"
+    body = f"""<div class="wrap page-head">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>{ESC(title)}</span></nav>
+  <h1>{ESC(title)}</h1>
+</div>
+<div class="wrap fb-wrap"><div class="sheet sheet--plain"><div class="prose">{html_body}</div></div></div>"""
+    return page(cfg, path=slug + "/", title=title, description=description, body=body, depth=1)
+
+
+ABOUT = """<p>Prep Library is a free study site for students preparing for the <strong>UPSC Civil Services Examination</strong> (Prelims and Mains) and for <strong>college exams</strong> in History and Political Science.</p>
+<h2>What you will find here</h2>
+<ul><li><strong>Notes</strong> written for revision: structured, detailed, and filed by General Studies paper and subject.</li>
+<li><strong>Important questions</strong> in the Mains pattern, with guidance on how to structure answers.</li>
+<li>Free <strong>PDF downloads</strong> and a <strong>Save as PDF</strong> button on every note.</li></ul>
+<h2>How notes are made</h2>
+<p>Notes are written from standard references such as NCERT textbooks, the Constitution of India and well-known reference books, and are checked before they are published. Some notes are prepared with the help of AI tools and reviewed before publishing. If you spot a mistake, please tell us on the <a href="../feedback/">Feedback</a> page and it will be corrected.</p>
+<h2>Free, always</h2>
+<p>Every note on Prep Library is free to read, download and share for study. You can also install Prep Library as an app on your phone from the home page.</p>"""
+
+PRIVACY = """<p><em>Last updated: 20 December 2026</em></p>
+<p>This policy explains what information Prep Library collects when you use this website or its installed app.</p>
+<h2>Information we collect</h2>
+<ul><li><strong>Nothing by default.</strong> You can read and download everything without an account. This site does not set its own cookies and does not track you.</li>
+<li><strong>Reviews.</strong> If you write a review, it is sent through a Google Form. We receive the name, rating, review and note you enter. We show only your first name with your review, and we remove phone numbers, email addresses and other personal details before publishing. Google's privacy policy applies to the form.</li></ul>
+<h2>Services used by this site</h2>
+<ul><li><strong>GitHub Pages</strong> hosts the site and may log basic technical data such as IP addresses for security.</li>
+<li><strong>Google Fonts</strong> provides the typefaces, so your browser requests fonts from Google.</li>
+<li><strong>Google Search Console</strong> gives us overall search statistics (for example, how many people found the site through Google). It does not identify individual visitors.</li></ul>
+<h2>Offline use</h2>
+<p>If you install the app, pages you have opened are stored on your own device so they work offline. This stays on your device and is not sent to us.</p>
+<h2>Advertising</h2>
+<p>The site does not show ads at present. If advertising (such as Google AdSense) is added in future, this policy will be updated first to explain how advertisers may use cookies.</p>
+<h2>Children</h2>
+<p>Prep Library is a study resource for students and does not knowingly collect personal information from children.</p>
+<h2>Your choices and contact</h2>
+<p>To ask for a review of yours to be removed, or for any privacy question, leave a message on the <a href="../feedback/">Feedback</a> page with the details, and it will be handled.</p>"""
+
+
 def build_404(cfg):
     body = """<div class="wrap page-head nf">
   <p class="eyebrow">404</p>
@@ -788,6 +828,10 @@ def build(check=False):
               build_entry(cfg, e, same[k - 1] if k > 0 else None, same[k + 1] if k + 1 < len(same) else None))
     write("search/index.html", build_search(cfg))
     write("feedback/index.html", build_feedback(cfg))
+    write("about/index.html", build_simple(cfg, "about", "About Prep Library",
+          "What Prep Library is, how its notes are made, and who it is for.", ABOUT))
+    write("privacy/index.html", build_simple(cfg, "privacy", "Privacy policy",
+          "How Prep Library handles your information.", PRIVACY))
     write("404.html", build_404(cfg))
 
     index = [{"id": e["id"], "title": e["title"], "kind": e["kind"], "exam": e["exam"], "subject": e["subject"],
@@ -798,7 +842,7 @@ def build(check=False):
     write("search-index.json", json.dumps(index, ensure_ascii=False))
 
     today = dt.date.today().isoformat()
-    urls = [("", today), ("subjects/", today), ("search/", today), ("feedback/", today)]
+    urls = [("", today), ("subjects/", today), ("search/", today), ("feedback/", today), ("about/", today), ("privacy/", today)]
     urls += [("subjects/%s/" % s["slug"], today) for s in cfg["subjects"]]
     urls += [("notes/%s/" % e["id"], e["updated"] or e["date"]) for e in entries]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']

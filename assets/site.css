@@ -372,3 +372,6 @@ mark{background:color-mix(in srgb,var(--amber) 28%,transparent);color:inherit;bo
 .ios-ico{display:inline-block;border:1.5px solid var(--accent);color:var(--accent);border-radius:4px;padding:0 4px;font-size:13px}
 .home .install-btn{background:var(--pop)}
 @media print{.install-btn,.getapp{display:none!important}}
+.foot-links{display:flex;gap:18px;flex-wrap:wrap;margin:14px 0 4px!important}
+.foot-links a{color:#fff;font-weight:600;text-decoration:none;font-size:14.5px}
+.foot-links a:hover{text-decoration:underline}
