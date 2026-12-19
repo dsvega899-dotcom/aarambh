@@ -2,7 +2,7 @@
 """Prep Library: build the public site from content/entries/*.md into docs/.
 
 Usage:
-    python3 build.py           # build into docs/
+    python3 build.py           # build the site into the repository root
     python3 build.py --check   # build, then run every check and exit non-zero on a problem
 
 Entry file format (content/entries/<id>.md):
@@ -38,7 +38,9 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 CONTENT = os.path.join(ROOT, "content", "entries")
 FILES = os.path.join(ROOT, "files")
 STATIC = os.path.join(ROOT, "static")
-OUT = os.path.join(ROOT, "docs")
+OUT = ROOT  # GitHub Pages serves the repository root
+GENERATED = ["index.html", "404.html", "assets", "notes", "subjects", "search", "search-index.json",
+             "sitemap.xml", "robots.txt", ".nojekyll"]
 
 ESC = lambda s: html.escape(str(s or ""), quote=True)
 ID_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
@@ -654,7 +656,8 @@ def check_links():
     """Every internal href/src in docs/ must resolve to a file."""
     problems = []
     attr = re.compile(r'(?:href|src)="([^"#?]*)(?:[#?][^"]*)?"')
-    for dirpath, _, names in os.walk(OUT):
+    for dirpath, dirs, names in os.walk(OUT):
+        dirs[:] = [d for d in dirs if d not in (".git", "content", "static", "__pycache__")]
         for name in names:
             if not name.endswith(".html"):
                 continue
@@ -682,12 +685,14 @@ def build(check=False):
     entries = load_entries()
     problems = validate(cfg, entries)
 
-    if os.path.isdir(OUT):
-        shutil.rmtree(OUT)
-    os.makedirs(OUT)
+    # remove only what a previous build generated; sources (content/, files/, static/) stay
+    for name in GENERATED:
+        path = os.path.join(OUT, name)
+        if os.path.isdir(path):
+            shutil.rmtree(path)
+        elif os.path.exists(path):
+            os.remove(path)
     shutil.copytree(STATIC, os.path.join(OUT, "assets"))
-    if os.path.isdir(FILES) and os.listdir(FILES):
-        shutil.copytree(FILES, os.path.join(OUT, "files"))
     open(os.path.join(OUT, ".nojekyll"), "w").close()
 
     write("index.html", build_home(cfg, entries))
@@ -721,7 +726,7 @@ def build(check=False):
 
     if check:
         problems += check_links()
-    print("built %d entries, %d subject pages -> docs/" % (len(entries), len(cfg["subjects"])))
+    print("built %d entries, %d subject pages into the repository root" % (len(entries), len(cfg["subjects"])))
     for p in problems:
         print("PROBLEM:", p)
     if check and problems:
