@@ -1,0 +1,69 @@
+{
+  "site_name": "Prep Library",
+  "tagline": "UPSC and college notes, filed by the syllabus",
+  "description": "Free, detailed notes and important questions for UPSC (Prelims and Mains) and college exams: History, Polity, Geography, Economy, Environment and Current Affairs. Read online or download as PDF.",
+  "base_url": "https://dsvega899-dotcom.github.io/prep-library",
+  "language": "en-IN",
+  "google_site_verification": "",
+  "subjects": [
+    {
+      "slug": "ancient-history",
+      "name": "Ancient History",
+      "group": "History",
+      "paper": "GS I",
+      "color": "#e8590c"
+    },
+    {
+      "slug": "medieval-history",
+      "name": "Medieval History",
+      "group": "History",
+      "paper": "GS I",
+      "color": "#c2255c"
+    },
+    {
+      "slug": "modern-history",
+      "name": "Modern History",
+      "group": "History",
+      "paper": "GS I",
+      "color": "#e03131"
+    },
+    {
+      "slug": "geography",
+      "name": "Geography",
+      "group": "General Studies",
+      "paper": "GS I",
+      "color": "#0c8599"
+    },
+    {
+      "slug": "polity",
+      "name": "Polity & Governance",
+      "group": "General Studies",
+      "paper": "GS II",
+      "color": "#1c7ed6"
+    },
+    {
+      "slug": "economy",
+      "name": "Economy",
+      "group": "General Studies",
+      "paper": "GS III",
+      "color": "#2f9e44"
+    },
+    {
+      "slug": "environment",
+      "name": "Environment & Ecology",
+      "group": "General Studies",
+      "paper": "GS III",
+      "color": "#5c940d"
+    },
+    {
+      "slug": "current-affairs",
+      "name": "Current Affairs",
+      "group": "Current Affairs",
+      "paper": "All papers",
+      "color": "#7048e8"
+    }
+  ],
+  "palette": "saffron",
+  "github_repo": "dsvega899-dotcom/prep-library",
+  "github_branch": "main"
+}

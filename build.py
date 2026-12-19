@@ -1,0 +1,735 @@
+#!/usr/bin/env python3
+"""Prep Library: build the public site from content/entries/*.md into docs/.
+
+Usage:
+    python3 build.py           # build into docs/
+    python3 build.py --check   # build, then run every check and exit non-zero on a problem
+
+Entry file format (content/entries/<id>.md):
+
+    ---
+    title: Fundamental Rights - Articles 12 to 35
+    kind: note
+    exam: both
+    subject: polity
+    topic: Part III of the Constitution
+    tags: GS Paper II, Prelims, Mains
+    date: 2026-12-19
+    updated: 2026-12-19
+    pinned: true
+    file: fundamental-rights.pdf | Printable summary
+
+    kind is note or question; exam is upsc, college or both; subject is a slug from
+    config.json; updated, pinned and file are optional; file repeats, one per PDF in files/.
+    ---
+    Markdown body...
+
+Only the Python standard library is used, so the build runs anywhere.
+"""
+import datetime as dt
+import html
+import json
+import os
+import re
+import shutil
+import sys
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+CONTENT = os.path.join(ROOT, "content", "entries")
+FILES = os.path.join(ROOT, "files")
+STATIC = os.path.join(ROOT, "static")
+OUT = os.path.join(ROOT, "docs")
+
+ESC = lambda s: html.escape(str(s or ""), quote=True)
+ID_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+
+
+# --------------------------------------------------------------------------- content
+
+def load_config():
+    with open(os.path.join(ROOT, "config.json"), encoding="utf-8") as f:
+        cfg = json.load(f)
+    cfg["base_url"] = cfg["base_url"].rstrip("/")
+    cfg["subject_map"] = {s["slug"]: s for s in cfg["subjects"]}
+    return cfg
+
+
+def parse_entry(path):
+    with open(path, encoding="utf-8") as f:
+        raw = f.read().replace("\r\n", "\n")
+    if not raw.startswith("---\n"):
+        raise ValueError("missing front matter (the file must start with ---)")
+    end = raw.find("\n---", 4)
+    if end < 0:
+        raise ValueError("front matter is not closed with ---")
+    head, body = raw[4:end], raw[end + 4:].lstrip("\n")
+    meta = {"files": []}
+    for line in head.split("\n"):
+        line = line.rstrip()
+        if not line.strip():
+            continue
+        if ":" not in line:
+            raise ValueError("front matter line has no key: %r" % line)
+        key, val = line.split(":", 1)
+        key, val = key.strip().lower(), val.strip()
+        if key == "file":
+            name, _, label = val.partition("|")
+            meta["files"].append({"name": name.strip(), "label": label.strip() or name.strip()})
+        else:
+            meta[key] = val
+    entry_id = os.path.splitext(os.path.basename(path))[0]
+    tags = [t.strip() for t in meta.get("tags", "").split(",") if t.strip()]
+    return {
+        "id": entry_id,
+        "title": meta.get("title", "").strip(),
+        "kind": meta.get("kind", "note").strip().lower(),
+        "exam": meta.get("exam", "upsc").strip().lower(),
+        "subject": meta.get("subject", "").strip(),
+        "topic": meta.get("topic", "").strip(),
+        "tags": tags,
+        "date": meta.get("date", "").strip(),
+        "updated": (meta.get("updated") or meta.get("date", "")).strip(),
+        "pinned": meta.get("pinned", "").strip().lower() in ("true", "yes", "1"),
+        "files": meta["files"],
+        "body": body,
+        "source_path": path,
+    }
+
+
+def load_entries():
+    entries = []
+    for name in sorted(os.listdir(CONTENT)):
+        if name.endswith(".md") and not name.startswith((".", "_")):
+            entries.append(parse_entry(os.path.join(CONTENT, name)))
+    entries.sort(key=lambda e: e["updated"], reverse=True)
+    entries.sort(key=lambda e: not e["pinned"])
+    return entries
+
+
+# --------------------------------------------------------------------------- markdown
+
+INLINE = re.compile(
+    r"(`[^`\n]+`)|(\*\*[^*\n]+\*\*)|(\*[^*\n]+\*)|(\[[^\]\n]+\]\((?:https://[^\s)]+|/[^\s)]*|\.\.?/[^\s)]*)\))"
+)
+
+
+def inline(text):
+    out, last = [], 0
+    for m in INLINE.finditer(text):
+        out.append(ESC(text[last:m.start()]))
+        if m.group(1):
+            out.append("<code>%s</code>" % ESC(m.group(1)[1:-1]))
+        elif m.group(2):
+            out.append("<strong>%s</strong>" % inline(m.group(2)[2:-2]))
+        elif m.group(3):
+            out.append("<em>%s</em>" % ESC(m.group(3)[1:-1]))
+        else:
+            label, href = m.group(4)[1:].split("](", 1)
+            href = href[:-1]
+            ext = ' rel="noopener"' if href.startswith("https://") else ""
+            out.append('<a href="%s"%s>%s</a>' % (ESC(href), ext, ESC(label)))
+        last = m.end()
+    out.append(ESC(text[last:]))
+    return "".join(out)
+
+
+def slug_heading(text, used):
+    base = re.sub(r"[^a-z0-9]+", "-", re.sub(r"[*`_]", "", text).lower()).strip("-") or "section"
+    s, n = base, 2
+    while s in used:
+        s, n = "%s-%d" % (base, n), n + 1
+    used.add(s)
+    return s
+
+
+LIST_RE = re.compile(r"^\s*([-*+]|\d+[.)])\s+")
+BLOCK_START = re.compile(r"^(#{1,4}\s|```|\s*>|\s*[-*+]\s|\s*\d+[.)]\s|\s*\|)")
+HR_RE = re.compile(r"^\s*(-{3,}|\*{3,}|_{3,})\s*$")
+
+
+def split_row(line):
+    return [c.strip() for c in line.strip().strip("|").split("|")]
+
+
+def markdown(src):
+    """Return (html, toc) where toc is a list of (level, id, text) for ## and ### headings."""
+    lines, i, out, toc, used = src.split("\n"), 0, [], [], set()
+    while i < len(lines):
+        line = lines[i]
+        if not line.strip():
+            i += 1
+            continue
+        if line.strip().startswith("```"):
+            buf, i = [], i + 1
+            while i < len(lines) and not lines[i].strip().startswith("```"):
+                buf.append(lines[i])
+                i += 1
+            out.append("<pre><code>%s</code></pre>" % ESC("\n".join(buf)))
+            i += 1
+            continue
+        if HR_RE.match(line):
+            out.append("<hr>")
+            i += 1
+            continue
+        h = re.match(r"^(#{1,4})\s+(.*)$", line)
+        if h:
+            level = max(2, min(4, len(h.group(1))))  # "#" and "##" are sections (the page title is the h1)
+            text = h.group(2).strip()
+            hid = slug_heading(text, used)
+            if level in (2, 3):
+                toc.append((level, hid, re.sub(r"[*`]", "", text)))
+            out.append('<h%d id="%s">%s</h%d>' % (level, hid, inline(text), level))
+            i += 1
+            continue
+        if line.lstrip().startswith("|") and i + 1 < len(lines) and re.match(r"^\s*\|?[\s:-]*-[\s:|-]*$", lines[i + 1]):
+            head = split_row(line)
+            i += 2
+            rows = []
+            while i < len(lines) and lines[i].lstrip().startswith("|"):
+                cells = split_row(lines[i])
+                rows.append("<tr>%s</tr>" % "".join("<td>%s</td>" % inline(cells[k] if k < len(cells) else "") for k in range(len(head))))
+                i += 1
+            out.append('<div class="table"><table><thead><tr>%s</tr></thead><tbody>%s</tbody></table></div>'
+                       % ("".join("<th>%s</th>" % inline(c) for c in head), "".join(rows)))
+            continue
+        if line.lstrip().startswith(">"):
+            buf = []
+            while i < len(lines) and lines[i].lstrip().startswith(">"):
+                buf.append(re.sub(r"^\s*>\s?", "", lines[i]))
+                i += 1
+            out.append("<blockquote><p>%s</p></blockquote>" % inline(" ".join(buf)))
+            continue
+        if LIST_RE.match(line):
+            ordered = bool(re.match(r"^\s*\d+[.)]\s+", line))
+            items = []
+            while i < len(lines) and LIST_RE.match(lines[i]):
+                if bool(re.match(r"^\s*\d+[.)]\s+", lines[i])) != ordered:
+                    break
+                text = LIST_RE.sub("", lines[i], count=1)
+                i += 1
+                while i < len(lines) and lines[i].strip() and not LIST_RE.match(lines[i]) and not BLOCK_START.match(lines[i]):
+                    text += " " + lines[i].strip()
+                    i += 1
+                items.append("<li>%s</li>" % inline(text))
+            tag = "ol" if ordered else "ul"
+            out.append("<%s>%s</%s>" % (tag, "".join(items), tag))
+            continue
+        para = [line.strip()]
+        i += 1
+        while i < len(lines) and lines[i].strip() and not BLOCK_START.match(lines[i]) and not HR_RE.match(lines[i]):
+            para.append(lines[i].strip())
+            i += 1
+        out.append("<p>%s</p>" % inline(" ".join(para)))
+    return "\n".join(out), toc
+
+
+def plain(md, limit=None):
+    text = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", md)
+    text = re.sub(r"[#>*`_|]", " ", text)
+    text = re.sub(r"\s*-{3,}\s*", " ", text)
+    text = re.sub(r"\s+", " ", text).strip()
+    if limit and len(text) > limit:
+        text = text[:limit].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+    return text
+
+
+# --------------------------------------------------------------------------- page chrome
+
+FONTS = ("https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi:ital@0;1"
+         "&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400"
+         "&family=Hanken+Grotesk:wght@400;500;600;700&display=swap")
+
+
+def fmt_date(iso):
+    try:
+        return dt.date.fromisoformat(iso).strftime("%-d %b %Y")
+    except Exception:
+        return iso or ""
+
+
+def kind_label(kind):
+    return "Important questions" if kind == "question" else "Notes"
+
+
+def exam_label(exam):
+    return {"upsc": "UPSC", "college": "College", "both": "UPSC · College"}.get(exam, exam.upper())
+
+
+def page(cfg, *, path, title, description, body, depth, og_type="website", jsonld=None, body_class="", root_override=None, noindex=False, scripts=()):
+    """path is the site path of this page, e.g. 'notes/x/' or ''."""
+    root = root_override if root_override is not None else "../" * depth
+    canonical = cfg["base_url"] + "/" + path
+    full_title = title if title == cfg["site_name"] else "%s · %s" % (title, cfg["site_name"])
+    verify = ('<meta name="google-site-verification" content="%s">\n' % ESC(cfg["google_site_verification"])
+              if cfg.get("google_site_verification") else "")
+    ld = "".join('<script type="application/ld+json">%s</script>\n'
+                 % json.dumps(obj, ensure_ascii=False).replace("<", "\\u003c") for obj in (jsonld or []))
+    return f"""<!DOCTYPE html>
+<html lang="{ESC(cfg['language'])}" data-palette="{ESC(cfg.get('palette','saffron'))}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{ESC(full_title)}</title>
+<meta name="description" content="{ESC(description)}">
+{'<meta name="robots" content="noindex, nofollow">' + chr(10) if noindex else ''}<link rel="canonical" href="{ESC(canonical)}">
+{verify}<meta property="og:site_name" content="{ESC(cfg['site_name'])}">
+<meta property="og:type" content="{og_type}">
+<meta property="og:title" content="{ESC(title)}">
+<meta property="og:description" content="{ESC(description)}">
+<meta property="og:url" content="{ESC(canonical)}">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#17202e">
+<link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="{FONTS}">
+<link rel="stylesheet" href="{root}assets/site.css">
+{ld}</head>
+<body class="{body_class}" data-root="{root}">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <a class="mark" href="{root}"><span class="mark-glyph" aria-hidden="true">प्र</span><span class="mark-name">{ESC(cfg['site_name'])}</span></a>
+  <nav class="topnav" aria-label="Main">
+    <a href="{root}subjects/">Subjects</a>
+    <a href="{root}search/?kind=question">Questions</a>
+    <a href="{root}search/">Search</a>
+  </nav>
+</header>
+<main id="main">
+{body}
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p class="foot-name">{ESC(cfg['site_name'])}</p>
+    <p>{ESC(cfg['tagline'])}. Free to read, download and share for study.</p>
+    <p class="foot-small">Notes are prepared for exam revision. Check figures and dates against your standard references (NCERTs, Laxmikanth, Spectrum, the Constitution text) before relying on them.</p>
+  </div>
+</footer>
+<script src="{root}assets/site.js" defer></script>
+{''.join('<script src="%sassets/%s" defer></script>' % (root, s) for s in scripts)}
+</body>
+</html>
+"""
+
+
+def entry_card(cfg, e, root):
+    subj = cfg["subject_map"].get(e["subject"], {"name": e["subject"], "paper": ""})
+    files = len(e["files"])
+    return f"""<a class="card card--{e['kind']}" style="--c:{subj.get('color','')}" href="{root}notes/{e['id']}/">
+  <span class="card-kind">{kind_label(e['kind'])}</span>
+  <span class="card-title">{ESC(e['title'])}</span>
+  <span class="card-meta">{ESC(subj['name'])}{(' · ' + ESC(e['topic'])) if e['topic'] else ''}</span>
+  <span class="card-foot"><span>{ESC(subj.get('paper',''))}</span><span>{fmt_date(e['updated'])}</span>{f'<span class="card-file">PDF</span>' if files else ''}</span>
+</a>"""
+
+
+# --------------------------------------------------------------------------- pages
+
+def build_home(cfg, entries):
+    root = ""
+    counts = {}
+    for e in entries:
+        counts[e["subject"]] = counts.get(e["subject"], 0) + 1
+    notes = sum(1 for e in entries if e["kind"] == "note")
+    questions = sum(1 for e in entries if e["kind"] == "question")
+
+    papers = {}
+    for s in cfg["subjects"]:
+        papers.setdefault(s["paper"], []).append(s)
+    ledger = []
+    for n, (paper, subs) in enumerate(papers.items(), 1):
+        rows = "".join(
+            f'<li><a href="{root}subjects/{s["slug"]}/" style="--c:{s.get("color","")}"><span class="lg-dot" aria-hidden="true"></span><span class="lg-name">{ESC(s["name"])}</span>'
+            f'<span class="lg-dots" aria-hidden="true"></span><span class="lg-n">{counts.get(s["slug"], 0)}</span></a></li>'
+            for s in subs)
+        ledger.append(f'<section class="lg-block"><h3 class="lg-paper">{ESC(paper)}</h3><ol class="lg-list">{rows}</ol></section>')
+
+    latest = "".join(entry_card(cfg, e, root) for e in entries[:6])
+    qs = [e for e in entries if e["kind"] == "question"][:3]
+    qblock = ""
+    if qs:
+        qblock = f"""<section class="band band--q">
+  <div class="wrap">
+    <div class="sec-head"><h2>Important questions</h2><a class="more" href="{root}search/?kind=question">All question sets</a></div>
+    <div class="grid">{''.join(entry_card(cfg, e, root) for e in qs)}</div>
+  </div>
+</section>"""
+
+    body = f"""<section class="hero">
+  <div class="wrap hero-in">
+    <p class="eyebrow">UPSC Prelims · Mains · College exams</p>
+    <h1 class="hero-title"><span>Notes and questions,</span> <span><em>filed by the syllabus.</em></span></h1>
+    <p class="hero-sub">Detailed notes and important questions for every General Studies paper. Read them here, search across all of them, or download a PDF for revision.</p>
+    <form class="hero-search" action="{root}search/" role="search">
+      <label class="sr" for="hq">Search notes and questions</label>
+      <input id="hq" name="q" type="search" placeholder="Search: Mauryan, Article 21, Quit India…" autocomplete="off">
+      <button type="submit">Search</button>
+    </form>
+    <p class="hero-stats"><span><b>{notes}</b> notes</span><span><b>{questions}</b> question sets</span><span><b>{len(cfg['subjects'])}</b> subjects</span></p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="sec-head"><h2>Browse by paper</h2><a class="more" href="{root}subjects/">All subjects</a></div>
+    <div class="ledger">{''.join(ledger)}</div>
+  </div>
+</section>
+
+<section class="band band--alt">
+  <div class="wrap">
+    <div class="sec-head"><h2>Latest additions</h2><a class="more" href="{root}search/">Everything</a></div>
+    <div class="grid">{latest or '<p class="empty">The first notes are on their way.</p>'}</div>
+  </div>
+</section>
+{qblock}"""
+    ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": cfg["site_name"],
+           "url": cfg["base_url"] + "/", "description": cfg["description"],
+           "potentialAction": {"@type": "SearchAction",
+                               "target": cfg["base_url"] + "/search/?q={search_term_string}",
+                               "query-input": "required name=search_term_string"}}]
+    return page(cfg, path="", title=cfg["site_name"], description=cfg["description"], body=body,
+                depth=0, jsonld=ld, body_class="home")
+
+
+def build_subjects_index(cfg, entries):
+    root = "../"
+    counts = {}
+    for e in entries:
+        counts[e["subject"]] = counts.get(e["subject"], 0) + 1
+    groups = {}
+    for s in cfg["subjects"]:
+        groups.setdefault(s["group"], []).append(s)
+    blocks = []
+    for g, subs in groups.items():
+        items = "".join(
+            f'<a class="subj" style="--c:{s.get("color","")}" href="{root}subjects/{s["slug"]}/"><span class="subj-paper">{ESC(s["paper"])}</span>'
+            f'<span class="subj-name">{ESC(s["name"])}</span><span class="subj-n">{counts.get(s["slug"],0)} '
+            f'{"entry" if counts.get(s["slug"],0)==1 else "entries"}</span></a>' for s in subs)
+        blocks.append(f'<section class="subj-group"><h2>{ESC(g)}</h2><div class="subj-grid">{items}</div></section>')
+    body = f"""<div class="wrap page-head">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>Subjects</span></nav>
+  <h1>Subjects</h1>
+  <p class="lede">Every subject in the General Studies papers, with notes and important questions for each.</p>
+</div>
+<div class="wrap">{''.join(blocks)}</div>"""
+    return page(cfg, path="subjects/", title="Subjects",
+                description="Browse UPSC and college notes by subject: History, Polity, Geography, Economy, Environment and Current Affairs.",
+                body=body, depth=1)
+
+
+def build_subject(cfg, subj, entries):
+    root = "../../"
+    mine = [e for e in entries if e["subject"] == subj["slug"]]
+    notes = [e for e in mine if e["kind"] == "note"]
+    qs = [e for e in mine if e["kind"] == "question"]
+
+    def block(title, items):
+        if not items:
+            return ""
+        return f'<section class="sub-sec"><h2>{title} <span class="n">{len(items)}</span></h2><div class="grid">{"".join(entry_card(cfg, e, root) for e in items)}</div></section>'
+
+    content = block("Notes", notes) + block("Important questions", qs)
+    if not content:
+        content = '<p class="empty">Notes for this subject are being prepared. Check back soon.</p>'
+    body = f"""<div class="wrap page-head">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><a href="{root}subjects/">Subjects</a><span>/</span><span>{ESC(subj['name'])}</span></nav>
+  <p class="eyebrow">{ESC(subj['paper'])} · {ESC(subj['group'])}</p>
+  <h1>{ESC(subj['name'])}</h1>
+  <p class="lede">{len(notes)} {'note' if len(notes)==1 else 'notes'} and {len(qs)} question {'set' if len(qs)==1 else 'sets'} for {ESC(subj['name'])}.</p>
+</div>
+<div class="wrap">{content}</div>"""
+    ld = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": cfg["base_url"] + "/"},
+        {"@type": "ListItem", "position": 2, "name": "Subjects", "item": cfg["base_url"] + "/subjects/"},
+        {"@type": "ListItem", "position": 3, "name": subj["name"], "item": cfg["base_url"] + "/subjects/%s/" % subj["slug"]}]}]
+    return page(cfg, path="subjects/%s/" % subj["slug"], title="%s notes and questions" % subj["name"],
+                description="%s notes and important questions for UPSC (%s) and college exams." % (subj["name"], subj["paper"]),
+                body=body, depth=2, jsonld=ld)
+
+
+def build_entry(cfg, e, prev_e, next_e):
+    root = "../../"
+    subj = cfg["subject_map"].get(e["subject"], {"name": e["subject"], "paper": "", "slug": e["subject"]})
+    body_html, toc = markdown(e["body"])
+    toc_html = ""
+    if len([t for t in toc if t[0] == 2]) >= 3:
+        toc_html = '<nav class="toc" aria-label="On this page"><p>On this page</p><ol>%s</ol></nav>' % "".join(
+            f'<li class="toc-{lvl}"><a href="#{hid}">{ESC(txt)}</a></li>' for lvl, hid, txt in toc if lvl == 2)
+    files_html = ""
+    if e["files"]:
+        items = "".join(
+            f'<li><a class="dl" href="{root}files/{ESC(f["name"])}" download><span class="dl-type">PDF</span>'
+            f'<span class="dl-name">{ESC(f["label"])}</span><span class="dl-act">Download</span></a></li>'
+            for f in e["files"])
+        files_html = f'<section class="files"><h2>Downloads</h2><ul>{items}</ul></section>'
+    tags_html = ("<ul class=\"tags\">%s</ul>" % "".join(
+        f'<li><a href="{root}search/?q={ESC(t)}">{ESC(t)}</a></li>' for t in e["tags"])) if e["tags"] else ""
+    pn = ""
+    if prev_e or next_e:
+        pn = '<nav class="pn" aria-label="More in this subject">%s%s</nav>' % (
+            f'<a class="pn-prev" href="{root}notes/{prev_e["id"]}/"><span>Previous</span>{ESC(prev_e["title"])}</a>' if prev_e else "<span></span>",
+            f'<a class="pn-next" href="{root}notes/{next_e["id"]}/"><span>Next</span>{ESC(next_e["title"])}</a>' if next_e else "")
+    desc = plain(e["body"], 155) or e["title"]
+    updated_note = f' · Updated {fmt_date(e["updated"])}' if e["updated"] and e["updated"] != e["date"] else ""
+    body = f"""<article class="entry entry--{e['kind']}" style="--c:{subj.get('color','')}" data-url="{ESC(cfg['base_url'] + '/notes/' + e['id'] + '/')}">
+  <div class="wrap entry-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><a href="{root}subjects/{subj['slug']}/">{ESC(subj['name'])}</a></nav>
+    <p class="eyebrow"><span class="kind">{kind_label(e['kind'])}</span> · {ESC(subj.get('paper',''))} · {exam_label(e['exam'])}</p>
+    <h1>{ESC(e['title'])}</h1>
+    <p class="entry-meta">{ESC(e['topic']) + ' · ' if e['topic'] else ''}Added {fmt_date(e['date'])}{updated_note}</p>
+    <div class="entry-actions">
+      <button class="btn" type="button" data-print>Save as PDF</button>
+      <button class="btn btn--quiet" type="button" data-share>Copy link</button>
+    </div>
+  </div>
+  <div class="wrap entry-grid">
+    {toc_html}
+    <div class="sheet">
+      <div class="prose">
+{body_html}
+      </div>
+      {files_html}
+      {tags_html}
+    </div>
+  </div>
+  <div class="wrap">{pn}</div>
+</article>"""
+    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": e["title"][:110],
+           "description": desc, "inLanguage": cfg["language"], "datePublished": e["date"],
+           "dateModified": e["updated"] or e["date"], "articleSection": subj["name"],
+           "keywords": ", ".join(e["tags"]), "isAccessibleForFree": True,
+           "mainEntityOfPage": cfg["base_url"] + "/notes/%s/" % e["id"],
+           "author": {"@type": "Organization", "name": cfg["site_name"]},
+           "publisher": {"@type": "Organization", "name": cfg["site_name"]}},
+          {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+              {"@type": "ListItem", "position": 1, "name": "Home", "item": cfg["base_url"] + "/"},
+              {"@type": "ListItem", "position": 2, "name": subj["name"], "item": cfg["base_url"] + "/subjects/%s/" % subj["slug"]},
+              {"@type": "ListItem", "position": 3, "name": e["title"], "item": cfg["base_url"] + "/notes/%s/" % e["id"]}]}]
+    return page(cfg, path="notes/%s/" % e["id"], title=e["title"], description=desc, body=body,
+                depth=2, og_type="article", jsonld=ld, body_class="is-entry")
+
+
+def build_search(cfg):
+    root = "../"
+    opts = "".join(f'<option value="{ESC(s["slug"])}">{ESC(s["name"])}</option>' for s in cfg["subjects"])
+    body = f"""<div class="wrap page-head">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>Search</span></nav>
+  <h1>Search</h1>
+</div>
+<div class="wrap search">
+  <form class="filters" id="filters" role="search">
+    <label class="sr" for="sq">Search</label>
+    <input id="sq" name="q" type="search" placeholder="Topic, article, movement, ruler…" autocomplete="off">
+    <label class="sr" for="skind">Kind</label>
+    <select id="skind" name="kind"><option value="">Notes and questions</option><option value="note">Notes</option><option value="question">Important questions</option></select>
+    <label class="sr" for="ssubject">Subject</label>
+    <select id="ssubject" name="subject"><option value="">All subjects</option>{opts}</select>
+    <label class="sr" for="sexam">Exam</label>
+    <select id="sexam" name="exam"><option value="">All exams</option><option value="upsc">UPSC</option><option value="college">College</option></select>
+  </form>
+  <p class="count" id="count" aria-live="polite"></p>
+  <div class="grid" id="results"></div>
+  <noscript><p class="empty">Search needs JavaScript. Browse by <a href="{root}subjects/">subject</a> instead.</p></noscript>
+</div>"""
+    return page(cfg, path="search/", title="Search notes and questions",
+                description="Search every note and important question on " + cfg["site_name"] + ".",
+                body=body, depth=1, body_class="is-search")
+
+
+def build_404(cfg):
+    body = """<div class="wrap page-head nf">
+  <p class="eyebrow">404</p>
+  <h1>This page is not in the library.</h1>
+  <p class="lede">The link may be old, or the note may have moved. Try a search, or start from the subjects.</p>
+  <p><a class="btn" href="{base}/">Home</a> <a class="btn btn--quiet" href="{base}/search/">Search</a></p>
+</div>"""
+    body = body.replace("{base}", ESC(cfg["base_url"]))
+    return page(cfg, path="404.html", title="Page not found", description="Page not found.", body=body, depth=0,
+                root_override=cfg["base_url"] + "/")
+
+
+def build_admin(cfg):
+    root = "../"
+    subj_opts = "".join(f'<option value="{ESC(s["slug"])}">{ESC(s["name"])}</option>' for s in cfg["subjects"])
+    body = f"""<div class="wrap page-head">
+  <p class="eyebrow">Owner only</p>
+  <h1>Upload</h1>
+  <p class="lede">Add, edit or remove notes and question sets. Saved changes go live on the site in about a minute.</p>
+</div>
+<div class="wrap admin" id="admin" data-repo="{ESC(cfg.get('github_repo',''))}" data-branch="{ESC(cfg.get('github_branch','main'))}">
+
+  <section class="panel" id="connect">
+    <h2>Unlock uploading</h2>
+    <p>Paste your GitHub upload key. It stays in this browser and is sent only to GitHub. Never share it with anyone, including in a chat.</p>
+    <div class="field" id="repoField"><label for="a_repo">Repository</label><input id="a_repo" placeholder="your-username/prep-library" autocomplete="off"></div>
+    <div class="field"><label for="a_token">Upload key</label><input id="a_token" type="password" placeholder="github_pat_…" autocomplete="off"></div>
+    <label class="check"><input id="a_remember" type="checkbox"> Remember on this device</label>
+    <p class="msg" id="connectMsg" hidden></p>
+    <button class="btn" id="connectBtn" type="button">Unlock</button>
+    <details class="howto"><summary>How do I get an upload key?</summary>
+      <ol>
+        <li>On github.com open <b>Settings → Developer settings → Personal access tokens → Fine-grained tokens</b>, and choose <b>Generate new token</b>.</li>
+        <li>Name it <i>Prep Library upload</i> and pick an expiry (90 days is sensible).</li>
+        <li>Under <b>Repository access</b> choose <b>Only select repositories</b> and pick your <i>prep-library</i> repository.</li>
+        <li>Under <b>Permissions → Contents</b> choose <b>Read and write</b>. Leave everything else as it is.</li>
+        <li>Generate it, copy it, and paste it above.</li>
+      </ol>
+    </details>
+  </section>
+
+  <section class="panel" id="list" hidden>
+    <div class="sec-head"><h2>Your entries</h2><span><button class="btn" id="newBtn" type="button">+ New entry</button> <button class="btn btn--quiet" id="lockBtn" type="button">Lock</button></span></div>
+    <p class="msg" id="listMsg" hidden></p>
+    <ul class="alist" id="alist"></ul>
+  </section>
+
+  <section class="panel" id="editor" hidden>
+    <div class="sec-head"><h2 id="edTitle">New entry</h2><button class="btn btn--quiet" id="backBtn" type="button">Back to list</button></div>
+    <form id="edForm" autocomplete="off">
+      <div class="field"><label for="e_title">Title</label><input id="e_title" required placeholder="e.g. Mauryan administration: key features"></div>
+      <div class="frow">
+        <div class="field"><label for="e_kind">Kind</label><select id="e_kind"><option value="note">Notes</option><option value="question">Important questions</option></select></div>
+        <div class="field"><label for="e_exam">Exam</label><select id="e_exam"><option value="upsc">UPSC</option><option value="college">College</option><option value="both">Both</option></select></div>
+        <div class="field"><label for="e_subject">Subject</label><select id="e_subject">{subj_opts}</select></div>
+      </div>
+      <div class="frow">
+        <div class="field"><label for="e_topic">Topic <span>optional</span></label><input id="e_topic" placeholder="e.g. Mauryan Empire"></div>
+        <div class="field"><label for="e_tags">Tags <span>comma separated</span></label><input id="e_tags" placeholder="GS Paper I, Mains, PYQ 2023"></div>
+      </div>
+      <div class="field"><label for="e_body">Notes <span>## heading · - bullet · **bold** · &gt; key line · | table |</span></label>
+        <textarea id="e_body" rows="18" placeholder="## Key points&#10;- First point&#10;- Second point&#10;&#10;&gt; Line worth writing in the exam"></textarea></div>
+      <div class="field"><label for="e_files">PDFs <span>up to 25 MB each</span></label><input id="e_files" type="file" accept="application/pdf" multiple>
+        <ul class="flist" id="flist"></ul></div>
+      <label class="check"><input id="e_pinned" type="checkbox"> Pin to the top of the site</label>
+      <p class="msg" id="edMsg" hidden></p>
+      <div class="factions"><button class="btn" id="saveBtn" type="submit">Save and publish</button><button class="btn btn--quiet btn--danger" id="delBtn" type="button" hidden>Delete entry</button></div>
+    </form>
+  </section>
+</div>"""
+    return page(cfg, path="admin/", title="Upload", description="Owner upload page.", body=body, depth=1,
+                body_class="is-admin", noindex=True, scripts=("admin.js",))
+
+
+# --------------------------------------------------------------------------- build + checks
+
+def write(rel, text):
+    path = os.path.join(OUT, rel)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(text)
+
+
+def validate(cfg, entries):
+    problems, ids = [], set()
+    for e in entries:
+        where = os.path.relpath(e["source_path"], ROOT)
+        if not ID_RE.match(e["id"]):
+            problems.append(f"{where}: file name must be lowercase letters, digits and hyphens")
+        if e["id"] in ids:
+            problems.append(f"{where}: duplicate id")
+        ids.add(e["id"])
+        if not e["title"]:
+            problems.append(f"{where}: missing title")
+        if e["kind"] not in ("note", "question"):
+            problems.append(f"{where}: kind must be note or question, not {e['kind']!r}")
+        if e["exam"] not in ("upsc", "college", "both"):
+            problems.append(f"{where}: exam must be upsc, college or both")
+        if e["subject"] not in cfg["subject_map"]:
+            problems.append(f"{where}: unknown subject {e['subject']!r}")
+        for key in ("date", "updated"):
+            try:
+                dt.date.fromisoformat(e[key])
+            except Exception:
+                problems.append(f"{where}: {key} must be YYYY-MM-DD, got {e[key]!r}")
+        if len(plain(e["body"])) < 200 and not e["files"]:
+            problems.append(f"{where}: body is under 200 characters and there is no file")
+        for f in e["files"]:
+            if not os.path.isfile(os.path.join(FILES, f["name"])):
+                problems.append(f"{where}: attached file files/{f['name']} does not exist")
+    return problems
+
+
+def check_links():
+    """Every internal href/src in docs/ must resolve to a file."""
+    problems = []
+    attr = re.compile(r'(?:href|src)="([^"#?]*)(?:[#?][^"]*)?"')
+    for dirpath, _, names in os.walk(OUT):
+        for name in names:
+            if not name.endswith(".html"):
+                continue
+            path = os.path.join(dirpath, name)
+            with open(path, encoding="utf-8") as f:
+                text = f.read()
+            for target in attr.findall(text):
+                if not target or target.startswith(("http://", "https://", "mailto:", "data:")) or name == "404.html":
+                    continue
+                if target.startswith("/"):
+                    if name == "404.html":
+                        continue  # 404 uses site-root links by design
+                    problems.append(f"{os.path.relpath(path, OUT)}: root-absolute link {target}")
+                    continue
+                full = os.path.normpath(os.path.join(dirpath, target))
+                if os.path.isdir(full):
+                    full = os.path.join(full, "index.html")
+                if not os.path.exists(full):
+                    problems.append(f"{os.path.relpath(path, OUT)}: broken link {target}")
+    return problems
+
+
+def build(check=False):
+    cfg = load_config()
+    entries = load_entries()
+    problems = validate(cfg, entries)
+
+    if os.path.isdir(OUT):
+        shutil.rmtree(OUT)
+    os.makedirs(OUT)
+    shutil.copytree(STATIC, os.path.join(OUT, "assets"))
+    if os.path.isdir(FILES) and os.listdir(FILES):
+        shutil.copytree(FILES, os.path.join(OUT, "files"))
+    open(os.path.join(OUT, ".nojekyll"), "w").close()
+
+    write("index.html", build_home(cfg, entries))
+    write("subjects/index.html", build_subjects_index(cfg, entries))
+    for s in cfg["subjects"]:
+        write("subjects/%s/index.html" % s["slug"], build_subject(cfg, s, entries))
+    for e in entries:
+        same = [x for x in entries if x["subject"] == e["subject"]]
+        k = same.index(e)
+        write("notes/%s/index.html" % e["id"],
+              build_entry(cfg, e, same[k - 1] if k > 0 else None, same[k + 1] if k + 1 < len(same) else None))
+    write("search/index.html", build_search(cfg))
+    write("404.html", build_404(cfg))
+
+    index = [{"id": e["id"], "title": e["title"], "kind": e["kind"], "exam": e["exam"], "subject": e["subject"],
+              "subjectName": cfg["subject_map"].get(e["subject"], {}).get("name", e["subject"]),
+              "paper": cfg["subject_map"].get(e["subject"], {}).get("paper", ""),
+              "topic": e["topic"], "tags": e["tags"], "updated": e["updated"], "files": len(e["files"]),
+              "text": plain(e["body"], 4000)} for e in entries]
+    write("search-index.json", json.dumps(index, ensure_ascii=False))
+
+    today = dt.date.today().isoformat()
+    urls = [("", today), ("subjects/", today), ("search/", today)]
+    urls += [("subjects/%s/" % s["slug"], today) for s in cfg["subjects"]]
+    urls += [("notes/%s/" % e["id"], e["updated"] or e["date"]) for e in entries]
+    sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    sm += ["  <url><loc>%s</loc><lastmod>%s</lastmod></url>" % (ESC(cfg["base_url"] + "/" + u), d) for u, d in urls]
+    sm.append("</urlset>")
+    write("sitemap.xml", "\n".join(sm) + "\n")
+    write("robots.txt", "User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n" % cfg["base_url"])
+
+    if check:
+        problems += check_links()
+    print("built %d entries, %d subject pages -> docs/" % (len(entries), len(cfg["subjects"])))
+    for p in problems:
+        print("PROBLEM:", p)
+    if check and problems:
+        sys.exit(1)
+    if check:
+        print("all checks passed")
+    return entries
+
+
+if __name__ == "__main__":
+    build(check="--check" in sys.argv)
