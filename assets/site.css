@@ -543,3 +543,15 @@ mark{background:rgba(255,159,28,.3);color:#fff;box-shadow:0 0 8px rgba(255,159,2
 .hero::after{content:"";position:absolute;inset:0;pointer-events:none;
   background:radial-gradient(400px 200px at 85% 10%,rgba(255,159,28,.10),transparent 70%);animation:neonpulse 6s ease-in-out infinite}
 }
+
+/* ===================================================================== trust strip + reading time */
+.trust{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.ts{display:inline-flex;align-items:center;gap:7px;padding:7px 14px;border-radius:99px;font:500 14px var(--ui);
+  color:#dbe3ff;background:rgba(12,18,34,.7);border:1px solid rgba(90,176,255,.22);text-decoration:none}
+.ts b{font:600 16px var(--ui);color:#fff;margin:0}
+.ts--stars{border-color:rgba(255,159,28,.5);box-shadow:0 0 14px rgba(255,159,28,.25)}
+.ts--stars:hover{box-shadow:0 0 22px rgba(255,159,28,.55)}
+.ts-star{color:var(--neon,#ff9f1c);text-shadow:0 0 10px rgba(255,159,28,.9);font-size:16px}
+.ts-dot{width:8px;height:8px;border-radius:50%;background:#3ee07a;box-shadow:0 0 8px #3ee07a;animation:neonpulse 2.4s ease-in-out infinite}
+.rt{color:var(--neon2,#36e2ff)}
+@media print{.trust{display:none}}

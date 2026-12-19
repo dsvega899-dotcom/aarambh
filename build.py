@@ -283,7 +283,12 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
 <meta property="og:title" content="{ESC(title)}">
 <meta property="og:description" content="{ESC(description)}">
 <meta property="og:url" content="{ESC(canonical)}">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="{ESC(cfg['base_url'])}/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Prep Library: free UPSC and college notes">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{ESC(cfg['base_url'])}/assets/og.png">
 <meta name="theme-color" content="#060a14">
 <link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="{root}manifest.webmanifest">
@@ -317,6 +322,7 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
     <p class="foot-name">{ESC(cfg['site_name'])}</p>
     <p>{ESC(cfg['tagline'])}. Free to read, download and share for study.</p>
     <p class="foot-links"><a href="{root}about/">About</a><a href="{root}privacy/">Privacy policy</a><a href="{root}feedback/">Feedback</a></p>
+    <p class="foot-small">Prep Library is an independent study resource. It is not affiliated with the Union Public Service Commission (UPSC), any government body, or any university.</p>
     <p class="foot-small">Notes are prepared for exam revision. Check figures and dates against your standard references (NCERTs, Laxmikanth, Spectrum, the Constitution text) before relying on them.</p>
   </div>
 </footer>
@@ -339,6 +345,19 @@ def entry_card(cfg, e, root):
 
 
 # --------------------------------------------------------------------------- pages
+
+def trust_strip(entries, n_subjects, root):
+    all_reviews = [r for items in REVIEWS.values() for r in items]
+    parts = []
+    if all_reviews:
+        avg = sum(float(r.get("rating", 0) or 0) for r in all_reviews) / len(all_reviews)
+        parts.append(f'<a class="ts ts--stars" href="{root}feedback/"><span class="ts-star" aria-hidden="true">★</span><b>{avg:.1f}</b> from {len(all_reviews)} student {"review" if len(all_reviews) == 1 else "reviews"}</a>')
+    parts.append(f'<span class="ts"><b>{len(entries)}</b> notes &amp; question sets</span>')
+    parts.append(f'<span class="ts"><b>{n_subjects}</b> subjects</span>')
+    parts.append('<span class="ts"><span class="ts-dot" aria-hidden="true"></span>Updated daily</span>')
+    parts.append('<span class="ts">100% free</span>')
+    return '<p class="hero-stats trust">' + "".join(parts) + '</p>'
+
 
 def build_home(cfg, entries):
     root = ""
@@ -380,7 +399,7 @@ def build_home(cfg, entries):
       <input id="hq" name="q" type="search" placeholder="Search: Mauryan, Article 21, Quit India…" autocomplete="off">
       <button type="submit">Search</button>
     </form>
-    <p class="hero-stats"><span><b>{notes}</b> notes</span><span><b>{questions}</b> question sets</span><span><b>{len(cfg['subjects'])}</b> subjects</span></p>
+    {trust_strip(entries, len(cfg['subjects']), root)}
   </div>
 </section>
 
@@ -502,12 +521,13 @@ def build_entry(cfg, e, prev_e, next_e):
             f'<a class="pn-next" href="{root}notes/{next_e["id"]}/"><span>Next</span>{ESC(next_e["title"])}</a>' if next_e else "")
     desc = plain(e["body"], 155) or e["title"]
     updated_note = f' · Updated {fmt_date(e["updated"])}' if e["updated"] and e["updated"] != e["date"] else ""
+    minutes = max(1, round(len(plain(e["body"]).split()) / 200))
     body = f"""<article class="entry entry--{e['kind']}" style="--c:{subj.get('color','')}" data-url="{ESC(cfg['base_url'] + '/notes/' + e['id'] + '/')}">
   <div class="wrap entry-head">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><a href="{root}subjects/{subj['slug']}/">{ESC(subj['name'])}</a></nav>
     <p class="eyebrow"><span class="kind">{kind_label(e['kind'])}</span> · {ESC(subj.get('paper',''))} · {exam_label(e['exam'])}</p>
     <h1>{ESC(e['title'])}</h1>
-    <p class="entry-meta">{ESC(e['topic']) + ' · ' if e['topic'] else ''}Added {fmt_date(e['date'])}{updated_note}</p>
+    <p class="entry-meta">{ESC(e['topic']) + ' · ' if e['topic'] else ''}<span class="rt">{minutes} min read</span> · Added {fmt_date(e['date'])}{updated_note}</p>
     <div class="entry-actions">
       <button class="btn" type="button" data-print>Save as PDF</button>
       <button class="btn btn--quiet" type="button" data-share>Copy link</button>
