@@ -9,36 +9,53 @@
   var calm = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   var wide = function () { return innerWidth >= 760; };
 
-  /* ---------- phones: a gliding row (the chips are doubled for a seamless loop) ---------- */
-  chips.forEach(function (c) {
-    var d = c.cloneNode(true); d.setAttribute("aria-hidden", "true"); d.tabIndex = -1; d.classList.add("ob-dup"); orbit.appendChild(d);
-  });
-
-  /* ---------- laptops: an elliptical orbit with depth ---------- */
-  var angle = 0.3, paused = false, last = performance.now();
+  /* ---------- a solar system: one tilted ring per subject group, the inner rings turn faster ---------- */
+  var sys = hero.querySelector(".ob-sys"), svg = hero.querySelector(".ob-rings");
+  var rings = 0; chips.forEach(function (c) { rings = Math.max(rings, +c.getAttribute("data-ring") + 1); });
+  var perRing = {}; chips.forEach(function (c) { var r = c.getAttribute("data-ring"); (perRing[r] = perRing[r] || []).push(c); });
+  var TILT = -16 * Math.PI / 180, cosT = Math.cos(TILT), sinT = Math.sin(TILT);
+  var spin = [], paused = false, last = performance.now(), flying = false;
+  for (var i = 0; i < rings; i++) spin.push(i * 1.3);
   orbit.addEventListener("pointerover", function (e) { if (e.target.closest(".ob-chip")) paused = true; });
   orbit.addEventListener("pointerout", function (e) { if (e.target.closest(".ob-chip")) paused = false; });
   orbit.addEventListener("focusin", function () { paused = true; });
   orbit.addEventListener("focusout", function () { paused = false; });
+  function geom() {
+    var w = sys.clientWidth, h = sys.clientHeight, R = Math.min(w / 2, h / (2 * .46)) * .97;
+    var sun = (hero.querySelector(".ob-sun") || {}).clientWidth || 120, base = Math.min(R * .5, sun * .95 + 26);
+    return { w: w, h: h, cx: w / 2, cy: h / 2, R: R, base: base, step: (R - base) / Math.max(1, rings - 1) };
+  }
+  function drawRings() {
+    var g = geom(), out = "";
+    for (var i = 0; i < rings; i++) {
+      var rx = g.base + g.step * i, ry = rx * .46;
+      out += '<ellipse cx="' + g.cx + '" cy="' + g.cy + '" rx="' + rx.toFixed(1) + '" ry="' + ry.toFixed(1) + '" transform="rotate(' + (TILT * 180 / Math.PI) + ' ' + g.cx + ' ' + g.cy + ')"/>';
+    }
+    svg.setAttribute("viewBox", "0 0 " + g.w + " " + g.h); svg.innerHTML = out;
+  }
+  drawRings(); addEventListener("resize", drawRings);
   function place(now) {
     var dt = Math.min(64, now - last); last = now;
-    if (wide()) {
-      var r = hero.getBoundingClientRect(), w = r.width, h = r.height;
-      var cx = w / 2, cy = h * .5, rx = Math.min(w * .47, 640), ry = h * .46, n = chips.length;
-      if (!paused && !calm && !flying) angle += dt * 0.00006;
-      chips.forEach(function (c, i) {
-        var a = angle + i / n * Math.PI * 2, depth = (Math.sin(a) + 1) / 2;
-        c.style.transform = "translate(" + (cx + rx * Math.cos(a)).toFixed(1) + "px," + (cy + ry * Math.sin(a)).toFixed(1) + "px) translate(-50%,-50%) scale(" + (.72 + depth * .48).toFixed(3) + ")";
-        c.style.opacity = (.5 + depth * .5).toFixed(2);
-        c.style.zIndex = Math.round(depth * 10);
+    var g = geom();
+    Object.keys(perRing).forEach(function (r) {
+      r = +r;
+      if (!paused && !calm && !flying) spin[r] += dt * 0.00032 / (1 + r * .55);
+      var list = perRing[r], rx = g.base + g.step * r, ry = rx * .46;
+      list.forEach(function (c, k) {
+        var a = spin[r] + k / list.length * Math.PI * 2;
+        var ex = rx * Math.cos(a), ey = ry * Math.sin(a);
+        var x = g.cx + ex * cosT - ey * sinT, y = g.cy + ex * sinT + ey * cosT;
+        var depth = (Math.sin(a) + 1) / 2;
+        c.style.transform = "translate(" + x.toFixed(1) + "px," + y.toFixed(1) + "px) translate(-50%,-50%) scale(" + (.62 + depth * .55).toFixed(3) + ")";
+        c.style.opacity = (.55 + depth * .45).toFixed(2);
+        c.style.zIndex = depth > .5 ? 60 + Math.round(depth * 20) : 20 + Math.round(depth * 20);
       });
-    } else chips.forEach(function (c) { c.style.transform = ""; c.style.opacity = ""; c.style.zIndex = ""; });
+    });
     requestAnimationFrame(place);
   }
   requestAnimationFrame(place);
 
   /* ---------- the rocket ---------- */
-  var flying = false;
   orbit.addEventListener("click", function (e) {
     var chip = e.target.closest(".ob-chip");
     if (!chip || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
@@ -52,8 +69,8 @@
 
     var t = chip.getBoundingClientRect(), tx = t.left + t.width / 2, ty = t.top + t.height / 2;
     var search = hero.querySelector(".hero-search"), sr = search ? search.getBoundingClientRect() : null;
-    var sx = innerWidth / 2, sy = sr ? sr.top + sr.height / 2 : innerHeight - 60;
-    if (!wide()) { sx = innerWidth / 2; sy = Math.min(innerHeight - 40, t.top - 160); }
+    var sx = sr ? sr.right - 70 : innerWidth / 2, sy = sr ? sr.top + sr.height / 2 : innerHeight - 60;
+    if (sy < ty) sy = Math.max(ty + 200, sy);
     var mx = (sx + tx) / 2 + (tx > sx ? -1 : 1) * 160, my = Math.min(sy, ty) - 220;
 
     var color = getComputedStyle(chip).getPropertyValue("--c").trim() || "#ff9f1c";

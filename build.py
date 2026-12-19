@@ -409,13 +409,20 @@ def build_home(cfg, entries):
         return (f'<div class="sh"><div><p class="sh-num">{num}</p><h2>{title}</h2><p class="sh-sub">{sub}</p></div>'
                 f'<a class="more" href="{link}">{label}</a></div>')
 
+    groups = []
+    for s_ in cfg["subjects"]:
+        if s_["group"] not in groups:
+            groups.append(s_["group"])
     orbit_chips = "".join(
-        f'<a class="ob-chip" href="{root}subjects/{s["slug"]}/" data-slug="{s["slug"]}" style="--c:{s.get("color","#ff9f1c")}" '
-        f'aria-label="{ESC(s["name"])}" title="{ESC(s["name"])}"><span>{FEEL.get(s["slug"], ("📚",))[0]}</span></a>'
-        for s in cfg["subjects"])
+        f'<a class="ob-chip" href="{root}subjects/{s["slug"]}/" data-slug="{s["slug"]}" data-ring="{0 if i < 5 else 1 if i < 11 else 2}" style="--c:{s.get("color","#ff9f1c")}" '
+        f'aria-label="{ESC(s["name"])}"><span>{FEEL.get(s["slug"], ("📚",))[0]}</span><b class="ob-tip">{ESC(s["name"])}</b></a>'
+        for i, s in enumerate(cfg["subjects"]))
+    stars_html = "".join(f'<i style="left:{(i*37)%100}%;top:{(i*53+7)%100}%;--d:{(i%7)*.5}s;--s:{1+(i%3)}px"></i>' for i in range(70))
     orbit = (f'<div class="ob" aria-hidden="false"><div class="ob-aur" aria-hidden="true"><span></span><span></span><span></span></div>'
-             f'<div class="ob-floor" aria-hidden="true"></div><div class="ob-ring" aria-hidden="true"></div><div class="ob-ring ob-ring--2" aria-hidden="true"></div>'
-             f'<nav class="ob-orbit" aria-label="Subjects">{orbit_chips}</nav></div>')
+             f'<div class="ob-stars" aria-hidden="true">{stars_html}</div>'
+             f'<div class="ob-floor" aria-hidden="true"></div>'
+             f'<div class="ob-sys"><svg class="ob-rings" aria-hidden="true"></svg><div class="ob-sun" aria-hidden="true"><span>प्र</span></div>'
+             f'<nav class="ob-orbit" aria-label="Subjects">{orbit_chips}</nav></div></div>')
     body = f"""<section class="hero hero--calm hero--orbit">
   {orbit}
   <div class="wrap hero-in">

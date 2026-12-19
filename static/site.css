@@ -1154,3 +1154,57 @@ html.intro-on .masthead,html.intro-on main,html.intro-on footer{visibility:hidde
   to{background:radial-gradient(circle at var(--x) var(--y),color-mix(in srgb,var(--c) 40%,#040611) 0%,#040611 160%);opacity:1}}
 }
 @media (prefers-reduced-motion:reduce){.ob-aur span,.ob-floor,.ob-orbit{animation:none}}
+
+/* ===================================================================== HOME: SOLAR SYSTEM */
+@media screen{
+.ob-ring,.ob-dup{display:none!important}
+.ob-stars{position:absolute;inset:0;pointer-events:none}
+.ob-stars i{position:absolute;width:var(--s);height:var(--s);border-radius:50%;background:#fff;box-shadow:0 0 6px #fff;opacity:.7;animation:tw 3s var(--d) ease-in-out infinite}
+@keyframes tw{50%{opacity:.15}}
+.ob-sys{position:absolute;right:max(1%,calc(50% - 640px));top:50%;width:min(50vw,640px);height:min(56vw,600px);transform:translateY(-50%)}
+.ob-rings{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.ob-rings ellipse{fill:none;stroke:rgba(255,200,130,.32);stroke-width:1.2}
+.ob-rings ellipse:nth-child(even){stroke:rgba(54,226,255,.28);stroke-dasharray:4 6}
+.ob-sun{position:absolute;left:50%;top:50%;width:min(13vw,150px);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;z-index:50;display:grid;place-items:center;
+  background:radial-gradient(circle at 38% 32%,#fff3c4,#ffb347 28%,#ff7b1c 58%,#b83a00 100%);
+  box-shadow:0 0 40px #ff9f1c,0 0 100px rgba(255,140,30,.7),0 0 180px rgba(255,120,20,.45);animation:sun 4s ease-in-out infinite}
+.ob-sun::before{content:"";position:absolute;inset:-24%;border-radius:50%;background:conic-gradient(from 0deg,transparent,rgba(255,190,90,.35),transparent 30%,rgba(255,190,90,.3),transparent 60%,rgba(255,190,90,.35),transparent);
+  filter:blur(8px);animation:spin 18s linear infinite;z-index:-1}
+.ob-sun span{font:400 min(6vw,64px)/1 var(--display);color:#5a1d00;text-shadow:0 1px 0 rgba(255,255,255,.5)}
+@keyframes sun{50%{box-shadow:0 0 50px #ffb347,0 0 130px rgba(255,140,30,.85),0 0 220px rgba(255,120,20,.5)}}
+.ob-orbit{position:absolute;inset:0;animation:none!important;display:block!important;width:auto!important}
+.ob-chip{position:absolute!important;left:0;top:0;width:58px;height:58px;font-size:27px;border:0;
+  background:radial-gradient(circle at 32% 28%,color-mix(in srgb,var(--c) 30%,#fff 55%),var(--c) 45%,color-mix(in srgb,var(--c) 55%,#000) 100%);
+  box-shadow:0 0 22px color-mix(in srgb,var(--c) 75%,transparent),inset -8px -10px 18px rgba(0,0,0,.45),inset 4px 4px 10px rgba(255,255,255,.25)}
+.ob-chip span{filter:drop-shadow(0 2px 3px rgba(0,0,0,.5))}
+.ob-tip{position:absolute;left:50%;bottom:calc(100% + 8px);transform:translateX(-50%) translateY(4px);white-space:nowrap;font:600 12px var(--ui);color:#fff;
+  padding:4px 10px;border-radius:999px;background:rgba(6,9,19,.9);border:1px solid var(--c);opacity:0;transition:opacity .2s,transform .2s;pointer-events:none}
+.ob-chip:hover .ob-tip,.ob-chip:focus-visible .ob-tip{opacity:1;transform:translateX(-50%)}
+.home .hero--orbit .hero-in{display:flex;flex-direction:column;align-items:flex-start;text-align:left}
+.home .hero--orbit .hero-in>*{max-width:min(560px,46vw)}
+.home .hero--orbit .hero-title{font-size:clamp(40px,5.2vw,72px)}
+.home .hero--orbit .hero-sub{margin-left:0;margin-right:0}
+.home .hero--orbit .hero-search{margin:0;width:100%}
+.home .hero--orbit .sx-pop{justify-content:flex-start}
+.ob-aur span:nth-child(1){left:auto;right:12%;top:10%}
+@media (max-width:899px){
+  .home .hero--orbit{display:block;min-height:0}
+  .ob-sys{position:relative;right:auto;top:auto;transform:none;width:100%;max-width:520px;height:300px;margin:8px auto -10px}
+  .ob{position:absolute}
+  .ob-sys-slot{display:block}
+  .home .hero--orbit .hero-in{align-items:center;text-align:center;padding-top:300px;padding-bottom:60px}
+  .home .hero--orbit .hero-in>*{max-width:600px}
+  .home .hero--orbit .sx-pop{justify-content:center}
+  .ob-chip{width:42px;height:42px;font-size:20px}
+  .ob-sun{width:92px}.ob-sun span{font-size:40px}
+}
+}
+@media screen{
+.ob-sys{width:min(54vw,720px);height:min(46vw,560px);right:max(0px,calc(50% - 700px))}
+.ob-sun{width:min(11vw,128px)}
+.ob-sun span{font-family:"Noto Sans Devanagari","Nirmala UI","Mangal","Kohinoor Devanagari",sans-serif;font-weight:700;font-size:min(5vw,56px);line-height:1;padding-top:.08em}
+.ob-chip{width:52px;height:52px;font-size:24px}
+@media (max-width:899px){.ob-sys{width:100%;max-width:560px;height:330px;right:auto}.ob-chip{width:40px;height:40px;font-size:19px}.ob-sun{width:84px}.ob-sun span{font-size:36px}
+  .home .hero--orbit .hero-in{padding-top:330px}}
+}
+@media screen and (min-width:900px){.ob-sys{width:min(47vw,720px);right:max(0px,calc(50% - 720px))}.home .hero--orbit .hero-in>*{max-width:min(560px,44vw)}}
