@@ -1088,3 +1088,15 @@ html.intro-on .masthead,html.intro-on main,html.intro-on footer{visibility:hidde
 .intro-skip:hover{border-color:var(--g);color:#fff;box-shadow:0 0 14px var(--c)}
 @media (prefers-reduced-motion:reduce){.intro{display:none}}
 @media print{.intro{display:none}}
+
+/* ===================================================================== FLIP ON TAP */
+@media screen{
+.is-flip{animation:flipOpen .56s cubic-bezier(.5,0,.3,1) forwards!important;transform-style:preserve-3d;pointer-events:none;z-index:5;position:relative}
+@keyframes flipOpen{
+  0%{transform:perspective(900px) rotateY(0) scale(1)}
+  45%{transform:perspective(900px) rotateY(180deg) scale(1.06);box-shadow:0 0 40px var(--c,rgba(255,159,28,.7)),0 0 0 2px var(--neon,#ff9f1c)}
+  70%{transform:perspective(900px) rotateY(180deg) scale(1.06);box-shadow:0 0 60px var(--c,rgba(255,159,28,.9)),0 0 0 2px var(--neon,#ff9f1c)}
+  100%{transform:perspective(900px) rotateY(360deg) scale(1.12);opacity:0;filter:blur(3px)}}
+.is-flip>*{animation:flipFace .56s forwards}
+@keyframes flipFace{22%{opacity:1}30%,100%{opacity:0}}
+}

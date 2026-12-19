@@ -26,6 +26,20 @@
   var kindSel = document.getElementById("skind");
   if (kindSel) kindSel.addEventListener("change", function () { setTimeout(markNav, 0); });
 
+  /* ---------- 1b. tap a card: it flips over, then the page opens ---------- */
+  var FLIP = ".subj, .card, .lg-list a, .st, .ledger--cards .lg-block a, .qcta-btn, .sx-pop a, .ar-row summary, .pn a, .nt .more";
+  if (!calm) document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[href]");
+    if (!a || !a.matches(FLIP) || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || a.target) return;
+    var u = new URL(a.href, location.href);
+    if (u.origin !== location.origin) return;
+    e.preventDefault(); e.stopImmediatePropagation();
+    a.classList.add("is-flip");
+    setTimeout(function () { document.body.classList.add("is-leaving"); }, 380);
+    setTimeout(function () { location.href = u.href; }, 560);
+  }, true);
+  window.addEventListener("pageshow", function () { document.querySelectorAll(".is-flip").forEach(function (n) { n.classList.remove("is-flip"); }); });
+
   /* ---------- 2. page transitions (browsers without built-in ones) ---------- */
   var vt = document.documentElement.classList.contains("vt");
   if (!vt && !calm) {
