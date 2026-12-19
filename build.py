@@ -262,7 +262,7 @@ def exam_label(exam):
     return {"upsc": "UPSC", "college": "College", "both": "UPSC · College"}.get(exam, exam.upper())
 
 
-def page(cfg, *, path, title, description, body, depth, og_type="website", jsonld=None, body_class="", root_override=None, noindex=False, scripts=()):
+def page(cfg, *, path, title, description, body, depth, og_type="website", jsonld=None, body_class="", root_override=None, noindex=False, scripts=(), intro=None):
     """path is the site path of this page, e.g. 'notes/x/' or ''."""
     root = root_override if root_override is not None else "../" * depth
     canonical = cfg["base_url"] + "/" + path
@@ -271,6 +271,15 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
               if cfg.get("google_site_verification") else "")
     ld = "".join('<script type="application/ld+json">%s</script>\n'
                  % json.dumps(obj, ensure_ascii=False).replace("<", "\\u003c") for obj in (jsonld or []))
+    intro_head = intro_attr = intro_js = ""
+    if intro:
+        sl = json.dumps(intro["slug"])
+        intro_head = ('\n<script>(function(){try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;'
+                      'if(sessionStorage.getItem("pl-intro-"+' + sl + '))return;'
+                      'var n=performance.getEntriesByType&&performance.getEntriesByType("navigation")[0];'
+                      'if(n&&n.type==="back_forward")return;document.documentElement.classList.add("intro-on")}catch(e){}})()</script>')
+        intro_attr = ' data-intro="' + ESC(json.dumps(intro, ensure_ascii=False)) + '"'
+        intro_js = '\n<script src="' + root + 'assets/intro.js?v=' + ASSET_V + '" defer></script>'
     return f"""<!DOCTYPE html>
 <html lang="{ESC(cfg['language'])}" data-palette="{ESC(cfg.get('palette','saffron'))}">
 <head>
@@ -302,9 +311,9 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{FONTS}">
 <link rel="stylesheet" href="{root}assets/site.css?v={ASSET_V}">
-<script>if("onpagereveal" in window)document.documentElement.classList.add("vt")</script>
+<script>if("onpagereveal" in window)document.documentElement.classList.add("vt")</script>{intro_head}
 {ld}</head>
-<body class="{body_class}" data-root="{root}">
+<body class="{body_class}" data-root="{root}"{intro_attr}>
 <a class="skip" href="#main">Skip to content</a>
 <header class="masthead">
   <a class="mark" href="{root}"><span class="mark-glyph" aria-hidden="true">प्र</span><span class="mark-name">{ESC(cfg['site_name'])}</span></a>
@@ -332,7 +341,8 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
 </footer>
 <script src="{root}assets/site.js?v={ASSET_V}" defer></script>
 <script src="{root}assets/quiz.js?v={ASSET_V}" defer></script>
-<script src="{root}assets/anim.js?v={ASSET_V}" defer></script>
+<script src="{root}assets/anim.js?v={ASSET_V}" defer></script>{intro_js}
+<script src="{root}assets/scenes.js?v={ASSET_V}" defer></script>
 {''.join('<script src="%sassets/%s" defer></script>' % (root, s) for s in scripts)}
 </body>
 </html>
@@ -493,6 +503,30 @@ def build_subjects_index(cfg, entries):
                 body=body, depth=1)
 
 
+# The 3-second intro on each subject page: scene, the year it travels to (history), and the words that flash past.
+INTRO = {
+ "ancient-history": {"scene": "timeline", "year": -2600, "marks": [[320, "Gupta age"], [-322, "Mauryan empire"], [-1500, "Vedic age"], [-2600, "Harappan cities"]]},
+ "medieval-history": {"scene": "timeline", "year": 1206, "marks": [[1526, "Mughal empire"], [1336, "Vijayanagara"], [1206, "Delhi Sultanate"]]},
+ "modern-history": {"scene": "timeline", "year": 1857, "marks": [[1947, "Independence"], [1942, "Quit India"], [1885, "Congress founded"], [1857, "Revolt of 1857"]]},
+ "post-independence-india": {"scene": "timeline", "year": 1947, "marks": [[1991, "Economic reforms"], [1966, "Green Revolution"], [1950, "Constitution in force"], [1947, "Independence"]]},
+ "world-history": {"scene": "timeline", "year": 1789, "marks": [[1991, "End of the Cold War"], [1939, "Second World War"], [1914, "First World War"], [1789, "French Revolution"]]},
+ "art-and-culture": {"scene": "paint", "words": ["Temples", "Paintings", "Music", "Living traditions"]},
+ "indian-dance": {"scene": "rhythm", "words": ["Bharatanatyam", "Kathak", "Odissi", "Kathakali"]},
+ "geography": {"scene": "globe", "words": ["Mountains", "Rivers", "Monsoon", "Oceans"]},
+ "international-relations": {"scene": "globe", "arcs": True, "words": ["Neighbours", "Partners", "Groupings", "Global institutions"]},
+ "sociology": {"scene": "network", "words": ["Family", "Caste", "Community", "Change"]},
+ "social-development": {"scene": "network", "words": ["Health", "Education", "Inclusion", "Dignity"]},
+ "psychology": {"scene": "network", "pulses": True, "words": ["Attitude", "Emotion", "Motivation", "Mind"]},
+ "polity": {"scene": "pillars", "words": ["Justice", "Liberty", "Equality", "Fraternity"]},
+ "public-administration": {"scene": "pillars", "words": ["Plan", "Organise", "Direct", "Deliver"]},
+ "public-policy": {"scene": "pillars", "words": ["Problem", "Policy", "Action", "Impact"]},
+ "law-basics": {"scene": "scales", "words": ["Acts", "Rights", "Duties", "Justice"]},
+ "economy": {"scene": "chart", "words": ["Growth", "Money", "Markets", "Development"]},
+ "internal-security": {"scene": "radar", "words": ["Borders", "Cyber", "Extremism", "Vigilance"]},
+ "current-affairs": {"scene": "news", "words": ["Polity", "Economy", "World", "Today"]},
+}
+
+
 # Look and feel of each subject page: icon, mood line, background motif, and one short fact.
 FEEL = {
  "ancient-history": ("🏺", "Walk the streets of Harappa and the halls of Pataliputra.", "timeline", "Did you know?", "Dholavira, a Harappan city in Gujarat, became a UNESCO World Heritage Site in 2021."),
@@ -514,6 +548,27 @@ FEEL = {
  "economy": ("📈", "Growth, money, markets and development.", "chart", "Did you know?", "The Reserve Bank of India was established on 1 April 1935."),
  "internal-security": ("🛡️", "Keeping the nation safe from within.", "chart", "Did you know?", "CERT-In is India's national agency for responding to cyber security incidents."),
  "current-affairs": ("📰", "Today's news, linked to tomorrow's exam.", "news", "Study tip", "For every news item, ask which syllabus topic it belongs to. That link is what the exam tests."),
+}
+
+# Scene for each subject page, and the eras that history subjects "time travel" through (year < 0 means BCE).
+SCENE = {"ancient-history": "time", "medieval-history": "time", "modern-history": "time", "post-independence-india": "time",
+         "world-history": "time", "geography": "globe", "international-relations": "globe", "current-affairs": "globe",
+         "art-and-culture": "temple", "indian-dance": "dance", "polity": "chakra", "public-administration": "chakra",
+         "public-policy": "chakra", "law-basics": "scales", "economy": "chart", "internal-security": "radar",
+         "sociology": "network", "social-development": "network", "psychology": "network"}
+ERAS = {
+ "ancient-history": [(-2600, "c. 2600 BCE", "Harappan cities"), (-1500, "c. 1500 BCE", "Vedic Age"), (-600, "c. 600 BCE", "Mahajanapadas"),
+                     (-322, "322 BCE", "Mauryan Empire"), (100, "1st century CE", "Kushanas & Satavahanas"), (320, "c. 320 CE", "Gupta Age"), (606, "606 CE", "Harsha")],
+ "medieval-history": [(750, "c. 750", "Tripartite struggle"), (850, "c. 850", "Rise of the Cholas"), (1206, "1206", "Delhi Sultanate"),
+                      (1336, "1336", "Vijayanagara"), (1526, "1526", "Mughals at Panipat"), (1556, "1556", "Akbar"), (1707, "1707", "Death of Aurangzeb")],
+ "modern-history": [(1757, "1757", "Battle of Plassey"), (1857, "1857", "Revolt of 1857"), (1885, "1885", "Congress founded"),
+                    (1905, "1905", "Partition of Bengal"), (1920, "1920", "Non-Cooperation"), (1930, "1930", "Dandi March"),
+                    (1942, "1942", "Quit India"), (1947, "1947", "Independence")],
+ "post-independence-india": [(1947, "1947", "Independence"), (1950, "1950", "Constitution in force"), (1951, "1951", "First general election"),
+                             (1956, "1956", "States reorganised"), (1971, "1971", "Bangladesh war"), (1975, "1975", "Emergency"), (1991, "1991", "Economic reforms")],
+ "world-history": [(1760, "c. 1760", "Industrial Revolution"), (1776, "1776", "American Revolution"), (1789, "1789", "French Revolution"),
+                   (1871, "1871", "Germany unified"), (1914, "1914", "First World War"), (1917, "1917", "Russian Revolution"),
+                   (1939, "1939", "Second World War"), (1945, "1945", "United Nations"), (1991, "1991", "End of the Cold War")],
 }
 
 
@@ -540,12 +595,19 @@ def build_subject(cfg, subj, entries):
     icon, mood, motif, flabel, fact = FEEL.get(subj["slug"], ("📚", subj.get("blurb", ""), "timeline", "", ""))
     sparks = "".join(f'<i style="--x:{(i*37)%100}%;--y:{(i*53+11)%100}%;--t:{6+(i*7)%9}s;--dl:-{(i*13)%10}s"></i>' for i in range(14))
     fact_html = f'<p class="sp-fact"><b>{ESC(flabel)}</b> {ESC(fact)}</p>' if fact else ""
+    scene = SCENE.get(subj["slug"], "network")
+    eras = ERAS.get(subj["slug"], [])
+    eras_attr = ESC(json.dumps([{"y": y, "l": l, "t": t} for y, l, t in eras], ensure_ascii=False))
+    tl = ""
+    if eras:
+        tl = ('<section class="tl" aria-label="Timeline"><div class="wrap"><p class="tl-cap">Travel through time</p><ol class="tl-track">' +
+              "".join(f'<li class="tl-era" style="--i:{i}"><span class="tl-dot"></span><b>{ESC(l)}</b><span>{ESC(t)}</span></li>' for i, (y, l, t) in enumerate(eras)) +
+              '</ol></div></section>')
     body = f"""<section class="sp sp--{motif}" style="--c:{subj.get('color','')}">
   <div class="sp-motif" aria-hidden="true"></div><div class="sp-sparks" aria-hidden="true">{sparks}</div>
   <div class="wrap sp-in">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><a href="{root}subjects/">Subjects</a><span>/</span><span>{ESC(subj['name'])}</span></nav>
     <div class="sp-row">
-      <div class="sp-orb" aria-hidden="true"><span>{icon}</span></div>
       <div class="sp-text">
         <p class="eyebrow">{ESC(subj['paper'])} · {ESC(subj['group'])}</p>
         <h1>{ESC(subj['name'])}</h1>
@@ -553,10 +615,12 @@ def build_subject(cfg, subj, entries):
         <p class="lede">{ESC(subj.get('blurb',''))}</p>
         <p class="sp-chips"><span>📘 {len(notes)} {'note' if len(notes)==1 else 'notes'}</span><span>❓ {len(qs)} question {'set' if len(qs)==1 else 'sets'}</span></p>
       </div>
+      <div class="scene" data-scene="{scene}" data-eras="{eras_attr}" data-icon="{icon}" aria-hidden="true"></div>
     </div>
     {fact_html}
   </div>
 </section>
+<div style="--c:{subj.get('color','')}">{tl}</div>
 <div class="wrap sp-body" style="--c:{subj.get('color','')}">{content}</div>"""
     ld = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": cfg["base_url"] + "/"},
@@ -564,7 +628,9 @@ def build_subject(cfg, subj, entries):
         {"@type": "ListItem", "position": 3, "name": subj["name"], "item": cfg["base_url"] + "/subjects/%s/" % subj["slug"]}]}]
     return page(cfg, path="subjects/%s/" % subj["slug"], title="%s notes and questions" % subj["name"],
                 description="%s notes and important questions for UPSC (%s) and college exams. %s" % (subj["name"], subj["paper"], subj.get("blurb", "")),
-                body=body, depth=2, jsonld=ld, body_class="is-subject")
+                body=body, depth=2, jsonld=ld, body_class="is-subject",
+                intro=dict(INTRO.get(subj["slug"], {"scene": "timeline", "year": 1900, "words": []}),
+                           slug=subj["slug"], name=subj["name"], color=subj.get("color", "#36e2ff"), icon=icon))
 
 
 def build_entry(cfg, e, prev_e, next_e):
