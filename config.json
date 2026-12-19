@@ -1,7 +1,7 @@
 {
   "site_name": "Prep Library",
   "tagline": "UPSC and college notes, filed by the syllabus",
-  "description": "Free, detailed notes and important questions for UPSC (Prelims and Mains) and college exams: History, Polity, Geography, Economy, Environment and Current Affairs. Read online or download as PDF.",
+  "description": "Free, detailed notes and important questions for UPSC (Prelims and Mains) and college exams: History, Art & Culture, Geography, Polity, International Relations, Economy, Internal Security, Sociology, Psychology, Law and more. Read online or download as PDF.",
   "base_url": "https://dsvega899-dotcom.github.io/prep-library",
   "language": "en-IN",
   "google_site_verification": "",
@@ -9,58 +9,154 @@
     {
       "slug": "ancient-history",
       "name": "Ancient History",
-      "group": "History",
+      "group": "History & Culture",
       "paper": "GS I",
-      "color": "#e8590c"
+      "color": "#e8590c",
+      "blurb": "Indus Valley to the early medieval period: sources, states, society and religion."
     },
     {
       "slug": "medieval-history",
       "name": "Medieval History",
-      "group": "History",
+      "group": "History & Culture",
       "paper": "GS I",
-      "color": "#c2255c"
+      "color": "#c2255c",
+      "blurb": "Early medieval kingdoms, the Delhi Sultanate, Vijayanagara and the Mughals."
     },
     {
       "slug": "modern-history",
       "name": "Modern History",
-      "group": "History",
+      "group": "History & Culture",
       "paper": "GS I",
-      "color": "#e03131"
+      "color": "#e03131",
+      "blurb": "Mid-18th century to 1947: British rule, reform movements and the freedom struggle."
+    },
+    {
+      "slug": "post-independence-india",
+      "name": "Post-Independence India",
+      "group": "History & Culture",
+      "paper": "GS I",
+      "color": "#f76707",
+      "blurb": "Nation-building after 1947: integration, reorganisation, planning, wars and reforms."
+    },
+    {
+      "slug": "world-history",
+      "name": "World History",
+      "group": "History & Culture",
+      "paper": "GS I",
+      "color": "#a61e4d",
+      "blurb": "Revolutions, world wars, colonisation and decolonisation, and political ideas since the 18th century."
+    },
+    {
+      "slug": "art-and-culture",
+      "name": "Art & Culture",
+      "group": "History & Culture",
+      "paper": "GS I",
+      "color": "#d6336c",
+      "blurb": "Architecture, sculpture, painting, music, literature and festivals of India."
+    },
+    {
+      "slug": "indian-dance",
+      "name": "Indian Dance",
+      "group": "History & Culture",
+      "paper": "GS I",
+      "color": "#ae3ec9",
+      "blurb": "Classical and folk dance forms of India, their origins, features and exponents."
     },
     {
       "slug": "geography",
       "name": "Geography",
-      "group": "General Studies",
+      "group": "Society & Geography",
       "paper": "GS I",
-      "color": "#0c8599"
+      "color": "#0c8599",
+      "blurb": "Physical, Indian and world geography, resources and human geography."
+    },
+    {
+      "slug": "sociology",
+      "name": "Sociology",
+      "group": "Society & Geography",
+      "paper": "GS I · Optional",
+      "color": "#1098ad",
+      "blurb": "Indian society, social structure and change, and the thinkers behind sociology."
+    },
+    {
+      "slug": "social-development",
+      "name": "Social Development",
+      "group": "Society & Geography",
+      "paper": "GS II",
+      "color": "#2b8a3e",
+      "blurb": "Welfare of vulnerable sections, health, education, poverty and the role of NGOs and SHGs."
+    },
+    {
+      "slug": "psychology",
+      "name": "Psychology",
+      "group": "Society & Geography",
+      "paper": "GS IV · Optional",
+      "color": "#7048e8",
+      "blurb": "Mind and behaviour: attitude, motivation, emotional intelligence and personality."
     },
     {
       "slug": "polity",
       "name": "Polity & Governance",
-      "group": "General Studies",
+      "group": "Polity, Governance & Law",
       "paper": "GS II",
-      "color": "#1c7ed6"
+      "color": "#1c7ed6",
+      "blurb": "The Constitution, Parliament, judiciary, federalism and constitutional bodies."
+    },
+    {
+      "slug": "public-administration",
+      "name": "Public Administration",
+      "group": "Polity, Governance & Law",
+      "paper": "Optional · GS II",
+      "color": "#1971c2",
+      "blurb": "How governments are organised and run: theories, bureaucracy and reforms."
+    },
+    {
+      "slug": "public-policy",
+      "name": "Public Policy",
+      "group": "Polity, Governance & Law",
+      "paper": "GS II",
+      "color": "#3b5bdb",
+      "blurb": "How policies are designed, implemented and evaluated, with Indian case studies."
+    },
+    {
+      "slug": "international-relations",
+      "name": "International Relations",
+      "group": "Polity, Governance & Law",
+      "paper": "GS II",
+      "color": "#4263eb",
+      "blurb": "India and the world: neighbours, major powers, groupings and global institutions."
+    },
+    {
+      "slug": "law-basics",
+      "name": "Law Basics",
+      "group": "Polity, Governance & Law",
+      "paper": "GS II · College",
+      "color": "#5f3dc4",
+      "blurb": "Key Acts, the new criminal codes (BNS, BNSS, BSA) and core legal concepts."
     },
     {
       "slug": "economy",
       "name": "Economy",
-      "group": "General Studies",
+      "group": "Economy & Security",
       "paper": "GS III",
-      "color": "#2f9e44"
+      "color": "#2f9e44",
+      "blurb": "Growth, planning, budgeting, banking, agriculture and inclusive development."
     },
     {
-      "slug": "environment",
-      "name": "Environment & Ecology",
-      "group": "General Studies",
+      "slug": "internal-security",
+      "name": "Internal Security",
+      "group": "Economy & Security",
       "paper": "GS III",
-      "color": "#5c940d"
+      "color": "#495057",
+      "blurb": "Extremism, terrorism, cyber security, border management and security forces."
     },
     {
       "slug": "current-affairs",
       "name": "Current Affairs",
       "group": "Current Affairs",
       "paper": "All papers",
-      "color": "#7048e8"
+      "color": "#f59f00",
+      "blurb": "Recent events linked to the syllabus, filed by month and paper."
     }
   ],
   "palette": "saffron",

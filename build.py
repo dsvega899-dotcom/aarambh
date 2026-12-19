@@ -349,7 +349,7 @@ def build_home(cfg, entries):
 
     papers = {}
     for s in cfg["subjects"]:
-        papers.setdefault(s["paper"], []).append(s)
+        papers.setdefault(s["group"], []).append(s)
     ledger = []
     for n, (paper, subs) in enumerate(papers.items(), 1):
         rows = "".join(
@@ -393,7 +393,7 @@ def build_home(cfg, entries):
 
 <section class="band">
   <div class="wrap">
-    <div class="sec-head"><h2>Browse by paper</h2><a class="more" href="{root}subjects/">All subjects</a></div>
+    <div class="sec-head"><h2>Browse by subject</h2><a class="more" href="{root}subjects/">All subjects</a></div>
     <div class="ledger">{''.join(ledger)}</div>
   </div>
 </section>
@@ -426,17 +426,17 @@ def build_subjects_index(cfg, entries):
     for g, subs in groups.items():
         items = "".join(
             f'<a class="subj" style="--c:{s.get("color","")}" href="{root}subjects/{s["slug"]}/"><span class="subj-paper">{ESC(s["paper"])}</span>'
-            f'<span class="subj-name">{ESC(s["name"])}</span><span class="subj-n">{counts.get(s["slug"],0)} '
+            f'<span class="subj-name">{ESC(s["name"])}</span><span class="subj-blurb">{ESC(s.get("blurb",""))}</span><span class="subj-n">{counts.get(s["slug"],0)} '
             f'{"entry" if counts.get(s["slug"],0)==1 else "entries"}</span></a>' for s in subs)
         blocks.append(f'<section class="subj-group"><h2>{ESC(g)}</h2><div class="subj-grid">{items}</div></section>')
     body = f"""<div class="wrap page-head">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>Subjects</span></nav>
   <h1>Subjects</h1>
-  <p class="lede">Every subject in the General Studies papers, with notes and important questions for each.</p>
+  <p class="lede">Every subject with an introduction, notes and important questions. Pick one to start.</p>
 </div>
 <div class="wrap">{''.join(blocks)}</div>"""
     return page(cfg, path="subjects/", title="Subjects",
-                description="Browse UPSC and college notes by subject: History, Polity, Geography, Economy, Environment and Current Affairs.",
+                description="Browse UPSC and college notes by subject: History, Art & Culture, Geography, Polity, International Relations, Economy, Internal Security, Sociology, Psychology, Law and more.",
                 body=body, depth=1)
 
 
@@ -453,12 +453,19 @@ def build_subject(cfg, subj, entries):
 
     content = block("Notes", notes) + block("Important questions", qs)
     if not content:
-        content = '<p class="empty">Notes for this subject are being prepared. Check back soon.</p>'
+        content = '<section class="sub-sec"><p class="empty">Notes for this subject are being added. Check back soon.</p></section>'
+    intro_path = os.path.join(ROOT, "content", "subjects", subj["slug"] + ".md")
+    if os.path.exists(intro_path):
+        with open(intro_path, encoding="utf-8") as f:
+            intro_html, _ = markdown(f.read())
+        content = (f'<section class="sub-intro" style="--c:{subj.get("color","")}"><div class="sheet sheet--intro">'
+                   f'<p class="eyebrow">Introduction</p><div class="prose">{intro_html}</div></div></section>') + content
     body = f"""<div class="wrap page-head">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><a href="{root}subjects/">Subjects</a><span>/</span><span>{ESC(subj['name'])}</span></nav>
   <p class="eyebrow">{ESC(subj['paper'])} · {ESC(subj['group'])}</p>
   <h1>{ESC(subj['name'])}</h1>
-  <p class="lede">{len(notes)} {'note' if len(notes)==1 else 'notes'} and {len(qs)} question {'set' if len(qs)==1 else 'sets'} for {ESC(subj['name'])}.</p>
+  <p class="lede">{ESC(subj.get('blurb',''))}</p>
+  <p class="sub-count">{len(notes)} {'note' if len(notes)==1 else 'notes'} · {len(qs)} question {'set' if len(qs)==1 else 'sets'}</p>
 </div>
 <div class="wrap">{content}</div>"""
     ld = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -466,7 +473,7 @@ def build_subject(cfg, subj, entries):
         {"@type": "ListItem", "position": 2, "name": "Subjects", "item": cfg["base_url"] + "/subjects/"},
         {"@type": "ListItem", "position": 3, "name": subj["name"], "item": cfg["base_url"] + "/subjects/%s/" % subj["slug"]}]}]
     return page(cfg, path="subjects/%s/" % subj["slug"], title="%s notes and questions" % subj["name"],
-                description="%s notes and important questions for UPSC (%s) and college exams." % (subj["name"], subj["paper"]),
+                description="%s notes and important questions for UPSC (%s) and college exams. %s" % (subj["name"], subj["paper"], subj.get("blurb", "")),
                 body=body, depth=2, jsonld=ld)
 
 
@@ -744,6 +751,9 @@ def write(rel, text):
 
 def validate(cfg, entries):
     problems, ids = [], set()
+    for s_ in cfg["subjects"]:
+        if not os.path.exists(os.path.join(ROOT, "content", "subjects", s_["slug"] + ".md")):
+            problems.append(f"content/subjects/{s_['slug']}.md: missing subject introduction")
     for e in entries:
         where = os.path.relpath(e["source_path"], ROOT)
         if not ID_RE.match(e["id"]):
