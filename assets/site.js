@@ -115,3 +115,49 @@
   fetch(root + "search-index.json").then(function (r) { return r.json(); }).then(function (d) { data = d; run(); })
     .catch(function () { count.textContent = "Search could not load. Refresh the page to try again."; });
 })();
+
+/* ===== Install as an app (home screen) ===== */
+(function () {
+  "use strict";
+  var root = document.body.getAttribute("data-root") || "";
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function () { navigator.serviceWorker.register(root + "sw.js").catch(function () {}); });
+  }
+  var standalone = window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone === true;
+  if (standalone) return;
+  var ua = navigator.userAgent;
+  var isIOS = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  var deferred = null;
+  function show() {
+    document.querySelectorAll("[data-install]").forEach(function (b) { b.hidden = false; });
+    document.querySelectorAll("[data-getapp]").forEach(function (b) { b.hidden = false; });
+  }
+  function hide() {
+    document.querySelectorAll("[data-install],[data-getapp]").forEach(function (b) { b.hidden = true; });
+  }
+  window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); deferred = e; show(); });
+  window.addEventListener("appinstalled", hide);
+  if (isIOS) show();
+
+  function iosSheet() {
+    var old = document.getElementById("ios-install"); if (old) { old.remove(); return; }
+    var d = document.createElement("div");
+    d.id = "ios-install"; d.className = "ios-sheet"; d.setAttribute("role", "dialog"); d.setAttribute("aria-label", "Install on iPhone");
+    d.innerHTML = '<div class="ios-card"><p class="ios-title">Add Prep Library to your Home Screen</p>' +
+      '<ol><li>Open this page in <b>Safari</b>.</li><li>Tap the <b>Share</b> button <span class="ios-ico" aria-hidden="true">⬆︎</span> at the bottom.</li>' +
+      '<li>Scroll and tap <b>Add to Home Screen</b>.</li><li>Tap <b>Add</b>.</li></ol>' +
+      '<button type="button" class="btn">Got it</button></div>';
+    d.addEventListener("click", function (ev) { if (ev.target === d || ev.target.tagName === "BUTTON") d.remove(); });
+    document.body.appendChild(d);
+  }
+  document.querySelectorAll("[data-install]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      if (deferred) {
+        deferred.prompt();
+        deferred.userChoice.then(function (c) { if (c.outcome === "accepted") hide(); deferred = null; });
+      } else if (isIOS) {
+        iosSheet();
+      }
+    });
+  });
+})();

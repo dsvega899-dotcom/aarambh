@@ -41,6 +41,7 @@ FILES = os.path.join(ROOT, "files")
 STATIC = os.path.join(ROOT, "static")
 OUT = ROOT  # GitHub Pages serves the repository root
 GENERATED = ["index.html", "404.html", "assets", "notes", "subjects", "search", "feedback", "search-index.json",
+             "manifest.webmanifest", "sw.js",
              "sitemap.xml", "robots.txt", ".nojekyll"]
 
 ESC = lambda s: html.escape(str(s or ""), quote=True)
@@ -284,6 +285,12 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#17202e">
 <link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="{root}manifest.webmanifest">
+<link rel="apple-touch-icon" href="{root}assets/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Prep Library">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{FONTS}">
@@ -298,6 +305,7 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
     <a href="{root}search/?kind=question">Questions</a>
     <a href="{root}search/">Search</a>
     <a href="{root}feedback/">Feedback</a>
+    <button class="install-btn" type="button" data-install hidden>Install app</button>
   </nav>
 </header>
 <main id="main">
@@ -371,6 +379,14 @@ def build_home(cfg, entries):
       <button type="submit">Search</button>
     </form>
     <p class="hero-stats"><span><b>{notes}</b> notes</span><span><b>{questions}</b> question sets</span><span><b>{len(cfg['subjects'])}</b> subjects</span></p>
+  </div>
+</section>
+
+<section class="getapp" data-getapp hidden>
+  <div class="wrap getapp-in">
+    <img src="{root}assets/icons/icon-192.png" alt="" width="72" height="72">
+    <div class="getapp-text"><h2>Get the Prep Library app</h2><p>One tap puts it on your home screen. Opens like an app, and notes you have read work offline.</p></div>
+    <button class="btn getapp-btn" type="button" data-install>Install app</button>
   </div>
 </section>
 
@@ -789,6 +805,17 @@ def build(check=False):
     sm += ["  <url><loc>%s</loc><lastmod>%s</lastmod></url>" % (ESC(cfg["base_url"] + "/" + u), d) for u, d in urls]
     sm.append("</urlset>")
     write("sitemap.xml", "\n".join(sm) + "\n")
+    manifest = {"name": cfg["site_name"] + ": UPSC and college notes", "short_name": cfg["site_name"],
+                "description": cfg["description"], "start_url": "./", "scope": "./", "display": "standalone",
+                "orientation": "portrait", "background_color": "#0b1f4b", "theme_color": "#0b1f4b", "lang": cfg["language"],
+                "categories": ["education", "books"],
+                "icons": [{"src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+                          {"src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+                          {"src": "assets/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}]}
+    write("manifest.webmanifest", json.dumps(manifest, ensure_ascii=False, indent=2))
+    version = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d%H%M%S")
+    with open(os.path.join(STATIC, "sw.template.js"), encoding="utf-8") as f:
+        write("sw.js", f.read().replace("__VERSION__", version))
     write("robots.txt", "User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n" % cfg["base_url"])
 
     if check:
