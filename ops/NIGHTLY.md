@@ -18,7 +18,7 @@ Site: https://dsvega899-dotcom.github.io/prep-library/ (GitHub Pages serves the 
 - Record each processed file in `processed` as `{"<id>": {"modified": "<modifiedTime>", "entry": "<entry id>"}}`.
 
 ## 1b. Student reviews (Google Form -> Google Sheet)
-- Find the owner's sheet titled like "Prep library review (Responses)" in their Drive (title stored in `ops/drive-processed.json`) and read it. Columns: Timestamp, your name, rate 1 to 5, your review, which note.
+- Read the owner's review sheet (id `reviews_sheet_id` in `ops/drive-processed.json`; if that fails, search Drive for its title). Columns: Timestamp (DD/MM/YYYY HH:MM:SS, IST), your name, rate 1 to 5, your review, which note. If "which note" holds review text instead of a note title, treat it as part of the review and file it under `site`.
 - Take only rows newer than `reviews_seen_until`.
 - Match "which note" to an entry by its title (the site's button pre-fills the exact title). "Whole site" or no clear match -> key `site`.
 - Leave out: spam, abuse, insults, anything sexual or hateful, and any phone number, email, address or other personal detail (drop the review if removing it would change its meaning). Never edit a review's meaning; fixing an obvious typo is fine.
