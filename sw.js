@@ -1,6 +1,6 @@
 /* Prep Library offline support. Pages: network first, cached copy when offline.
    Styles, scripts, icons and the search index: cached, refreshed in the background. */
-const CACHE = "prep-library-20261219230357";
+const CACHE = "prep-library-20261219230612";
 const CORE = ["./", "search-index.json", "assets/icons/icon-192.png", "manifest.webmanifest"];
 
 self.addEventListener("install", (e) => {
@@ -13,12 +13,13 @@ self.addEventListener("activate", (e) => {
 self.addEventListener("fetch", (e) => {
   const req = e.request;
   if (req.method !== "GET" || new URL(req.url).origin !== self.location.origin) return;
-  if (req.mode === "navigate") {
-    e.respondWith(fetch(req).then((res) => {
+  const fresh = req.mode === "navigate" || /\.json$/.test(new URL(req.url).pathname);
+  if (fresh) {
+    e.respondWith(fetch(req, { cache: "no-cache" }).then((res) => {
       const copy = res.clone();
       caches.open(CACHE).then((c) => c.put(req, copy));
       return res;
-    }).catch(() => caches.match(req).then((hit) => hit || caches.match("./"))));
+    }).catch(() => caches.match(req).then((hit) => hit || (req.mode === "navigate" ? caches.match("./") : hit))));
     return;
   }
   e.respondWith(caches.match(req).then((hit) => {

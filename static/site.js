@@ -121,7 +121,7 @@
   "use strict";
   var root = document.body.getAttribute("data-root") || "";
   if ("serviceWorker" in navigator) {
-    window.addEventListener("load", function () { navigator.serviceWorker.register(root + "sw.js").catch(function () {}); });
+    window.addEventListener("load", function () { navigator.serviceWorker.register(root + "sw.js", { updateViaCache: "none" }).then(function (r) { r.update(); }).catch(function () {}); });
   }
   var standalone = window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone === true;
   if (standalone) return;
