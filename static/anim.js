@@ -21,6 +21,8 @@
     });
   }
   markNav();
+  var act = document.querySelector(".topnav a.is-active");
+  if (act && act.scrollIntoView && innerWidth < 760) act.scrollIntoView({ inline: "center", block: "nearest" });
   var kindSel = document.getElementById("skind");
   if (kindSel) kindSel.addEventListener("change", function () { setTimeout(markNav, 0); });
 
@@ -56,7 +58,7 @@
   addEventListener("scroll", onScroll, { passive: true }); onScroll();
 
   /* ---------- 4. things float in as you scroll ---------- */
-  var revealSel = ".card, .sheet, .lg-block, .sec-head, .sub-card, .ar-stat, .ar-row, .nt, .rv, .review, .toc, .dl, .pn a, .getapp, .band .wrap > *";
+  var revealSel = ".st, .qcta, .sh, .card, .sheet, .lg-block, .sec-head, .sub-card, .ar-stat, .ar-row, .nt, .rv, .review, .toc, .dl, .pn a, .getapp, .band .wrap > *";
   function prepReveal(scope) {
     if (calm || !("IntersectionObserver" in window)) return;
     var items = (scope || document).querySelectorAll(revealSel);
@@ -83,7 +85,7 @@
   });
 
   /* ---------- 5. numbers count up ---------- */
-  if (!calm) document.querySelectorAll(".trust b, .ar-stat b").forEach(function (b) {
+  if (!calm) document.querySelectorAll(".trust b, .ar-stat b, .st b").forEach(function (b) {
     var m = /^([\d.]+)(.*)$/.exec(b.textContent.trim()); if (!m) return;
     var end = parseFloat(m[1]), dec = (m[1].split(".")[1] || "").length, t0 = null;
     b.textContent = (0).toFixed(dec) + m[2];

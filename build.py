@@ -384,22 +384,26 @@ def build_home(cfg, entries):
             for s in subs)
         ledger.append(f'<section class="lg-block"><h3 class="lg-paper">{ESC(paper)}</h3><ol class="lg-list">{rows}</ol></section>')
 
-    latest = "".join(entry_card(cfg, e, root) for e in entries[:6])
-    qs = [e for e in entries if e["kind"] == "question"][:3]
-    qblock = ""
-    if qs:
-        qblock = f"""<section class="band band--q">
-  <div class="wrap">
-    <div class="sec-head"><h2>Important questions</h2><a class="more" href="{root}search/?kind=question">All question sets</a></div>
-    <div class="grid">{''.join(entry_card(cfg, e, root) for e in qs)}</div>
-  </div>
-</section>"""
+    note_list = [e for e in entries if e["kind"] == "note"][:3]
+    q_list = [e for e in entries if e["kind"] == "question"][:3]
+    all_reviews = [r for items in REVIEWS.values() for r in items]
+    avg = (sum(float(r.get("rating", 0) or 0) for r in all_reviews) / len(all_reviews)) if all_reviews else 0
+    stat_tiles = []
+    if all_reviews:
+        stat_tiles.append(f'<a class="st" href="{root}feedback/"><b>{avg:.1f}</b><span>★ from {len(all_reviews)} student reviews</span></a>')
+    stat_tiles.append(f'<a class="st" href="{root}search/?kind=note"><b>{notes}</b><span>detailed notes</span></a>')
+    stat_tiles.append(f'<a class="st" href="{root}search/?kind=question"><b>{questions}</b><span>question sets</span></a>')
+    stat_tiles.append(f'<a class="st" href="{root}subjects/"><b>{len(cfg["subjects"])}</b><span>subjects</span></a>')
 
-    body = f"""<section class="hero">
+    def head(num, title, sub, link, label):
+        return (f'<div class="sh"><div><p class="sh-num">{num}</p><h2>{title}</h2><p class="sh-sub">{sub}</p></div>'
+                f'<a class="more" href="{link}">{label}</a></div>')
+
+    body = f"""<section class="hero hero--calm">
   <div class="wrap hero-in">
     <p class="eyebrow">UPSC Prelims · Mains · College exams</p>
     <h1 class="hero-title"><span>Notes and questions,</span> <span><em>filed by the syllabus.</em></span></h1>
-    <p class="hero-sub">Detailed notes and important questions for every General Studies paper. Read them here, search across all of them, or download a PDF for revision.</p>
+    <p class="hero-sub">Detailed notes and important questions for every General Studies paper, free to read and download.</p>
     <form class="hero-search" action="{root}search/" role="search">
       <span class="sx-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
       <label class="sr" for="hq">Search notes and questions</label>
@@ -407,7 +411,43 @@ def build_home(cfg, entries):
       <button type="submit">Search</button>
     </form>
     <p class="sx-pop" aria-label="Popular searches"><span>Popular:</span><a href="{root}search/?q=Article+21">Article 21</a><a href="{root}search/?q=1857">Revolt of 1857</a><a href="{root}search/?q=monsoon">Monsoon</a><a href="{root}search/?q=BNS">New criminal laws</a><a href="{root}search/?q=Odissi">Odissi</a></p>
-    {trust_strip(entries, len(cfg['subjects']), root)}
+  </div>
+</section>
+
+<section class="stats">
+  <div class="wrap">
+    <div class="st-row">{''.join(stat_tiles)}</div>
+    <p class="st-note"><span class="ts-dot" aria-hidden="true"></span>Updated daily · 100% free · No sign-up</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    {head("01", "Browse by subject", "Pick a subject to see its introduction, notes and question sets.", root + "subjects/", "All subjects")}
+    <div class="ledger ledger--cards">{''.join(ledger)}</div>
+  </div>
+</section>
+
+<section class="sec sec--alt">
+  <div class="wrap">
+    <div class="qcta">
+      <div><p class="sh-num">02</p><h2>Today's quiz</h2><p class="sh-sub">5 Prelims-style questions · about 3 minutes · build your daily streak.</p></div>
+      <a class="btn qcta-btn" href="{root}quiz/">Start the quiz →</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    {head("03", "Latest notes", "Freshly added, detailed notes for revision.", root + "search/?kind=note", "All notes")}
+    <div class="grid">{''.join(entry_card(cfg, e, root) for e in note_list) or '<p class="empty">The first notes are on their way.</p>'}</div>
+  </div>
+</section>
+
+<section class="sec sec--alt">
+  <div class="wrap">
+    {head("04", "Important questions", "Exam-style questions to practise answer writing.", root + "search/?kind=question", "All question sets")}
+    <div class="grid">{''.join(entry_card(cfg, e, root) for e in q_list)}</div>
   </div>
 </section>
 
@@ -417,22 +457,7 @@ def build_home(cfg, entries):
     <div class="getapp-text"><h2>Get the Prep Library app</h2><p>One tap puts it on your home screen. Opens like an app, and notes you have read work offline.</p></div>
     <button class="btn getapp-btn" type="button" data-install>Install app</button>
   </div>
-</section>
-
-<section class="band">
-  <div class="wrap">
-    <div class="sec-head"><h2>Browse by subject</h2><a class="more" href="{root}subjects/">All subjects</a></div>
-    <div class="ledger">{''.join(ledger)}</div>
-  </div>
-</section>
-
-<section class="band band--alt">
-  <div class="wrap">
-    <div class="sec-head"><h2>Latest additions</h2><a class="more" href="{root}search/">Everything</a></div>
-    <div class="grid">{latest or '<p class="empty">The first notes are on their way.</p>'}</div>
-  </div>
-</section>
-{qblock}"""
+</section>"""
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": cfg["site_name"],
            "url": cfg["base_url"] + "/", "description": cfg["description"],
            "potentialAction": {"@type": "SearchAction",
