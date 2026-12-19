@@ -46,6 +46,7 @@ GENERATED = ["index.html", "404.html", "assets", "notes", "subjects", "search", 
 
 ESC = lambda s: html.escape(str(s or ""), quote=True)
 REVIEWS = {}
+ASSET_V = ""
 ID_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 
 
@@ -294,7 +295,7 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{FONTS}">
-<link rel="stylesheet" href="{root}assets/site.css">
+<link rel="stylesheet" href="{root}assets/site.css?v={ASSET_V}">
 {ld}</head>
 <body class="{body_class}" data-root="{root}">
 <a class="skip" href="#main">Skip to content</a>
@@ -319,7 +320,7 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
     <p class="foot-small">Notes are prepared for exam revision. Check figures and dates against your standard references (NCERTs, Laxmikanth, Spectrum, the Constitution text) before relying on them.</p>
   </div>
 </footer>
-<script src="{root}assets/site.js" defer></script>
+<script src="{root}assets/site.js?v={ASSET_V}" defer></script>
 {''.join('<script src="%sassets/%s" defer></script>' % (root, s) for s in scripts)}
 </body>
 </html>
@@ -811,7 +812,15 @@ def check_links():
 
 
 def build(check=False):
-    global REVIEWS
+    global REVIEWS, ASSET_V
+    import hashlib
+    h = hashlib.sha1()
+    for name in sorted(os.listdir(STATIC)):
+        fp = os.path.join(STATIC, name)
+        if os.path.isfile(fp):
+            with open(fp, "rb") as f:
+                h.update(f.read())
+    ASSET_V = h.hexdigest()[:10]
     cfg = load_config()
     entries = load_entries()
     REVIEWS = load_reviews()
