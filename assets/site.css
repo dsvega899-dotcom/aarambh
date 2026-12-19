@@ -649,3 +649,7 @@ mark{background:rgba(255,159,28,.3);color:#fff;box-shadow:0 0 8px rgba(255,159,2
 .pop-hi{margin:0 0 8px;font:600 15px var(--ui);color:var(--neon2,#36e2ff)}
 .pop-cheer{margin:0;font:400 27px/1.25 var(--display);color:#fff;text-shadow:0 0 18px rgba(255,159,28,.45)}
 .pop-cheer2{margin:10px auto 0;max-width:420px;color:#cfd8f4;font-size:15.5px;line-height:1.55}
+.pop-welcome{text-align:center;padding:6px 14px 18px;margin-bottom:16px;border-bottom:1px dashed var(--rule)}
+.pop-hello{font:700 13px var(--ui);letter-spacing:.06em;color:var(--neon,#ff9f1c);margin:0 0 10px;text-shadow:0 0 12px rgba(255,159,28,.55)}
+.pop-line{font:italic 400 22px/1.4 var(--display);color:#fff;margin:0 0 10px;text-shadow:0 0 18px rgba(54,226,255,.25)}
+.pop-sign{margin:0;color:var(--soft);font-size:14px}

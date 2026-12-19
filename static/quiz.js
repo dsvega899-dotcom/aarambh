@@ -154,6 +154,50 @@
     return w;
   }
 
+  /* ---------- warm welcome: a new encouraging line every day ---------- */
+  var LINES = [
+    "Every page you read today is a brick in the life you are building. Lay one more.",
+    "You don't need a perfect day. You need an honest one. Start small, start now.",
+    "The syllabus is long, but so is your patience. You have more of it than you think.",
+    "Someone who once felt exactly as unsure as you do today is now wearing the badge. Keep walking.",
+    "Revision is not repetition. It's you becoming the person who simply knows.",
+    "Tired is allowed. Quitting is not on today's timetable.",
+    "One focused hour beats five distracted ones. Give this hour your full attention.",
+    "Your future self is quietly thanking you for opening this page today.",
+    "Mistakes in practice are gifts. Each one is a mark you won't lose in the exam.",
+    "Progress is rarely loud. Trust the quiet days; they are doing the work.",
+    "Comparison steals focus. Your only competition is who you were yesterday.",
+    "Break the mountain into stones. Today, carry just one stone well.",
+    "Consistency is a superpower that looks ordinary from the outside. Be ordinary, every day.",
+    "You chose a hard dream because you are capable of hard things. Remember that.",
+    "Read slowly, understand deeply, remember longer. Speed comes later.",
+    "Drink some water, sit up straight, and give yourself twenty good minutes.",
+    "The exam tests knowledge, but the journey builds character. Both are yours to keep.",
+    "Doubt is just a sign that you care. Let it walk beside you, not lead you.",
+    "Small notes, daily questions, steady revision. That's how toppers are made.",
+    "Whatever happened yesterday, today is a clean page. Write something good on it.",
+    "Be proud of showing up. Most people only think about starting.",
+    "Learn one thing so well today that you could teach it tomorrow.",
+    "Rest is part of preparation. Study hard, sleep well, return stronger.",
+    "Your family's hopes and your own dreams are not pressure. They are fuel.",
+    "The answer you struggle with today becomes the answer you're sure of tomorrow.",
+    "It's not about how much time you have. It's about how present you are in it.",
+    "Discipline is choosing what you want most over what you want right now.",
+    "You are closer than you were last week. Keep the momentum.",
+    "Curiosity makes the syllabus lighter. Ask why, and the facts will stay.",
+    "Breathe. You have prepared for harder days than this one. You've got this."
+    ];
+  function welcome() {
+    var h = new Date().getHours();
+    var hello = h < 5 ? "Burning the midnight oil?" : h < 12 ? "Good morning!" : h < 17 ? "Good afternoon!" : h < 21 ? "Good evening!" : "Studying late tonight?";
+    var day = Math.floor(Date.parse(TODAY + "T00:00:00Z") / 864e5);
+    var box = el("div", "pop-welcome");
+    box.appendChild(el("p", "pop-hello", hello + " Welcome back, future officer 🌟"));
+    box.appendChild(el("p", "pop-line", LINES[((day % LINES.length) + LINES.length) % LINES.length]));
+    box.appendChild(el("p", "pop-sign", "Believe in your preparation. One step today is enough."));
+    return box;
+  }
+
   /* ---------- popup ---------- */
   function popup(quiz, notices) {
     var shown = S.get("pl-popup", "");
@@ -162,7 +206,7 @@
     var needQuiz = quiz && !score(quiz).done;
 
     var wrap = el("div", "pop");
-    wrap.setAttribute("role", "dialog"); wrap.setAttribute("aria-modal", "true"); wrap.setAttribute("aria-label", "Today on Prep Library");
+    wrap.setAttribute("role", "dialog"); wrap.setAttribute("aria-modal", "true"); wrap.setAttribute("aria-label", "Welcome");
     var card = el("div", "pop-card");
     var x = el("button", "pop-x", "✕"); x.type = "button"; x.setAttribute("aria-label", "Close");
     card.appendChild(x);

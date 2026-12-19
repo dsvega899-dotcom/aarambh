@@ -1,6 +1,6 @@
 /* Prep Library offline support. Pages: network first, cached copy when offline.
    Styles, scripts, icons and the search index: cached, refreshed in the background. */
-const CACHE = "prep-library-20261219225312";
+const CACHE = "prep-library-20261219225651";
 const CORE = ["./", "search-index.json", "assets/icons/icon-192.png", "manifest.webmanifest"];
 
 self.addEventListener("install", (e) => {
