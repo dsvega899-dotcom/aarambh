@@ -478,7 +478,7 @@ def build_subjects_index(cfg, entries):
     blocks = []
     for g, subs in groups.items():
         items = "".join(
-            f'<a class="subj" style="--c:{s.get("color","")}" href="{root}subjects/{s["slug"]}/"><span class="subj-paper">{ESC(s["paper"])}</span>'
+            f'<a class="subj" style="--c:{s.get("color","")}" href="{root}subjects/{s["slug"]}/"><span class="subj-ico" aria-hidden="true">{FEEL.get(s["slug"], ("📚",))[0]}</span><span class="subj-paper">{ESC(s["paper"])}</span>'
             f'<span class="subj-name">{ESC(s["name"])}</span><span class="subj-blurb">{ESC(s.get("blurb",""))}</span><span class="subj-n">{counts.get(s["slug"],0)} '
             f'{"entry" if counts.get(s["slug"],0)==1 else "entries"}</span></a>' for s in subs)
         blocks.append(f'<section class="subj-group"><h2>{ESC(g)}</h2><div class="subj-grid">{items}</div></section>')
@@ -491,6 +491,30 @@ def build_subjects_index(cfg, entries):
     return page(cfg, path="subjects/", title="Subjects",
                 description="Browse UPSC and college notes by subject: History, Art & Culture, Geography, Polity, International Relations, Economy, Internal Security, Sociology, Psychology, Law and more.",
                 body=body, depth=1)
+
+
+# Look and feel of each subject page: icon, mood line, background motif, and one short fact.
+FEEL = {
+ "ancient-history": ("🏺", "Walk the streets of Harappa and the halls of Pataliputra.", "timeline", "Did you know?", "Dholavira, a Harappan city in Gujarat, became a UNESCO World Heritage Site in 2021."),
+ "medieval-history": ("🏰", "Sultans, empires and the age of great forts.", "timeline", "Did you know?", "The Qutub Minar was begun by Qutb-ud-din Aibak and completed by Iltutmish."),
+ "modern-history": ("🕊️", "From the Revolt of 1857 to the midnight of freedom.", "timeline", "Did you know?", "The Indian National Congress held its first session in Bombay in 1885, presided over by W.C. Bonnerjee."),
+ "post-independence-india": ("🇮🇳", "Building a nation after 1947.", "timeline", "Did you know?", "More than 560 princely states were integrated into the Indian Union after independence."),
+ "world-history": ("🌍", "Revolutions and wars that shaped today's world.", "contour", "Did you know?", "The French Revolution is dated from 1789; the Bastille was stormed on 14 July that year."),
+ "art-and-culture": ("🎨", "Temples, paintings, music and living traditions.", "swirl", "Did you know?", "The Brihadeeswara temple at Thanjavur was built by the Chola king Rajaraja I."),
+ "indian-dance": ("💃", "Rhythm, expression and stories told through movement.", "swirl", "Did you know?", "The Natya Shastra, attributed to Bharata Muni, is the ancient source text of Indian classical dance."),
+ "geography": ("🗺️", "Mountains, monsoons, rivers and resources.", "contour", "Did you know?", "Mawsynram in Meghalaya is often cited as one of the wettest places on Earth."),
+ "sociology": ("👥", "How Indian society is built, and how it changes.", "network", "Did you know?", "M.N. Srinivas coined the term 'Sanskritisation'."),
+ "social-development": ("🤝", "Welfare, inclusion and dignity for every citizen.", "network", "Did you know?", "Kerala's Kudumbashree, launched in 1998, is one of India's largest networks of women's self-help groups."),
+ "psychology": ("🧠", "Understanding the mind behind every decision.", "network", "Did you know?", "Daniel Goleman's 1995 book made 'emotional intelligence' a household term."),
+ "polity": ("🏛️", "The Constitution, institutions and the working of democracy.", "pillars", "Did you know?", "The Constitution of India came into force on 26 January 1950."),
+ "public-administration": ("🏢", "How governments actually get things done.", "pillars", "Did you know?", "Max Weber described the 'ideal type' model of bureaucracy."),
+ "public-policy": ("📜", "From an idea to a scheme on the ground.", "pillars", "Did you know?", "NITI Aayog replaced the Planning Commission on 1 January 2015."),
+ "international-relations": ("🌐", "India's place in a changing world.", "contour", "Did you know?", "The Non-Aligned Movement held its first summit in Belgrade in 1961."),
+ "law-basics": ("⚖️", "Acts, rights and the rule of law.", "pillars", "Did you know?", "The Bharatiya Nyaya Sanhita replaced the Indian Penal Code from 1 July 2024."),
+ "economy": ("📈", "Growth, money, markets and development.", "chart", "Did you know?", "The Reserve Bank of India was established on 1 April 1935."),
+ "internal-security": ("🛡️", "Keeping the nation safe from within.", "chart", "Did you know?", "CERT-In is India's national agency for responding to cyber security incidents."),
+ "current-affairs": ("📰", "Today's news, linked to tomorrow's exam.", "news", "Study tip", "For every news item, ask which syllabus topic it belongs to. That link is what the exam tests."),
+}
 
 
 def build_subject(cfg, subj, entries):
@@ -513,21 +537,34 @@ def build_subject(cfg, subj, entries):
             intro_html, _ = markdown(f.read())
         content = (f'<section class="sub-intro" style="--c:{subj.get("color","")}"><div class="sheet sheet--intro">'
                    f'<p class="eyebrow">Introduction</p><div class="prose">{intro_html}</div></div></section>') + content
-    body = f"""<div class="wrap page-head">
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><a href="{root}subjects/">Subjects</a><span>/</span><span>{ESC(subj['name'])}</span></nav>
-  <p class="eyebrow">{ESC(subj['paper'])} · {ESC(subj['group'])}</p>
-  <h1>{ESC(subj['name'])}</h1>
-  <p class="lede">{ESC(subj.get('blurb',''))}</p>
-  <p class="sub-count">{len(notes)} {'note' if len(notes)==1 else 'notes'} · {len(qs)} question {'set' if len(qs)==1 else 'sets'}</p>
-</div>
-<div class="wrap">{content}</div>"""
+    icon, mood, motif, flabel, fact = FEEL.get(subj["slug"], ("📚", subj.get("blurb", ""), "timeline", "", ""))
+    sparks = "".join(f'<i style="--x:{(i*37)%100}%;--y:{(i*53+11)%100}%;--t:{6+(i*7)%9}s;--dl:-{(i*13)%10}s"></i>' for i in range(14))
+    fact_html = f'<p class="sp-fact"><b>{ESC(flabel)}</b> {ESC(fact)}</p>' if fact else ""
+    body = f"""<section class="sp sp--{motif}" style="--c:{subj.get('color','')}">
+  <div class="sp-motif" aria-hidden="true"></div><div class="sp-sparks" aria-hidden="true">{sparks}</div>
+  <div class="wrap sp-in">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><a href="{root}subjects/">Subjects</a><span>/</span><span>{ESC(subj['name'])}</span></nav>
+    <div class="sp-row">
+      <div class="sp-orb" aria-hidden="true"><span>{icon}</span></div>
+      <div class="sp-text">
+        <p class="eyebrow">{ESC(subj['paper'])} · {ESC(subj['group'])}</p>
+        <h1>{ESC(subj['name'])}</h1>
+        <p class="sp-mood">{ESC(mood)}</p>
+        <p class="lede">{ESC(subj.get('blurb',''))}</p>
+        <p class="sp-chips"><span>📘 {len(notes)} {'note' if len(notes)==1 else 'notes'}</span><span>❓ {len(qs)} question {'set' if len(qs)==1 else 'sets'}</span></p>
+      </div>
+    </div>
+    {fact_html}
+  </div>
+</section>
+<div class="wrap sp-body" style="--c:{subj.get('color','')}">{content}</div>"""
     ld = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": cfg["base_url"] + "/"},
         {"@type": "ListItem", "position": 2, "name": "Subjects", "item": cfg["base_url"] + "/subjects/"},
         {"@type": "ListItem", "position": 3, "name": subj["name"], "item": cfg["base_url"] + "/subjects/%s/" % subj["slug"]}]}]
     return page(cfg, path="subjects/%s/" % subj["slug"], title="%s notes and questions" % subj["name"],
                 description="%s notes and important questions for UPSC (%s) and college exams. %s" % (subj["name"], subj["paper"], subj.get("blurb", "")),
-                body=body, depth=2, jsonld=ld)
+                body=body, depth=2, jsonld=ld, body_class="is-subject")
 
 
 def build_entry(cfg, e, prev_e, next_e):
