@@ -283,7 +283,7 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
 <meta property="og:description" content="{ESC(description)}">
 <meta property="og:url" content="{ESC(canonical)}">
 <meta name="twitter:card" content="summary">
-<meta name="theme-color" content="#17202e">
+<meta name="theme-color" content="#060a14">
 <link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="{root}manifest.webmanifest">
 <link rel="apple-touch-icon" href="{root}assets/icons/apple-touch-icon.png">
@@ -861,7 +861,7 @@ def build(check=False):
     write("sitemap.xml", "\n".join(sm) + "\n")
     manifest = {"name": cfg["site_name"] + ": UPSC and college notes", "short_name": cfg["site_name"],
                 "description": cfg["description"], "start_url": "./", "scope": "./", "display": "standalone",
-                "orientation": "portrait", "background_color": "#0b1f4b", "theme_color": "#0b1f4b", "lang": cfg["language"],
+                "orientation": "portrait", "background_color": "#060a14", "theme_color": "#060a14", "lang": cfg["language"],
                 "categories": ["education", "books"],
                 "icons": [{"src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
                           {"src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
