@@ -332,3 +332,13 @@ mark{background:color-mix(in srgb,var(--amber) 28%,transparent);color:inherit;bo
 .btn--danger{color:var(--margin);border-color:color-mix(in srgb,var(--margin) 45%,transparent)}
 .btn[disabled]{opacity:.55;cursor:default}
 .foot-admin{color:var(--hero-soft);opacity:.75}
+
+/* ===================================================================== comments */
+.comments{margin-top:44px;padding-top:26px;border-top:2px solid color-mix(in srgb,var(--c,var(--pop)) 45%,transparent)}
+.comments h2{font-size:26px}
+.comments-intro{color:var(--soft);font-size:15.5px;margin:6px 0 16px;font-family:var(--ui)}
+#cusdis_thread{min-height:120px}
+#cusdis_thread iframe{width:100%;border:0}
+.sheet--plain{background-image:none;padding:28px 32px;border-top:5px solid var(--pop)}
+.sheet--plain .comments{margin-top:0;padding-top:0;border-top:0}
+.fb-wrap{padding-bottom:50px}

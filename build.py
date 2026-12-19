@@ -39,7 +39,7 @@ CONTENT = os.path.join(ROOT, "content", "entries")
 FILES = os.path.join(ROOT, "files")
 STATIC = os.path.join(ROOT, "static")
 OUT = ROOT  # GitHub Pages serves the repository root
-GENERATED = ["index.html", "404.html", "assets", "notes", "subjects", "search", "search-index.json",
+GENERATED = ["index.html", "404.html", "assets", "notes", "subjects", "search", "feedback", "search-index.json",
              "sitemap.xml", "robots.txt", ".nojekyll"]
 
 ESC = lambda s: html.escape(str(s or ""), quote=True)
@@ -295,6 +295,7 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
     <a href="{root}subjects/">Subjects</a>
     <a href="{root}search/?kind=question">Questions</a>
     <a href="{root}search/">Search</a>
+    <a href="{root}feedback/">Feedback</a>
   </nav>
 </header>
 <main id="main">
@@ -493,6 +494,7 @@ def build_entry(cfg, e, prev_e, next_e):
       </div>
       {files_html}
       {tags_html}
+      {comments_block(cfg, e["id"], cfg["base_url"] + "/notes/" + e["id"] + "/", e["title"])}
     </div>
   </div>
   <div class="wrap">{pn}</div>
@@ -510,6 +512,21 @@ def build_entry(cfg, e, prev_e, next_e):
               {"@type": "ListItem", "position": 3, "name": e["title"], "item": cfg["base_url"] + "/notes/%s/" % e["id"]}]}]
     return page(cfg, path="notes/%s/" % e["id"], title=e["title"], description=desc, body=body,
                 depth=2, og_type="article", jsonld=ld, body_class="is-entry")
+
+
+def comments_block(cfg, page_id, url, title, heading="Reviews and feedback",
+                   intro="Found this useful, spotted a mistake, or want a topic covered? Leave a note. Comments appear after a quick check."):
+    """Cusdis comment thread. Hidden until config.json has cusdis_app_id."""
+    app = cfg.get("cusdis_app_id", "").strip()
+    if not app:
+        return ""
+    return f"""<section class="comments" id="feedback">
+  <h2>{ESC(heading)}</h2>
+  <p class="comments-intro">{ESC(intro)}</p>
+  <div id="cusdis_thread" data-host="https://cusdis.com" data-app-id="{ESC(app)}" data-page-id="{ESC(page_id)}"
+       data-page-url="{ESC(url)}" data-page-title="{ESC(title)}" data-theme="auto"></div>
+  <script async defer src="https://cusdis.com/js/cusdis.es.js"></script>
+</section>"""
 
 
 def build_search(cfg):
@@ -537,6 +554,21 @@ def build_search(cfg):
     return page(cfg, path="search/", title="Search notes and questions",
                 description="Search every note and important question on " + cfg["site_name"] + ".",
                 body=body, depth=1, body_class="is-search")
+
+
+def build_feedback(cfg):
+    root = "../"
+    thread = comments_block(cfg, "site-feedback", cfg["base_url"] + "/feedback/", "Prep Library feedback",
+                            heading="Reviews of Prep Library",
+                            intro="Tell us what helped, what is missing, and which topics you want next. Reviews appear after a quick check.")
+    body = f"""<div class="wrap page-head">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>Feedback</span></nav>
+  <h1>Feedback and reviews</h1>
+  <p class="lede">Your reviews help other students find good notes, and tell us what to write next.</p>
+</div>
+<div class="wrap fb-wrap"><div class="sheet sheet--plain">{thread or '<p class="empty">Reviews open soon.</p>'}</div></div>"""
+    return page(cfg, path="feedback/", title="Feedback and reviews",
+                description="Reviews and feedback from students using " + cfg["site_name"] + ".", body=body, depth=1)
 
 
 def build_404(cfg):
@@ -705,6 +737,7 @@ def build(check=False):
         write("notes/%s/index.html" % e["id"],
               build_entry(cfg, e, same[k - 1] if k > 0 else None, same[k + 1] if k + 1 < len(same) else None))
     write("search/index.html", build_search(cfg))
+    write("feedback/index.html", build_feedback(cfg))
     write("404.html", build_404(cfg))
 
     index = [{"id": e["id"], "title": e["title"], "kind": e["kind"], "exam": e["exam"], "subject": e["subject"],
@@ -715,7 +748,7 @@ def build(check=False):
     write("search-index.json", json.dumps(index, ensure_ascii=False))
 
     today = dt.date.today().isoformat()
-    urls = [("", today), ("subjects/", today), ("search/", today)]
+    urls = [("", today), ("subjects/", today), ("search/", today), ("feedback/", today)]
     urls += [("subjects/%s/" % s["slug"], today) for s in cfg["subjects"]]
     urls += [("notes/%s/" % e["id"], e["updated"] or e["date"]) for e in entries]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
