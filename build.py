@@ -302,18 +302,19 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{FONTS}">
 <link rel="stylesheet" href="{root}assets/site.css?v={ASSET_V}">
+<script>if("onpagereveal" in window)document.documentElement.classList.add("vt")</script>
 {ld}</head>
 <body class="{body_class}" data-root="{root}">
 <a class="skip" href="#main">Skip to content</a>
 <header class="masthead">
   <a class="mark" href="{root}"><span class="mark-glyph" aria-hidden="true">प्र</span><span class="mark-name">{ESC(cfg['site_name'])}</span></a>
   <nav class="topnav" aria-label="Main">
-    <a href="{root}subjects/">Subjects</a>
-    <a href="{root}search/?kind=question">Questions</a>
-    <a href="{root}quiz/" class="nav-quiz">Quiz</a>
-    <a href="{root}search/">Search</a>
-    <a href="{root}feedback/">Feedback</a>
-    <a href="{root}notices/" class="bell" aria-label="Notifications"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="bell-n" data-bell hidden></span></a>
+    <a href="{root}subjects/" data-nav="subjects">Subjects</a>
+    <a href="{root}search/?kind=question" data-nav="questions">Questions</a>
+    <a href="{root}quiz/" data-nav="quiz">Quiz</a>
+    <a href="{root}search/" data-nav="search">Search</a>
+    <a href="{root}feedback/" data-nav="feedback">Feedback</a>
+    <a href="{root}notices/" data-nav="notices" class="bell" aria-label="Notifications"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="bell-n" data-bell hidden></span></a>
     <button class="install-btn" type="button" data-install hidden>Install app</button>
   </nav>
 </header>
@@ -331,6 +332,7 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
 </footer>
 <script src="{root}assets/site.js?v={ASSET_V}" defer></script>
 <script src="{root}assets/quiz.js?v={ASSET_V}" defer></script>
+<script src="{root}assets/anim.js?v={ASSET_V}" defer></script>
 {''.join('<script src="%sassets/%s" defer></script>' % (root, s) for s in scripts)}
 </body>
 </html>
@@ -399,10 +401,12 @@ def build_home(cfg, entries):
     <h1 class="hero-title"><span>Notes and questions,</span> <span><em>filed by the syllabus.</em></span></h1>
     <p class="hero-sub">Detailed notes and important questions for every General Studies paper. Read them here, search across all of them, or download a PDF for revision.</p>
     <form class="hero-search" action="{root}search/" role="search">
+      <span class="sx-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
       <label class="sr" for="hq">Search notes and questions</label>
-      <input id="hq" name="q" type="search" placeholder="Search: Mauryan, Article 21, Quit India…" autocomplete="off">
+      <input id="hq" name="q" type="search" placeholder="Search notes and questions" autocomplete="off" data-sx>
       <button type="submit">Search</button>
     </form>
+    <p class="sx-pop" aria-label="Popular searches"><span>Popular:</span><a href="{root}search/?q=Article+21">Article 21</a><a href="{root}search/?q=1857">Revolt of 1857</a><a href="{root}search/?q=monsoon">Monsoon</a><a href="{root}search/?q=BNS">New criminal laws</a><a href="{root}search/?q=Odissi">Odissi</a></p>
     {trust_strip(entries, len(cfg['subjects']), root)}
   </div>
 </section>
@@ -620,8 +624,11 @@ def build_search(cfg):
 </div>
 <div class="wrap search">
   <form class="filters" id="filters" role="search">
-    <label class="sr" for="sq">Search</label>
-    <input id="sq" name="q" type="search" placeholder="Topic, article, movement, ruler…" autocomplete="off">
+    <div class="sx-big">
+      <span class="sx-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+      <label class="sr" for="sq">Search</label>
+      <input id="sq" name="q" type="search" placeholder="Topic, article, movement, ruler…" autocomplete="off" data-sx data-sx-inline>
+    </div>
     <label class="sr" for="skind">Kind</label>
     <select id="skind" name="kind"><option value="">Notes and questions</option><option value="note">Notes</option><option value="question">Important questions</option></select>
     <label class="sr" for="ssubject">Subject</label>
