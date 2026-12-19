@@ -31,9 +31,6 @@ Site: https://dsvega899-dotcom.github.io/prep-library/ (GitHub Pages serves the 
 - UPSC Mains depth, fully detailed, like the existing entries in `content/entries/`. Use `##` sections, tables where they help, and one `>` exam-line box.
 - File names: lowercase-hyphenated, descriptive. Front matter as in `build.py`'s docstring. `date`/`updated` = today (IST).
 
-## 2b. Instagram
-- Paused at the owner's request (20 Dec 2026). Do not make carousels or mention Instagram unless the owner asks again. `tools/instagram.py` stays for later.
-
 ## 3. Check
 - Re-read every new entry once for factual errors and fix them.
 - `python3 build.py --check` passes.
