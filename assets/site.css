@@ -645,3 +645,7 @@ mark{background:rgba(255,159,28,.3);color:#fff;box-shadow:0 0 8px rgba(255,159,2
 .nt.is-new .nt-dot{background:var(--neon,#ff9f1c);box-shadow:0 0 10px var(--neon,#ff9f1c)}
 .nt .more{display:inline-block;margin-top:8px}
 @media print{.pop,.bell{display:none!important}}
+.pop-welcome{text-align:center;padding:4px 8px 18px;margin-bottom:18px;border-bottom:1px dashed var(--rule)}
+.pop-hi{margin:0 0 8px;font:600 15px var(--ui);color:var(--neon2,#36e2ff)}
+.pop-cheer{margin:0;font:400 27px/1.25 var(--display);color:#fff;text-shadow:0 0 18px rgba(255,159,28,.45)}
+.pop-cheer2{margin:10px auto 0;max-width:420px;color:#cfd8f4;font-size:15.5px;line-height:1.55}

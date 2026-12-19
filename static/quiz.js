@@ -124,18 +124,49 @@
     document.querySelectorAll("[data-bell]").forEach(function (b) { b.hidden = !u; b.textContent = u > 9 ? "9+" : String(u); });
   }
 
+  /* ---------- welcome ---------- */
+  var CHEERS = [
+    ["Every page you read today is a step closer.", "You don't have to finish everything today. Just keep moving."],
+    ["Small steps, every single day.", "Consistency beats intensity. One focused hour today matters more than you think."],
+    ["You are doing better than you feel.", "Doubt is part of preparation, not a sign you should stop. Keep going."],
+    ["Progress, not perfection.", "Mistakes in practice are how you avoid them in the exam. Each one is a lesson."],
+    ["Your future self is cheering for you.", "The effort you put in quietly today shows up loudly on result day."],
+    ["One topic at a time.", "Big syllabus, calm mind. Pick one chapter and give it your full attention."],
+    ["Rest is part of the plan.", "Study hard, but sleep well and drink water. A fresh mind remembers more."],
+    ["You started for a reason.", "Remember why you began. That reason is still worth working for."],
+    ["Hard days build strong toppers.", "If today feels heavy, do a little anyway. Showing up is the win."],
+    ["Revise, recall, repeat.", "What you revise three times, you keep. Go back to yesterday's notes for ten minutes."],
+    ["Believe in your preparation.", "You know more today than you did a month ago. Trust that growth."],
+    ["Don't compare, just improve.", "Your only competition is who you were yesterday."],
+    ["Focus on what you can control.", "The paper is unknown, but your effort is fully yours. Give it your best."],
+    ["A calm mind learns faster.", "Take a deep breath before you begin. You've got this."]
+  ];
+  function welcome() {
+    var h = Number(new Date().toLocaleString("en-US", { timeZone: "Asia/Kolkata", hour: "numeric", hour12: false })) % 24;
+    var hi = h < 5 ? "Burning the midnight oil?" : h < 12 ? "Good morning! ☀️" : h < 17 ? "Good afternoon! 🌤️" : h < 21 ? "Good evening! 🌆" : "Late-night study? 🌙";
+    var day = Math.floor(Date.parse(TODAY + "T00:00:00Z") / 864e5);
+    var c = CHEERS[((day % CHEERS.length) + CHEERS.length) % CHEERS.length];
+    var first = !S.get("pl-visited", false); S.set("pl-visited", true);
+    var w = el("div", "pop-welcome");
+    w.appendChild(el("p", "pop-hi", first ? "Welcome! We're glad you're here. 💛" : hi));
+    w.appendChild(el("p", "pop-cheer", c[0]));
+    w.appendChild(el("p", "pop-cheer2", c[1] + (h < 5 ? " And remember to get some sleep." : "")));
+    return w;
+  }
+
   /* ---------- popup ---------- */
   function popup(quiz, notices) {
     var shown = S.get("pl-popup", "");
     if (shown === TODAY) return;
     var fresh = unread(notices).filter(function (n) { return S.get("pl-popped-notices", []).indexOf(n.id) < 0; });
     var needQuiz = quiz && !score(quiz).done;
-    if (!fresh.length && !needQuiz) return;
+
     var wrap = el("div", "pop");
     wrap.setAttribute("role", "dialog"); wrap.setAttribute("aria-modal", "true"); wrap.setAttribute("aria-label", "Today on Prep Library");
     var card = el("div", "pop-card");
     var x = el("button", "pop-x", "✕"); x.type = "button"; x.setAttribute("aria-label", "Close");
     card.appendChild(x);
+    card.appendChild(welcome());
     if (fresh.length) {
       var ns = el("div", "pop-notices");
       ns.appendChild(el("p", "pop-eyebrow", "🔔 New notice" + (fresh.length > 1 ? "s" : "")));
@@ -153,7 +184,7 @@
       card.appendChild(qb);
       renderQuiz(qb, quiz);
     }
-    var later = el("button", "pop-later", needQuiz ? "Later: I'll take it in the Quiz Arena" : "Close");
+    var later = el("button", "pop-later", needQuiz ? "Later: I'll take it in the Quiz Arena" : "Let's start studying →");
     later.type = "button";
     card.appendChild(later);
     wrap.appendChild(card);
