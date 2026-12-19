@@ -31,13 +31,8 @@ Site: https://dsvega899-dotcom.github.io/prep-library/ (GitHub Pages serves the 
 - UPSC Mains depth, fully detailed, like the existing entries in `content/entries/`. Use `##` sections, tables where they help, and one `>` exam-line box.
 - File names: lowercase-hyphenated, descriptive. Front matter as in `build.py`'s docstring. `date`/`updated` = today (IST).
 
-## 2b. Instagram carousel for each new entry
-- The owner posts by hand from their phone; you prepare everything.
-- For each new entry write `instagram/<entry id>/spec.json` (see `instagram/fundamental-rights-articles-12-35/spec.json` and the docstring of `tools/instagram.py`): eyebrow "GS paper · Subject", title, a short subtitle, the subject colour from `config.json`, and 4-5 slides. Each slide: a heading, a `short` label for the cover, and 3-5 short points or `rows`, plus an optional `note` (the exam line). Only facts that are in the entry.
-- Run `python3 tools/instagram.py instagram/<id>/spec.json instagram/<id>`. It stops if a slide is too long: shorten it. Look at the slides (make a contact sheet) and fix anything that overlaps.
-- Write a caption: one hook line, "Save this for revision", "Full notes + free PDF: link in bio", a question to invite comments, and 10-15 relevant hashtags (#upsc #upscpreparation plus subject tags).
-- In the owner's Drive folder `instagram_folder_id`, create a subfolder "NN Title (ready to post)" (NN = `instagram_posts_made` + 1, two digits; then increase the counter), upload Slide 1.png ... Slide N.png and a "Caption (copy and paste)" doc.
-- In the report, say which posts are ready and remind: post them after replying "publish", so the link in bio leads to the new notes.
+## 2b. Instagram
+- Paused at the owner's request (20 Dec 2026). Do not make carousels or mention Instagram unless the owner asks again. `tools/instagram.py` stays for later.
 
 ## 3. Check
 - Re-read every new entry once for factual errors and fix them.
