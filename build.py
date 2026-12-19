@@ -409,7 +409,15 @@ def build_home(cfg, entries):
         return (f'<div class="sh"><div><p class="sh-num">{num}</p><h2>{title}</h2><p class="sh-sub">{sub}</p></div>'
                 f'<a class="more" href="{link}">{label}</a></div>')
 
-    body = f"""<section class="hero hero--calm">
+    orbit_chips = "".join(
+        f'<a class="ob-chip" href="{root}subjects/{s["slug"]}/" data-slug="{s["slug"]}" style="--c:{s.get("color","#ff9f1c")}" '
+        f'aria-label="{ESC(s["name"])}" title="{ESC(s["name"])}"><span>{FEEL.get(s["slug"], ("📚",))[0]}</span></a>'
+        for s in cfg["subjects"])
+    orbit = (f'<div class="ob" aria-hidden="false"><div class="ob-aur" aria-hidden="true"><span></span><span></span><span></span></div>'
+             f'<div class="ob-floor" aria-hidden="true"></div><div class="ob-ring" aria-hidden="true"></div><div class="ob-ring ob-ring--2" aria-hidden="true"></div>'
+             f'<nav class="ob-orbit" aria-label="Subjects">{orbit_chips}</nav></div>')
+    body = f"""<section class="hero hero--calm hero--orbit">
+  {orbit}
   <div class="wrap hero-in">
     <p class="eyebrow">UPSC Prelims · Mains · College exams</p>
     <h1 class="hero-title"><span>A quiet place to read,</span> <span><em>revise and return.</em></span></h1>
@@ -474,7 +482,7 @@ def build_home(cfg, entries):
                                "target": cfg["base_url"] + "/search/?q={search_term_string}",
                                "query-input": "required name=search_term_string"}}]
     return page(cfg, path="", title=cfg["site_name"], description=cfg["description"], body=body,
-                depth=0, jsonld=ld, body_class="home")
+                depth=0, jsonld=ld, body_class="home", scripts=("orbit.js?v=" + ASSET_V,))
 
 
 def build_subjects_index(cfg, entries):

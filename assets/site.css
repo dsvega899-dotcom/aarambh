@@ -1100,3 +1100,57 @@ html.intro-on .masthead,html.intro-on main,html.intro-on footer{visibility:hidde
 .is-flip>*{animation:flipFace .56s forwards}
 @keyframes flipFace{22%{opacity:1}30%,100%{opacity:0}}
 }
+
+/* ===================================================================== HOME: ORBIT OF SUBJECTS + ROCKET */
+@media screen{
+.home .hero--orbit{min-height:min(760px,calc(100vh - 70px));display:flex;align-items:center;overflow:hidden}
+.home .hero--orbit .hero-in{position:relative;z-index:3;width:100%}
+.home .hero--orbit .hero-title,.home .hero--orbit .hero-sub{text-shadow:0 2px 24px rgba(4,6,17,.9)}
+.ob{position:absolute;inset:0;z-index:1}
+.ob-aur{position:absolute;inset:-20%;filter:blur(60px);opacity:.7;pointer-events:none}
+.ob-aur span{position:absolute;border-radius:50%;mix-blend-mode:screen;animation:obA 14s ease-in-out infinite alternate}
+.ob-aur span:nth-child(1){left:10%;top:5%;width:520px;height:380px;background:rgba(255,140,30,.45)}
+.ob-aur span:nth-child(2){right:8%;top:15%;width:560px;height:400px;background:rgba(54,226,255,.33);animation-delay:-5s}
+.ob-aur span:nth-child(3){left:35%;top:45%;width:600px;height:360px;background:rgba(160,90,255,.33);animation-delay:-9s}
+@keyframes obA{to{transform:translate(80px,-40px) scale(1.15)}}
+.ob-floor{position:absolute;left:-50%;right:-50%;bottom:-10px;height:42%;transform:perspective(420px) rotateX(62deg);transform-origin:50% 100%;pointer-events:none;
+  background:repeating-linear-gradient(90deg,rgba(54,226,255,.42) 0 1px,transparent 1px 70px),repeating-linear-gradient(0deg,rgba(54,226,255,.42) 0 1px,transparent 1px 70px);
+  -webkit-mask-image:linear-gradient(0deg,#000 10%,transparent 85%);mask-image:linear-gradient(0deg,#000 10%,transparent 85%);animation:obF 3s linear infinite}
+@keyframes obF{to{background-position:0 70px}}
+.ob-ring{position:absolute;left:50%;top:50%;width:min(94%,1280px);height:92%;transform:translate(-50%,-50%);border:1px solid rgba(255,190,110,.35);border-radius:50%;pointer-events:none;
+  box-shadow:0 0 30px rgba(255,159,28,.15),inset 0 0 30px rgba(255,159,28,.1)}
+.ob-ring--2{width:min(100%,1360px);height:99%;border-style:dashed;opacity:.35}
+.ob-orbit{position:absolute;inset:0}
+.ob-chip{position:absolute;left:0;top:0;width:62px;height:62px;border-radius:50%;display:grid;place-items:center;text-decoration:none;font-size:30px;will-change:transform;
+  background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.2),rgba(10,16,34,.9) 70%);
+  border:1px solid color-mix(in srgb,var(--c) 70%,#ffc878);box-shadow:0 0 18px color-mix(in srgb,var(--c) 60%,transparent),inset 0 0 2px #fff;
+  transition:box-shadow .25s,border-color .25s}
+.ob-chip span{transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
+.ob-chip:hover,.ob-chip:focus-visible{box-shadow:0 0 34px var(--c),0 0 0 2px #fff;outline:none}
+.ob-chip:hover span{transform:scale(1.2) rotate(-8deg)}
+.ob-chip.is-target{box-shadow:0 0 60px var(--c),0 0 0 3px #fff}
+.ob-dup{display:none}
+@media (max-width:759px){
+  .home .hero--orbit{min-height:0;display:block}
+  .home .hero--orbit .hero-in{padding-bottom:120px}
+  .ob-ring{display:none}
+  .ob-orbit{inset:auto 0 22px 0;display:flex;gap:14px;width:max-content;animation:obM 40s linear infinite}
+  .ob-orbit:hover,.ob-orbit:focus-within{animation-play-state:paused}
+  .ob-chip{position:relative;width:48px;height:48px;font-size:24px;flex:none}
+  .ob-dup{display:grid}
+  .ob{-webkit-mask-image:none}
+  @keyframes obM{to{transform:translateX(-50%)}}
+}
+.rk-layer{position:fixed;inset:0;z-index:120;pointer-events:none}
+.rk{position:absolute;left:0;top:0;font-size:44px;filter:drop-shadow(0 0 14px rgba(255,170,80,.9))}
+.rk-puff{position:absolute;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;
+  background:radial-gradient(circle,#fff,#ffb347 40%,rgba(255,100,40,0) 70%);animation:puff .7s ease-out forwards}
+@keyframes puff{to{transform:scale(3.2);opacity:0}}
+.rk-boom{position:absolute;width:20px;height:20px;margin:-10px 0 0 -10px;border-radius:50%;background:radial-gradient(circle,#fff,var(--c) 45%,transparent 70%);
+  animation:boom .5s ease-out forwards}
+@keyframes boom{to{transform:scale(14);opacity:0}}
+.rk-warp{position:absolute;inset:0;background:radial-gradient(circle at var(--x) var(--y),var(--c) 0,#040611 0);animation:warp .55s ease-in forwards}
+@keyframes warp{from{background:radial-gradient(circle at var(--x) var(--y),color-mix(in srgb,var(--c) 70%,#fff) 0%,#040611 0%);opacity:0}
+  to{background:radial-gradient(circle at var(--x) var(--y),color-mix(in srgb,var(--c) 40%,#040611) 0%,#040611 160%);opacity:1}}
+}
+@media (prefers-reduced-motion:reduce){.ob-aur span,.ob-floor,.ob-orbit{animation:none}}
