@@ -19,6 +19,9 @@
   orbit.addEventListener("pointerover", function (e) { if (e.target.closest(".ob-chip")) paused = true; });
   orbit.addEventListener("pointerout", function (e) { if (e.target.closest(".ob-chip")) paused = false; });
   orbit.addEventListener("focusin", function () { paused = true; });
+  sys.addEventListener("pointerdown", function () { paused = true; }, { passive: true });
+  sys.addEventListener("touchstart", function () { paused = true; }, { passive: true });
+  sys.addEventListener("pointerleave", function () { paused = false; });
   orbit.addEventListener("focusout", function () { paused = false; });
   function geom() {
     var w = sys.clientWidth, h = sys.clientHeight, R = Math.min(w / 2, h / (2 * .46)) * .97;

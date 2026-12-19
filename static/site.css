@@ -1209,3 +1209,4 @@ html.intro-on .masthead,html.intro-on main,html.intro-on footer{visibility:hidde
 }
 @media screen and (min-width:900px){.ob-sys{width:min(47vw,720px);right:max(0px,calc(50% - 720px))}.home .hero--orbit .hero-in>*{max-width:min(560px,44vw)}}
 @media screen{.home .hero--orbit .hero-in{pointer-events:none}.home .hero--orbit .hero-in>*{pointer-events:auto}}
+@media screen{.ob-chip::after{content:"";position:absolute;inset:-12px;border-radius:50%}.ob-sys{touch-action:manipulation}}
