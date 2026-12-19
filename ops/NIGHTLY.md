@@ -17,6 +17,15 @@ Site: https://dsvega899-dotcom.github.io/prep-library/ (GitHub Pages serves the 
 - Photo of handwritten notes: transcribe faithfully into an entry. Mark anything unreadable as `[unclear]` rather than guessing.
 - Record each processed file in `processed` as `{"<id>": {"modified": "<modifiedTime>", "entry": "<entry id>"}}`.
 
+## 1b. Student reviews (Google Form -> Google Sheet)
+- Find the owner's sheet titled like "Prep library review (Responses)" in their Drive (title stored in `ops/drive-processed.json`) and read it. Columns: Timestamp, your name, rate 1 to 5, your review, which note.
+- Take only rows newer than `reviews_seen_until`.
+- Match "which note" to an entry by its title (the site's button pre-fills the exact title). "Whole site" or no clear match -> key `site`.
+- Leave out: spam, abuse, insults, anything sexual or hateful, and any phone number, email, address or other personal detail (drop the review if removing it would change its meaning). Never edit a review's meaning; fixing an obvious typo is fine.
+- Show only the reviewer's first name (or "A student" if blank).
+- List the proposed reviews in the report (name, stars, short text, which note) and the ones left out with the reason.
+- On "publish", append the approved ones to `content/reviews.json` as {"name", "rating", "text", "date"} under the entry id (or `site`), and set `reviews_seen_until` to the newest timestamp you read.
+
 ## 2. Two new entries
 - Pick subjects with the fewest entries; one notes entry and one important-questions entry where sensible.
 - UPSC Mains depth, fully detailed, like the existing entries in `content/entries/`. Use `##` sections, tables where they help, and one `>` exam-line box.

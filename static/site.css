@@ -342,3 +342,12 @@ mark{background:color-mix(in srgb,var(--amber) 28%,transparent);color:inherit;bo
 .sheet--plain{background-image:none;padding:28px 32px;border-top:5px solid var(--pop)}
 .sheet--plain .comments{margin-top:0;padding-top:0;border-top:0}
 .fb-wrap{padding-bottom:50px}
+.rv-sum{display:flex;align-items:center;gap:10px;font-family:var(--ui);font-size:15px;color:var(--soft);margin:8px 0 4px}
+.rv-sum b{color:var(--ink);font-size:18px}
+.rv-stars{color:var(--pop);letter-spacing:2px;font-size:18px}
+.rv-btn{margin:4px 0 18px;background:var(--pop);border-color:var(--pop);color:var(--pop-ink)}
+.rv-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.rv{background:var(--paper);border:1px solid var(--rule);border-left:4px solid var(--pop);border-radius:6px;padding:14px 16px}
+.rv-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 6px;font-family:var(--ui);font-size:15px}
+.rv-date{color:var(--soft);font-size:13px;margin-left:auto}
+.rv-text{margin:0;font:400 16px/1.6 var(--read)}

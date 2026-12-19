@@ -1,5 +1,9 @@
 {
   "drive_folder_id": "1Cs4xEEAm38a1XCm790J9C6AJG0HZRvHl",
-  "skip_ids": ["1uqdbmFuc7RR6k4sqR9m-BD0regSWnbnB_MrWi3akTio"],
-  "processed": {}
+  "skip_ids": [
+    "1uqdbmFuc7RR6k4sqR9m-BD0regSWnbnB_MrWi3akTio"
+  ],
+  "processed": {},
+  "reviews_sheet_title": "Prep library review (Responses)",
+  "reviews_seen_until": ""
 }

@@ -1,0 +1,4 @@
+{
+  "_about": "Approved reviews shown on the site. Keys: an entry id, or 'site' for the Feedback page. Each review: name, rating (1-5), text, date (YYYY-MM-DD).",
+  "site": []
+}

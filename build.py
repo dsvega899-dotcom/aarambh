@@ -33,6 +33,7 @@ import os
 import re
 import shutil
 import sys
+import urllib.parse
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CONTENT = os.path.join(ROOT, "content", "entries")
@@ -43,6 +44,7 @@ GENERATED = ["index.html", "404.html", "assets", "notes", "subjects", "search", 
              "sitemap.xml", "robots.txt", ".nojekyll"]
 
 ESC = lambda s: html.escape(str(s or ""), quote=True)
+REVIEWS = {}
 ID_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 
 
@@ -494,7 +496,7 @@ def build_entry(cfg, e, prev_e, next_e):
       </div>
       {files_html}
       {tags_html}
-      {comments_block(cfg, e["id"], cfg["base_url"] + "/notes/" + e["id"] + "/", e["title"])}
+      {comments_block(cfg, REVIEWS, e["id"], e["title"])}
     </div>
   </div>
   <div class="wrap">{pn}</div>
@@ -514,18 +516,49 @@ def build_entry(cfg, e, prev_e, next_e):
                 depth=2, og_type="article", jsonld=ld, body_class="is-entry")
 
 
-def comments_block(cfg, page_id, url, title, heading="Reviews and feedback",
-                   intro="Found this useful, spotted a mistake, or want a topic covered? Leave a note. Comments appear after a quick check."):
-    """Cusdis comment thread. Hidden until config.json has cusdis_app_id."""
-    app = cfg.get("cusdis_app_id", "").strip()
-    if not app:
+def load_reviews():
+    path = os.path.join(ROOT, "content", "reviews.json")
+    if not os.path.exists(path):
+        return {}
+    with open(path, encoding="utf-8") as f:
+        data = json.load(f)
+    return {k: v for k, v in data.items() if not k.startswith("_") and isinstance(v, list)}
+
+
+def stars(n):
+    n = max(0, min(5, int(float(n or 0) + 0.5)))
+    return "★" * n + "☆" * (5 - n)
+
+
+def comments_block(cfg, reviews, key, note_title, heading="Reviews",
+                   intro="Found this useful, spotted a mistake, or want a topic covered? Write a review. Reviews appear here after a check."):
+    """Approved reviews for one page plus a 'Write a review' button to the Google Form."""
+    items = reviews.get(key, [])
+    form = cfg.get("review_form_url", "").strip()
+    if not items and not form:
         return ""
-    return f"""<section class="comments" id="feedback">
+    head = ""
+    if items:
+        avg = sum(float(r.get("rating", 0) or 0) for r in items) / len(items)
+        head = (f'<p class="rv-sum"><span class="rv-stars" aria-hidden="true">{stars(avg)}</span>'
+                f'<b>{avg:.1f}</b> out of 5 · {len(items)} {"review" if len(items) == 1 else "reviews"}</p>')
+    cards = "".join(
+        f'<li class="rv"><p class="rv-top"><span class="rv-stars" aria-label="{int(r.get("rating", 0))} out of 5">{stars(r.get("rating"))}</span>'
+        f'<b>{ESC(r.get("name") or "A student")}</b><span class="rv-date">{fmt_date(r.get("date", ""))}</span></p>'
+        f'<p class="rv-text">{ESC(r.get("text", ""))}</p></li>' for r in sorted(items, key=lambda r: r.get("date", ""), reverse=True))
+    button = ""
+    if form:
+        href = form
+        entry = cfg.get("review_entry_note", "").strip()
+        if entry:
+            href += ("&" if "?" in form else "?") + "usp=pp_url&" + entry + "=" + urllib.parse.quote(note_title)
+        button = f'<a class="btn rv-btn" href="{ESC(href)}" target="_blank" rel="noopener">Write a review</a>'
+    return f"""<section class="comments" id="reviews">
   <h2>{ESC(heading)}</h2>
+  {head}
   <p class="comments-intro">{ESC(intro)}</p>
-  <div id="cusdis_thread" data-host="https://cusdis.com" data-app-id="{ESC(app)}" data-page-id="{ESC(page_id)}"
-       data-page-url="{ESC(url)}" data-page-title="{ESC(title)}" data-theme="auto"></div>
-  <script async defer src="https://cusdis.com/js/cusdis.es.js"></script>
+  {button}
+  {('<ul class="rv-list">' + cards + '</ul>') if cards else '<p class="empty">No reviews yet. Be the first.</p>'}
 </section>"""
 
 
@@ -558,9 +591,8 @@ def build_search(cfg):
 
 def build_feedback(cfg):
     root = "../"
-    thread = comments_block(cfg, "site-feedback", cfg["base_url"] + "/feedback/", "Prep Library feedback",
-                            heading="Reviews of Prep Library",
-                            intro="Tell us what helped, what is missing, and which topics you want next. Reviews appear after a quick check.")
+    thread = comments_block(cfg, REVIEWS, "site", "Whole site", heading="Reviews of Prep Library",
+                            intro="Tell us what helped, what is missing, and which topics you want next. Reviews appear here after a check.")
     body = f"""<div class="wrap page-head">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>Feedback</span></nav>
   <h1>Feedback and reviews</h1>
@@ -713,8 +745,10 @@ def check_links():
 
 
 def build(check=False):
+    global REVIEWS
     cfg = load_config()
     entries = load_entries()
+    REVIEWS = load_reviews()
     problems = validate(cfg, entries)
 
     # remove only what a previous build generated; sources (content/, files/, static/) stay
