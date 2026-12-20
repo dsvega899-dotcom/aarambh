@@ -1,14 +1,14 @@
-# PL Admin: orders and controls (read by EVERY automatic run, first)
+# Aarambh Admin: orders and controls (read by EVERY automatic run, first)
 
-The owner (CEO) and his father (Boss) control the site from the private "PL Admin" app (site path /control/, powerless
-without their own GitHub keys). The app writes to the PRIVATE repository dsvega899-dotcom/prep-library-admin:
+The owner (CEO) and his father (Boss) control the site from the private "Aarambh Admin" app (site path /control/, powerless
+without their own GitHub keys). The app writes to the PRIVATE repository dsvega899-dotcom/aarambh-admin:
 
 - admin/state.json — {stop, stopBy, stopAt, stopUntil, offline, prevCommit, nuke{...}, boss{active}}
 - admin/orders/<epochms>-<ceo|boss>-<type>.json — {type, text, data, by, at}
 - admin/log.json — a list written BY YOU: {id, type, by, summary, result: done|skipped|failed, at}; keep the last 60 entries.
 
 ## Step 0 of every run (before anything else)
-1. add_repo dsvega899-dotcom/prep-library-admin (push access) and clone it.
+1. add_repo dsvega899-dotcom/aarambh-admin (push access) and clone it.
 2. Read admin/state.json.
    - If "offline" is true: the kill switch is on. Do NOTHING to either repository except what is written here. Stop silently.
    - If "stop" is true and stopUntil is empty or in the future: stop silently (no message).

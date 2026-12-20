@@ -1,4 +1,4 @@
-/* Prep Library: "My study" — chapters done, saved chapters, last opened, board countdown and tabs.
+/* Aarambh: "My study" — chapters done, saved chapters, last opened, board countdown and tabs.
    Everything is kept in this browser's localStorage only; nothing is sent anywhere. */
 (function () {
   "use strict";

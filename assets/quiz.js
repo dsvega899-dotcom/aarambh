@@ -1,4 +1,4 @@
-/* Prep Library: daily quiz popup, Quiz Arena and notifications.
+/* Aarambh: daily quiz popup, Quiz Arena and notifications.
    Everything is stored on the student's own device (localStorage); no account.
    An answer is saved the moment it is tapped and can't be changed afterwards. */
 (function () {

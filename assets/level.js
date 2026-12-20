@@ -1,4 +1,4 @@
-/* Prep Library: "What are you studying?" — the level picker, the menu switch, and the student's own subjects.
+/* Aarambh: "What are you studying?" — the level picker, the menu switch, and the student's own subjects.
    The choice is kept on this device only (localStorage); no account. */
 (function () {
   "use strict";

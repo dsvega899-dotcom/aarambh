@@ -1,4 +1,4 @@
-# Prep Library
+# Aarambh
 
 Free notes and important questions for UPSC and college exams.
 

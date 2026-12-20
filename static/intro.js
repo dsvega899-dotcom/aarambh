@@ -1,4 +1,4 @@
-/* Prep Library: a 3-second cinematic intro when a subject page opens.
+/* Aarambh: a 3-second cinematic intro when a subject page opens.
    History travels back in time, Geography spins a globe over mountains and ocean, and so on.
    Plays once per subject per browser session. Tap, Esc or "Skip" ends it at once. */
 (function () {
@@ -290,7 +290,7 @@
     raf = requestAnimationFrame(frame);
   }
   ov.addEventListener("click", function (e) {
-    /* a tap where the Prep Library logo sits goes straight to the home page */
+    /* a tap where the Aarambh logo sits goes straight to the home page */
     var mark = document.querySelector(".masthead .mark");
     if (mark) {
       var r = mark.getBoundingClientRect();

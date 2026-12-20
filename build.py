@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Prep Library: build the public site from content/entries/*.md into docs/.
+"""Aarambh: build the public site from content/entries/*.md into docs/.
 
 Usage:
     python3 build.py           # build the site into the repository root
@@ -396,7 +396,7 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
 <meta property="og:image" content="{ESC(cfg['base_url'])}/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Prep Library: free UPSC and college notes">
+<meta property="og:image:alt" content="Aarambh: free UPSC and college notes">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="{ESC(cfg['base_url'])}/assets/og.png">
 <meta name="theme-color" content="#060a14">
@@ -405,7 +405,7 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
 <link rel="apple-touch-icon" href="{root}assets/icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Prep Library">
+<meta name="apple-mobile-web-app-title" content="Aarambh">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="stylesheet" href="{root}assets/site.css?v={ASSET_V}">
 <script src="{root}assets/boot.js?v={ASSET_V}"></script>
@@ -413,7 +413,7 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
 <body class="{body_class}" data-root="{root}"{intro_attr}>
 <a class="skip" href="#main">Skip to content</a>
 <header class="masthead">
-  <a class="mark" href="{root}" title="Go to the Prep Library home page" aria-label="Prep Library home"><span class="mark-glyph" aria-hidden="true">प्र</span><span class="mark-name">{ESC(cfg['site_name'])}</span></a>
+  <a class="mark" href="{root}" title="Go to the Aarambh home page" aria-label="Aarambh home"><span class="mark-glyph" aria-hidden="true">आ</span><span class="mark-name">{ESC(cfg['site_name'])}</span></a>
   <nav class="topnav" aria-label="Main">
     <button type="button" class="lvl-chip" data-open-level aria-label="Change what you are studying"><span data-lvl-label>📚 Choose level</span> ▾</button>
     <a href="{root}departments/" data-nav="departments">Departments</a>
@@ -437,7 +437,7 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
     <p class="foot-name">{ESC(cfg['site_name'])}</p>
     <p>{ESC(cfg['tagline'])}. Free to read, download and share for study.</p>
     <p class="foot-links"><a href="{root}about/">About</a><a href="{root}privacy/">Privacy policy</a><a href="{root}terms/">Terms and disclaimer</a><a href="{root}feedback/">Feedback</a></p>
-    <p class="foot-small">Prep Library is an independent study resource. It is not affiliated with the Union Public Service Commission (UPSC), any government body, or any university.</p>
+    <p class="foot-small">Aarambh is an independent study resource. It is not affiliated with the Union Public Service Commission (UPSC), any government body, or any university.</p>
     <p class="foot-small">Notes are prepared for exam revision. Check figures, dates and sections against your standard textbooks and the current syllabus before relying on them. MBBS notes are for exam study, not medical advice.</p>
   </div>
 </footer>
@@ -529,7 +529,7 @@ def build_home(cfg, entries):
     orbit = (f'<div class="ob" aria-hidden="false"><div class="ob-aur" aria-hidden="true"><span></span><span></span><span></span></div>'
              f'<div class="ob-stars" aria-hidden="true">{stars_html}</div>'
              f'<div class="ob-floor" aria-hidden="true"></div>'
-             f'<div class="ob-sys"><svg class="ob-rings" aria-hidden="true"></svg><div class="ob-sun" aria-hidden="true"><span>प्र</span></div>'
+             f'<div class="ob-sys"><svg class="ob-rings" aria-hidden="true"></svg><div class="ob-sun" aria-hidden="true"><span>आ</span></div>'
              f'<nav class="ob-orbit" aria-label="Subjects">{orbit_chips}</nav></div></div>')
     dcount = {}
     for s_ in cfg["subjects"]:
@@ -601,7 +601,7 @@ def build_home(cfg, entries):
 <section class="getapp" data-getapp hidden>
   <div class="wrap getapp-in">
     <img src="{root}assets/icons/icon-192.png" alt="" width="72" height="72">
-    <div class="getapp-text"><h2>Get the Prep Library app</h2><p>One tap puts it on your home screen. Opens like an app, and notes you have read work offline.</p></div>
+    <div class="getapp-text"><h2>Get the Aarambh app</h2><p>One tap puts it on your home screen. Opens like an app, and notes you have read work offline.</p></div>
     <button class="btn getapp-btn" type="button" data-install>Install app</button>
   </div>
 </section>"""
@@ -730,7 +730,7 @@ def build_languages(cfg):
 </section>
 <div class="wrap boards">{groups}<p class="foot-small">Courses for every department are planned too: Legal English for law, Medical English for MBBS and spoken English for interviews.</p></div>"""
     return page(cfg, path="languages/", title="Language Lab: language courses coming January 2028",
-                description="Free language courses coming to Prep Library in January 2028: English (UK and US), French, German, Spanish, Russian, Chinese, Japanese, Korean, Arabic, Hindi, Urdu, African, Caribbean and South American languages.",
+                description="Free language courses coming to Aarambh in January 2028: English (UK and US), French, German, Spanish, Russian, Chinese, Japanese, Korean, Arabic, Hindi, Urdu, African, Caribbean and South American languages.",
                 body=body, depth=1, body_class="is-dept is-lang")
 
 
@@ -1248,7 +1248,7 @@ def wa_link(cfg, path, title):
     from urllib.parse import quote
     url = cfg["base_url"] + "/" + path
     return ('<a class="btn btn--quiet btn--wa" href="https://wa.me/?text=%s" target="_blank" rel="noopener noreferrer">'
-            '🟢 Share on WhatsApp</a>' % ESC(quote(f"{title}: free notes on Prep Library {url}", safe="")))
+            '🟢 Share on WhatsApp</a>' % ESC(quote(f"{title}: free notes on Aarambh {url}", safe="")))
 
 
 def report_link(cfg, label, cls="btn btn--quiet"):
@@ -1506,7 +1506,7 @@ def build_search(cfg):
 
 def build_feedback(cfg):
     root = "../"
-    thread = comments_block(cfg, REVIEWS, "site", "Whole site", heading="Reviews of Prep Library",
+    thread = comments_block(cfg, REVIEWS, "site", "Whole site", heading="Reviews of Aarambh",
                             intro="Tell us what helped, what is missing, and which topics you want next. Reviews appear here after a check.")
     body = f"""<div class="wrap page-head">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>Feedback</span></nav>
@@ -1555,15 +1555,15 @@ def safety_note(cfg, subj, root, label=""):
             f'<p class="safe-h">🛡️ Please read before you study</p><ul>{extra}'
             f'<li><span aria-hidden="true">📘</span> For study only. These notes are prepared with the help of AI and checked, but they can still contain mistakes. '
             f'Confirm important facts with your textbook, official sources and teachers. {ESC(body)}</li>'
-            f'<li><span aria-hidden="true">🏛️</span> Prep Library is an independent, free library. It is not connected with or approved by CBSE, NCERT, UPSC, NTA, NMC, BCI, any university or any exam board.</li></ul>'
+            f'<li><span aria-hidden="true">🏛️</span> Aarambh is an independent, free library. It is not connected with or approved by CBSE, NCERT, UPSC, NTA, NMC, BCI, any university or any exam board.</li></ul>'
             f'<p class="safe-f">Found an error? {rep_link} · Read the full <a href="{root}terms/">Terms of use and disclaimer</a>.</p></aside>')
 
 
-TERMS = """<p><strong>Last updated: 20 December 2026.</strong> By using Prep Library you agree to these terms. If you do not agree, please do not use the site.</p>
+TERMS = """<p><strong>Last updated: 20 December 2026.</strong> By using Aarambh you agree to these terms. If you do not agree, please do not use the site.</p>
 <h2>1. For study only</h2>
-<p>Prep Library is a free study library. Everything on it (notes, chapters, diagrams, video solutions, quizzes, practice papers and news items) is for general education and exam revision only.</p>
+<p>Aarambh is a free study library. Everything on it (notes, chapters, diagrams, video solutions, quizzes, practice papers and news items) is for general education and exam revision only.</p>
 <h2>2. How the content is made, and its limits</h2>
-<p>Content is prepared with the help of artificial intelligence and then checked. We work hard to keep it accurate, but it may contain errors, be incomplete, or become out of date when syllabi, laws or facts change. Always confirm important facts with your prescribed textbooks, official sources and teachers. Prep Library does not guarantee any exam result.</p>
+<p>Content is prepared with the help of artificial intelligence and then checked. We work hard to keep it accurate, but it may contain errors, be incomplete, or become out of date when syllabi, laws or facts change. Always confirm important facts with your prescribed textbooks, official sources and teachers. Aarambh does not guarantee any exam result.</p>
 <h2>3. Not professional advice</h2>
 <ul><li><strong>Medical:</strong> medicine and MBBS notes are not medical advice and must never be used to diagnose, treat or give medicine to anyone. No patient medicine doses are given. See a qualified doctor for any health matter; in an emergency, call your local emergency number.</li>
 <li><strong>Legal:</strong> law notes are not legal advice. Laws change and differ by country. Consult a qualified lawyer about any real situation.</li>
@@ -1571,21 +1571,21 @@ TERMS = """<p><strong>Last updated: 20 December 2026.</strong> By using Prep Lib
 <li><strong>Mental health:</strong> psychology and wellbeing notes do not replace professional care.</li>
 <li><strong>Cyber security:</strong> material is for defence and learning only. Accessing or testing systems without written permission is illegal; you are responsible for using what you learn lawfully.</li></ul>
 <h2>4. Independent site</h2>
-<p>Prep Library is independent. It is not connected with, sponsored by or approved by CBSE, NCERT, UPSC, NTA, the National Medical Commission, the Bar Council of India, the International Baccalaureate, Cambridge, any university, exam board or government body. Names of exams, boards and organisations are used only to describe what the notes cover; all trade marks belong to their owners.</p>
+<p>Aarambh is independent. It is not connected with, sponsored by or approved by CBSE, NCERT, UPSC, NTA, the National Medical Commission, the Bar Council of India, the International Baccalaureate, Cambridge, any university, exam board or government body. Names of exams, boards and organisations are used only to describe what the notes cover; all trade marks belong to their owners.</p>
 <h2>5. Previous-year questions and official material</h2>
 <p>Previous-year questions are quoted from official public papers for study and criticism, with their exam and year, and remain the property of the bodies that set them. Our practice papers follow official patterns but are not official papers.</p>
 <h2>6. Links to other websites</h2>
 <p>We link only to official or trusted websites, but we do not control them and are not responsible for their content.</p>
 <h2>7. How you may use our content</h2>
-<p>You may read, download, print and share our pages for your own study or for teaching, free of charge, with a link back to Prep Library. You may not sell our content, republish it as your own, or remove notices from it.</p>
+<p>You may read, download, print and share our pages for your own study or for teaching, free of charge, with a link back to Aarambh. You may not sell our content, republish it as your own, or remove notices from it.</p>
 <h2>8. Reviews, feedback and reports</h2>
 <p>When you send feedback, a review or a mistake report, please do not include personal details. We never publish names: every review is shown with a random study username, and we may edit or remove reviews. Reports are checked and, where right, the content is corrected.</p>
 <h2>9. Copyright concerns</h2>
-<p>If you believe something on Prep Library uses your copyrighted work without permission, tell us through the Feedback page with the page link and details. We will review it promptly and remove the material if the concern is valid.</p>
+<p>If you believe something on Aarambh uses your copyrighted work without permission, tell us through the Feedback page with the page link and details. We will review it promptly and remove the material if the concern is valid.</p>
 <h2>10. Younger students</h2>
-<p>Prep Library collects no accounts and no personal data from students. Younger students should use the internet with a parent's or teacher's guidance.</p>
+<p>Aarambh collects no accounts and no personal data from students. Younger students should use the internet with a parent's or teacher's guidance.</p>
 <h2>11. Limitation of liability</h2>
-<p>Prep Library is provided free and "as is". To the fullest extent allowed by law, Prep Library and its team are not liable for any loss or harm arising from the use of, or reliance on, its content. You use the content at your own discretion.</p>
+<p>Aarambh is provided free and "as is". To the fullest extent allowed by law, Aarambh and its team are not liable for any loss or harm arising from the use of, or reliance on, its content. You use the content at your own discretion.</p>
 <h2>12. Changes</h2>
 <p>We may update these terms; the date at the top shows the latest version. See also our <a href="../privacy/">Privacy policy</a>.</p>"""
 
@@ -1600,7 +1600,7 @@ def build_simple(cfg, slug, title, description, html_body):
     return page(cfg, path=slug + "/", title=title, description=description, body=body, depth=1)
 
 
-ABOUT = """<p>Prep Library is a free study site for students preparing for the <strong>UPSC Civil Services Examination</strong> (Prelims and Mains) and for <strong>college exams</strong> in History and Political Science.</p>
+ABOUT = """<p>Aarambh is a free study site for students preparing for the <strong>UPSC Civil Services Examination</strong> (Prelims and Mains) and for <strong>college exams</strong> in History and Political Science.</p>
 <h2>What you will find here</h2>
 <ul><li><strong>Notes</strong> written for revision: structured, detailed, and filed by General Studies paper and subject.</li>
 <li><strong>Important questions</strong> in the Mains pattern, with guidance on how to structure answers.</li>
@@ -1608,10 +1608,10 @@ ABOUT = """<p>Prep Library is a free study site for students preparing for the <
 <h2>How notes are made</h2>
 <p>Notes are written from standard references such as NCERT textbooks, the Constitution of India and well-known reference books, and are checked before they are published. Some notes are prepared with the help of AI tools and reviewed before publishing. If you spot a mistake, please tell us on the <a href="../feedback/">Feedback</a> page and it will be corrected.</p>
 <h2>Free, always</h2>
-<p>Every note on Prep Library is free to read, download and share for study. You can also install Prep Library as an app on your phone from the home page.</p>"""
+<p>Every note on Aarambh is free to read, download and share for study. You can also install Aarambh as an app on your phone from the home page.</p>"""
 
 PRIVACY = """<p><em>Last updated: 20 December 2026</em></p>
-<p><strong>In one line: Prep Library collects no personal data from students.</strong></p>
+<p><strong>In one line: Aarambh collects no personal data from students.</strong></p>
 <h2>What we collect</h2>
 <ul><li><strong>Nothing.</strong> There are no accounts, no sign-ins, no cookies of our own, no tracking, no analytics and no ads. You can read and download everything without telling us anything about yourself.</li>
 <li><strong>Reviews and mistake reports.</strong> These are sent through a Google Form and contain only what you type: a rating, your class or exam, and your message. Please do not write your name or personal details. We never publish names: every review is shown with a random study username (like CuriousComet27). Anything personal written inside a message (phone numbers, emails, school names, social media handles) is removed before publishing.</li></ul>
@@ -1820,7 +1820,7 @@ def build_my_study(cfg):
   <section class="bd-sec"><h2>☆ Saved chapters</h2><div class="ms-saved" data-ms-saved><p class="empty">Tap "☆ Save" on any chapter or note to keep it here.</p></div></section>
   <p class="foot-small">Clearing your browser data removes this list.</p>
 </div>"""
-    return page(cfg, path="my-study/", title="My study: progress and saved chapters", description="Your study progress and saved chapters on Prep Library, kept on your own device.",
+    return page(cfg, path="my-study/", title="My study: progress and saved chapters", description="Your study progress and saved chapters on Aarambh, kept on your own device.",
                 body=body, depth=1, body_class="is-mystudy")
 
 
@@ -1852,10 +1852,10 @@ def build_notices_page(cfg, notices):
     body = f"""<div class="wrap page-head">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>Notifications</span></nav>
   <h1>Notifications</h1>
-  <p class="lede">News, new features and important updates from Prep Library.</p>
+  <p class="lede">News, new features and important updates from Aarambh.</p>
 </div>
 <div class="wrap fb-wrap"><ul class="nt-list">{items or '<li class="empty">No notices yet.</li>'}</ul></div>"""
-    return page(cfg, path="notices/", title="Notifications", description="Updates and notices from Prep Library.",
+    return page(cfg, path="notices/", title="Notifications", description="Updates and notices from Aarambh.",
                 body=body, depth=1, body_class="is-notices")
 
 
@@ -1884,7 +1884,7 @@ def build_admin(cfg):
   <section class="panel" id="connect">
     <h2>Unlock uploading</h2>
     <p>Paste your GitHub upload key. It stays in this browser and is sent only to GitHub. Never share it with anyone, including in a chat.</p>
-    <div class="field" id="repoField"><label for="a_repo">Repository</label><input id="a_repo" placeholder="your-username/prep-library" autocomplete="off"></div>
+    <div class="field" id="repoField"><label for="a_repo">Repository</label><input id="a_repo" placeholder="your-username/aarambh" autocomplete="off"></div>
     <div class="field"><label for="a_token">Upload key</label><input id="a_token" type="password" placeholder="github_pat_…" autocomplete="off"></div>
     <label class="check"><input id="a_remember" type="checkbox"> Remember on this device</label>
     <p class="msg" id="connectMsg" hidden></p>
@@ -1892,8 +1892,8 @@ def build_admin(cfg):
     <details class="howto"><summary>How do I get an upload key?</summary>
       <ol>
         <li>On github.com open <b>Settings → Developer settings → Personal access tokens → Fine-grained tokens</b>, and choose <b>Generate new token</b>.</li>
-        <li>Name it <i>Prep Library upload</i> and pick an expiry (90 days is sensible).</li>
-        <li>Under <b>Repository access</b> choose <b>Only select repositories</b> and pick your <i>prep-library</i> repository.</li>
+        <li>Name it <i>Aarambh upload</i> and pick an expiry (90 days is sensible).</li>
+        <li>Under <b>Repository access</b> choose <b>Only select repositories</b> and pick your <i>aarambh</i> repository.</li>
         <li>Under <b>Permissions → Contents</b> choose <b>Read and write</b>. Leave everything else as it is.</li>
         <li>Generate it, copy it, and paste it above.</li>
       </ol>
@@ -2090,12 +2090,12 @@ def build(check=False):
     write("my-study/index.html", build_my_study(cfg))
     write("languages/index.html", build_languages(cfg))
     write("notices/index.html", build_notices_page(cfg, notices))
-    write("about/index.html", build_simple(cfg, "about", "About Prep Library",
-          "What Prep Library is, how its notes are made, and who it is for.", ABOUT))
+    write("about/index.html", build_simple(cfg, "about", "About Aarambh",
+          "What Aarambh is, how its notes are made, and who it is for.", ABOUT))
     write("privacy/index.html", build_simple(cfg, "privacy", "Privacy policy",
-          "How Prep Library handles your information.", PRIVACY))
+          "How Aarambh handles your information.", PRIVACY))
     write("terms/index.html", build_simple(cfg, "terms", "Terms of use and disclaimer",
-          "The terms of use and disclaimer for Prep Library: study only, not professional advice, independent site.", TERMS))
+          "The terms of use and disclaimer for Aarambh: study only, not professional advice, independent site.", TERMS))
     write("404.html", build_404(cfg))
 
     index = [{"id": e["id"], "title": e["title"], "kind": e["kind"], "exam": e["exam"], "subject": e["subject"],

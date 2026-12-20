@@ -1,4 +1,4 @@
-/* Prep Library: active menu glow, page transitions, live search, and interactive animations. */
+/* Aarambh: active menu glow, page transitions, live search, and interactive animations. */
 (function () {
   "use strict";
   var root = document.body.getAttribute("data-root") || "";

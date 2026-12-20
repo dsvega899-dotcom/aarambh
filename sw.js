@@ -1,13 +1,13 @@
-/* Prep Library offline support. Pages: network first, cached copy when offline.
+/* Aarambh offline support. Pages: network first, cached copy when offline.
    Styles, scripts, icons and the search index: cached, refreshed in the background. */
-const CACHE = "prep-library-20261220154650";
+const CACHE = "aarambh-20261220180424";
 const CORE = ["./", "search-index.json", "assets/icons/icon-192.png", "manifest.webmanifest"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE)).then(() => self.skipWaiting()));
 });
 self.addEventListener("activate", (e) => {
-  e.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((k) => k.startsWith("prep-library-") && k !== CACHE).map((k) => caches.delete(k))))
+  e.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((k) => (k.startsWith("aarambh-") || k.startsWith("prep-library-")) && k !== CACHE).map((k) => caches.delete(k))))
     .then(() => self.clients.claim()));
 });
 self.addEventListener("fetch", (e) => {

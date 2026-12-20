@@ -1,7 +1,7 @@
-# Nightly run: how Prep Library is updated
+# Nightly run: how Aarambh is updated
 
 Runs at about 10:40 PM IST so the report arrives by 11 PM.
-Site: https://dsvega899-dotcom.github.io/prep-library/ (GitHub Pages serves the repository root of `main`).
+Site: https://dsvega899-dotcom.github.io/aarambh/ (GitHub Pages serves the repository root of `main`).
 
 ## Rules
 - Nothing goes on `main` (= live) until the owner replies **publish** to the report in this session.

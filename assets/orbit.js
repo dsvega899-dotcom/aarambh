@@ -1,4 +1,4 @@
-/* Prep Library home: subjects orbit the heading like planets. Tap one and a rocket flies to it,
+/* Aarambh home: subjects orbit the heading like planets. Tap one and a rocket flies to it,
    then the subject's own intro plays and its page opens. */
 (function () {
   "use strict";

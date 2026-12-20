@@ -1,4 +1,4 @@
-/* Prep Library: a living scene for every subject page.
+/* Aarambh: a living scene for every subject page.
    History subjects time-travel through their eras; Geography spins a globe over mountains and ocean; and so on. */
 (function () {
   "use strict";

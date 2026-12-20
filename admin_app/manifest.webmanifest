@@ -1,7 +1,7 @@
 {
-  "name": "PL Admin",
-  "short_name": "PL Admin",
-  "description": "Private control panel for Prep Library.",
+  "name": "Aarambh Admin",
+  "short_name": "Aarambh Admin",
+  "description": "Private control panel for Aarambh.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

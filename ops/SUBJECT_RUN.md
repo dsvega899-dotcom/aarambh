@@ -67,7 +67,7 @@ Quality rules (non-negotiable):
 
 ## 6. Report
 Send one short message (SendUserMessage): subject finished, number of chapters and diagrams, link
-`https://dsvega899-dotcom.github.io/prep-library/subjects/<slug>/`, and how many subjects remain
+`https://dsvega899-dotcom.github.io/aarambh/subjects/<slug>/`, and how many subjects remain
 (`python3 tools/next_subject.py --count`).
 
 Never: change site design/code, delete content, or touch other subjects' files in a subject run.
@@ -124,7 +124,7 @@ When you finish a school subject with klass 10 or 12, also write `content/boards
 front matter `title: <Subject> practice paper (CBSE pattern, 2027)`, then General instructions, Sections A–E following the
 current official CBSE sample-paper pattern for that subject (check cbseacademic.nic.in in this run; if you cannot open it, follow
 the most recent pattern you can confirm and say "pattern as of <year>"), total marks and time, then `## Answers` with marking-scheme
-style answers. Label it clearly as a Prep Library practice paper, not an official paper. It appears on /boards/ automatically.
+style answers. Label it clearly as a Aarambh practice paper, not an official paper. It appears on /boards/ automatically.
 
 ## News strip (every finished subject)
 Add one item to content/ticker.json (keep valid JSON):

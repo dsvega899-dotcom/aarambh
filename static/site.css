@@ -1,4 +1,4 @@
-/* Prep Library: answer-sheet motif. Ruled lines + a red margin rule carry the identity;
+/* Aarambh: answer-sheet motif. Ruled lines + a red margin rule carry the identity;
    everything else stays quiet. Fonts: the system fonts already on every device (no outside font service, for privacy). */
 :root{
   --paper:#f1f3f6; --card:#fbfcfd; --ink:#17202e; --soft:#586477; --rule:#d6dce4;
@@ -220,7 +220,7 @@ mark{background:color-mix(in srgb,var(--amber) 28%,transparent);color:inherit;bo
   .prose h3{font-size:13pt;break-after:avoid}
   .table,.prose blockquote,li{break-inside:avoid}
   .dl{border:1px solid #ccc}
-  .entry::after{content:"Prep Library · " attr(data-url);display:block;margin-top:18px;font:9pt var(--ui);color:#666}
+  .entry::after{content:"Aarambh · " attr(data-url);display:block;margin-top:18px;font:9pt var(--ui);color:#666}
 }
 
 /* ===================================================================== colour

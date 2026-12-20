@@ -1,4 +1,4 @@
-/* Prep Library: TV-style news strip. Headlines move right to left; hover or touch pauses it;
+/* Aarambh: TV-style news strip. Headlines move right to left; hover or touch pauses it;
    items past their date disappear; the ✕ hides the strip for the rest of the day (this device only). */
 (function () {
   "use strict";

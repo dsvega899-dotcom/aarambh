@@ -30,7 +30,7 @@ out = {
                "done": sum(1 for s in done if s.get("dept") == d)} for d in ORDER],
     "next": [s["name"] for s in queue[:5]],
     "recent": sorted([{"name": s["name"], "chapters": nch(s["slug"]), "when": when(s["slug"]),
-                       "url": "https://dsvega899-dotcom.github.io/prep-library/subjects/%s/" % s["slug"]} for s in done],
+                       "url": "https://dsvega899-dotcom.github.io/aarambh/subjects/%s/" % s["slug"]} for s in done],
                      key=lambda r: r["when"], reverse=True)[:10],
 }
 print(json.dumps(out, ensure_ascii=False, indent=1))

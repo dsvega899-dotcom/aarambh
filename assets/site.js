@@ -1,4 +1,4 @@
-/* Prep Library: print-to-PDF, copy link, contents highlight, and client-side search. */
+/* Aarambh: print-to-PDF, copy link, contents highlight, and client-side search. */
 (function () {
   "use strict";
   var root = document.body.getAttribute("data-root") || "";
@@ -143,7 +143,7 @@
     var old = document.getElementById("ios-install"); if (old) { old.remove(); return; }
     var d = document.createElement("div");
     d.id = "ios-install"; d.className = "ios-sheet"; d.setAttribute("role", "dialog"); d.setAttribute("aria-label", "Install on iPhone");
-    d.innerHTML = '<div class="ios-card"><p class="ios-title">Add Prep Library to your Home Screen</p>' +
+    d.innerHTML = '<div class="ios-card"><p class="ios-title">Add Aarambh to your Home Screen</p>' +
       '<ol><li>Open this page in <b>Safari</b>.</li><li>Tap the <b>Share</b> button <span class="ios-ico" aria-hidden="true">⬆︎</span> at the bottom.</li>' +
       '<li>Scroll and tap <b>Add to Home Screen</b>.</li><li>Tap <b>Add</b>.</li></ol>' +
       '<button type="button" class="btn">Got it</button></div>';

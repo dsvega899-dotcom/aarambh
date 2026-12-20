@@ -1,4 +1,4 @@
-/* Prep Library: "Video solution" — every solve block becomes a short animated film in the style of the
+/* Aarambh: "Video solution" — every solve block becomes a short animated film in the style of the
    subject intros: a starfield stage, the question as a title card, each step as its own scene (glowing
    step ring, words flying in, numbers and formulas lit up) and a final answer scene with a burst.
    No voice, no outside player: everything is drawn on the student's own device. */
@@ -46,7 +46,7 @@
     var stage = el("div", "sv-stage");
     var cv = el("canvas", "sv-cv"); stage.appendChild(cv);
     var layer = el("div", "sv-layer"); stage.appendChild(layer);
-    var tag = el("div", "sv-tag", "PREP LIBRARY · VIDEO SOLUTION"); stage.appendChild(tag);
+    var tag = el("div", "sv-tag", "AARAMBH · VIDEO SOLUTION"); stage.appendChild(tag);
     var big = el("button", "sv-bigplay"); big.type = "button";
     big.setAttribute("aria-label", "Play video solution");
     big.appendChild(el("span", "sv-bp-i", "▶")); big.appendChild(el("span", "sv-bp-t", "Watch the solution · " + fmt(total)));

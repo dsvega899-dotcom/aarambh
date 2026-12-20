@@ -1,4 +1,4 @@
-/* PL Admin — private control panel for Prep Library (CEO + Boss).
+/* Aarambh Admin — private control panel for Aarambh (CEO + Boss).
    Security model:
    - The page itself is public but powerless. Every action uses the person's own GitHub key, which GitHub checks.
    - The key is stored only on this device, encrypted with the person's code (AES-GCM, key derived with PBKDF2).
@@ -7,9 +7,9 @@
    - Nothing here loads from any other company; the only server contacted is api.github.com. */
 (function () {
   "use strict";
-  var OWNER = "dsvega899-dotcom", SITE = OWNER + "/prep-library", ADMIN = OWNER + "/prep-library-admin";
-  var SITE_URL = "https://dsvega899-dotcom.github.io/prep-library/";
-  var NUKE_PHRASE = "DESTROY PREP LIBRARY", NUKE_MINUTES = 10, NUKE_APPROVAL_HOURS = 24;
+  var OWNER = "dsvega899-dotcom", SITE = OWNER + "/aarambh", ADMIN = OWNER + "/aarambh-admin";
+  var SITE_URL = "https://dsvega899-dotcom.github.io/aarambh/";
+  var NUKE_PHRASE = "DESTROY AARAMBH", NUKE_MINUTES = 10, NUKE_APPROVAL_HOURS = 24;
   var DEPTS = { school: "School (Class 9–12)", upsc: "UPSC", law: "Law", mbbs: "MBBS", personality: "Personality", global: "Global Scholars Desk" };
   var app = document.getElementById("app");
   var S = { role: "", token: "", user: null, tab: "home", subjects: null, state: null, stateSha: "" };
@@ -141,8 +141,8 @@
     var code2 = h("input", { type: "password", inputmode: "numeric", autocomplete: "off", placeholder: "Type it again", "aria-label": "Type your code again" });
     var errEl = h("p", { class: "err", role: "alert" });
     put(
-      h("h1", {}, L(isBoss ? "Welcome, Boss 👋" : "Set up PL Admin (CEO)", isBoss ? "स्वागत है 🙏" : "")),
-      h("p", { class: "soft" }, isBoss ? L("Your son invited you to Prep Library's control panel. Choose a code you will remember, then add this app to your home screen.",
+      h("h1", {}, L(isBoss ? "Welcome, Boss 👋" : "Set up Aarambh Admin (CEO)", isBoss ? "स्वागत है 🙏" : "")),
+      h("p", { class: "soft" }, isBoss ? L("Your son invited you to Aarambh's control panel. Choose a code you will remember, then add this app to your home screen.",
                                         "अपना एक कोड चुनिए जो आपको याद रहे, फिर इस ऐप को होम स्क्रीन पर जोड़िए।")
                                     : ["Paste your CEO key from GitHub (the setup steps tell you how). It stays only on this device, locked with your code."]),
       isBoss ? null : h("label", { text: "Your GitHub key" }), isBoss ? null : tokenIn,
@@ -156,7 +156,7 @@
         S.token = tok;
         try {
           var u = await gh("/user");
-          if (u.login !== OWNER) { errEl.textContent = "This key does not belong to Prep Library's GitHub account."; S.token = ""; return; }
+          if (u.login !== OWNER) { errEl.textContent = "This key does not belong to Aarambh's GitHub account."; S.token = ""; return; }
           await gh("/repos/" + ADMIN);
           S.user = u;
           await saveKey(tok, code1.value, role, u.login);
@@ -197,7 +197,7 @@
     draw();
     app.append(h("div", { class: "lock" }, [h("div", { class: "avatar", "aria-hidden": "true", text: S.role === "boss" ? "👨‍💼" : "👑" }),
       h("h1", {}, L(S.role === "boss" ? "Welcome back, Boss" : "Welcome back, CEO", S.role === "boss" ? "अपना कोड डालिए" : "")),
-      h("p", { class: "soft", text: "Enter your code to open PL Admin" }), dots, errEl, keys,
+      h("p", { class: "soft", text: "Enter your code to open Aarambh Admin" }), dots, errEl, keys,
       h("p", { style: "text-align:center;margin-top:24px" }, [btn("", "Forget this device", "यह फ़ोन भूल जाएँ", async function () {
         if (await confirmBox("Forget this device?", "The key is removed from this phone. You will need a new invite or key to set it up again.", "Forget", "danger")) forget();
       })])]));
@@ -243,7 +243,7 @@
     var clock = h("div", { class: "clock", text: "--:--:--" });
     var depts = h("div"), log = h("div", { class: "log" }, [h("p", { class: "soft", text: "Loading…" })]);
     app.append(
-      h("div", { class: "row", style: "justify-content:space-between" }, [h("div", {}, [h("span", { class: "role", text: who() === "Boss" ? "👨‍💼 Boss · बॉस" : "👑 CEO" }), h("h1", { text: "Prep Library" })]), status]),
+      h("div", { class: "row", style: "justify-content:space-between" }, [h("div", {}, [h("span", { class: "role", text: who() === "Boss" ? "👨‍💼 Boss · बॉस" : "👑 CEO" }), h("h1", { text: "Aarambh" })]), status]),
       h("div", { class: "card row hero" }, [ring, h("div", {}, [doneEl, h("p", { class: "soft" }, L("Next subject starts in", "अगला विषय शुरू होगा")), clock, nextEl])]),
       h("h2", {}, L("Departments", "विभाग")), depts,
       h("h2", {}, L("Latest activity", "हाल की गतिविधि")), h("div", { class: "card" }, [log]),
@@ -290,9 +290,9 @@
     var mic = btn("", "🎤 Speak", "🎤 बोलिए", function () { dictate(body); });
     var errEl = h("p", { class: "err", role: "alert" });
     app.append(h("h1", {}, L("Add content", "सामग्री जोड़ें")), h("p", { class: "soft" }, L("It goes live on the website in about 2 minutes, marked as added by " + who() + ".", "लगभग 2 मिनट में वेबसाइट पर दिखेगी।")),
-      h("label", {}, L("Department", "विभाग")), dept, h("label", {}, L("Subject / stream", "विषय")), subj, h("label", {}, L("Type", "प्रकार")), kind,
+      h("label", {}, L("Department", "विभाग")), dept, h("label", {}, L("Subject / stream", "विषय")), subj, h("label", {}, L("Type", "आकार")), kind,
       h("label", {}, L("Title", "शीर्षक")), title, h("label", {}, L("Topic", "टॉपिक")), topic, h("label", {}, L("Your notes", "आपके नोट्स")), body, h("div", { class: "row", style: "margin-top:8px" }, [mic]), errEl,
-      btn("primary big", "Publish to the website", "वेबसाइट पर प्रकाशित करें", async function () {
+      btn("primary big", "Publish to the website", "वेबसाइट पर आकाशित करें", async function () {
         errEl.textContent = "";
         var t = title.value.replace(/[\r\n]+/g, " ").trim(), b = body.value.trim();
         if (t.length < 5) { errEl.textContent = "Add a title (at least 5 letters)."; return; }
@@ -366,7 +366,7 @@
     /* one-tap jobs */
     var jobs = [["quiz", "🧩 Make tomorrow's quiz on a topic", "🧩 कल का क्विज़"], ["hide", "🙈 Hide a subject/chapter (say which)", "🙈 कुछ छुपाओ"], ["show", "👁 Show it again", "👁 फिर दिखाओ"],
                 ["health", "🩺 Site health check", "🩺 साइट जाँच"], ["backup", "💾 Backup to Drive", "💾 बैकअप"], ["demand", "📡 What students want most", "📡 छात्रों की माँग"],
-                ["quality", "🧪 Quality check a subject", "🧪 गुणवत्ता जाँच"], ["launch", "📣 Launch kit for a new subject", "📣 प्रचार सामग्री"], ["new_department", "➕ Propose a new department", "➕ नया विभाग"]];
+                ["quality", "🧪 Quality check a subject", "🧪 गुणवत्ता जाँच"], ["launch", "📣 Launch kit for a new subject", "📣 आचार सामग्री"], ["new_department", "➕ Propose a new department", "➕ नया विभाग"]];
     if (!boss()) jobs.push(["undo", "↩️ Undo the last change", ""], ["boost", "🚀 Boost mode (faster for N days)", ""], ["speed", "⏱ Change builder speed", ""]);
     var jt = h("input", { placeholder: "Details (which subject, topic, how many days…)" });
     var grid = h("div", { class: "grid" });
@@ -432,15 +432,15 @@
   }
 
   async function killSwitch() {
-    if (!(await confirmBox("Take the whole website offline?", "Every page will show “Prep Library is offline”. All automatic runs stop. Nothing is deleted.", "Take offline", "danger"))) return;
+    if (!(await confirmBox("Take the whole website offline?", "Every page will show “Aarambh is offline”. All automatic runs stop. Nothing is deleted.", "Take offline", "danger"))) return;
     try {
       toast("Taking the website offline…");
       var ref = await gh("/repos/" + SITE + "/git/ref/heads/main"), head = ref.object.sha;
       var commit = await gh("/repos/" + SITE + "/git/commits/" + head);
       var root = await gh("/repos/" + SITE + "/git/trees/" + commit.tree.sha);
       var keep = root.tree.filter(function (e) { return e.path === "control" || e.path === ".github" || e.path === "admin_app"; });
-      var offline = '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Prep Library is offline</title></head>' +
-        '<body style="margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0a2540;color:#fff;font:18px system-ui,sans-serif;text-align:center;padding:24px"><div><h1 style="font-weight:300">Prep Library is offline</h1><p style="color:#a9c4e2">Please check back later.</p></div></body></html>';
+      var offline = '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Aarambh is offline</title></head>' +
+        '<body style="margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0a2540;color:#fff;font:18px system-ui,sans-serif;text-align:center;padding:24px"><div><h1 style="font-weight:300">Aarambh is offline</h1><p style="color:#a9c4e2">Please check back later.</p></div></body></html>';
       var blob = await gh("/repos/" + SITE + "/git/blobs", { method: "POST", body: { content: offline, encoding: "utf-8" } });
       var marker = await gh("/repos/" + SITE + "/git/blobs", { method: "POST", body: { content: JSON.stringify({ killedBy: who(), at: nowISO(), prevCommit: head }), encoding: "utf-8" } });
       var tree = await gh("/repos/" + SITE + "/git/trees", { method: "POST", body: { tree: keep.map(function (e) { return { path: e.path, mode: e.mode, type: e.type, sha: e.sha }; })
@@ -521,7 +521,7 @@
     }
     if (boss()) {
       if (!approvalValid(n)) card.append(btn("danger big", "☢️ Approve destruction", "☢️ नष्ट करने की मंज़ूरी दें", async function () {
-        if (!(await confirmBox("Approve destroying Prep Library?", "Your approval lasts 24 hours. Nothing happens unless the CEO also gives the final order.", "Approve", "danger"))) return;
+        if (!(await confirmBox("Approve destroying Aarambh?", "Your approval lasts 24 hours. Nothing happens unless the CEO also gives the final order.", "Approve", "danger"))) return;
         if (!(await codeCheck("Approve destruction"))) return;
         await setState(function (s) { s.nuke = { approvedBy: "Boss", approvedAt: nowISO(), armedAt: "", cancelledAt: "" }; }, "Nuke approved by Boss"); toast("Approval given ☢️"); render();
       }));
@@ -547,7 +547,7 @@
       catch (e) { res.push("❌ " + repo + ": " + e.message + (e.status === 403 ? " (the CEO key needs the Administration permission)" : "")); }
     }
     app.append(h("div", { class: "card" }, res.map(function (r) { return h("p", { text: r }); })),
-      h("p", { class: "soft", text: "Also delete the scheduled tasks in Claude, the Prep Library files in Google Drive, and the Google Form, and delete both keys on GitHub." }));
+      h("p", { class: "soft", text: "Also delete the scheduled tasks in Claude, the Aarambh files in Google Drive, and the Google Form, and delete both keys on GitHub." }));
     store("pla-key", null);
   }
 

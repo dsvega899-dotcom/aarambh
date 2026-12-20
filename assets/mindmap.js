@@ -1,4 +1,4 @@
-/* Prep Library: growing-tree mind map (UPSC, Law, MBBS, Global chapters).
+/* Aarambh: growing-tree mind map (UPSC, Law, MBBS, Global chapters).
    Tap the chapter heading: branches grow out. Tap a branch: its points grow. Tap a point: its detail grows.
    Tap anything that is open: it closes step by step (its own children first, then itself folds back).
    Wide screens grow left to right; phones grow downwards. The printed PDF keeps the full static map. */
