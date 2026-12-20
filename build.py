@@ -41,7 +41,7 @@ FILES = os.path.join(ROOT, "files")
 STATIC = os.path.join(ROOT, "static")
 OUT = ROOT  # GitHub Pages serves the repository root
 GENERATED = ["index.html", "404.html", "assets", "notes", "subjects", "school", "departments", "law", "mbbs", "personality", "subjects.json", "search", "feedback", "about", "privacy", "quiz", "notices", "search-index.json",
-             "quizzes.json", "notices.json", "boards", "pyq", "my-study", "global", "languages",
+             "quizzes.json", "notices.json", "boards", "pyq", "my-study", "global", "languages", "terms",
              "manifest.webmanifest", "sw.js",
              "sitemap.xml", "robots.txt", ".nojekyll"]
 
@@ -427,7 +427,7 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
   <div class="foot-in">
     <p class="foot-name">{ESC(cfg['site_name'])}</p>
     <p>{ESC(cfg['tagline'])}. Free to read, download and share for study.</p>
-    <p class="foot-links"><a href="{root}about/">About</a><a href="{root}privacy/">Privacy policy</a><a href="{root}feedback/">Feedback</a></p>
+    <p class="foot-links"><a href="{root}about/">About</a><a href="{root}privacy/">Privacy policy</a><a href="{root}terms/">Terms and disclaimer</a><a href="{root}feedback/">Feedback</a></p>
     <p class="foot-small">Prep Library is an independent study resource. It is not affiliated with the Union Public Service Commission (UPSC), any government body, or any university.</p>
     <p class="foot-small">Notes are prepared for exam revision. Check figures, dates and sections against your standard textbooks and the current syllabus before relying on them. MBBS notes are for exam study, not medical advice.</p>
   </div>
@@ -1018,6 +1018,7 @@ def build_subject(cfg, subj, entries):
             intro_html, _ = markdown(f.read())
         content = (f'<section class="sub-intro" style="--c:{subj.get("color","")}"><div class="sheet sheet--intro">'
                    f'<p class="eyebrow">Introduction</p><div class="prose">{intro_html}</div></div></section>') + content
+    content = content + f'<section class="sub-sec">{safety_note(cfg, subj, root)}</section>'
     icon, mood, motif, flabel, fact = FEEL.get(subj["slug"], ("📚", subj.get("blurb", ""), "timeline", "", ""))
     if subj.get("level") == "school":
         st = subj.get("streams", [])
@@ -1196,6 +1197,7 @@ def build_chapter(cfg, subj, ch, prev_c, next_c, total):
 {html}
     </div></div>
   </div>
+  <div class="wrap">{safety_note(cfg, subj, root, subj['name'] + ' / Chapter ' + str(ch['num']) + ' ' + ch['title'])}</div>
   <div class="wrap ch-end">
     <button class="btn ch-done" type="button" data-done data-key="{subj['slug']}/{ch['slug']}" data-subj="{subj['slug']}" data-title="{ESC(ch['title'])}" data-sub="{ESC(subj['name'])}">✓ Mark this chapter as done</button>
     <p class="ch-report">Spotted an error in this chapter? {report_link(cfg, subj['name'] + ' / Chapter ' + str(ch['num']) + ' ' + ch['title'], 'lnk')} and it will be checked and fixed.</p>
@@ -1309,6 +1311,7 @@ def build_entry(cfg, e, prev_e, next_e):
       {comments_block(cfg, REVIEWS, e["id"], e["title"])}
     </div>
   </div>
+  <div class="wrap">{safety_note(cfg, subj, root, 'Note: ' + e['title']) if subj.get('slug') else ''}</div>
   <div class="wrap">{pn}</div>
 </article>"""
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": e["title"][:110],
@@ -1414,6 +1417,78 @@ def build_feedback(cfg):
 <div class="wrap fb-wrap"><div class="sheet sheet--plain">{thread or '<p class="empty">Reviews open soon.</p>'}</div></div>"""
     return page(cfg, path="feedback/", title="Feedback and reviews",
                 description="Reviews and feedback from students using " + cfg["site_name"] + ".", body=body, depth=1)
+
+
+SAFE_RULES = [
+    ("medical", "🩺", "Not medical advice. These are study notes for exams. Do not use them to diagnose, treat or give medicine to anyone; no medicine doses are given here. For any health problem, see a qualified doctor; in an emergency, call your local emergency number."),
+    ("legal", "⚖️", "Not legal advice. Laws change and differ between countries. Always check the current bare Act, treaty or official text, and ask a qualified lawyer about any real case."),
+    ("cyber", "🔐", "For defence and learning only. Accessing or testing any computer, network or account without the owner's written permission is illegal. Practise only on your own systems or official practice labs."),
+    ("money", "💰", "Not financial, tax or investment advice. Examples are for learning only. Rules and rates change; check official sources and talk to a qualified professional before making money decisions."),
+    ("mind", "💚", "Not a substitute for professional care. If you are going through a hard time, talk to someone you trust or a qualified counsellor or doctor."),
+]
+
+
+def safety_kinds(subj):
+    slug, dept, group = subj["slug"], subj.get("dept", "upsc"), subj.get("group", "")
+    k = set()
+    if dept == "mbbs" or (dept == "global" and group == "Medicine") or any(w in slug for w in ("health-care", "medical-diagnostics", "first-aid")):
+        k.add("medical")
+    if dept == "law" or (dept == "global" and group == "International Law") or any(w in slug for w in ("law-basics", "legal-studies", "cyber-law", "business-law", "ethics-and-professionalism")):
+        k.add("legal")
+    if (dept == "global" and group == "Cyber Security") or "cyber" in slug:
+        k.add("cyber")
+    if any(w in slug for w in ("accountancy", "accounting", "financ", "taxation", "insurance", "money", "invest", "trade-finance", "payments", "commodity", "mergers")):
+        k.add("money")
+    if any(w in slug for w in ("psycholog", "psychiatry", "mental-health", "mental-fitness", "wellbeing", "stress", "emotional")):
+        k.add("mind")
+    return [r for r in SAFE_RULES if r[0] in k]
+
+
+def safety_note(cfg, subj, root, label=""):
+    dept = subj.get("dept", "upsc")
+    body = {"school": "Always check the current CBSE syllabus for your session and follow your NCERT textbook and teachers.",
+            "upsc": "Always check the latest official UPSC notification and syllabus.",
+            "law": "Sections follow the new criminal laws (BNS, BNSS and BSA) where they apply.",
+            "global": "Courses differ between countries and universities; follow your own course outline."}.get(dept, "")
+    extra = "".join(f'<li><span aria-hidden="true">{i}</span> {ESC(t)}</li>' for _, i, t in safety_kinds(subj))
+    rep_link = report_link(cfg, (label or subj["name"]), "lnk")
+    return (f'<aside class="safe" role="note" aria-label="Important: please read">'
+            f'<p class="safe-h">🛡️ Please read before you study</p><ul>{extra}'
+            f'<li><span aria-hidden="true">📘</span> For study only. These notes are prepared with the help of AI and checked, but they can still contain mistakes. '
+            f'Confirm important facts with your textbook, official sources and teachers. {ESC(body)}</li>'
+            f'<li><span aria-hidden="true">🏛️</span> Prep Library is an independent, free library. It is not connected with or approved by CBSE, NCERT, UPSC, NTA, NMC, BCI, any university or any exam board.</li></ul>'
+            f'<p class="safe-f">Found an error? {rep_link} · Read the full <a href="{root}terms/">Terms of use and disclaimer</a>.</p></aside>')
+
+
+TERMS = """<p><strong>Last updated: 20 December 2026.</strong> By using Prep Library you agree to these terms. If you do not agree, please do not use the site.</p>
+<h2>1. For study only</h2>
+<p>Prep Library is a free study library. Everything on it (notes, chapters, diagrams, video solutions, quizzes, practice papers and news items) is for general education and exam revision only.</p>
+<h2>2. How the content is made, and its limits</h2>
+<p>Content is prepared with the help of artificial intelligence and then checked. We work hard to keep it accurate, but it may contain errors, be incomplete, or become out of date when syllabi, laws or facts change. Always confirm important facts with your prescribed textbooks, official sources and teachers. Prep Library does not guarantee any exam result.</p>
+<h2>3. Not professional advice</h2>
+<ul><li><strong>Medical:</strong> medicine and MBBS notes are not medical advice and must never be used to diagnose, treat or give medicine to anyone. No patient medicine doses are given. See a qualified doctor for any health matter; in an emergency, call your local emergency number.</li>
+<li><strong>Legal:</strong> law notes are not legal advice. Laws change and differ by country. Consult a qualified lawyer about any real situation.</li>
+<li><strong>Money:</strong> accounting, finance, trade and business notes are not financial, tax or investment advice.</li>
+<li><strong>Mental health:</strong> psychology and wellbeing notes do not replace professional care.</li>
+<li><strong>Cyber security:</strong> material is for defence and learning only. Accessing or testing systems without written permission is illegal; you are responsible for using what you learn lawfully.</li></ul>
+<h2>4. Independent site</h2>
+<p>Prep Library is independent. It is not connected with, sponsored by or approved by CBSE, NCERT, UPSC, NTA, the National Medical Commission, the Bar Council of India, the International Baccalaureate, Cambridge, any university, exam board or government body. Names of exams, boards and organisations are used only to describe what the notes cover; all trade marks belong to their owners.</p>
+<h2>5. Previous-year questions and official material</h2>
+<p>Previous-year questions are quoted from official public papers for study and criticism, with their exam and year, and remain the property of the bodies that set them. Our practice papers follow official patterns but are not official papers.</p>
+<h2>6. Links to other websites</h2>
+<p>We link only to official or trusted websites, but we do not control them and are not responsible for their content.</p>
+<h2>7. How you may use our content</h2>
+<p>You may read, download, print and share our pages for your own study or for teaching, free of charge, with a link back to Prep Library. You may not sell our content, republish it as your own, or remove notices from it.</p>
+<h2>8. Reviews, feedback and reports</h2>
+<p>When you send feedback, a review or a mistake report, please do not include personal details. We may edit or remove reviews, and we publish first names only. Reports are checked and, where right, the content is corrected.</p>
+<h2>9. Copyright concerns</h2>
+<p>If you believe something on Prep Library uses your copyrighted work without permission, tell us through the Feedback page with the page link and details. We will review it promptly and remove the material if the concern is valid.</p>
+<h2>10. Younger students</h2>
+<p>Prep Library collects no accounts and no personal data from students. Younger students should use the internet with a parent's or teacher's guidance.</p>
+<h2>11. Limitation of liability</h2>
+<p>Prep Library is provided free and "as is". To the fullest extent allowed by law, Prep Library and its team are not liable for any loss or harm arising from the use of, or reliance on, its content. You use the content at your own discretion.</p>
+<h2>12. Changes</h2>
+<p>We may update these terms; the date at the top shows the latest version. See also our <a href="../privacy/">Privacy policy</a>.</p>"""
 
 
 def build_simple(cfg, slug, title, description, html_body):
@@ -1911,6 +1986,8 @@ def build(check=False):
           "What Prep Library is, how its notes are made, and who it is for.", ABOUT))
     write("privacy/index.html", build_simple(cfg, "privacy", "Privacy policy",
           "How Prep Library handles your information.", PRIVACY))
+    write("terms/index.html", build_simple(cfg, "terms", "Terms of use and disclaimer",
+          "The terms of use and disclaimer for Prep Library: study only, not professional advice, independent site.", TERMS))
     write("404.html", build_404(cfg))
 
     index = [{"id": e["id"], "title": e["title"], "kind": e["kind"], "exam": e["exam"], "subject": e["subject"],
@@ -1926,7 +2003,7 @@ def build(check=False):
     write("search-index.json", json.dumps(index, ensure_ascii=False))
 
     today = dt.date.today().isoformat()
-    urls = [("", today), ("subjects/", today), ("school/", today), ("departments/", today), ("law/", today), ("mbbs/", today), ("personality/", today), ("global/", today), ("languages/", today), ("search/", today), ("feedback/", today), ("about/", today), ("privacy/", today), ("quiz/", today), ("notices/", today), ("boards/", today), ("pyq/", today)]
+    urls = [("", today), ("subjects/", today), ("school/", today), ("departments/", today), ("law/", today), ("mbbs/", today), ("personality/", today), ("global/", today), ("languages/", today), ("terms/", today), ("search/", today), ("feedback/", today), ("about/", today), ("privacy/", today), ("quiz/", today), ("notices/", today), ("boards/", today), ("pyq/", today)]
     urls += [("boards/%s/" % b, today) for b in BOARD_PAPERS]
     urls += [("subjects/%s/" % s["slug"], today) for s in cfg["subjects"]]
     urls += [("notes/%s/" % e["id"], e["updated"] or e["date"]) for e in entries]
