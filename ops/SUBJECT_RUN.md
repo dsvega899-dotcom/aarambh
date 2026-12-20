@@ -5,7 +5,7 @@ subject**: all chapters, advanced notes, diagrams where they help, and practice 
 The owner approved **auto-publishing**: when the build passes, push to `main` without waiting for a reply.
 
 ## 1. Pick the subject
-- Run `python3 tools/next_subject.py --claim`. It prints the next subject slug with no chapters yet, keeping all
+- Run `python3 tools/next_subject.py --claim`. It prints an unfinished subject (one without a COMPLETE file) first, otherwise the next subject with no chapters, keeping all
   departments moving together, and records a claim in `ops/claims.json`.
 - **Immediately** commit and push just `ops/claims.json` ("Claim <slug>") so an overlapping run picks another subject.
   If the push is rejected, `git pull --rebase`, run the picker again with `--claim`, and push again.
@@ -21,6 +21,28 @@ The owner approved **auto-publishing**: when the build passes, push to `main` wi
 - MBBS: follow the NMC CBME competency-based topics for that subject/unit; 8–15 chapters.
 - Personality Development: 6–10 practical chapters.
 - Aim for **6 to 16 chapters**. Never invent chapters that are not in the syllabus.
+
+## 2b. COMPLETE AND DETAILED — the owner's rule (21 Dec 2026: students complained about "only selected topics")
+Every chapter must cover the WHOLE chapter, never a selection. Students must be able to study from these notes alone.
+- **School (CBSE/NCERT):** open the current NCERT chapter (ncert.nic.in textbook PDFs) and follow it section by section.
+  Use the NCERT section numbers and headings (e.g. "## 2.3 ..."), in NCERT order, and cover EVERY section and
+  sub-section: every definition, concept, law/theorem/formula (with derivation where the NCERT derives it), every
+  solved example worked fully, every table, every box/"Do you know", every in-text question, every activity (what to
+  do and what it shows), every map/diagram explained. History/Pol Sci/Geography/Sociology/Economics: every theme,
+  source, date, person, case study and data point in the chapter. Nothing in the NCERT chapter may be missing.
+- Start each school chapter with "## Chapter coverage": a checklist of every NCERT section number and title, each
+  ticked ✅ only after you wrote it. Before committing, re-open the NCERT chapter and compare: if any section,
+  example or exercise is missing, add it.
+- Add "## NCERT exercise solutions": EVERY end-of-chapter NCERT exercise question (including additional/exemplar
+  where the NCERT book has them) with a complete, correct answer written in board-exam style. Numericals fully worked.
+- Then the usual Think deeper, Practice questions + Answers, PYQs (official only), mind map (non-school only).
+- Other departments: cover every topic of the official syllabus for that chapter, with the same "## Chapter coverage" checklist.
+- Depth beats speed. If you cannot finish ALL chapters of the subject at full detail in this run, finish as many
+  chapters as you can COMPLETELY (in order), build, commit "Chapters: <subject> (part: chapters 1–n)" and push.
+  Do NOT create the COMPLETE file; the next run continues this subject automatically (next_subject.py picks
+  unfinished subjects first). Never publish a half-written chapter.
+- Only when every chapter of the syllabus is written and checked: create `content/chapters/<slug>/COMPLETE`
+  (one line: "Complete: <n> chapters, checked against NCERT/syllabus on <date>") in the same commit.
 
 ## 3. Write each chapter
 File: `content/chapters/<subject-slug>/NN-<chapter-slug>.md` (NN = 01, 02, … no gaps; chapter-slug lowercase-with-hyphens)
@@ -66,7 +88,7 @@ Quality rules (non-negotiable):
 4. Append the slug and chapter count to `ops/progress.json` (create if missing) in the same commit.
 
 ## 6. Report
-Send one short message (SendUserMessage): subject finished, number of chapters and diagrams, link
+Send one short message (SendUserMessage): subject finished (or "part done, continues next run" with chapters done/total), number of chapters and diagrams, link
 `https://dsvega899-dotcom.github.io/aarambh/subjects/<slug>/`, and how many subjects remain
 (`python3 tools/next_subject.py --count`).
 
