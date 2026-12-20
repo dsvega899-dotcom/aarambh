@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" font-family="Arial, sans-serif" font-size="13">
+<rect width="560" height="280" fill="#fff"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#e03131"/></marker></defs>
+<line x1="20" y1="150" x2="520" y2="150" stroke="#868e96" stroke-dasharray="5 4"/>
+<path d="M500 40 Q470 150 500 260" fill="none" stroke="#1c7ed6" stroke-width="4"/>
+<g fill="#212529"><circle cx="280" cy="150" r="3.5"/><circle cx="390" cy="150" r="3.5"/><circle cx="488" cy="150" r="3"/></g>
+<g text-anchor="middle" fill="#212529"><text x="280" y="170">C</text><text x="390" y="170">F</text><text x="498" y="170">P</text></g>
+<line x1="150" y1="150" x2="150" y2="90" stroke="#2f9e44" stroke-width="3" marker-end="url(#a)"/>
+<text x="150" y="80" text-anchor="middle" fill="#2f9e44" font-weight="bold">Object (beyond C)</text>
+<g stroke="#e03131" stroke-width="2" fill="none">
+<line x1="150" y1="90" x2="483" y2="90" marker-end="url(#a)"/><line x1="483" y1="90" x2="356" y2="172" marker-end="url(#a)"/>
+<line x1="150" y1="90" x2="478" y2="172" marker-end="url(#a)"/><line x1="478" y1="172" x2="358" y2="172" marker-end="url(#a)"/>
+</g>
+<line x1="356" y1="150" x2="356" y2="172" stroke="#7048e8" stroke-width="3"/>
+<text x="330" y="200" text-anchor="middle" fill="#7048e8" font-weight="bold">Image: between F and C,</text>
+<text x="330" y="216" text-anchor="middle" fill="#7048e8">real, inverted, diminished</text>
+<text x="20" y="270" fill="#868e96" font-size="11">Ray 1: parallel to the axis, reflects through F. Ray 2: through F, reflects parallel to the axis.</text>
+</svg>

@@ -47,6 +47,7 @@ GENERATED = ["index.html", "404.html", "assets", "notes", "subjects", "school", 
 
 ESC = lambda s: html.escape(str(s or ""), quote=True)
 REVIEWS = {}
+CHAPTERS = {}
 ASSET_V = ""
 ID_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 
@@ -159,6 +160,9 @@ def split_row(line):
     return [c.strip() for c in line.strip().strip("|").split("|")]
 
 
+DIAGRAM_RE = re.compile(r"^!\[([^\]\n]+)\]\((diagrams/[a-z0-9-]+/[a-z0-9-]+\.svg)\)$")
+
+
 def markdown(src):
     """Return (html, toc) where toc is a list of (level, id, text) for ## and ### headings."""
     lines, i, out, toc, used = src.split("\n"), 0, [], [], set()
@@ -177,6 +181,12 @@ def markdown(src):
             continue
         if HR_RE.match(line):
             out.append("<hr>")
+            i += 1
+            continue
+        fig = DIAGRAM_RE.match(line.strip())
+        if fig:
+            out.append('<figure class="diagram"><img src="__ROOT__assets/%s" alt="%s" loading="lazy"><figcaption>%s</figcaption></figure>'
+                       % (ESC(fig.group(2)), ESC(fig.group(1)), inline(fig.group(1))))
             i += 1
             continue
         h = re.match(r"^(#{1,4})\s+(.*)$", line)
@@ -259,8 +269,10 @@ def kind_label(kind):
     return "Important questions" if kind == "question" else "Notes"
 
 
-def n_label(n):
-    return "Notes coming soon" if not n else f"{n} {'entry' if n == 1 else 'entries'}"
+def n_label(n, slug=None):
+    c = len(CHAPTERS.get(slug, [])) if slug else 0
+    parts = ([f"{c} chapters"] if c else []) + ([f"{n} {'entry' if n == 1 else 'entries'}"] if n else [])
+    return " · ".join(parts) if parts else "Notes coming soon"
 
 
 def exam_label(exam):
@@ -541,7 +553,7 @@ def build_school(cfg, entries):
                 f'<span class="subj-ico" aria-hidden="true">{FEEL.get(s["slug"], ("📚",))[0]}</span>'
                 f'<span class="subj-paper">{ESC(s["paper"])}{tag}</span>'
                 f'<span class="subj-name">{ESC(s.get("short", s["name"]))}</span><span class="subj-blurb">{ESC(s.get("blurb",""))}</span>'
-                f'<span class="subj-n">{n_label(n)}</span></a>')
+                f'<span class="subj-n">{n_label(n, s["slug"])}</span></a>')
         panels.append(f'<section class="cls-panel" id="class-{k}" data-cls="{k}"><h2>Class {k}</h2>{chips}<div class="subj-grid">{"".join(cards)}</div></section>')
     body = f"""<div class="wrap page-head">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>School</span></nav>
@@ -572,7 +584,7 @@ def build_dept_page(cfg, entries, key):
     for g, subs in groups.items():
         items = "".join(
             f'<a class="subj" style="--c:{s.get("color","")}" href="{root}subjects/{s["slug"]}/"><span class="subj-ico" aria-hidden="true">{FEEL.get(s["slug"], ("📚",))[0]}</span><span class="subj-paper">{ESC(s["paper"])}</span>'
-            f'<span class="subj-name">{ESC(s["name"])}</span><span class="subj-blurb">{ESC(s.get("blurb",""))}</span><span class="subj-n">{n_label(counts.get(s["slug"],0))}</span></a>' for s in subs)
+            f'<span class="subj-name">{ESC(s["name"])}</span><span class="subj-blurb">{ESC(s.get("blurb",""))}</span><span class="subj-n">{n_label(counts.get(s["slug"],0), s["slug"])}</span></a>' for s in subs)
         blocks.append(f'<section class="subj-group" data-group="{ESC(g)}"><h2>{ESC(g)}</h2><div class="subj-grid">{items}</div></section>')
     n = sum(len(v) for v in groups.values())
     body = f'''<div class="wrap page-head">
@@ -619,7 +631,7 @@ def build_subjects_index(cfg, entries):
     for g, subs in groups.items():
         items = "".join(
             f'<a class="subj" style="--c:{s.get("color","")}" href="{root}subjects/{s["slug"]}/"><span class="subj-ico" aria-hidden="true">{FEEL.get(s["slug"], ("📚",))[0]}</span><span class="subj-paper">{ESC(s["paper"])}</span>'
-            f'<span class="subj-name">{ESC(s["name"])}</span><span class="subj-blurb">{ESC(s.get("blurb",""))}</span><span class="subj-n">{n_label(counts.get(s["slug"],0))}</span></a>' for s in subs)
+            f'<span class="subj-name">{ESC(s["name"])}</span><span class="subj-blurb">{ESC(s.get("blurb",""))}</span><span class="subj-n">{n_label(counts.get(s["slug"],0), s["slug"])}</span></a>' for s in subs)
         blocks.append(f'<section class="subj-group"><h2>{ESC(g)}</h2><div class="subj-grid">{items}</div></section>')
     body = f"""<div class="wrap page-head">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><a href="{root}departments/">Departments</a><span>/</span><span>UPSC</span></nav>
@@ -792,7 +804,7 @@ def build_subject(cfg, subj, entries):
             return ""
         return f'<section class="sub-sec"><h2>{title} <span class="n">{len(items)}</span></h2><div class="grid">{"".join(entry_card(cfg, e, root) for e in items)}</div></section>'
 
-    content = block("Notes", notes) + block("Important questions", qs)
+    content = chapters_block(subj, CHAPTERS.get(subj["slug"], []), root) + block("Notes", notes) + block("Important questions", qs)
     if not content:
         content = '<section class="sub-sec"><p class="empty">Notes for this subject are being added. Check back soon.</p></section>'
     intro_path = os.path.join(ROOT, "content", "subjects", subj["slug"] + ".md")
@@ -856,10 +868,161 @@ def build_subject(cfg, subj, entries):
                            slug=subj["slug"], name=subj["name"], color=subj.get("color", "#36e2ff"), icon=icon))
 
 
+# ---------------------------------------------------------------- chapters (content/chapters/<subject>/NN-name.md)
+def load_chapters(cfg):
+    base = os.path.join(ROOT, "content", "chapters")
+    out, problems = {}, []
+    if not os.path.isdir(base):
+        return out, problems
+    for subj in sorted(os.listdir(base)):
+        folder = os.path.join(base, subj)
+        if not os.path.isdir(folder):
+            continue
+        if subj not in cfg["subject_map"]:
+            problems.append(f"content/chapters/{subj}: no such subject in config.json")
+            continue
+        for name in sorted(os.listdir(folder)):
+            if not name.endswith(".md"):
+                continue
+            where = f"content/chapters/{subj}/{name}"
+            m = re.match(r"^(\d{2})-([a-z0-9-]+)\.md$", name)
+            if not m:
+                problems.append(f"{where}: file name must look like 01-chapter-name.md")
+                continue
+            with open(os.path.join(folder, name), encoding="utf-8") as f:
+                raw = f.read()
+            fm = re.match(r"^---\n(.*?)\n---\n(.*)$", raw, re.S)
+            if not fm:
+                problems.append(f"{where}: missing front matter")
+                continue
+            meta = {}
+            for line in fm.group(1).split("\n"):
+                if ":" in line:
+                    k, v = line.split(":", 1)
+                    meta[k.strip()] = v.strip()
+            body = fm.group(2).strip()
+            if not meta.get("title"):
+                problems.append(f"{where}: title is required")
+            if len(body) < 600:
+                problems.append(f"{where}: chapter body is too short ({len(body)} characters)")
+            if "## Practice questions" not in body:
+                problems.append(f"{where}: needs a '## Practice questions' section")
+            for d in DIAGRAM_REF.findall(body):
+                if not os.path.exists(os.path.join(ROOT, "content", d)):
+                    problems.append(f"{where}: diagram {d} not found in content/")
+            out.setdefault(subj, []).append({"subject": subj, "num": int(m.group(1)), "slug": m.group(2),
+                                             "title": meta.get("title", m.group(2)), "summary": meta.get("summary", ""),
+                                             "body": body})
+    for subj, chs in out.items():
+        nums = [c["num"] for c in chs]
+        if nums != list(range(1, len(chs) + 1)):
+            problems.append(f"content/chapters/{subj}: chapters must be numbered 01, 02, 03 … without gaps")
+    return out, problems
+
+
+DIAGRAM_REF = re.compile(r"\]\((diagrams/[a-z0-9-]+/[a-z0-9-]+\.svg)\)")
+SVG_BAD = re.compile(r"<script|\bon[a-z]+\s*=|javascript:|<foreignObject|<iframe|<image[^>]+href=\"http", re.I)
+
+
+def check_diagrams():
+    problems = []
+    base = os.path.join(ROOT, "content", "diagrams")
+    if not os.path.isdir(base):
+        return problems
+    for dirpath, _, files in os.walk(base):
+        for name in files:
+            path = os.path.join(dirpath, name)
+            rel = os.path.relpath(path, ROOT)
+            if not name.endswith(".svg"):
+                problems.append(f"{rel}: only .svg diagrams are allowed")
+                continue
+            with open(path, encoding="utf-8") as f:
+                svg = f.read()
+            if not svg.lstrip().startswith("<svg") or SVG_BAD.search(svg):
+                problems.append(f"{rel}: diagram must be a plain <svg> with no scripts, event handlers or external links")
+    return problems
+
+
+def chapter_toc(toc):
+    if len([t for t in toc if t[0] == 2]) < 3:
+        return ""
+    return '<nav class="toc" aria-label="In this chapter"><p>In this chapter</p><ol>%s</ol></nav>' % "".join(
+        f'<li class="toc-{lvl}"><a href="#{hid}">{ESC(txt)}</a></li>' for lvl, hid, txt in toc if lvl == 2)
+
+
+def build_chapter(cfg, subj, ch, prev_c, next_c, total):
+    root = "../../../"
+    html, toc = markdown(ch["body"])
+    html = html.replace("__ROOT__", root)
+    base = f'{root}subjects/{subj["slug"]}/'
+    pn = '<nav class="pn" aria-label="Chapters">%s%s</nav>' % (
+        f'<a class="pn-prev" href="{base}{prev_c["slug"]}/"><span>Chapter {prev_c["num"]}</span>{ESC(prev_c["title"])}</a>' if prev_c else "<span></span>",
+        f'<a class="pn-next" href="{base}{next_c["slug"]}/"><span>Chapter {next_c["num"]}</span>{ESC(next_c["title"])}</a>' if next_c else "")
+    minutes = max(1, round(len(plain(ch["body"]).split()) / 200))
+    body = f"""<article class="entry entry--note chapter" style="--c:{subj.get('color','')}">
+  <div class="wrap entry-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><a href="{base}">{ESC(subj['name'])}</a><span>/</span><span>Chapter {ch['num']}</span></nav>
+    <p class="eyebrow"><span class="kind">Chapter {ch['num']} of {total}</span> · {ESC(subj.get('paper',''))}</p>
+    <h1>{ESC(ch['title'])}</h1>
+    <p class="entry-meta"><span class="rt">{minutes} min read</span> · Notes, diagrams and practice questions</p>
+    <div class="entry-actions">
+      <button class="btn" type="button" data-print>⬇ Download this chapter (PDF)</button>
+      <a class="btn btn--quiet" href="{base}all/">⬇ Whole subject (PDF)</a>
+      <button class="btn btn--quiet" type="button" data-share>Copy link</button>
+    </div>
+  </div>
+  <div class="wrap entry-grid">
+    {chapter_toc(toc)}
+    <div class="sheet"><div class="prose">
+{html}
+    </div></div>
+  </div>
+  <div class="wrap">{pn}</div>
+</article>"""
+    desc = (ch["summary"] or plain(ch["body"], 155))[:160]
+    return page(cfg, path=f'subjects/{subj["slug"]}/{ch["slug"]}/', title=f'{ch["title"]} · {subj["name"]}',
+                description=desc, body=body, depth=3, og_type="article", body_class="is-entry is-chapter")
+
+
+def build_subject_all(cfg, subj, chs):
+    root = "../../../"
+    parts = []
+    for ch in chs:
+        html, _ = markdown(ch["body"])
+        html = html.replace("__ROOT__", root)
+        parts.append(f'<section class="sheet all-ch" id="ch-{ch["num"]}"><p class="eyebrow">Chapter {ch["num"]}</p><h2 class="all-title">{ESC(ch["title"])}</h2><div class="prose">{html}</div></section>')
+    contents = "".join(f'<li><a href="#ch-{c["num"]}">{ESC(c["title"])}</a></li>' for c in chs)
+    body = f"""<article class="entry entry--note all-book" style="--c:{subj.get('color','')}">
+  <div class="wrap entry-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><a href="{root}subjects/{subj['slug']}/">{ESC(subj['name'])}</a><span>/</span><span>All chapters</span></nav>
+    <p class="eyebrow">Complete notes · {len(chs)} chapters</p>
+    <h1>{ESC(subj['name'])}: all chapters</h1>
+    <p class="entry-meta">Every chapter on one page, ready to save as a single PDF.</p>
+    <div class="entry-actions"><button class="btn" type="button" data-print>⬇ Download whole subject (PDF)</button></div>
+  </div>
+  <div class="wrap"><nav class="sheet all-contents" aria-label="Contents"><h2>Contents</h2><ol>{contents}</ol></nav>{''.join(parts)}</div>
+</article>"""
+    return page(cfg, path=f'subjects/{subj["slug"]}/all/', title=f'{subj["name"]}: complete notes (all chapters)',
+                description=f'All {len(chs)} chapters of {subj["name"]} with notes, diagrams and practice questions.',
+                body=body, depth=3, body_class="is-entry is-all")
+
+
+def chapters_block(subj, chs, root):
+    if not chs:
+        return ""
+    items = "".join(
+        f'<a class="ch-row" href="{root}subjects/{subj["slug"]}/{c["slug"]}/"><span class="ch-n">{c["num"]:02d}</span>'
+        f'<span class="ch-t">{ESC(c["title"])}</span><span class="ch-go">Read →</span></a>' for c in chs)
+    return (f'<section class="sub-sec chapters"><div class="ch-head"><h2>Chapters <span class="n">{len(chs)}</span></h2>'
+            f'<a class="btn" href="{root}subjects/{subj["slug"]}/all/">⬇ Download all chapters (PDF)</a></div>'
+            f'<div class="ch-list">{items}</div></section>')
+
+
 def build_entry(cfg, e, prev_e, next_e):
     root = "../../"
     subj = cfg["subject_map"].get(e["subject"], {"name": e["subject"], "paper": "", "slug": e["subject"]})
     body_html, toc = markdown(e["body"])
+    body_html = body_html.replace("__ROOT__", root)
     toc_html = ""
     if len([t for t in toc if t[0] == 2]) >= 3:
         toc_html = '<nav class="toc" aria-label="On this page"><p>On this page</p><ol>%s</ol></nav>' % "".join(
@@ -1291,6 +1454,13 @@ def build(check=False):
     shutil.copytree(STATIC, os.path.join(OUT, "assets"))
     open(os.path.join(OUT, ".nojekyll"), "w").close()
 
+    CHAPTERS.clear()
+    chs_all, chproblems = load_chapters(cfg)
+    problems += chproblems + check_diagrams()
+    CHAPTERS.update(chs_all)
+    dsrc = os.path.join(ROOT, "content", "diagrams")
+    if os.path.isdir(dsrc):
+        shutil.copytree(dsrc, os.path.join(OUT, "assets", "diagrams"))
     write("index.html", build_home(cfg, entries))
     write("subjects/index.html", build_subjects_index(cfg, entries))
     write("school/index.html", build_school(cfg, entries))
@@ -1301,7 +1471,7 @@ def build(check=False):
     write("subjects.json", json.dumps([{
         "slug": s["slug"], "name": s["name"], "short": s.get("short", s["name"]), "icon": FEEL.get(s["slug"], ("📚",))[0],
         "color": s.get("color", "#ff9f1c"), "dept": s.get("dept", "upsc"), "group": s["group"], "klass": s.get("klass", ""),
-        "streams": s.get("streams", []), "n": counts_all.get(s["slug"], 0)} for s in cfg["subjects"]], ensure_ascii=False))
+        "streams": s.get("streams", []), "n": counts_all.get(s["slug"], 0), "ch": len(CHAPTERS.get(s["slug"], []))} for s in cfg["subjects"]], ensure_ascii=False))
     for key in ("law", "mbbs", "personality"):
         write(key + "/index.html", build_dept_page(cfg, entries, key))
     for s in cfg["subjects"]:
@@ -1311,6 +1481,12 @@ def build(check=False):
         k = same.index(e)
         write("notes/%s/index.html" % e["id"],
               build_entry(cfg, e, same[k - 1] if k > 0 else None, same[k + 1] if k + 1 < len(same) else None))
+    for slug, chs in CHAPTERS.items():
+        subj = cfg["subject_map"][slug]
+        for k, ch in enumerate(chs):
+            write(f"subjects/{slug}/{ch['slug']}/index.html",
+                  build_chapter(cfg, subj, ch, chs[k - 1] if k else None, chs[k + 1] if k + 1 < len(chs) else None, len(chs)))
+        write(f"subjects/{slug}/all/index.html", build_subject_all(cfg, subj, chs))
     write("search/index.html", build_search(cfg))
     write("feedback/index.html", build_feedback(cfg))
     quizzes, qproblems = load_quizzes()
@@ -1331,12 +1507,19 @@ def build(check=False):
               "paper": cfg["subject_map"].get(e["subject"], {}).get("paper", ""),
               "topic": e["topic"], "tags": e["tags"], "updated": e["updated"], "files": len(e["files"]),
               "text": plain(e["body"], 4000)} for e in entries]
+    for slug, chs in CHAPTERS.items():
+        sj = cfg["subject_map"][slug]
+        index += [{"id": f"{slug}/{c['slug']}", "u": f"subjects/{slug}/{c['slug']}/", "title": f"{c['title']} (Chapter {c['num']})",
+                   "kind": "note", "exam": sj.get("dept", "upsc"), "subject": slug, "subjectName": sj["name"], "paper": sj.get("paper", ""),
+                   "topic": f"Chapter {c['num']}", "tags": [], "updated": "", "files": 0, "text": plain(c["body"], 3000)} for c in chs]
     write("search-index.json", json.dumps(index, ensure_ascii=False))
 
     today = dt.date.today().isoformat()
     urls = [("", today), ("subjects/", today), ("school/", today), ("departments/", today), ("law/", today), ("mbbs/", today), ("personality/", today), ("search/", today), ("feedback/", today), ("about/", today), ("privacy/", today), ("quiz/", today), ("notices/", today)]
     urls += [("subjects/%s/" % s["slug"], today) for s in cfg["subjects"]]
     urls += [("notes/%s/" % e["id"], e["updated"] or e["date"]) for e in entries]
+    for slug, chs in CHAPTERS.items():
+        urls += [("subjects/%s/%s/" % (slug, c["slug"]), today) for c in chs] + [("subjects/%s/all/" % slug, today)]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sm += ["  <url><loc>%s</loc><lastmod>%s</lastmod></url>" % (ESC(cfg["base_url"] + "/" + u), d) for u, d in urls]
     sm.append("</urlset>")

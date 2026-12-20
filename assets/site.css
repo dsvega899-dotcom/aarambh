@@ -1298,3 +1298,32 @@ html.intro-on .masthead,html.intro-on main,html.intro-on footer{visibility:hidde
 .dept-chips{margin-top:22px}
 }
 @media screen{.ob-many .ob-chip{width:42px;height:42px;font-size:19px}@media (max-width:899px){.ob-many .ob-chip{width:32px;height:32px;font-size:15px}}}
+
+/* ===================================================================== CHAPTERS, DIAGRAMS, DOWNLOADS */
+.diagram{margin:26px 0;text-align:center}
+.diagram img{max-width:100%;height:auto;border-radius:12px;background:#fff;padding:14px;box-shadow:0 0 0 1px var(--rule)}
+.diagram figcaption{margin-top:8px;font:500 13.5px/1.45 var(--ui);color:var(--soft)}
+@media screen{
+.ch-head{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:18px}
+.ch-head h2{margin:0}
+.ch-list{display:grid;gap:10px}
+.ch-row{display:flex;align-items:center;gap:16px;padding:14px 18px;border-radius:14px;text-decoration:none;background:var(--card,#0c1222);
+  border:1px solid var(--rule);transition:transform .2s,border-color .2s,box-shadow .2s}
+.ch-row:hover{transform:translateX(4px);border-color:var(--g,var(--neon2,#36e2ff));box-shadow:0 0 20px color-mix(in srgb,var(--c,#36e2ff) 30%,transparent)}
+.ch-n{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font:400 20px var(--display);color:#fff;
+  background:color-mix(in srgb,var(--c,#36e2ff) 30%,#0b1020);box-shadow:0 0 14px color-mix(in srgb,var(--c,#36e2ff) 40%,transparent)}
+.ch-t{flex:1;color:#fff;font:600 16px/1.35 var(--ui)}
+.ch-go{color:var(--soft);font:600 13px var(--ui)}
+.all-contents ol{columns:2;column-gap:30px}
+.all-ch{margin-top:28px}
+.all-title{font-size:clamp(26px,3.6vw,36px);color:#fff;margin:4px 0 14px}
+@media (max-width:640px){.all-contents ol{columns:1}.ch-go{display:none}}
+}
+@media print{
+  .diagram img{box-shadow:none;padding:0;max-height:9cm}
+  .diagram{break-inside:avoid}
+  .all-ch{break-before:page}
+  .all-contents{break-after:page}
+  .ch-head .btn,.entry-actions,.pn,.toc,.lvl-chip,.bell{display:none!important}
+}
+@media print{.entry-head h1{background:none!important;-webkit-text-fill-color:#000!important;color:#000!important}.all-title{color:#000!important}}

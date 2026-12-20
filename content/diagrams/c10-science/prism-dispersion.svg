@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 240" font-family="Arial, sans-serif" font-size="13">
+<rect width="520" height="240" fill="#fff"/>
+<polygon points="200,40 120,200 280,200" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2.5"/>
+<line x1="20" y1="150" x2="165" y2="122" stroke="#495057" stroke-width="3"/>
+<text x="20" y="140" fill="#495057" font-weight="bold">White light</text>
+<g stroke-width="3"><line x1="165" y1="122" x2="232" y2="128" stroke="#adb5bd"/>
+<line x1="232" y1="128" x2="480" y2="70" stroke="#e03131"/><line x1="232" y1="128" x2="480" y2="90" stroke="#f76707"/>
+<line x1="232" y1="128" x2="480" y2="110" stroke="#fab005"/><line x1="232" y1="128" x2="480" y2="130" stroke="#40c057"/>
+<line x1="232" y1="128" x2="480" y2="150" stroke="#1c7ed6"/><line x1="232" y1="128" x2="480" y2="170" stroke="#364fc7"/>
+<line x1="232" y1="128" x2="480" y2="190" stroke="#7048e8"/></g>
+<g font-size="12"><text x="486" y="74" fill="#e03131">Red</text><text x="486" y="194" fill="#7048e8">Violet</text></g>
+<text x="200" y="225" text-anchor="middle" fill="#495057">Glass prism: violet bends the most, red the least (VIBGYOR)</text>
+</svg>

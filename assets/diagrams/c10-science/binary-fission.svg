@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 160" font-family="Arial, sans-serif" font-size="12">
+<rect width="560" height="160" fill="#fff"/>
+<g fill="#d3f9d8" stroke="#2f9e44" stroke-width="2">
+<ellipse cx="70" cy="70" rx="45" ry="32"/>
+<ellipse cx="200" cy="70" rx="58" ry="30"/>
+<path d="M300 70 C300 40 340 40 360 55 C380 40 420 40 420 70 C420 100 380 100 360 85 C340 100 300 100 300 70 z"/>
+<ellipse cx="480" cy="45" rx="38" ry="26"/><ellipse cx="480" cy="105" rx="38" ry="26"/>
+</g>
+<g fill="#2f9e44"><circle cx="70" cy="70" r="9"/><ellipse cx="185" cy="70" rx="12" ry="8"/><circle cx="222" cy="70" r="7"/><circle cx="330" cy="70" r="8"/><circle cx="392" cy="70" r="8"/><circle cx="480" cy="45" r="8"/><circle cx="480" cy="105" r="8"/></g>
+<g text-anchor="middle" fill="#212529"><text x="70" y="130">(a) Parent cell</text><text x="200" y="130">(b) Nucleus divides</text><text x="360" y="130">(c) Cytoplasm divides</text><text x="480" y="150">(d) Two daughter cells</text></g>
+<text x="280" y="16" text-anchor="middle" fill="#495057" font-size="13">Binary fission in Amoeba</text>
+</svg>

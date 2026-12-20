@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 340" font-family="Arial, sans-serif" font-size="14">
+<rect width="360" height="340" fill="#fff"/>
+<defs><linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03131"/><stop offset="1" stop-color="#fab005"/></linearGradient></defs>
+<rect x="30" y="20" width="22" height="300" rx="6" fill="url(#r)"/>
+<text x="20" y="14" fill="#c92a2a" font-size="12" font-weight="bold">Most reactive</text>
+<text x="20" y="336" fill="#e67700" font-size="12" font-weight="bold">Least reactive</text>
+<g fill="#212529">
+<text x="70" y="38">K   Potassium</text><text x="70" y="60">Na  Sodium</text><text x="70" y="82">Ca  Calcium</text><text x="70" y="104">Mg  Magnesium</text>
+<text x="70" y="126">Al  Aluminium</text><text x="70" y="148">Zn  Zinc</text><text x="70" y="170">Fe  Iron</text><text x="70" y="192">Pb  Lead</text>
+<text x="70" y="214" fill="#1c7ed6" font-weight="bold">[H]  Hydrogen</text>
+<text x="70" y="236">Cu  Copper</text><text x="70" y="258">Hg  Mercury</text><text x="70" y="280">Ag  Silver</text><text x="70" y="302">Au  Gold</text>
+</g>
+<g fill="#495057" font-size="11"><text x="230" y="60">Electrolysis</text><text x="230" y="74">of molten ores</text>
+<text x="230" y="165">Reduction with</text><text x="230" y="179">carbon</text>
+<text x="230" y="250">Found free or</text><text x="230" y="264">by heating alone</text></g>
+<g stroke="#adb5bd"><line x1="220" y1="30" x2="220" y2="130"/><line x1="220" y1="140" x2="220" y2="198"/><line x1="220" y1="226" x2="220" y2="306"/></g>
+</svg>

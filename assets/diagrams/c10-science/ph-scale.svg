@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 170" font-family="Arial, sans-serif" font-size="13">
+<rect width="560" height="170" fill="#fff"/>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#e03131"/><stop offset=".25" stop-color="#f76707"/><stop offset=".45" stop-color="#fab005"/><stop offset=".5" stop-color="#40c057"/><stop offset=".7" stop-color="#1c7ed6"/><stop offset="1" stop-color="#7048e8"/></linearGradient></defs>
+<rect x="20" y="40" width="520" height="34" rx="6" fill="url(#g)"/>
+<g fill="#212529" text-anchor="middle">
+<text x="20" y="92">0</text><text x="57" y="92">1</text><text x="94" y="92">2</text><text x="131" y="92">3</text><text x="168" y="92">4</text><text x="206" y="92">5</text><text x="243" y="92">6</text><text x="280" y="92" font-weight="bold">7</text><text x="317" y="92">8</text><text x="354" y="92">9</text><text x="391" y="92">10</text><text x="429" y="92">11</text><text x="466" y="92">12</text><text x="503" y="92">13</text><text x="540" y="92">14</text>
+</g>
+<text x="20" y="28" font-weight="bold" fill="#c92a2a">← more acidic</text>
+<text x="280" y="28" text-anchor="middle" font-weight="bold" fill="#2b8a3e">Neutral</text>
+<text x="540" y="28" text-anchor="end" font-weight="bold" fill="#5f3dc4">more basic →</text>
+<g fill="#495057" font-size="12">
+<text x="40" y="118">Gastric juice (~1.2)</text><text x="40" y="136">Lemon juice (~2.2)</text>
+<text x="230" y="118">Pure water (7)</text><text x="230" y="136">Blood (~7.4)</text>
+<text x="400" y="118">Milk of magnesia (~10)</text><text x="400" y="136">Sodium hydroxide (~14)</text>
+</g>
+<text x="280" y="160" text-anchor="middle" fill="#868e96" font-size="11">Approximate values</text>
+</svg>

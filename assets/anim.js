@@ -213,7 +213,7 @@
         if (!hits.length) { list.appendChild(el("p", "sx-cap", "No quick matches. Press Enter to search everything.")); open(true); return; }
         hits.forEach(function (h) {
           add(h.e.kind === "question" ? "❓" : "📘", h.e.title, h.e.subjectName + (h.e.kind === "question" ? " · Important questions" : " · Notes"),
-            function () { remember(q); location.href = root + "notes/" + encodeURIComponent(h.e.id) + "/"; }, q);
+            function () { remember(q); location.href = root + (h.e.u ? h.e.u : "notes/" + encodeURIComponent(h.e.id) + "/"); }, q);
         });
         add("🔎", 'See all results for "' + q + '"', "", function () { go(q); });
         open(true);

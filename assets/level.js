@@ -128,7 +128,7 @@
       list.forEach(function (s, i) {
         var a = el("a", "my-tile"); a.href = root + "subjects/" + s.slug + "/"; a.style.setProperty("--c", s.color); a.style.setProperty("--d", Math.min(i, 20) * 25 + "ms");
         a.appendChild(el("span", "my-ico", s.icon)); a.appendChild(el("b", null, s.short));
-        a.appendChild(el("small", null, s.n ? s.n + (s.n === 1 ? " entry" : " entries") : "Notes coming soon"));
+        a.appendChild(el("small", null, s.ch ? s.ch + " chapters" + (s.n ? " · " + s.n + (s.n === 1 ? " entry" : " entries") : "") : s.n ? s.n + (s.n === 1 ? " entry" : " entries") : "Notes coming soon"));
         grid.appendChild(a);
       });
     });

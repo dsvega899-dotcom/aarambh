@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 290" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="290" fill="#fff"/>
+<text x="20" y="30" font-weight="bold">Parents:</text><text x="110" y="30">Tall (TT) × Dwarf (tt)</text>
+<text x="20" y="56" font-weight="bold">F₁:</text><text x="110" y="56">all Tall (Tt)</text>
+<text x="20" y="82" font-weight="bold">F₁ selfed:</text><text x="110" y="82">Tt × Tt</text>
+<g stroke="#495057" stroke-width="1.5"><rect x="160" y="110" width="80" height="50" fill="#fff9db"/><rect x="240" y="110" width="80" height="50" fill="#fff9db"/>
+<rect x="160" y="160" width="80" height="50" fill="#fff9db"/><rect x="240" y="160" width="80" height="50" fill="#ffe8cc"/></g>
+<g text-anchor="middle"><text x="200" y="102" font-weight="bold">T</text><text x="280" y="102" font-weight="bold">t</text>
+<text x="145" y="140" font-weight="bold">T</text><text x="145" y="190" font-weight="bold">t</text>
+<text x="200" y="140">TT</text><text x="280" y="140">Tt</text><text x="200" y="190">Tt</text><text x="280" y="190">tt</text></g>
+<text x="160" y="232" font-size="12" fill="#495057">Male gametes across the top, female gametes down the side</text>
+<text x="20" y="262" font-weight="bold">F₂ phenotype:</text><text x="140" y="262">3 Tall : 1 Dwarf</text>
+<text x="20" y="284" font-weight="bold">F₂ genotype:</text><text x="140" y="284">1 TT : 2 Tt : 1 tt</text>
+</svg>

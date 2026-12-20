@@ -94,7 +94,7 @@
     }
     count.textContent = hits.length + (hits.length === 1 ? " result" : " results");
     results.innerHTML = hits.length ? hits.map(function (e) {
-      return '<a class="card card--' + (e.kind === "question" ? "question" : "note") + '" href="' + root + "notes/" + encodeURIComponent(e.id) + '/">' +
+      return '<a class="card card--' + (e.kind === "question" ? "question" : "note") + '" href="' + root + (e.u ? e.u : "notes/" + encodeURIComponent(e.id) + "/") + '">' +
         '<span class="card-kind">' + (e.kind === "question" ? "Important questions" : "Notes") + "</span>" +
         '<span class="card-title">' + highlight(e.title, terms) + "</span>" +
         '<span class="card-meta">' + highlight(snippet(e.text, terms), terms) + "</span>" +
