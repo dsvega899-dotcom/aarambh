@@ -1556,3 +1556,23 @@ body.is-dhome:has(.th-school) main,body.is-dhome:has(.th-upsc) main,body.is-dhom
 @media print{.safe{border:1px solid #999;background:none}.safe li{color:#000}.safe-f{display:none}}
 
 .rv-priv{margin:8px 0 0;font:500 12.5px var(--ui);color:var(--soft)}
+
+/* ===================================================================== MIND MAP */
+.mm{margin:0 0 26px;padding:16px;border-radius:16px;border:1px solid rgba(54,226,255,.3);
+  background:radial-gradient(600px 220px at 50% 0,rgba(54,226,255,.1),transparent 70%),rgba(255,255,255,.02)}
+.mm-h{margin:0 0 14px;font:800 13px var(--ui);letter-spacing:.06em;color:var(--neon2,#36e2ff)}
+.mm-map{position:relative}
+.mm-core{display:flex;justify-content:center;margin-bottom:22px;position:relative}
+.mm-core span{padding:12px 22px;border-radius:999px;font:800 17px var(--ui);color:#06121f;text-align:center;
+  background:linear-gradient(135deg,#36e2ff,#ff9f1c);box-shadow:0 0 28px rgba(54,226,255,.45);max-width:90%}
+.mm-core::after{content:"";position:absolute;left:50%;top:100%;width:2px;height:22px;background:linear-gradient(#36e2ff,transparent)}
+.mm-br{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.mm-br>li{position:relative;padding:12px 14px;border-radius:14px;border:1px solid color-mix(in srgb,var(--k) 55%,transparent);
+  background:color-mix(in srgb,var(--k) 8%,transparent);animation:rise .5s both}
+.mm-br>li::before{content:"";position:absolute;left:18px;top:-8px;width:12px;height:12px;border-radius:50%;background:var(--k);box-shadow:0 0 10px var(--k)}
+.mm-br>li>b{display:block;font:800 14.5px var(--ui);color:var(--k);margin-bottom:6px}
+.mm-br ul{list-style:none;margin:0;padding:0 0 0 12px;border-left:2px solid color-mix(in srgb,var(--k) 45%,transparent);display:grid;gap:4px}
+.mm-br ul li{font:500 13.5px/1.45 var(--ui);color:#dfe6ff;position:relative}
+.mm-br ul li::before{content:"";position:absolute;left:-12px;top:.7em;width:8px;height:2px;background:color-mix(in srgb,var(--k) 60%,transparent)}
+@media print{.mm{break-inside:avoid;border:1px solid #888;background:none}.mm-core span{background:none;border:2px solid #333;color:#000;box-shadow:none}
+  .mm-br>li{border:1px solid #888;background:none}.mm-br>li>b{color:#000}.mm-br ul li{color:#000}}

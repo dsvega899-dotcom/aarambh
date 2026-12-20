@@ -130,3 +130,16 @@ style answers. Label it clearly as a Prep Library practice paper, not an officia
 Add one item to content/ticker.json (keep valid JSON):
   {"kind": "new", "text": "New: <Subject name> complete · <n> chapters with video solutions", "url": "subjects/<slug>/", "until": "<today + 5 days, YYYY-MM-DD>"}
 Also delete any items whose "until" date has passed. Keep at most 6 "new" items (drop the oldest).
+
+
+## Mind map (every chapter, hand-written)
+Right after the chapter's front matter, write a mind map block (it is drawn at the top of the chapter and in the PDF):
+
+    ::: mindmap
+    - <Main section 1>: <key idea>; <key idea>; <formula or date>; <key term>
+    - <Main section 2>: ...
+    :::
+
+4–8 branches (the chapter's main sections), 2–5 short leaves each (max ~35 characters: key terms, formulas, dates, names,
+causes/effects). It must let a student revise the whole chapter in one look. Without the block the site builds a simpler one
+automatically from the headings, so always write it for long chapters.

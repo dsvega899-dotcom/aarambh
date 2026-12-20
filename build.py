@@ -228,6 +228,12 @@ def markdown(src):
             out.append("<hr>")
             i += 1
             continue
+        if line.strip() == "::: mindmap":   # drawn separately at the top of the chapter
+            i += 1
+            while i < len(lines) and lines[i].strip() != ":::":
+                i += 1
+            i += 1
+            continue
         if line.strip().startswith("::: solve"):
             title = line.strip()[len("::: solve"):].strip()
             i += 1
@@ -1188,7 +1194,7 @@ def build_chapter(cfg, subj, ch, prev_c, next_c, total):
   </div>
   <div class="wrap entry-grid">
     {chapter_toc(toc)}
-    <div class="sheet"><div class="prose">
+    <div class="sheet">{mindmap_html(ch['title'], ch['body'])}<div class="prose">
 {html}
     </div></div>
   </div>
@@ -1210,7 +1216,7 @@ def build_subject_all(cfg, subj, chs):
     for ch in chs:
         html, _ = markdown(ch["body"])
         html = html.replace("__ROOT__", root)
-        parts.append(f'<section class="sheet all-ch" id="ch-{ch["num"]}"><p class="eyebrow">Chapter {ch["num"]}</p><h2 class="all-title">{ESC(ch["title"])}</h2><div class="prose">{html}</div></section>')
+        parts.append(f'<section class="sheet all-ch" id="ch-{ch["num"]}"><p class="eyebrow">Chapter {ch["num"]}</p><h2 class="all-title">{ESC(ch["title"])}</h2>{mindmap_html(ch["title"], ch["body"])}<div class="prose">{html}</div></section>')
     contents = "".join(f'<li><a href="#ch-{c["num"]}">{ESC(c["title"])}</a></li>' for c in chs)
     body = f"""<article class="entry entry--note all-book" style="--c:{subj.get('color','')}">
   <div class="wrap entry-head">
@@ -1241,6 +1247,56 @@ def report_link(cfg, label, cls="btn btn--quiet"):
         return ""
     href = f"{form}?usp=pp_url&{field}=" + quote(f"[MISTAKE] {label}. What is wrong: ", safe="")
     return f'<a class="{cls} btn--report" href="{ESC(href)}" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a>'
+
+
+MM_SKIP = ("think deeper", "practice questions", "previous-year questions", "answers", "common mistakes", "summary", "key terms", "quick revision")
+MM_WEAK = {"the same", "uses", "use", "note", "example", "remember", "important", "not", "only", "both", "always", "never", "true", "false", "yes", "no"}
+MM_COLORS = ["#36e2ff", "#ff9f1c", "#b388ff", "#3ee07a", "#ff5c8a", "#ffd166", "#60a5fa", "#2dd4bf"]
+
+
+def mindmap_data(body):
+    """A hand-written '::: mindmap' block wins; otherwise branches = the chapter's ## sections, leaves = ### headings or key bold terms."""
+    lines = body.split("\n")
+    for i, ln in enumerate(lines):
+        if ln.strip() == "::: mindmap":
+            br = []
+            for t in lines[i + 1:]:
+                t = t.strip()
+                if t == ":::":
+                    break
+                if t.startswith("- ") and ":" in t:
+                    name, leaves = t[2:].split(":", 1)
+                    br.append((name.strip(), [x.strip() for x in leaves.split(";") if x.strip()][:5]))
+            return br
+    br, cur = [], None
+    for ln in lines:
+        if ln.startswith("## "):
+            name = ln[3:].strip()
+            cur = None if name.lower().startswith(MM_SKIP) else (name, [], [])
+            if cur:
+                br.append(cur)
+        elif cur and ln.startswith("### "):
+            cur[1].append(ln[4:].strip())
+        elif cur:
+            for b in re.findall(r"\*\*([^*]{3,38})\*\*", ln):
+                b = b.strip().rstrip(":")
+                if len(b) < 4 or re.match(r"^[₹$€£\d.,\s]+(\s?[a-zA-Z]{0,4})?$", b) or b.lower() in MM_WEAK:
+                    continue
+                if b not in cur[2]:
+                    cur[2].append(b)
+    return [(n, (h or b)[:4]) for n, h, b in br]
+
+
+def mindmap_html(title, body):
+    br = mindmap_data(body)
+    if len(br) < 3:
+        return ""
+    items = "".join(
+        f'<li style="--k:{MM_COLORS[i % len(MM_COLORS)]}"><b>{inline(n)}</b>'
+        + (f'<ul>{"".join(f"<li>{inline(x)}</li>" for x in leaves)}</ul>' if leaves else "") + "</li>"
+        for i, (n, leaves) in enumerate(br[:10]))
+    return (f'<section class="mm" aria-label="Mind map of this chapter"><p class="mm-h">🧠 Mind map · the whole chapter at a glance</p>'
+            f'<div class="mm-map"><div class="mm-core"><span>{ESC(title)}</span></div><ul class="mm-br">{items}</ul></div></section>')
 
 
 def chapters_block(subj, chs, root):
