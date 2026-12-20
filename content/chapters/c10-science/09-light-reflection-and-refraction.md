@@ -74,34 +74,42 @@ The **New Cartesian Sign Convention**: measure distances from the pole; distance
 
 *Example:* A convex lens has f = 20 cm, and an object is placed 30 cm away (u = −30 cm). Then 1/v = 1/f + 1/u = 1/20 − 1/30 = 1/60, so **v = +60 cm**. m = 60/(−30) = **−2**: a real, inverted image twice the size. Power = 1/0.2 = **+5 D**.
 
-## Think deeper: analytical questions
+## Think deeper: short and long answers
 
-**Q1 (Numerical).** An object 5 cm high is placed 20 cm in front of a convex lens of focal length 10 cm. Find the position, size and nature of the image.
+### Short answer questions (3 marks each)
+
+**Q1.** An object 5 cm high is placed 20 cm in front of a convex lens of focal length 10 cm. Find the position, size and nature of the image.
 
 ::: solve
-Step: Write the values with signs: u = −20 cm, f = +10 cm, h = +5 cm.
-Step: Lens formula: 1/v − 1/u = 1/f, so 1/v = 1/f + 1/u = 1/10 − 1/20 = 1/20. So v = +20 cm.
-Step: Magnification m = v/u = 20/(−20) = −1. Image height h′ = m × h = −5 cm.
-Step: v is positive, so the image is on the other side of the lens; m is −1, so it is inverted and the same size.
-Answer: At 20 cm behind the lens (at 2F), 5 cm high, real and inverted, the same size as the object.
+Step: Write the values with signs: u = −20 cm, f = +10 cm, h = 5 cm.
+Step: Lens formula: 1/v = 1/f + 1/u = 1/10 − 1/20 = 1/20, so v = +20 cm.
+Step: Magnification m = v ÷ u = 20 ÷ (−20) = −1, so the image height is −5 cm.
+Step: Positive v means the image is behind the lens; m = −1 means inverted and the same size.
+Answer: Using the lens formula 1/v − 1/u = 1/f with u = −20 cm and f = +10 cm, we get 1/v = 1/10 − 1/20 = 1/20, so v = +20 cm. The magnification is m = v/u = −1, so the image height is −5 cm. The image is formed 20 cm behind the lens, at 2F₂. It is real, inverted and the same size as the object (5 cm high).
 :::
 
-**Q2 (Analytical).** A dentist uses a concave mirror. Where must the tooth be placed, and why?
+**Q2.** Two lenses of power +3.5 D and −2.5 D are placed in contact. Find the power and focal length of the combination, and state its nature.
 
 ::: solve
-Step: The dentist needs a larger, upright view of the tooth.
-Step: A concave mirror gives an enlarged, erect (virtual) image only when the object is between the pole P and the focus F.
-Step: For all other positions, the image is real and inverted.
-Answer: Between P and F, which gives an enlarged, erect image.
+Step: Powers of lenses in contact add: P = +3.5 + (−2.5) = +1.0 D.
+Step: Focal length f = 1 ÷ P = 1 m = 100 cm.
+Step: The power is positive, so the combination is converging.
+Answer: For lenses in contact, the powers add: P = +3.5 D + (−2.5 D) = +1.0 D. The focal length is f = 1/P = 1/1.0 = 1 m, that is 100 cm. Since the power is positive, the combination behaves like a convex lens and is converging.
 :::
 
-**Q3 (Numerical).** Two lenses of power +3.5 D and −2.5 D are placed in contact. Find the power and focal length of the combination, and say whether it is converging or diverging.
+### Long answer question (5 marks)
+
+**Q3.** Describe the images formed by a concave mirror for different positions of the object, and explain three uses of concave mirrors.
 
 ::: solve
-Step: Powers in contact add: P = +3.5 + (−2.5) = +1.0 D.
-Step: Focal length f = 1/P = 1/1.0 = 1 m = 100 cm.
-Step: The power is positive, so the combination acts as a convex (converging) lens.
-Answer: P = +1 D, f = 100 cm, converging.
+Step: Object at infinity: image at F, highly diminished, real and inverted.
+Step: Object beyond C: image between F and C, diminished. At C: image at C, same size.
+Step: Object between C and F: image beyond C, enlarged. At F: image at infinity.
+Step: Object between P and F: image behind the mirror, enlarged, virtual and erect.
+Step: Uses: torches and headlights (bulb at F), shaving and dental mirrors (object between P and F), solar furnaces.
+Answer: A concave mirror forms different images depending on where the object is. For an object at infinity, the image is formed at the focus F; it is highly diminished, real and inverted. For an object beyond the centre of curvature C, the image lies between F and C and is diminished, real and inverted. For an object at C, the image is at C and is the same size, real and inverted.
+Answer: For an object between C and F, the image is formed beyond C; it is enlarged, real and inverted. For an object at F, the image is formed at infinity and is highly enlarged. For an object between the pole P and F, the image is formed behind the mirror; it is enlarged, virtual and erect. This is the only position where a concave mirror forms an erect image.
+Answer: Concave mirrors are used in torches, searchlights and vehicle headlights, where the bulb is placed at the focus to give a strong parallel beam of light. They are used as shaving mirrors and by dentists, because a face or tooth placed between P and F gives an enlarged, erect image. Large concave mirrors are used in solar furnaces to concentrate sunlight and produce heat.
 :::
 
 ## Practice questions

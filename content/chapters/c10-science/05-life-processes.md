@@ -85,35 +85,42 @@ Nostrils (hairs and mucus filter the air) → pharynx → larynx → **trachea**
 ### In plants
 Oxygen and CO₂ leave by diffusion, and excess water by transpiration. Other wastes are stored in leaves that fall off, or as resins and gums in old xylem.
 
-## Think deeper: analytical questions
+## Think deeper: short and long answers
 
-**Q1 (Case-based).** An athlete runs a 400-metre race very fast and then gets cramps in the leg muscles. (a) Why? (b) Why do the cramps go away after rest?
+### Short answer questions (3 marks each)
+
+**Q1.** An athlete runs a 400-metre race very fast and then gets cramps in the leg muscles. Explain why, and why the cramps go away after rest.
 
 ::: solve
-Step: During very fast running, the muscles need energy faster than oxygen can be supplied.
-Step: The muscle cells switch to anaerobic respiration: glucose → pyruvate → lactic acid + a little energy.
-Step: Lactic acid builds up in the muscles and causes cramps.
-Step: With rest and deep breathing, oxygen supply catches up and the lactic acid is gradually broken down.
-Answer: (a) Build-up of lactic acid from anaerobic respiration; (b) with enough oxygen, the lactic acid is removed.
+Step: During very fast running, the muscles need energy faster than oxygen can reach them.
+Step: The muscle cells switch to anaerobic respiration: glucose → pyruvate → lactic acid + energy.
+Step: Lactic acid builds up and causes cramps.
+Step: With rest and deep breathing, oxygen reaches the muscles and the lactic acid is gradually removed.
+Answer: During a very fast race, the leg muscles need energy faster than the blood can supply oxygen. The muscle cells therefore respire anaerobically, breaking pyruvate into lactic acid to release a little energy. The lactic acid builds up in the muscles and causes cramps. After rest and deep breathing, enough oxygen reaches the muscles, the lactic acid is broken down, and the cramps go away.
 :::
 
-**Q2 (Analytical).** Why do herbivores like cows have a longer small intestine than carnivores like tigers?
+**Q2.** Why is the rate of breathing in aquatic organisms much faster than in terrestrial organisms?
 
 ::: solve
-Step: Herbivores eat grass and plants, which contain a lot of cellulose.
-Step: Cellulose is hard to digest and takes a long time to break down.
-Step: A longer small intestine gives more time and surface area for digestion and absorption.
-Step: Meat is easier to digest, so carnivores need a shorter small intestine.
-Answer: Cellulose in plant food needs more time to digest, so herbivores have a longer small intestine.
+Step: Aquatic organisms take oxygen dissolved in water.
+Step: Water holds much less dissolved oxygen than air contains.
+Step: So they must move water over their gills much faster to get enough oxygen.
+Answer: Aquatic organisms such as fish use the oxygen dissolved in water. The amount of oxygen dissolved in water is much lower than the amount of oxygen in air. To get enough oxygen for respiration, aquatic organisms must pass water over their respiratory surfaces, such as gills, much faster, so their rate of breathing is higher than that of land animals.
 :::
 
-**Q3 (Application).** Why is the rate of breathing in fish much faster than in humans?
+### Long answer question (5 marks)
+
+**Q3.** Describe double circulation in human beings. Why is it necessary? How is the human heart designed to support it?
 
 ::: solve
-Step: Fish take oxygen dissolved in water.
-Step: The amount of oxygen dissolved in water is much lower than the amount of oxygen in air.
-Step: To get enough oxygen, fish have to move water over their gills much faster.
-Answer: Water holds much less dissolved oxygen than air, so fish must breathe faster.
+Step: In double circulation, blood passes through the heart twice in one complete round of the body.
+Step: Pulmonary circuit: right ventricle → lungs (blood picks up oxygen) → left atrium.
+Step: Systemic circuit: left ventricle → body (oxygen is delivered) → right atrium.
+Step: The four-chambered heart keeps oxygenated and deoxygenated blood fully separate.
+Step: Mammals and birds need a lot of energy to keep their body temperature constant, so this efficient supply of oxygen is necessary.
+Answer: In human beings, blood passes through the heart twice during one complete cycle through the body; this is called double circulation. It has two circuits: the pulmonary circulation, between the heart and the lungs, and the systemic circulation, between the heart and the rest of the body.
+Answer: Deoxygenated blood from the body enters the right atrium, passes into the right ventricle and is pumped to the lungs through the pulmonary artery. In the lungs it picks up oxygen and returns through the pulmonary veins to the left atrium. It then passes into the left ventricle, which pumps it through the aorta to all parts of the body. After giving up oxygen in the tissues, the blood returns to the right atrium through the venae cavae.
+Answer: The human heart has four chambers, and the septum separates the right and left sides completely. This stops oxygenated and deoxygenated blood from mixing, so the body receives a highly efficient supply of oxygen. The left ventricle has the thickest wall because it must pump blood to the whole body, and valves prevent blood from flowing backwards. This efficiency is necessary because humans are warm-blooded and need a lot of energy to keep their body temperature constant.
 :::
 
 ## Practice questions

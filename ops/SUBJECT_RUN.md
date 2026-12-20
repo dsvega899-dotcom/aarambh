@@ -72,17 +72,33 @@ Send one short message (SendUserMessage): subject finished, number of chapters a
 
 Never: change site design/code, delete content, or touch other subjects' files in a subject run.
 
-## Think deeper + Watch the solution (REQUIRED in every chapter; build --check enforces it)
-Put a `## Think deeper: analytical questions` section BEFORE `## Practice questions` with 3 analytical
-questions (case-based, assertion–reason, application, numerical or higher-order "why"), not recall.
-Each question is followed by a step-by-step solution block (at least 2 per chapter; aim for 3):
+## Think deeper: short and long answers (REQUIRED in every chapter; build --check enforces it)
+NO MCQs and NO assertion–reason here (the user asked for written answers). Put this BEFORE `## Practice questions`:
+
+    ## Think deeper: short and long answers
+
+    ### Short answer questions (3 marks each)
+
+    **Q1.** <analytical question: case-based, application, numerical or "explain why">
 
     ::: solve
-    Step: first reasoning step, in plain words
-    Step: next step (one idea per step, 3–6 steps)
-    Answer: final answer
+    Step: one idea per step, 3–5 steps (these become the scenes of the animated video)
+    Answer: one model-answer paragraph of 60–110 words, written the way a student should write it in the exam
     :::
 
-The site turns each block into the "▶ Watch the solution" player (steps appear one by one and are read
-aloud). Write steps so they make sense when read aloud: short sentences, units written out where helpful.
-For Law: apply section → facts → conclusion. For MBBS: clinical reasoning only, no patient drug doses.
+    **Q2.** ... (same format)
+
+    ### Long answer question (5 marks)
+
+    **Q3.** ...
+
+    ::: solve
+    Step: 4–6 steps
+    Answer: paragraph 1 (definition / setting up)
+    Answer: paragraph 2 (main explanation / working)
+    Answer: paragraph 3 (conclusion, uses, significance)  (total 200–350 words)
+    :::
+
+Each `::: solve` block is turned by the site into an animated video solution (question card, one scene per Step, answer
+scene) followed by the written model answer. Keep each Step short (under about 35 words) so it fits on a phone screen.
+For Law: issue → section → application to facts → conclusion. For MBBS: clinical reasoning only, no patient drug doses.

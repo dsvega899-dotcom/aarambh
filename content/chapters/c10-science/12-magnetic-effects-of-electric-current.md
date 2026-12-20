@@ -51,33 +51,41 @@ In India, homes get electricity at **220 V** and **50 Hz** AC.
 - Appliances are connected **in parallel**.
 - **Overloading** (too many appliances on one socket, or a sudden rise in supply voltage) and **short-circuiting** (the live and neutral wires touching) cause a large current. The **fuse** or **MCB** (miniature circuit breaker) cuts the circuit to prevent fire and damage.
 
-## Think deeper: analytical questions
+## Think deeper: short and long answers
 
-**Q1 (Analytical).** A current flows vertically upward through a wire. What is the direction of the magnetic field at a point due east of the wire?
+### Short answer questions (3 marks each)
+
+**Q1.** A beam of electrons moves horizontally from west to east into a magnetic field directed vertically downward. In which direction will the beam be deflected? Explain.
 
 ::: solve
-Step: Use the right-hand thumb rule: point the thumb upward, along the current.
-Step: The fingers curl anticlockwise when viewed from above.
-Step: At a point east of the wire, the anticlockwise circle is moving towards the north.
-Answer: Towards the north.
+Step: Electrons are negative, so the conventional current flows opposite to them: from east to west.
+Step: Use Fleming's left-hand rule: forefinger downward for the field, middle finger westward for the current.
+Step: The thumb then points towards the south.
+Answer: Electrons carry negative charge, so a beam moving from west to east is equivalent to a conventional current flowing from east to west. Applying Fleming's left-hand rule, with the forefinger pointing vertically downward along the magnetic field and the middle finger pointing west along the current, the thumb points towards the south. The beam is therefore deflected towards the south.
 :::
 
-**Q2 (Analytical).** An electron beam moves horizontally from west to east into a magnetic field directed vertically downward. In which direction is the beam deflected?
+**Q2.** Why is the metal body of an electric appliance such as a refrigerator earthed?
 
 ::: solve
-Step: Electrons are negative, so the conventional current is opposite to their motion: from east to west.
-Step: Apply Fleming's left-hand rule: forefinger down (field), middle finger west (current).
-Step: The thumb then points towards the south. (Check with vectors: current west × field down gives south.)
-Answer: Towards the south.
+Step: The earth wire connects the metal body to a metal plate buried deep in the ground.
+Step: If the live wire touches the body, the current flows safely to the ground through the earth wire.
+Step: Without earthing, a person who touches the body becomes the path to the ground and gets a shock.
+Answer: The earth wire connects the metal body of the appliance to a metal plate buried deep in the ground, providing a low-resistance path for current. If the insulation fails and the live wire touches the metal body, the current flows safely to the earth instead of through a person, and the large current usually blows the fuse. Without earthing, the body would stay at a high voltage, and anyone who touched it would get a severe electric shock.
 :::
 
-**Q3 (Application).** Why is the metal body of a refrigerator earthed, and what happens if it isn't and the live wire touches the body?
+### Long answer question (5 marks)
+
+**Q3.** Describe the magnetic field produced by a current-carrying solenoid. How is an electromagnet made using a solenoid, and how is it different from a permanent magnet?
 
 ::: solve
-Step: The earth wire connects the metal body to a metal plate buried deep in the ground, giving a low-resistance path.
-Step: If the live wire touches the body, current flows safely to the ground through the earth wire, and the fuse blows.
-Step: Without earthing, the body stays at a high voltage; a person who touches it becomes the path to the ground and gets a severe shock.
-Answer: Earthing sends leaked current safely to the ground; without it, a person touching the body can get a dangerous shock.
+Step: A solenoid is a coil of many circular turns of insulated wire wound closely in the shape of a cylinder.
+Step: Inside it the field lines are parallel and straight, so the field is uniform. Outside, it looks like the field of a bar magnet.
+Step: The field becomes stronger with more turns, more current, or a soft iron core.
+Step: A solenoid with a soft iron core is an electromagnet, which is magnetic only while current flows.
+Step: Its strength and poles can be changed, unlike those of a permanent magnet.
+Answer: A solenoid is a coil of many circular turns of insulated copper wire wound closely in the shape of a cylinder. When a current flows through it, it produces a magnetic field like that of a bar magnet: one end behaves as a north pole and the other as a south pole. Inside the solenoid, the field lines are parallel straight lines, showing that the magnetic field is the same at all points; the field is uniform.
+Answer: The strength of the field increases with the number of turns, the size of the current, and the presence of a soft iron core. When a soft iron rod is placed inside a solenoid, the iron is strongly magnetised while current flows. This arrangement is called an electromagnet.
+Answer: An electromagnet differs from a permanent magnet in three ways. It is a magnet only while current flows, so it can be switched on and off. Its strength can be changed by changing the current or the number of turns. Its poles can be reversed by reversing the direction of the current. Permanent magnets keep a fixed strength and fixed poles. These properties make electromagnets useful in electric bells, cranes that lift scrap iron, and motors.
 :::
 
 ## Practice questions

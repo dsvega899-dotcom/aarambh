@@ -59,34 +59,40 @@ Two parents each give a **gamete**. Gametes have **half** the normal number of c
   - **surgical methods:** **vasectomy** (the vas deferens is blocked in males) and **tubectomy** (the fallopian tube is blocked in females)
 - **Female foeticide** (killing female foetuses after sex determination) is illegal in India and harms the sex ratio. **Prenatal sex determination is banned by law.**
 
-## Think deeper: analytical questions
+## Think deeper: short and long answers
 
-**Q1 (Analytical).** If a population of organisms reproduces only asexually and the environment suddenly changes (for example, the water in a lake becomes much warmer), the whole population might die. Why is this less likely with sexual reproduction?
+### Short answer questions (3 marks each)
 
-::: solve
-Step: Asexual reproduction copies DNA from one parent, so the offspring are almost identical.
-Step: If a change in the environment kills one individual, it is likely to kill all the others too.
-Step: Sexual reproduction combines DNA from two parents, so there is much more variation among offspring.
-Step: Some individuals may have variations that help them survive the new conditions, so the population continues.
-Answer: Variation from sexual reproduction means some individuals are likely to survive the change.
-:::
-
-**Q2 (Case-based).** A farmer wants many banana plants identical to his best plant, quickly. Which method should he use, and why can't he use seeds?
+**Q1.** A farmer wants many banana plants identical to his best plant, quickly. Which method should he use, and why can he not use seeds?
 
 ::: solve
 Step: Banana plants have lost the ability to produce seeds.
-Step: Vegetative propagation grows new plants from parts of the parent (such as suckers), so they are identical to it.
-Step: It is also faster and gives fruit earlier than growing from seed.
-Answer: Vegetative propagation; bananas do not produce seeds, and this method gives identical plants quickly.
+Step: Vegetative propagation grows new plants from parts of the parent, such as suckers.
+Step: These plants are genetically identical to the parent and bear fruit sooner.
+Answer: The farmer should use vegetative propagation, growing new plants from parts of his best banana plant such as its suckers. Banana plants have lost the capacity to produce seeds, so seeds cannot be used. Plants raised by vegetative propagation are genetically identical to the parent, so they keep its good qualities, and they bear fruit earlier than plants grown from seed.
 :::
 
-**Q3 (Application).** Why is the placenta essential to a developing embryo?
+**Q2.** Why is the placenta essential for the developing embryo?
 
 ::: solve
 Step: The embryo grows inside the mother's uterus and cannot eat or breathe by itself.
-Step: The placenta is a disc-like tissue with villi on the embryo's side, close to the mother's blood.
-Step: Glucose and oxygen pass from the mother's blood to the embryo, and the embryo's wastes pass back to the mother's blood.
-Answer: It provides nutrition and oxygen to the embryo and removes its wastes.
+Step: The placenta has villi on the embryo's side that lie close to the mother's blood.
+Step: Glucose and oxygen pass to the embryo, and its wastes pass back to the mother's blood.
+Answer: The embryo develops inside the mother's uterus and cannot obtain food or oxygen by itself. The placenta is a disc-shaped tissue embedded in the uterine wall, with villi on the embryo's side that provide a large surface area. Glucose and oxygen pass from the mother's blood to the embryo through the placenta, and the waste substances produced by the embryo pass back into the mother's blood to be removed.
+:::
+
+### Long answer question (5 marks)
+
+**Q3.** Compare asexual and sexual reproduction. Explain why sexual reproduction is important for the survival of a species.
+
+::: solve
+Step: Asexual reproduction needs one parent and gives offspring that are almost identical to it.
+Step: Sexual reproduction needs two parents and combines DNA from both through gametes.
+Step: Combining DNA creates variation among the offspring.
+Step: If the environment changes, some varied individuals may survive, so the species continues.
+Answer: Asexual reproduction involves a single parent and no gametes; the offspring are almost exact copies of the parent. It is fast and produces many individuals, as in binary fission in Amoeba or budding in Hydra. Sexual reproduction involves two parents, each producing gametes, and the offspring are formed when a male gamete fuses with a female gamete.
+Answer: The key difference is variation. In asexual reproduction, copying of DNA is almost exact, so the offspring vary very little. In sexual reproduction, DNA from two different parents is combined, so each offspring has a new combination of characteristics.
+Answer: Variation is important for the survival of a species. If the environment changes suddenly, for example if the temperature of the water in a lake rises, a population of identical individuals may die out completely. In a varied population produced by sexual reproduction, some individuals are likely to have characteristics that help them survive the change, so the species continues. Over long periods, variation is also the basis of evolution.
 :::
 
 ## Practice questions

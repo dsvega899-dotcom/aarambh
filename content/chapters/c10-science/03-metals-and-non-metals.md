@@ -72,35 +72,40 @@ Atoms react to get a stable, completely filled outer shell, the **noble gas conf
   - **Amalgam:** an alloy with mercury
 - Pure gold is **24 carat**. Jewellery is often **22 carat**: 22 parts gold to 2 parts copper or silver, for hardness.
 
-## Think deeper: analytical questions
+## Think deeper: short and long answers
 
-**Q1 (Case-based).** An element X forms an oxide X₂O₃ that reacts with both hydrochloric acid and sodium hydroxide to form salt and water. X is used to make cooking utensils and its surface does not rust. Identify X and explain both observations.
+### Short answer questions (3 marks each)
+
+**Q1.** An element X forms an oxide X₂O₃ that reacts with both hydrochloric acid and sodium hydroxide to form salt and water. X is used to make cooking utensils. Identify X and explain the nature of its oxide.
 
 ::: solve
-Step: An oxide that reacts with both acids and bases is **amphoteric**. Common examples are Al₂O₃ and ZnO.
-Step: The formula X₂O₃ shows X has a valency of 3, which matches aluminium (Al₂O₃), not zinc (ZnO).
-Step: Aluminium is used for cooking utensils because it conducts heat well and is light.
-Step: It does not corrode because a thin, protective layer of aluminium oxide forms on its surface and stops further reaction.
-Answer: X is aluminium; Al₂O₃ is amphoteric, and the oxide layer protects the metal.
+Step: An oxide that reacts with both acids and bases is amphoteric. Common examples are Al₂O₃ and ZnO.
+Step: The formula X₂O₃ shows a valency of 3, which matches aluminium, not zinc.
+Step: Aluminium is light and conducts heat well, so it is used for cooking utensils.
+Answer: X is aluminium. Its oxide, Al₂O₃, is amphoteric because it reacts with both acids and bases to form salt and water: with hydrochloric acid it gives aluminium chloride, and with sodium hydroxide it gives sodium aluminate. The formula X₂O₃ shows a valency of three, which fits aluminium. Aluminium is used for utensils because it is light, conducts heat well, and is protected by a thin oxide layer.
 :::
 
-**Q2 (Analytical).** Why does calcium float when it reacts with water, while sodium catches fire?
+**Q2.** Why does calcium float when it reacts with water, while sodium catches fire?
 
 ::: solve
-Step: Both react with water to form a hydroxide and hydrogen gas.
-Step: Sodium reacts so vigorously and exothermically that the heat ignites the hydrogen produced, so it catches fire.
-Step: Calcium reacts less violently; the heat is not enough to ignite the hydrogen.
-Step: Bubbles of hydrogen gas stick to the surface of the calcium and make it float.
-Answer: Sodium's reaction is violent enough to ignite the hydrogen; calcium's is gentler, and hydrogen bubbles stuck to it make it float.
+Step: Both metals react with water to form a hydroxide and hydrogen gas.
+Step: Sodium's reaction is so violent and exothermic that the heat sets the hydrogen on fire.
+Step: Calcium reacts less violently, and bubbles of hydrogen stick to its surface and make it float.
+Answer: Both sodium and calcium react with water to form a hydroxide and hydrogen gas. Sodium reacts so vigorously and gives out so much heat that the hydrogen produced catches fire. Calcium reacts less violently, so the heat is not enough to ignite the hydrogen; instead, bubbles of hydrogen stick to the surface of the calcium and make it float.
 :::
 
-**Q3 (Application).** A copper vessel left in moist air turns green, but a stainless steel vessel stays shiny. Explain both.
+### Long answer question (5 marks)
+
+**Q3.** What is corrosion? Explain the corrosion of iron, copper and silver, and describe three methods to prevent rusting.
 
 ::: solve
-Step: Copper reacts slowly with moist carbon dioxide in the air.
-Step: It forms a green coating of basic copper carbonate. This is corrosion.
-Step: Stainless steel is an alloy of iron with chromium and nickel. Alloying changes the properties of iron so it does not rust.
-Answer: Copper forms green basic copper carbonate; stainless steel is an alloy that resists corrosion.
+Step: Corrosion is the slow eating away of a metal by air, moisture or chemicals.
+Step: Iron rusts in moist air, forming reddish-brown hydrated iron oxide.
+Step: Copper forms a green coat of basic copper carbonate; silver turns black because of silver sulphide.
+Step: Prevention: painting, oiling or greasing; galvanising with zinc; making alloys such as stainless steel.
+Answer: Corrosion is the gradual destruction of a metal when it reacts with substances such as air, moisture and acids around it. It weakens structures and wastes huge amounts of metal every year.
+Answer: Iron corrodes in moist air to form a reddish-brown flaky substance called rust, which is hydrated iron(III) oxide; both oxygen and water are needed. Copper slowly reacts with moist carbon dioxide in the air and gets a green coating of basic copper carbonate. Silver articles turn black after some time because silver reacts with sulphur compounds in the air to form silver sulphide.
+Answer: Rusting of iron can be prevented by painting, oiling or greasing, which keep out air and water. In galvanisation, iron is coated with a thin layer of zinc, which protects it even if the coating is scratched. Iron can also be made into alloys; stainless steel, made with chromium and nickel, does not rust.
 :::
 
 ## Practice questions

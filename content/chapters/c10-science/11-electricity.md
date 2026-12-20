@@ -53,36 +53,41 @@ At constant temperature, the current through a conductor is directly proportiona
 
 *Example:* A 1000 W heater runs for 2 hours a day for 30 days. Energy = 1 kW × 60 h = **60 kWh**. At ₹5 per unit, it costs **₹300**.
 
-## Think deeper: analytical questions
+## Think deeper: short and long answers
 
-**Q1 (Numerical).** A 2 Ω resistor and a 4 Ω resistor are connected in parallel, and this combination is connected in series with a 6 Ω resistor and a 12 V battery. Find the current from the battery and the current in the 4 Ω resistor.
+### Short answer questions (3 marks each)
+
+**Q1.** Two bulbs, of 100 W and 40 W, are both rated for 220 V. Which has the higher resistance? Which glows brighter when they are connected in series across 220 V?
+
+::: solve
+Step: R = V² ÷ P. For 100 W: 220 × 220 ÷ 100 = 484 Ω. For 40 W: 220 × 220 ÷ 40 = 1210 Ω.
+Step: In series, the same current flows through both bulbs.
+Step: Power in each bulb = I²R, so the bulb with the larger resistance uses more power.
+Answer: Using R = V²/P, the 100 W bulb has a resistance of 484 Ω and the 40 W bulb has a resistance of 1210 Ω, so the 40 W bulb has the higher resistance. When they are connected in series, the same current flows through both, and the power used by each is I²R. The bulb with the larger resistance therefore uses more power, so the 40 W bulb glows brighter in series.
+:::
+
+**Q2.** Why is a fuse connected in series with the live wire? What could happen if a 5 A fuse in a lighting circuit is replaced with a 15 A fuse?
+
+::: solve
+Step: A fuse is a wire with a low melting point that melts and breaks the circuit when the current is too high.
+Step: It must be in series so that the whole current passes through it.
+Step: A 15 A fuse lets up to 15 A flow, but the wiring is designed for about 5 A, so it could overheat and start a fire.
+Answer: A fuse is a short piece of wire with a low melting point. When the current becomes too large, the fuse wire heats up, melts and breaks the circuit, protecting the appliances and wiring. It is connected in series with the live wire so that the entire current flows through it. If a 5 A fuse is replaced with a 15 A fuse, currents up to 15 A could flow before it melts. The wires of a lighting circuit are designed for much smaller currents, so they could overheat and cause a fire.
+:::
+
+### Long answer question (5 marks)
+
+**Q3.** A 2 Ω resistor and a 4 Ω resistor are connected in parallel, and this combination is connected in series with a 6 Ω resistor and a 12 V battery. Find (a) the total resistance, (b) the current from the battery, (c) the potential difference across the parallel part, and (d) the current through the 4 Ω resistor.
 
 ::: solve
 Step: Parallel part: 1/R = 1/2 + 1/4 = 3/4, so R = 4/3 Ω ≈ 1.33 Ω.
 Step: Total resistance = 4/3 + 6 = 22/3 Ω ≈ 7.33 Ω.
-Step: Current from the battery I = V/R = 12 ÷ (22/3) = 36/22 ≈ 1.64 A.
-Step: Voltage across the parallel part = I × 4/3 = (36/22) × (4/3) = 48/22 ≈ 2.18 V.
+Step: Current from the battery I = V ÷ R = 12 ÷ (22/3) = 36/22 ≈ 1.64 A.
+Step: Potential difference across the parallel part = 1.64 × 4/3 ≈ 2.18 V.
 Step: Current in the 4 Ω resistor = 2.18 ÷ 4 ≈ 0.55 A.
-Answer: About 1.64 A from the battery, and about 0.55 A through the 4 Ω resistor.
-:::
-
-**Q2 (Analytical).** Two bulbs, of 100 W and 40 W, are made for 220 V. Which has the higher resistance? Which glows brighter when they are connected in series to 220 V?
-
-::: solve
-Step: R = V²/P. For 100 W: R = 220² ÷ 100 = 484 Ω. For 40 W: R = 220² ÷ 40 = 1210 Ω. The 40 W bulb has higher resistance.
-Step: In series, the same current flows through both bulbs.
-Step: Power in each = I²R, so the bulb with the larger R uses more power and glows brighter.
-Answer: The 40 W bulb has the higher resistance and glows brighter in series.
-:::
-
-**Q3 (Application).** Why do we use a fuse in series with the live wire, and what should happen if a 5 A fuse is replaced with a 15 A fuse in a lighting circuit?
-
-::: solve
-Step: A fuse is a thin wire with a low melting point that melts when the current is too high, breaking the circuit.
-Step: It must be in series (in the live wire) so that the whole current passes through it.
-Step: A 15 A fuse would let up to 15 A flow before melting, but the lighting circuit's wires are designed for about 5 A.
-Step: The wires could overheat and cause a fire before the fuse melts.
-Answer: The fuse protects the circuit from too much current; a higher-rated fuse removes that protection and is dangerous.
+Answer: (a) For the parallel part, 1/R = 1/2 + 1/4 = 3/4, so its resistance is 4/3 Ω, about 1.33 Ω. This is in series with the 6 Ω resistor, so the total resistance is 4/3 + 6 = 22/3 Ω, about 7.33 Ω.
+Answer: (b) Using Ohm's law, the current from the battery is I = V/R = 12 ÷ (22/3) = 36/22 A, about 1.64 A. This whole current flows through the 6 Ω resistor and then divides between the two parallel resistors.
+Answer: (c) The potential difference across the parallel part is V = IR = (36/22) × (4/3) = 48/22 V, about 2.18 V. (The 6 Ω resistor takes the rest, about 9.82 V, and the two add up to 12 V.) (d) The current through the 4 Ω resistor is 2.18 ÷ 4, about 0.55 A, and the 2 Ω resistor carries about 1.09 A; together they make the 1.64 A from the battery.
 :::
 
 ## Practice questions

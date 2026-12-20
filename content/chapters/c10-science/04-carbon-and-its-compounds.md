@@ -84,33 +84,41 @@ A **homologous series** is a family of compounds with the **same functional grou
 - **Hard water** contains calcium and magnesium salts. These react with soap to form an insoluble substance called **scum**, so soap doesn't lather well.
 - **Detergents** (ammonium or sulphonate salts of long-chain acids) do **not** form scum with hard water, so they work well in hard water too.
 
-## Think deeper: analytical questions
+## Think deeper: short and long answers
 
-**Q1 (Case-based).** A compound C₂H₄O₂ turns blue litmus red, gives a brisk effervescence with sodium carbonate, and reacts with ethanol in the presence of concentrated sulphuric acid to give a sweet-smelling substance. Identify the compound and the reactions.
+### Short answer questions (3 marks each)
 
-::: solve
-Step: Turning blue litmus red means the compound is acidic. With formula C₂H₄O₂ it is ethanoic acid, CH₃COOH.
-Step: Effervescence with sodium carbonate is CO₂: 2CH₃COOH + Na₂CO₃ → 2CH₃COONa + H₂O + CO₂.
-Step: The sweet smell comes from an ester, formed by esterification: CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O (acid catalyst).
-Answer: Ethanoic acid. It reacts with sodium carbonate to give CO₂, and with ethanol to give ethyl ethanoate, a sweet-smelling ester.
-:::
-
-**Q2 (Analytical).** Why are there so many more carbon compounds than compounds of any other element? Use two properties of carbon.
+**Q1.** A compound C₂H₄O₂ turns blue litmus red, gives brisk effervescence with sodium carbonate, and reacts with ethanol in the presence of concentrated sulphuric acid to give a sweet-smelling substance. Identify the compound and write the reactions.
 
 ::: solve
-Step: Carbon can bond with other carbon atoms to form long chains, branches and rings. This is called **catenation**, and C–C bonds are very strong.
-Step: Carbon has a valency of four (**tetravalency**), so it can bond with four other atoms: carbon, hydrogen, oxygen, nitrogen, sulphur, chlorine and others.
-Step: Combining these two properties gives an almost unlimited number of possible structures.
-Answer: Catenation and tetravalency.
+Step: It turns blue litmus red, so it is acidic. With formula C₂H₄O₂, it is ethanoic acid, CH₃COOH.
+Step: With sodium carbonate it gives CO₂: 2CH₃COOH + Na₂CO₃ → 2CH₃COONa + H₂O + CO₂.
+Step: With ethanol it forms a sweet-smelling ester: CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O.
+Answer: The compound is ethanoic acid (CH₃COOH), since it is acidic and has the formula C₂H₄O₂. With sodium carbonate it releases carbon dioxide, which causes the effervescence: 2CH₃COOH + Na₂CO₃ → 2CH₃COONa + H₂O + CO₂. With ethanol, in the presence of concentrated sulphuric acid, it undergoes esterification to form ethyl ethanoate, a sweet-smelling ester: CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O.
 :::
 
-**Q3 (Application).** Why does soap not form lather with hard water, and how do detergents solve this?
+**Q2.** Why does soap not form lather with hard water? How do detergents overcome this problem?
 
 ::: solve
 Step: Hard water contains calcium and magnesium salts.
-Step: Soap reacts with these ions to form an insoluble substance called scum, so the soap is used up and does not lather.
-Step: Detergents are sulphonate or ammonium salts that do not form insoluble compounds with calcium and magnesium ions.
-Answer: Soap forms scum with Ca²⁺ and Mg²⁺ ions; detergents don't, so they work in hard water.
+Step: Soap reacts with these ions to form an insoluble scum, so the soap is used up.
+Step: Detergents do not form insoluble compounds with calcium and magnesium ions.
+Answer: Hard water contains salts of calcium and magnesium. When soap is used in hard water, it reacts with these ions to form an insoluble, sticky substance called scum, so much of the soap is wasted and little lather forms. Detergents are ammonium or sulphonate salts of long-chain carboxylic acids, and their charged ends do not form insoluble compounds with calcium and magnesium ions, so they work well even in hard water.
+:::
+
+### Long answer question (5 marks)
+
+**Q3.** Explain how soap cleans an oily stain from cloth, with a description of micelle formation.
+
+::: solve
+Step: A soap molecule has a long hydrocarbon tail that is water-repelling and an ionic head that is water-loving.
+Step: In water, the tails dissolve in the oil and the heads stay facing the water.
+Step: Soap molecules cluster around the oil drop with tails inside and heads outside. This cluster is a micelle.
+Step: Micelles stay suspended in water and do not join together, because their charged heads repel each other.
+Step: Rinsing carries the micelles, and the dirt trapped in them, away.
+Answer: A soap molecule is the sodium or potassium salt of a long-chain carboxylic acid. It has two parts: a long hydrocarbon tail that is hydrophobic (dissolves in oil but not water) and an ionic head that is hydrophilic (dissolves in water).
+Answer: When soapy water is applied to an oily stain, the tails of the soap molecules dissolve in the oil while the ionic heads remain in the water. The soap molecules arrange themselves around the oil droplet with their tails pointing inwards and their heads pointing outwards. This spherical cluster is called a micelle. The oil and dirt are trapped at the centre of the micelle.
+Answer: Because all the micelles have charged heads on the outside, they repel each other and stay spread out in the water as an emulsion instead of joining together. When the cloth is rinsed or scrubbed, the water carries the micelles away, and the oily dirt is removed with them.
 :::
 
 ## Practice questions

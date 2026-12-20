@@ -50,35 +50,41 @@ Round yellow seeds (RRYY) × wrinkled green seeds (rryy):
 - So the sex of the child is decided by the **father's** sperm. The mother is **not** responsible for the sex of the baby.
 - In some animals, sex is determined by the environment. In some reptiles, the **temperature** at which the eggs are kept decides the sex. Snails can change sex.
 
-## Think deeper: analytical questions
+## Think deeper: short and long answers
 
-**Q1 (Analytical).** In a cross between round yellow (RRYY) and wrinkled green (rryy) pea seeds, what fraction of the F₂ plants will have wrinkled yellow seeds?
+### Short answer questions (3 marks each)
+
+**Q1.** A family has three daughters, and a relative blames the mother for not having a son. Explain scientifically why this is wrong and state the chance that their next child is a boy.
 
 ::: solve
-Step: F₁ plants are RrYy. Each trait is inherited independently, so treat them one at a time.
-Step: Seed shape: Rr × Rr gives 3/4 round and 1/4 wrinkled.
-Step: Seed colour: Yy × Yy gives 3/4 yellow and 1/4 green.
-Step: Wrinkled yellow = 1/4 × 3/4 = **3/16**. This matches the 9 : 3 : 3 : 1 ratio.
-Answer: 3/16 of the F₂ plants.
+Step: Women have two X chromosomes, so every egg carries an X.
+Step: Men have X and Y chromosomes, so half the sperm carry X and half carry Y.
+Step: A Y-carrying sperm gives a boy, so the father's sperm decides the sex.
+Step: Each pregnancy is independent, so the chance of a boy is always one in two.
+Answer: The relative is wrong because the sex of a child is decided by the father's chromosome, not the mother's. A woman has two X chromosomes, so all her eggs carry an X chromosome. A man has one X and one Y chromosome, so half his sperm carry X and half carry Y. If a sperm carrying Y fertilises the egg, the child is a boy; if a sperm carrying X does, the child is a girl. Each pregnancy is independent, so the chance that the next child is a boy is 50%, whatever happened before.
 :::
 
-**Q2 (Case-based).** A family has three daughters. A relative says the mother is to blame for not having a son. Explain scientifically why this is wrong, and what the chance is that their fourth child is a boy.
+**Q2.** A tall pea plant is crossed with a dwarf pea plant, and half the offspring are dwarf. Find the genotype of the tall plant, with reasons.
 
 ::: solve
-Step: Women have XX chromosomes, so all eggs carry an X.
-Step: Men have XY chromosomes, so half the sperm carry X and half carry Y.
-Step: The child is a boy if a Y-carrying sperm fertilises the egg, so the sex is decided by the father's sperm.
-Step: Each pregnancy is independent, so the chance of a boy is always 1/2, whatever happened before.
-Answer: The mother does not decide the sex of the child; the chance of a boy is 50% for each child.
-:::
-
-**Q3 (Analytical).** A tall pea plant is crossed with a dwarf pea plant, and half of the offspring are dwarf. What is the genotype of the tall plant?
-
-::: solve
-Step: The dwarf plant must be tt, because dwarfness is recessive.
-Step: If the tall plant were TT, all offspring would be Tt (tall), so no dwarf plants would appear.
+Step: Dwarfness is recessive, so the dwarf plant must be tt.
+Step: If the tall plant were TT, all offspring would be Tt and tall.
 Step: If the tall plant is Tt, the cross Tt × tt gives half Tt (tall) and half tt (dwarf).
-Answer: Tt (heterozygous).
+Answer: The tall plant must be heterozygous, Tt. The dwarf plant can only be tt, because the dwarf trait is recessive. If the tall plant were TT, every offspring would receive one T and be tall. Since half the offspring are dwarf, the tall plant must be passing on t to half of them, so it is Tt. The cross Tt × tt gives tall and dwarf offspring in the ratio 1 : 1.
+:::
+
+### Long answer question (5 marks)
+
+**Q3.** Describe Mendel's dihybrid cross between pea plants with round yellow seeds and wrinkled green seeds. What ratio did he get in the F₂ generation, and what conclusion did he draw?
+
+::: solve
+Step: Parents: round yellow (RRYY) × wrinkled green (rryy). All F₁ plants are round yellow (RrYy).
+Step: The F₁ plants are self-pollinated, and each forms four types of gametes: RY, Ry, rY and ry.
+Step: These combine in 16 ways, giving 9 round yellow, 3 round green, 3 wrinkled yellow and 1 wrinkled green.
+Step: Each trait alone still shows 3 : 1, so the two traits are inherited independently.
+Answer: Mendel crossed pea plants with round yellow seeds (RRYY) with plants having wrinkled green seeds (rryy). All the F₁ plants had round yellow seeds, showing that round and yellow are dominant traits. Their genotype was RrYy.
+Answer: When the F₁ plants were self-pollinated, each produced four kinds of gametes, RY, Ry, rY and ry, in equal numbers. Their random combination in the F₂ generation gave four kinds of seeds: round yellow, round green, wrinkled yellow and wrinkled green, in the ratio 9 : 3 : 3 : 1. New combinations, round green and wrinkled yellow, appeared that were not present in either parent.
+Answer: Looking at each trait separately, round and wrinkled seeds still occurred in the ratio 3 : 1, as did yellow and green. From this Mendel concluded that the two pairs of traits are inherited independently of each other; this is the law of independent assortment.
 :::
 
 ## Practice questions

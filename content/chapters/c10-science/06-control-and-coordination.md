@@ -74,35 +74,41 @@ Plants respond to stimuli but have no nervous system.
 
 The timing and amount of hormones are controlled by **feedback mechanisms**. For example, when blood sugar rises, the pancreas releases more insulin.
 
-## Think deeper: analytical questions
+## Think deeper: short and long answers
 
-**Q1 (Case-based).** A potted plant is kept near a window. After some days, its shoot bends towards the window and its roots grow away from the light. Explain using plant hormones.
+### Short answer questions (3 marks each)
+
+**Q1.** A potted plant kept near a window bends its shoot towards the window. Explain the role of plant hormones in this response.
 
 ::: solve
-Step: Light falls on one side of the shoot. The plant hormone **auxin** moves to the shaded side.
-Step: Auxin makes cells longer, so cells on the shaded side grow more than those on the lighted side.
-Step: The shoot therefore bends towards the light: positive phototropism.
-Step: Roots respond in the opposite way and grow away from light: negative phototropism.
-Answer: Auxin collects on the shaded side and makes it grow faster, bending the shoot towards light; roots show negative phototropism.
+Step: Light falls on one side of the shoot, and the hormone auxin moves to the shaded side.
+Step: Auxin makes cells grow longer, so the shaded side grows more than the lighted side.
+Step: The shoot therefore bends towards the light. This is phototropism.
+Answer: The bending of the shoot towards light is called phototropism. Auxin, a plant hormone made at the tip of the shoot, moves away from the light to the shaded side of the shoot. Auxin makes the cells there grow longer, so the shaded side grows faster than the lighted side, and the shoot bends towards the window. Roots show the opposite response and grow away from light.
 :::
 
-**Q2 (Analytical).** Why does a person with damage to the cerebellum find it hard to walk straight or pick up a pencil, even though the muscles are healthy?
+**Q2.** In a frightening situation, your heart beats faster and you breathe quickly. Which hormone causes this, and how does it help the body?
 
 ::: solve
-Step: The cerebellum, in the hindbrain, maintains posture and balance.
-Step: It also coordinates precise voluntary movements, such as picking up a pencil or walking in a straight line.
-Step: If it is damaged, the muscles still work, but the movements are not coordinated or balanced.
-Answer: The cerebellum controls balance and precision of voluntary movements, so damage makes movements unsteady.
-:::
-
-**Q3 (Application).** In a frightening situation, your heart beats faster and you breathe quickly. Which hormone causes this, and how does it help?
-
-::: solve
-Step: The adrenal glands release **adrenaline** into the blood.
+Step: The adrenal glands release adrenaline directly into the blood.
 Step: It increases the heartbeat, so more oxygen reaches the muscles.
-Step: Blood supply to the digestive system and skin is reduced, and more goes to the skeletal muscles.
-Step: Breathing rate increases. Together, these prepare the body to fight or run.
-Answer: Adrenaline, which prepares the body to deal with the emergency.
+Step: Blood is diverted from the digestive system and skin to the skeletal muscles, and breathing speeds up.
+Answer: The hormone responsible is adrenaline, secreted by the adrenal glands directly into the blood. Adrenaline makes the heart beat faster, supplying more oxygen to the muscles. Blood supply to the digestive system and skin is reduced, while blood is sent to the skeletal muscles, and the breathing rate increases. Together, these changes prepare the body to fight the danger or run away from it.
+:::
+
+### Long answer question (5 marks)
+
+**Q3.** What is a reflex action? Explain the path of a reflex arc with the example of touching a hot object, and explain why reflexes are useful.
+
+::: solve
+Step: A reflex action is a sudden, automatic response to a stimulus, without conscious thinking.
+Step: Receptors in the skin detect heat and send a message along the sensory neuron.
+Step: The message reaches the spinal cord, where a relay neuron passes it to a motor neuron.
+Step: The motor neuron carries the message to the arm muscles, which contract and pull the hand away.
+Step: Because the spinal cord handles it directly, the response is very fast and protects the body.
+Answer: A reflex action is a sudden, automatic and involuntary response to a stimulus, which happens without conscious thought. Pulling the hand away from a hot object and blinking when something comes near the eye are examples.
+Answer: The pathway of a reflex action is called a reflex arc. When we touch a hot object, receptors in the skin detect the heat. A message travels along a sensory neuron to the spinal cord. In the spinal cord, a relay neuron passes the message to a motor neuron. The motor neuron carries the message to the effector, the muscles of the arm, which contract and pull the hand away. A message also goes to the brain, so we feel the pain, but only after the hand has moved.
+Answer: Reflex arcs are formed in the spinal cord rather than the brain, so the response is much faster. This speed protects the body from harm in dangerous situations, where there is no time to think. The brain is also left free for other activities.
 :::
 
 ## Practice questions

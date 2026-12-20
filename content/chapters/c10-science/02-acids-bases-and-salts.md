@@ -83,33 +83,41 @@ It is called the chlor-alkali process because it gives **chlorine** and an **alk
 
 **Water of crystallisation** is the fixed number of water molecules in one formula unit of a salt. Copper sulphate crystals (CuSO₄·5H₂O) are **blue**. On heating they lose water and turn **white**, and adding water makes them blue again.
 
-## Think deeper: analytical questions
+## Think deeper: short and long answers
 
-**Q1 (Case-based).** A milkman adds a very small amount of baking soda to fresh milk. (a) Why does he shift the pH of fresh milk from 6 to slightly alkaline? (b) Why does this milk take longer to set as curd?
+### Short answer questions (3 marks each)
+
+**Q1.** A milkman adds a very small amount of baking soda to fresh milk. Why does he do this, and why does this milk take longer to set as curd?
 
 ::: solve
-Step: Fresh milk is slightly acidic (pH about 6). As bacteria act on it, lactic acid forms and the pH falls further.
-Step: Baking soda is a mild base. A little of it raises the pH slightly, so the milk does not turn sour quickly and keeps longer.
-Step: Curd forms when bacteria produce lactic acid. The added base first neutralises some of this acid, so the pH takes longer to drop enough for the milk to set.
-Answer: (a) To stop the milk souring quickly so it keeps longer; (b) the acid formed is first neutralised by the baking soda, so setting takes longer.
+Step: Fresh milk is slightly acidic, with a pH of about 6, and becomes more acidic as it sours.
+Step: Baking soda is a mild base, so it raises the pH slightly and the milk does not sour quickly.
+Step: Curd forms when bacteria produce lactic acid; the added base first neutralises some of this acid.
+Answer: Fresh milk has a pH of about 6 and turns sour as bacteria produce lactic acid. Baking soda is a mild base, so adding a little of it makes the milk slightly alkaline, and the milk keeps for longer without souring. This milk takes longer to set as curd because the lactic acid produced by the bacteria is first neutralised by the baking soda, so the pH takes longer to fall enough for the milk to set.
 :::
 
-**Q2 (Analytical).** Equal lengths of magnesium ribbon are added to test tubes A and B. Tube A has hydrochloric acid and tube B has acetic acid, at the same concentration. In which tube does the fizzing occur more vigorously, and why?
+**Q2.** Equal lengths of magnesium ribbon are placed in equal volumes of hydrochloric acid and acetic acid of the same concentration. In which tube is the fizzing more vigorous? Explain.
 
 ::: solve
-Step: Fizzing is caused by hydrogen gas: Mg + 2H⁺ → Mg²⁺ + H₂.
-Step: The rate depends on how many H⁺ ions are present. HCl is a strong acid and ionises completely.
-Step: Acetic acid is a weak acid and ionises only partly, so it has fewer H⁺ ions at the same concentration.
-Answer: In tube A (HCl), because the strong acid gives a much higher concentration of H⁺ ions.
+Step: Fizzing is hydrogen gas: Mg + 2H⁺ → Mg²⁺ + H₂.
+Step: The speed depends on the concentration of H⁺ ions.
+Step: HCl is a strong acid and ionises completely; acetic acid is weak and ionises only partly.
+Answer: The fizzing is more vigorous in the tube with hydrochloric acid. The bubbles are hydrogen gas, formed when magnesium reacts with hydrogen ions. Hydrochloric acid is a strong acid that ionises completely in water, so it has a high concentration of H⁺ ions. Acetic acid is a weak acid that ionises only partly, so at the same concentration it has far fewer H⁺ ions and reacts more slowly.
 :::
 
-**Q3 (Application).** Plaster of Paris should be stored in a moisture-proof container. Explain with an equation.
+### Long answer question (5 marks)
+
+**Q3.** How is Plaster of Paris prepared? Write the equation for its preparation and for its setting with water. Why must it be stored in a moisture-proof container? Give two uses.
 
 ::: solve
-Step: Plaster of Paris is calcium sulphate hemihydrate, CaSO₄·½H₂O.
-Step: It reacts with water and sets into a hard solid mass of gypsum: CaSO₄·½H₂O + 1½H₂O → CaSO₄·2H₂O.
-Step: If moisture from the air gets in, it would set in the container and become useless.
-Answer: Moisture turns it into hard gypsum (CaSO₄·½H₂O + 1½H₂O → CaSO₄·2H₂O), so it must be kept dry.
+Step: Plaster of Paris is made by heating gypsum, CaSO₄·2H₂O, at 373 K.
+Step: Gypsum loses part of its water: CaSO₄·2H₂O → CaSO₄·½H₂O + 1½H₂O.
+Step: With water, it sets back into hard gypsum: CaSO₄·½H₂O + 1½H₂O → CaSO₄·2H₂O.
+Step: Moisture in the air would make it set inside the container, so it must be kept dry.
+Step: Uses: supporting fractured bones, making toys, decoration and smooth wall surfaces.
+Answer: Plaster of Paris (calcium sulphate hemihydrate, CaSO₄·½H₂O) is prepared by heating gypsum at 373 K. On heating, gypsum loses part of its water of crystallisation: CaSO₄·2H₂O → CaSO₄·½H₂O + 1½H₂O. The name "hemihydrate" shows that there is half a molecule of water for every unit of calcium sulphate.
+Answer: When Plaster of Paris is mixed with water, it takes the water back and sets into a hard solid mass of gypsum: CaSO₄·½H₂O + 1½H₂O → CaSO₄·2H₂O. For this reason it must be stored in a moisture-proof container; if moisture from the air reaches it, it slowly sets into hard lumps and becomes useless.
+Answer: Plaster of Paris is used by doctors to support fractured bones in the right position, and for making toys, decorative materials, statues and smooth surfaces on walls and ceilings.
 :::
 
 ## Practice questions

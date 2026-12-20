@@ -95,35 +95,42 @@ The substance that gets oxidised is the **reducing agent** (here H₂), and the 
 - Displacement follows the **reactivity series**.
 - Oxidation and reduction always happen together.
 
-## Think deeper: analytical questions
+## Think deeper: short and long answers
 
-**Q1 (Case-based).** A student heats green crystals of ferrous sulphate in a dry boiling tube. The crystals turn white, then a brown solid remains, and a gas with the smell of burning sulphur is given off. (a) Name the type of reaction. (b) Why do the crystals first turn white? (c) Write the balanced equation for the brown solid forming.
+### Short answer questions (3 marks each)
+
+**Q1.** Green crystals of ferrous sulphate are heated in a dry boiling tube. They first turn white, then leave a brown solid and give off a gas that smells of burning sulphur. Explain these observations with a balanced equation.
 
 ::: solve
-Step: Notice the clues: heat is supplied and one substance breaks into several new ones. That is a **thermal decomposition** reaction.
-Step: Green crystals are FeSO₄·7H₂O. On gentle heating they lose their water of crystallisation, so they turn white (anhydrous FeSO₄).
-Step: On strong heating, anhydrous FeSO₄ decomposes. The brown solid is ferric oxide, Fe₂O₃, and the gases are SO₂ (smell of burning sulphur) and SO₃.
+Step: Heat is supplied and one substance breaks into several new ones, so this is thermal decomposition.
+Step: The green crystals are FeSO₄·7H₂O. On gentle heating they lose their water of crystallisation and turn white.
+Step: On strong heating, FeSO₄ breaks down into brown ferric oxide (Fe₂O₃), sulphur dioxide and sulphur trioxide.
 Step: Balance it: 2FeSO₄ → Fe₂O₃ + SO₂ + SO₃. Check: 2 Fe, 2 S and 8 O on each side.
-Answer: (a) Thermal decomposition; (b) loss of water of crystallisation; (c) 2FeSO₄(s) → Fe₂O₃(s) + SO₂(g) + SO₃(g).
+Answer: Ferrous sulphate crystals contain water of crystallisation (FeSO₄·7H₂O), which they lose on gentle heating, so the green crystals turn white. On strong heating the anhydrous salt undergoes thermal decomposition: 2FeSO₄(s) → Fe₂O₃(s) + SO₂(g) + SO₃(g). The brown solid left behind is ferric oxide, and the smell of burning sulphur comes from the sulphur dioxide given off. Since one reactant breaks into several products on heating, it is a thermal decomposition reaction.
 :::
 
-**Q2 (Assertion–Reason).** *Assertion:* In CuO + H₂ → Cu + H₂O, copper oxide is the oxidising agent. *Reason:* The substance that gets reduced in a reaction is the oxidising agent. Choose: (A) both true and R explains A; (B) both true but R does not explain A; (C) A true, R false; (D) A false, R true.
+**Q2.** Why do chips manufacturers flush bags of chips with nitrogen gas? Explain the chemistry involved.
 
 ::: solve
-Step: Check what happens to CuO: it loses oxygen and becomes Cu, so CuO is **reduced**.
-Step: Check what happens to H₂: it gains oxygen and becomes H₂O, so H₂ is **oxidised**.
-Step: The oxidising agent is the substance that oxidises another and is itself reduced. CuO oxidises H₂, so the assertion is true.
-Step: The reason states exactly this rule, so it is true and it explains the assertion.
-Answer: (A).
+Step: Chips contain fats and oils.
+Step: When fats and oils react with oxygen in air, they are oxidised and become rancid: the smell and taste change.
+Step: Nitrogen is quite unreactive. Filling the bag with it pushes out the oxygen.
+Answer: Chips are fried in oil, and fats and oils react slowly with oxygen in the air. This oxidation makes them rancid, spoiling their smell and taste. Manufacturers fill the packets with nitrogen, an unreactive gas, which pushes out the oxygen. With little oxygen left inside the packet, oxidation is prevented and the chips stay fresh for longer.
 :::
 
-**Q3 (Application).** Why do chips manufacturers flush bags of chips with nitrogen, and why not with oxygen or air?
+### Long answer question (5 marks)
+
+**Q3.** What is an oxidation–reduction (redox) reaction? Explain with the reaction of copper oxide with hydrogen, and name the oxidising and reducing agents. Also explain two effects of oxidation in daily life.
 
 ::: solve
-Step: Chips contain fats and oils. Fats react with oxygen and become **rancid**: the smell and taste change.
-Step: Rancidity is an oxidation reaction, so the packet should contain as little oxygen as possible.
-Step: Nitrogen is quite unreactive, so it does not oxidise the oils. Filling the bag with it pushes out the oxygen.
-Answer: To prevent oxidation (rancidity) of the oils; nitrogen is unreactive, while oxygen would cause rancidity.
+Step: Oxidation is gain of oxygen or loss of hydrogen; reduction is loss of oxygen or gain of hydrogen.
+Step: In CuO + H₂ → Cu + H₂O, copper oxide loses oxygen, so it is reduced. Hydrogen gains oxygen, so it is oxidised.
+Step: The substance that is reduced (CuO) is the oxidising agent; the substance that is oxidised (H₂) is the reducing agent.
+Step: Both happen together, so it is a redox reaction.
+Step: Everyday effects: corrosion (rusting of iron) and rancidity of fats and oils.
+Answer: A redox reaction is one in which oxidation and reduction take place at the same time. Oxidation means the gain of oxygen or loss of hydrogen by a substance, and reduction means the loss of oxygen or gain of hydrogen.
+Answer: When hydrogen is passed over heated copper oxide, the black copper oxide turns into reddish-brown copper: CuO + H₂ → Cu + H₂O. Here copper oxide loses oxygen and is reduced to copper, while hydrogen gains oxygen and is oxidised to water. Copper oxide supplies the oxygen and is therefore the oxidising agent, while hydrogen removes the oxygen and is the reducing agent.
+Answer: Oxidation has two important effects in daily life. Corrosion is the slow eating away of metals by air and moisture; rusting of iron weakens bridges, railings and car bodies, and is prevented by painting, oiling or galvanising. Rancidity is the oxidation of fats and oils in food, which spoils their taste and smell; it is reduced by airtight containers, refrigeration, antioxidants and flushing packets with nitrogen.
 :::
 
 ## Practice questions

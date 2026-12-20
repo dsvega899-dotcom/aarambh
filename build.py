@@ -186,20 +186,21 @@ def markdown(src):
         if line.strip().startswith("::: solve"):
             title = line.strip()[len("::: solve"):].strip()
             i += 1
-            steps, answer = [], ""
+            steps, answer, cur = [], [], None
             while i < len(lines) and lines[i].strip() != ":::":
                 t = lines[i].strip()
                 if t.lower().startswith("step:"):
-                    steps.append(t[5:].strip())
+                    steps.append(t[5:].strip()); cur = steps
                 elif t.lower().startswith("answer:"):
-                    answer = t[7:].strip()
-                elif t and steps:
-                    steps[-1] += " " + t
+                    answer.append(t[7:].strip()); cur = answer
+                elif t and cur:
+                    cur[-1] += " " + t
                 i += 1
             i += 1
             items = "".join(f'<li class="sv-step"><span class="sv-n">{k + 1}</span><span class="sv-t">{inline(st)}</span></li>' for k, st in enumerate(steps))
-            ans = f'<p class="sv-ans"><b>Answer:</b> {inline(answer)}</p>' if answer else ""
-            out.append(f'<div class="solve" data-solve><p class="sv-head">▶ Watch the solution{(": " + inline(title)) if title else ""}</p>'
+            ans = ("<div class=\"sv-ans\"><p class=\"sv-ans-h\">✍️ Model answer (write it like this)</p>"
+                   + "".join(f"<p>{inline(a_)}</p>" for a_ in answer) + "</div>") if answer else ""
+            out.append(f'<div class="solve" data-solve><p class="sv-head">🎬 Video solution{(": " + inline(title)) if title else ""}</p>'
                        f'<ol class="sv-steps">{items}</ol>{ans}</div>')
             continue
         fig = DIAGRAM_RE.match(line.strip())
@@ -927,8 +928,11 @@ def load_chapters(cfg):
                 problems.append(f"{where}: chapter body is too short ({len(body)} characters)")
             if "## Practice questions" not in body:
                 problems.append(f"{where}: needs a '## Practice questions' section")
-            if "## Think deeper" not in body or body.count("::: solve") < 2:
-                problems.append(f"{where}: needs a '## Think deeper' section with at least 2 '::: solve' step-by-step solutions")
+            if ("## Think deeper" not in body or "### Short answer" not in body or "### Long answer" not in body
+                    or body.count("::: solve") < 3):
+                problems.append(f"{where}: needs '## Think deeper' with '### Short answer' and '### Long answer' questions and at least 3 '::: solve' video solutions")
+            if re.search(r"(?i)assertion\s*[:–-]|choose:\s*\(a\)", body.split("## Think deeper", 1)[-1].split("## Practice questions", 1)[0]):
+                problems.append(f"{where}: Think deeper must be written-answer questions, not MCQ or assertion–reason")
             for d in DIAGRAM_REF.findall(body):
                 if not os.path.exists(os.path.join(ROOT, "content", d)):
                     problems.append(f"{where}: diagram {d} not found in content/")
