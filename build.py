@@ -342,7 +342,7 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
     <p>{ESC(cfg['tagline'])}. Free to read, download and share for study.</p>
     <p class="foot-links"><a href="{root}about/">About</a><a href="{root}privacy/">Privacy policy</a><a href="{root}feedback/">Feedback</a></p>
     <p class="foot-small">Prep Library is an independent study resource. It is not affiliated with the Union Public Service Commission (UPSC), any government body, or any university.</p>
-    <p class="foot-small">Notes are prepared for exam revision. Check figures and dates against your standard references (NCERTs, Laxmikanth, Spectrum, the Constitution text) before relying on them.</p>
+    <p class="foot-small">Notes are prepared for exam revision. Check figures, dates and sections against your standard textbooks and the current syllabus before relying on them. MBBS notes are for exam study, not medical advice.</p>
   </div>
 </footer>
 <script src="{root}assets/site.js?v={ASSET_V}" defer></script>
