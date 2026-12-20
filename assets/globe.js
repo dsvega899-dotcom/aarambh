@@ -290,10 +290,16 @@
   /* 1. the first line is written letter by letter in gold ink */
   if (first && !calm) {
     var txt = first.textContent; first.textContent = ""; first.setAttribute("aria-label", txt);
-    for (var i = 0; i < txt.length; i++) {
-      var c = document.createElement("span"); c.className = "gl-ch"; c.setAttribute("aria-hidden", "true");
-      c.textContent = txt[i] === " " ? "\u00a0" : txt[i]; c.style.setProperty("--i", i); first.appendChild(c);
-    }
+    /* letters are grouped per word, so a line can only break between words */
+    var n = 0;
+    txt.split(" ").forEach(function (word, wi) {
+      if (wi) first.appendChild(document.createTextNode(" "));
+      var w = document.createElement("span"); w.className = "gl-w"; w.setAttribute("aria-hidden", "true");
+      for (var i = 0; i < word.length; i++) {
+        var c = document.createElement("span"); c.className = "gl-ch"; c.textContent = word[i]; c.style.setProperty("--i", n++); w.appendChild(c);
+      }
+      n++; first.appendChild(w);
+    });
   }
   /* 3. the last word keeps changing; 4. a gold light sweeps across it */
   if (em) {
