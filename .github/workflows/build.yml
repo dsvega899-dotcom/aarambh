@@ -1,0 +1,32 @@
+name: Build site after content changes
+on:
+  push:
+    branches: [main]
+    paths: ["content/**", "config.json", "static/**", "build.py"]
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: build-site
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build and check
+        run: python3 build.py --check
+      - name: Commit the built site
+        run: |
+          git config user.name "Prep Library builder"
+          git config user.email "builder@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "nothing to publish"; exit 0; fi
+          git commit -m "Auto-build after content change [skip ci]"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin main && exit 0; sleep 5; done
+          exit 1
