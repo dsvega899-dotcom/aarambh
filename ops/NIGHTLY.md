@@ -22,7 +22,10 @@ Site: https://dsvega899-dotcom.github.io/prep-library/ (GitHub Pages serves the 
 - Take only rows newer than `reviews_seen_until`.
 - Match "which note" to an entry by its title (the site's button pre-fills the exact title). "Whole site" or no clear match -> key `site`.
 - Leave out: spam, abuse, insults, anything sexual or hateful, and any phone number, email, address or other personal detail (drop the review if removing it would change its meaning). Never edit a review's meaning; fixing an obvious typo is fine.
-- Show only the reviewer's first name (or "A student" if blank).
+- NEVER publish any name (the owner decided on 20 Dec 2026: zero student data). Ignore the name column completely, even if filled.
+  Give every new review a random study username in the style AdjectiveNoun + two digits (e.g. CuriousComet27, BraveOwl42) that is
+  not already used in content/reviews.json. Remove anything personal from the review text (names, phone numbers, emails, school or
+  college names, addresses, social-media handles, links); if little is left after that, skip the review.
 - List the proposed reviews in the report (name, stars, short text, which note) and the ones left out with the reason.
 - On "publish", append the approved ones to `content/reviews.json` as {"name", "rating", "text", "date"} under the entry id (or `site`), and set `reviews_seen_until` to the newest timestamp you read.
 

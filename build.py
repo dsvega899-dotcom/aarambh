@@ -318,9 +318,7 @@ def plain(md, limit=None):
 
 # --------------------------------------------------------------------------- page chrome
 
-FONTS = ("https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi:ital@0;1"
-         "&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400"
-         "&family=Hanken+Grotesk:wght@400;500;600;700&display=swap")
+FONTS = ""  # no outside font service: system fonts only (privacy: no request to any third party)
 
 
 def fmt_date(iso):
@@ -369,7 +367,7 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
 <html lang="{ESC(cfg['language'])}" data-palette="{ESC(cfg.get('palette','saffron'))}"{intro_head}>
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://docs.google.com; frame-src 'none'; worker-src 'self'; manifest-src 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://docs.google.com; frame-src 'none'; worker-src 'self'; manifest-src 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta http-equiv="X-Content-Type-Options" content="nosniff">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -395,9 +393,6 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Prep Library">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="{FONTS}">
 <link rel="stylesheet" href="{root}assets/site.css?v={ASSET_V}">
 <script src="{root}assets/boot.js?v={ASSET_V}"></script>
 {ld}</head>
@@ -1365,7 +1360,8 @@ def comments_block(cfg, reviews, key, note_title, heading="Reviews",
         entry = cfg.get("review_entry_note", "").strip()
         if entry:
             href += ("&" if "?" in form else "?") + "usp=pp_url&" + entry + "=" + urllib.parse.quote(note_title)
-        button = f'<a class="btn rv-btn" href="{ESC(href)}" target="_blank" rel="noopener noreferrer">Write a review</a>'
+        button = (f'<a class="btn rv-btn" href="{ESC(href)}" target="_blank" rel="noopener noreferrer">Write a review</a>'
+                  '<p class="rv-priv">🔒 Please don\'t write your name or any personal details. Every review is shown with a random study username, like CuriousComet27.</p>')
     return f"""<section class="comments" id="reviews">
   <h2>{ESC(heading)}</h2>
   {head}
@@ -1480,7 +1476,7 @@ TERMS = """<p><strong>Last updated: 20 December 2026.</strong> By using Prep Lib
 <h2>7. How you may use our content</h2>
 <p>You may read, download, print and share our pages for your own study or for teaching, free of charge, with a link back to Prep Library. You may not sell our content, republish it as your own, or remove notices from it.</p>
 <h2>8. Reviews, feedback and reports</h2>
-<p>When you send feedback, a review or a mistake report, please do not include personal details. We may edit or remove reviews, and we publish first names only. Reports are checked and, where right, the content is corrected.</p>
+<p>When you send feedback, a review or a mistake report, please do not include personal details. We never publish names: every review is shown with a random study username, and we may edit or remove reviews. Reports are checked and, where right, the content is corrected.</p>
 <h2>9. Copyright concerns</h2>
 <p>If you believe something on Prep Library uses your copyrighted work without permission, tell us through the Feedback page with the page link and details. We will review it promptly and remove the material if the concern is valid.</p>
 <h2>10. Younger students</h2>
@@ -1512,22 +1508,22 @@ ABOUT = """<p>Prep Library is a free study site for students preparing for the <
 <p>Every note on Prep Library is free to read, download and share for study. You can also install Prep Library as an app on your phone from the home page.</p>"""
 
 PRIVACY = """<p><em>Last updated: 20 December 2026</em></p>
-<p>This policy explains what information Prep Library collects when you use this website or its installed app.</p>
-<h2>Information we collect</h2>
-<ul><li><strong>Nothing by default.</strong> You can read and download everything without an account. This site does not set its own cookies and does not track you.</li>
-<li><strong>Reviews.</strong> If you write a review, it is sent through a Google Form. We receive the name, rating, review and note you enter. We show only your first name with your review, and we remove phone numbers, email addresses and other personal details before publishing. Google's privacy policy applies to the form.</li></ul>
-<h2>Services used by this site</h2>
-<ul><li><strong>GitHub Pages</strong> hosts the site and may log basic technical data such as IP addresses for security.</li>
-<li><strong>Google Fonts</strong> provides the typefaces, so your browser requests fonts from Google.</li>
-<li><strong>Google Search Console</strong> gives us overall search statistics (for example, how many people found the site through Google). It does not identify individual visitors.</li></ul>
-<h2>Offline use</h2>
-<p>If you install the app, pages you have opened are stored on your own device so they work offline. This stays on your device and is not sent to us.</p>
-<h2>Advertising</h2>
-<p>The site does not show ads at present. If advertising (such as Google AdSense) is added in future, this policy will be updated first to explain how advertisers may use cookies.</p>
+<p><strong>In one line: Prep Library collects no personal data from students.</strong></p>
+<h2>What we collect</h2>
+<ul><li><strong>Nothing.</strong> There are no accounts, no sign-ins, no cookies of our own, no tracking, no analytics and no ads. You can read and download everything without telling us anything about yourself.</li>
+<li><strong>Reviews and mistake reports.</strong> These are sent through a Google Form and contain only what you type: a rating, your class or exam, and your message. Please do not write your name or personal details. We never publish names: every review is shown with a random study username (like CuriousComet27). Anything personal written inside a message (phone numbers, emails, school names, social media handles) is removed before publishing.</li></ul>
+<h2>What stays on your own device</h2>
+<p>Your chosen level, your "My study" progress, saved chapters, quiz answers and, if you install the app, pages for offline reading are stored only in your own browser on your own device. They are never sent to us, and clearing your browser data removes them.</p>
+<h2>No outside companies on our pages</h2>
+<p>Our pages load nothing from other companies: no outside fonts, scripts, trackers or embedded videos. Links to official websites (for example cbse.gov.in) only open when you tap them.</p>
+<h2>Services outside our control</h2>
+<ul><li><strong>GitHub Pages</strong> hosts the site and, like every web host, may keep basic technical logs (such as IP addresses) for security. We do not see or keep these.</li>
+<li><strong>Google Forms</strong> receives reviews and reports. Our forms are set not to collect email addresses and not to require sign-in. Google's privacy policy applies to the form.</li>
+<li><strong>Google Search Console</strong> shows us only overall search totals (for example, how many people found the site through Google). It never identifies anyone.</li></ul>
 <h2>Children</h2>
-<p>Prep Library is a study resource for students and does not knowingly collect personal information from children.</p>
-<h2>Your choices and contact</h2>
-<p>To ask for a review of yours to be removed, or for any privacy question, leave a message on the <a href="../feedback/">Feedback</a> page with the details, and it will be handled.</p>"""
+<p>Many of our readers are school students. Because we collect no personal data, there is nothing to protect, share or sell. Younger students should use the internet with a parent's or teacher's guidance.</p>
+<h2>Changes and questions</h2>
+<p>If this ever changes (for example, if ads were added in future), this page will be updated first. For any privacy question, or to ask for a review to be removed, leave a message on the <a href="../feedback/">Feedback</a> page.</p>"""
 
 
 def load_quizzes():

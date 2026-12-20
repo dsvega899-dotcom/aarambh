@@ -1,20 +1,20 @@
 {
-  "_about": "Approved reviews shown on the site. Keys: an entry id, or 'site' for the Feedback page. Each review: name, rating (1-5), text, date (YYYY-MM-DD).",
+  "_about": "Approved reviews shown on the site. Keys: an entry id, or 'site' for the Feedback page. Each review: name (a RANDOM study username such as CuriousComet27, generated when publishing; never a real name), rating (1-5), text, date (YYYY-MM-DD).",
   "site": [
     {
-      "name": "Lavanya",
+      "name": "BraveEagle74",
       "rating": 5,
       "text": "Excellent website for studies",
       "date": "2026-12-20"
     },
     {
-      "name": "GEO",
+      "name": "BraveStar86",
       "rating": 5,
       "text": "Awesome and easy to grasp. Smooth and best, easy to access.",
       "date": "2026-12-20"
     },
     {
-      "name": "GSL",
+      "name": "CosmicOrbit85",
       "rating": 5,
       "text": "Good website for notes",
       "date": "2026-12-20"
@@ -22,7 +22,7 @@
   ],
   "nationalism-in-india-important-questions": [
     {
-      "name": "A student",
+      "name": "GentleStar10",
       "rating": 5,
       "text": "😭💗 Mind blowing, but need more content. But it's good ✨",
       "date": "2026-12-20"
