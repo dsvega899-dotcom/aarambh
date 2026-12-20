@@ -144,3 +144,8 @@ Right after the chapter's front matter, write a mind map block (it is drawn at t
 causes/effects), and after '=>' a one-line detail for each point (max ~110 characters: the fact, date, section or example to remember).
 On the site the map grows like a tree: heading → branches → points → details; tapping an open part closes it. It must let a student revise the whole chapter in one look. Without the block the site builds a simpler one
 automatically from the headings, so always write it for long chapters.
+
+## Owner's private progress app (every run, after the push)
+Run `python3 tools/progress_json.py` and put its output, compacted to one line of JSON, into the DESCRIPTION of the owner's
+private Drive file "Prep Library progress (private).json" (file id 1ndb5C1WnB70dhisgyDvkEtmgaSfR9ztX) with the Google Drive
+update_file tool (fileId + description). Nothing else goes there. If Drive cannot be reached, mention it in your message.
