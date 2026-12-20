@@ -88,10 +88,11 @@
         if (!en.isIntersecting) return;
         en.target.classList.add("is-in"); io.unobserve(en.target);
       });
-    }, { rootMargin: "0px 0px -6% 0px", threshold: .06 });
+    }, { rootMargin: "0px 0px -4% 0px", threshold: 0 });
     var lastParent = null, i = 0;
     items.forEach(function (n) {
       if (n.classList.contains("rv-prep") || n.closest(".pop")) return;
+      if (n.offsetHeight > window.innerHeight * 0.9) return;   /* long blocks (chapters) never hide: always visible at once */
       if (n.parentNode !== lastParent) { lastParent = n.parentNode; i = 0; }
       n.style.setProperty("--d", Math.min(i++, 8) * 60 + "ms");
       n.classList.add("rv-prep");

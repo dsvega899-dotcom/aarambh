@@ -439,7 +439,8 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
 <script src="{root}assets/level.js?v={ASSET_V}" defer></script>
 <script src="{root}assets/solve.js?v={ASSET_V}" defer></script>
 <script src="{root}assets/progress.js?v={ASSET_V}" defer></script>
-<script src="{root}assets/ticker.js?v={ASSET_V}" defer></script>{intro_js}
+<script src="{root}assets/ticker.js?v={ASSET_V}" defer></script>
+<script src="{root}assets/mindmap.js?v={ASSET_V}" defer></script>{intro_js}
 <script src="{root}assets/scenes.js?v={ASSET_V}" defer></script>
 {''.join('<script src="%sassets/%s" defer></script>' % (root, s) for s in scripts)}
 </body>
@@ -1254,8 +1255,25 @@ MM_WEAK = {"the same", "uses", "use", "note", "example", "remember", "important"
 MM_COLORS = ["#36e2ff", "#ff9f1c", "#b388ff", "#3ee07a", "#ff5c8a", "#ffd166", "#60a5fa", "#2dd4bf"]
 
 
+def _mm_plain(t):
+    t = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", t)
+    t = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", t)
+    t = re.sub(r"[*_`>#]", "", t).strip(" -•\t")
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def _mm_short(t, n=120):
+    t = _mm_plain(t)
+    if len(t) <= n:
+        return t
+    cut = t[:n]
+    k = max(cut.rfind(". "), cut.rfind("; "), cut.rfind(", "))
+    return (cut[:k] if k > 50 else cut.rsplit(" ", 1)[0]) + "…"
+
+
 def mindmap_data(body):
-    """A hand-written '::: mindmap' block wins; otherwise branches = the chapter's ## sections, leaves = ### headings or key bold terms."""
+    """[(branch, [(point, detail), ...]), ...]. A hand-written '::: mindmap' block wins
+    ('- Branch: point => detail; point2 => detail2'); otherwise built from ## sections, ### headings / key bold terms."""
     lines = body.split("\n")
     for i, ln in enumerate(lines):
         if ln.strip() == "::: mindmap":
@@ -1265,26 +1283,37 @@ def mindmap_data(body):
                 if t == ":::":
                     break
                 if t.startswith("- ") and ":" in t:
-                    name, leaves = t[2:].split(":", 1)
-                    br.append((name.strip(), [x.strip() for x in leaves.split(";") if x.strip()][:5]))
+                    name, rest = t[2:].split(":", 1)
+                    pts = []
+                    for x in rest.split(";"):
+                        if not x.strip():
+                            continue
+                        pt, _, det = x.partition("=>")
+                        pts.append((pt.strip(), det.strip()))
+                    br.append((name.strip(), pts[:5]))
             return br
-    br, cur = [], None
+    br, cur, h3 = [], None, None
     for ln in lines:
         if ln.startswith("## "):
             name = ln[3:].strip()
-            cur = None if name.lower().startswith(MM_SKIP) else (name, [], [])
+            cur = None if name.lower().startswith(MM_SKIP) else {"n": name, "h": [], "b": []}
+            h3 = None
             if cur:
                 br.append(cur)
         elif cur and ln.startswith("### "):
-            cur[1].append(ln[4:].strip())
-        elif cur:
+            h3 = [ln[4:].strip(), ""]
+            cur["h"].append(h3)
+        elif cur and ln.strip():
+            if h3 is not None and not h3[1] and not ln.lstrip().startswith(("|", "!", ":::")):
+                h3[1] = _mm_short(ln, 130)
             for b in re.findall(r"\*\*([^*]{3,38})\*\*", ln):
                 b = b.strip().rstrip(":")
                 if len(b) < 4 or re.match(r"^[₹$€£\d.,\s]+(\s?[a-zA-Z]{0,4})?$", b) or b.lower() in MM_WEAK:
                     continue
-                if b not in cur[2]:
-                    cur[2].append(b)
-    return [(n, (h or b)[:4]) for n, h, b in br]
+                if b not in [x[0] for x in cur["b"]]:
+                    det = _mm_short(ln, 120)
+                    cur["b"].append((b, "" if _mm_plain(det).lower() == b.lower() else det))
+    return [(c["n"], [tuple(x) for x in (c["h"] or c["b"])][:4]) for c in br]
 
 
 MM_DEPTS = ("upsc", "law", "mbbs", "global")   # owner, 20 Dec 2026: mind maps for higher exams and courses only, not school
@@ -1296,12 +1325,15 @@ def mindmap_html(title, body, subj=None):
     br = mindmap_data(body)
     if len(br) < 3:
         return ""
+    br = br[:8]
+    data = {"t": title, "k": [{"t": _mm_plain(n), "k": [{"t": _mm_plain(p), "k": ([{"t": d}] if d else [])} for p, d in pts]} for n, pts in br]}
     items = "".join(
         f'<li style="--k:{MM_COLORS[i % len(MM_COLORS)]}"><b>{inline(n)}</b>'
-        + (f'<ul>{"".join(f"<li>{inline(x)}</li>" for x in leaves)}</ul>' if leaves else "") + "</li>"
-        for i, (n, leaves) in enumerate(br[:10]))
-    return (f'<section class="mm" aria-label="Mind map of this chapter"><p class="mm-h">🧠 Mind map · the whole chapter at a glance</p>'
-            f'<div class="mm-map"><div class="mm-core"><span>{ESC(title)}</span></div><ul class="mm-br">{items}</ul></div></section>')
+        + (f'<ul>{"".join(f"<li>{inline(p)}" + (f"<small>{ESC(d)}</small>" if d else "") + "</li>" for p, d in pts)}</ul>' if pts else "") + "</li>"
+        for i, (n, pts) in enumerate(br))
+    return (f'<section class="mm" aria-label="Mind map of this chapter" data-mm="{ESC(json.dumps(data, ensure_ascii=False))}">'
+            f'<p class="mm-h">🧠 Mind map · tap to grow, tap again to close</p>'
+            f'<div class="mm-static"><div class="mm-core"><span>{ESC(title)}</span></div><ul class="mm-br">{items}</ul></div></section>')
 
 
 def chapters_block(subj, chs, root):

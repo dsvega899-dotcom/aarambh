@@ -136,10 +136,11 @@ Also delete any items whose "until" date has passed. Keep at most 6 "new" items 
 Right after the chapter's front matter, write a mind map block (it is drawn at the top of the chapter and in the PDF):
 
     ::: mindmap
-    - <Main section 1>: <key idea>; <key idea>; <formula or date>; <key term>
+    - <Main section 1>: <point> => <one-line detail>; <point> => <detail>; <point> => <detail>
     - <Main section 2>: ...
     :::
 
-4–8 branches (the chapter's main sections), 2–5 short leaves each (max ~35 characters: key terms, formulas, dates, names,
-causes/effects). It must let a student revise the whole chapter in one look. Without the block the site builds a simpler one
+4–8 branches (the chapter's main sections), 2–5 points each (max ~35 characters: key terms, formulas, dates, names,
+causes/effects), and after '=>' a one-line detail for each point (max ~110 characters: the fact, date, section or example to remember).
+On the site the map grows like a tree: heading → branches → points → details; tapping an open part closes it. It must let a student revise the whole chapter in one look. Without the block the site builds a simpler one
 automatically from the headings, so always write it for long chapters.
