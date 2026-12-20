@@ -34,6 +34,8 @@
     var u = new URL(a.href, location.href);
     if (u.origin !== location.origin) return;
     e.preventDefault(); e.stopImmediatePropagation();
+    var sm = /\/subjects\/([^\/]+)\/$/.exec(u.pathname);
+    if (sm) try { sessionStorage.removeItem("pl-intro-" + sm[1]); } catch (er) {}   // the subject intro plays every time
     a.classList.add("is-flip");
     setTimeout(function () { document.body.classList.add("is-leaving"); }, 380);
     setTimeout(function () { location.href = u.href; }, 560);
