@@ -1,7 +1,7 @@
 {
   "site_name": "Prep Library",
   "tagline": "UPSC and college notes, filed by the syllabus",
-  "description": "Free, detailed notes and important questions for UPSC (Prelims and Mains) and college exams: History, Art & Culture, Geography, Polity, International Relations, Economy, Internal Security, Sociology, Psychology, Law and more. Read online or download as PDF.",
+  "description": "Free notes and important questions for UPSC, college and CBSE Class 9 to 12 (Science PCM and PCB, Commerce, Humanities and English): History, Polity, Geography, Economy and more.",
   "base_url": "https://dsvega899-dotcom.github.io/prep-library",
   "language": "en-IN",
   "google_site_verification": "",
@@ -12,7 +12,8 @@
       "group": "History & Culture",
       "paper": "GS I",
       "color": "#e8590c",
-      "blurb": "Indus Valley to the early medieval period: sources, states, society and religion."
+      "blurb": "Indus Valley to the early medieval period: sources, states, society and religion.",
+      "level": "upsc"
     },
     {
       "slug": "medieval-history",
@@ -20,7 +21,8 @@
       "group": "History & Culture",
       "paper": "GS I",
       "color": "#c2255c",
-      "blurb": "Early medieval kingdoms, the Delhi Sultanate, Vijayanagara and the Mughals."
+      "blurb": "Early medieval kingdoms, the Delhi Sultanate, Vijayanagara and the Mughals.",
+      "level": "upsc"
     },
     {
       "slug": "modern-history",
@@ -28,7 +30,8 @@
       "group": "History & Culture",
       "paper": "GS I",
       "color": "#e03131",
-      "blurb": "Mid-18th century to 1947: British rule, reform movements and the freedom struggle."
+      "blurb": "Mid-18th century to 1947: British rule, reform movements and the freedom struggle.",
+      "level": "upsc"
     },
     {
       "slug": "post-independence-india",
@@ -36,7 +39,8 @@
       "group": "History & Culture",
       "paper": "GS I",
       "color": "#f76707",
-      "blurb": "Nation-building after 1947: integration, reorganisation, planning, wars and reforms."
+      "blurb": "Nation-building after 1947: integration, reorganisation, planning, wars and reforms.",
+      "level": "upsc"
     },
     {
       "slug": "world-history",
@@ -44,7 +48,8 @@
       "group": "History & Culture",
       "paper": "GS I",
       "color": "#a61e4d",
-      "blurb": "Revolutions, world wars, colonisation and decolonisation, and political ideas since the 18th century."
+      "blurb": "Revolutions, world wars, colonisation and decolonisation, and political ideas since the 18th century.",
+      "level": "upsc"
     },
     {
       "slug": "art-and-culture",
@@ -52,7 +57,8 @@
       "group": "History & Culture",
       "paper": "GS I",
       "color": "#d6336c",
-      "blurb": "Architecture, sculpture, painting, music, literature and festivals of India."
+      "blurb": "Architecture, sculpture, painting, music, literature and festivals of India.",
+      "level": "upsc"
     },
     {
       "slug": "indian-dance",
@@ -60,7 +66,8 @@
       "group": "History & Culture",
       "paper": "GS I",
       "color": "#ae3ec9",
-      "blurb": "Classical and folk dance forms of India, their origins, features and exponents."
+      "blurb": "Classical and folk dance forms of India, their origins, features and exponents.",
+      "level": "upsc"
     },
     {
       "slug": "geography",
@@ -68,7 +75,8 @@
       "group": "Society & Geography",
       "paper": "GS I",
       "color": "#0c8599",
-      "blurb": "Physical, Indian and world geography, resources and human geography."
+      "blurb": "Physical, Indian and world geography, resources and human geography.",
+      "level": "upsc"
     },
     {
       "slug": "sociology",
@@ -76,7 +84,8 @@
       "group": "Society & Geography",
       "paper": "GS I · Optional",
       "color": "#1098ad",
-      "blurb": "Indian society, social structure and change, and the thinkers behind sociology."
+      "blurb": "Indian society, social structure and change, and the thinkers behind sociology.",
+      "level": "upsc"
     },
     {
       "slug": "social-development",
@@ -84,7 +93,8 @@
       "group": "Society & Geography",
       "paper": "GS II",
       "color": "#2b8a3e",
-      "blurb": "Welfare of vulnerable sections, health, education, poverty and the role of NGOs and SHGs."
+      "blurb": "Welfare of vulnerable sections, health, education, poverty and the role of NGOs and SHGs.",
+      "level": "upsc"
     },
     {
       "slug": "psychology",
@@ -92,7 +102,8 @@
       "group": "Society & Geography",
       "paper": "GS IV · Optional",
       "color": "#7048e8",
-      "blurb": "Mind and behaviour: attitude, motivation, emotional intelligence and personality."
+      "blurb": "Mind and behaviour: attitude, motivation, emotional intelligence and personality.",
+      "level": "upsc"
     },
     {
       "slug": "polity",
@@ -100,7 +111,8 @@
       "group": "Polity, Governance & Law",
       "paper": "GS II",
       "color": "#1c7ed6",
-      "blurb": "The Constitution, Parliament, judiciary, federalism and constitutional bodies."
+      "blurb": "The Constitution, Parliament, judiciary, federalism and constitutional bodies.",
+      "level": "upsc"
     },
     {
       "slug": "public-administration",
@@ -108,7 +120,8 @@
       "group": "Polity, Governance & Law",
       "paper": "Optional · GS II",
       "color": "#1971c2",
-      "blurb": "How governments are organised and run: theories, bureaucracy and reforms."
+      "blurb": "How governments are organised and run: theories, bureaucracy and reforms.",
+      "level": "upsc"
     },
     {
       "slug": "public-policy",
@@ -116,7 +129,8 @@
       "group": "Polity, Governance & Law",
       "paper": "GS II",
       "color": "#3b5bdb",
-      "blurb": "How policies are designed, implemented and evaluated, with Indian case studies."
+      "blurb": "How policies are designed, implemented and evaluated, with Indian case studies.",
+      "level": "upsc"
     },
     {
       "slug": "international-relations",
@@ -124,7 +138,8 @@
       "group": "Polity, Governance & Law",
       "paper": "GS II",
       "color": "#4263eb",
-      "blurb": "India and the world: neighbours, major powers, groupings and global institutions."
+      "blurb": "India and the world: neighbours, major powers, groupings and global institutions.",
+      "level": "upsc"
     },
     {
       "slug": "law-basics",
@@ -132,7 +147,8 @@
       "group": "Polity, Governance & Law",
       "paper": "GS II · College",
       "color": "#5f3dc4",
-      "blurb": "Key Acts, the new criminal codes (BNS, BNSS, BSA) and core legal concepts."
+      "blurb": "Key Acts, the new criminal codes (BNS, BNSS, BSA) and core legal concepts.",
+      "level": "upsc"
     },
     {
       "slug": "economy",
@@ -140,7 +156,8 @@
       "group": "Economy & Security",
       "paper": "GS III",
       "color": "#2f9e44",
-      "blurb": "Growth, planning, budgeting, banking, agriculture and inclusive development."
+      "blurb": "Growth, planning, budgeting, banking, agriculture and inclusive development.",
+      "level": "upsc"
     },
     {
       "slug": "internal-security",
@@ -148,7 +165,8 @@
       "group": "Economy & Security",
       "paper": "GS III",
       "color": "#0ca678",
-      "blurb": "Extremism, terrorism, cyber security, border management and security forces."
+      "blurb": "Extremism, terrorism, cyber security, border management and security forces.",
+      "level": "upsc"
     },
     {
       "slug": "current-affairs",
@@ -156,7 +174,482 @@
       "group": "Current Affairs",
       "paper": "All papers",
       "color": "#f59f00",
-      "blurb": "Recent events linked to the syllabus, filed by month and paper."
+      "blurb": "Recent events linked to the syllabus, filed by month and paper.",
+      "level": "upsc"
+    },
+    {
+      "slug": "c9-maths",
+      "name": "Class 9 Mathematics",
+      "group": "Class 9",
+      "paper": "Class 9 · CBSE",
+      "color": "#3b5bdb",
+      "blurb": "Number systems, polynomials, coordinate geometry, geometry, mensuration and statistics.",
+      "level": "school",
+      "klass": "9",
+      "streams": [],
+      "short": "Mathematics"
+    },
+    {
+      "slug": "c9-science",
+      "name": "Class 9 Science",
+      "group": "Class 9",
+      "paper": "Class 9 · CBSE",
+      "color": "#0c8599",
+      "blurb": "Matter, the cell and tissues, motion, force, gravitation, work and energy, and sound.",
+      "level": "school",
+      "klass": "9",
+      "streams": [],
+      "short": "Science"
+    },
+    {
+      "slug": "c9-social-science",
+      "name": "Class 9 Social Science",
+      "group": "Class 9",
+      "paper": "Class 9 · CBSE",
+      "color": "#e8590c",
+      "blurb": "History, geography, political science and economics: the world and India around you.",
+      "level": "school",
+      "klass": "9",
+      "streams": [],
+      "short": "Social Science"
+    },
+    {
+      "slug": "c9-english",
+      "name": "Class 9 English",
+      "group": "Class 9",
+      "paper": "Class 9 · CBSE",
+      "color": "#ae3ec9",
+      "blurb": "Reading, writing, grammar and literature for Class 9 English.",
+      "level": "school",
+      "klass": "9",
+      "streams": [],
+      "short": "English"
+    },
+    {
+      "slug": "c10-maths",
+      "name": "Class 10 Mathematics",
+      "group": "Class 10",
+      "paper": "Class 10 · CBSE",
+      "color": "#3b5bdb",
+      "blurb": "Real numbers, polynomials, linear and quadratic equations, AP, trigonometry, geometry and statistics.",
+      "level": "school",
+      "klass": "10",
+      "streams": [],
+      "short": "Mathematics"
+    },
+    {
+      "slug": "c10-science",
+      "name": "Class 10 Science",
+      "group": "Class 10",
+      "paper": "Class 10 · CBSE",
+      "color": "#0c8599",
+      "blurb": "Chemical reactions, acids and bases, metals, carbon, life processes, heredity, light and electricity.",
+      "level": "school",
+      "klass": "10",
+      "streams": [],
+      "short": "Science"
+    },
+    {
+      "slug": "c10-social-science",
+      "name": "Class 10 Social Science",
+      "group": "Class 10",
+      "paper": "Class 10 · CBSE",
+      "color": "#e8590c",
+      "blurb": "Nationalism, resources, democracy, development and the Indian economy.",
+      "level": "school",
+      "klass": "10",
+      "streams": [],
+      "short": "Social Science"
+    },
+    {
+      "slug": "c10-english",
+      "name": "Class 10 English",
+      "group": "Class 10",
+      "paper": "Class 10 · CBSE",
+      "color": "#ae3ec9",
+      "blurb": "Reading, writing, grammar and literature for the Class 10 board exam.",
+      "level": "school",
+      "klass": "10",
+      "streams": [],
+      "short": "English"
+    },
+    {
+      "slug": "c11-physics",
+      "name": "Class 11 Physics",
+      "group": "Class 11",
+      "paper": "Class 11 · CBSE",
+      "color": "#1c7ed6",
+      "blurb": "Units and measurement, motion, laws of motion, work and energy, gravitation, properties of matter, thermodynamics, oscillations and waves.",
+      "level": "school",
+      "klass": "11",
+      "streams": [
+        "Science PCM",
+        "Science PCB"
+      ],
+      "short": "Physics"
+    },
+    {
+      "slug": "c11-chemistry",
+      "name": "Class 11 Chemistry",
+      "group": "Class 11",
+      "paper": "Class 11 · CBSE",
+      "color": "#0ca678",
+      "blurb": "Basic concepts, atomic structure, periodic table, chemical bonding, thermodynamics, equilibrium and organic chemistry basics.",
+      "level": "school",
+      "klass": "11",
+      "streams": [
+        "Science PCM",
+        "Science PCB"
+      ],
+      "short": "Chemistry"
+    },
+    {
+      "slug": "c11-maths",
+      "name": "Class 11 Mathematics",
+      "group": "Class 11",
+      "paper": "Class 11 · CBSE",
+      "color": "#3b5bdb",
+      "blurb": "Sets, relations and functions, trigonometry, complex numbers, sequences, straight lines, conic sections, limits, statistics and probability.",
+      "level": "school",
+      "klass": "11",
+      "streams": [
+        "Science PCM",
+        "Commerce"
+      ],
+      "short": "Mathematics"
+    },
+    {
+      "slug": "c11-biology",
+      "name": "Class 11 Biology",
+      "group": "Class 11",
+      "paper": "Class 11 · CBSE",
+      "color": "#2f9e44",
+      "blurb": "Diversity of living organisms, structure of plants and animals, the cell, plant physiology and human physiology.",
+      "level": "school",
+      "klass": "11",
+      "streams": [
+        "Science PCB"
+      ],
+      "short": "Biology"
+    },
+    {
+      "slug": "c11-accountancy",
+      "name": "Class 11 Accountancy",
+      "group": "Class 11",
+      "paper": "Class 11 · CBSE",
+      "color": "#f08c00",
+      "blurb": "Accounting principles, the accounting equation, journal and ledger, trial balance, depreciation and financial statements.",
+      "level": "school",
+      "klass": "11",
+      "streams": [
+        "Commerce"
+      ],
+      "short": "Accountancy"
+    },
+    {
+      "slug": "c11-business-studies",
+      "name": "Class 11 Business Studies",
+      "group": "Class 11",
+      "paper": "Class 11 · CBSE",
+      "color": "#e67700",
+      "blurb": "Nature of business, forms of organisation, the private and public sectors, business services, trade and ethics.",
+      "level": "school",
+      "klass": "11",
+      "streams": [
+        "Commerce"
+      ],
+      "short": "Business Studies"
+    },
+    {
+      "slug": "c11-economics",
+      "name": "Class 11 Economics",
+      "group": "Class 11",
+      "paper": "Class 11 · CBSE",
+      "color": "#2b8a3e",
+      "blurb": "Statistics for economics and introductory microeconomics: consumer, producer and market behaviour.",
+      "level": "school",
+      "klass": "11",
+      "streams": [
+        "Commerce",
+        "Humanities"
+      ],
+      "short": "Economics"
+    },
+    {
+      "slug": "c11-history",
+      "name": "Class 11 History",
+      "group": "Class 11",
+      "paper": "Class 11 · CBSE",
+      "color": "#c2255c",
+      "blurb": "Themes in world history: early societies, empires, changing traditions and paths to modernisation.",
+      "level": "school",
+      "klass": "11",
+      "streams": [
+        "Humanities"
+      ],
+      "short": "History"
+    },
+    {
+      "slug": "c11-political-science",
+      "name": "Class 11 Political Science",
+      "group": "Class 11",
+      "paper": "Class 11 · CBSE",
+      "color": "#1864ab",
+      "blurb": "The Indian Constitution at work and political theory: rights, institutions, freedom and equality.",
+      "level": "school",
+      "klass": "11",
+      "streams": [
+        "Humanities"
+      ],
+      "short": "Political Science"
+    },
+    {
+      "slug": "c11-geography",
+      "name": "Class 11 Geography",
+      "group": "Class 11",
+      "paper": "Class 11 · CBSE",
+      "color": "#0b7285",
+      "blurb": "Fundamentals of physical geography and India's physical environment.",
+      "level": "school",
+      "klass": "11",
+      "streams": [
+        "Humanities"
+      ],
+      "short": "Geography"
+    },
+    {
+      "slug": "c11-sociology",
+      "name": "Class 11 Sociology",
+      "group": "Class 11",
+      "paper": "Class 11 · CBSE",
+      "color": "#9c36b5",
+      "blurb": "Introducing sociology: basic concepts, social institutions, culture and change.",
+      "level": "school",
+      "klass": "11",
+      "streams": [
+        "Humanities"
+      ],
+      "short": "Sociology"
+    },
+    {
+      "slug": "c11-psychology",
+      "name": "Class 11 Psychology",
+      "group": "Class 11",
+      "paper": "Class 11 · CBSE",
+      "color": "#7048e8",
+      "blurb": "What psychology is, its methods, human development, learning, memory and thinking.",
+      "level": "school",
+      "klass": "11",
+      "streams": [
+        "Humanities"
+      ],
+      "short": "Psychology"
+    },
+    {
+      "slug": "c11-english",
+      "name": "Class 11 English",
+      "group": "Class 11",
+      "paper": "Class 11 · CBSE",
+      "color": "#ae3ec9",
+      "blurb": "Reading comprehension, writing skills, grammar and literature for Class 11.",
+      "level": "school",
+      "klass": "11",
+      "streams": [
+        "Science PCM",
+        "Science PCB",
+        "Commerce",
+        "Humanities"
+      ],
+      "short": "English"
+    },
+    {
+      "slug": "c12-physics",
+      "name": "Class 12 Physics",
+      "group": "Class 12",
+      "paper": "Class 12 · CBSE",
+      "color": "#1c7ed6",
+      "blurb": "Electrostatics, current electricity, magnetism, electromagnetic induction, optics, dual nature, atoms, nuclei and semiconductors.",
+      "level": "school",
+      "klass": "12",
+      "streams": [
+        "Science PCM",
+        "Science PCB"
+      ],
+      "short": "Physics"
+    },
+    {
+      "slug": "c12-chemistry",
+      "name": "Class 12 Chemistry",
+      "group": "Class 12",
+      "paper": "Class 12 · CBSE",
+      "color": "#0ca678",
+      "blurb": "Solutions, electrochemistry, kinetics, d- and f-block, coordination compounds, organic chemistry and biomolecules.",
+      "level": "school",
+      "klass": "12",
+      "streams": [
+        "Science PCM",
+        "Science PCB"
+      ],
+      "short": "Chemistry"
+    },
+    {
+      "slug": "c12-maths",
+      "name": "Class 12 Mathematics",
+      "group": "Class 12",
+      "paper": "Class 12 · CBSE",
+      "color": "#3b5bdb",
+      "blurb": "Relations and functions, matrices, determinants, calculus, vectors, 3-D geometry, linear programming and probability.",
+      "level": "school",
+      "klass": "12",
+      "streams": [
+        "Science PCM",
+        "Commerce"
+      ],
+      "short": "Mathematics"
+    },
+    {
+      "slug": "c12-biology",
+      "name": "Class 12 Biology",
+      "group": "Class 12",
+      "paper": "Class 12 · CBSE",
+      "color": "#2f9e44",
+      "blurb": "Reproduction, genetics and evolution, biology in human welfare, biotechnology, and ecology.",
+      "level": "school",
+      "klass": "12",
+      "streams": [
+        "Science PCB"
+      ],
+      "short": "Biology"
+    },
+    {
+      "slug": "c12-accountancy",
+      "name": "Class 12 Accountancy",
+      "group": "Class 12",
+      "paper": "Class 12 · CBSE",
+      "color": "#f08c00",
+      "blurb": "Partnership accounts, company accounts, analysis of financial statements and cash flow.",
+      "level": "school",
+      "klass": "12",
+      "streams": [
+        "Commerce"
+      ],
+      "short": "Accountancy"
+    },
+    {
+      "slug": "c12-business-studies",
+      "name": "Class 12 Business Studies",
+      "group": "Class 12",
+      "paper": "Class 12 · CBSE",
+      "color": "#e67700",
+      "blurb": "Principles and functions of management, financial management, marketing and consumer protection.",
+      "level": "school",
+      "klass": "12",
+      "streams": [
+        "Commerce"
+      ],
+      "short": "Business Studies"
+    },
+    {
+      "slug": "c12-economics",
+      "name": "Class 12 Economics",
+      "group": "Class 12",
+      "paper": "Class 12 · CBSE",
+      "color": "#2b8a3e",
+      "blurb": "Introductory macroeconomics and Indian economic development.",
+      "level": "school",
+      "klass": "12",
+      "streams": [
+        "Commerce",
+        "Humanities"
+      ],
+      "short": "Economics"
+    },
+    {
+      "slug": "c12-history",
+      "name": "Class 12 History",
+      "group": "Class 12",
+      "paper": "Class 12 · CBSE",
+      "color": "#c2255c",
+      "blurb": "Themes in Indian history: from the Harappans to the making of the Constitution.",
+      "level": "school",
+      "klass": "12",
+      "streams": [
+        "Humanities"
+      ],
+      "short": "History"
+    },
+    {
+      "slug": "c12-political-science",
+      "name": "Class 12 Political Science",
+      "group": "Class 12",
+      "paper": "Class 12 · CBSE",
+      "color": "#1864ab",
+      "blurb": "Contemporary world politics and politics in India since independence.",
+      "level": "school",
+      "klass": "12",
+      "streams": [
+        "Humanities"
+      ],
+      "short": "Political Science"
+    },
+    {
+      "slug": "c12-geography",
+      "name": "Class 12 Geography",
+      "group": "Class 12",
+      "paper": "Class 12 · CBSE",
+      "color": "#0b7285",
+      "blurb": "Fundamentals of human geography, and India: people and economy.",
+      "level": "school",
+      "klass": "12",
+      "streams": [
+        "Humanities"
+      ],
+      "short": "Geography"
+    },
+    {
+      "slug": "c12-sociology",
+      "name": "Class 12 Sociology",
+      "group": "Class 12",
+      "paper": "Class 12 · CBSE",
+      "color": "#9c36b5",
+      "blurb": "Indian society: demography, institutions, inequality, and social change and development.",
+      "level": "school",
+      "klass": "12",
+      "streams": [
+        "Humanities"
+      ],
+      "short": "Sociology"
+    },
+    {
+      "slug": "c12-psychology",
+      "name": "Class 12 Psychology",
+      "group": "Class 12",
+      "paper": "Class 12 · CBSE",
+      "color": "#7048e8",
+      "blurb": "Intelligence, self and personality, stress, psychological disorders, therapy and social influence.",
+      "level": "school",
+      "klass": "12",
+      "streams": [
+        "Humanities"
+      ],
+      "short": "Psychology"
+    },
+    {
+      "slug": "c12-english",
+      "name": "Class 12 English",
+      "group": "Class 12",
+      "paper": "Class 12 · CBSE",
+      "color": "#ae3ec9",
+      "blurb": "Reading, writing, grammar and literature for the Class 12 board exam.",
+      "level": "school",
+      "klass": "12",
+      "streams": [
+        "Science PCM",
+        "Science PCB",
+        "Commerce",
+        "Humanities"
+      ],
+      "short": "English"
     }
   ],
   "palette": "saffron",

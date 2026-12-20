@@ -1210,3 +1210,35 @@ html.intro-on .masthead,html.intro-on main,html.intro-on footer{visibility:hidde
 @media screen and (min-width:900px){.ob-sys{width:min(47vw,720px);right:max(0px,calc(50% - 720px))}.home .hero--orbit .hero-in>*{max-width:min(560px,44vw)}}
 @media screen{.home .hero--orbit .hero-in{pointer-events:none}.home .hero--orbit .hero-in>*{pointer-events:auto}}
 @media screen{.ob-chip::after{content:"";position:absolute;inset:-12px;border-radius:50%}.ob-sys{touch-action:manipulation}}
+
+/* ===================================================================== SCHOOL (Class 9-12) */
+@media screen{
+.cls-tabs{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.cls-tab{display:flex;flex-direction:column;align-items:center;justify-content:center;width:92px;height:92px;border-radius:20px;text-decoration:none;
+  background:var(--card,#0c1222);border:1px solid var(--rule);color:var(--soft);transition:transform .25s,border-color .25s,box-shadow .25s,color .25s}
+.cls-tab b{font:400 40px/1 var(--display);color:#fff}
+.cls-tab span{font:600 12px var(--ui);letter-spacing:.12em;text-transform:uppercase;margin-top:4px}
+.cls-tab:hover{transform:translateY(-3px);border-color:var(--neon2,#36e2ff)}
+.cls-tab.is-on{border-color:var(--neon,#ff9f1c);color:var(--neon,#ff9f1c);box-shadow:0 0 0 1px var(--neon,#ff9f1c),0 0 26px rgba(255,159,28,.45);
+  background:radial-gradient(circle at 50% 0,rgba(255,159,28,.18),var(--card,#0c1222) 70%)}
+.cls-tab.is-on b{text-shadow:0 0 18px rgba(255,159,28,.7)}
+.school{padding-bottom:70px}
+.cls-panel h2{font-size:clamp(28px,3.6vw,38px);color:#fff;margin:10px 0 18px}
+.cls-panel.is-in{animation:rise .5s cubic-bezier(.2,.8,.2,1) both}
+.cls-panel[hidden]{display:none}
+.stream-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.stream-chips button{font:600 14px var(--ui);color:#dfe6ff;padding:8px 16px;border-radius:999px;border:1px solid var(--rule);background:rgba(255,255,255,.03);cursor:pointer;transition:all .2s}
+.stream-chips button:hover{border-color:var(--neon2,#36e2ff)}
+.stream-chips button.is-on{background:var(--neon,#ff9f1c);color:#1a0d00;border-color:var(--neon,#ff9f1c);box-shadow:0 0 16px rgba(255,159,28,.5)}
+.subj[hidden]{display:none}
+.school-link{margin-top:6px}
+.cls-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.cls-card{position:relative;display:flex;flex-direction:column;gap:6px;padding:26px 22px;border-radius:18px;text-decoration:none;overflow:hidden;
+  background:radial-gradient(circle at 100% 0,rgba(54,226,255,.14),transparent 60%),var(--card,#0c1222);border:1px solid var(--rule);transition:transform .3s,border-color .3s,box-shadow .3s}
+.cls-card b{font:400 64px/1 var(--display);color:#fff;text-shadow:0 0 22px rgba(255,159,28,.55)}
+.cls-card span{font:700 15px var(--ui);color:var(--neon,#ff9f1c);letter-spacing:.06em}
+.cls-card small{font:500 13.5px/1.5 var(--ui);color:var(--soft)}
+.cls-card:hover{transform:translateY(-5px);border-color:var(--neon2,#36e2ff);box-shadow:0 0 28px rgba(54,226,255,.3)}
+@media (max-width:820px){.cls-cards{grid-template-columns:1fr 1fr;gap:14px}.cls-card b{font-size:48px}.cls-tab{width:74px;height:74px}.cls-tab b{font-size:32px}}
+}
+@media screen{.subj-paper{display:block;padding-right:46px}}

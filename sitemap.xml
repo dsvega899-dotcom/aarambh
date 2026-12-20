@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://dsvega899-dotcom.github.io/prep-library/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/school/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://dsvega899-dotcom.github.io/prep-library/search/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://dsvega899-dotcom.github.io/prep-library/feedback/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://dsvega899-dotcom.github.io/prep-library/about/</loc><lastmod>2026-12-20</lastmod></url>
@@ -27,10 +28,78 @@
   <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/economy/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/internal-security/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/current-affairs/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/c9-maths/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/c9-science/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/c9-social-science/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/c9-english/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/c10-maths/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/c10-science/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/c10-social-science/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/c10-english/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/c11-physics/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/c11-chemistry/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/c11-maths/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/c11-biology/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/c11-accountancy/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/c11-business-studies/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/c11-economics/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/c11-history/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/c11-political-science/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/c11-geography/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/c11-sociology/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/c11-psychology/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/c11-english/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/c12-physics/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/c12-chemistry/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/c12-maths/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/c12-biology/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/c12-accountancy/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/c12-business-studies/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/c12-economics/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/c12-history/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/c12-political-science/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/c12-geography/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/c12-sociology/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/c12-psychology/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/subjects/c12-english/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/fundamental-rights-articles-12-35/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/ancient-india-important-questions/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/art-and-culture-important-questions/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/attitude-gs4/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/c10-formal-letter-writing/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/c10-quadratic-equations/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/c10-sectors-of-the-indian-economy/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/c10-types-of-chemical-reactions/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/c11-accounting-equation/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/c11-cell-the-unit-of-life/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/c11-constitution-why-and-how/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/c11-forms-of-business-organisation/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/c11-interior-of-the-earth/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/c11-measures-of-central-tendency/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/c11-mesopotamia-writing-and-city-life/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/c11-methods-of-enquiry-in-psychology/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/c11-mole-concept/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/c11-note-making-and-summarising/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/c11-sets/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/c11-social-groups-status-and-role/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/c11-units-and-measurement/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/c12-challenges-of-nation-building/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/c12-demographic-structure-of-indian-society/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/c12-electric-charges-and-fields/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/c12-harappan-civilisation/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/c12-human-geography-nature-and-scope/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/c12-intelligence-theories/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/c12-matrices/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/c12-national-income-concepts/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/c12-notice-writing/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/c12-partnership-fundamentals/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/c12-principles-of-inheritance/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/c12-principles-of-management/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/c12-solutions-and-colligative-properties/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/c9-motion/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/c9-number-systems/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/c9-tenses-at-a-glance/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/c9-what-is-democracy/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/caste-system-features-and-change/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/classical-dances-of-india/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://dsvega899-dotcom.github.io/prep-library/notes/current-affairs-linkage-questions/</loc><lastmod>2026-12-20</lastmod></url>

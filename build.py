@@ -40,7 +40,7 @@ CONTENT = os.path.join(ROOT, "content", "entries")
 FILES = os.path.join(ROOT, "files")
 STATIC = os.path.join(ROOT, "static")
 OUT = ROOT  # GitHub Pages serves the repository root
-GENERATED = ["index.html", "404.html", "assets", "notes", "subjects", "search", "feedback", "about", "privacy", "quiz", "notices", "search-index.json",
+GENERATED = ["index.html", "404.html", "assets", "notes", "subjects", "school", "search", "feedback", "about", "privacy", "quiz", "notices", "search-index.json",
              "quizzes.json", "notices.json",
              "manifest.webmanifest", "sw.js",
              "sitemap.xml", "robots.txt", ".nojekyll"]
@@ -58,6 +58,7 @@ def load_config():
         cfg = json.load(f)
     cfg["base_url"] = cfg["base_url"].rstrip("/")
     cfg["subject_map"] = {s["slug"]: s for s in cfg["subjects"]}
+    fill_school_feel(cfg)
     return cfg
 
 
@@ -259,7 +260,7 @@ def kind_label(kind):
 
 
 def exam_label(exam):
-    return {"upsc": "UPSC", "college": "College", "both": "UPSC · College"}.get(exam, exam.upper())
+    return {"upsc": "UPSC", "college": "College", "both": "UPSC · College", "school": "CBSE · NCERT"}.get(exam, exam.upper())
 
 
 def page(cfg, *, path, title, description, body, depth, og_type="website", jsonld=None, body_class="", root_override=None, noindex=False, scripts=(), intro=None):
@@ -319,6 +320,7 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
   <a class="mark" href="{root}"><span class="mark-glyph" aria-hidden="true">प्र</span><span class="mark-name">{ESC(cfg['site_name'])}</span></a>
   <nav class="topnav" aria-label="Main">
     <a href="{root}subjects/" data-nav="subjects">Subjects</a>
+    <a href="{root}school/" data-nav="school">School</a>
     <a href="{root}search/?kind=question" data-nav="questions">Questions</a>
     <a href="{root}quiz/" data-nav="quiz">Quiz</a>
     <a href="{root}search/" data-nav="search">Search</a>
@@ -383,8 +385,9 @@ def build_home(cfg, entries):
     notes = sum(1 for e in entries if e["kind"] == "note")
     questions = sum(1 for e in entries if e["kind"] == "question")
 
+    upsc = [s for s in cfg["subjects"] if s.get("level") != "school"]
     papers = {}
-    for s in cfg["subjects"]:
+    for s in upsc:
         papers.setdefault(s["group"], []).append(s)
     ledger = []
     for n, (paper, subs) in enumerate(papers.items(), 1):
@@ -410,13 +413,13 @@ def build_home(cfg, entries):
                 f'<a class="more" href="{link}">{label}</a></div>')
 
     groups = []
-    for s_ in cfg["subjects"]:
+    for s_ in upsc:
         if s_["group"] not in groups:
             groups.append(s_["group"])
     orbit_chips = "".join(
         f'<a class="ob-chip" href="{root}subjects/{s["slug"]}/" data-slug="{s["slug"]}" data-ring="{0 if i < 5 else 1 if i < 11 else 2}" style="--c:{s.get("color","#ff9f1c")}" '
         f'aria-label="{ESC(s["name"])}"><span>{FEEL.get(s["slug"], ("📚",))[0]}</span><b class="ob-tip">{ESC(s["name"])}</b></a>'
-        for i, s in enumerate(cfg["subjects"]))
+        for i, s in enumerate(upsc))
     stars_html = "".join(f'<i style="left:{(i*37)%100}%;top:{(i*53+7)%100}%;--d:{(i%7)*.5}s;--s:{1+(i%3)}px"></i>' for i in range(70))
     orbit = (f'<div class="ob" aria-hidden="false"><div class="ob-aur" aria-hidden="true"><span></span><span></span><span></span></div>'
              f'<div class="ob-stars" aria-hidden="true">{stars_html}</div>'
@@ -455,8 +458,20 @@ def build_home(cfg, entries):
 
 <section class="sec sec--alt">
   <div class="wrap">
+    {head("02", "School · Class 9 to 12", "CBSE / NCERT notes for every class and stream, with English for all.", root + "school/", "Open School")}
+    <div class="cls-cards">
+      <a class="cls-card" href="{root}school/#class-9"><b>9</b><span>Class 9</span><small>Maths · Science · Social Science · English</small></a>
+      <a class="cls-card" href="{root}school/#class-10"><b>10</b><span>Class 10</span><small>Board year: Maths · Science · SST · English</small></a>
+      <a class="cls-card" href="{root}school/#class-11"><b>11</b><span>Class 11</span><small>PCM · PCB · Commerce · Humanities</small></a>
+      <a class="cls-card" href="{root}school/#class-12"><b>12</b><span>Class 12</span><small>Board year: PCM · PCB · Commerce · Humanities</small></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
     <div class="qcta">
-      <div><p class="sh-num">02</p><h2>Today's quiz</h2><p class="sh-sub">5 Prelims-style questions · about 3 minutes · build your daily streak.</p></div>
+      <div><p class="sh-num">03</p><h2>Today's quiz</h2><p class="sh-sub">5 Prelims-style questions · about 3 minutes · build your daily streak.</p></div>
       <a class="btn qcta-btn" href="{root}quiz/">Start the quiz →</a>
     </div>
   </div>
@@ -464,14 +479,14 @@ def build_home(cfg, entries):
 
 <section class="sec">
   <div class="wrap">
-    {head("03", "Latest notes", "Freshly added, detailed notes for revision.", root + "search/?kind=note", "All notes")}
+    {head("04", "Latest notes", "Freshly added, detailed notes for revision.", root + "search/?kind=note", "All notes")}
     <div class="grid">{''.join(entry_card(cfg, e, root) for e in note_list) or '<p class="empty">The first notes are on their way.</p>'}</div>
   </div>
 </section>
 
 <section class="sec sec--alt">
   <div class="wrap">
-    {head("04", "Important questions", "Exam-style questions to practise answer writing.", root + "search/?kind=question", "All question sets")}
+    {head("05", "Important questions", "Exam-style questions to practise answer writing.", root + "search/?kind=question", "All question sets")}
     <div class="grid">{''.join(entry_card(cfg, e, root) for e in q_list)}</div>
   </div>
 </section>
@@ -492,6 +507,48 @@ def build_home(cfg, entries):
                 depth=0, jsonld=ld, body_class="home", scripts=("orbit.js?v=" + ASSET_V,))
 
 
+STREAMS = ["Science PCM", "Science PCB", "Commerce", "Humanities"]
+
+
+def build_school(cfg, entries):
+    root = "../"
+    counts = {}
+    for e in entries:
+        counts[e["subject"]] = counts.get(e["subject"], 0) + 1
+    school = [s for s in cfg["subjects"] if s.get("level") == "school"]
+    tabs, panels = [], []
+    for k in ["9", "10", "11", "12"]:
+        subs = [s for s in school if s["klass"] == k]
+        tabs.append(f'<a class="cls-tab" href="#class-{k}" data-cls="{k}"><b>{k}</b><span>Class</span></a>')
+        chips = ""
+        if k in ("11", "12"):
+            chips = ('<div class="stream-chips" role="group" aria-label="Stream"><button type="button" class="is-on" data-stream="">All</button>'
+                     + "".join(f'<button type="button" data-stream="{ESC(st)}">{ESC(st)}</button>' for st in STREAMS) + "</div>")
+        cards = []
+        for s in subs:
+            n = counts.get(s["slug"], 0)
+            st = s.get("streams", [])
+            tag = (" · " + ESC(", ".join(x.replace("Science ", "") for x in st))) if st and len(st) < 4 else ""
+            cards.append(
+                f'<a class="subj" style="--c:{s.get("color","")}" href="{root}subjects/{s["slug"]}/" data-streams="{ESC("|".join(st))}">'
+                f'<span class="subj-ico" aria-hidden="true">{FEEL.get(s["slug"], ("📚",))[0]}</span>'
+                f'<span class="subj-paper">{ESC(s["paper"])}{tag}</span>'
+                f'<span class="subj-name">{ESC(s.get("short", s["name"]))}</span><span class="subj-blurb">{ESC(s.get("blurb",""))}</span>'
+                f'<span class="subj-n">{n} {"entry" if n == 1 else "entries"}</span></a>')
+        panels.append(f'<section class="cls-panel" id="class-{k}" data-cls="{k}"><h2>Class {k}</h2>{chips}<div class="subj-grid">{"".join(cards)}</div></section>')
+    body = f"""<div class="wrap page-head">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>School</span></nav>
+  <p class="eyebrow">CBSE · NCERT</p>
+  <h1>School: Class 9 to 12</h1>
+  <p class="lede">Notes for every class and stream: Science (PCM and PCB), Commerce and Humanities, with English for all. Pick your class.</p>
+  <nav class="cls-tabs" aria-label="Classes">{''.join(tabs)}</nav>
+</div>
+<div class="wrap school">{''.join(panels)}</div>"""
+    return page(cfg, path="school/", title="Class 9 to 12 notes (CBSE / NCERT)",
+                description="Free CBSE / NCERT notes for Class 9, 10, 11 and 12: Maths, Science, Social Science, English, Physics, Chemistry, Biology, Accountancy, Business Studies, Economics, History, Political Science, Geography, Sociology and Psychology.",
+                body=body, depth=1, body_class="is-school", scripts=("school.js?v=" + ASSET_V,))
+
+
 def build_subjects_index(cfg, entries):
     root = "../"
     counts = {}
@@ -499,7 +556,8 @@ def build_subjects_index(cfg, entries):
         counts[e["subject"]] = counts.get(e["subject"], 0) + 1
     groups = {}
     for s in cfg["subjects"]:
-        groups.setdefault(s["group"], []).append(s)
+        if s.get("level") != "school":
+            groups.setdefault(s["group"], []).append(s)
     blocks = []
     for g, subs in groups.items():
         items = "".join(
@@ -511,6 +569,7 @@ def build_subjects_index(cfg, entries):
   <nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>Subjects</span></nav>
   <h1>Subjects</h1>
   <p class="lede">Every subject with an introduction, notes and important questions. Pick one to start.</p>
+  <p><a class="btn school-link" href="{root}school/">🎒 Looking for Class 9–12? Go to School →</a></p>
 </div>
 <div class="wrap">{''.join(blocks)}</div>"""
     return page(cfg, path="subjects/", title="Subjects",
@@ -587,6 +646,42 @@ ERAS = {
 }
 
 
+# Class 9-12 (CBSE): look, intro and a study tip for each kind of subject.
+SCHOOL_KIND = {
+ "maths": ("➗", "Patterns, proofs and problem-solving, one step at a time.", "chart", {"scene": "chart", "words": ["Numbers", "Algebra", "Geometry", "Practice"]}, "Solve every NCERT exercise first: most board questions follow their pattern."),
+ "science": ("🔬", "How the world works, from atoms to living things.", "network", {"scene": "network", "pulses": True, "words": ["Matter", "Motion", "Life", "Energy"]}, "Draw neat labelled diagrams and write units with every numerical answer."),
+ "social-science": ("🌏", "The past, the land, the people and how we govern ourselves.", "contour", {"scene": "globe", "words": ["History", "Geography", "Democracy", "Economy"]}, "Learn key terms in your own words, then practise 3- and 5-mark answers."),
+ "english": ("📖", "Read well, write clearly, speak with confidence.", "news", {"scene": "news", "words": ["Reading", "Writing", "Grammar", "Literature"]}, "Practise one writing task every week with a timer, and check the format."),
+ "physics": ("⚛️", "Forces, fields and the laws behind everything that moves.", "swirl", {"scene": "rhythm", "words": ["Motion", "Energy", "Waves", "Fields"]}, "Write the formula, put in values with units, then box the answer."),
+ "chemistry": ("🧪", "Atoms, bonds and the reactions that change matter.", "network", {"scene": "network", "words": ["Atoms", "Bonds", "Reactions", "Compounds"]}, "Balance every equation you write, and learn named reactions with one example."),
+ "biology": ("🧬", "Life, from a single cell to whole ecosystems.", "network", {"scene": "network", "pulses": True, "words": ["Cells", "Genes", "Body", "Ecology"]}, "Diagrams score: practise drawing and labelling the important ones."),
+ "accountancy": ("🧾", "Recording, balancing and understanding money.", "chart", {"scene": "chart", "words": ["Journal", "Ledger", "Balance", "Statements"]}, "Practise entries daily, and always show working notes and formats."),
+ "business-studies": ("💼", "How businesses are organised and managed.", "pillars", {"scene": "pillars", "words": ["Plan", "Organise", "Lead", "Control"]}, "Learn each principle or function with one real-life example."),
+ "economics": ("📈", "How people, firms and nations make choices.", "chart", {"scene": "chart", "words": ["Demand", "Supply", "Income", "Growth"]}, "Draw and label every diagram, then explain it in two or three lines."),
+ "history": ("📜", "Stories of people, places and power through time.", "timeline", None, "Make a timeline of key dates and revise it every week."),
+ "political-science": ("🏛️", "Power, rights and how democracies work.", "pillars", {"scene": "pillars", "words": ["Constitution", "Rights", "Institutions", "Democracy"]}, "Link each concept to an Article or a real event in India."),
+ "geography": ("🗺️", "The Earth's surface and the people who live on it.", "contour", {"scene": "globe", "words": ["Landforms", "Climate", "Resources", "People"]}, "Practise map work every week; map questions are easy marks."),
+ "sociology": ("👥", "Society, groups and how they change.", "network", {"scene": "network", "words": ["Family", "Groups", "Culture", "Change"]}, "Define each concept and add one example from Indian society."),
+ "psychology": ("🧠", "Understanding how people think, feel and behave.", "network", {"scene": "network", "pulses": True, "words": ["Mind", "Learning", "Memory", "Self"]}, "Link every concept to an everyday example from your own life."),
+}
+SCHOOL_HISTORY_INTRO = {
+ "11": {"scene": "timeline", "year": -3200, "marks": [[1789, "Age of revolutions"], [-27, "Roman Empire"], [-3200, "Early writing in Mesopotamia"]]},
+ "12": {"scene": "timeline", "year": -2600, "marks": [[1950, "Constitution in force"], [1857, "Revolt of 1857"], [1526, "Mughal empire"], [-2600, "Harappan cities"]]},
+}
+
+
+def fill_school_feel(cfg):
+    for s in cfg["subjects"]:
+        if s.get("level") != "school":
+            continue
+        kind = s["slug"].split("-", 1)[1]
+        icon, mood, motif, intro, tip = SCHOOL_KIND[kind]
+        FEEL.setdefault(s["slug"], (icon, mood, motif, "Study tip", tip))
+        if intro is None:
+            intro = SCHOOL_HISTORY_INTRO.get(s["klass"], SCHOOL_HISTORY_INTRO["12"])
+        INTRO.setdefault(s["slug"], intro)
+
+
 def build_subject(cfg, subj, entries):
     root = "../../"
     mine = [e for e in entries if e["subject"] == subj["slug"]]
@@ -608,6 +703,16 @@ def build_subject(cfg, subj, entries):
         content = (f'<section class="sub-intro" style="--c:{subj.get("color","")}"><div class="sheet sheet--intro">'
                    f'<p class="eyebrow">Introduction</p><div class="prose">{intro_html}</div></div></section>') + content
     icon, mood, motif, flabel, fact = FEEL.get(subj["slug"], ("📚", subj.get("blurb", ""), "timeline", "", ""))
+    if subj.get("level") == "school":
+        st = subj.get("streams", [])
+        eyebrow = ESC(subj["paper"]) + (" · " + ESC(" · ".join(st)) if st and len(st) < 4 else (" · All streams" if st else ""))
+    else:
+        eyebrow = ESC(subj["paper"]) + " · " + ESC(subj["group"])
+    if subj.get("level") == "school":
+        crumbs = (f'<a href="{root}">Home</a><span>/</span><a href="{root}school/">School</a><span>/</span>'
+                  f'<a href="{root}school/#class-{subj["klass"]}">Class {subj["klass"]}</a><span>/</span><span>{ESC(subj.get("short", subj["name"]))}</span>')
+    else:
+        crumbs = f'<a href="{root}">Home</a><span>/</span><a href="{root}subjects/">Subjects</a><span>/</span><span>{ESC(subj["name"])}</span>'
     sparks = "".join(f'<i style="--x:{(i*37)%100}%;--y:{(i*53+11)%100}%;--t:{6+(i*7)%9}s;--dl:-{(i*13)%10}s"></i>' for i in range(14))
     fact_html = f'<p class="sp-fact"><b>{ESC(flabel)}</b> {ESC(fact)}</p>' if fact else ""
     scene = SCENE.get(subj["slug"], "network")
@@ -621,10 +726,10 @@ def build_subject(cfg, subj, entries):
     body = f"""<section class="sp sp--{motif}" style="--c:{subj.get('color','')}">
   <div class="sp-motif" aria-hidden="true"></div><div class="sp-sparks" aria-hidden="true">{sparks}</div>
   <div class="wrap sp-in">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><a href="{root}subjects/">Subjects</a><span>/</span><span>{ESC(subj['name'])}</span></nav>
+    <nav class="crumbs" aria-label="Breadcrumb">{crumbs}</nav>
     <div class="sp-row">
       <div class="sp-text">
-        <p class="eyebrow">{ESC(subj['paper'])} · {ESC(subj['group'])}</p>
+        <p class="eyebrow">{eyebrow}</p>
         <h1>{ESC(subj['name'])}</h1>
         <p class="sp-mood">{ESC(mood)}</p>
         <p class="lede">{ESC(subj.get('blurb',''))}</p>
@@ -1013,8 +1118,8 @@ def validate(cfg, entries):
             problems.append(f"{where}: missing title")
         if e["kind"] not in ("note", "question"):
             problems.append(f"{where}: kind must be note or question, not {e['kind']!r}")
-        if e["exam"] not in ("upsc", "college", "both"):
-            problems.append(f"{where}: exam must be upsc, college or both")
+        if e["exam"] not in ("upsc", "college", "both", "school"):
+            problems.append(f"{where}: exam must be upsc, college, both or school")
         if e["subject"] not in cfg["subject_map"]:
             problems.append(f"{where}: unknown subject {e['subject']!r}")
         for key in ("date", "updated"):
@@ -1085,6 +1190,7 @@ def build(check=False):
 
     write("index.html", build_home(cfg, entries))
     write("subjects/index.html", build_subjects_index(cfg, entries))
+    write("school/index.html", build_school(cfg, entries))
     for s in cfg["subjects"]:
         write("subjects/%s/index.html" % s["slug"], build_subject(cfg, s, entries))
     for e in entries:
@@ -1115,7 +1221,7 @@ def build(check=False):
     write("search-index.json", json.dumps(index, ensure_ascii=False))
 
     today = dt.date.today().isoformat()
-    urls = [("", today), ("subjects/", today), ("search/", today), ("feedback/", today), ("about/", today), ("privacy/", today), ("quiz/", today), ("notices/", today)]
+    urls = [("", today), ("subjects/", today), ("school/", today), ("search/", today), ("feedback/", today), ("about/", today), ("privacy/", today), ("quiz/", today), ("notices/", today)]
     urls += [("subjects/%s/" % s["slug"], today) for s in cfg["subjects"]]
     urls += [("notes/%s/" % e["id"], e["updated"] or e["date"]) for e in entries]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']

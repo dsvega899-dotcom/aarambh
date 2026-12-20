@@ -1,7 +1,7 @@
 {
   "name": "Prep Library: UPSC and college notes",
   "short_name": "Prep Library",
-  "description": "Free, detailed notes and important questions for UPSC (Prelims and Mains) and college exams: History, Art & Culture, Geography, Polity, International Relations, Economy, Internal Security, Sociology, Psychology, Law and more. Read online or download as PDF.",
+  "description": "Free notes and important questions for UPSC, college and CBSE Class 9 to 12 (Science PCM and PCB, Commerce, Humanities and English): History, Polity, Geography, Economy and more.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

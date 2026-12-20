@@ -61,3 +61,10 @@ or when a real new feature/section goes live. New notices show once in the popup
 - Links inside notes: only https:// or site-relative. Never javascript:, data: or // links.
 - Never put personal details (phone, email, address) of anyone on the site, including reviewers.
 - Never commit secrets, keys or passwords to the repository.
+
+## School section (Class 9 to 12, CBSE / NCERT)
+- 34 school subjects (slugs c9-*, c10-*, c11-*, c12-*) use `exam: school` in the front matter.
+- Each night, add ONE UPSC/college entry and ONE school entry (pick the subjects with the fewest entries in each group),
+  unless the owner asks otherwise. Alternate notes and important-question sets.
+- School content must follow the current CBSE / NCERT syllabus. Do not quote chapter numbers or textbook page numbers.
+- Board-exam focus for Class 10 and 12: formats, step marking, diagrams and solved examples.
