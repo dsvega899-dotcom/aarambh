@@ -5,9 +5,12 @@ subject**: all chapters, advanced notes, diagrams where they help, and practice 
 The owner approved **auto-publishing**: when the build passes, push to `main` without waiting for a reply.
 
 ## 1. Pick the subject
-- Run `python3 tools/next_subject.py`. It prints the next subject slug with no chapters yet, rotating through the
-  departments (school → upsc → law → mbbs → personality → school …) and skipping subjects already done.
-- If it prints `ALL DONE`, send a short report saying the library is complete and stop.
+- Run `python3 tools/next_subject.py --claim`. It prints the next subject slug with no chapters yet, keeping all
+  departments moving together, and records a claim in `ops/claims.json`.
+- **Immediately** commit and push just `ops/claims.json` ("Claim <slug>") so an overlapping run picks another subject.
+  If the push is rejected, `git pull --rebase`, run the picker again with `--claim`, and push again.
+- If it prints `ALL DONE`, send a short report saying the library is complete and stop. If it prints `ALL CLAIMED`,
+  other runs are finishing the last subjects: stop without a message.
 
 ## 2. Get the chapter list right
 - School (CBSE): use the **current CBSE / NCERT syllabus** for the session (search cbseacademic.nic.in or ncert.nic.in
