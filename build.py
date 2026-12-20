@@ -1194,7 +1194,7 @@ def build_chapter(cfg, subj, ch, prev_c, next_c, total):
   </div>
   <div class="wrap entry-grid">
     {chapter_toc(toc)}
-    <div class="sheet">{mindmap_html(ch['title'], ch['body'])}<div class="prose">
+    <div class="sheet">{mindmap_html(ch['title'], ch['body'], subj)}<div class="prose">
 {html}
     </div></div>
   </div>
@@ -1216,7 +1216,7 @@ def build_subject_all(cfg, subj, chs):
     for ch in chs:
         html, _ = markdown(ch["body"])
         html = html.replace("__ROOT__", root)
-        parts.append(f'<section class="sheet all-ch" id="ch-{ch["num"]}"><p class="eyebrow">Chapter {ch["num"]}</p><h2 class="all-title">{ESC(ch["title"])}</h2>{mindmap_html(ch["title"], ch["body"])}<div class="prose">{html}</div></section>')
+        parts.append(f'<section class="sheet all-ch" id="ch-{ch["num"]}"><p class="eyebrow">Chapter {ch["num"]}</p><h2 class="all-title">{ESC(ch["title"])}</h2>{mindmap_html(ch["title"], ch["body"], subj)}<div class="prose">{html}</div></section>')
     contents = "".join(f'<li><a href="#ch-{c["num"]}">{ESC(c["title"])}</a></li>' for c in chs)
     body = f"""<article class="entry entry--note all-book" style="--c:{subj.get('color','')}">
   <div class="wrap entry-head">
@@ -1287,7 +1287,12 @@ def mindmap_data(body):
     return [(n, (h or b)[:4]) for n, h, b in br]
 
 
-def mindmap_html(title, body):
+MM_DEPTS = ("upsc", "law", "mbbs", "global")   # owner, 20 Dec 2026: mind maps for higher exams and courses only, not school
+
+
+def mindmap_html(title, body, subj=None):
+    if not subj or subj.get("dept", "upsc") not in MM_DEPTS:
+        return ""
     br = mindmap_data(body)
     if len(br) < 3:
         return ""

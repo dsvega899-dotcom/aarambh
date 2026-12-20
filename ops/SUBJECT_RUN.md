@@ -132,7 +132,7 @@ Add one item to content/ticker.json (keep valid JSON):
 Also delete any items whose "until" date has passed. Keep at most 6 "new" items (drop the oldest).
 
 
-## Mind map (every chapter, hand-written)
+## Mind map (UPSC, Law, MBBS and Global Scholars Desk chapters ONLY — never for School subjects)
 Right after the chapter's front matter, write a mind map block (it is drawn at the top of the chapter and in the PDF):
 
     ::: mindmap
