@@ -21,8 +21,6 @@
           return level.track !== "entrance" || s.group === "Entrance and judiciary" || ENTRANCE.indexOf(s.slug) >= 0;
         case "mbbs":
           return s.dept === "mbbs" && (!level.phase || s.group.indexOf("Phase " + level.phase) === 0);
-        case "global":
-          return !!s.gl;
         default:
           return s.dept === level.dept;
       }

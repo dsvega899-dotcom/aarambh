@@ -1,5 +1,5 @@
 """Prints the next subject that has no chapters yet. Priority (owner, 20 Dec 2026): School first for the Feb 2027 boards
-(Class 10 and 12, then 11, then 9), then UPSC, Law, MBBS, Personality, each department finished in turn.
+(Class 10 and 12, then 11, then 9), then UPSC, Law, MBBS, Personality, then the Global Scholars Desk (approved 20 Dec 2026), each department finished in turn.
 --count prints how many subjects still have no chapters.
 --claim also records the subject in ops/claims.json (commit and push that file at once), so an overlapping
 run picks a different subject. Claims older than 4 hours are ignored."""
@@ -8,7 +8,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 cfg = json.load(open(os.path.join(ROOT, "config.json")))
 chdir = os.path.join(ROOT, "content", "chapters")
 done = {d for d in os.listdir(chdir) if any(f.endswith(".md") for f in os.listdir(os.path.join(chdir, d)))} if os.path.isdir(chdir) else set()
-order = ["school", "upsc", "law", "mbbs", "personality"]
+order = ["school", "upsc", "law", "mbbs", "personality", "global"]
 cpath = os.path.join(ROOT, "ops", "claims.json")
 claims = json.load(open(cpath)) if os.path.exists(cpath) else {}
 fresh = {k for k, t in claims.items() if time.time() - t < 4 * 3600}

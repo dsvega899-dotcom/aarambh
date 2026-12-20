@@ -337,11 +337,17 @@ def kind_label(kind):
 def n_label(n, slug=None):
     c = len(CHAPTERS.get(slug, [])) if slug else 0
     parts = ([f"{c} chapters"] if c else []) + ([f"{n} {'entry' if n == 1 else 'entries'}"] if n else [])
-    return " · ".join(parts) if parts else "Notes coming soon"
+    if parts:
+        return " · ".join(parts)
+    eta = SUBJ_ETA.get(slug)
+    return f"🔜 Coming {eta}" if eta else "Notes coming soon"
+
+
+SUBJ_ETA = {}
 
 
 def exam_label(exam):
-    return {"upsc": "UPSC", "college": "College", "both": "UPSC · College", "school": "CBSE · NCERT", "law": "Law", "mbbs": "MBBS", "personality": "Personality development"}.get(exam, exam.upper())
+    return {"upsc": "UPSC", "college": "College", "both": "UPSC · College", "school": "CBSE · NCERT", "law": "Law", "mbbs": "MBBS", "personality": "Personality development", "global": "Global"}.get(exam, exam.upper())
 
 
 def page(cfg, *, path, title, description, body, depth, og_type="website", jsonld=None, body_class="", root_override=None, noindex=False, scripts=(), intro=None):
@@ -518,7 +524,6 @@ def build_home(cfg, entries):
     dcount = {}
     for s_ in cfg["subjects"]:
         dcount[s_.get("dept", "upsc")] = dcount.get(s_.get("dept", "upsc"), 0) + 1
-    dcount["global"] = sum(1 for x in GLOBAL_OF if x in cfg["subject_map"])
     dept_cards = "".join(
         f'<a class="dept-card" href="{root}{d["path"]}"><span class="dept-ico" aria-hidden="true">{d["icon"]}</span>'
         f'<b>{ESC(d["long"])}</b><small>{ESC(d["blurb"])}</small><em>{dcount.get(d["key"],0)} subjects →</em></a>' for d in cfg["departments"]) + LANG_CARD.replace("{root}", root)
@@ -601,22 +606,7 @@ def build_home(cfg, entries):
 
 STREAMS = ["Science PCM", "Science PCB", "Commerce", "Humanities"]
 
-# Global Scholars Desk: subjects useful in any country, cross-listed from the other departments (no copies).
-GLOBAL = {
-    "Sciences and Maths": ["c11-physics", "c12-physics", "c11-chemistry", "c12-chemistry", "c11-maths", "c12-maths", "c11-biology", "c12-biology",
-                           "c11-computer-science", "c12-computer-science", "c11-artificial-intelligence", "c12-artificial-intelligence",
-                           "c11-data-science", "c12-data-science", "c11-biotechnology", "c12-biotechnology"],
-    "Business and Economics": ["c11-accountancy", "c12-accountancy", "c11-business-studies", "c12-business-studies", "c11-economics", "c12-economics",
-                               "c11-entrepreneurship", "c12-entrepreneurship", "c11-financial-market-management", "c12-financial-market-management",
-                               "c11-marketing", "c12-marketing"],
-    "World and Society": ["world-history", "international-relations", "geography", "environment-ecology", "science-technology",
-                          "sociology", "psychology", "ethics", "c11-psychology", "c12-psychology", "c11-mass-media-studies", "c12-mass-media-studies"],
-    "English and Life Skills": ["c11-english", "c12-english", "essay", "csat-comprehension", "csat-reasoning", "csat-quant",
-                                "pd-communication", "pd-public-speaking", "pd-interview", "pd-group-discussion", "pd-time-management",
-                                "pd-goal-setting", "pd-emotional-intelligence", "pd-leadership", "pd-critical-thinking", "pd-stress-management",
-                                "pd-etiquette", "pd-career-planning"],
-}
-GLOBAL_OF = {slug: g for g, slugs in GLOBAL.items() for slug in slugs}
+
 
 
 DEPT_HOME = {
@@ -644,7 +634,7 @@ DEPT_HOME = {
                         langs="Spoken English (UK and US) and more"),
     "global": dict(theme="th-global", kicker="Global Scholars Desk · Learning beyond borders", title="Global Scholars Desk",
                    tag="Science, maths, business and world affairs in clear English, for students in every country.",
-                   count=None, links=[("🔬 Sciences", "global/"), ("🌐 World history", "subjects/world-history/"), ("📝 Today's quiz", "quiz/")],
+                   count=None, links=[("🧭 Common core", "subjects/gl-critical-thinking/"), ("🔐 Cyber Security", "subjects/gl-cybersecurity-fundamentals/"), ("📝 Today's quiz", "quiz/")],
                    langs="French, German, Spanish, Chinese, Japanese, Arabic and many more"),
 }
 DEPT_MOTIF = {
@@ -672,10 +662,7 @@ LANG_CARD = ('<a class="dept-card dept-card--lang" href="{root}languages/"><span
 
 def dept_hero(cfg, key, root):
     h = DEPT_HOME[key]
-    if key == "global":
-        slugs = [x for x in GLOBAL_OF if x in cfg["subject_map"]]
-    else:
-        slugs = [x["slug"] for x in cfg["subjects"] if x.get("dept", "upsc") == key]
+    slugs = [x["slug"] for x in cfg["subjects"] if x.get("dept", "upsc") == key]
     ready = [x for x in slugs if CHAPTERS.get(x)]
     nch = sum(len(CHAPTERS.get(x, [])) for x in slugs)
     count = (f'<div class="dh-count" data-countdown="{h["count"][0]}"><b data-cd-days>–</b><span>{ESC(h["count"][1])}</span></div>' if h["count"] else "")
@@ -777,10 +764,9 @@ def build_school(cfg, entries):
                 body=body, depth=1, body_class="is-school is-dhome", scripts=("school.js?v=" + ASSET_V,))
 
 
-GLOBAL_NOTE = ('<div class="gl-note"><p><b>🌍 Welcome, global scholar.</b> These subjects work in any country: the science, maths, '
-               'business and world affairs are the same everywhere, and every chapter has notes, diagrams, video solutions and practice questions in clear English.</p>'
-               '<p class="foot-small">Some subjects follow India\'s CBSE syllabus, so a few chapters may be ordered differently from your school\'s course. '
-               'Topics that are only about India are labelled as such. Subjects with "Notes coming soon" are being added every hour.</p></div>')
+GLOBAL_NOTE = ('<div class="gl-note"><p><b>🌍 Welcome, global scholar.</b> 140 courses in 7 sections, written in clear English for students in any country: '
+               'notes, diagrams, video solutions and practice questions for every chapter.</p>'
+               '<p class="foot-small">Every course shows the date we expect to publish its full chapters. Courses are added one by one, so many arrive before their date.</p></div>')
 
 
 def build_dept_page(cfg, entries, key):
@@ -790,13 +776,9 @@ def build_dept_page(cfg, entries, key):
     for e in entries:
         counts[e["subject"]] = counts.get(e["subject"], 0) + 1
     groups = {}
-    if key == "global":
-        for g, slugs in GLOBAL.items():
-            groups[g] = [cfg["subject_map"][x] for x in slugs if x in cfg["subject_map"]]
-    else:
-        for s in cfg["subjects"]:
-            if s.get("dept") == key:
-                groups.setdefault(s["group"], []).append(s)
+    for s in cfg["subjects"]:
+        if s.get("dept") == key:
+            groups.setdefault(s["group"], []).append(s)
     chips = ('<div class="stream-chips dept-chips" role="group" aria-label="Filter"><button type="button" class="is-on" data-group="">All</button>'
              + "".join(f'<button type="button" data-group="{ESC(g)}">{ESC(g)}</button>' for g in groups) + "</div>") if len(groups) > 1 else ""
     blocks = []
@@ -825,7 +807,6 @@ def build_departments(cfg, entries):
     counts = {}
     for s in cfg["subjects"]:
         counts[s.get("dept", "upsc")] = counts.get(s.get("dept", "upsc"), 0) + 1
-    counts["global"] = sum(1 for x in GLOBAL_OF if x in cfg["subject_map"])
     cards = "".join(
         f'<a class="dept-card" href="{root}{d["path"]}"><span class="dept-ico" aria-hidden="true">{d["icon"]}</span>'
         f'<b>{ESC(d["long"])}</b><small>{ESC(d["blurb"])}</small><em>{counts.get(d["key"],0)} subjects →</em></a>' for d in cfg["departments"]) + LANG_CARD.replace("{root}", root)
@@ -977,6 +958,7 @@ DEPT_FEEL = {   # law, MBBS, personality and new UPSC subjects
  "mbbs": ("network", {"scene": "network", "pulses": True, "words": ["Structure", "Function", "Disease", "Care"]}, "Make flowcharts and diagrams; revise with past university questions."),
  "personality": ("swirl", {"scene": "rhythm", "words": ["Confidence", "Clarity", "Focus", "Growth"]}, "Try one small exercise from each note in real life this week."),
  "upsc": ("contour", {"scene": "globe", "words": ["Concepts", "Current affairs", "Practice", "Revision"]}, "Read, make short notes, then test yourself with previous-year questions."),
+ "global": ("contour", {"scene": "globe", "words": ["Learn", "Connect", "Explore", "Grow"]}, "Read a chapter, watch its video solutions, then explain it to a friend in your own words."),
 }
 UPSC_NEW_INTRO = {
  "environment-ecology": {"scene": "globe", "words": ["Ecosystems", "Biodiversity", "Climate", "Conservation"]},
@@ -1876,6 +1858,8 @@ def build(check=False):
     chs_all, chproblems = load_chapters(cfg)
     problems += chproblems + check_diagrams()
     CHAPTERS.update(chs_all)
+    SUBJ_ETA.clear()
+    SUBJ_ETA.update({x["slug"]: x["eta"] for x in cfg["subjects"] if x.get("eta")})
     TICKER.clear()
     problems += load_ticker()
     dsrc = os.path.join(ROOT, "content", "diagrams")
@@ -1891,7 +1875,7 @@ def build(check=False):
     write("subjects.json", json.dumps([{
         "slug": s["slug"], "name": s["name"], "short": s.get("short", s["name"]), "icon": FEEL.get(s["slug"], ("📚",))[0],
         "color": s.get("color", "#ff9f1c"), "dept": s.get("dept", "upsc"), "group": s["group"], "klass": s.get("klass", ""),
-        "streams": s.get("streams", []), "n": counts_all.get(s["slug"], 0), "ch": len(CHAPTERS.get(s["slug"], [])), "gl": GLOBAL_OF.get(s["slug"], "")} for s in cfg["subjects"]], ensure_ascii=False))
+        "streams": s.get("streams", []), "n": counts_all.get(s["slug"], 0), "ch": len(CHAPTERS.get(s["slug"], []))} for s in cfg["subjects"]], ensure_ascii=False))
     for key in ("law", "mbbs", "personality", "global"):
         write(key + "/index.html", build_dept_page(cfg, entries, key))
     for s in cfg["subjects"]:
