@@ -15,6 +15,9 @@
     else if (/\/search\//.test(p)) key = new URLSearchParams(location.search).get("kind") === "question" ? "questions" : "search";
     else if (/\/feedback\//.test(p)) key = "feedback";
     else if (/\/notices\//.test(p)) key = "notices";
+    else if (/\/boards\//.test(p)) key = "boards";
+    else if (/\/pyq\//.test(p)) key = "pyq";
+    else if (/\/my-study\//.test(p)) key = "mystudy";
     document.querySelectorAll("[data-nav]").forEach(function (a) {
       var on = a.getAttribute("data-nav") === key;
       a.classList.toggle("is-active", on);

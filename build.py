@@ -41,7 +41,7 @@ FILES = os.path.join(ROOT, "files")
 STATIC = os.path.join(ROOT, "static")
 OUT = ROOT  # GitHub Pages serves the repository root
 GENERATED = ["index.html", "404.html", "assets", "notes", "subjects", "school", "departments", "law", "mbbs", "personality", "subjects.json", "search", "feedback", "about", "privacy", "quiz", "notices", "search-index.json",
-             "quizzes.json", "notices.json",
+             "quizzes.json", "notices.json", "boards", "pyq", "my-study",
              "manifest.webmanifest", "sw.js",
              "sitemap.xml", "robots.txt", ".nojekyll"]
 
@@ -357,6 +357,9 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
   <nav class="topnav" aria-label="Main">
     <button type="button" class="lvl-chip" data-open-level aria-label="Change what you are studying"><span data-lvl-label>📚 Choose level</span> ▾</button>
     <a href="{root}departments/" data-nav="departments">Departments</a>
+    <a href="{root}boards/" data-nav="boards">🎯 Boards</a>
+    <a href="{root}pyq/" data-nav="pyq">PYQs</a>
+    <a href="{root}my-study/" data-nav="mystudy">📌 My study</a>
     <a href="{root}search/?kind=question" data-nav="questions">Questions</a>
     <a href="{root}quiz/" data-nav="quiz">Quiz</a>
     <a href="{root}search/" data-nav="search">Search</a>
@@ -381,7 +384,8 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
 <script src="{root}assets/quiz.js?v={ASSET_V}" defer></script>
 <script src="{root}assets/anim.js?v={ASSET_V}" defer></script>
 <script src="{root}assets/level.js?v={ASSET_V}" defer></script>
-<script src="{root}assets/solve.js?v={ASSET_V}" defer></script>{intro_js}
+<script src="{root}assets/solve.js?v={ASSET_V}" defer></script>
+<script src="{root}assets/progress.js?v={ASSET_V}" defer></script>{intro_js}
 <script src="{root}assets/scenes.js?v={ASSET_V}" defer></script>
 {''.join('<script src="%sassets/%s" defer></script>' % (root, s) for s in scripts)}
 </body>
@@ -928,6 +932,12 @@ def load_chapters(cfg):
                 problems.append(f"{where}: chapter body is too short ({len(body)} characters)")
             if "## Practice questions" not in body:
                 problems.append(f"{where}: needs a '## Practice questions' section")
+            if "## Previous-year questions" in body:
+                pyq = body.split("## Previous-year questions", 1)[1].split("\n## ", 1)[0]
+                for qline in re.findall(r"(?m)^\d+\.\s.*$", pyq):
+                    if not re.search(r"\((?:CBSE|UPSC|CLAT|AILET|NEET|AIIMS|State)[^)]*(?:19|20)\d\d[^)]*\)", qline):
+                        problems.append(f"{where}: every previous-year question needs a source tag like (CBSE 2024) or (UPSC CSE 2019)")
+                        break
             if ("## Think deeper" not in body or "### Short answer" not in body or "### Long answer" not in body
                     or body.count("::: solve") < 3):
                 problems.append(f"{where}: needs '## Think deeper' with '### Short answer' and '### Long answer' questions and at least 3 '::: solve' video solutions")
@@ -994,7 +1004,10 @@ def build_chapter(cfg, subj, ch, prev_c, next_c, total):
     <div class="entry-actions">
       <button class="btn" type="button" data-print>⬇ Download this chapter (PDF)</button>
       <a class="btn btn--quiet" href="{base}all/">⬇ Whole subject (PDF)</a>
+      <button class="btn btn--quiet" type="button" data-save data-key="{subj['slug']}/{ch['slug']}" data-title="{ESC(ch['title'])}" data-sub="{ESC(subj['name'])}">☆ Save</button>
       <button class="btn btn--quiet" type="button" data-share>Copy link</button>
+      {wa_link(cfg, f"subjects/{subj['slug']}/{ch['slug']}/", ch['title'] + ' (' + subj['name'] + ')')}
+      {report_link(cfg, subj['name'] + ' / Chapter ' + str(ch['num']) + ' ' + ch['title'])}
     </div>
   </div>
   <div class="wrap entry-grid">
@@ -1002,6 +1015,10 @@ def build_chapter(cfg, subj, ch, prev_c, next_c, total):
     <div class="sheet"><div class="prose">
 {html}
     </div></div>
+  </div>
+  <div class="wrap ch-end">
+    <button class="btn ch-done" type="button" data-done data-key="{subj['slug']}/{ch['slug']}" data-subj="{subj['slug']}" data-title="{ESC(ch['title'])}" data-sub="{ESC(subj['name'])}">✓ Mark this chapter as done</button>
+    <p class="ch-report">Spotted an error in this chapter? {report_link(cfg, subj['name'] + ' / Chapter ' + str(ch['num']) + ' ' + ch['title'], 'lnk')} and it will be checked and fixed.</p>
   </div>
   <div class="wrap">{pn}</div>
 </article>"""
@@ -1033,14 +1050,31 @@ def build_subject_all(cfg, subj, chs):
                 body=body, depth=3, body_class="is-entry is-all")
 
 
+def wa_link(cfg, path, title):
+    from urllib.parse import quote
+    url = cfg["base_url"] + "/" + path
+    return ('<a class="btn btn--quiet btn--wa" href="https://wa.me/?text=%s" target="_blank" rel="noopener noreferrer">'
+            '🟢 Share on WhatsApp</a>' % ESC(quote(f"{title}: free notes on Prep Library {url}", safe="")))
+
+
+def report_link(cfg, label, cls="btn btn--quiet"):
+    from urllib.parse import quote
+    form, field = cfg.get("review_form_url"), cfg.get("review_entry_note")
+    if not form or not field:
+        return ""
+    href = f"{form}?usp=pp_url&{field}=" + quote(f"[MISTAKE] {label}. What is wrong: ", safe="")
+    return f'<a class="{cls} btn--report" href="{ESC(href)}" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a>'
+
+
 def chapters_block(subj, chs, root):
     if not chs:
         return ""
     items = "".join(
-        f'<a class="ch-row" href="{root}subjects/{subj["slug"]}/{c["slug"]}/"><span class="ch-n">{c["num"]:02d}</span>'
+        f'<a class="ch-row" data-ck="{subj["slug"]}/{c["slug"]}" href="{root}subjects/{subj["slug"]}/{c["slug"]}/"><span class="ch-n">{c["num"]:02d}</span>'
         f'<span class="ch-t">{ESC(c["title"])}</span><span class="ch-go">Read →</span></a>' for c in chs)
     return (f'<section class="sub-sec chapters"><div class="ch-head"><h2>Chapters <span class="n">{len(chs)}</span></h2>'
             f'<a class="btn" href="{root}subjects/{subj["slug"]}/all/">⬇ Download all chapters (PDF)</a></div>'
+            f'<div class="ch-prog" data-ch-prog="{subj["slug"]}" data-total="{len(chs)}" hidden><span class="chp-bar"><i></i></span><span class="chp-t"></span></div>'
             f'<div class="ch-list">{items}</div></section>')
 
 
@@ -1078,7 +1112,10 @@ def build_entry(cfg, e, prev_e, next_e):
     <p class="entry-meta">{ESC(e['topic']) + ' · ' if e['topic'] else ''}<span class="rt">{minutes} min read</span> · Added {fmt_date(e['date'])}{updated_note}</p>
     <div class="entry-actions">
       <button class="btn" type="button" data-print>Save as PDF</button>
+      <button class="btn btn--quiet" type="button" data-save data-key="n/{e['id']}" data-title="{ESC(e['title'])}" data-sub="{ESC(subj.get('name',''))}">☆ Save</button>
       <button class="btn btn--quiet" type="button" data-share>Copy link</button>
+      {wa_link(cfg, f"notes/{e['id']}/", e['title'])}
+      {report_link(cfg, 'Note: ' + e['title'])}
     </div>
   </div>
   <div class="wrap entry-grid">
@@ -1274,6 +1311,163 @@ def load_notices():
     with open(path, encoding="utf-8") as f:
         items = json.load(f)
     return sorted(items, key=lambda n: n.get("date", ""), reverse=True)
+
+
+BOARD_FACTS = [
+    ("📅", "Exams begin", "16 February 2027 for both Class 10 and Class 12."),
+    ("🔚", "Last papers", "Class 10 (Phase 1) ends on 9 March 2027; Class 12 ends on 9 April 2027."),
+    ("🔁", "Two exams for Class 10", "Phase 1 in February–March is compulsory. An optional Phase 2 in May lets you improve your marks in up to three subjects."),
+    ("✅", "Pass mark", "At least 33% in each subject."),
+]
+BOARD_PLAN = [
+    ("Days 30–21", "Finish the syllabus", "Close every chapter you have not studied. Read the notes once, then do the chapter's practice questions. Mark weak chapters."),
+    ("Days 20–11", "Practise writing answers", "Do the Think deeper short and long answers in every chapter. Write them on paper and compare with the model answer. Learn diagrams and labels by drawing them."),
+    ("Days 10–4", "Full papers", "Do one full paper every day in 3 hours (official CBSE sample papers and our practice papers). Check mistakes and revise only those topics."),
+    ("Days 3–1", "Light revision", "Formulas, definitions, diagrams and your own mistake list. Sleep 7–8 hours. Do not start new topics."),
+    ("Exam day", "Stay calm", "Read the paper for 15 minutes, start with questions you know, keep 10 minutes at the end to check, and underline key words in long answers."),
+]
+
+
+def build_boards(cfg):
+    root = "../"
+    sm = cfg["subject_map"]
+    tabs, panels = [], []
+    for k in (10, 12):
+        subs = [x for x in cfg["subjects"] if x.get("dept") == "school" and str(x.get("klass")) == str(k)]
+        cards = []
+        for x in subs:
+            chs = CHAPTERS.get(x["slug"], [])
+            if chs:
+                links = "".join(f'<li><a href="{root}subjects/{x["slug"]}/{c["slug"]}/#think-deeper-short-and-long-answers">{ESC(c["title"])}</a></li>' for c in chs)
+                inner = f'<p class="bd-ok">✅ {len(chs)} chapters ready · important questions with video solutions</p><details><summary>Important questions by chapter</summary><ol>{links}</ol></details>'
+            else:
+                inner = '<p class="bd-wait">⏳ Chapters and important questions are being added</p>'
+            paper = (f'<a class="btn btn--quiet" href="{root}boards/{x["slug"]}/">📝 Practice paper</a>' if x["slug"] in BOARD_PAPERS else "")
+            cards.append(f'<div class="bd-card" style="--c:{x.get("color","")}"><a class="bd-name" href="{root}subjects/{x["slug"]}/">{ESC(x.get("icon",""))} {ESC(x["name"])}</a>{inner}'
+                         f'<div class="bd-acts"><a class="btn btn--quiet" href="{root}subjects/{x["slug"]}/">Open subject</a>{paper}</div></div>')
+        tabs.append(f'<button type="button" class="bd-tab{" is-on" if k == 10 else ""}" data-bd-tab="{k}">Class {k}</button>')
+        panels.append(f'<div class="bd-panel" data-bd-panel="{k}"{"" if k == 10 else " hidden"}><div class="bd-grid">{"".join(cards)}</div></div>')
+    facts = "".join(f'<div class="bd-fact"><span>{i}</span><b>{ESC(h)}</b><p>{ESC(t)}</p></div>' for i, h, t in BOARD_FACTS)
+    plan = "".join(f'<li><span class="bd-day">{ESC(d)}</span><b>{ESC(h)}</b><p>{ESC(t)}</p></li>' for d, h, t in BOARD_PLAN)
+    body = f"""<div class="wrap page-head">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>Board exams</span></nav>
+  <p class="eyebrow">CBSE · Class 10 and 12 · 2027</p>
+  <h1>Board exam corner</h1>
+  <p class="lede">Everything for the 2027 boards in one place: important questions with video solutions, practice papers and a 30-day revision plan.</p>
+  <div class="bd-count" data-countdown="2027-02-16T10:30:00+05:30"><b data-cd-days>–</b><span>days to go until the first board paper</span></div>
+</div>
+<div class="wrap boards">
+  <section class="bd-facts">{facts}</section>
+  <p class="foot-small">Always check your own date sheet and admit card on the official site, <a href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer">cbse.gov.in</a>. Official sample papers and marking schemes are on <a href="https://cbseacademic.nic.in/" target="_blank" rel="noopener noreferrer">cbseacademic.nic.in</a>.</p>
+  <section class="bd-sec"><h2>Subjects and important questions</h2>
+    <div class="bd-tabs" role="tablist">{''.join(tabs)}</div>
+    {''.join(panels)}
+  </section>
+  <section class="bd-sec"><h2>30-day revision plan</h2><ol class="bd-plan">{plan}</ol></section>
+  <section class="bd-sec"><h2>Previous-year questions</h2><p>Real past board questions, tagged by year, are added chapter by chapter. <a href="{root}pyq/">Open the PYQ bank →</a></p></section>
+</div>"""
+    return page(cfg, path="boards/", title="CBSE Board exams 2027: important questions, practice papers and revision plan",
+                description="Class 10 and 12 CBSE board exam 2027: important questions with video solutions, practice papers, PYQs and a 30-day revision plan.",
+                body=body, depth=1, body_class="is-boards", scripts=[f"{root}assets/school.js?v={ASSET_V}"])
+
+
+BOARD_PAPERS = {}
+
+
+def load_board_papers(cfg):
+    problems = []
+    d = os.path.join(ROOT, "content", "boards")
+    if not os.path.isdir(d):
+        return problems
+    for fn in sorted(os.listdir(d)):
+        if not fn.endswith(".md"):
+            continue
+        slug = fn[:-3]
+        where = f"content/boards/{fn}"
+        if slug not in cfg["subject_map"]:
+            problems.append(f"{where}: no subject with slug '{slug}'")
+            continue
+        with open(os.path.join(d, fn), encoding="utf-8") as f:
+            raw = f.read()
+        fm = re.match(r"^---\n(.*?)\n---\n(.*)$", raw, re.S)
+        if not fm:
+            problems.append(f"{where}: missing front matter")
+            continue
+        meta = dict((k.strip(), v.strip()) for k, v in (ln.split(":", 1) for ln in fm.group(1).split("\n") if ":" in ln))
+        body = fm.group(2).strip()
+        if not meta.get("title") or "## Answers" not in body or len(body) < 1500:
+            problems.append(f"{where}: needs a title, the full paper and an '## Answers' section")
+            continue
+        BOARD_PAPERS[slug] = {"title": meta["title"], "body": body}
+    return problems
+
+
+def build_board_paper(cfg, slug):
+    root = "../../"
+    subj = cfg["subject_map"][slug]
+    bp = BOARD_PAPERS[slug]
+    html, toc = markdown(bp["body"])
+    html = html.replace("__ROOT__", root)
+    body = f"""<article class="entry entry--note" style="--c:{subj.get('color','')}">
+  <div class="wrap entry-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><a href="{root}boards/">Board exams</a><span>/</span><span>{ESC(subj['name'])}</span></nav>
+    <p class="eyebrow"><span class="kind">Practice paper</span> · CBSE pattern · not an official paper</p>
+    <h1>{ESC(bp['title'])}</h1>
+    <div class="entry-actions"><button class="btn" type="button" data-print>⬇ Download paper (PDF)</button>{wa_link(cfg, f"boards/{slug}/", bp['title'])}{report_link(cfg, 'Practice paper: ' + bp['title'])}</div>
+  </div>
+  <div class="wrap"><div class="sheet"><div class="prose">{html}</div></div></div>
+</article>"""
+    return page(cfg, path=f"boards/{slug}/", title=bp["title"], description=f"Practice paper in the CBSE board pattern for {subj['name']}, with answers.",
+                body=body, depth=2, body_class="is-entry")
+
+
+def build_pyq(cfg):
+    root = "../"
+    groups = {}
+    total = 0
+    for slug, chs in CHAPTERS.items():
+        sj = cfg["subject_map"][slug]
+        rows = []
+        for c in chs:
+            if "## Previous-year questions" in c["body"]:
+                part = c["body"].split("## Previous-year questions", 1)[1].split("\n## ", 1)[0]
+                n = len(re.findall(r"(?m)^\d+\.\s", part))
+                if n:
+                    total += n
+                    rows.append(f'<li><a href="{root}subjects/{slug}/{c["slug"]}/#previous-year-questions">{ESC(c["title"])}</a> <span class="n">{n}</span></li>')
+        if rows:
+            groups.setdefault(sj.get("dept", "upsc"), []).append(f'<div class="bd-card" style="--c:{sj.get("color","")}"><a class="bd-name" href="{root}subjects/{slug}/">{ESC(sj.get("icon",""))} {ESC(sj["name"])}</a><ol class="pyq-list">{"".join(rows)}</ol></div>')
+    names = {d["key"]: d["name"] for d in cfg["departments"]}
+    secs = "".join(f'<section class="bd-sec"><h2>{ESC(names.get(k, k))}</h2><div class="bd-grid">{"".join(v)}</div></section>' for k, v in groups.items())
+    if not secs:
+        secs = '<p class="empty">The first previous-year questions are being added. Check back soon.</p>'
+    body = f"""<div class="wrap page-head">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>PYQ bank</span></nav>
+  <p class="eyebrow">CBSE · UPSC · Law entrance · NEET</p>
+  <h1>Previous-year questions</h1>
+  <p class="lede">Real questions from past exams, placed in the chapter they belong to, each tagged with its exam and year. {total} questions so far.</p>
+</div>
+<div class="wrap boards">{secs}<p class="foot-small">Questions are taken from official past papers. If a question or year looks wrong, use "Report a mistake" on its chapter.</p></div>"""
+    return page(cfg, path="pyq/", title="Previous-year questions (PYQ bank) by chapter", description="Chapter-wise previous-year questions for CBSE boards, UPSC, law entrance and NEET, with exam and year.",
+                body=body, depth=1, body_class="is-pyq")
+
+
+def build_my_study(cfg):
+    root = "../"
+    body = f"""<div class="wrap page-head">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>My study</span></nav>
+  <p class="eyebrow">Saved only on this device</p>
+  <h1>My study</h1>
+  <p class="lede">Your finished chapters, your progress in each subject and the chapters you saved. No account and no sign-in: it stays on your phone or laptop.</p>
+</div>
+<div class="wrap mystudy" data-mystudy>
+  <section class="bd-sec" data-ms-last hidden><h2>Continue where you left off</h2><div data-ms-last-body></div></section>
+  <section class="bd-sec"><h2>My progress</h2><div class="ms-prog" data-ms-prog><p class="empty">Open any chapter and tap "✓ Mark this chapter as done" at the end. Your progress shows up here.</p></div></section>
+  <section class="bd-sec"><h2>☆ Saved chapters</h2><div class="ms-saved" data-ms-saved><p class="empty">Tap "☆ Save" on any chapter or note to keep it here.</p></div></section>
+  <p class="foot-small">Clearing your browser data removes this list.</p>
+</div>"""
+    return page(cfg, path="my-study/", title="My study: progress and saved chapters", description="Your study progress and saved chapters on Prep Library, kept on your own device.",
+                body=body, depth=1, body_class="is-mystudy")
 
 
 def build_quiz_page(cfg):
@@ -1521,6 +1715,12 @@ def build(check=False):
     write("quizzes.json", json.dumps(quizzes, ensure_ascii=False))
     write("notices.json", json.dumps(notices, ensure_ascii=False))
     write("quiz/index.html", build_quiz_page(cfg))
+    problems += load_board_papers(cfg)
+    write("boards/index.html", build_boards(cfg))
+    for bslug in BOARD_PAPERS:
+        write(f"boards/{bslug}/index.html", build_board_paper(cfg, bslug))
+    write("pyq/index.html", build_pyq(cfg))
+    write("my-study/index.html", build_my_study(cfg))
     write("notices/index.html", build_notices_page(cfg, notices))
     write("about/index.html", build_simple(cfg, "about", "About Prep Library",
           "What Prep Library is, how its notes are made, and who it is for.", ABOUT))
@@ -1541,7 +1741,8 @@ def build(check=False):
     write("search-index.json", json.dumps(index, ensure_ascii=False))
 
     today = dt.date.today().isoformat()
-    urls = [("", today), ("subjects/", today), ("school/", today), ("departments/", today), ("law/", today), ("mbbs/", today), ("personality/", today), ("search/", today), ("feedback/", today), ("about/", today), ("privacy/", today), ("quiz/", today), ("notices/", today)]
+    urls = [("", today), ("subjects/", today), ("school/", today), ("departments/", today), ("law/", today), ("mbbs/", today), ("personality/", today), ("search/", today), ("feedback/", today), ("about/", today), ("privacy/", today), ("quiz/", today), ("notices/", today), ("boards/", today), ("pyq/", today)]
+    urls += [("boards/%s/" % b, today) for b in BOARD_PAPERS]
     urls += [("subjects/%s/" % s["slug"], today) for s in cfg["subjects"]]
     urls += [("notes/%s/" % e["id"], e["updated"] or e["date"]) for e in entries]
     for slug, chs in CHAPTERS.items():

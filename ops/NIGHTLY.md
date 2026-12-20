@@ -83,3 +83,13 @@ Quality rules per department:
 - **Law:** cite the correct Act and section (BNS/BNSS/BSA, not IPC/CrPC/Evidence Act, unless explaining the old law); leading cases with year.
 - **School:** follow the current CBSE/NCERT syllabus; solved examples and board-style questions.
 - **Personality Development:** practical exercises; no medical or therapy claims.
+
+## Mistake reports (every night)
+Responses in the review sheet whose note starts with "[MISTAKE]" are error reports, NOT reviews: never show them as public
+reviews. For each one: open the chapter/note it names, check the claim against NCERT/official sources, fix the content if the
+report is right (commit "Fix: <chapter> (reader report)"), and list in the night report what was reported and what you changed
+(or why no change was needed). Ignore abusive or spam reports.
+
+## Board practice papers backfill (one per night)
+If a completed Class 10 or Class 12 subject (it has content/chapters/<slug>/) has no content/boards/<slug>.md yet, write its
+practice paper following the "Board practice paper" section of ops/SUBJECT_RUN.md. Do one per night, Class 10 Science first.

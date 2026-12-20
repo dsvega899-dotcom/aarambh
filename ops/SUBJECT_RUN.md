@@ -102,3 +102,26 @@ NO MCQs and NO assertion–reason here (the user asked for written answers). Put
 Each `::: solve` block is turned by the site into an animated video solution (question card, one scene per Step, answer
 scene) followed by the written model answer. Keep each Step short (under about 35 words) so it fits on a phone screen.
 For Law: issue → section → application to facts → conclusion. For MBBS: clinical reasoning only, no patient drug doses.
+
+## Previous-year questions (add when official papers are reachable; never invent)
+After `## Practice questions` (and its answers), add an optional section:
+
+    ## Previous-year questions
+
+    1. <question text exactly as asked> *(CBSE 2024)*
+    2. <question> *(UPSC CSE Prelims 2019)*
+
+    ### Answers
+    1. ...
+
+Rules: take questions ONLY from official past papers you have actually opened in this run (cbse.gov.in / cbseacademic.nic.in
+for boards, upsc.gov.in for UPSC, consortiumofnlus.ac.in for CLAT, nta.ac.in for NEET). Every numbered question MUST end with a
+source tag in brackets naming the exam and year, e.g. (CBSE 2024), (UPSC CSE Mains 2021 GS-II), (CLAT 2023) — build --check refuses
+untagged questions. If you could not open an official paper, leave this section out. Never reconstruct a PYQ from memory.
+
+## Board practice paper (Class 10 and Class 12 subjects only)
+When you finish a school subject with klass 10 or 12, also write `content/boards/<slug>.md`:
+front matter `title: <Subject> practice paper (CBSE pattern, 2027)`, then General instructions, Sections A–E following the
+current official CBSE sample-paper pattern for that subject (check cbseacademic.nic.in in this run; if you cannot open it, follow
+the most recent pattern you can confirm and say "pattern as of <year>"), total marks and time, then `## Answers` with marking-scheme
+style answers. Label it clearly as a Prep Library practice paper, not an official paper. It appears on /boards/ automatically.

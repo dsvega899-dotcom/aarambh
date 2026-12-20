@@ -126,11 +126,12 @@
       if (title) title.textContent = "Your subjects · " + label(l).replace(/^\S+\s/, "");
       if (sub) sub.textContent = list.length + " subjects for you. Tap one to open it.";
       list.forEach(function (s, i) {
-        var a = el("a", "my-tile"); a.href = root + "subjects/" + s.slug + "/"; a.style.setProperty("--c", s.color); a.style.setProperty("--d", Math.min(i, 20) * 25 + "ms");
+        var a = el("a", "my-tile"); a.href = root + "subjects/" + s.slug + "/"; a.setAttribute("data-slug", s.slug); a.setAttribute("data-total", s.ch || 0); a.style.setProperty("--c", s.color); a.style.setProperty("--d", Math.min(i, 20) * 25 + "ms");
         a.appendChild(el("span", "my-ico", s.icon)); a.appendChild(el("b", null, s.short));
         a.appendChild(el("small", null, s.ch ? s.ch + " chapters" + (s.n ? " · " + s.n + (s.n === 1 ? " entry" : " entries") : "") : s.n ? s.n + (s.n === 1 ? " entry" : " entries") : "Notes coming soon"));
         grid.appendChild(a);
       });
+      if (window.PrepProgress) window.PrepProgress.tiles();
     });
   }
   document.addEventListener("click", function (e) {
