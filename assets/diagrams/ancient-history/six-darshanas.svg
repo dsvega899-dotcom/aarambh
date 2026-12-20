@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="11">
+<rect width="520" height="260" fill="#fff"/>
+<text x="260" y="18" text-anchor="middle" font-size="13" font-weight="bold">Schools of Indian philosophy</text>
+<rect x="8" y="28" width="504" height="160" rx="8" fill="#fff4e6" stroke="#e8590c"/>
+<text x="20" y="46" font-weight="bold" fill="#e8590c">Astika (orthodox): accept the Vedas — six darshanas in three pairs</text>
+<g text-anchor="middle">
+<rect x="18" y="56" width="156" height="122" rx="6" fill="#fff" stroke="#adb5bd"/>
+<rect x="182" y="56" width="156" height="122" rx="6" fill="#fff" stroke="#adb5bd"/>
+<rect x="346" y="56" width="156" height="122" rx="6" fill="#fff" stroke="#adb5bd"/>
+<g font-weight="bold" font-size="12" fill="#1971c2"><text x="96" y="76">Nyaya</text><text x="260" y="76">Samkhya</text><text x="424" y="76">Mimamsa</text>
+<text x="96" y="130">Vaisheshika</text><text x="260" y="130">Yoga</text><text x="424" y="130">Vedanta</text></g>
+<text x="96" y="92">Gautama: logic,</text><text x="96" y="106">means of knowledge</text>
+<text x="96" y="146">Kanada: atoms</text><text x="96" y="160">(paramanu)</text>
+<text x="260" y="92">Kapila: purusha</text><text x="260" y="106">and prakriti</text>
+<text x="260" y="146">Patanjali: eight</text><text x="260" y="160">limbs (ashtanga)</text>
+<text x="424" y="92">Jaimini: Vedic</text><text x="424" y="106">ritual and duty</text>
+<text x="424" y="146">Badarayana:</text><text x="424" y="160">brahman = atman</text>
+</g>
+<g stroke="#ced4da"><line x1="30" y1="116" x2="162" y2="116"/><line x1="194" y1="116" x2="326" y2="116"/><line x1="358" y1="116" x2="490" y2="116"/></g>
+<rect x="8" y="198" width="504" height="54" rx="8" fill="#e7f5ff" stroke="#1971c2"/>
+<text x="20" y="217" font-weight="bold" fill="#1971c2">Nastika (heterodox): reject Vedic authority</text>
+<text x="20" y="238">Charvaka / Lokayata (materialism) · Buddhism · Jainism · Ajivikas (fate, niyati)</text>
+</svg>

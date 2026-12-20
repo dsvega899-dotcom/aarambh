@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="12">
+<rect width="520" height="260" fill="#fff"/>
+<g stroke="#495057" stroke-width="1.5" fill="none">
+<path d="M260 48 V62 H90 V80"/><path d="M260 62 H260 V80"/><path d="M260 62 H430 V80"/>
+<path d="M90 112 V124 H45 V140"/><path d="M90 124 H135 V140"/>
+<path d="M430 112 V124 H340 V140"/><path d="M430 124 H400 V140"/><path d="M430 124 H460 V140"/><path d="M430 124 H500 V140"/><path d="M260 112 V174"/>
+</g>
+<rect x="175" y="16" width="170" height="32" rx="6" fill="#ffe8cc" stroke="#e8590c"/>
+<text x="260" y="37" text-anchor="middle" font-weight="bold" font-size="13">Sources of ancient history</text>
+<rect x="30" y="80" width="120" height="32" rx="6" fill="#e7f5ff" stroke="#1971c2"/>
+<text x="90" y="101" text-anchor="middle" font-weight="bold">Literary</text>
+<rect x="200" y="80" width="120" height="32" rx="6" fill="#f3f0ff" stroke="#6741d9"/>
+<text x="260" y="101" text-anchor="middle" font-weight="bold">Foreign accounts</text>
+<rect x="360" y="80" width="140" height="32" rx="6" fill="#ebfbee" stroke="#2f9e44"/>
+<text x="430" y="101" text-anchor="middle" font-weight="bold">Archaeological</text>
+<g text-anchor="middle" font-size="11">
+<rect x="8" y="140" width="76" height="26" rx="4" fill="#fff" stroke="#1971c2"/><text x="46" y="157">Religious</text>
+<rect x="97" y="140" width="76" height="26" rx="4" fill="#fff" stroke="#1971c2"/><text x="135" y="157">Secular</text>
+<rect x="300" y="140" width="80" height="26" rx="4" fill="#fff" stroke="#2f9e44"/><text x="340" y="157">Inscriptions</text>
+<rect x="384" y="140" width="34" height="26" rx="4" fill="#fff" stroke="#2f9e44"/><text x="401" y="157">Coins</text>
+<rect x="422" y="140" width="56" height="26" rx="4" fill="#fff" stroke="#2f9e44"/><text x="450" y="157">Buildings</text>
+<rect x="482" y="140" width="34" height="26" rx="4" fill="#fff" stroke="#2f9e44"/><text x="499" y="157">Sites</text>
+</g>
+<g font-size="10.5" fill="#343a40">
+<text x="8" y="186">Vedas, Epics</text>
+<text x="8" y="200">Puranas</text>
+<text x="8" y="214">Tripitaka</text>
+<text x="8" y="228">Jaina Agamas</text>
+<text x="100" y="186">Arthashastra</text>
+<text x="100" y="200">Harshacharita</text>
+<text x="100" y="214">Sangam poems</text>
+<text x="100" y="228">Rajatarangini</text>
+<text x="200" y="186">Megasthenes</text>
+<text x="200" y="200">Periplus, Pliny</text>
+<text x="200" y="214">Fa-hien, Hiuen</text>
+<text x="200" y="228">Tsang, I-tsing</text>
+<text x="300" y="186">Edicts, prashastis,</text>
+<text x="300" y="200">copper-plate grants</text>
+<text x="300" y="214">Punch-marked, gold coins</text>
+<text x="300" y="228">Stupas, temples, pottery</text>
+</g>
+<text x="12" y="252" fill="#868e96" font-size="10.5">Inscriptions and coins are contemporary and usually the most reliable for political history.</text>
+</svg>

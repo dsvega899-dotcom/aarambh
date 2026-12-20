@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="11">
+<rect width="520" height="260" fill="#fff"/>
+<defs><marker id="mm" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#495057"/></marker></defs>
+<g stroke="#495057" stroke-width="1.5" marker-end="url(#mm)">
+<line x1="260" y1="44" x2="260" y2="62"/><line x1="260" y1="94" x2="260" y2="112"/><line x1="260" y1="144" x2="260" y2="162"/><line x1="260" y1="194" x2="260" y2="212"/>
+</g>
+<g text-anchor="middle">
+<rect x="185" y="12" width="150" height="32" rx="6" fill="#ffe8cc" stroke="#e8590c"/><text x="260" y="32" font-weight="bold" font-size="12">King (Samrat)</text>
+<rect x="160" y="62" width="200" height="32" rx="6" fill="#fff3bf" stroke="#f08c00"/><text x="260" y="77" font-weight="bold">Mantriparishad + 18 tirthas</text><text x="260" y="90" font-size="10">samaharta, sannidhata, senapati</text>
+<rect x="160" y="112" width="200" height="32" rx="6" fill="#e7f5ff" stroke="#1971c2"/><text x="260" y="127" font-weight="bold">Provinces under kumaras</text><text x="260" y="140" font-size="10">Taxila · Ujjayini · Tosali · Suvarnagiri</text>
+<rect x="160" y="162" width="200" height="32" rx="6" fill="#e7f5ff" stroke="#1971c2"/><text x="260" y="177" font-weight="bold">Districts</text><text x="260" y="190" font-size="10">rajukas, pradeshikas, yuktas</text>
+<rect x="160" y="212" width="200" height="32" rx="6" fill="#d3f9d8" stroke="#2f9e44"/><text x="260" y="232" font-weight="bold">Villages (gramika)</text>
+</g>
+<g font-size="10.5" fill="#343a40">
+<rect x="8" y="62" width="140" height="82" rx="6" fill="#f8f9fa" stroke="#adb5bd"/>
+<text x="16" y="80" font-weight="bold">Departments</text>
+<text x="16" y="96">adhyakshas for trade,</text><text x="16" y="110">mines, agriculture,</text><text x="16" y="124">weights, forests, tolls</text>
+<rect x="372" y="62" width="140" height="82" rx="6" fill="#f8f9fa" stroke="#adb5bd"/>
+<text x="380" y="80" font-weight="bold">Espionage</text>
+<text x="380" y="96">gudhapurushas:</text><text x="380" y="110">samstha (stationary)</text><text x="380" y="124">sanchara (wandering)</text>
+<rect x="8" y="162" width="140" height="82" rx="6" fill="#f8f9fa" stroke="#adb5bd"/>
+<text x="16" y="180" font-weight="bold">City (Megasthenes)</text>
+<text x="16" y="196">Pataliputra run by</text><text x="16" y="210">6 committees × 5</text><text x="16" y="224">members = 30 officials</text>
+<rect x="372" y="162" width="140" height="82" rx="6" fill="#f8f9fa" stroke="#adb5bd"/>
+<text x="380" y="180" font-weight="bold">Revenue</text>
+<text x="380" y="196">bhaga: 1/6 of produce</text><text x="380" y="210">bali; sita (crown land)</text><text x="380" y="224">state monopolies</text>
+</g>
+</svg>

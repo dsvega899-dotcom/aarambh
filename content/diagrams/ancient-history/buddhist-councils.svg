@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="11">
+<rect width="520" height="260" fill="#fff"/>
+<text x="260" y="20" text-anchor="middle" font-size="13" font-weight="bold">The four Buddhist councils</text>
+<line x1="20" y1="44" x2="500" y2="44" stroke="#e8590c" stroke-width="3"/>
+<g fill="#e8590c"><circle cx="80" cy="44" r="7"/><circle cx="200" cy="44" r="7"/><circle cx="320" cy="44" r="7"/><circle cx="440" cy="44" r="7"/></g>
+<g text-anchor="middle">
+<rect x="22" y="60" width="116" height="180" rx="6" fill="#fff4e6" stroke="#e8590c"/>
+<rect x="142" y="60" width="116" height="180" rx="6" fill="#fff4e6" stroke="#e8590c"/>
+<rect x="262" y="60" width="116" height="180" rx="6" fill="#fff4e6" stroke="#e8590c"/>
+<rect x="382" y="60" width="116" height="180" rx="6" fill="#fff4e6" stroke="#e8590c"/>
+<g font-weight="bold" font-size="12"><text x="80" y="80">First</text><text x="200" y="80">Second</text><text x="320" y="80">Third</text><text x="440" y="80">Fourth</text></g>
+<text x="80" y="100">c. 483 BCE</text><text x="200" y="100">c. 383 BCE</text><text x="320" y="100">c. 250 BCE</text><text x="440" y="100">1st–2nd c. CE</text>
+<g fill="#1971c2"><text x="80" y="122">Rajagriha</text><text x="200" y="122">Vaishali</text><text x="320" y="122">Pataliputra</text><text x="440" y="122">Kundalavana</text><text x="440" y="136">(Kashmir)</text></g>
+<text x="80" y="156">King: Ajatashatru</text><text x="200" y="156">King: Kalashoka</text><text x="320" y="156">King: Ashoka</text><text x="440" y="156">King: Kanishka</text>
+<text x="80" y="174">Mahakassapa</text><text x="200" y="174">Sabakami</text><text x="320" y="174">Moggaliputta</text><text x="320" y="188">Tissa</text><text x="440" y="174">Vasumitra</text>
+<g fill="#2f9e44"><text x="80" y="208">Vinaya (Upali),</text><text x="80" y="222">Sutta (Ananda)</text>
+<text x="200" y="208">Sthaviravadins vs</text><text x="200" y="222">Mahasanghikas</text>
+<text x="320" y="208">Abhidhamma;</text><text x="320" y="222">missions abroad</text>
+<text x="440" y="208">Hinayana vs</text><text x="440" y="222">Mahayana</text></g>
+</g>
+<text x="20" y="254" font-size="10" fill="#868e96">Row order: date · place · patron · president · outcome</text>
+</svg>

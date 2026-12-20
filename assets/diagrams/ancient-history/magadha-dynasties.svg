@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="11">
+<rect width="520" height="260" fill="#fff"/>
+<text x="260" y="20" text-anchor="middle" font-size="13" font-weight="bold">Rise of Magadha: dynasties in order</text>
+<defs><marker id="am" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#495057"/></marker></defs>
+<g stroke="#495057" stroke-width="1.5" marker-end="url(#am)">
+<line x1="128" y1="62" x2="138" y2="62"/><line x1="256" y1="62" x2="266" y2="62"/><line x1="384" y1="62" x2="394" y2="62"/>
+</g>
+<g text-anchor="middle" font-weight="bold" font-size="12">
+<rect x="8" y="44" width="120" height="36" rx="6" fill="#ffe8cc" stroke="#e8590c"/><text x="68" y="60">Haryanka</text><text x="68" y="74" font-size="10" font-weight="normal">from c. 544 BCE</text>
+<rect x="138" y="44" width="118" height="36" rx="6" fill="#fff3bf" stroke="#f08c00"/><text x="197" y="60">Shishunaga</text><text x="197" y="74" font-size="10" font-weight="normal">5th–4th c. BCE</text>
+<rect x="266" y="44" width="118" height="36" rx="6" fill="#e7f5ff" stroke="#1971c2"/><text x="325" y="60">Nanda</text><text x="325" y="74" font-size="10" font-weight="normal">4th c. BCE</text>
+<rect x="394" y="44" width="118" height="36" rx="6" fill="#d3f9d8" stroke="#2f9e44"/><text x="453" y="60">Maurya</text><text x="453" y="74" font-size="10" font-weight="normal">from c. 321 BCE</text>
+</g>
+<g fill="#343a40">
+<text x="10" y="104" font-weight="bold">Bimbisara</text>
+<text x="10" y="118">marriage alliances;</text><text x="10" y="132">annexed Anga</text>
+<text x="10" y="152" font-weight="bold">Ajatashatru</text>
+<text x="10" y="166">defeated Vajjis;</text><text x="10" y="180">1st Buddhist Council</text>
+<text x="10" y="200" font-weight="bold">Udayin</text>
+<text x="10" y="214">founded Pataliputra</text>
+<text x="140" y="104" font-weight="bold">Shishunaga</text>
+<text x="140" y="118">destroyed Avanti;</text><text x="140" y="132">capital briefly Vaishali</text>
+<text x="140" y="152" font-weight="bold">Kalashoka</text>
+<text x="140" y="166">2nd Buddhist Council</text><text x="140" y="180">at Vaishali</text>
+<text x="268" y="104" font-weight="bold">Mahapadma Nanda</text>
+<text x="268" y="118">"ekarat",</text><text x="268" y="132">"sarva-kshatrantaka"</text>
+<text x="268" y="152" font-weight="bold">Dhana Nanda</text>
+<text x="268" y="166">huge army; feared by</text><text x="268" y="180">Alexander's troops</text>
+<text x="396" y="104" font-weight="bold">Chandragupta</text>
+<text x="396" y="118">with Chanakya,</text><text x="396" y="132">overthrew the Nandas</text>
+</g>
+<rect x="8" y="228" width="504" height="24" rx="4" fill="#f8f9fa" stroke="#adb5bd"/>
+<text x="260" y="244" text-anchor="middle">Capital: Rajagriha (Girivraja) → Pataliputra (Ganga–Son confluence)</text>
+</svg>

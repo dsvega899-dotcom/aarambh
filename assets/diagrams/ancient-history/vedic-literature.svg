@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="12">
+<rect width="520" height="260" fill="#fff"/>
+<text x="260" y="20" text-anchor="middle" font-size="13" font-weight="bold">Vedic literature (shruti)</text>
+<g text-anchor="middle">
+<rect x="14" y="34" width="112" height="30" rx="6" fill="#ffe8cc" stroke="#e8590c"/><text x="70" y="54" font-weight="bold">Rig Veda</text>
+<rect x="138" y="34" width="112" height="30" rx="6" fill="#ffe8cc" stroke="#e8590c"/><text x="194" y="54" font-weight="bold">Sama Veda</text>
+<rect x="262" y="34" width="112" height="30" rx="6" fill="#ffe8cc" stroke="#e8590c"/><text x="318" y="54" font-weight="bold">Yajur Veda</text>
+<rect x="386" y="34" width="120" height="30" rx="6" fill="#ffe8cc" stroke="#e8590c"/><text x="446" y="54" font-weight="bold">Atharva Veda</text>
+<text x="70" y="80" font-size="10.5">hymns of praise</text><text x="194" y="80" font-size="10.5">melodies</text><text x="318" y="80" font-size="10.5">sacrificial formulas</text><text x="446" y="80" font-size="10.5">charms and spells</text>
+</g>
+<text x="260" y="104" text-anchor="middle" font-size="11" fill="#495057">Each Veda has four layers, from ritual to philosophy:</text>
+<defs><marker id="av" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#495057"/></marker></defs>
+<g stroke="#495057" stroke-width="1.5" marker-end="url(#av)">
+<line x1="124" y1="134" x2="136" y2="134"/><line x1="250" y1="134" x2="262" y2="134"/><line x1="376" y1="134" x2="388" y2="134"/>
+</g>
+<g text-anchor="middle">
+<rect x="10" y="116" width="114" height="38" rx="6" fill="#e7f5ff" stroke="#1971c2"/><text x="67" y="132" font-weight="bold">1. Samhita</text><text x="67" y="147" font-size="10.5">hymns, mantras</text>
+<rect x="136" y="116" width="114" height="38" rx="6" fill="#e7f5ff" stroke="#1971c2"/><text x="193" y="132" font-weight="bold">2. Brahmanas</text><text x="193" y="147" font-size="10.5">ritual in prose</text>
+<rect x="262" y="116" width="114" height="38" rx="6" fill="#e7f5ff" stroke="#1971c2"/><text x="319" y="132" font-weight="bold">3. Aranyakas</text><text x="319" y="147" font-size="10.5">forest texts</text>
+<rect x="388" y="116" width="122" height="38" rx="6" fill="#e7f5ff" stroke="#1971c2"/><text x="449" y="132" font-weight="bold">4. Upanishads</text><text x="449" y="147" font-size="10.5">philosophy (Vedanta)</text>
+</g>
+<text x="40" y="180" font-size="11" fill="#1971c2">ritual (karma-kanda)</text>
+<text x="480" y="180" font-size="11" fill="#1971c2" text-anchor="end">knowledge (jnana-kanda)</text>
+<line x1="150" y1="176" x2="345" y2="176" stroke="#1971c2" stroke-width="1.5" marker-end="url(#av)"/>
+<rect x="10" y="196" width="500" height="58" rx="6" fill="#ebfbee" stroke="#2f9e44"/>
+<text x="260" y="215" text-anchor="middle" font-weight="bold">Vedangas (six limbs, smriti)</text>
+<text x="260" y="231" text-anchor="middle" font-size="11">Shiksha (phonetics) · Kalpa (ritual) · Vyakarana (grammar)</text><text x="260" y="245" text-anchor="middle" font-size="11">Nirukta (etymology) · Chhanda (metre) · Jyotisha (astronomy)</text>
+</svg>

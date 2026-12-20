@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="11">
+<rect width="520" height="260" fill="#fff"/>
+<text x="260" y="18" text-anchor="middle" font-size="13" font-weight="bold">Main Gupta rulers (approximate dates)</text>
+<defs><marker id="ag" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#0c8599"/></marker></defs>
+<line x1="30" y1="34" x2="30" y2="236" stroke="#0c8599" stroke-width="3" marker-end="url(#ag)"/>
+<g fill="#0c8599"><circle cx="30" cy="44" r="6"/><circle cx="30" cy="80" r="6"/><circle cx="30" cy="120" r="6"/><circle cx="30" cy="160" r="6"/><circle cx="30" cy="196" r="6"/><circle cx="30" cy="226" r="6"/></g>
+<g>
+<text x="46" y="48" font-weight="bold">Sri Gupta → Ghatotkacha</text><text x="250" y="48">founders, title "maharaja"</text>
+<text x="46" y="78" font-weight="bold">Chandragupta I</text><text x="46" y="92" font-size="10" fill="#495057">c. 319–335</text>
+<text x="250" y="78">Maharajadhiraja; married Licchavi</text><text x="250" y="92">Kumaradevi; Gupta era 319–320 CE</text>
+<text x="46" y="118" font-weight="bold">Samudragupta</text><text x="46" y="132" font-size="10" fill="#495057">c. 335–375</text>
+<text x="250" y="118">Allahabad Pillar (Harisena); 9 kings</text><text x="250" y="132">uprooted, 12 restored; veena coins</text>
+<text x="46" y="158" font-weight="bold">Chandragupta II Vikramaditya</text><text x="46" y="172" font-size="10" fill="#495057">c. 375/380–415</text>
+<text x="250" y="158">defeated Sakas; Ujjain; Vakataka</text><text x="250" y="172">alliance; Fa-hien visits</text>
+<text x="46" y="194" font-weight="bold">Kumaragupta I</text><text x="46" y="208" font-size="10" fill="#495057">c. 415–455</text>
+<text x="250" y="194">Mahendraditya; Nalanda founded</text><text x="250" y="208">(tradition); Kartikeya coins</text>
+<text x="46" y="230" font-weight="bold">Skandagupta</text><text x="125" y="230" font-size="10" fill="#495057">c. 455–467</text>
+<text x="250" y="230">repelled Hunas (Bhitari pillar)</text>
+</g>
+<text x="250" y="252" font-size="10" fill="#868e96">Then decline: Huna attacks, feudatories, debased coins</text>
+</svg>

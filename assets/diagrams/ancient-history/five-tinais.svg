@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="11">
+<rect width="520" height="260" fill="#fff"/>
+<text x="260" y="20" text-anchor="middle" font-size="13" font-weight="bold">The five tinais (Tolkappiyam)</text>
+<g text-anchor="middle">
+<rect x="8" y="34" width="96" height="40" rx="6" fill="#d3f9d8" stroke="#2f9e44"/><text x="56" y="52" font-weight="bold" font-size="12">Kurinji</text><text x="56" y="67">hills</text>
+<rect x="110" y="34" width="96" height="40" rx="6" fill="#ebfbee" stroke="#2b8a3e"/><text x="158" y="52" font-weight="bold" font-size="12">Mullai</text><text x="158" y="67">pastoral forest</text>
+<rect x="212" y="34" width="96" height="40" rx="6" fill="#fff9db" stroke="#f08c00"/><text x="260" y="52" font-weight="bold" font-size="12">Marudam</text><text x="260" y="67">river plains</text>
+<rect x="314" y="34" width="96" height="40" rx="6" fill="#e7f5ff" stroke="#1971c2"/><text x="362" y="52" font-weight="bold" font-size="12">Neydal</text><text x="362" y="67">coast</text>
+<rect x="416" y="34" width="96" height="40" rx="6" fill="#fff4e6" stroke="#e8590c"/><text x="464" y="52" font-weight="bold" font-size="12">Palai</text><text x="464" y="67">arid land</text>
+</g>
+<g font-size="10" fill="#1971c2" font-weight="bold"><text x="8" y="94">OCCUPATION</text><text x="8" y="146">DEITY</text><text x="8" y="198">LOVE THEME</text></g>
+<g text-anchor="middle" fill="#343a40">
+<text x="56" y="112">hunting,</text><text x="56" y="126">honey</text>
+<text x="158" y="112">cattle-</text><text x="158" y="126">rearing</text>
+<text x="260" y="112">agriculture</text><text x="260" y="126">(rice)</text>
+<text x="362" y="112">fishing,</text><text x="362" y="126">salt-making</text>
+<text x="464" y="112">raids,</text><text x="464" y="126">robbery</text>
+<text x="56" y="164">Murugan</text><text x="158" y="164">Mayon</text><text x="260" y="164">Vendan</text><text x="362" y="164">Varunan</text><text x="464" y="164">Korravai</text>
+<text x="56" y="178" font-size="10">(Seyon)</text><text x="158" y="178" font-size="10">(Tirumal)</text><text x="260" y="178" font-size="10">(Indra)</text><text x="362" y="178" font-size="10">(sea god)</text><text x="464" y="178" font-size="10">(war goddess)</text>
+<text x="56" y="216">union</text><text x="158" y="216">waiting</text><text x="260" y="216">quarrel</text><text x="362" y="216">pining</text><text x="464" y="216">separation</text>
+</g>
+<line x1="8" y1="82" x2="512" y2="82" stroke="#dee2e6"/><line x1="8" y1="134" x2="512" y2="134" stroke="#dee2e6"/><line x1="8" y1="186" x2="512" y2="186" stroke="#dee2e6"/>
+<text x="260" y="248" text-anchor="middle" font-size="10.5" fill="#868e96">Each landscape had its own people, work, god and mood of akam (love) poetry</text>
+</svg>

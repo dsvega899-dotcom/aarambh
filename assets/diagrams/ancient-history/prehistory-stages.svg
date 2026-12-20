@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="11">
+<rect width="520" height="260" fill="#fff"/>
+<text x="260" y="20" text-anchor="middle" font-size="13" font-weight="bold">From hunting-gathering to farming</text>
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#495057"/></marker></defs>
+<g stroke="#495057" stroke-width="1.5" marker-end="url(#ar)">
+<line x1="126" y1="60" x2="134" y2="60"/><line x1="254" y1="60" x2="262" y2="60"/><line x1="382" y1="60" x2="390" y2="60"/>
+</g>
+<g text-anchor="middle" font-weight="bold" font-size="12">
+<rect x="8" y="42" width="118" height="36" rx="6" fill="#f1f3f5" stroke="#495057"/><text x="67" y="58">Palaeolithic</text><text x="67" y="72" font-weight="normal" font-size="10">Old Stone Age</text>
+<rect x="136" y="42" width="118" height="36" rx="6" fill="#fff3bf" stroke="#f08c00"/><text x="195" y="58">Mesolithic</text><text x="195" y="72" font-weight="normal" font-size="10">from c. 10,000 BCE</text>
+<rect x="264" y="42" width="118" height="36" rx="6" fill="#d3f9d8" stroke="#2f9e44"/><text x="323" y="58">Neolithic</text><text x="323" y="72" font-weight="normal" font-size="10">Mehrgarh c. 7000 BCE</text>
+<rect x="392" y="42" width="120" height="36" rx="6" fill="#ffe8cc" stroke="#e8590c"/><text x="452" y="58">Chalcolithic</text><text x="452" y="72" font-weight="normal" font-size="10">copper + stone</text>
+</g>
+<g fill="#343a40">
+<text x="2" y="100" font-weight="bold" fill="#1971c2">Tools</text>
+<text x="12" y="116">Hand axes, cleavers;</text><text x="12" y="130">flakes; blades, burins</text>
+<text x="140" y="116">Microliths in</text><text x="140" y="130">composite tools</text>
+<text x="268" y="116">Polished stone</text><text x="268" y="130">axes (celts), pottery</text>
+<text x="396" y="116">Copper tools, painted</text><text x="396" y="130">and black-and-red ware</text>
+<text x="2" y="154" font-weight="bold" fill="#1971c2">Economy</text>
+<text x="12" y="170">Hunting and</text><text x="12" y="184">gathering</text>
+<text x="140" y="170">Hunting, fishing;</text><text x="140" y="184">first domestication</text>
+<text x="268" y="170">Farming, herding,</text><text x="268" y="184">settled villages</text>
+<text x="396" y="170">Farming villages,</text><text x="396" y="184">mother goddess</text>
+<text x="2" y="208" font-weight="bold" fill="#1971c2">Sites</text>
+<text x="12" y="224">Attirampakkam,</text><text x="12" y="238">Belan, Nevasa</text>
+<text x="140" y="224">Bagor, Adamgarh,</text><text x="140" y="238">Bhimbetka</text>
+<text x="268" y="224">Mehrgarh, Burzahom,</text><text x="268" y="238">Chirand, Utnur</text>
+<text x="396" y="224">Ahar, Gilund,</text><text x="396" y="238">Inamgaon, Daimabad</text>
+</g>
+</svg>
