@@ -125,3 +125,8 @@ front matter `title: <Subject> practice paper (CBSE pattern, 2027)`, then Genera
 current official CBSE sample-paper pattern for that subject (check cbseacademic.nic.in in this run; if you cannot open it, follow
 the most recent pattern you can confirm and say "pattern as of <year>"), total marks and time, then `## Answers` with marking-scheme
 style answers. Label it clearly as a Prep Library practice paper, not an official paper. It appears on /boards/ automatically.
+
+## News strip (every finished subject)
+Add one item to content/ticker.json (keep valid JSON):
+  {"kind": "new", "text": "New: <Subject name> complete · <n> chapters with video solutions", "url": "subjects/<slug>/", "until": "<today + 5 days, YYYY-MM-DD>"}
+Also delete any items whose "until" date has passed. Keep at most 6 "new" items (drop the oldest).

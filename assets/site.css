@@ -1443,3 +1443,30 @@ a.ms-row{flex-direction:column;align-items:flex-start}
 @media print{.btn--wa,.btn--report,.ch-end{display:none!important}}
 .ch-prog[hidden]{display:none}
 .ms-mid .chp-bar{flex:none;width:100%}
+
+/* ===================================================================== NEWS TICKER */
+.ticker{position:relative;z-index:15;display:flex;align-items:stretch;height:36px;overflow:hidden;
+  background:linear-gradient(90deg,#120a1f,#0a1024 40%,#0a1024);border-top:1px solid rgba(255,59,92,.45);border-bottom:1px solid rgba(255,159,28,.35);
+  box-shadow:0 6px 20px rgba(0,0,0,.35);transition:opacity .3s,height .3s}
+.ticker.is-gone{opacity:0;height:0}
+.tk-badge{flex:none;display:flex;align-items:center;gap:7px;padding:0 14px 0 12px;font:800 12px var(--ui);letter-spacing:.14em;color:#fff;
+  background:linear-gradient(90deg,#e11d48,#ff3b5c);clip-path:polygon(0 0,100% 0,calc(100% - 10px) 100%,0 100%);padding-right:22px;
+  text-shadow:0 0 8px rgba(255,255,255,.4);z-index:2}
+.tk-badge i{width:8px;height:8px;border-radius:50%;background:#fff;animation:tkBlink 1.1s ease-in-out infinite}
+@keyframes tkBlink{50%{opacity:.2}}
+.tk-view{position:relative;flex:1;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 30px),transparent)}
+.tk-track{position:absolute;left:0;top:0;bottom:0;display:flex;align-items:center;white-space:nowrap;will-change:transform;
+  animation:tkRun 60s linear infinite}
+.tk-dup{display:flex;align-items:center}
+@keyframes tkRun{from{transform:translateX(0)}to{transform:translateX(var(--tk-w,-50%))}}
+.ticker:hover .tk-track,.ticker:focus-within .tk-track,.ticker.is-paused .tk-track{animation-play-state:paused}
+.tk-item{display:inline-flex;align-items:center;gap:7px;font:600 13.5px var(--ui);color:#eef3ff;text-decoration:none;padding:0 4px}
+a.tk-item:hover{color:#ffd166;text-decoration:underline}
+.tk-ico{font-size:14px}
+.tk-news{color:#ffffff}.tk-new{color:#7dffb0}.tk-soon{color:#ffd166}
+.tk-sep{margin:0 18px;color:#ff3b5c;font-size:10px;text-shadow:0 0 8px #ff3b5c}
+.tk-x{flex:none;width:34px;border:0;border-left:1px solid rgba(255,255,255,.1);background:#0a1024;color:#9fb0d8;font-size:13px;cursor:pointer;z-index:2}
+.tk-x:hover{color:#fff}
+@media (max-width:560px){.ticker{height:32px}.tk-badge{font-size:10.5px;padding-left:9px;padding-right:18px}.tk-item{font-size:12.5px}}
+@media (prefers-reduced-motion:reduce){.tk-track{animation-duration:200s!important}}
+@media print{.ticker{display:none!important}}

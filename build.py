@@ -47,6 +47,51 @@ GENERATED = ["index.html", "404.html", "assets", "notes", "subjects", "school", 
 
 ESC = lambda s: html.escape(str(s or ""), quote=True)
 REVIEWS = {}
+TICKER = []
+TICKER_ICON = {"news": "📢", "new": "🆕", "soon": "🔜"}
+
+
+def load_ticker():
+    problems = []
+    path = os.path.join(ROOT, "content", "ticker.json")
+    if not os.path.exists(path):
+        return problems
+    try:
+        with open(path, encoding="utf-8") as f:
+            items = json.load(f)
+    except ValueError as e:
+        return [f"content/ticker.json: not valid JSON ({e})"]
+    today = dt.date.today().isoformat()
+    for k, it in enumerate(items):
+        where = f"content/ticker.json item {k + 1}"
+        kind, text, url, until = it.get("kind"), (it.get("text") or "").strip(), (it.get("url") or "").strip(), it.get("until", "")
+        if kind not in TICKER_ICON or not text or len(text) > 180 or not re.match(r"^\d{4}-\d{2}-\d{2}$", str(until)):
+            problems.append(f"{where}: needs kind news/new/soon, text (max 180 characters) and until YYYY-MM-DD")
+            continue
+        if url and not (url.startswith("https://") or re.match(r"^[a-z0-9][a-z0-9/_-]*/?$", url)):
+            problems.append(f"{where}: url must be https:// or a site-relative path like subjects/x/")
+            continue
+        if until >= today:
+            TICKER.append({"kind": kind, "text": text, "url": url, "until": until})
+    return problems
+
+
+def ticker_html(root):
+    if not TICKER:
+        return ""
+    parts = []
+    for it in TICKER:
+        inner = f'<span class="tk-ico">{TICKER_ICON[it["kind"]]}</span>{ESC(it["text"])}'
+        if it["url"].startswith("https://"):
+            el = f'<a class="tk-item tk-{it["kind"]}" data-until="{it["until"]}" href="{ESC(it["url"])}" target="_blank" rel="noopener noreferrer">{inner}</a>'
+        elif it["url"]:
+            el = f'<a class="tk-item tk-{it["kind"]}" data-until="{it["until"]}" href="{root}{ESC(it["url"])}">{inner}</a>'
+        else:
+            el = f'<span class="tk-item tk-{it["kind"]}" data-until="{it["until"]}">{inner}</span>'
+        parts.append(el)
+    return ('<div class="ticker" data-ticker role="region" aria-label="Today\'s news and updates"><span class="tk-badge"><i></i>TODAY</span>'
+            '<div class="tk-view"><div class="tk-track" data-tk-track>' + '<span class="tk-sep">◆</span>'.join(parts) + '<span class="tk-sep">◆</span></div></div>'
+            '<button type="button" class="tk-x" data-tk-x aria-label="Hide the news strip for today">✕</button></div>')
 CHAPTERS = {}
 ASSET_V = ""
 ID_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
@@ -368,6 +413,7 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
     <button class="install-btn" type="button" data-install hidden>Install app</button>
   </nav>
 </header>
+{ticker_html(root)}
 <main id="main">
 {body}
 </main>
@@ -385,7 +431,8 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
 <script src="{root}assets/anim.js?v={ASSET_V}" defer></script>
 <script src="{root}assets/level.js?v={ASSET_V}" defer></script>
 <script src="{root}assets/solve.js?v={ASSET_V}" defer></script>
-<script src="{root}assets/progress.js?v={ASSET_V}" defer></script>{intro_js}
+<script src="{root}assets/progress.js?v={ASSET_V}" defer></script>
+<script src="{root}assets/ticker.js?v={ASSET_V}" defer></script>{intro_js}
 <script src="{root}assets/scenes.js?v={ASSET_V}" defer></script>
 {''.join('<script src="%sassets/%s" defer></script>' % (root, s) for s in scripts)}
 </body>
@@ -1678,6 +1725,8 @@ def build(check=False):
     chs_all, chproblems = load_chapters(cfg)
     problems += chproblems + check_diagrams()
     CHAPTERS.update(chs_all)
+    TICKER.clear()
+    problems += load_ticker()
     dsrc = os.path.join(ROOT, "content", "diagrams")
     if os.path.isdir(dsrc):
         shutil.copytree(dsrc, os.path.join(OUT, "assets", "diagrams"))

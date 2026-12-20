@@ -93,3 +93,14 @@ report is right (commit "Fix: <chapter> (reader report)"), and list in the night
 ## Board practice papers backfill (one per night)
 If a completed Class 10 or Class 12 subject (it has content/chapters/<slug>/) has no content/boards/<slug>.md yet, write its
 practice paper following the "Board practice paper" section of ops/SUBJECT_RUN.md. Do one per night, Class 10 Science first.
+
+## News strip (every night)
+content/ticker.json feeds the TV-style strip under the menu. Each night:
+1. Remove items whose "until" date has passed.
+2. Add 2–4 fresh "news" items about exams our students take (CBSE boards, UPSC, NTA exams such as NEET/CUET/JEE/UGC NET, CLAT/AILET,
+   state law entrances). Only facts confirmed on the OFFICIAL website or in two reliable news reports; "url" must be the official
+   https:// site (cbse.gov.in, upsc.gov.in, nta.ac.in, consortiumofnlus.ac.in …) or a page on our site. One plain line each, max 150
+   characters, no rumours, no politics, no paid coaching promotion. "until": the day the news stops mattering (deadline or exam day),
+   at most 30 days ahead.
+3. Keep the "soon" items (Hindi version, notes for students around the world, new subjects every hour) unless the owner says otherwise.
+Keep 6–12 items in total.
