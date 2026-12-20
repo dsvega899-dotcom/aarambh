@@ -116,7 +116,25 @@
     var item = { type: type, text: text || "", data: data || {}, by: who(), at: nowISO() };
     var name = "admin/orders/" + Date.now() + "-" + who().toLowerCase() + "-" + type + ".json";
     await putFile(ADMIN, name, JSON.stringify(item, null, 2) + "\n", "Order from " + who() + ": " + type);
-    return item;
+    /* read it back from GitHub: only show "received" when the system really has it */
+    var back = null; for (var i = 0; i < 3 && !back; i++) { try { var f = await getFile(ADMIN, name); if (f.text && JSON.parse(f.text).at === item.at) back = f; } catch (e) {} if (!back) await new Promise(function (r) { setTimeout(r, 1200); }); }
+    if (!back) throw new Error("Not confirmed: the system did not save it. Check your internet and send again.");
+    item.file = name; return item;
+  }
+  function hhmm(d) { return d.toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }); }
+  function receipt(item) {
+    return new Promise(function (done) {
+      var m = h("div", { class: "modal", role: "dialog", "aria-modal": "true" }, [h("div", { class: "card receipt" }, [
+        h("div", { class: "rc-tick", "aria-hidden": "true", text: "✅" }),
+        h("h2", {}, L("Received by the system", "सिस्टम को मिल गया")),
+        h("p", { class: "soft", text: "“" + (item.text || item.type).slice(0, 140) + ((item.text || "").length > 140 ? "…" : "") + "”" }),
+        h("div", { class: "rc-rows" }, [
+          h("div", {}, [h("b", { text: "📥 Saved" }), h("span", { text: hhmm(new Date(item.at)) + " · checked ✓" })]),
+          h("div", {}, [h("b", { text: "⏳ Next automatic run" }), h("span", { text: "about " + hhmm(nextRun(new Date())) })]),
+          h("div", {}, [h("b", { text: "👀 Track it" }), h("span", { text: "Orders → Your orders" })])]),
+        btn("primary big", "OK", "ठीक है", function () { m.remove(); done(); })])]);
+      document.body.appendChild(m);
+    });
   }
   async function loadSubjects() {
     if (S.subjects) return S.subjects;
@@ -329,7 +347,7 @@
           errEl.textContent = ""; var t = text.value.trim();
           if (t.length < 8) { errEl.textContent = "Write the order first."; return; }
           if (!(await confirmBox("Send this order?", t, "Send"))) return;
-          try { await order("order", t); toast("Order sent ✅"); text.value = ""; loadQueue(); } catch (e) { errEl.textContent = e.message; }
+          try { var it = await order("order", t); text.value = ""; await receipt(it); loadQueue(); } catch (e) { errEl.textContent = e.message; }
         })]), errEl]));
 
     /* quick actions */
@@ -373,19 +391,25 @@
     jobs.forEach(function (j) {
       grid.appendChild(btn("", j[1], j[2], async function () {
         if (!(await confirmBox(j[1] + "?", jt.value || "No extra details.", "Send"))) return;
-        try { await order(j[0], jt.value.trim()); toast("Sent ✅ It runs within 3 hours."); jt.value = ""; loadQueue(); } catch (e) { toast(e.message); }
+        try { var it2 = await order(j[0], jt.value.trim()); jt.value = ""; await receipt(it2); loadQueue(); } catch (e) { toast(e.message); }
       }));
     });
     app.append(h("h2", {}, L("⚡ One-tap jobs", "⚡ एक टैप काम")), h("div", { class: "card" }, [jt, h("div", { style: "height:10px" }), grid]));
-    var q = h("div", { class: "log" }); app.append(h("h2", {}, L("Waiting orders", "बाकी आदेश")), h("div", { class: "card" }, [q]));
+    var q = h("div", { class: "log" }); app.append(h("h2", {}, L("Your orders", "आपके आदेश")), h("div", { class: "card" }, [q]));
     async function loadQueue() {
       q.textContent = "";
       try {
-        var list = await gh("/repos/" + ADMIN + "/contents/admin/orders?ref=main").catch(function (e) { if (e.status === 404) return []; throw e; });
-        if (!list.length) q.append(h("p", { class: "soft", text: "No waiting orders." }));
-        list.slice(-15).reverse().forEach(function (f) { var m = f.name.match(/^(\d+)-(\w+)-(.+)\.json$/); q.append(h("div", {}, [(m ? m[3] : f.name).replace(/_/g, " ") + " · by " + (m ? m[2] : "?"), h("small", { text: m ? fmt(+m[1]) : "" })])); });
+        var ls = function (path) { return gh("/repos/" + ADMIN + "/contents/" + path + "?ref=main").catch(function (e) { if (e.status === 404) return []; throw e; }); };
+        var parse = function (f) { var m = f.name.match(/^(\d+)-(\w+)-(.+)\.json$/); return m ? { f: f, ms: +m[1], by: m[2], type: m[3] } : null; };
+        var waiting = (await ls("admin/orders")).filter(function (f) { return f.type === "file"; }).map(parse).filter(Boolean);
+        var planned = (await ls("admin/orders/planned")).filter(function (f) { return f.type === "file"; }).map(parse).filter(Boolean);
         var lg = await getFile(ADMIN, "admin/log.json"); var arr = lg.text ? JSON.parse(lg.text) : [];
-        arr.slice(-8).reverse().forEach(function (x) { q.append(h("div", {}, ["✅ " + (x.summary || x.type) + " (" + (x.result || "") + ")", h("small", { text: x.at ? fmt(x.at) : "" })])); });
+        var text = async function (o) { try { var t = await getFile(ADMIN, o.f.path); return (JSON.parse(t.text).text || o.type).slice(0, 110); } catch (e) { return o.type; } };
+        var row = function (badge, cls, txt, when) { return h("div", { class: "ord" }, [h("span", { class: "badge " + cls, text: badge }), h("div", {}, [txt, h("small", { text: when })])]); };
+        if (!waiting.length && !planned.length && !arr.length) q.append(h("p", { class: "soft", text: "No orders yet." }));
+        for (var o of waiting.slice(-10).reverse()) q.append(row("📥 Received · waiting", "b-wait", await text(o), "sent " + fmt(o.ms) + " · next run about " + hhmm(nextRun(new Date()))));
+        for (var p of planned.slice(-10).reverse()) q.append(row("📅 Planned", "b-plan", await text(p), "sent " + fmt(p.ms)));
+        arr.slice(-10).reverse().forEach(function (x) { q.append(row(x.result === "failed" ? "⚠️ Problem" : x.result === "skipped" ? "⏭ Skipped" : "✅ Done", x.result === "failed" ? "b-bad" : "b-done", x.summary || x.type, x.at ? fmt(x.at) : "")); });
       } catch (e) { q.append(h("p", { class: "err", text: e.message })); }
     }
     loadQueue();
