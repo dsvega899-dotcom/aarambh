@@ -521,23 +521,15 @@ def build_home(cfg, entries):
     for s_ in upsc:
         if s_["group"] not in groups:
             groups.append(s_["group"])
-    orbit_chips = "".join(
-        f'<a class="ob-chip" href="{root}subjects/{s["slug"]}/" data-slug="{s["slug"]}" data-ring="{0 if i < 5 else 1 if i < 11 else 2}" style="--c:{s.get("color","#ff9f1c")}" '
-        f'aria-label="{ESC(s["name"])}"><span>{FEEL.get(s["slug"], ("📚",))[0]}</span><b class="ob-tip">{ESC(s["name"])}</b></a>'
-        for i, s in enumerate(upsc))
-    stars_html = "".join(f'<i style="left:{(i*37)%100}%;top:{(i*53+7)%100}%;--d:{(i%7)*.5}s;--s:{1+(i%3)}px"></i>' for i in range(70))
-    orbit = (f'<div class="ob" aria-hidden="false"><div class="ob-aur" aria-hidden="true"><span></span><span></span><span></span></div>'
-             f'<div class="ob-stars" aria-hidden="true">{stars_html}</div>'
-             f'<div class="ob-floor" aria-hidden="true"></div>'
-             f'<div class="ob-sys"><svg class="ob-rings" aria-hidden="true"></svg><div class="ob-sun" aria-hidden="true"><span>आ</span></div>'
-             f'<nav class="ob-orbit" aria-label="Subjects">{orbit_chips}</nav></div></div>')
+    orbit = ('<div class="gl" aria-hidden="true"><canvas class="gl-sky"></canvas></div>'
+             '<button type="button" class="gl-skip">Skip ⏭</button>')
     dcount = {}
     for s_ in cfg["subjects"]:
         dcount[s_.get("dept", "upsc")] = dcount.get(s_.get("dept", "upsc"), 0) + 1
     dept_cards = "".join(
         f'<a class="dept-card" href="{root}{d["path"]}"><span class="dept-ico" aria-hidden="true">{d["icon"]}</span>'
         f'<b>{ESC(d["long"])}</b><small>{ESC(d["blurb"])}</small><em>{dcount.get(d["key"],0)} subjects →</em></a>' for d in cfg["departments"]) + LANG_CARD.replace("{root}", root)
-    body = f"""<section class="hero hero--calm hero--orbit">
+    body = f"""<section class="hero hero--calm hero--globe">
   {orbit}
   <div class="wrap hero-in">
     <p class="eyebrow">School · UPSC · Law · MBBS · Personality · Global</p>
@@ -611,7 +603,7 @@ def build_home(cfg, entries):
                                "target": cfg["base_url"] + "/search/?q={search_term_string}",
                                "query-input": "required name=search_term_string"}}]
     return page(cfg, path="", title=cfg["site_name"], description=cfg["description"], body=body,
-                depth=0, jsonld=ld, body_class="home", scripts=("orbit.js?v=" + ASSET_V,))
+                depth=0, jsonld=ld, body_class="home", scripts=("globe.js?v=" + ASSET_V,))
 
 
 STREAMS = ["Science PCM", "Science PCB", "Commerce", "Humanities"]

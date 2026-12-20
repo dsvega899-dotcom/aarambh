@@ -1626,3 +1626,37 @@ body.is-dhome:has(.th-school) main,body.is-dhome:has(.th-upsc) main,body.is-dhom
 .pgx-bar{height:10px;border-radius:99px;background:rgba(90,176,255,.15);overflow:hidden}
 .pgx-bar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#3ee07a,#36e2ff);transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
 @media (max-width:620px){.pgx-row{grid-template-columns:1fr auto;grid-template-areas:"name n" "bar bar" "eta eta";row-gap:6px}.pgx-name{grid-area:name}.pgx-n{grid-area:n}.pgx-bar{grid-area:bar}.pgx-eta{grid-area:eta;text-align:left;font-size:12.5px}}
+
+/* ===== Home: the living globe (replaces the solar system) ===== */
+.home .hero--globe{position:relative;overflow:hidden;background:#060818;min-height:min(900px,calc(100vh - 60px))}
+.gl{position:absolute;inset:0;z-index:1}
+.gl-sky{position:absolute;inset:0;display:block;width:100%;height:100%}
+.home .hero--globe .hero-in{position:relative;z-index:3;padding-top:clamp(320px,50vh,480px);padding-bottom:40px;text-align:center;opacity:0;transform:translateY(20px);transition:opacity 1s ease,transform 1s cubic-bezier(.2,.8,.2,1)}
+.home .hero--globe.gl-titled .hero-in{opacity:1;transform:none}
+.home .hero--globe .hero-title,.home .hero--globe .hero-sub{text-shadow:0 2px 24px rgba(4,6,17,.95)}
+.home .hero--globe .hero-search,.home .hero--globe .sx-pop{margin-left:auto;margin-right:auto}
+.gl-skip{position:absolute;right:14px;top:14px;z-index:4;font:700 13px var(--ui,system-ui);padding:8px 14px;border-radius:999px;border:1px solid rgba(255,220,150,.35);background:rgba(10,12,30,.6);color:#ffd98a;cursor:pointer}
+.gl-skip[hidden]{display:none}
+@media (max-width:700px){.home .hero--globe .hero-in{padding-top:clamp(290px,46vh,400px)}}
+/* words under the globe */
+.gl-ch{display:inline-block;opacity:0}
+.hero--globe.gl-titled .gl-ch{animation:glInk .55s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i) * 32ms + .25s)}
+@keyframes glInk{0%{opacity:0;transform:translateY(8px);filter:blur(4px);color:#ffd27a;text-shadow:0 0 18px rgba(255,190,80,.9)}60%{opacity:1;color:#ffe3a6;filter:blur(0)}100%{opacity:1;transform:none;color:inherit;text-shadow:inherit}}
+.gl-shine{background:linear-gradient(105deg,#ff9f1c 35%,#fff1c4 48%,#ffb84a 56%,#ff9f1c 68%);background-size:260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent!important;animation:glShine 5s ease-in-out infinite;padding-right:.08em}
+@keyframes glShine{0%,55%{background-position:100% 0}85%,100%{background-position:0 0}}
+.gl-rot{display:inline-block;transition:transform .32s ease,opacity .32s ease,filter .32s}
+.gl-rot.out{transform:translateY(-.45em) rotateX(70deg);opacity:0;filter:blur(3px)}
+.gl-rot.in{animation:glIn .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes glIn{from{transform:translateY(.45em) rotateX(-70deg);opacity:0;filter:blur(3px)}to{transform:none;opacity:1;filter:none}}
+.gl-dw{transition:color .4s,text-shadow .4s}
+.gl-dw.on{color:#ffd27a;text-shadow:0 0 12px rgba(255,200,100,.9)}
+.home .hero--globe .hero-search{animation:glBreath 3.2s ease-in-out infinite}
+@keyframes glBreath{0%,100%{box-shadow:0 0 0 1px rgba(255,200,110,.25),0 0 18px rgba(255,170,60,.15)}50%{box-shadow:0 0 0 1px rgba(255,210,130,.6),0 0 32px rgba(255,170,60,.45)}}
+@media (prefers-reduced-motion:reduce){.gl-shine,.home .hero--globe .hero-search{animation:none}}
+/* keep the letter and rotating-word pieces inline (the heading's own span rules make spans block-level) */
+.home .hero--globe .hero-title .gl-ch{display:inline-block;animation:none;color:inherit;text-shadow:inherit}
+.home .hero--globe.gl-titled .hero-title .gl-ch{animation:glInk .55s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i) * 32ms + .25s)}
+.home .hero--globe .hero-title .gl-rot{display:inline-block;animation:none;color:inherit}
+.home .hero--globe .hero-title .gl-rot.in{animation:glIn .45s cubic-bezier(.2,.8,.2,1)}
+.home .hero--globe .hero-title em.gl-shine{animation:glShine 5s ease-in-out infinite}
+.home .hero--globe .hero-title em.gl-shine{white-space:nowrap}
