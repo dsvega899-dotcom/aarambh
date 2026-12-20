@@ -54,3 +54,10 @@ once published. `build.py --check` validates the format. Mention the quiz topics
 ## Notices
 Notices live in `content/notices.json` (id, date, title, text, optional link). Add one only when the owner asks
 or when a real new feature/section goes live. New notices show once in the popup, then stay in Notifications.
+
+## Security rules (always)
+- Never add third-party scripts, trackers, iframes or embeds. Only the site's own files under assets/ may run.
+- No inline <script> blocks: the Content-Security-Policy forbids them. Put code in static/*.js.
+- Links inside notes: only https:// or site-relative. Never javascript:, data: or // links.
+- Never put personal details (phone, email, address) of anyone on the site, including reviewers.
+- Never commit secrets, keys or passwords to the repository.

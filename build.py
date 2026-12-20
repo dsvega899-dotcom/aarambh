@@ -116,7 +116,7 @@ def load_entries():
 # --------------------------------------------------------------------------- markdown
 
 INLINE = re.compile(
-    r"(`[^`\n]+`)|(\*\*[^*\n]+\*\*)|(\*[^*\n]+\*)|(\[[^\]\n]+\]\((?:https://[^\s)]+|/[^\s)]*|\.\.?/[^\s)]*)\))"
+    r"(`[^`\n]+`)|(\*\*[^*\n]+\*\*)|(\*[^*\n]+\*)|(\[[^\]\n]+\]\((?:https://[^\s)]+|/(?!/)[^\s)]*|\.\.?/[^\s)]*)\))"
 )
 
 
@@ -133,7 +133,7 @@ def inline(text):
         else:
             label, href = m.group(4)[1:].split("](", 1)
             href = href[:-1]
-            ext = ' rel="noopener"' if href.startswith("https://") else ""
+            ext = ' rel="noopener noreferrer" target="_blank"' if href.startswith("https://") else ""
             out.append('<a href="%s"%s>%s</a>' % (ESC(href), ext, ESC(label)))
         last = m.end()
     out.append(ESC(text[last:]))
@@ -274,16 +274,16 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
     intro_head = intro_attr = intro_js = ""
     if intro:
         sl = json.dumps(intro["slug"])
-        intro_head = ('\n<script>(function(){try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;'
-                      'if(sessionStorage.getItem("pl-intro-"+' + sl + '))return;'
-                      'var n=performance.getEntriesByType&&performance.getEntriesByType("navigation")[0];'
-                      'if(n&&n.type==="back_forward")return;document.documentElement.classList.add("intro-on")}catch(e){}})()</script>')
+        intro_head = ' data-intro-slug="' + ESC(intro["slug"]) + '"'
         intro_attr = ' data-intro="' + ESC(json.dumps(intro, ensure_ascii=False)) + '"'
         intro_js = '\n<script src="' + root + 'assets/intro.js?v=' + ASSET_V + '" defer></script>'
     return f"""<!DOCTYPE html>
-<html lang="{ESC(cfg['language'])}" data-palette="{ESC(cfg.get('palette','saffron'))}">
+<html lang="{ESC(cfg['language'])}" data-palette="{ESC(cfg.get('palette','saffron'))}"{intro_head}>
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://docs.google.com; frame-src 'none'; worker-src 'self'; manifest-src 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{ESC(full_title)}</title>
 <meta name="description" content="{ESC(description)}">
@@ -311,7 +311,7 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{FONTS}">
 <link rel="stylesheet" href="{root}assets/site.css?v={ASSET_V}">
-<script>if("onpagereveal" in window)document.documentElement.classList.add("vt")</script>{intro_head}
+<script src="{root}assets/boot.js?v={ASSET_V}"></script>
 {ld}</head>
 <body class="{body_class}" data-root="{root}"{intro_attr}>
 <a class="skip" href="#main">Skip to content</a>
@@ -748,7 +748,7 @@ def comments_block(cfg, reviews, key, note_title, heading="Reviews",
         entry = cfg.get("review_entry_note", "").strip()
         if entry:
             href += ("&" if "?" in form else "?") + "usp=pp_url&" + entry + "=" + urllib.parse.quote(note_title)
-        button = f'<a class="btn rv-btn" href="{ESC(href)}" target="_blank" rel="noopener">Write a review</a>'
+        button = f'<a class="btn rv-btn" href="{ESC(href)}" target="_blank" rel="noopener noreferrer">Write a review</a>'
     return f"""<section class="comments" id="reviews">
   <h2>{ESC(heading)}</h2>
   {head}
