@@ -35,83 +35,10 @@
     if (u.origin !== location.origin) return;
     e.preventDefault(); e.stopImmediatePropagation();
     a.classList.add("is-flip");
-    var sm = /\/subjects\/([^\/]+)\/$/.exec(u.pathname);
-    if (sm) { var cx0 = e.clientX, cy0 = e.clientY; setTimeout(function () { zombie(u.href, sm[1], a, cx0, cy0); }, 420); return; }
     setTimeout(function () { document.body.classList.add("is-leaving"); }, 380);
     setTimeout(function () { location.href = u.href; }, 560);
   }, true);
 
-  /* a subject panel: it flips, the room goes dark, and a zombie hand pulls you in */
-  var HAND = '<svg class="zb-hand" viewBox="0 0 220 420" aria-hidden="true">' +
-    '<defs><linearGradient id="zbSkin" x1="0" x2="1"><stop offset="0" stop-color="#4f6b45"/><stop offset=".5" stop-color="#7f9d6b"/><stop offset="1" stop-color="#46603d"/></linearGradient>' +
-    '<linearGradient id="zbCloth" x1="0" x2="1"><stop offset="0" stop-color="#2b2338"/><stop offset=".5" stop-color="#43374f"/><stop offset="1" stop-color="#241d2f"/></linearGradient></defs>' +
-    '<path d="M62 420 L70 250 Q110 232 150 250 L160 420 Z" fill="url(#zbSkin)"/>' +
-    '<path d="M98 300 l6 4 M96 312 l8 3 M95 324 l9 2" stroke="#2c3a26" stroke-width="2" stroke-linecap="round"/>' +
-    '<path d="M50 420 L58 318 L70 330 L80 312 L92 328 L104 310 L116 326 L128 309 L140 327 L152 312 L164 330 L172 420 Z" fill="url(#zbCloth)"/>' +
-    '<g class="zb-fingers">' +
-    '<path d="M70 250 Q60 200 66 180 Q72 160 92 158 L132 158 Q154 160 158 182 Q162 210 150 250 Z" fill="url(#zbSkin)"/>' +
-    '<rect x="68" y="88" width="20" height="84" rx="10" fill="url(#zbSkin)" transform="rotate(-12 78 170)"/>' +
-    '<rect x="92" y="66" width="20" height="100" rx="10" fill="url(#zbSkin)" transform="rotate(-3 102 166)"/>' +
-    '<rect x="116" y="70" width="20" height="96" rx="10" fill="url(#zbSkin)" transform="rotate(5 126 166)"/>' +
-    '<rect x="138" y="94" width="18" height="78" rx="9" fill="url(#zbSkin)" transform="rotate(14 147 172)"/>' +
-    '<rect x="150" y="168" width="18" height="62" rx="9" fill="url(#zbSkin)" transform="rotate(48 159 220)"/>' +
-    '<g fill="#2a2a22"><ellipse cx="62" cy="99" rx="7" ry="5" transform="rotate(-12 78 170)"/><ellipse cx="102" cy="73" rx="7" ry="5"/>' +
-    '<ellipse cx="126" cy="77" rx="7" ry="5" transform="rotate(5 126 166)"/><ellipse cx="148" cy="100" rx="6" ry="5" transform="rotate(14 147 172)"/></g>' +
-    '<path d="M84 200 q10 8 22 0 M120 188 l14 10 M124 200 l6 -8 M90 220 l4 6" stroke="#2c3a26" stroke-width="2" fill="none" stroke-linecap="round"/>' +
-    '<circle cx="138" cy="226" r="6" fill="#5b7a3c" opacity=".8"/></g></svg>';
-  function zombie(href, slug, card, px, py) {
-    try { sessionStorage.removeItem("pl-intro-" + slug); } catch (er) {}
-    var r = card.getBoundingClientRect();
-    if (!px && !py) { px = r.left + r.width / 2; py = r.top + r.height / 2; }
-    var W = innerWidth, H = innerHeight;
-    var z = el("div", "zb"); z.setAttribute("aria-hidden", "true");
-    z.style.setProperty("--x", px + "px"); z.style.setProperty("--y", py + "px");
-    var lines = ""; for (var li = 0; li < 46; li++) lines += '<i style="left:' + ((li * 37) % 100) + '%;--d:' + ((li * 13) % 10) / 20 + 's;--h:' + (60 + (li * 29) % 140) + 'px;--w:' + (1 + li % 3) + 'px"></i>';
-    z.innerHTML = '<div class="zb-cam"><div class="zb-dark"></div><div class="zb-fog"></div><div class="zb-target"></div><div class="zb-vortex"></div><div class="zb-crack"></div><div class="zb-wrap">' + HAND + '</div></div><div class="zb-lines">' + lines + '</div><div class="zb-black"></div>';
-    document.body.appendChild(z);
-    var wrap = z.querySelector(".zb-wrap"), fingers = z.querySelector(".zb-fingers"), crack = z.querySelector(".zb-crack");
-    var hw = Math.min(W * .46, 260), hh = hw * 420 / 220;
-    /* hand position = where its palm centre is, as a translate from the bottom-centre resting point */
-    function at(x, y, rot, sc) { return "translate(" + (x - W / 2) + "px," + (y - (H - hh * .45) - hh * .48) + "px) rotate(" + (rot || 0) + "deg) scale(" + (sc || 1) + ")"; }
-    var restY = H - hh * .42, tx = Math.min(W - hw * .35, Math.max(hw * .35, px)), ty = Math.max(hh * .25, Math.min(H - hh * .2, py));
-    requestAnimationFrame(function () { z.classList.add("s1"); });                       // the room goes dark
-    setTimeout(function () {                                                               // the hand rises and starts searching
-      z.classList.add("s2");
-      wrap.animate([
-        { transform: at(W / 2, H + hh * .6, 8) },
-        { transform: at(W / 2, restY, -4), offset: .18 },
-        { transform: at(W * .28, restY - H * .08, -18), offset: .38 },
-        { transform: at(W * .72, restY - H * .12, 16), offset: .6 },
-        { transform: at(W * .45, restY - H * .05, -6), offset: .74 },
-        { transform: at(tx, ty, 0, 1.08), offset: 1 }
-      ], { duration: 2300, easing: "ease-in-out", fill: "forwards" });
-      fingers.animate([{ transform: "rotate(0)" }, { transform: "rotate(-5deg) scale(1.03)" }, { transform: "rotate(4deg) scale(.98)" }, { transform: "rotate(0)" }],
-        { duration: 420, iterations: 5, easing: "ease-in-out" });
-    }, 450);
-    setTimeout(function () { z.classList.add("s-found"); }, 2650);                       // it finds you
-    setTimeout(function () {                                                               // grab: fingers close, a tug back
-      fingers.animate([{ transform: "scale(1,1)" }, { transform: "scale(.92,.72)" }], { duration: 200, fill: "forwards", easing: "ease-in" });
-      z.classList.add("s3");
-      wrap.animate([{ transform: at(tx, ty, 0, 1.08) }, { transform: at(tx, ty - 26, -6, 1.14) }, { transform: at(tx, ty - 10, 3, 1.1) }],
-        { duration: 380, easing: "ease-out", fill: "forwards" });
-    }, 2900);
-    var cy = H - 35;                                                                       // the crack, where we fall
-    setTimeout(function () {                                                               // the yank: hard and fast down into the crack
-      z.classList.add("s4");
-      wrap.animate([{ transform: at(tx, ty - 10, 3, 1.1) }, { transform: at(W / 2, cy + hh * .2, 0, .7) }],
-        { duration: 300, easing: "cubic-bezier(.7,0,1,.6)", fill: "forwards" });
-      z.querySelector(".zb-cam").animate([
-        { transform: "none", filter: "none" },
-        { transform: "translateY(-6%) scale(1.06)", filter: "blur(0)", offset: .25 },
-        { transform: "translateY(14%) scale(1.4) rotate(-6deg)", filter: "blur(2px)", offset: .55 },
-        { transform: "translateY(40%) scale(3.2) rotate(-28deg)", filter: "blur(8px)" }
-      ], { duration: 900, easing: "cubic-bezier(.5,0,.9,.6)", fill: "forwards" });
-    }, 3280);
-    setTimeout(function () { z.classList.add("s5"); }, 3480);                             // the vortex opens, we fall
-    setTimeout(function () { z.classList.add("s6"); }, 4150);                             // blackout
-    setTimeout(function () { location.href = href; }, 4350);
-  }
-  window.addEventListener("pageshow", function () { document.querySelectorAll(".zb").forEach(function (n) { n.remove(); }); });
   window.addEventListener("pageshow", function () { document.querySelectorAll(".is-flip").forEach(function (n) { n.classList.remove("is-flip"); }); });
 
   /* ---------- 2. page transitions (browsers without built-in ones) ---------- */
