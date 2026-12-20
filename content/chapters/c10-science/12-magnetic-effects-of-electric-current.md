@@ -51,6 +51,35 @@ In India, homes get electricity at **220 V** and **50 Hz** AC.
 - Appliances are connected **in parallel**.
 - **Overloading** (too many appliances on one socket, or a sudden rise in supply voltage) and **short-circuiting** (the live and neutral wires touching) cause a large current. The **fuse** or **MCB** (miniature circuit breaker) cuts the circuit to prevent fire and damage.
 
+## Think deeper: analytical questions
+
+**Q1 (Analytical).** A current flows vertically upward through a wire. What is the direction of the magnetic field at a point due east of the wire?
+
+::: solve
+Step: Use the right-hand thumb rule: point the thumb upward, along the current.
+Step: The fingers curl anticlockwise when viewed from above.
+Step: At a point east of the wire, the anticlockwise circle is moving towards the north.
+Answer: Towards the north.
+:::
+
+**Q2 (Analytical).** An electron beam moves horizontally from west to east into a magnetic field directed vertically downward. In which direction is the beam deflected?
+
+::: solve
+Step: Electrons are negative, so the conventional current is opposite to their motion: from east to west.
+Step: Apply Fleming's left-hand rule: forefinger down (field), middle finger west (current).
+Step: The thumb then points towards the south. (Check with vectors: current west × field down gives south.)
+Answer: Towards the south.
+:::
+
+**Q3 (Application).** Why is the metal body of a refrigerator earthed, and what happens if it isn't and the live wire touches the body?
+
+::: solve
+Step: The earth wire connects the metal body to a metal plate buried deep in the ground, giving a low-resistance path.
+Step: If the live wire touches the body, current flows safely to the ground through the earth wire, and the fuse blows.
+Step: Without earthing, the body stays at a high voltage; a person who touches it becomes the path to the ground and gets a severe shock.
+Answer: Earthing sends leaked current safely to the ground; without it, a person touching the body can get a dangerous shock.
+:::
+
 ## Practice questions
 
 1. Why don't two magnetic field lines ever cross each other?

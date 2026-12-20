@@ -71,3 +71,18 @@ Send one short message (SendUserMessage): subject finished, number of chapters a
 (`python3 tools/next_subject.py --count`).
 
 Never: change site design/code, delete content, or touch other subjects' files in a subject run.
+
+## Think deeper + Watch the solution (REQUIRED in every chapter; build --check enforces it)
+Put a `## Think deeper: analytical questions` section BEFORE `## Practice questions` with 3 analytical
+questions (case-based, assertion–reason, application, numerical or higher-order "why"), not recall.
+Each question is followed by a step-by-step solution block (at least 2 per chapter; aim for 3):
+
+    ::: solve
+    Step: first reasoning step, in plain words
+    Step: next step (one idea per step, 3–6 steps)
+    Answer: final answer
+    :::
+
+The site turns each block into the "▶ Watch the solution" player (steps appear one by one and are read
+aloud). Write steps so they make sense when read aloud: short sentences, units written out where helpful.
+For Law: apply section → facts → conclusion. For MBBS: clinical reasoning only, no patient drug doses.

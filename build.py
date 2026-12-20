@@ -183,6 +183,25 @@ def markdown(src):
             out.append("<hr>")
             i += 1
             continue
+        if line.strip().startswith("::: solve"):
+            title = line.strip()[len("::: solve"):].strip()
+            i += 1
+            steps, answer = [], ""
+            while i < len(lines) and lines[i].strip() != ":::":
+                t = lines[i].strip()
+                if t.lower().startswith("step:"):
+                    steps.append(t[5:].strip())
+                elif t.lower().startswith("answer:"):
+                    answer = t[7:].strip()
+                elif t and steps:
+                    steps[-1] += " " + t
+                i += 1
+            i += 1
+            items = "".join(f'<li class="sv-step"><span class="sv-n">{k + 1}</span><span class="sv-t">{inline(st)}</span></li>' for k, st in enumerate(steps))
+            ans = f'<p class="sv-ans"><b>Answer:</b> {inline(answer)}</p>' if answer else ""
+            out.append(f'<div class="solve" data-solve><p class="sv-head">▶ Watch the solution{(": " + inline(title)) if title else ""}</p>'
+                       f'<ol class="sv-steps">{items}</ol>{ans}</div>')
+            continue
         fig = DIAGRAM_RE.match(line.strip())
         if fig:
             out.append('<figure class="diagram"><img src="__ROOT__assets/%s" alt="%s" loading="lazy"><figcaption>%s</figcaption></figure>'
@@ -360,7 +379,8 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
 <script src="{root}assets/site.js?v={ASSET_V}" defer></script>
 <script src="{root}assets/quiz.js?v={ASSET_V}" defer></script>
 <script src="{root}assets/anim.js?v={ASSET_V}" defer></script>
-<script src="{root}assets/level.js?v={ASSET_V}" defer></script>{intro_js}
+<script src="{root}assets/level.js?v={ASSET_V}" defer></script>
+<script src="{root}assets/solve.js?v={ASSET_V}" defer></script>{intro_js}
 <script src="{root}assets/scenes.js?v={ASSET_V}" defer></script>
 {''.join('<script src="%sassets/%s" defer></script>' % (root, s) for s in scripts)}
 </body>
@@ -907,6 +927,8 @@ def load_chapters(cfg):
                 problems.append(f"{where}: chapter body is too short ({len(body)} characters)")
             if "## Practice questions" not in body:
                 problems.append(f"{where}: needs a '## Practice questions' section")
+            if "## Think deeper" not in body or body.count("::: solve") < 2:
+                problems.append(f"{where}: needs a '## Think deeper' section with at least 2 '::: solve' step-by-step solutions")
             for d in DIAGRAM_REF.findall(body):
                 if not os.path.exists(os.path.join(ROOT, "content", d)):
                     problems.append(f"{where}: diagram {d} not found in content/")

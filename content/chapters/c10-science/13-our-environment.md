@@ -49,6 +49,35 @@ Harmful chemicals such as **pesticides** (DDT, for example) are **not degradable
 **How we can help:** use less, reuse and **recycle**; **segregate waste** into biodegradable and non-biodegradable bins; avoid single-use plastic; and turn kitchen waste into **compost**.
 Disposable cups in trains have changed from **kulhads** (clay cups), which use fertile topsoil, to plastic cups, to paper cups: each choice has costs for the environment.
 
+## Think deeper: analytical questions
+
+**Q1 (Numerical).** In a food chain grass → grasshopper → frog → snake → eagle, the grass traps 50,000 J of energy. How much energy reaches the eagle?
+
+::: solve
+Step: By the 10% law, about 10% of the energy passes to each next level.
+Step: Grasshopper: 50,000 × 10% = 5,000 J. Frog: 500 J. Snake: 50 J.
+Step: Eagle: 50 × 10% = 5 J.
+Answer: About 5 J reaches the eagle.
+:::
+
+**Q2 (Analytical).** Why do top carnivores like eagles have the highest concentration of pesticides like DDT, even though they never eat crops?
+
+::: solve
+Step: DDT is non-biodegradable, so it is not broken down in the body.
+Step: Each organism eats many organisms from the level below and keeps all the DDT they contained.
+Step: So DDT builds up at each trophic level; this is biological magnification.
+Answer: Biological magnification: non-biodegradable DDT accumulates at each level of the food chain.
+:::
+
+**Q3 (Case-based).** A city bans single-use plastic bags. Explain two benefits to the environment and suggest one better alternative.
+
+::: solve
+Step: Plastic bags are non-biodegradable, so they stay in the environment for a very long time.
+Step: They block drains (causing waterlogging and floods) and harm animals that eat them.
+Step: Cloth or jute bags can be reused many times and are biodegradable.
+Answer: Less long-lasting waste and fewer blocked drains and animal deaths; use reusable cloth or jute bags.
+:::
+
 ## Practice questions
 
 1. Why are decomposers important in an ecosystem?

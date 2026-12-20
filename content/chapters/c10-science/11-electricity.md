@@ -53,6 +53,38 @@ At constant temperature, the current through a conductor is directly proportiona
 
 *Example:* A 1000 W heater runs for 2 hours a day for 30 days. Energy = 1 kW × 60 h = **60 kWh**. At ₹5 per unit, it costs **₹300**.
 
+## Think deeper: analytical questions
+
+**Q1 (Numerical).** A 2 Ω resistor and a 4 Ω resistor are connected in parallel, and this combination is connected in series with a 6 Ω resistor and a 12 V battery. Find the current from the battery and the current in the 4 Ω resistor.
+
+::: solve
+Step: Parallel part: 1/R = 1/2 + 1/4 = 3/4, so R = 4/3 Ω ≈ 1.33 Ω.
+Step: Total resistance = 4/3 + 6 = 22/3 Ω ≈ 7.33 Ω.
+Step: Current from the battery I = V/R = 12 ÷ (22/3) = 36/22 ≈ 1.64 A.
+Step: Voltage across the parallel part = I × 4/3 = (36/22) × (4/3) = 48/22 ≈ 2.18 V.
+Step: Current in the 4 Ω resistor = 2.18 ÷ 4 ≈ 0.55 A.
+Answer: About 1.64 A from the battery, and about 0.55 A through the 4 Ω resistor.
+:::
+
+**Q2 (Analytical).** Two bulbs, of 100 W and 40 W, are made for 220 V. Which has the higher resistance? Which glows brighter when they are connected in series to 220 V?
+
+::: solve
+Step: R = V²/P. For 100 W: R = 220² ÷ 100 = 484 Ω. For 40 W: R = 220² ÷ 40 = 1210 Ω. The 40 W bulb has higher resistance.
+Step: In series, the same current flows through both bulbs.
+Step: Power in each = I²R, so the bulb with the larger R uses more power and glows brighter.
+Answer: The 40 W bulb has the higher resistance and glows brighter in series.
+:::
+
+**Q3 (Application).** Why do we use a fuse in series with the live wire, and what should happen if a 5 A fuse is replaced with a 15 A fuse in a lighting circuit?
+
+::: solve
+Step: A fuse is a thin wire with a low melting point that melts when the current is too high, breaking the circuit.
+Step: It must be in series (in the live wire) so that the whole current passes through it.
+Step: A 15 A fuse would let up to 15 A flow before melting, but the lighting circuit's wires are designed for about 5 A.
+Step: The wires could overheat and cause a fire before the fuse melts.
+Answer: The fuse protects the circuit from too much current; a higher-rated fuse removes that protection and is dangerous.
+:::
+
 ## Practice questions
 
 1. How many electrons flow through a wire carrying a current of 1 A for 1 s?

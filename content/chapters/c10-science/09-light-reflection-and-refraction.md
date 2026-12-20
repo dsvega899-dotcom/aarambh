@@ -74,6 +74,36 @@ The **New Cartesian Sign Convention**: measure distances from the pole; distance
 
 *Example:* A convex lens has f = 20 cm, and an object is placed 30 cm away (u = −30 cm). Then 1/v = 1/f + 1/u = 1/20 − 1/30 = 1/60, so **v = +60 cm**. m = 60/(−30) = **−2**: a real, inverted image twice the size. Power = 1/0.2 = **+5 D**.
 
+## Think deeper: analytical questions
+
+**Q1 (Numerical).** An object 5 cm high is placed 20 cm in front of a convex lens of focal length 10 cm. Find the position, size and nature of the image.
+
+::: solve
+Step: Write the values with signs: u = −20 cm, f = +10 cm, h = +5 cm.
+Step: Lens formula: 1/v − 1/u = 1/f, so 1/v = 1/f + 1/u = 1/10 − 1/20 = 1/20. So v = +20 cm.
+Step: Magnification m = v/u = 20/(−20) = −1. Image height h′ = m × h = −5 cm.
+Step: v is positive, so the image is on the other side of the lens; m is −1, so it is inverted and the same size.
+Answer: At 20 cm behind the lens (at 2F), 5 cm high, real and inverted, the same size as the object.
+:::
+
+**Q2 (Analytical).** A dentist uses a concave mirror. Where must the tooth be placed, and why?
+
+::: solve
+Step: The dentist needs a larger, upright view of the tooth.
+Step: A concave mirror gives an enlarged, erect (virtual) image only when the object is between the pole P and the focus F.
+Step: For all other positions, the image is real and inverted.
+Answer: Between P and F, which gives an enlarged, erect image.
+:::
+
+**Q3 (Numerical).** Two lenses of power +3.5 D and −2.5 D are placed in contact. Find the power and focal length of the combination, and say whether it is converging or diverging.
+
+::: solve
+Step: Powers in contact add: P = +3.5 + (−2.5) = +1.0 D.
+Step: Focal length f = 1/P = 1/1.0 = 1 m = 100 cm.
+Step: The power is positive, so the combination acts as a convex (converging) lens.
+Answer: P = +1 D, f = 100 cm, converging.
+:::
+
 ## Practice questions
 
 1. State the two laws of reflection.

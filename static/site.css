@@ -1327,3 +1327,26 @@ html.intro-on .masthead,html.intro-on main,html.intro-on footer{visibility:hidde
   .ch-head .btn,.entry-actions,.pn,.toc,.lvl-chip,.bell{display:none!important}
 }
 @media print{.entry-head h1{background:none!important;-webkit-text-fill-color:#000!important;color:#000!important}.all-title{color:#000!important}}
+
+/* ===================================================================== WATCH THE SOLUTION */
+.solve{margin:22px 0;padding:18px 18px 12px;border-radius:16px;border:1px solid rgba(255,159,28,.45);
+  background:radial-gradient(500px 160px at 0 0,rgba(255,159,28,.12),transparent 70%),rgba(255,255,255,.02)}
+.sv-head{margin:0 0 10px;font:700 15px var(--ui);color:var(--neon,#ff9f1c)}
+.sv-steps{list-style:none;margin:10px 0 0!important;padding:0!important;display:grid;gap:8px}
+.sv-step{display:flex;gap:12px;align-items:flex-start;padding:10px 12px;border-radius:10px;background:rgba(255,255,255,.03);border:1px solid var(--rule)}
+.sv-n{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font:700 13px var(--ui);background:rgba(54,226,255,.15);color:var(--neon2,#36e2ff)}
+.sv-ans{margin:10px 0 0;padding:10px 12px;border-radius:10px;background:rgba(62,224,122,.08);border:1px solid rgba(62,224,122,.4)}
+.sv-ctrl{display:flex;flex-wrap:wrap;gap:6px}
+.sv-b{font:600 13px var(--ui);padding:7px 12px;border-radius:999px;border:1px solid var(--rule);background:rgba(255,255,255,.04);color:#dfe6ff;cursor:pointer}
+.sv-b:hover{border-color:var(--neon2,#36e2ff)}
+.sv-play{background:var(--neon,#ff9f1c);color:#1a0d00;border-color:var(--neon,#ff9f1c);box-shadow:0 0 14px rgba(255,159,28,.45)}
+.sv-bar{height:5px;margin-top:10px;border-radius:99px;background:rgba(90,176,255,.15);overflow:hidden}
+.sv-bar span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--neon2,#36e2ff),var(--neon,#ff9f1c));transition:width .4s}
+.sv-cap{margin:8px 0 0;font:500 12.5px var(--ui);color:var(--soft)}
+@media screen{
+.solve.is-ready .sv-step,.solve.is-ready .sv-ans{display:none}
+.solve.is-ready .is-shown{display:flex;animation:rise .4s cubic-bezier(.2,.8,.2,1) both}
+.solve.is-ready .sv-ans.is-shown{display:block}
+.solve .is-now{border-color:var(--neon,#ff9f1c);box-shadow:0 0 16px rgba(255,159,28,.35)}
+}
+@media print{.sv-ctrl,.sv-bar,.sv-cap{display:none!important}.solve{border:1px solid #999;background:none}}

@@ -85,6 +85,37 @@ Nostrils (hairs and mucus filter the air) → pharynx → larynx → **trachea**
 ### In plants
 Oxygen and CO₂ leave by diffusion, and excess water by transpiration. Other wastes are stored in leaves that fall off, or as resins and gums in old xylem.
 
+## Think deeper: analytical questions
+
+**Q1 (Case-based).** An athlete runs a 400-metre race very fast and then gets cramps in the leg muscles. (a) Why? (b) Why do the cramps go away after rest?
+
+::: solve
+Step: During very fast running, the muscles need energy faster than oxygen can be supplied.
+Step: The muscle cells switch to anaerobic respiration: glucose → pyruvate → lactic acid + a little energy.
+Step: Lactic acid builds up in the muscles and causes cramps.
+Step: With rest and deep breathing, oxygen supply catches up and the lactic acid is gradually broken down.
+Answer: (a) Build-up of lactic acid from anaerobic respiration; (b) with enough oxygen, the lactic acid is removed.
+:::
+
+**Q2 (Analytical).** Why do herbivores like cows have a longer small intestine than carnivores like tigers?
+
+::: solve
+Step: Herbivores eat grass and plants, which contain a lot of cellulose.
+Step: Cellulose is hard to digest and takes a long time to break down.
+Step: A longer small intestine gives more time and surface area for digestion and absorption.
+Step: Meat is easier to digest, so carnivores need a shorter small intestine.
+Answer: Cellulose in plant food needs more time to digest, so herbivores have a longer small intestine.
+:::
+
+**Q3 (Application).** Why is the rate of breathing in fish much faster than in humans?
+
+::: solve
+Step: Fish take oxygen dissolved in water.
+Step: The amount of oxygen dissolved in water is much lower than the amount of oxygen in air.
+Step: To get enough oxygen, fish have to move water over their gills much faster.
+Answer: Water holds much less dissolved oxygen than air, so fish must breathe faster.
+:::
+
 ## Practice questions
 
 1. Why is diffusion not enough to meet the oxygen needs of multicellular organisms like humans?

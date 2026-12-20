@@ -50,6 +50,37 @@ Round yellow seeds (RRYY) × wrinkled green seeds (rryy):
 - So the sex of the child is decided by the **father's** sperm. The mother is **not** responsible for the sex of the baby.
 - In some animals, sex is determined by the environment. In some reptiles, the **temperature** at which the eggs are kept decides the sex. Snails can change sex.
 
+## Think deeper: analytical questions
+
+**Q1 (Analytical).** In a cross between round yellow (RRYY) and wrinkled green (rryy) pea seeds, what fraction of the F₂ plants will have wrinkled yellow seeds?
+
+::: solve
+Step: F₁ plants are RrYy. Each trait is inherited independently, so treat them one at a time.
+Step: Seed shape: Rr × Rr gives 3/4 round and 1/4 wrinkled.
+Step: Seed colour: Yy × Yy gives 3/4 yellow and 1/4 green.
+Step: Wrinkled yellow = 1/4 × 3/4 = **3/16**. This matches the 9 : 3 : 3 : 1 ratio.
+Answer: 3/16 of the F₂ plants.
+:::
+
+**Q2 (Case-based).** A family has three daughters. A relative says the mother is to blame for not having a son. Explain scientifically why this is wrong, and what the chance is that their fourth child is a boy.
+
+::: solve
+Step: Women have XX chromosomes, so all eggs carry an X.
+Step: Men have XY chromosomes, so half the sperm carry X and half carry Y.
+Step: The child is a boy if a Y-carrying sperm fertilises the egg, so the sex is decided by the father's sperm.
+Step: Each pregnancy is independent, so the chance of a boy is always 1/2, whatever happened before.
+Answer: The mother does not decide the sex of the child; the chance of a boy is 50% for each child.
+:::
+
+**Q3 (Analytical).** A tall pea plant is crossed with a dwarf pea plant, and half of the offspring are dwarf. What is the genotype of the tall plant?
+
+::: solve
+Step: The dwarf plant must be tt, because dwarfness is recessive.
+Step: If the tall plant were TT, all offspring would be Tt (tall), so no dwarf plants would appear.
+Step: If the tall plant is Tt, the cross Tt × tt gives half Tt (tall) and half tt (dwarf).
+Answer: Tt (heterozygous).
+:::
+
 ## Practice questions
 
 1. Why does sexual reproduction produce more variation than asexual reproduction?

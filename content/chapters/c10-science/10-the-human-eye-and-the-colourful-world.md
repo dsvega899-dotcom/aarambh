@@ -54,6 +54,35 @@ A **prism** has two triangular bases and three rectangular faces. Light bends tw
 - **Red sunrise and sunset:** sunlight travels through a much thicker layer of air, so most of the blue is scattered away and mostly **red** light reaches us.
 - **Danger signals are red** because red light is scattered the least, so it can be seen from far away, even in fog.
 
+## Think deeper: analytical questions
+
+**Q1 (Numerical).** A myopic person's far point is 2 m. Find the power of the lens they need.
+
+::: solve
+Step: The lens must make a very distant object (u = infinity) form a virtual image at the far point, so v = −2 m.
+Step: Lens formula: 1/f = 1/v − 1/u = 1/(−2) − 0 = −1/2, so f = −2 m.
+Step: Power P = 1/f = −0.5 D. The negative sign means a concave lens.
+Answer: A concave lens of power −0.5 D.
+:::
+
+**Q2 (Analytical).** Why does the sky look blue from the earth but black from the moon?
+
+::: solve
+Step: The blue colour of the sky comes from scattering of sunlight by the tiny molecules of air.
+Step: Shorter wavelengths, such as blue, are scattered much more than longer ones, such as red.
+Step: The moon has no atmosphere, so there is nothing to scatter sunlight.
+Answer: The earth's atmosphere scatters blue light; the moon has no atmosphere, so its sky is black.
+:::
+
+**Q3 (Analytical).** Why is the apparent position of a star slightly different from its real position?
+
+::: solve
+Step: Starlight passes through the earth's atmosphere, whose density and refractive index increase as it gets closer to the ground.
+Step: The light keeps bending towards the normal as it travels down (atmospheric refraction).
+Step: We see the star along the direction in which the light finally reaches our eyes.
+Answer: Atmospheric refraction bends the light, so the star appears slightly higher than it really is.
+:::
+
 ## Practice questions
 
 1. What is the power of accommodation of the eye? What is the near point of a normal eye?

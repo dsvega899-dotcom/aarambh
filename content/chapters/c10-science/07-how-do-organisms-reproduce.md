@@ -59,6 +59,36 @@ Two parents each give a **gamete**. Gametes have **half** the normal number of c
   - **surgical methods:** **vasectomy** (the vas deferens is blocked in males) and **tubectomy** (the fallopian tube is blocked in females)
 - **Female foeticide** (killing female foetuses after sex determination) is illegal in India and harms the sex ratio. **Prenatal sex determination is banned by law.**
 
+## Think deeper: analytical questions
+
+**Q1 (Analytical).** If a population of organisms reproduces only asexually and the environment suddenly changes (for example, the water in a lake becomes much warmer), the whole population might die. Why is this less likely with sexual reproduction?
+
+::: solve
+Step: Asexual reproduction copies DNA from one parent, so the offspring are almost identical.
+Step: If a change in the environment kills one individual, it is likely to kill all the others too.
+Step: Sexual reproduction combines DNA from two parents, so there is much more variation among offspring.
+Step: Some individuals may have variations that help them survive the new conditions, so the population continues.
+Answer: Variation from sexual reproduction means some individuals are likely to survive the change.
+:::
+
+**Q2 (Case-based).** A farmer wants many banana plants identical to his best plant, quickly. Which method should he use, and why can't he use seeds?
+
+::: solve
+Step: Banana plants have lost the ability to produce seeds.
+Step: Vegetative propagation grows new plants from parts of the parent (such as suckers), so they are identical to it.
+Step: It is also faster and gives fruit earlier than growing from seed.
+Answer: Vegetative propagation; bananas do not produce seeds, and this method gives identical plants quickly.
+:::
+
+**Q3 (Application).** Why is the placenta essential to a developing embryo?
+
+::: solve
+Step: The embryo grows inside the mother's uterus and cannot eat or breathe by itself.
+Step: The placenta is a disc-like tissue with villi on the embryo's side, close to the mother's blood.
+Step: Glucose and oxygen pass from the mother's blood to the embryo, and the embryo's wastes pass back to the mother's blood.
+Answer: It provides nutrition and oxygen to the embryo and removes its wastes.
+:::
+
 ## Practice questions
 
 1. Why is DNA copying essential for reproduction? Why is variation useful for a species?

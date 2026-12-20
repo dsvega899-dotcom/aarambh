@@ -74,6 +74,37 @@ Plants respond to stimuli but have no nervous system.
 
 The timing and amount of hormones are controlled by **feedback mechanisms**. For example, when blood sugar rises, the pancreas releases more insulin.
 
+## Think deeper: analytical questions
+
+**Q1 (Case-based).** A potted plant is kept near a window. After some days, its shoot bends towards the window and its roots grow away from the light. Explain using plant hormones.
+
+::: solve
+Step: Light falls on one side of the shoot. The plant hormone **auxin** moves to the shaded side.
+Step: Auxin makes cells longer, so cells on the shaded side grow more than those on the lighted side.
+Step: The shoot therefore bends towards the light: positive phototropism.
+Step: Roots respond in the opposite way and grow away from light: negative phototropism.
+Answer: Auxin collects on the shaded side and makes it grow faster, bending the shoot towards light; roots show negative phototropism.
+:::
+
+**Q2 (Analytical).** Why does a person with damage to the cerebellum find it hard to walk straight or pick up a pencil, even though the muscles are healthy?
+
+::: solve
+Step: The cerebellum, in the hindbrain, maintains posture and balance.
+Step: It also coordinates precise voluntary movements, such as picking up a pencil or walking in a straight line.
+Step: If it is damaged, the muscles still work, but the movements are not coordinated or balanced.
+Answer: The cerebellum controls balance and precision of voluntary movements, so damage makes movements unsteady.
+:::
+
+**Q3 (Application).** In a frightening situation, your heart beats faster and you breathe quickly. Which hormone causes this, and how does it help?
+
+::: solve
+Step: The adrenal glands release **adrenaline** into the blood.
+Step: It increases the heartbeat, so more oxygen reaches the muscles.
+Step: Blood supply to the digestive system and skin is reduced, and more goes to the skeletal muscles.
+Step: Breathing rate increases. Together, these prepare the body to fight or run.
+Answer: Adrenaline, which prepares the body to deal with the emergency.
+:::
+
 ## Practice questions
 
 1. What is a synapse? How does an impulse cross it?

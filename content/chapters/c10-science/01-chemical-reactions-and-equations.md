@@ -95,6 +95,37 @@ The substance that gets oxidised is the **reducing agent** (here H₂), and the 
 - Displacement follows the **reactivity series**.
 - Oxidation and reduction always happen together.
 
+## Think deeper: analytical questions
+
+**Q1 (Case-based).** A student heats green crystals of ferrous sulphate in a dry boiling tube. The crystals turn white, then a brown solid remains, and a gas with the smell of burning sulphur is given off. (a) Name the type of reaction. (b) Why do the crystals first turn white? (c) Write the balanced equation for the brown solid forming.
+
+::: solve
+Step: Notice the clues: heat is supplied and one substance breaks into several new ones. That is a **thermal decomposition** reaction.
+Step: Green crystals are FeSO₄·7H₂O. On gentle heating they lose their water of crystallisation, so they turn white (anhydrous FeSO₄).
+Step: On strong heating, anhydrous FeSO₄ decomposes. The brown solid is ferric oxide, Fe₂O₃, and the gases are SO₂ (smell of burning sulphur) and SO₃.
+Step: Balance it: 2FeSO₄ → Fe₂O₃ + SO₂ + SO₃. Check: 2 Fe, 2 S and 8 O on each side.
+Answer: (a) Thermal decomposition; (b) loss of water of crystallisation; (c) 2FeSO₄(s) → Fe₂O₃(s) + SO₂(g) + SO₃(g).
+:::
+
+**Q2 (Assertion–Reason).** *Assertion:* In CuO + H₂ → Cu + H₂O, copper oxide is the oxidising agent. *Reason:* The substance that gets reduced in a reaction is the oxidising agent. Choose: (A) both true and R explains A; (B) both true but R does not explain A; (C) A true, R false; (D) A false, R true.
+
+::: solve
+Step: Check what happens to CuO: it loses oxygen and becomes Cu, so CuO is **reduced**.
+Step: Check what happens to H₂: it gains oxygen and becomes H₂O, so H₂ is **oxidised**.
+Step: The oxidising agent is the substance that oxidises another and is itself reduced. CuO oxidises H₂, so the assertion is true.
+Step: The reason states exactly this rule, so it is true and it explains the assertion.
+Answer: (A).
+:::
+
+**Q3 (Application).** Why do chips manufacturers flush bags of chips with nitrogen, and why not with oxygen or air?
+
+::: solve
+Step: Chips contain fats and oils. Fats react with oxygen and become **rancid**: the smell and taste change.
+Step: Rancidity is an oxidation reaction, so the packet should contain as little oxygen as possible.
+Step: Nitrogen is quite unreactive, so it does not oxidise the oils. Filling the bag with it pushes out the oxygen.
+Answer: To prevent oxidation (rancidity) of the oils; nitrogen is unreactive, while oxygen would cause rancidity.
+:::
+
 ## Practice questions
 
 1. Why should a magnesium ribbon be cleaned before burning it in air?

@@ -84,6 +84,35 @@ A **homologous series** is a family of compounds with the **same functional grou
 - **Hard water** contains calcium and magnesium salts. These react with soap to form an insoluble substance called **scum**, so soap doesn't lather well.
 - **Detergents** (ammonium or sulphonate salts of long-chain acids) do **not** form scum with hard water, so they work well in hard water too.
 
+## Think deeper: analytical questions
+
+**Q1 (Case-based).** A compound C₂H₄O₂ turns blue litmus red, gives a brisk effervescence with sodium carbonate, and reacts with ethanol in the presence of concentrated sulphuric acid to give a sweet-smelling substance. Identify the compound and the reactions.
+
+::: solve
+Step: Turning blue litmus red means the compound is acidic. With formula C₂H₄O₂ it is ethanoic acid, CH₃COOH.
+Step: Effervescence with sodium carbonate is CO₂: 2CH₃COOH + Na₂CO₃ → 2CH₃COONa + H₂O + CO₂.
+Step: The sweet smell comes from an ester, formed by esterification: CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O (acid catalyst).
+Answer: Ethanoic acid. It reacts with sodium carbonate to give CO₂, and with ethanol to give ethyl ethanoate, a sweet-smelling ester.
+:::
+
+**Q2 (Analytical).** Why are there so many more carbon compounds than compounds of any other element? Use two properties of carbon.
+
+::: solve
+Step: Carbon can bond with other carbon atoms to form long chains, branches and rings. This is called **catenation**, and C–C bonds are very strong.
+Step: Carbon has a valency of four (**tetravalency**), so it can bond with four other atoms: carbon, hydrogen, oxygen, nitrogen, sulphur, chlorine and others.
+Step: Combining these two properties gives an almost unlimited number of possible structures.
+Answer: Catenation and tetravalency.
+:::
+
+**Q3 (Application).** Why does soap not form lather with hard water, and how do detergents solve this?
+
+::: solve
+Step: Hard water contains calcium and magnesium salts.
+Step: Soap reacts with these ions to form an insoluble substance called scum, so the soap is used up and does not lather.
+Step: Detergents are sulphonate or ammonium salts that do not form insoluble compounds with calcium and magnesium ions.
+Answer: Soap forms scum with Ca²⁺ and Mg²⁺ ions; detergents don't, so they work in hard water.
+:::
+
 ## Practice questions
 
 1. Why are covalent compounds generally poor conductors of electricity?

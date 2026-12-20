@@ -83,6 +83,35 @@ It is called the chlor-alkali process because it gives **chlorine** and an **alk
 
 **Water of crystallisation** is the fixed number of water molecules in one formula unit of a salt. Copper sulphate crystals (CuSO₄·5H₂O) are **blue**. On heating they lose water and turn **white**, and adding water makes them blue again.
 
+## Think deeper: analytical questions
+
+**Q1 (Case-based).** A milkman adds a very small amount of baking soda to fresh milk. (a) Why does he shift the pH of fresh milk from 6 to slightly alkaline? (b) Why does this milk take longer to set as curd?
+
+::: solve
+Step: Fresh milk is slightly acidic (pH about 6). As bacteria act on it, lactic acid forms and the pH falls further.
+Step: Baking soda is a mild base. A little of it raises the pH slightly, so the milk does not turn sour quickly and keeps longer.
+Step: Curd forms when bacteria produce lactic acid. The added base first neutralises some of this acid, so the pH takes longer to drop enough for the milk to set.
+Answer: (a) To stop the milk souring quickly so it keeps longer; (b) the acid formed is first neutralised by the baking soda, so setting takes longer.
+:::
+
+**Q2 (Analytical).** Equal lengths of magnesium ribbon are added to test tubes A and B. Tube A has hydrochloric acid and tube B has acetic acid, at the same concentration. In which tube does the fizzing occur more vigorously, and why?
+
+::: solve
+Step: Fizzing is caused by hydrogen gas: Mg + 2H⁺ → Mg²⁺ + H₂.
+Step: The rate depends on how many H⁺ ions are present. HCl is a strong acid and ionises completely.
+Step: Acetic acid is a weak acid and ionises only partly, so it has fewer H⁺ ions at the same concentration.
+Answer: In tube A (HCl), because the strong acid gives a much higher concentration of H⁺ ions.
+:::
+
+**Q3 (Application).** Plaster of Paris should be stored in a moisture-proof container. Explain with an equation.
+
+::: solve
+Step: Plaster of Paris is calcium sulphate hemihydrate, CaSO₄·½H₂O.
+Step: It reacts with water and sets into a hard solid mass of gypsum: CaSO₄·½H₂O + 1½H₂O → CaSO₄·2H₂O.
+Step: If moisture from the air gets in, it would set in the container and become useless.
+Answer: Moisture turns it into hard gypsum (CaSO₄·½H₂O + 1½H₂O → CaSO₄·2H₂O), so it must be kept dry.
+:::
+
 ## Practice questions
 
 1. Why should curd and other sour foods not be kept in brass or copper vessels?
