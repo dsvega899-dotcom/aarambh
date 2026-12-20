@@ -11,11 +11,51 @@
 
   /* ---------- a solar system: one tilted ring per subject group, the inner rings turn faster ---------- */
   var sys = hero.querySelector(".ob-sys"), svg = hero.querySelector(".ob-rings");
-  var rings = 0; chips.forEach(function (c) { rings = Math.max(rings, +c.getAttribute("data-ring") + 1); });
-  var perRing = {}; chips.forEach(function (c) { var r = c.getAttribute("data-ring"); (perRing[r] = perRing[r] || []).push(c); });
+  var rings = 0, perRing = {};
   var TILT = -16 * Math.PI / 180, cosT = Math.cos(TILT), sinT = Math.sin(TILT);
   var spin = [], paused = false, last = performance.now(), flying = false;
-  for (var i = 0; i < rings; i++) spin.push(i * 1.3);
+  function group() {
+    rings = 0; perRing = {};
+    chips.forEach(function (c) { var r = +c.getAttribute("data-ring"); rings = Math.max(rings, r + 1); (perRing[r] = perRing[r] || []).push(c); });
+    spin = []; for (var i = 0; i < rings; i++) spin.push(i * 1.3);
+  }
+  group();
+
+  /* ---------- the planets follow the student's level ---------- */
+  var root = document.body.getAttribute("data-root") || "";
+  function setPlanets(list) {
+    if (!list || !list.length) return;
+    var n = list.length, R = n <= 8 ? 2 : n <= 19 ? 3 : n <= 32 ? 4 : 5;
+    var weights = [], tot = 0;
+    for (var r = 0; r < R; r++) { weights.push(1 + r * .9); tot += 1 + r * .9; }
+    var counts = weights.map(function (w) { return Math.max(1, Math.round(n * w / tot)); });
+    var diff = n - counts.reduce(function (a, b) { return a + b; }, 0); counts[R - 1] += diff;
+    orbit.textContent = "";
+    var idx = 0;
+    counts.forEach(function (cnt, r) {
+      for (var k = 0; k < cnt && idx < n; k++, idx++) {
+        var s = list[idx], a = document.createElement("a");
+        a.className = "ob-chip"; a.href = root + "subjects/" + s.slug + "/";
+        a.setAttribute("data-slug", s.slug); a.setAttribute("data-ring", r); a.setAttribute("aria-label", s.name);
+        a.style.setProperty("--c", s.color);
+        var sp = document.createElement("span"); sp.textContent = s.icon; a.appendChild(sp);
+        var tip = document.createElement("b"); tip.className = "ob-tip"; tip.textContent = s.short || s.name; a.appendChild(tip);
+        orbit.appendChild(a);
+      }
+    });
+    chips = Array.prototype.slice.call(orbit.querySelectorAll(".ob-chip"));
+    sys.classList.toggle("ob-many", n > 24);
+    group(); drawRings();
+  }
+  function fromLevel(l) {
+    fetch(root + "subjects.json").then(function (r) { return r.json(); }).then(function (all) {
+      var list = (l && window.PrepLevel) ? window.PrepLevel.filter(l, all) : [];
+      if (!list.length) list = all.filter(function (s) { return s.dept === "upsc"; }).slice(0, 24);
+      setPlanets(list);
+    }).catch(function () {});
+  }
+  window.addEventListener("pl-level", function (e) { fromLevel(e.detail); });
+  document.addEventListener("DOMContentLoaded", function () { fromLevel(window.PrepLevel ? window.PrepLevel.get() : null); });
   orbit.addEventListener("pointerover", function (e) { if (e.target.closest(".ob-chip")) paused = true; });
   orbit.addEventListener("pointerout", function (e) { if (e.target.closest(".ob-chip")) paused = false; });
   orbit.addEventListener("focusin", function () { paused = true; });

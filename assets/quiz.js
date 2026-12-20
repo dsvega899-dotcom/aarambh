@@ -307,6 +307,9 @@
     updateBell(notices);
     if (/is-arena/.test(page)) { arena(quizzes, current); return; }
     if (/is-notices/.test(page)) return;
-    setTimeout(function () { popup(current, notices); }, 900);
+    var firstVisit = false;
+    try { firstVisit = /home/.test(page) && !localStorage.getItem("pl-level") && !localStorage.getItem("pl-level-skip"); } catch (e) {}
+    if (firstVisit) window.addEventListener("pl-level-done", function () { setTimeout(function () { popup(current, notices); }, 600); }, { once: true });
+    else setTimeout(function () { popup(current, notices); }, 900);
   });
 })();

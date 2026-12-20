@@ -1,0 +1,13 @@
+Speak, listen and write clearly and confidently.
+
+## What it covers
+- The communication process
+- Active listening
+- Body language
+- Clear writing
+
+## How to study it
+Practise a little every day: these are skills, and they grow only with use. Try one exercise from each note in real life and notice what changes.
+
+## Why it matters
+These skills help in interviews, college, work and everyday life, whatever you study.

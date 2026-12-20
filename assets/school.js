@@ -1,6 +1,14 @@
 /* School page: class tabs and the stream filter (Class 11 and 12). */
 (function () {
   "use strict";
+  /* department pages: filter by group */
+  var dchips = document.querySelector(".dept-chips");
+  if (dchips) dchips.addEventListener("click", function (e) {
+    var b = e.target.closest("button"); if (!b) return;
+    dchips.querySelectorAll("button").forEach(function (x) { x.classList.toggle("is-on", x === b); });
+    var g = b.getAttribute("data-group");
+    document.querySelectorAll(".subj-group[data-group]").forEach(function (sec) { sec.hidden = !!g && sec.getAttribute("data-group") !== g; });
+  });
   var tabs = document.querySelectorAll(".cls-tab"), panels = document.querySelectorAll(".cls-panel");
   if (!tabs.length) return;
   function show(k) {

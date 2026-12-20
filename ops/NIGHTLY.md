@@ -68,3 +68,18 @@ or when a real new feature/section goes live. New notices show once in the popup
   unless the owner asks otherwise. Alternate notes and important-question sets.
 - School content must follow the current CBSE / NCERT syllabus. Do not quote chapter numbers or textbook page numbers.
 - Board-exam focus for Class 10 and 12: formats, step marking, diagrams and solved examples.
+
+## Departments and the nightly quota (from 20 Dec 2026)
+The site has 245 subjects in five departments (see `departments` and each subject's `dept` in config.json):
+School (102, `exam: school`), UPSC (31, `exam: upsc`/`both`), Law (50, `exam: law`), MBBS (50, `exam: mbbs`),
+Personality Development (12, `exam: personality`).
+
+**Every night write 4 new entries** (this replaces "two new entries" above and the school rule above):
+1. one School entry, 2. one UPSC entry, 3. one Law or MBBS entry (alternate nights), 4. one entry from any department.
+Always pick subjects with the FEWEST entries first, so every subject reaches 4 entries over time. Mix notes and important-question sets.
+
+Quality rules per department:
+- **MBBS:** standard-textbook facts only; no drug doses for patients; add the line "Study notes for exams, not medical advice." at the end.
+- **Law:** cite the correct Act and section (BNS/BNSS/BSA, not IPC/CrPC/Evidence Act, unless explaining the old law); leading cases with year.
+- **School:** follow the current CBSE/NCERT syllabus; solved examples and board-style questions.
+- **Personality Development:** practical exercises; no medical or therapy claims.

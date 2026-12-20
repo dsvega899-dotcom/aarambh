@@ -9,8 +9,8 @@
   /* ---------- 1. the glowing menu item follows the page you are on ---------- */
   function markNav() {
     var p = location.pathname, key = "";
-    if (/\/school\//.test(p) || /\/subjects\/c(9|10|11|12)-/.test(p)) key = "school";
-    else if (/\/(subjects|notes)\//.test(p)) key = "subjects";
+    if (/\/(departments|school|law|mbbs|personality|subjects)\//.test(p)) key = "departments";
+    else if (/\/notes\//.test(p)) key = "departments";
     else if (/\/quiz\//.test(p)) key = "quiz";
     else if (/\/search\//.test(p)) key = new URLSearchParams(location.search).get("kind") === "question" ? "questions" : "search";
     else if (/\/feedback\//.test(p)) key = "feedback";
@@ -28,7 +28,7 @@
   if (kindSel) kindSel.addEventListener("change", function () { setTimeout(markNav, 0); });
 
   /* ---------- 1b. tap a card: it flips over, then the page opens ---------- */
-  var FLIP = ".subj, .cls-card, .card, .lg-list a, .st, .ledger--cards .lg-block a, .qcta-btn, .sx-pop a, .ar-row summary, .pn a, .nt .more";
+  var FLIP = ".subj, .my-tile, .dept-card, .cls-card, .card, .lg-list a, .st, .ledger--cards .lg-block a, .qcta-btn, .sx-pop a, .ar-row summary, .pn a, .nt .more";
   if (!calm) document.addEventListener("click", function (e) {
     var a = e.target.closest && e.target.closest("a[href]");
     if (!a || !a.matches(FLIP) || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || a.target) return;
