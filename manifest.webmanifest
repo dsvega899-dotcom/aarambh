@@ -1,5 +1,5 @@
 {
-  "name": "Prep Library: UPSC and college notes",
+  "name": "Prep Library: free notes library",
   "short_name": "Prep Library",
   "description": "Free notes and important questions for UPSC, college and CBSE Class 9 to 12 (Science PCM and PCB, Commerce, Humanities and English): History, Polity, Geography, Economy and more.",
   "start_url": "./",
@@ -29,6 +29,52 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Library progress",
+      "short_name": "Progress",
+      "url": "./progress/",
+      "icons": [
+        {
+          "src": "assets/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Board exams",
+      "short_name": "Boards",
+      "url": "./boards/",
+      "icons": [
+        {
+          "src": "assets/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "My study",
+      "short_name": "My study",
+      "url": "./my-study/",
+      "icons": [
+        {
+          "src": "assets/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Today's quiz",
+      "short_name": "Quiz",
+      "url": "./quiz/",
+      "icons": [
+        {
+          "src": "assets/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
     }
   ]
 }

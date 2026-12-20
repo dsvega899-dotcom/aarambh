@@ -31,6 +31,7 @@ import html
 import json
 import os
 import re
+import subprocess
 import shutil
 import sys
 import urllib.parse
@@ -41,7 +42,7 @@ FILES = os.path.join(ROOT, "files")
 STATIC = os.path.join(ROOT, "static")
 OUT = ROOT  # GitHub Pages serves the repository root
 GENERATED = ["index.html", "404.html", "assets", "notes", "subjects", "school", "departments", "law", "mbbs", "personality", "subjects.json", "search", "feedback", "about", "privacy", "quiz", "notices", "search-index.json",
-             "quizzes.json", "notices.json", "boards", "pyq", "my-study", "global", "languages", "terms",
+             "quizzes.json", "notices.json", "boards", "pyq", "my-study", "global", "languages", "terms", "progress",
              "manifest.webmanifest", "sw.js",
              "sitemap.xml", "robots.txt", ".nojekyll"]
 
@@ -348,6 +349,7 @@ def n_label(n, slug=None):
 
 
 SUBJ_ETA = {}
+DONE_DATE = {}
 
 
 def exam_label(exam):
@@ -428,7 +430,7 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
   <div class="foot-in">
     <p class="foot-name">{ESC(cfg['site_name'])}</p>
     <p>{ESC(cfg['tagline'])}. Free to read, download and share for study.</p>
-    <p class="foot-links"><a href="{root}about/">About</a><a href="{root}privacy/">Privacy policy</a><a href="{root}terms/">Terms and disclaimer</a><a href="{root}feedback/">Feedback</a></p>
+    <p class="foot-links"><a href="{root}about/">About</a><a href="{root}privacy/">Privacy policy</a><a href="{root}terms/">Terms and disclaimer</a><a href="{root}progress/">Library progress</a><a href="{root}feedback/">Feedback</a></p>
     <p class="foot-small">Prep Library is an independent study resource. It is not affiliated with the Union Public Service Commission (UPSC), any government body, or any university.</p>
     <p class="foot-small">Notes are prepared for exam revision. Check figures, dates and sections against your standard textbooks and the current syllabus before relying on them. MBBS notes are for exam study, not medical advice.</p>
   </div>
@@ -1712,7 +1714,7 @@ def build_boards(cfg):
 </div>"""
     return page(cfg, path="boards/", title="CBSE Board exams 2027: important questions, practice papers and revision plan",
                 description="Class 10 and 12 CBSE board exam 2027: important questions with video solutions, practice papers, PYQs and a 30-day revision plan.",
-                body=body, depth=1, body_class="is-boards", scripts=[f"{root}assets/school.js?v={ASSET_V}"])
+                body=body, depth=1, body_class="is-boards", scripts=("school.js?v=" + ASSET_V,))
 
 
 BOARD_PAPERS = {}
@@ -1794,6 +1796,37 @@ def build_pyq(cfg):
 <div class="wrap boards">{secs}<p class="foot-small">Questions are taken from official past papers. If a question or year looks wrong, use "Report a mistake" on its chapter.</p></div>"""
     return page(cfg, path="pyq/", title="Previous-year questions (PYQ bank) by chapter", description="Chapter-wise previous-year questions for CBSE boards, UPSC, law entrance and NEET, with exam and year.",
                 body=body, depth=1, body_class="is-pyq")
+
+
+def build_progress(cfg):
+    root = "../"
+    body = f"""<div class="wrap page-head">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>Library progress</span></nav>
+  <p class="eyebrow">Live · updates itself</p>
+  <h1>📈 Library progress</h1>
+  <p class="lede">How much of Prep Library is complete, what comes next, and when.</p>
+</div>
+<div class="wrap pgx" data-progress-app>
+  <div class="pgx-top">
+    <div class="pgx-ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" class="pgx-ring-bg"/><circle cx="60" cy="60" r="52" class="pgx-ring-fg" data-pg-ring/></svg>
+      <div class="pgx-ring-t"><b data-pg-pct>–</b><span>complete</span></div></div>
+    <div class="pgx-stats">
+      <div><b data-pg-done>–</b><span>subjects complete</span></div>
+      <div><b data-pg-left>–</b><span>still to come</span></div>
+      <div><b data-pg-ch>–</b><span>chapters live</span></div>
+    </div>
+  </div>
+  <section class="pgx-next">
+    <p class="pgx-k">⏳ Next subject starts in</p>
+    <div class="pgx-clock" data-pg-clock>--:--:--</div>
+    <p class="pgx-sub">Up next: <b data-pg-next>…</b> · it usually goes live about an hour after it starts.</p>
+  </section>
+  <section class="bd-sec"><h2>Departments</h2><div class="pgx-depts" data-pg-depts></div></section>
+  <section class="bd-sec"><h2>Recently completed</h2><div class="pgx-recent" data-pg-recent><p class="empty">Loading…</p></div></section>
+  <p class="foot-small">A new subject starts every 3 hours (about 8 a day). Dates are estimates and can move by a few days.</p>
+</div>"""
+    return page(cfg, path="progress/", title="Library progress", description="Live progress of Prep Library: subjects complete, what is next and when.",
+                body=body, depth=1, body_class="is-progress", scripts=("progress-app.js?v=" + ASSET_V,))
 
 
 def build_my_study(cfg):
@@ -2022,6 +2055,13 @@ def build(check=False):
     chs_all, chproblems = load_chapters(cfg)
     problems += chproblems + check_diagrams()
     CHAPTERS.update(chs_all)
+    DONE_DATE.clear()
+    for slug in CHAPTERS:
+        try:
+            out = subprocess.run(["git", "log", "-1", "--format=%cI", "--", f"content/chapters/{slug}"], cwd=ROOT, capture_output=True, text=True, timeout=20).stdout.strip()
+            DONE_DATE[slug] = out or dt.date.today().isoformat()
+        except Exception:
+            DONE_DATE[slug] = dt.date.today().isoformat()
     SUBJ_ETA.clear()
     SUBJ_ETA.update({x["slug"]: x["eta"] for x in cfg["subjects"] if x.get("eta")})
     TICKER.clear()
@@ -2039,7 +2079,8 @@ def build(check=False):
     write("subjects.json", json.dumps([{
         "slug": s["slug"], "name": s["name"], "short": s.get("short", s["name"]), "icon": FEEL.get(s["slug"], ("📚",))[0],
         "color": s.get("color", "#ff9f1c"), "dept": s.get("dept", "upsc"), "group": s["group"], "klass": s.get("klass", ""),
-        "streams": s.get("streams", []), "n": counts_all.get(s["slug"], 0), "ch": len(CHAPTERS.get(s["slug"], []))} for s in cfg["subjects"]], ensure_ascii=False))
+        "streams": s.get("streams", []), "n": counts_all.get(s["slug"], 0), "ch": len(CHAPTERS.get(s["slug"], [])),
+        "done": DONE_DATE.get(s["slug"], "")} for s in cfg["subjects"]], ensure_ascii=False))
     for key in ("law", "mbbs", "personality", "global"):
         write(key + "/index.html", build_dept_page(cfg, entries, key))
     for s in cfg["subjects"]:
@@ -2069,6 +2110,7 @@ def build(check=False):
         write(f"boards/{bslug}/index.html", build_board_paper(cfg, bslug))
     write("pyq/index.html", build_pyq(cfg))
     write("my-study/index.html", build_my_study(cfg))
+    write("progress/index.html", build_progress(cfg))
     write("languages/index.html", build_languages(cfg))
     write("notices/index.html", build_notices_page(cfg, notices))
     write("about/index.html", build_simple(cfg, "about", "About Prep Library",
@@ -2102,13 +2144,17 @@ def build(check=False):
     sm += ["  <url><loc>%s</loc><lastmod>%s</lastmod></url>" % (ESC(cfg["base_url"] + "/" + u), d) for u, d in urls]
     sm.append("</urlset>")
     write("sitemap.xml", "\n".join(sm) + "\n")
-    manifest = {"name": cfg["site_name"] + ": UPSC and college notes", "short_name": cfg["site_name"],
+    manifest = {"name": cfg["site_name"] + ": free notes library", "short_name": cfg["site_name"],
                 "description": cfg["description"], "start_url": "./", "scope": "./", "display": "standalone",
                 "orientation": "portrait", "background_color": "#060a14", "theme_color": "#060a14", "lang": cfg["language"],
                 "categories": ["education", "books"],
                 "icons": [{"src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
                           {"src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
-                          {"src": "assets/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}]}
+                          {"src": "assets/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}],
+                "shortcuts": [{"name": "Library progress", "short_name": "Progress", "url": "./progress/", "icons": [{"src": "assets/icons/icon-192.png", "sizes": "192x192"}]},
+                              {"name": "Board exams", "short_name": "Boards", "url": "./boards/", "icons": [{"src": "assets/icons/icon-192.png", "sizes": "192x192"}]},
+                              {"name": "My study", "short_name": "My study", "url": "./my-study/", "icons": [{"src": "assets/icons/icon-192.png", "sizes": "192x192"}]},
+                              {"name": "Today's quiz", "short_name": "Quiz", "url": "./quiz/", "icons": [{"src": "assets/icons/icon-192.png", "sizes": "192x192"}]}]}
     write("manifest.webmanifest", json.dumps(manifest, ensure_ascii=False, indent=2))
     version = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d%H%M%S")
     with open(os.path.join(STATIC, "sw.template.js"), encoding="utf-8") as f:
