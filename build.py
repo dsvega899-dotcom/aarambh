@@ -41,7 +41,7 @@ FILES = os.path.join(ROOT, "files")
 STATIC = os.path.join(ROOT, "static")
 OUT = ROOT  # GitHub Pages serves the repository root
 GENERATED = ["index.html", "404.html", "assets", "notes", "subjects", "school", "departments", "law", "mbbs", "personality", "subjects.json", "search", "feedback", "about", "privacy", "quiz", "notices", "search-index.json",
-             "quizzes.json", "notices.json", "boards", "pyq", "my-study", "global",
+             "quizzes.json", "notices.json", "boards", "pyq", "my-study", "global", "languages",
              "manifest.webmanifest", "sw.js",
              "sitemap.xml", "robots.txt", ".nojekyll"]
 
@@ -521,7 +521,7 @@ def build_home(cfg, entries):
     dcount["global"] = sum(1 for x in GLOBAL_OF if x in cfg["subject_map"])
     dept_cards = "".join(
         f'<a class="dept-card" href="{root}{d["path"]}"><span class="dept-ico" aria-hidden="true">{d["icon"]}</span>'
-        f'<b>{ESC(d["long"])}</b><small>{ESC(d["blurb"])}</small><em>{dcount.get(d["key"],0)} subjects →</em></a>' for d in cfg["departments"])
+        f'<b>{ESC(d["long"])}</b><small>{ESC(d["blurb"])}</small><em>{dcount.get(d["key"],0)} subjects →</em></a>' for d in cfg["departments"]) + LANG_CARD.replace("{root}", root)
     body = f"""<section class="hero hero--calm hero--orbit">
   {orbit}
   <div class="wrap hero-in">
@@ -619,6 +619,124 @@ GLOBAL = {
 GLOBAL_OF = {slug: g for g, slugs in GLOBAL.items() for slug in slugs}
 
 
+DEPT_HOME = {
+    "school": dict(theme="th-school", kicker="CBSE · NCERT · Class 9 to 12", title="School Library",
+                   tag="Your classroom, open all day. Every chapter, every diagram, every important question.",
+                   count=("2027-02-16T10:30:00+05:30", "days to the board exams"),
+                   links=[("🎯 Board exam corner", "boards/"), ("📝 Today's quiz", "quiz/"), ("PYQs", "pyq/")],
+                   langs="English and Hindi practice for every class"),
+    "upsc": dict(theme="th-upsc", kicker="Civil Services · GS I–IV · CSAT · Optionals", title="UPSC Study Hall",
+                 tag="Read like an officer. Revise like a topper. Write like an answer-copy that gets 120+.",
+                 count=("2027-05-23T09:30:00+05:30", "days to UPSC Prelims 2027"),
+                 links=[("📰 Current affairs", "subjects/current-affairs/"), ("PYQs", "pyq/"), ("📝 Today's quiz", "quiz/")],
+                 langs="Hindi and English for answer writing"),
+    "law": dict(theme="th-law", kicker="LLB · CLAT · Judiciary", title="Law Chambers",
+                tag="Sections, cases and reasoning: the way a court reads the law. BNS, BNSS and BSA included.",
+                count=None, links=[("⚖️ Constitutional law", "subjects/law-constitutional-1/"), ("PYQs", "pyq/"), ("📝 Today's quiz", "quiz/")],
+                langs="Legal English and legal Hindi"),
+    "mbbs": dict(theme="th-mbbs", kicker="NMC · CBME · Phase 1 to 3", title="MBBS Ward",
+                 tag="From anatomy to medicine, organised by phase. Clear concepts, labelled diagrams and viva-ready answers.",
+                 count=None, links=[("🧠 Phase 1", "mbbs/"), ("PYQs", "pyq/"), ("📝 Today's quiz", "quiz/")],
+                 langs="Medical English and patient-talk Hindi"),
+    "personality": dict(theme="th-pd", kicker="Communication · Confidence · Career", title="Growth Studio",
+                        tag="The skills no exam tests but every interview does. Speak, lead, focus and grow.",
+                        count=None, links=[("🎤 Public speaking", "subjects/pd-public-speaking/"), ("💼 Interview skills", "subjects/pd-interview/"), ("📝 Today's quiz", "quiz/")],
+                        langs="Spoken English (UK and US) and more"),
+    "global": dict(theme="th-global", kicker="Global Scholars Desk · Learning beyond borders", title="Global Scholars Desk",
+                   tag="Science, maths, business and world affairs in clear English, for students in every country.",
+                   count=None, links=[("🔬 Sciences", "global/"), ("🌐 World history", "subjects/world-history/"), ("📝 Today's quiz", "quiz/")],
+                   langs="French, German, Spanish, Chinese, Japanese, Arabic and many more"),
+}
+DEPT_MOTIF = {
+    "th-school": '<div class="dm dm-school" aria-hidden="true">' + "".join(f'<span style="--i:{i}">{e}</span>' for i, e in enumerate("✏️📐🔬📚🧪🌍🧮🎨")) + '</div>',
+    "th-upsc": ('<svg class="dm dm-upsc" viewBox="0 0 240 160" aria-hidden="true"><path d="M20 58 L120 18 L220 58 Z" class="dm-roof"/>'
+                + "".join(f'<rect x="{34 + k * 30}" y="64" width="14" height="70" rx="3" style="--i:{k}"/>' for k in range(6))
+                + '<rect x="16" y="136" width="208" height="10" rx="3"/><circle cx="120" cy="42" r="9" class="dm-sun"/></svg>'),
+    "th-law": ('<svg class="dm dm-law" viewBox="0 0 240 170" aria-hidden="true"><rect x="116" y="20" width="8" height="128" rx="3"/>'
+               '<rect x="80" y="146" width="80" height="10" rx="4"/><g class="dm-beam"><rect x="40" y="34" width="160" height="6" rx="3"/>'
+               '<path d="M58 40 L36 92 M58 40 L80 92 M182 40 L160 92 M182 40 L204 92" class="dm-str"/>'
+               '<path d="M30 92 Q58 116 86 92 Z"/><path d="M154 92 Q182 116 210 92 Z"/></g><circle cx="120" cy="20" r="8"/></svg>'),
+    "th-mbbs": ('<svg class="dm dm-mbbs" viewBox="0 0 300 120" aria-hidden="true"><path class="dm-ecg" d="M0 70 H70 L84 70 L94 30 L106 104 L118 52 L128 70 H170 L180 62 L190 70 H300"/>'
+                '<g class="dm-cross"><rect x="246" y="10" width="14" height="40" rx="3"/><rect x="233" y="23" width="40" height="14" rx="3"/></g></svg>'),
+    "th-pd": '<div class="dm dm-pd" aria-hidden="true"><span class="dm-sunrise"></span>' + "".join(f'<i style="--i:{i}"></i>' for i in range(12)) + '</div>',
+    "th-global": ('<div class="dm dm-global" aria-hidden="true"><svg viewBox="0 0 160 160"><circle cx="80" cy="80" r="70"/><ellipse cx="80" cy="80" rx="30" ry="70"/>'
+                  '<ellipse cx="80" cy="80" rx="58" ry="70"/><path d="M10 80 H150 M20 45 H140 M20 115 H140"/></svg>'
+                  + "".join(f'<b style="--i:{i}">{w}</b>' for i, w in enumerate(["Hello", "Bonjour", "Hola", "नमस्ते", "こんにちは", "مرحبا", "你好", "Jambo", "Olá", "안녕하세요"])) + '</div>'),
+}
+
+
+LANG_CARD = ('<a class="dept-card dept-card--lang" href="{root}languages/"><span class="dept-ico" aria-hidden="true">🗣️</span>'
+             '<b>Language Lab</b><small>22 language courses for students everywhere: English (UK and US), French, German, Spanish, Chinese, Japanese, Arabic and more.</small>'
+             '<em>Coming January 2028</em></a>')
+
+
+def dept_hero(cfg, key, root):
+    h = DEPT_HOME[key]
+    if key == "global":
+        slugs = [x for x in GLOBAL_OF if x in cfg["subject_map"]]
+    else:
+        slugs = [x["slug"] for x in cfg["subjects"] if x.get("dept", "upsc") == key]
+    ready = [x for x in slugs if CHAPTERS.get(x)]
+    nch = sum(len(CHAPTERS.get(x, [])) for x in slugs)
+    count = (f'<div class="dh-count" data-countdown="{h["count"][0]}"><b data-cd-days>–</b><span>{ESC(h["count"][1])}</span></div>' if h["count"] else "")
+    chips = "".join(f'<a class="dh-ready" href="{root}subjects/{x}/">✅ {ESC(cfg["subject_map"][x].get("short", cfg["subject_map"][x]["name"]))}</a>' for x in ready[:10])
+    ready_html = (f'<div class="dh-readyrow"><span>Complete now:</span>{chips}</div>' if chips else
+                  '<div class="dh-readyrow"><span>⏳ Full chapters are being added to this department every few hours.</span></div>')
+    links = "".join(f'<a class="btn btn--quiet" href="{root}{u}">{ESC(t)}</a>' for t, u in h["links"])
+    return f"""<section class="dhero {h['theme']}">
+  <div class="dh-bg" aria-hidden="true"></div>
+  <div class="wrap dh-in">
+    <div class="dh-text">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><a href="{root}departments/">Departments</a><span>/</span><span>{ESC(h['title'])}</span></nav>
+      <p class="dh-kicker">{ESC(h['kicker'])}</p>
+      <h1>{ESC(h['title'])}</h1>
+      <p class="dh-tag">{ESC(h['tag'])}</p>
+      <div class="dh-stats"><span><b>{len(slugs)}</b> subjects</span><span><b>{len(ready)}</b> complete</span><span><b>{nch}</b> chapters</span></div>
+      <div class="dh-links"><button class="btn" type="button" data-open-level>📚 Choose my level</button>{links}</div>
+    </div>
+    <div class="dh-art">{DEPT_MOTIF[h['theme']]}{count}</div>
+  </div>
+  <div class="wrap">{ready_html}
+    <a class="dh-lang" href="{root}languages/"><span>🗣️</span><b>Language courses for this department</b><small>{ESC(h['langs'])}</small><em>Coming January 2028</em></a>
+  </div>
+</section>"""
+
+
+def with_hero(cfg, key, root, body):
+    return dept_hero(cfg, key, root) + body.replace('<div class="wrap page-head">', '<div class="wrap page-head page-head--sub">', 1)
+
+
+LANG_GROUPS = [
+    ("World languages", [("British English", "English (UK)"), ("American English", "English (US)"), ("French", "Français"), ("German", "Deutsch"),
+                         ("Spanish", "Español"), ("Russian", "Русский"), ("Chinese (Mandarin)", "中文"), ("Japanese", "日本語"), ("Korean", "한국어"),
+                         ("Arabic", "العربية"), ("Hindi", "हिन्दी"), ("Urdu", "اردو")]),
+    ("Africa", [("Swahili", "Kiswahili"), ("Hausa", "Hausa"), ("Yoruba", "Yorùbá"), ("Amharic", "አማርኛ"), ("Zulu", "isiZulu")]),
+    ("Caribbean", [("Haitian Creole", "Kreyòl ayisyen"), ("Jamaican Patois", "Patwa")]),
+    ("South America", [("Portuguese (Brazil)", "Português"), ("Quechua", "Runa Simi"), ("Guaraní", "Avañe'ẽ")]),
+]
+
+
+def build_languages(cfg):
+    root = "../"
+    groups = "".join(f'<section class="bd-sec"><h2>{ESC(g)}</h2><div class="lang-grid">'
+                     + "".join(f'<div class="lang-card"><b>{ESC(n)}</b><span lang="und">{ESC(native)}</span><em>Coming Jan 2028</em></div>' for n, native in items)
+                     + "</div></section>" for g, items in LANG_GROUPS)
+    n = sum(len(i) for _, i in LANG_GROUPS)
+    body = f"""<section class="dhero th-global">
+  <div class="dh-bg" aria-hidden="true"></div>
+  <div class="wrap dh-in"><div class="dh-text">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>Language Lab</span></nav>
+    <p class="dh-kicker">Coming January 2028</p>
+    <h1>🗣️ Language Lab</h1>
+    <p class="dh-tag">{n} language courses for students everywhere, level by level from beginner: words, grammar, real conversations and pronunciation.</p>
+  </div><div class="dh-art">{DEPT_MOTIF['th-global']}</div></div>
+</section>
+<div class="wrap boards">{groups}<p class="foot-small">Courses for every department are planned too: Legal English for law, Medical English for MBBS and spoken English for interviews.</p></div>"""
+    return page(cfg, path="languages/", title="Language Lab: language courses coming January 2028",
+                description="Free language courses coming to Prep Library in January 2028: English (UK and US), French, German, Spanish, Russian, Chinese, Japanese, Korean, Arabic, Hindi, Urdu, African, Caribbean and South American languages.",
+                body=body, depth=1, body_class="is-dept is-lang")
+
+
 def build_school(cfg, entries):
     root = "../"
     counts = {}
@@ -653,9 +771,10 @@ def build_school(cfg, entries):
   <nav class="cls-tabs" aria-label="Classes">{''.join(tabs)}</nav>
 </div>
 <div class="wrap school">{''.join(panels)}</div>"""
+    body = with_hero(cfg, "school", root, body)
     return page(cfg, path="school/", title="Class 9 to 12 notes (CBSE / NCERT)",
                 description="Free CBSE / NCERT notes for Class 9, 10, 11 and 12: Maths, Science, Social Science, English, Physics, Chemistry, Biology, Accountancy, Business Studies, Economics, History, Political Science, Geography, Sociology and Psychology.",
-                body=body, depth=1, body_class="is-school", scripts=("school.js?v=" + ASSET_V,))
+                body=body, depth=1, body_class="is-school is-dhome", scripts=("school.js?v=" + ASSET_V,))
 
 
 GLOBAL_NOTE = ('<div class="gl-note"><p><b>🌍 Welcome, global scholar.</b> These subjects work in any country: the science, maths, '
@@ -696,8 +815,9 @@ def build_dept_page(cfg, entries, key):
   {chips}
 </div>
 <div class="wrap dept-body">{''.join(blocks)}</div>'''
+    body = with_hero(cfg, key, root, body)
     return page(cfg, path=d["path"], title=d["long"] + " notes", description=d["blurb"], body=body, depth=1,
-                body_class="is-dept", scripts=("school.js?v=" + ASSET_V,))
+                body_class="is-dept is-dhome", scripts=("school.js?v=" + ASSET_V,))
 
 
 def build_departments(cfg, entries):
@@ -708,7 +828,7 @@ def build_departments(cfg, entries):
     counts["global"] = sum(1 for x in GLOBAL_OF if x in cfg["subject_map"])
     cards = "".join(
         f'<a class="dept-card" href="{root}{d["path"]}"><span class="dept-ico" aria-hidden="true">{d["icon"]}</span>'
-        f'<b>{ESC(d["long"])}</b><small>{ESC(d["blurb"])}</small><em>{counts.get(d["key"],0)} subjects →</em></a>' for d in cfg["departments"])
+        f'<b>{ESC(d["long"])}</b><small>{ESC(d["blurb"])}</small><em>{counts.get(d["key"],0)} subjects →</em></a>' for d in cfg["departments"]) + LANG_CARD.replace("{root}", root)
     body = f'''<div class="wrap page-head">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>Departments</span></nav>
   <h1>Departments</h1>
@@ -743,9 +863,10 @@ def build_subjects_index(cfg, entries):
   <p><a class="btn school-link" href="{root}departments/">See all departments →</a></p>
 </div>
 <div class="wrap">{''.join(blocks)}</div>"""
+    body = with_hero(cfg, "upsc", root, body)
     return page(cfg, path="subjects/", title="Subjects",
                 description="Browse UPSC and college notes by subject: History, Art & Culture, Geography, Polity, International Relations, Economy, Internal Security, Sociology, Psychology, Law and more.",
-                body=body, depth=1)
+                body=body, depth=1, body_class="is-dhome")
 
 
 # The 3-second intro on each subject page: scene, the year it travels to (history), and the words that flash past.
@@ -1800,6 +1921,7 @@ def build(check=False):
         write(f"boards/{bslug}/index.html", build_board_paper(cfg, bslug))
     write("pyq/index.html", build_pyq(cfg))
     write("my-study/index.html", build_my_study(cfg))
+    write("languages/index.html", build_languages(cfg))
     write("notices/index.html", build_notices_page(cfg, notices))
     write("about/index.html", build_simple(cfg, "about", "About Prep Library",
           "What Prep Library is, how its notes are made, and who it is for.", ABOUT))
@@ -1820,7 +1942,7 @@ def build(check=False):
     write("search-index.json", json.dumps(index, ensure_ascii=False))
 
     today = dt.date.today().isoformat()
-    urls = [("", today), ("subjects/", today), ("school/", today), ("departments/", today), ("law/", today), ("mbbs/", today), ("personality/", today), ("global/", today), ("search/", today), ("feedback/", today), ("about/", today), ("privacy/", today), ("quiz/", today), ("notices/", today), ("boards/", today), ("pyq/", today)]
+    urls = [("", today), ("subjects/", today), ("school/", today), ("departments/", today), ("law/", today), ("mbbs/", today), ("personality/", today), ("global/", today), ("languages/", today), ("search/", today), ("feedback/", today), ("about/", today), ("privacy/", today), ("quiz/", today), ("notices/", today), ("boards/", today), ("pyq/", today)]
     urls += [("boards/%s/" % b, today) for b in BOARD_PAPERS]
     urls += [("subjects/%s/" % s["slug"], today) for s in cfg["subjects"]]
     urls += [("notes/%s/" % e["id"], e["updated"] or e["date"]) for e in entries]

@@ -58,5 +58,11 @@
     "text": "New subjects with full chapters are added every hour",
     "url": "departments/",
     "until": "2027-03-31"
+  },
+  {
+    "kind": "soon",
+    "text": "Coming January 2028: 🗣️ Language Lab with 22 language courses",
+    "url": "languages/",
+    "until": "2028-01-31"
   }
 ]
