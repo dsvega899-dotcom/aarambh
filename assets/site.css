@@ -1236,5 +1236,22 @@ html.intro-on .masthead,html.intro-on main,html.intro-on footer{visibility:hidde
 .zb.s3{animation:zbShake .35s linear}
 @keyframes zbShake{20%{transform:translate(-8px,4px)}40%{transform:translate(7px,-5px)}60%{transform:translate(-6px,-3px)}80%{transform:translate(5px,5px)}}
 .zb-black{position:absolute;inset:0;background:#000;opacity:0;transition:opacity .2s}
-.zb.s5 .zb-black{opacity:1}
 @media (prefers-reduced-motion:reduce){.zb{display:none}}
+.zb-cam{position:absolute;inset:0;transform-origin:50% 100%}
+.zb-vortex{position:absolute;left:50%;bottom:-140px;width:280px;height:280px;margin-left:-140px;border-radius:50%;opacity:0;transform:scale(.2);
+  background:conic-gradient(from 0deg,#000,#1d3b16,#6fbf4a,#0a1406,#000,#2a5a1c,#9be46a,#0a1406,#000);
+  -webkit-mask-image:radial-gradient(circle,#000 18%,rgba(0,0,0,.9) 40%,transparent 70%);mask-image:radial-gradient(circle,#000 18%,rgba(0,0,0,.9) 40%,transparent 70%)}
+.zb.s4 .zb-vortex{opacity:1;animation:vSpin .5s linear infinite,vGrow .95s cubic-bezier(.5,0,.8,.5) forwards}
+@keyframes vSpin{to{rotate:360deg}}
+@keyframes vGrow{to{transform:scale(9)}}
+.zb.s4{animation:zbJolt .3s linear}
+@keyframes zbJolt{25%{transform:translate(-10px,12px)}50%{transform:translate(9px,-6px)}75%{transform:translate(-6px,8px)}}
+.zb-lines{position:absolute;inset:0;opacity:0;transition:opacity .2s;overflow:hidden}
+.zb-lines i{position:absolute;bottom:-220px;width:var(--w);height:var(--h);border-radius:2px;background:linear-gradient(0deg,transparent,rgba(180,255,150,.9),transparent)}
+.zb.s5 .zb-lines{opacity:1}
+.zb.s5 .zb-lines i{animation:fall .28s var(--d) linear infinite}
+@keyframes fall{to{transform:translateY(calc(-100vh - 300px))}}
+.zb.s6 .zb-black{opacity:1}
+
+.zb.s4{background:#020308}
+.zb-vortex{background:repeating-conic-gradient(from 0deg,#000 0 14deg,#2f6b20 20deg,#a6f07a 26deg,#1c3a12 32deg,#000 40deg)}

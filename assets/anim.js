@@ -66,7 +66,8 @@
     var W = innerWidth, H = innerHeight;
     var z = el("div", "zb"); z.setAttribute("aria-hidden", "true");
     z.style.setProperty("--x", px + "px"); z.style.setProperty("--y", py + "px");
-    z.innerHTML = '<div class="zb-dark"></div><div class="zb-fog"></div><div class="zb-target"></div><div class="zb-crack"></div><div class="zb-wrap">' + HAND + '</div><div class="zb-black"></div>';
+    var lines = ""; for (var li = 0; li < 46; li++) lines += '<i style="left:' + ((li * 37) % 100) + '%;--d:' + ((li * 13) % 10) / 20 + 's;--h:' + (60 + (li * 29) % 140) + 'px;--w:' + (1 + li % 3) + 'px"></i>';
+    z.innerHTML = '<div class="zb-cam"><div class="zb-dark"></div><div class="zb-fog"></div><div class="zb-target"></div><div class="zb-vortex"></div><div class="zb-crack"></div><div class="zb-wrap">' + HAND + '</div></div><div class="zb-lines">' + lines + '</div><div class="zb-black"></div>';
     document.body.appendChild(z);
     var wrap = z.querySelector(".zb-wrap"), fingers = z.querySelector(".zb-fingers"), crack = z.querySelector(".zb-crack");
     var hw = Math.min(W * .46, 260), hh = hw * 420 / 220;
@@ -88,17 +89,27 @@
         { duration: 420, iterations: 5, easing: "ease-in-out" });
     }, 450);
     setTimeout(function () { z.classList.add("s-found"); }, 2650);                       // it finds you
-    setTimeout(function () {                                                               // grab
-      fingers.animate([{ transform: "scale(1,1)" }, { transform: "scale(.92,.72)" }], { duration: 220, fill: "forwards", easing: "ease-in" });
+    setTimeout(function () {                                                               // grab: fingers close, a tug back
+      fingers.animate([{ transform: "scale(1,1)" }, { transform: "scale(.92,.72)" }], { duration: 200, fill: "forwards", easing: "ease-in" });
       z.classList.add("s3");
+      wrap.animate([{ transform: at(tx, ty, 0, 1.08) }, { transform: at(tx, ty - 26, -6, 1.14) }, { transform: at(tx, ty - 10, 3, 1.1) }],
+        { duration: 380, easing: "ease-out", fill: "forwards" });
     }, 2900);
-    setTimeout(function () {                                                               // and pull you down inside
+    var cy = H - 35;                                                                       // the crack, where we fall
+    setTimeout(function () {                                                               // the yank: hard and fast down into the crack
       z.classList.add("s4");
-      wrap.animate([{ transform: at(tx, ty, 0, 1.08) }, { transform: at(W / 2, H * .35, 0, 3.2), offset: .35 }, { transform: at(W / 2, H + hh * 2.5, 0, 4) }],
-        { duration: 700, easing: "cubic-bezier(.6,0,.9,.5)", fill: "forwards" });
-    }, 3150);
-    setTimeout(function () { z.classList.add("s5"); }, 3650);
-    setTimeout(function () { location.href = href; }, 3850);
+      wrap.animate([{ transform: at(tx, ty - 10, 3, 1.1) }, { transform: at(W / 2, cy + hh * .2, 0, .7) }],
+        { duration: 300, easing: "cubic-bezier(.7,0,1,.6)", fill: "forwards" });
+      z.querySelector(".zb-cam").animate([
+        { transform: "none", filter: "none" },
+        { transform: "translateY(-6%) scale(1.06)", filter: "blur(0)", offset: .25 },
+        { transform: "translateY(14%) scale(1.4) rotate(-6deg)", filter: "blur(2px)", offset: .55 },
+        { transform: "translateY(40%) scale(3.2) rotate(-28deg)", filter: "blur(8px)" }
+      ], { duration: 900, easing: "cubic-bezier(.5,0,.9,.6)", fill: "forwards" });
+    }, 3280);
+    setTimeout(function () { z.classList.add("s5"); }, 3480);                             // the vortex opens, we fall
+    setTimeout(function () { z.classList.add("s6"); }, 4150);                             // blackout
+    setTimeout(function () { location.href = href; }, 4350);
   }
   window.addEventListener("pageshow", function () { document.querySelectorAll(".zb").forEach(function (n) { n.remove(); }); });
   window.addEventListener("pageshow", function () { document.querySelectorAll(".is-flip").forEach(function (n) { n.classList.remove("is-flip"); }); });
