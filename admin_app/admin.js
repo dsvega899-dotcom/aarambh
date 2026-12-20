@@ -27,6 +27,8 @@
     return e;
   }
   function boss() { return S.role === "boss"; }
+  /* append children, skipping empty ones (Element.append would print "null") */
+  function put() { for (var i = 0; i < arguments.length; i++) { var x = arguments[i]; if (x != null && x !== false) app.append(x); } }
   /* labels: Boss sees Hindi under English */
   function L(en, hi) { return boss() && hi ? [en, h("span", { class: "hi", text: hi })] : [en]; }
   function btn(cls, en, hi, fn, extra) { var b = h("button", Object.assign({ type: "button", class: cls || "", on: { click: fn } }, extra || {}), L(en, hi)); return b; }
@@ -138,7 +140,7 @@
     var code1 = h("input", { type: "password", inputmode: "numeric", autocomplete: "off", placeholder: "Choose your code", "aria-label": "Choose your code" });
     var code2 = h("input", { type: "password", inputmode: "numeric", autocomplete: "off", placeholder: "Type it again", "aria-label": "Type your code again" });
     var errEl = h("p", { class: "err", role: "alert" });
-    app.append(
+    put(
       h("h1", {}, L(isBoss ? "Welcome, Boss 👋" : "Set up PL Admin (CEO)", isBoss ? "स्वागत है 🙏" : "")),
       h("p", { class: "soft" }, isBoss ? L("Your son invited you to Prep Library's control panel. Choose a code you will remember, then add this app to your home screen.",
                                         "अपना एक कोड चुनिए जो आपको याद रहे, फिर इस ऐप को होम स्क्रीन पर जोड़िए।")
