@@ -289,7 +289,15 @@
     if (p >= 1) { setTimeout(finish, 550); return; }
     raf = requestAnimationFrame(frame);
   }
-  ov.addEventListener("click", finish);
+  ov.addEventListener("click", function (e) {
+    /* a tap where the Prep Library logo sits goes straight to the home page */
+    var mark = document.querySelector(".masthead .mark");
+    if (mark) {
+      var r = mark.getBoundingClientRect();
+      if (e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom) { location.href = mark.href; return; }
+    }
+    finish();
+  });
   skip.addEventListener("click", function (e) { e.stopPropagation(); finish(); });
   addEventListener("keydown", function (e) { if (e.key === "Escape") finish(); });
   requestAnimationFrame(function () { ov.classList.add("is-on"); raf = requestAnimationFrame(frame); });

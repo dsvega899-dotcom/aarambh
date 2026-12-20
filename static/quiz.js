@@ -241,7 +241,12 @@
     function esc(e) { if (e.key === "Escape") close(); }
     x.addEventListener("click", close);
     later.addEventListener("click", close);
-    wrap.addEventListener("click", function (e) { if (e.target === wrap) close(); });
+    wrap.addEventListener("click", function (e) {
+      if (e.target !== wrap) return;
+      close();
+      var mark = document.querySelector(".masthead .mark"), r = mark && mark.getBoundingClientRect();
+      if (r && e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom) location.href = mark.href;
+    });
     document.addEventListener("keydown", esc);
     document.body.appendChild(wrap);
     setTimeout(function () { wrap.classList.add("is-in"); x.focus({ preventScroll: true }); }, 30);

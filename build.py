@@ -404,7 +404,7 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
 <body class="{body_class}" data-root="{root}"{intro_attr}>
 <a class="skip" href="#main">Skip to content</a>
 <header class="masthead">
-  <a class="mark" href="{root}"><span class="mark-glyph" aria-hidden="true">प्र</span><span class="mark-name">{ESC(cfg['site_name'])}</span></a>
+  <a class="mark" href="{root}" title="Go to the Prep Library home page" aria-label="Prep Library home"><span class="mark-glyph" aria-hidden="true">प्र</span><span class="mark-name">{ESC(cfg['site_name'])}</span></a>
   <nav class="topnav" aria-label="Main">
     <button type="button" class="lvl-chip" data-open-level aria-label="Change what you are studying"><span data-lvl-label>📚 Choose level</span> ▾</button>
     <a href="{root}departments/" data-nav="departments">Departments</a>
