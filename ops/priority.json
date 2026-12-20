@@ -1,20 +1,8 @@
 [
- "c12-history",
- "c12-political-science",
- "c12-geography",
- "c12-economics",
- "c12-sociology",
- "c12-psychology",
- "c12-english",
- "c12-hindi-core",
- "c12-physics",
- "c12-chemistry",
- "c12-maths",
+ "c12-history", "c12-political-science", "c12-geography", "c12-economics", "c12-sociology", "c12-psychology",
+ "c12-physics", "c12-chemistry", "c12-maths",
  "c12-biology",
- "c12-accountancy",
- "c12-business-studies",
- "c12-applied-mathematics",
- "c12-computer-science",
- "c12-informatics-practices",
- "c12-physical-education"
+ "c12-accountancy", "c12-business-studies", "c12-applied-mathematics",
+ "c12-computer-science", "c12-informatics-practices", "c12-physical-education", "c12-legal-studies", "c12-entrepreneurship", "c12-home-science", "c12-painting",
+ "c12-english", "c12-hindi-core", "c12-english-elective", "c12-hindi-elective"
 ]
