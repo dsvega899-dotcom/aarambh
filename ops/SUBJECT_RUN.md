@@ -1,0 +1,70 @@
+# Hourly subject run — complete ONE subject per run (owner approved auto-publish, 20 Dec 2026)
+
+Goal: every subject in `config.json` gets complete, chapter-wise study material. Each run finishes **one whole
+subject**: all chapters, advanced notes, diagrams where they help, and practice questions with answers.
+The owner approved **auto-publishing**: when the build passes, push to `main` without waiting for a reply.
+
+## 1. Pick the subject
+- Run `python3 tools/next_subject.py`. It prints the next subject slug with no chapters yet, rotating through the
+  departments (school → upsc → law → mbbs → personality → school …) and skipping subjects already done.
+- If it prints `ALL DONE`, send a short report saying the library is complete and stop.
+
+## 2. Get the chapter list right
+- School (CBSE): use the **current CBSE / NCERT syllabus** for the session (search cbseacademic.nic.in or ncert.nic.in
+  and reputable education sites). Use the NCERT chapter order and names. For skill subjects, use the CBSE unit list.
+- UPSC: follow the UPSC syllabus for that paper/topic; split into 8–15 logical chapters.
+- Law (LLB): follow the standard BCI / university LLB syllabus for the subject; use the current Acts
+  (BNS, BNSS, BSA from 1 July 2024; mention old IPC/CrPC/Evidence Act section numbers only as "formerly").
+- MBBS: follow the NMC CBME competency-based topics for that subject/unit; 8–15 chapters.
+- Personality Development: 6–10 practical chapters.
+- Aim for **6 to 16 chapters**. Never invent chapters that are not in the syllabus.
+
+## 3. Write each chapter
+File: `content/chapters/<subject-slug>/NN-<chapter-slug>.md` (NN = 01, 02, … no gaps; chapter-slug lowercase-with-hyphens)
+
+```
+---
+title: <Chapter title>
+chapter: <n>
+summary: <one line, what the chapter covers>
+---
+<notes: ## headings, tables, lists, worked examples, key formulas/sections/cases, common mistakes>
+
+## Practice questions
+1. … (mix: 1-mark, 3-mark, 5-mark / case-based / numericals as fits the subject; 6–10 questions)
+
+### Answers
+1. …
+```
+
+Quality rules (non-negotiable):
+- **Advanced and exam-ready**: full concepts, definitions, derivations/steps, examples, tables; 700–1800 words per chapter.
+- **Accuracy first**: only standard-textbook facts. Re-check every number, date, formula, section number, case
+  name and year. If unsure of a detail, leave it out rather than guess.
+- Every practice question needs a correct answer. Check all arithmetic by actually computing it.
+- MBBS chapters end with: "> Study notes for exams, not medical advice." No patient drug doses.
+- Law chapters cite the correct Act and section; leading cases with year.
+- Plain, clear English. Never use personal details of anyone.
+
+## 4. Diagrams (where a diagram genuinely helps)
+- Save as `content/diagrams/<subject-slug>/<name>.svg` and place it in the text on its own line:
+  `![Caption that explains the diagram](diagrams/<subject-slug>/<name>.svg)`
+- Plain SVG only: white background rect, `font-family="Arial, sans-serif"`, viewBox around 520×260.
+  **No scripts, no event handlers, no external links or images** (the build rejects them).
+- Diagrams must be correct: geometry of ray diagrams, labels on the right parts, arrows in the right direction.
+  Prefer clear flowcharts, labelled block diagrams, tables-as-diagrams, cycles, circuits, graphs.
+  Do not attempt photo-realistic anatomy; use labelled schematic diagrams or flowcharts instead.
+
+## 5. Check and publish (auto)
+1. `python3 build.py --check` must print `all checks passed`. Fix every problem it lists.
+2. Open 2–3 of the new chapter pages' HTML and one diagram to confirm they render (no broken image paths).
+3. `git add -A && git commit -m "Chapters: <Subject name> (<n> chapters)"` then
+   `git -c push.negotiate=true push origin main`.
+4. Append the slug and chapter count to `ops/progress.json` (create if missing) in the same commit.
+
+## 6. Report
+Send one short message (SendUserMessage): subject finished, number of chapters and diagrams, link
+`https://dsvega899-dotcom.github.io/prep-library/subjects/<slug>/`, and how many subjects remain
+(`python3 tools/next_subject.py --count`).
+
+Never: change site design/code, delete content, or touch other subjects' files in a subject run.
