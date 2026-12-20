@@ -1012,6 +1012,13 @@ def build_subject(cfg, subj, entries):
         return f'<section class="sub-sec"><h2>{title} <span class="n">{len(items)}</span></h2><div class="grid">{"".join(entry_card(cfg, e, root) for e in items)}</div></section>'
 
     content = chapters_block(subj, CHAPTERS.get(subj["slug"], []), root) + block("Notes", notes) + block("Important questions", qs)
+    if not CHAPTERS.get(subj["slug"]) and subj.get("dept") != "global":
+        done_n = sum(1 for x in cfg["subjects"] if CHAPTERS.get(x["slug"]))
+        what = "selected important topics" if (notes or qs) else "an introduction to the subject"
+        content = (f'<section class="soon-box" role="note"><p class="soon-t">📖 Full chapter-wise notes are on the way</p>'
+                   f'<p>Right now this page has {what}. Complete notes for every chapter, with practice questions and video solutions, '
+                   f'are being added subject by subject ({done_n} of {len(cfg["subjects"])} subjects done so far). Class 12 subjects come first.</p>'
+                   f'<p class="soon-s">Want this subject sooner? Tell us on the <a href="{root}feedback/">Feedback page</a>.</p></section>') + content
     if not content:
         content = '<section class="sub-sec"><p class="empty">Notes for this subject are being added. Check back soon.</p></section>'
     intro_path = os.path.join(ROOT, "content", "subjects", subj["slug"] + ".md")
