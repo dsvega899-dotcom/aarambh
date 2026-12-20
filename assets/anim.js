@@ -35,9 +35,44 @@
     if (u.origin !== location.origin) return;
     e.preventDefault(); e.stopImmediatePropagation();
     a.classList.add("is-flip");
+    var sm = /\/subjects\/([^\/]+)\/$/.exec(u.pathname);
+    if (sm) { setTimeout(function () { zombie(u.href, sm[1], a); }, 420); return; }
     setTimeout(function () { document.body.classList.add("is-leaving"); }, 380);
     setTimeout(function () { location.href = u.href; }, 560);
   }, true);
+
+  /* a subject panel: it flips, the room goes dark, and a zombie hand pulls you in */
+  var HAND = '<svg class="zb-hand" viewBox="0 0 220 420" aria-hidden="true">' +
+    '<defs><linearGradient id="zbSkin" x1="0" x2="1"><stop offset="0" stop-color="#4f6b45"/><stop offset=".5" stop-color="#7f9d6b"/><stop offset="1" stop-color="#46603d"/></linearGradient>' +
+    '<linearGradient id="zbCloth" x1="0" x2="1"><stop offset="0" stop-color="#2b2338"/><stop offset=".5" stop-color="#43374f"/><stop offset="1" stop-color="#241d2f"/></linearGradient></defs>' +
+    '<path d="M62 420 L70 250 Q110 232 150 250 L160 420 Z" fill="url(#zbSkin)"/>' +
+    '<path d="M98 300 l6 4 M96 312 l8 3 M95 324 l9 2" stroke="#2c3a26" stroke-width="2" stroke-linecap="round"/>' +
+    '<path d="M50 420 L58 318 L70 330 L80 312 L92 328 L104 310 L116 326 L128 309 L140 327 L152 312 L164 330 L172 420 Z" fill="url(#zbCloth)"/>' +
+    '<g class="zb-fingers">' +
+    '<path d="M70 250 Q60 200 66 180 Q72 160 92 158 L132 158 Q154 160 158 182 Q162 210 150 250 Z" fill="url(#zbSkin)"/>' +
+    '<rect x="68" y="88" width="20" height="84" rx="10" fill="url(#zbSkin)" transform="rotate(-12 78 170)"/>' +
+    '<rect x="92" y="66" width="20" height="100" rx="10" fill="url(#zbSkin)" transform="rotate(-3 102 166)"/>' +
+    '<rect x="116" y="70" width="20" height="96" rx="10" fill="url(#zbSkin)" transform="rotate(5 126 166)"/>' +
+    '<rect x="138" y="94" width="18" height="78" rx="9" fill="url(#zbSkin)" transform="rotate(14 147 172)"/>' +
+    '<rect x="150" y="168" width="18" height="62" rx="9" fill="url(#zbSkin)" transform="rotate(48 159 220)"/>' +
+    '<g fill="#2a2a22"><ellipse cx="62" cy="99" rx="7" ry="5" transform="rotate(-12 78 170)"/><ellipse cx="102" cy="73" rx="7" ry="5"/>' +
+    '<ellipse cx="126" cy="77" rx="7" ry="5" transform="rotate(5 126 166)"/><ellipse cx="148" cy="100" rx="6" ry="5" transform="rotate(14 147 172)"/></g>' +
+    '<path d="M84 200 q10 8 22 0 M120 188 l14 10 M124 200 l6 -8 M90 220 l4 6" stroke="#2c3a26" stroke-width="2" fill="none" stroke-linecap="round"/>' +
+    '<circle cx="138" cy="226" r="6" fill="#5b7a3c" opacity=".8"/></g></svg>';
+  function zombie(href, slug, card) {
+    try { sessionStorage.removeItem("pl-intro-" + slug); } catch (er) {}
+    var r = card.getBoundingClientRect();
+    var z = el("div", "zb"); z.setAttribute("aria-hidden", "true");
+    z.style.setProperty("--x", (r.left + r.width / 2) + "px"); z.style.setProperty("--y", (r.top + r.height / 2) + "px");
+    z.innerHTML = '<div class="zb-dark"></div><div class="zb-fog"></div><div class="zb-crack"></div><div class="zb-wrap">' + HAND + '</div><div class="zb-black"></div>';
+    document.body.appendChild(z);
+    requestAnimationFrame(function () { z.classList.add("s1"); });            // darkness spreads from the panel
+    setTimeout(function () { z.classList.add("s2"); }, 420);                 // the hand rises
+    setTimeout(function () { z.classList.add("s3"); }, 1250);                // it grabs and pulls
+    setTimeout(function () { z.classList.add("s4"); }, 1650);                // blackout
+    setTimeout(function () { location.href = href; }, 1850);
+  }
+  window.addEventListener("pageshow", function () { document.querySelectorAll(".zb").forEach(function (n) { n.remove(); }); });
   window.addEventListener("pageshow", function () { document.querySelectorAll(".is-flip").forEach(function (n) { n.classList.remove("is-flip"); }); });
 
   /* ---------- 2. page transitions (browsers without built-in ones) ---------- */
