@@ -26,6 +26,9 @@ for d in order:
     if d == "school":
         subs = sorted(subs, key=lambda x: KLASS_RANK.get(str(x.get("klass")), 3))  # stable: keeps config order inside a class
     queue += [x["slug"] for x in subs if x["slug"] not in done and x["slug"] not in fresh]
+ppath = os.path.join(ROOT, "ops", "priority.json")   # owner's "Make next" list from the admin remote
+prio = json.load(open(ppath)) if os.path.exists(ppath) else []
+queue = [x for x in prio if x in queue] + [x for x in queue if x not in prio]
 if not queue:
     print("ALL CLAIMED"); sys.exit()
 pick = queue[0]

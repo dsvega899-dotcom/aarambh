@@ -1,0 +1,552 @@
+/* PL Admin — private control panel for Prep Library (CEO + Boss).
+   Security model:
+   - The page itself is public but powerless. Every action uses the person's own GitHub key, which GitHub checks.
+   - The key is stored only on this device, encrypted with the person's code (AES-GCM, key derived with PBKDF2).
+   - CEO key: full control (content, controls, kill switch, nuke final order). Boss key: everything except
+     "bring back online", resuming, and the nuke final order; the Boss approves the nuke first.
+   - Nothing here loads from any other company; the only server contacted is api.github.com. */
+(function () {
+  "use strict";
+  var OWNER = "dsvega899-dotcom", SITE = OWNER + "/prep-library", ADMIN = OWNER + "/prep-library-admin";
+  var SITE_URL = "https://dsvega899-dotcom.github.io/prep-library/";
+  var NUKE_PHRASE = "DESTROY PREP LIBRARY", NUKE_MINUTES = 10, NUKE_APPROVAL_HOURS = 24;
+  var DEPTS = { school: "School (Class 9–12)", upsc: "UPSC", law: "Law", mbbs: "MBBS", personality: "Personality", global: "Global Scholars Desk" };
+  var app = document.getElementById("app");
+  var S = { role: "", token: "", user: null, tab: "home", subjects: null, state: null, stateSha: "" };
+
+  /* ---------------- small helpers ---------------- */
+  function h(tag, attrs, kids) {
+    var e = document.createElement(tag);
+    if (attrs) Object.keys(attrs).forEach(function (k) {
+      if (k === "on") Object.keys(attrs.on).forEach(function (ev) { e.addEventListener(ev, attrs.on[ev]); });
+      else if (k === "text") e.textContent = attrs[k];
+      else if (k === "class") e.className = attrs[k];
+      else if (attrs[k] !== false && attrs[k] != null) e.setAttribute(k, attrs[k] === true ? "" : attrs[k]);
+    });
+    (kids || []).forEach(function (c) { if (c != null) e.appendChild(typeof c === "string" ? document.createTextNode(c) : c); });
+    return e;
+  }
+  function boss() { return S.role === "boss"; }
+  /* labels: Boss sees Hindi under English */
+  function L(en, hi) { return boss() && hi ? [en, h("span", { class: "hi", text: hi })] : [en]; }
+  function btn(cls, en, hi, fn, extra) { var b = h("button", Object.assign({ type: "button", class: cls || "", on: { click: fn } }, extra || {}), L(en, hi)); return b; }
+  function toast(msg) { var t = h("div", { class: "toast", role: "status", text: msg }); document.body.appendChild(t); setTimeout(function () { t.remove(); }, 3200); }
+  function nowISO() { return new Date().toISOString(); }
+  function fmt(d) { return new Date(d).toLocaleString("en-IN", { day: "numeric", month: "short", hour: "numeric", minute: "2-digit", timeZone: "Asia/Kolkata" }); }
+  function b64(str) { return btoa(unescape(encodeURIComponent(str))); }
+  function unb64(str) { return decodeURIComponent(escape(atob(str.replace(/\s/g, "")))); }
+  function slugify(t) { return (t || "").toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 50) || "note"; }
+  function store(k, v) { try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) {} }
+  function load(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+
+  function confirmBox(title, body, okText, okCls) {
+    return new Promise(function (res) {
+      var m = h("div", { class: "modal", role: "dialog", "aria-modal": "true" }, [h("div", { class: "card" }, [
+        h("h2", { text: title }), h("p", { class: "soft", text: body }),
+        h("div", { class: "row" }, [
+          btn(okCls || "primary", okText || "Yes, do it", "हाँ", function () { m.remove(); res(true); }),
+          btn("", "Cancel", "रद्द करें", function () { m.remove(); res(false); })])])]);
+      document.body.appendChild(m);
+    });
+  }
+
+  /* ---------------- encrypted key on this device ---------------- */
+  var enc = new TextEncoder(), dec = new TextDecoder();
+  function bufToB64(b) { return btoa(String.fromCharCode.apply(null, new Uint8Array(b))); }
+  function b64ToBuf(s) { return Uint8Array.from(atob(s), function (c) { return c.charCodeAt(0); }); }
+  async function keyFrom(code, salt) {
+    var base = await crypto.subtle.importKey("raw", enc.encode(code), "PBKDF2", false, ["deriveKey"]);
+    return crypto.subtle.deriveKey({ name: "PBKDF2", salt: salt, iterations: 250000, hash: "SHA-256" }, base, { name: "AES-GCM", length: 256 }, false, ["encrypt", "decrypt"]);
+  }
+  async function saveKey(token, code, role, login) {
+    var salt = crypto.getRandomValues(new Uint8Array(16)), iv = crypto.getRandomValues(new Uint8Array(12));
+    var k = await keyFrom(code, salt);
+    var ct = await crypto.subtle.encrypt({ name: "AES-GCM", iv: iv }, k, enc.encode(token));
+    store("pla-key", JSON.stringify({ s: bufToB64(salt), i: bufToB64(iv), c: bufToB64(ct), role: role, login: login }));
+  }
+  async function openKey(code) {
+    var rec = JSON.parse(load("pla-key") || "null"); if (!rec) return null;
+    var k = await keyFrom(code, b64ToBuf(rec.s));
+    var pt = await crypto.subtle.decrypt({ name: "AES-GCM", iv: b64ToBuf(rec.i) }, k, b64ToBuf(rec.c));
+    return { token: dec.decode(pt), role: rec.role, login: rec.login };
+  }
+  function forget() { store("pla-key", null); store("pla-fails", null); location.hash = ""; location.reload(); }
+
+  /* ---------------- GitHub ---------------- */
+  async function gh(path, opts) {
+    opts = opts || {};
+    var r = await fetch("https://api.github.com" + path, {
+      method: opts.method || "GET", cache: "no-store",
+      headers: Object.assign({ "Authorization": "Bearer " + S.token, "Accept": opts.accept || "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28" },
+                             opts.body ? { "Content-Type": "application/json" } : {}),
+      body: opts.body ? JSON.stringify(opts.body) : undefined });
+    if (r.status === 204) return null;
+    var txt = await r.text(), data; try { data = txt ? JSON.parse(txt) : null; } catch (e) { data = txt; }
+    if (!r.ok) { var err = new Error((data && data.message) || ("GitHub error " + r.status)); err.status = r.status; throw err; }
+    return data;
+  }
+  async function getFile(repo, path) {
+    try { var f = await gh("/repos/" + repo + "/contents/" + path + "?ref=main"); return { sha: f.sha, text: unb64(f.content) }; }
+    catch (e) { if (e.status === 404) return { sha: "", text: "" }; throw e; }
+  }
+  async function putFile(repo, path, text, msg, sha) {
+    return gh("/repos/" + repo + "/contents/" + path, { method: "PUT", body: Object.assign({ message: msg, content: b64(text), branch: "main" }, sha ? { sha: sha } : {}) });
+  }
+  /* read–modify–write with one retry on conflicts */
+  async function editJSON(repo, path, fallback, change, msg) {
+    for (var i = 0; i < 3; i++) {
+      var f = await getFile(repo, path), val = f.text ? JSON.parse(f.text) : JSON.parse(JSON.stringify(fallback));
+      var out = change(val);
+      try { await putFile(repo, path, JSON.stringify(out, null, 2) + "\n", msg, f.sha); return out; }
+      catch (e) { if (e.status !== 409 && e.status !== 422) throw e; }
+    }
+    throw new Error("Someone else changed this at the same moment. Please try again.");
+  }
+  var STATE0 = { stop: false, stopBy: "", stopAt: "", stopUntil: "", offline: false, offlineBy: "", offlineAt: "", prevCommit: "",
+                 nuke: { approvedBy: "", approvedAt: "", armedAt: "", cancelledAt: "" }, boss: { active: true }, updated: "" };
+  async function readState() { var f = await getFile(ADMIN, "admin/state.json"); S.state = f.text ? JSON.parse(f.text) : JSON.parse(JSON.stringify(STATE0)); S.stateSha = f.sha; return S.state; }
+  function who() { return boss() ? "Boss" : "CEO"; }
+  async function setState(change, msg) {
+    S.state = await editJSON(ADMIN, "admin/state.json", STATE0, function (s) { s.nuke = s.nuke || {}; s.boss = s.boss || { active: true }; change(s); s.updated = nowISO(); return s; }, msg + " (" + who() + ")");
+    return S.state;
+  }
+  async function order(type, text, data) {
+    var item = { type: type, text: text || "", data: data || {}, by: who(), at: nowISO() };
+    var name = "admin/orders/" + Date.now() + "-" + who().toLowerCase() + "-" + type + ".json";
+    await putFile(ADMIN, name, JSON.stringify(item, null, 2) + "\n", "Order from " + who() + ": " + type);
+    return item;
+  }
+  async function loadSubjects() {
+    if (S.subjects) return S.subjects;
+    var raw = await gh("/repos/" + SITE + "/contents/subjects.json?ref=main", { accept: "application/vnd.github.raw+json" });
+    S.subjects = typeof raw === "string" ? JSON.parse(raw) : raw; return S.subjects;
+  }
+
+  /* ---------------- start: setup, invite or lock ---------------- */
+  function start() {
+    var m = location.hash.match(/^#invite=([A-Za-z0-9_\-=.]+)/);
+    if (m) return setupScreen("boss", m[1]);
+    if (!load("pla-key")) return setupScreen("ceo", "");
+    lockScreen();
+  }
+
+  function setupScreen(role, inviteToken) {
+    app.textContent = "";
+    var isBoss = role === "boss";
+    S.role = role;
+    var tokenIn = h("input", { type: "password", autocomplete: "off", spellcheck: "false", placeholder: "github_pat_…", "aria-label": "Your GitHub key" });
+    var code1 = h("input", { type: "password", inputmode: "numeric", autocomplete: "off", placeholder: "Choose your code", "aria-label": "Choose your code" });
+    var code2 = h("input", { type: "password", inputmode: "numeric", autocomplete: "off", placeholder: "Type it again", "aria-label": "Type your code again" });
+    var errEl = h("p", { class: "err", role: "alert" });
+    app.append(
+      h("h1", {}, L(isBoss ? "Welcome, Boss 👋" : "Set up PL Admin (CEO)", isBoss ? "स्वागत है 🙏" : "")),
+      h("p", { class: "soft" }, isBoss ? L("Your son invited you to Prep Library's control panel. Choose a code you will remember, then add this app to your home screen.",
+                                        "अपना एक कोड चुनिए जो आपको याद रहे, फिर इस ऐप को होम स्क्रीन पर जोड़िए।")
+                                    : ["Paste your CEO key from GitHub (the setup steps tell you how). It stays only on this device, locked with your code."]),
+      isBoss ? null : h("label", { text: "Your GitHub key" }), isBoss ? null : tokenIn,
+      h("label", {}, L("Your code (4 or more digits is safer)", "आपका कोड")), code1, code2, errEl,
+      btn("primary big", isBoss ? "Save and open" : "Connect and save", "सेव करें और खोलें", async function () {
+        errEl.textContent = "";
+        var tok = isBoss ? unb64(inviteToken.replace(/-/g, "+").replace(/_/g, "/")) : tokenIn.value.trim();
+        if (!tok) { errEl.textContent = "Paste your GitHub key first."; return; }
+        if (!/^\d{2,8}$/.test(code1.value)) { errEl.textContent = "Your code must be 2 to 8 digits."; return; }
+        if (code1.value !== code2.value) { errEl.textContent = "The two codes are different."; return; }
+        S.token = tok;
+        try {
+          var u = await gh("/user");
+          if (u.login !== OWNER) { errEl.textContent = "This key does not belong to Prep Library's GitHub account."; S.token = ""; return; }
+          await gh("/repos/" + ADMIN);
+          S.user = u;
+          await saveKey(tok, code1.value, role, u.login);
+          if (isBoss) history.replaceState(null, "", location.pathname);
+          toast(isBoss ? "Saved. Welcome, Boss!" : "Saved. Welcome, CEO!");
+          main();
+        } catch (e) { S.token = ""; errEl.textContent = e.status === 401 ? "This key is not valid or has expired." : "Could not connect: " + e.message; }
+      }),
+      isBoss ? h("div", { class: "card" }, [h("p", {}, L("📲 Add to home screen: tap the ⋮ menu (Android) or Share ⬆ (iPhone) → “Add to Home screen”.", "📲 होम स्क्रीन पर जोड़ें: ⋮ मेनू या शेयर ⬆ → “Add to Home screen” दबाएँ।"))]) : null
+    );
+  }
+
+  function lockScreen() {
+    app.textContent = "";
+    var rec = JSON.parse(load("pla-key") || "{}"); S.role = rec.role || "ceo";
+    var code = "", dots = h("p", { class: "clock", style: "text-align:center;letter-spacing:12px", text: "" }), errEl = h("p", { class: "err", role: "alert", style: "text-align:center" });
+    function draw() { dots.textContent = code.replace(/./g, "•") || "–"; }
+    async function tryOpen() {
+      var fails = +(load("pla-fails") || 0), until = +(load("pla-wait") || 0);
+      if (Date.now() < until) { errEl.textContent = "Too many tries. Wait " + Math.ceil((until - Date.now()) / 1000) + " seconds."; code = ""; draw(); return; }
+      try {
+        var k = await openKey(code); S.token = k.token; S.role = k.role; store("pla-fails", null); main();
+      } catch (e) {
+        fails++; store("pla-fails", String(fails));
+        if (fails >= 5) store("pla-wait", String(Date.now() + Math.min(3600, 30 * Math.pow(2, fails - 5)) * 1000));
+        errEl.textContent = "Wrong code."; code = ""; draw();
+      }
+    }
+    var keys = h("div", { class: "keys" });
+    "1 2 3 4 5 6 7 8 9 ⌫ 0 ✓".split(" ").forEach(function (k) {
+      keys.appendChild(h("button", { type: "button", "aria-label": k === "⌫" ? "Delete" : k === "✓" ? "Open" : k, class: k === "✓" ? "primary" : "", on: { click: function () {
+        errEl.textContent = "";
+        if (k === "⌫") code = code.slice(0, -1); else if (k === "✓") { if (code) tryOpen(); return; } else if (code.length < 8) code += k;
+        draw();
+      } } }, [k]));
+    });
+    draw();
+    app.append(h("h1", { style: "text-align:center" }, L(S.role === "boss" ? "PL Admin · Boss" : "PL Admin · CEO", S.role === "boss" ? "अपना कोड डालिए" : "")),
+      h("p", { class: "soft", style: "text-align:center", text: "Enter your code" }), dots, errEl, keys,
+      h("p", { style: "text-align:center;margin-top:24px" }, [btn("", "Forget this device", "यह फ़ोन भूल जाएँ", async function () {
+        if (await confirmBox("Forget this device?", "The key is removed from this phone. You will need a new invite or key to set it up again.", "Forget", "danger")) forget();
+      })]));
+  }
+
+  /* ---------------- main shell ---------------- */
+  async function main() {
+    app.textContent = ""; app.append(h("p", { class: "boot", text: "Connecting…" }));
+    try { await readState(); } catch (e) { app.textContent = ""; app.append(h("p", { class: "err", text: "Could not reach GitHub: " + e.message }), btn("", "Try again", "", main)); return; }
+    if (boss() && S.state.boss && S.state.boss.active === false) {
+      app.textContent = ""; app.append(h("h1", { text: "Access paused" }), h("p", {}, L("The CEO has paused Boss access on this device.", "CEO ने इस फ़ोन से बॉस एक्सेस रोक दिया है।")),
+        btn("", "Remove from this phone", "", forget)); return;
+    }
+    render();
+  }
+  var TABS = [["home", "🏠", "Home", "होम"], ["add", "➕", "Add", "जोड़ें"], ["orders", "🛠", "Orders", "आदेश"], ["control", "🎛", "Control", "कंट्रोल"], ["danger", "☢️", "Danger", "ख़तरा"]];
+  function render() {
+    app.textContent = "";
+    var nav = document.querySelector("nav.tabs"); if (nav) nav.remove();
+    nav = h("nav", { class: "tabs", "aria-label": "Sections" });
+    TABS.forEach(function (t) {
+      nav.appendChild(h("button", { type: "button", class: S.tab === t[0] ? "on" : "", "aria-current": S.tab === t[0] ? "page" : false, on: { click: function () { S.tab = t[0]; render(); } } },
+        [h("b", { text: t[1] }), boss() ? t[3] : t[2]]));
+    });
+    document.body.appendChild(nav);
+    ({ home: viewHome, add: viewAdd, orders: viewOrders, control: viewControl, danger: viewDanger })[S.tab]();
+  }
+
+  /* ---------------- HOME ---------------- */
+  function nextRun(now) { var d = new Date(now); d.setUTCMinutes(57, 0, 0); for (var i = 0; i < 8; i++) { if (d.getUTCHours() % 3 === 0 && d > now) return d; d = new Date(d.getTime() + 3600000); } return d; }
+  var clockTimer = 0;
+  async function viewHome() {
+    var st = S.state, status;
+    if (st.offline) status = h("span", { class: "pill p-bad", text: "🔴 SITE OFFLINE (kill switch)" });
+    else if (st.stop) status = h("span", { class: "pill p-warn", text: "⏸ Automatic runs paused" + (st.stopUntil ? " until " + fmt(st.stopUntil) : "") });
+    else status = h("span", { class: "pill p-ok", text: "🟢 All systems running" });
+    var ringFg = h("circle", { class: "fg", cx: "60", cy: "60", r: "50" });
+    var ring = h("div", { class: "ring" }); ring.innerHTML = '<svg viewBox="0 0 120 120" aria-hidden="true"><circle class="bg" cx="60" cy="60" r="50"/></svg>';
+    ring.querySelector("svg").appendChild(document.createElementNS("http://www.w3.org/2000/svg", "circle"));
+    var fg = ring.querySelector("svg circle:last-child"); fg.setAttribute("class", "fg"); fg.setAttribute("cx", "60"); fg.setAttribute("cy", "60"); fg.setAttribute("r", "50");
+    var pct = h("b", { text: "–" }); ring.appendChild(h("div", {}, [pct, h("span", { text: "complete" })]));
+    var doneEl = h("p", { class: "soft", text: "Loading…" }), nextEl = h("p", { class: "soft" });
+    var clock = h("div", { class: "clock", text: "--:--:--" });
+    var depts = h("div"), log = h("div", { class: "log" }, [h("p", { class: "soft", text: "Loading…" })]);
+    app.append(
+      h("div", { class: "row", style: "justify-content:space-between" }, [h("div", {}, [h("p", { class: "soft", text: who() === "Boss" ? "Boss · बॉस" : "CEO" }), h("h1", { text: "Prep Library" })]), status]),
+      h("div", { class: "card row" }, [ring, h("div", {}, [doneEl, h("p", { class: "soft" }, L("Next subject starts in", "अगला विषय शुरू होगा")), clock, nextEl])]),
+      h("h2", {}, L("Departments", "विभाग")), depts,
+      h("h2", {}, L("Latest activity", "हाल की गतिविधि")), h("div", { class: "card" }, [log]),
+      h("p", {}, [h("a", { class: "btn", href: SITE_URL, target: "_blank", rel: "noopener" }, L("Open the website ↗", "वेबसाइट खोलें ↗"))])
+    );
+    clearInterval(clockTimer);
+    function tick() { var s = Math.max(0, Math.round((nextRun(new Date()) - new Date()) / 1000)); clock.textContent = [Math.floor(s / 3600), Math.floor(s % 3600 / 60), s % 60].map(function (x) { return String(x).padStart(2, "0"); }).join(":"); }
+    tick(); clockTimer = setInterval(tick, 1000);
+    try {
+      var subs = await loadSubjects(), done = subs.filter(function (s) { return s.ch > 0; });
+      var p = done.length / subs.length * 100, C = 2 * Math.PI * 50;
+      fg.style.strokeDasharray = C; fg.style.strokeDashoffset = C * (1 - Math.max(p, .8) / 100);
+      pct.textContent = (p < 10 ? p.toFixed(1) : Math.round(p)) + "%";
+      doneEl.textContent = done.length + " of " + subs.length + " subjects complete · " + done.reduce(function (a, s) { return a + s.ch; }, 0) + " chapters";
+      var prio = []; try { var pf = await getFile(SITE, "ops/priority.json"); prio = pf.text ? JSON.parse(pf.text) : []; } catch (e) {}
+      var order_ = ["school", "upsc", "law", "mbbs", "personality", "global"], KR = { "10": 0, "12": 0, "11": 1, "9": 2 }, q = [];
+      order_.forEach(function (d) { var l = subs.filter(function (s) { return s.dept === d && !s.ch; }); if (d === "school") l.sort(function (a, b) { return (KR[a.klass] ?? 3) - (KR[b.klass] ?? 3); }); q = q.concat(l); });
+      q = prio.map(function (sl) { return q.find(function (s) { return s.slug === sl; }); }).filter(Boolean).concat(q.filter(function (s) { return prio.indexOf(s.slug) < 0; }));
+      nextEl.textContent = "Up next: " + (q[0] ? q[0].name : "everything is complete 🎉");
+      order_.forEach(function (d) {
+        var all = subs.filter(function (s) { return s.dept === d; }), dn = all.filter(function (s) { return s.ch > 0; }).length;
+        var bar = h("div", { class: "bar" }, [h("i", { style: "width:" + Math.max(all.length ? dn / all.length * 100 : 0, dn ? 2 : 0) + "%" })]);
+        depts.appendChild(h("div", { class: "card", style: "padding:12px 14px" }, [h("div", { class: "row", style: "justify-content:space-between" }, [h("b", { text: DEPTS[d] }), h("span", { class: "soft", text: dn + " / " + all.length })]), bar]));
+      });
+      var commits = await gh("/repos/" + SITE + "/commits?per_page=12");
+      log.textContent = "";
+      commits.filter(function (c) { return !/^(Rebuild after merge|Claim )/.test(c.commit.message); }).slice(0, 10).forEach(function (c) {
+        log.appendChild(h("div", {}, [c.commit.message.split("\n")[0], h("small", { text: fmt(c.commit.author.date) })]));
+      });
+    } catch (e) { doneEl.textContent = "Could not load: " + e.message; }
+  }
+
+  /* ---------------- ADD CONTENT ---------------- */
+  async function viewAdd() {
+    var subs = await loadSubjects().catch(function () { return []; });
+    var dept = h("select", { "aria-label": "Department" }, Object.keys(DEPTS).map(function (k) { return h("option", { value: k, text: DEPTS[k] }); }));
+    var subj = h("select", { "aria-label": "Subject" });
+    function fill() { subj.textContent = ""; subs.filter(function (s) { return s.dept === dept.value; }).forEach(function (s) { subj.appendChild(h("option", { value: s.slug, text: s.name })); }); }
+    dept.addEventListener("change", fill); fill();
+    var kind = h("select", { "aria-label": "Kind" }, [h("option", { value: "note", text: "Notes" }), h("option", { value: "question", text: "Important questions" })]);
+    var title = h("input", { maxlength: "120", placeholder: "e.g. The Revolt of 1857: causes and results" });
+    var topic = h("input", { maxlength: "80", placeholder: "Short topic (optional)" });
+    var body = h("textarea", { placeholder: "Write or paste your notes here. Use ## for headings and - for points." });
+    var mic = btn("", "🎤 Speak", "🎤 बोलिए", function () { dictate(body); });
+    var errEl = h("p", { class: "err", role: "alert" });
+    app.append(h("h1", {}, L("Add content", "सामग्री जोड़ें")), h("p", { class: "soft" }, L("It goes live on the website in about 2 minutes, marked as added by " + who() + ".", "लगभग 2 मिनट में वेबसाइट पर दिखेगी।")),
+      h("label", {}, L("Department", "विभाग")), dept, h("label", {}, L("Subject / stream", "विषय")), subj, h("label", {}, L("Type", "प्रकार")), kind,
+      h("label", {}, L("Title", "शीर्षक")), title, h("label", {}, L("Topic", "टॉपिक")), topic, h("label", {}, L("Your notes", "आपके नोट्स")), body, h("div", { class: "row", style: "margin-top:8px" }, [mic]), errEl,
+      btn("primary big", "Publish to the website", "वेबसाइट पर प्रकाशित करें", async function () {
+        errEl.textContent = "";
+        var t = title.value.replace(/[\r\n]+/g, " ").trim(), b = body.value.trim();
+        if (t.length < 5) { errEl.textContent = "Add a title (at least 5 letters)."; return; }
+        if (b.length < 150) { errEl.textContent = "Write a little more (at least 150 characters)."; return; }
+        if (/(\b\d{10}\b|@[a-z0-9.-]+\.[a-z]{2,})/i.test(b)) { errEl.textContent = "Remove phone numbers and email addresses: no personal data on the site."; return; }
+        if (!(await confirmBox("Publish this?", "“" + t + "” will be live on the website in about 2 minutes.", "Publish"))) return;
+        var s = subs.find(function (x) { return x.slug === subj.value; }), exam = s ? s.dept : "upsc";
+        var d = new Date(), stamp = d.toISOString().slice(0, 16).replace(/[-:T]/g, "");
+        var fm = "---\ntitle: " + t.replace(/:/g, " -") + "\nkind: " + kind.value + "\nexam: " + exam + "\nsubject: " + subj.value + "\ntopic: " + (topic.value.replace(/[\r\n:]+/g, " ").trim() || t.replace(/:/g, " -")) +
+                 "\ntags: Added by " + who() + "\ndate: " + d.toISOString().slice(0, 10) + "\n---\n" + b.replace(/^---$/gm, "***") + "\n";
+        try { await putFile(SITE, "content/entries/" + slugify(subj.value + "-" + t) + "-" + stamp + ".md", fm, who() + " added: " + t); toast("Published! Live in about 2 minutes ✅"); title.value = body.value = topic.value = ""; }
+        catch (e) { errEl.textContent = "Could not publish: " + e.message; }
+      }));
+  }
+
+  function dictate(target) {
+    var R = window.SpeechRecognition || window.webkitSpeechRecognition;
+    if (!R) { toast("Voice typing is not available in this browser. Use your keyboard's 🎤 button."); return; }
+    var r = new R(); r.lang = boss() ? "hi-IN" : "en-IN"; r.interimResults = false;
+    r.onresult = function (e) { target.value = (target.value ? target.value + " " : "") + e.results[0][0].transcript; };
+    r.onerror = function () { toast("Could not hear you. Try again."); };
+    r.start(); toast("Listening… speak now 🎤");
+  }
+
+  /* ---------------- ORDERS + quick actions ---------------- */
+  async function viewOrders() {
+    var subs = await loadSubjects().catch(function () { return []; });
+    var text = h("textarea", { placeholder: boss() ? "जैसे: कक्षा 12 के लिए बोर्ड परीक्षा का नोटिस जोड़ो" : "e.g. Fix the date of Ajatashatru's reign in Ancient History chapter 5" });
+    var errEl = h("p", { class: "err", role: "alert" });
+    app.append(h("h1", {}, L("Orders", "आदेश")), h("p", { class: "soft" }, L("Orders are carried out by the builder on its next run (within 3 hours), and you get a message. For something urgent, the CEO can also ask Claude directly.", "अगले रन में (3 घंटे के अंदर) पूरा होगा।")),
+      h("div", { class: "card" }, [h("label", {}, L("Give an order", "आदेश दीजिए")), text, h("div", { class: "row", style: "margin-top:8px" }, [
+        btn("", "🎤 Speak", "🎤 बोलिए", function () { dictate(text); }),
+        btn("primary", "Send order", "आदेश भेजें", async function () {
+          errEl.textContent = ""; var t = text.value.trim();
+          if (t.length < 8) { errEl.textContent = "Write the order first."; return; }
+          if (!(await confirmBox("Send this order?", t, "Send"))) return;
+          try { await order("order", t); toast("Order sent ✅"); text.value = ""; loadQueue(); } catch (e) { errEl.textContent = e.message; }
+        })]), errEl]));
+
+    /* quick actions */
+    var news = h("input", { maxlength: "150", placeholder: "Headline (one line)" }), newsUrl = h("input", { placeholder: "Official link (https://…) or leave empty" }), newsDays = h("input", { type: "number", min: "1", max: "30", value: "3" });
+    var nTitle = h("input", { maxlength: "60", placeholder: "Notice title" }), nText = h("textarea", { style: "min-height:90px", maxlength: "300", placeholder: "Notice text" });
+    var e2 = h("p", { class: "err", role: "alert" });
+    app.append(h("h2", {}, L("📰 News strip", "📰 न्यूज़ पट्टी")), h("div", { class: "card" }, [news, h("label", { text: "Link" }), newsUrl, h("label", { text: "Show for how many days" }), newsDays,
+      btn("primary", "Add to the news strip", "न्यूज़ पट्टी में जोड़ें", async function () {
+        e2.textContent = ""; var t = news.value.trim(), u = newsUrl.value.trim(), days = Math.min(30, Math.max(1, +newsDays.value || 3));
+        if (t.length < 8) { e2.textContent = "Write the headline."; return; }
+        if (u && !/^https:\/\/[^\s]+$/.test(u)) { e2.textContent = "The link must start with https://"; return; }
+        if (!(await confirmBox("Add this headline?", t, "Add"))) return;
+        var until = new Date(Date.now() + days * 864e5).toISOString().slice(0, 10);
+        try { await editJSON(SITE, "content/ticker.json", [], function (a) { a.unshift({ kind: "news", text: t, url: u, until: until }); return a; }, who() + " added a news strip item"); toast("Added. Live in about 2 minutes ✅"); news.value = newsUrl.value = ""; }
+        catch (e) { e2.textContent = e.message; }
+      })]),
+      h("h2", {}, L("🔔 Notice", "🔔 सूचना")), h("div", { class: "card" }, [nTitle, h("label", { text: "Text" }), nText,
+      btn("primary", "Post notice", "सूचना लगाएँ", async function () {
+        e2.textContent = ""; var t = nTitle.value.trim(), x = nText.value.trim();
+        if (t.length < 4 || x.length < 10) { e2.textContent = "Write a title and some text."; return; }
+        if (!(await confirmBox("Post this notice?", t + ": " + x, "Post"))) return;
+        try { await editJSON(SITE, "content/notices.json", [], function (a) { a.unshift({ id: slugify(t) + "-" + Date.now().toString(36), date: new Date().toISOString().slice(0, 10), title: t, text: x }); return a; }, who() + " posted a notice"); toast("Posted. Live in about 2 minutes ✅"); nTitle.value = nText.value = ""; }
+        catch (e) { e2.textContent = e.message; }
+      })]), e2);
+
+    /* priority */
+    var pSel = h("select", { "aria-label": "Subject to build next" }, subs.filter(function (s) { return !s.ch; }).map(function (s) { return h("option", { value: s.slug, text: DEPTS[s.dept] + " · " + s.name }); }));
+    app.append(h("h2", {}, L("🎯 Build this subject next", "🎯 यह विषय अगला बनाओ")), h("div", { class: "card" }, [pSel, h("div", { style: "margin-top:8px" }, [btn("primary", "Make it next", "अगला बनाओ", async function () {
+      if (!(await confirmBox("Make this next?", pSel.options[pSel.selectedIndex].text, "Yes"))) return;
+      try { await editJSON(SITE, "ops/priority.json", [], function (a) { a = a.filter(function (x) { return x !== pSel.value; }); a.unshift(pSel.value); return a.slice(0, 20); }, who() + ": build " + pSel.value + " next"); toast("Done. It will be built next ✅"); }
+      catch (e) { toast(e.message); }
+    })])]));
+
+    /* one-tap jobs */
+    var jobs = [["quiz", "🧩 Make tomorrow's quiz on a topic", "🧩 कल का क्विज़"], ["hide", "🙈 Hide a subject/chapter (say which)", "🙈 कुछ छुपाओ"], ["show", "👁 Show it again", "👁 फिर दिखाओ"],
+                ["health", "🩺 Site health check", "🩺 साइट जाँच"], ["backup", "💾 Backup to Drive", "💾 बैकअप"], ["demand", "📡 What students want most", "📡 छात्रों की माँग"],
+                ["quality", "🧪 Quality check a subject", "🧪 गुणवत्ता जाँच"], ["launch", "📣 Launch kit for a new subject", "📣 प्रचार सामग्री"], ["new_department", "➕ Propose a new department", "➕ नया विभाग"]];
+    if (!boss()) jobs.push(["undo", "↩️ Undo the last change", ""], ["boost", "🚀 Boost mode (faster for N days)", ""], ["speed", "⏱ Change builder speed", ""]);
+    var jt = h("input", { placeholder: "Details (which subject, topic, how many days…)" });
+    var grid = h("div", { class: "grid" });
+    jobs.forEach(function (j) {
+      grid.appendChild(btn("", j[1], j[2], async function () {
+        if (!(await confirmBox(j[1] + "?", jt.value || "No extra details.", "Send"))) return;
+        try { await order(j[0], jt.value.trim()); toast("Sent ✅ It runs within 3 hours."); jt.value = ""; loadQueue(); } catch (e) { toast(e.message); }
+      }));
+    });
+    app.append(h("h2", {}, L("⚡ One-tap jobs", "⚡ एक टैप काम")), h("div", { class: "card" }, [jt, h("div", { style: "height:10px" }), grid]));
+    var q = h("div", { class: "log" }); app.append(h("h2", {}, L("Waiting orders", "बाकी आदेश")), h("div", { class: "card" }, [q]));
+    async function loadQueue() {
+      q.textContent = "";
+      try {
+        var list = await gh("/repos/" + ADMIN + "/contents/admin/orders?ref=main").catch(function (e) { if (e.status === 404) return []; throw e; });
+        if (!list.length) q.append(h("p", { class: "soft", text: "No waiting orders." }));
+        list.slice(-15).reverse().forEach(function (f) { var m = f.name.match(/^(\d+)-(\w+)-(.+)\.json$/); q.append(h("div", {}, [(m ? m[3] : f.name).replace(/_/g, " ") + " · by " + (m ? m[2] : "?"), h("small", { text: m ? fmt(+m[1]) : "" })])); });
+        var lg = await getFile(ADMIN, "admin/log.json"); var arr = lg.text ? JSON.parse(lg.text) : [];
+        arr.slice(-8).reverse().forEach(function (x) { q.append(h("div", {}, ["✅ " + (x.summary || x.type) + " (" + (x.result || "") + ")", h("small", { text: x.at ? fmt(x.at) : "" })])); });
+      } catch (e) { q.append(h("p", { class: "err", text: e.message })); }
+    }
+    loadQueue();
+  }
+
+  /* ---------------- CONTROL: stop, exam mode, kill switch ---------------- */
+  function viewControl() {
+    var st = S.state;
+    app.append(h("h1", {}, L("Control", "कंट्रोल")));
+    /* STOP */
+    var stopCard = h("div", { class: "card" }, [h("h2", { style: "margin-top:0" }, L("🚨 Automatic runs", "🚨 ऑटोमैटिक काम")),
+      h("p", { class: "soft", text: st.stop ? "Paused by " + (st.stopBy || "?") + " · " + (st.stopAt ? fmt(st.stopAt) : "") + (st.stopUntil ? " · resumes " + fmt(st.stopUntil) : "") : "Running normally." })]);
+    if (!st.stop) stopCard.append(btn("warn big", "⏸ STOP all automatic runs", "⏸ सारे ऑटोमैटिक काम रोकें", async function () {
+      if (!(await confirmBox("Stop all automatic runs?", "The builder and nightly runs will do nothing until the CEO resumes them. The website stays online.", "STOP", "warn"))) return;
+      await setState(function (s) { s.stop = true; s.stopBy = who(); s.stopAt = nowISO(); s.stopUntil = ""; }, "STOP"); toast("Stopped ⏸"); render();
+    }));
+    else if (!boss()) stopCard.append(btn("ok big", "▶ Resume automatic runs", "", async function () {
+      if (!(await confirmBox("Resume?", "Automatic runs start again from the next scheduled time.", "Resume", "ok"))) return;
+      await setState(function (s) { s.stop = false; s.stopUntil = ""; }, "Resume"); toast("Resumed ▶"); render();
+    }));
+    else stopCard.append(h("p", { class: "soft" }, L("Only the CEO can resume.", "दोबारा शुरू सिर्फ़ CEO कर सकते हैं।")));
+    app.append(stopCard);
+    /* exam mode (CEO) */
+    if (!boss()) {
+      var days = h("input", { type: "number", min: "1", max: "30", value: "3", "aria-label": "Days" });
+      app.append(h("div", { class: "card" }, [h("h2", { style: "margin-top:0", text: "📖 Exam mode" }), h("p", { class: "soft", text: "Pause everything for some days; it restarts by itself." }), h("label", { text: "Days" }), days,
+        h("div", { style: "margin-top:8px" }, [btn("primary", "Start exam mode", "", async function () {
+          var n = Math.min(30, Math.max(1, +days.value || 3)), until = new Date(Date.now() + n * 864e5).toISOString();
+          if (!(await confirmBox("Exam mode for " + n + " days?", "Automatic runs pause until " + fmt(until) + ", then restart on their own.", "Start"))) return;
+          await setState(function (s) { s.stop = true; s.stopBy = "CEO (exam mode)"; s.stopAt = nowISO(); s.stopUntil = until; }, "Exam mode"); toast("Exam mode on 📖"); render();
+        })])]));
+    }
+    /* KILL SWITCH */
+    var kc = h("div", { class: "card nuke" }, [h("h2", { style: "margin-top:0" }, L("🔴 Kill switch", "🔴 किल स्विच")),
+      h("p", { class: "soft" }, L(st.offline ? "The website is OFFLINE (by " + st.offlineBy + ", " + fmt(st.offlineAt) + ")." : "Takes the whole website offline in about a minute. Nothing is deleted; the CEO can bring it back exactly as it was.",
+                                   st.offline ? "वेबसाइट बंद है।" : "पूरी वेबसाइट लगभग 1 मिनट में बंद हो जाएगी। कुछ भी डिलीट नहीं होगा।"))]);
+    if (!st.offline) kc.append(btn("danger big", "🔴 Take the website offline", "🔴 वेबसाइट बंद करें", killSwitch));
+    else if (!boss()) kc.append(btn("ok big", "🔁 Bring the website back online", "", bringBack));
+    else kc.append(h("p", { class: "soft" }, L("Only the CEO can bring it back.", "वापस सिर्फ़ CEO चालू कर सकते हैं।")));
+    app.append(kc);
+    /* team (CEO) */
+    if (!boss()) app.append(viewTeam());
+    app.append(h("div", { class: "card" }, [h("p", { class: "soft", text: "Signed in on this device as " + who() + "." }), btn("", "Lock now", "लॉक करें", function () { S.token = ""; lockScreen(); })]));
+  }
+
+  async function killSwitch() {
+    if (!(await confirmBox("Take the whole website offline?", "Every page will show “Prep Library is offline”. All automatic runs stop. Nothing is deleted.", "Take offline", "danger"))) return;
+    try {
+      toast("Taking the website offline…");
+      var ref = await gh("/repos/" + SITE + "/git/ref/heads/main"), head = ref.object.sha;
+      var commit = await gh("/repos/" + SITE + "/git/commits/" + head);
+      var root = await gh("/repos/" + SITE + "/git/trees/" + commit.tree.sha);
+      var keep = root.tree.filter(function (e) { return e.path === "control" || e.path === ".github" || e.path === "admin_app"; });
+      var offline = '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Prep Library is offline</title></head>' +
+        '<body style="margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0a2540;color:#fff;font:18px system-ui,sans-serif;text-align:center;padding:24px"><div><h1 style="font-weight:300">Prep Library is offline</h1><p style="color:#a9c4e2">Please check back later.</p></div></body></html>';
+      var blob = await gh("/repos/" + SITE + "/git/blobs", { method: "POST", body: { content: offline, encoding: "utf-8" } });
+      var marker = await gh("/repos/" + SITE + "/git/blobs", { method: "POST", body: { content: JSON.stringify({ killedBy: who(), at: nowISO(), prevCommit: head }), encoding: "utf-8" } });
+      var tree = await gh("/repos/" + SITE + "/git/trees", { method: "POST", body: { tree: keep.map(function (e) { return { path: e.path, mode: e.mode, type: e.type, sha: e.sha }; })
+        .concat([{ path: "index.html", mode: "100644", type: "blob", sha: blob.sha }, { path: "404.html", mode: "100644", type: "blob", sha: blob.sha }, { path: "OFFLINE.json", mode: "100644", type: "blob", sha: marker.sha }]) } });
+      var c = await gh("/repos/" + SITE + "/git/commits", { method: "POST", body: { message: "KILL SWITCH: website taken offline by " + who(), tree: tree.sha, parents: [head] } });
+      await gh("/repos/" + SITE + "/git/refs/heads/main", { method: "PATCH", body: { sha: c.sha, force: false } });
+      await setState(function (s) { s.offline = true; s.offlineBy = who(); s.offlineAt = nowISO(); s.prevCommit = head; s.stop = true; s.stopBy = who() + " (kill switch)"; s.stopAt = nowISO(); }, "KILL SWITCH");
+      toast("The website is going offline 🔴"); render();
+    } catch (e) { toast("Kill switch failed: " + e.message); }
+  }
+  async function bringBack() {
+    if (!(await confirmBox("Bring the website back?", "Everything returns exactly as it was before the kill switch.", "Bring back", "ok"))) return;
+    try {
+      var prev = S.state.prevCommit; if (!prev) { toast("No saved version found."); return; }
+      var pc = await gh("/repos/" + SITE + "/git/commits/" + prev), ref = await gh("/repos/" + SITE + "/git/ref/heads/main");
+      var c = await gh("/repos/" + SITE + "/git/commits", { method: "POST", body: { message: "Website back online (by CEO)", tree: pc.tree.sha, parents: [ref.object.sha] } });
+      await gh("/repos/" + SITE + "/git/refs/heads/main", { method: "PATCH", body: { sha: c.sha, force: false } });
+      await setState(function (s) { s.offline = false; s.prevCommit = ""; s.stop = false; s.stopUntil = ""; }, "Back online");
+      toast("The website is coming back online 🟢"); render();
+    } catch (e) { toast("Could not bring it back: " + e.message); }
+  }
+
+  /* ---------------- TEAM (CEO): invite / pause Boss ---------------- */
+  function viewTeam() {
+    var key = h("input", { type: "password", autocomplete: "off", placeholder: "Paste the Boss key (github_pat_…)" }), out = h("div");
+    var active = !S.state.boss || S.state.boss.active !== false;
+    return h("div", { class: "card" }, [h("h2", { style: "margin-top:0", text: "👨‍💼 Boss access (your father)" }),
+      h("p", { class: "soft", text: "Create the Boss key on GitHub (see the setup steps), paste it here, and send the link on WhatsApp. Delete the WhatsApp message after he has opened it." }),
+      key, h("div", { class: "row", style: "margin-top:8px" }, [btn("primary", "Make invite link", "", async function () {
+        out.textContent = ""; var k = key.value.trim(); if (!/^github_pat_|^ghp_/.test(k)) { toast("That does not look like a GitHub key."); return; }
+        var link = location.origin + location.pathname + "#invite=" + b64(k).replace(/\+/g, "-").replace(/\//g, "_");
+        out.append(h("p", { class: "soft", text: "Send this link to your father (WhatsApp):" }), h("p", {}, [h("code", { text: link })]),
+          btn("", "Copy link", "", function () { navigator.clipboard.writeText(link).then(function () { toast("Copied ✅"); }, function () { toast("Copy it by long-pressing."); }); }));
+        key.value = "";
+      })]), out,
+      h("p", { class: "soft", style: "margin-top:12px", text: active ? "Boss access is active." : "Boss access is paused." }),
+      active ? btn("", "⏸ Pause Boss access", "", async function () {
+        if (!(await confirmBox("Pause Boss access?", "The Boss app stops working. To cancel the key for good, also delete it on GitHub (Settings → Developer settings → Fine-grained tokens).", "Pause"))) return;
+        await setState(function (s) { s.boss = { active: false }; }, "Pause Boss"); toast("Boss access paused"); render();
+      }) : btn("", "▶ Allow Boss access again", "", async function () { await setState(function (s) { s.boss = { active: true }; }, "Allow Boss"); toast("Boss access allowed"); render(); }),
+      h("p", {}, [h("a", { class: "btn", href: "https://github.com/settings/personal-access-tokens", target: "_blank", rel: "noopener", text: "Manage keys on GitHub ↗" })])]);
+  }
+
+  /* ---------------- DANGER: two-key nuke ---------------- */
+  var nukeTimer = 0;
+  function codeCheck(label) {
+    return new Promise(function (res) {
+      var inp = h("input", { type: "password", inputmode: "numeric", autocomplete: "off", "aria-label": "Your code" }), err = h("p", { class: "err" });
+      var m = h("div", { class: "modal" }, [h("div", { class: "card" }, [h("h2", { text: label }), h("p", { class: "soft", text: "Enter your code to confirm." }), inp, err,
+        h("div", { class: "row", style: "margin-top:10px" }, [btn("danger", "Confirm", "पुष्टि करें", async function () {
+          try { await openKey(inp.value); m.remove(); res(true); } catch (e) { err.textContent = "Wrong code."; }
+        }), btn("", "Cancel", "रद्द करें", function () { m.remove(); res(false); })])])]);
+      document.body.appendChild(m); inp.focus();
+    });
+  }
+  function approvalValid(n) { return n && n.approvedAt && !n.cancelledAt && (Date.now() - new Date(n.approvedAt)) < NUKE_APPROVAL_HOURS * 3600e3; }
+  async function viewDanger() {
+    await readState().catch(function () {});
+    var n = (S.state && S.state.nuke) || {}, armed = approvalValid(n) && n.armedAt && !n.cancelledAt;
+    app.append(h("h1", {}, L("☢️ Danger zone", "☢️ ख़तरा")), h("p", { class: "soft" }, L("Destroys the whole website and all its content forever. Needs two keys: the Boss approves first, then the CEO gives the final order. Either of you can cancel during the 10-minute countdown.",
+      "पूरी वेबसाइट हमेशा के लिए नष्ट हो जाएगी। पहले बॉस मंज़ूरी देंगे, फिर CEO अंतिम आदेश देंगे। 10 मिनट के अंदर कोई भी रोक सकता है।")));
+    var card = h("div", { class: "card nuke" });
+    app.append(card);
+    card.append(h("p", {}, ["Boss approval: ", h("b", { text: approvalValid(n) ? "✅ given by Boss · " + fmt(n.approvedAt) + " (valid 24 hours)" : "❌ not given" })]));
+    if (armed) {
+      var cd = h("div", { class: "count", text: "--:--" }); card.append(h("p", {}, L("☢️ COUNTDOWN RUNNING", "☢️ उलटी गिनती चल रही है")), cd,
+        btn("ok big", "✋ CANCEL DESTRUCTION", "✋ नष्ट करना रोकें", async function () { await setState(function (s) { s.nuke.cancelledAt = nowISO(); s.nuke.armedAt = ""; }, "Nuke cancelled"); toast("Cancelled. Nothing was destroyed."); render(); }));
+      var end = new Date(n.armedAt).getTime() + NUKE_MINUTES * 60e3;
+      clearInterval(nukeTimer);
+      nukeTimer = setInterval(async function () {
+        if (S.tab !== "danger") { clearInterval(nukeTimer); return; }
+        var left = Math.max(0, Math.round((end - Date.now()) / 1000)); cd.textContent = Math.floor(left / 60) + ":" + String(left % 60).padStart(2, "0");
+        if (left % 15 === 0) { await readState().catch(function () {}); if (!S.state.nuke || S.state.nuke.cancelledAt || !S.state.nuke.armedAt) { clearInterval(nukeTimer); toast("Destruction was cancelled."); render(); return; } }
+        if (left === 0 && !boss()) { clearInterval(nukeTimer); executeNuke(); }
+      }, 1000);
+      if (!boss()) card.append(h("p", { class: "soft", text: "Keep this screen open. When the countdown ends, everything is deleted." }));
+      return;
+    }
+    if (boss()) {
+      if (!approvalValid(n)) card.append(btn("danger big", "☢️ Approve destruction", "☢️ नष्ट करने की मंज़ूरी दें", async function () {
+        if (!(await confirmBox("Approve destroying Prep Library?", "Your approval lasts 24 hours. Nothing happens unless the CEO also gives the final order.", "Approve", "danger"))) return;
+        if (!(await codeCheck("Approve destruction"))) return;
+        await setState(function (s) { s.nuke = { approvedBy: "Boss", approvedAt: nowISO(), armedAt: "", cancelledAt: "" }; }, "Nuke approved by Boss"); toast("Approval given ☢️"); render();
+      }));
+      else card.append(btn("", "Withdraw my approval", "मंज़ूरी वापस लें", async function () { await setState(function (s) { s.nuke.cancelledAt = nowISO(); }, "Nuke approval withdrawn"); render(); }));
+      return;
+    }
+    /* CEO */
+    if (!approvalValid(n)) { card.append(h("p", { class: "soft", text: "🔒 Locked. The Boss must approve first (from his app)." })); return; }
+    var phrase = h("input", { placeholder: "Type " + NUKE_PHRASE, autocomplete: "off" }), backup = h("input", { type: "checkbox", id: "bk" });
+    card.append(h("label", { text: "Type the words exactly:" }), phrase, h("p", { class: "row", style: "margin-top:10px" }, [backup, h("label", { for: "bk", style: "margin:0", text: "Download a backup of the website to this device first" })]),
+      btn("danger big", "☢️ FINAL ORDER: start the 10-minute countdown", "", async function () {
+        if (phrase.value.trim() !== NUKE_PHRASE) { toast("Type the words exactly."); return; }
+        if (!(await codeCheck("Final order"))) return;
+        if (backup.checked) window.open("https://github.com/" + SITE + "/archive/refs/heads/main.zip", "_blank", "noopener");
+        await setState(function (s) { s.nuke.armedAt = nowISO(); s.nuke.cancelledAt = ""; }, "NUKE armed by CEO"); render();
+      }));
+  }
+  async function executeNuke() {
+    app.textContent = ""; app.append(h("h1", { text: "☢️ Destroying…" }));
+    var res = [];
+    for (var repo of [SITE, ADMIN]) {
+      try { await gh("/repos/" + repo, { method: "DELETE" }); res.push("✅ Deleted " + repo); }
+      catch (e) { res.push("❌ " + repo + ": " + e.message + (e.status === 403 ? " (the CEO key needs the Administration permission)" : "")); }
+    }
+    app.append(h("div", { class: "card" }, res.map(function (r) { return h("p", { text: r }); })),
+      h("p", { class: "soft", text: "Also delete the scheduled tasks in Claude, the Prep Library files in Google Drive, and the Google Form, and delete both keys on GitHub." }));
+    store("pla-key", null);
+  }
+
+  window.addEventListener("hashchange", function () { if (/^#invite=/.test(location.hash)) start(); });
+  start();
+})();

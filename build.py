@@ -42,7 +42,7 @@ FILES = os.path.join(ROOT, "files")
 STATIC = os.path.join(ROOT, "static")
 OUT = ROOT  # GitHub Pages serves the repository root
 GENERATED = ["index.html", "404.html", "assets", "notes", "subjects", "school", "departments", "law", "mbbs", "personality", "subjects.json", "search", "feedback", "about", "privacy", "quiz", "notices", "search-index.json",
-             "quizzes.json", "notices.json", "boards", "pyq", "my-study", "global", "languages", "terms", "progress",
+             "quizzes.json", "notices.json", "boards", "pyq", "my-study", "global", "languages", "terms", "progress", "control",
              "manifest.webmanifest", "sw.js",
              "sitemap.xml", "robots.txt", ".nojekyll"]
 
@@ -100,10 +100,16 @@ ID_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 
 # --------------------------------------------------------------------------- content
 
+HIDDEN = set()
+
+
 def load_config():
     with open(os.path.join(ROOT, "config.json"), encoding="utf-8") as f:
         cfg = json.load(f)
     cfg["base_url"] = cfg["base_url"].rstrip("/")
+    HIDDEN.clear()
+    HIDDEN.update(s["slug"] for s in cfg["subjects"] if s.get("hidden"))   # hidden from the admin app: kept, not built
+    cfg["subjects"] = [s for s in cfg["subjects"] if not s.get("hidden")]
     cfg["subject_map"] = {s["slug"]: s for s in cfg["subjects"]}
     fill_school_feel(cfg)
     return cfg
@@ -1088,6 +1094,8 @@ def load_chapters(cfg):
         folder = os.path.join(base, subj)
         if not os.path.isdir(folder):
             continue
+        if subj in HIDDEN:
+            continue
         if subj not in cfg["subject_map"]:
             problems.append(f"content/chapters/{subj}: no such subject in config.json")
             continue
@@ -2006,7 +2014,7 @@ def build(check=False):
                 h.update(f.read())
     ASSET_V = h.hexdigest()[:10]
     cfg = load_config()
-    entries = load_entries()
+    entries = [e for e in load_entries() if e["subject"] not in HIDDEN]
     REVIEWS = load_reviews()
     problems = validate(cfg, entries)
 
@@ -2018,6 +2026,7 @@ def build(check=False):
         elif os.path.exists(path):
             os.remove(path)
     shutil.copytree(STATIC, os.path.join(OUT, "assets"))
+    shutil.copytree(os.path.join(ROOT, "admin_app"), os.path.join(OUT, "control"))   # private admin app (powerless without a key)
     open(os.path.join(OUT, ".nojekyll"), "w").close()
 
     CHAPTERS.clear()
