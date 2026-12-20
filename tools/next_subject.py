@@ -1,4 +1,5 @@
-"""Prints the next subject that has no chapters yet, rotating through departments.
+"""Prints the next subject that has no chapters yet. Priority (owner, 20 Dec 2026): School first for the Feb 2027 boards
+(Class 10 and 12, then 11, then 9), then UPSC, Law, MBBS, Personality, each department finished in turn.
 --count prints how many subjects still have no chapters.
 --claim also records the subject in ops/claims.json (commit and push that file at once), so an overlapping
 run picks a different subject. Claims older than 4 hours are ignored."""
@@ -18,15 +19,16 @@ if "--count" in sys.argv:
     print(remaining); sys.exit()
 if not remaining:
     print("ALL DONE"); sys.exit()
-# department whose share of finished subjects is lowest goes next (keeps all departments moving together)
-def share(d):
-    total = sum(1 for s in cfg["subjects"] if s.get("dept", "upsc") == d)
-    return (total - len(todo[d])) / total if total else 1
-cands = [d for d in order if avail[d]]
-if not cands:
+KLASS_RANK = {"10": 0, "12": 0, "11": 1, "9": 2}
+queue = []
+for d in order:
+    subs = [x for x in cfg["subjects"] if x.get("dept", "upsc") == d]
+    if d == "school":
+        subs = sorted(subs, key=lambda x: KLASS_RANK.get(str(x.get("klass")), 3))  # stable: keeps config order inside a class
+    queue += [x["slug"] for x in subs if x["slug"] not in done and x["slug"] not in fresh]
+if not queue:
     print("ALL CLAIMED"); sys.exit()
-d = min(cands, key=lambda d: (share(d), order.index(d)))
-pick = avail[d][0]
+pick = queue[0]
 if "--claim" in sys.argv:
     claims[pick] = time.time()
     json.dump(claims, open(cpath, "w"), indent=1)
