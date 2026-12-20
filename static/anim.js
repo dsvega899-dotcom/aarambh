@@ -36,7 +36,7 @@
     e.preventDefault(); e.stopImmediatePropagation();
     a.classList.add("is-flip");
     var sm = /\/subjects\/([^\/]+)\/$/.exec(u.pathname);
-    if (sm) { setTimeout(function () { zombie(u.href, sm[1], a); }, 420); return; }
+    if (sm) { var cx0 = e.clientX, cy0 = e.clientY; setTimeout(function () { zombie(u.href, sm[1], a, cx0, cy0); }, 420); return; }
     setTimeout(function () { document.body.classList.add("is-leaving"); }, 380);
     setTimeout(function () { location.href = u.href; }, 560);
   }, true);
@@ -59,18 +59,46 @@
     '<ellipse cx="126" cy="77" rx="7" ry="5" transform="rotate(5 126 166)"/><ellipse cx="148" cy="100" rx="6" ry="5" transform="rotate(14 147 172)"/></g>' +
     '<path d="M84 200 q10 8 22 0 M120 188 l14 10 M124 200 l6 -8 M90 220 l4 6" stroke="#2c3a26" stroke-width="2" fill="none" stroke-linecap="round"/>' +
     '<circle cx="138" cy="226" r="6" fill="#5b7a3c" opacity=".8"/></g></svg>';
-  function zombie(href, slug, card) {
+  function zombie(href, slug, card, px, py) {
     try { sessionStorage.removeItem("pl-intro-" + slug); } catch (er) {}
     var r = card.getBoundingClientRect();
+    if (!px && !py) { px = r.left + r.width / 2; py = r.top + r.height / 2; }
+    var W = innerWidth, H = innerHeight;
     var z = el("div", "zb"); z.setAttribute("aria-hidden", "true");
-    z.style.setProperty("--x", (r.left + r.width / 2) + "px"); z.style.setProperty("--y", (r.top + r.height / 2) + "px");
-    z.innerHTML = '<div class="zb-dark"></div><div class="zb-fog"></div><div class="zb-crack"></div><div class="zb-wrap">' + HAND + '</div><div class="zb-black"></div>';
+    z.style.setProperty("--x", px + "px"); z.style.setProperty("--y", py + "px");
+    z.innerHTML = '<div class="zb-dark"></div><div class="zb-fog"></div><div class="zb-target"></div><div class="zb-crack"></div><div class="zb-wrap">' + HAND + '</div><div class="zb-black"></div>';
     document.body.appendChild(z);
-    requestAnimationFrame(function () { z.classList.add("s1"); });            // darkness spreads from the panel
-    setTimeout(function () { z.classList.add("s2"); }, 420);                 // the hand rises
-    setTimeout(function () { z.classList.add("s3"); }, 1250);                // it grabs and pulls
-    setTimeout(function () { z.classList.add("s4"); }, 1650);                // blackout
-    setTimeout(function () { location.href = href; }, 1850);
+    var wrap = z.querySelector(".zb-wrap"), fingers = z.querySelector(".zb-fingers"), crack = z.querySelector(".zb-crack");
+    var hw = Math.min(W * .46, 260), hh = hw * 420 / 220;
+    /* hand position = where its palm centre is, as a translate from the bottom-centre resting point */
+    function at(x, y, rot, sc) { return "translate(" + (x - W / 2) + "px," + (y - (H - hh * .45) - hh * .48) + "px) rotate(" + (rot || 0) + "deg) scale(" + (sc || 1) + ")"; }
+    var restY = H - hh * .42, tx = Math.min(W - hw * .35, Math.max(hw * .35, px)), ty = Math.max(hh * .25, Math.min(H - hh * .2, py));
+    requestAnimationFrame(function () { z.classList.add("s1"); });                       // the room goes dark
+    setTimeout(function () {                                                               // the hand rises and starts searching
+      z.classList.add("s2");
+      wrap.animate([
+        { transform: at(W / 2, H + hh * .6, 8) },
+        { transform: at(W / 2, restY, -4), offset: .18 },
+        { transform: at(W * .28, restY - H * .08, -18), offset: .38 },
+        { transform: at(W * .72, restY - H * .12, 16), offset: .6 },
+        { transform: at(W * .45, restY - H * .05, -6), offset: .74 },
+        { transform: at(tx, ty, 0, 1.08), offset: 1 }
+      ], { duration: 2300, easing: "ease-in-out", fill: "forwards" });
+      fingers.animate([{ transform: "rotate(0)" }, { transform: "rotate(-5deg) scale(1.03)" }, { transform: "rotate(4deg) scale(.98)" }, { transform: "rotate(0)" }],
+        { duration: 420, iterations: 5, easing: "ease-in-out" });
+    }, 450);
+    setTimeout(function () { z.classList.add("s-found"); }, 2650);                       // it finds you
+    setTimeout(function () {                                                               // grab
+      fingers.animate([{ transform: "scale(1,1)" }, { transform: "scale(.92,.72)" }], { duration: 220, fill: "forwards", easing: "ease-in" });
+      z.classList.add("s3");
+    }, 2900);
+    setTimeout(function () {                                                               // and pull you down inside
+      z.classList.add("s4");
+      wrap.animate([{ transform: at(tx, ty, 0, 1.08) }, { transform: at(W / 2, H * .35, 0, 3.2), offset: .35 }, { transform: at(W / 2, H + hh * 2.5, 0, 4) }],
+        { duration: 700, easing: "cubic-bezier(.6,0,.9,.5)", fill: "forwards" });
+    }, 3150);
+    setTimeout(function () { z.classList.add("s5"); }, 3650);
+    setTimeout(function () { location.href = href; }, 3850);
   }
   window.addEventListener("pageshow", function () { document.querySelectorAll(".zb").forEach(function (n) { n.remove(); }); });
   window.addEventListener("pageshow", function () { document.querySelectorAll(".is-flip").forEach(function (n) { n.classList.remove("is-flip"); }); });
