@@ -3322,6 +3322,14 @@
       "icon": "🌱",
       "path": "personality/",
       "blurb": "Communication, interviews, leadership, focus and wellbeing, for every student."
+    },
+    {
+      "key": "global",
+      "name": "Global Scholars Desk",
+      "long": "Global Scholars Desk",
+      "icon": "🌍",
+      "path": "global/",
+      "blurb": "Learning beyond borders: sciences, maths, business, world affairs, English and life skills for students in any country."
     }
   ]
 }

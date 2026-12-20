@@ -21,6 +21,8 @@
           return level.track !== "entrance" || s.group === "Entrance and judiciary" || ENTRANCE.indexOf(s.slug) >= 0;
         case "mbbs":
           return s.dept === "mbbs" && (!level.phase || s.group.indexOf("Phase " + level.phase) === 0);
+        case "global":
+          return !!s.gl;
         default:
           return s.dept === level.dept;
       }
@@ -33,6 +35,7 @@
     if (l.dept === "law") return "⚖️ Law · " + (l.track === "entrance" ? "CLAT & Judiciary" : "LLB");
     if (l.dept === "mbbs") return "🩺 MBBS · Phase " + l.phase;
     if (l.dept === "personality") return "🌱 Personality Development";
+    if (l.dept === "global") return "🌍 Global Scholars";
     return "📚 Choose level";
   }
   window.PrepLevel = { get: get, filter: filter, label: label };
@@ -46,7 +49,8 @@
     { t: "UPSC", i: "🏛️", s: "Civil Services · GS · CSAT · optionals", go: { dept: "upsc" } },
     { t: "Law", i: "⚖️", s: "LLB · CLAT · Judiciary", next: "law" },
     { t: "MBBS", i: "🩺", s: "Phase 1 · 2 · 3", next: "mbbs" },
-    { t: "Personality Development", i: "🌱", s: "Communication · interviews · focus", go: { dept: "personality" } }
+    { t: "Personality Development", i: "🌱", s: "Communication · interviews · focus", go: { dept: "personality" } },
+    { t: "Global Scholars Desk", i: "🌍", s: "For students in any country", go: { dept: "global" } }
   ];
   function streams(k) {
     return [["Science PCM", "⚛️", "Physics · Chemistry · Maths"], ["Science PCB", "🧬", "Physics · Chemistry · Biology"],

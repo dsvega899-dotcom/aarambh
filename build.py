@@ -41,7 +41,7 @@ FILES = os.path.join(ROOT, "files")
 STATIC = os.path.join(ROOT, "static")
 OUT = ROOT  # GitHub Pages serves the repository root
 GENERATED = ["index.html", "404.html", "assets", "notes", "subjects", "school", "departments", "law", "mbbs", "personality", "subjects.json", "search", "feedback", "about", "privacy", "quiz", "notices", "search-index.json",
-             "quizzes.json", "notices.json", "boards", "pyq", "my-study",
+             "quizzes.json", "notices.json", "boards", "pyq", "my-study", "global",
              "manifest.webmanifest", "sw.js",
              "sitemap.xml", "robots.txt", ".nojekyll"]
 
@@ -518,13 +518,14 @@ def build_home(cfg, entries):
     dcount = {}
     for s_ in cfg["subjects"]:
         dcount[s_.get("dept", "upsc")] = dcount.get(s_.get("dept", "upsc"), 0) + 1
+    dcount["global"] = sum(1 for x in GLOBAL_OF if x in cfg["subject_map"])
     dept_cards = "".join(
         f'<a class="dept-card" href="{root}{d["path"]}"><span class="dept-ico" aria-hidden="true">{d["icon"]}</span>'
         f'<b>{ESC(d["long"])}</b><small>{ESC(d["blurb"])}</small><em>{dcount.get(d["key"],0)} subjects →</em></a>' for d in cfg["departments"])
     body = f"""<section class="hero hero--calm hero--orbit">
   {orbit}
   <div class="wrap hero-in">
-    <p class="eyebrow">School · UPSC · Law · MBBS · Personality</p>
+    <p class="eyebrow">School · UPSC · Law · MBBS · Personality · Global</p>
     <h1 class="hero-title"><span>A quiet place to read,</span> <span><em>revise and return.</em></span></h1>
     <p class="hero-sub">Detailed notes and important questions for {len(cfg["subjects"])} subjects, from Class 9 to UPSC, law and MBBS. Free to read and download.</p>
     <form class="hero-search" action="{root}search/" role="search">
@@ -600,6 +601,23 @@ def build_home(cfg, entries):
 
 STREAMS = ["Science PCM", "Science PCB", "Commerce", "Humanities"]
 
+# Global Scholars Desk: subjects useful in any country, cross-listed from the other departments (no copies).
+GLOBAL = {
+    "Sciences and Maths": ["c11-physics", "c12-physics", "c11-chemistry", "c12-chemistry", "c11-maths", "c12-maths", "c11-biology", "c12-biology",
+                           "c11-computer-science", "c12-computer-science", "c11-artificial-intelligence", "c12-artificial-intelligence",
+                           "c11-data-science", "c12-data-science", "c11-biotechnology", "c12-biotechnology"],
+    "Business and Economics": ["c11-accountancy", "c12-accountancy", "c11-business-studies", "c12-business-studies", "c11-economics", "c12-economics",
+                               "c11-entrepreneurship", "c12-entrepreneurship", "c11-financial-market-management", "c12-financial-market-management",
+                               "c11-marketing", "c12-marketing"],
+    "World and Society": ["world-history", "international-relations", "geography", "environment-ecology", "science-technology",
+                          "sociology", "psychology", "ethics", "c11-psychology", "c12-psychology", "c11-mass-media-studies", "c12-mass-media-studies"],
+    "English and Life Skills": ["c11-english", "c12-english", "essay", "csat-comprehension", "csat-reasoning", "csat-quant",
+                                "pd-communication", "pd-public-speaking", "pd-interview", "pd-group-discussion", "pd-time-management",
+                                "pd-goal-setting", "pd-emotional-intelligence", "pd-leadership", "pd-critical-thinking", "pd-stress-management",
+                                "pd-etiquette", "pd-career-planning"],
+}
+GLOBAL_OF = {slug: g for g, slugs in GLOBAL.items() for slug in slugs}
+
 
 def build_school(cfg, entries):
     root = "../"
@@ -640,6 +658,12 @@ def build_school(cfg, entries):
                 body=body, depth=1, body_class="is-school", scripts=("school.js?v=" + ASSET_V,))
 
 
+GLOBAL_NOTE = ('<div class="gl-note"><p><b>🌍 Welcome, global scholar.</b> These subjects work in any country: the science, maths, '
+               'business and world affairs are the same everywhere, and every chapter has notes, diagrams, video solutions and practice questions in clear English.</p>'
+               '<p class="foot-small">Some subjects follow India\'s CBSE syllabus, so a few chapters may be ordered differently from your school\'s course. '
+               'Topics that are only about India are labelled as such. Subjects with "Notes coming soon" are being added every hour.</p></div>')
+
+
 def build_dept_page(cfg, entries, key):
     root = "../"
     d = next(x for x in cfg["departments"] if x["key"] == key)
@@ -647,9 +671,13 @@ def build_dept_page(cfg, entries, key):
     for e in entries:
         counts[e["subject"]] = counts.get(e["subject"], 0) + 1
     groups = {}
-    for s in cfg["subjects"]:
-        if s.get("dept") == key:
-            groups.setdefault(s["group"], []).append(s)
+    if key == "global":
+        for g, slugs in GLOBAL.items():
+            groups[g] = [cfg["subject_map"][x] for x in slugs if x in cfg["subject_map"]]
+    else:
+        for s in cfg["subjects"]:
+            if s.get("dept") == key:
+                groups.setdefault(s["group"], []).append(s)
     chips = ('<div class="stream-chips dept-chips" role="group" aria-label="Filter"><button type="button" class="is-on" data-group="">All</button>'
              + "".join(f'<button type="button" data-group="{ESC(g)}">{ESC(g)}</button>' for g in groups) + "</div>") if len(groups) > 1 else ""
     blocks = []
@@ -664,6 +692,7 @@ def build_dept_page(cfg, entries, key):
   <p class="eyebrow">Department · {n} subjects</p>
   <h1>{d["icon"]} {ESC(d["long"])}</h1>
   <p class="lede">{ESC(d["blurb"])}</p>
+  {GLOBAL_NOTE if key == "global" else ""}
   {chips}
 </div>
 <div class="wrap dept-body">{''.join(blocks)}</div>'''
@@ -676,13 +705,14 @@ def build_departments(cfg, entries):
     counts = {}
     for s in cfg["subjects"]:
         counts[s.get("dept", "upsc")] = counts.get(s.get("dept", "upsc"), 0) + 1
+    counts["global"] = sum(1 for x in GLOBAL_OF if x in cfg["subject_map"])
     cards = "".join(
         f'<a class="dept-card" href="{root}{d["path"]}"><span class="dept-ico" aria-hidden="true">{d["icon"]}</span>'
         f'<b>{ESC(d["long"])}</b><small>{ESC(d["blurb"])}</small><em>{counts.get(d["key"],0)} subjects →</em></a>' for d in cfg["departments"])
     body = f'''<div class="wrap page-head">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>Departments</span></nav>
   <h1>Departments</h1>
-  <p class="lede">{len(cfg["subjects"])} subjects across school, UPSC, law, MBBS and personality development. Pick where you study, or explore any department.</p>
+  <p class="lede">{len(cfg["subjects"])} subjects across school, UPSC, law, MBBS, personality development and the Global Scholars Desk. Pick where you study, or explore any department.</p>
   <p><button class="btn" type="button" data-open-level>📚 Choose my level</button></p>
 </div>
 <div class="wrap"><div class="dept-grid">{cards}</div></div>'''
@@ -1740,8 +1770,8 @@ def build(check=False):
     write("subjects.json", json.dumps([{
         "slug": s["slug"], "name": s["name"], "short": s.get("short", s["name"]), "icon": FEEL.get(s["slug"], ("📚",))[0],
         "color": s.get("color", "#ff9f1c"), "dept": s.get("dept", "upsc"), "group": s["group"], "klass": s.get("klass", ""),
-        "streams": s.get("streams", []), "n": counts_all.get(s["slug"], 0), "ch": len(CHAPTERS.get(s["slug"], []))} for s in cfg["subjects"]], ensure_ascii=False))
-    for key in ("law", "mbbs", "personality"):
+        "streams": s.get("streams", []), "n": counts_all.get(s["slug"], 0), "ch": len(CHAPTERS.get(s["slug"], [])), "gl": GLOBAL_OF.get(s["slug"], "")} for s in cfg["subjects"]], ensure_ascii=False))
+    for key in ("law", "mbbs", "personality", "global"):
         write(key + "/index.html", build_dept_page(cfg, entries, key))
     for s in cfg["subjects"]:
         write("subjects/%s/index.html" % s["slug"], build_subject(cfg, s, entries))
@@ -1790,7 +1820,7 @@ def build(check=False):
     write("search-index.json", json.dumps(index, ensure_ascii=False))
 
     today = dt.date.today().isoformat()
-    urls = [("", today), ("subjects/", today), ("school/", today), ("departments/", today), ("law/", today), ("mbbs/", today), ("personality/", today), ("search/", today), ("feedback/", today), ("about/", today), ("privacy/", today), ("quiz/", today), ("notices/", today), ("boards/", today), ("pyq/", today)]
+    urls = [("", today), ("subjects/", today), ("school/", today), ("departments/", today), ("law/", today), ("mbbs/", today), ("personality/", today), ("global/", today), ("search/", today), ("feedback/", today), ("about/", today), ("privacy/", today), ("quiz/", today), ("notices/", today), ("boards/", today), ("pyq/", today)]
     urls += [("boards/%s/" % b, today) for b in BOARD_PAPERS]
     urls += [("subjects/%s/" % s["slug"], today) for s in cfg["subjects"]]
     urls += [("notes/%s/" % e["id"], e["updated"] or e["date"]) for e in entries]
