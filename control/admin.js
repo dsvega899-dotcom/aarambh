@@ -146,12 +146,12 @@
                                         "अपना एक कोड चुनिए जो आपको याद रहे, फिर इस ऐप को होम स्क्रीन पर जोड़िए।")
                                     : ["Paste your CEO key from GitHub (the setup steps tell you how). It stays only on this device, locked with your code."]),
       isBoss ? null : h("label", { text: "Your GitHub key" }), isBoss ? null : tokenIn,
-      h("label", {}, L("Your code (4 or more digits is safer)", "आपका कोड")), code1, code2, errEl,
+      h("label", {}, L("Your code (4 to 8 digits)", "आपका कोड (4 से 8 अंक)")), code1, code2, errEl,
       btn("primary big", isBoss ? "Save and open" : "Connect and save", "सेव करें और खोलें", async function () {
         errEl.textContent = "";
         var tok = isBoss ? unb64(inviteToken.replace(/-/g, "+").replace(/_/g, "/")) : tokenIn.value.trim();
         if (!tok) { errEl.textContent = "Paste your GitHub key first."; return; }
-        if (!/^\d{2,8}$/.test(code1.value)) { errEl.textContent = "Your code must be 2 to 8 digits."; return; }
+        if (!/^\d{4,8}$/.test(code1.value)) { errEl.textContent = "Your code must be 4 to 8 digits."; return; }
         if (code1.value !== code2.value) { errEl.textContent = "The two codes are different."; return; }
         S.token = tok;
         try {
@@ -172,8 +172,9 @@
   function lockScreen() {
     app.textContent = "";
     var rec = JSON.parse(load("pla-key") || "{}"); S.role = rec.role || "ceo";
-    var code = "", dots = h("p", { class: "clock", style: "text-align:center;letter-spacing:12px", text: "" }), errEl = h("p", { class: "err", role: "alert", style: "text-align:center" });
-    function draw() { dots.textContent = code.replace(/./g, "•") || "–"; }
+    var code = "", dots = h("div", { class: "dots", "aria-live": "polite" }), errEl = h("p", { class: "err", role: "alert", style: "text-align:center" });
+    function draw() { dots.textContent = ""; var n = Math.max(4, code.length); for (var i = 0; i < n; i++) dots.appendChild(h("i", { class: i < code.length ? "on" : "" })); dots.setAttribute("aria-label", code.length + " digits entered"); }
+    function shake() { dots.classList.remove("shake"); void dots.offsetWidth; dots.classList.add("shake"); if (navigator.vibrate) navigator.vibrate(120); }
     async function tryOpen() {
       var fails = +(load("pla-fails") || 0), until = +(load("pla-wait") || 0);
       if (Date.now() < until) { errEl.textContent = "Too many tries. Wait " + Math.ceil((until - Date.now()) / 1000) + " seconds."; code = ""; draw(); return; }
@@ -182,7 +183,7 @@
       } catch (e) {
         fails++; store("pla-fails", String(fails));
         if (fails >= 5) store("pla-wait", String(Date.now() + Math.min(3600, 30 * Math.pow(2, fails - 5)) * 1000));
-        errEl.textContent = "Wrong code."; code = ""; draw();
+        errEl.textContent = "Wrong code."; code = ""; draw(); shake();
       }
     }
     var keys = h("div", { class: "keys" });
@@ -194,11 +195,12 @@
       } } }, [k]));
     });
     draw();
-    app.append(h("h1", { style: "text-align:center" }, L(S.role === "boss" ? "PL Admin · Boss" : "PL Admin · CEO", S.role === "boss" ? "अपना कोड डालिए" : "")),
-      h("p", { class: "soft", style: "text-align:center", text: "Enter your code" }), dots, errEl, keys,
+    app.append(h("div", { class: "lock" }, [h("div", { class: "avatar", "aria-hidden": "true", text: S.role === "boss" ? "👨‍💼" : "👑" }),
+      h("h1", {}, L(S.role === "boss" ? "Welcome back, Boss" : "Welcome back, CEO", S.role === "boss" ? "अपना कोड डालिए" : "")),
+      h("p", { class: "soft", text: "Enter your code to open PL Admin" }), dots, errEl, keys,
       h("p", { style: "text-align:center;margin-top:24px" }, [btn("", "Forget this device", "यह फ़ोन भूल जाएँ", async function () {
         if (await confirmBox("Forget this device?", "The key is removed from this phone. You will need a new invite or key to set it up again.", "Forget", "danger")) forget();
-      })]));
+      })])]));
   }
 
   /* ---------------- main shell ---------------- */
@@ -233,7 +235,7 @@
     else if (st.stop) status = h("span", { class: "pill p-warn", text: "⏸ Automatic runs paused" + (st.stopUntil ? " until " + fmt(st.stopUntil) : "") });
     else status = h("span", { class: "pill p-ok", text: "🟢 All systems running" });
     var ringFg = h("circle", { class: "fg", cx: "60", cy: "60", r: "50" });
-    var ring = h("div", { class: "ring" }); ring.innerHTML = '<svg viewBox="0 0 120 120" aria-hidden="true"><circle class="bg" cx="60" cy="60" r="50"/></svg>';
+    var ring = h("div", { class: "ring" }); ring.innerHTML = '<svg viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="plg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset=".5" stop-color="#6366f1"/><stop offset="1" stop-color="#38bdf8"/></linearGradient></defs><circle class="bg" cx="60" cy="60" r="50"/></svg>';
     ring.querySelector("svg").appendChild(document.createElementNS("http://www.w3.org/2000/svg", "circle"));
     var fg = ring.querySelector("svg circle:last-child"); fg.setAttribute("class", "fg"); fg.setAttribute("cx", "60"); fg.setAttribute("cy", "60"); fg.setAttribute("r", "50");
     var pct = h("b", { text: "–" }); ring.appendChild(h("div", {}, [pct, h("span", { text: "complete" })]));
@@ -241,8 +243,8 @@
     var clock = h("div", { class: "clock", text: "--:--:--" });
     var depts = h("div"), log = h("div", { class: "log" }, [h("p", { class: "soft", text: "Loading…" })]);
     app.append(
-      h("div", { class: "row", style: "justify-content:space-between" }, [h("div", {}, [h("p", { class: "soft", text: who() === "Boss" ? "Boss · बॉस" : "CEO" }), h("h1", { text: "Prep Library" })]), status]),
-      h("div", { class: "card row" }, [ring, h("div", {}, [doneEl, h("p", { class: "soft" }, L("Next subject starts in", "अगला विषय शुरू होगा")), clock, nextEl])]),
+      h("div", { class: "row", style: "justify-content:space-between" }, [h("div", {}, [h("span", { class: "role", text: who() === "Boss" ? "👨‍💼 Boss · बॉस" : "👑 CEO" }), h("h1", { text: "Prep Library" })]), status]),
+      h("div", { class: "card row hero" }, [ring, h("div", {}, [doneEl, h("p", { class: "soft" }, L("Next subject starts in", "अगला विषय शुरू होगा")), clock, nextEl])]),
       h("h2", {}, L("Departments", "विभाग")), depts,
       h("h2", {}, L("Latest activity", "हाल की गतिविधि")), h("div", { class: "card" }, [log]),
       h("p", {}, [h("a", { class: "btn", href: SITE_URL, target: "_blank", rel: "noopener" }, L("Open the website ↗", "वेबसाइट खोलें ↗"))])
@@ -264,7 +266,7 @@
       order_.forEach(function (d) {
         var all = subs.filter(function (s) { return s.dept === d; }), dn = all.filter(function (s) { return s.ch > 0; }).length;
         var bar = h("div", { class: "bar" }, [h("i", { style: "width:" + Math.max(all.length ? dn / all.length * 100 : 0, dn ? 2 : 0) + "%" })]);
-        depts.appendChild(h("div", { class: "card", style: "padding:12px 14px" }, [h("div", { class: "row", style: "justify-content:space-between" }, [h("b", { text: DEPTS[d] }), h("span", { class: "soft", text: dn + " / " + all.length })]), bar]));
+        depts.appendChild(h("div", { class: "card dept" }, [h("div", { class: "row", style: "justify-content:space-between" }, [h("b", { text: DEPTS[d] }), h("span", { class: "soft", text: dn + " / " + all.length })]), bar]));
       });
       var commits = await gh("/repos/" + SITE + "/commits?per_page=12");
       log.textContent = "";
