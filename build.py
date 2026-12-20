@@ -430,7 +430,7 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
   <div class="foot-in">
     <p class="foot-name">{ESC(cfg['site_name'])}</p>
     <p>{ESC(cfg['tagline'])}. Free to read, download and share for study.</p>
-    <p class="foot-links"><a href="{root}about/">About</a><a href="{root}privacy/">Privacy policy</a><a href="{root}terms/">Terms and disclaimer</a><a href="{root}progress/">Library progress</a><a href="{root}feedback/">Feedback</a></p>
+    <p class="foot-links"><a href="{root}about/">About</a><a href="{root}privacy/">Privacy policy</a><a href="{root}terms/">Terms and disclaimer</a><a href="{root}feedback/">Feedback</a></p>
     <p class="foot-small">Prep Library is an independent study resource. It is not affiliated with the Union Public Service Commission (UPSC), any government body, or any university.</p>
     <p class="foot-small">Notes are prepared for exam revision. Check figures, dates and sections against your standard textbooks and the current syllabus before relying on them. MBBS notes are for exam study, not medical advice.</p>
   </div>
@@ -1798,37 +1798,6 @@ def build_pyq(cfg):
                 body=body, depth=1, body_class="is-pyq")
 
 
-def build_progress(cfg):
-    root = "../"
-    body = f"""<div class="wrap page-head">
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>Library progress</span></nav>
-  <p class="eyebrow">Live · updates itself</p>
-  <h1>📈 Library progress</h1>
-  <p class="lede">How much of Prep Library is complete, what comes next, and when.</p>
-</div>
-<div class="wrap pgx" data-progress-app>
-  <div class="pgx-top">
-    <div class="pgx-ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" class="pgx-ring-bg"/><circle cx="60" cy="60" r="52" class="pgx-ring-fg" data-pg-ring/></svg>
-      <div class="pgx-ring-t"><b data-pg-pct>–</b><span>complete</span></div></div>
-    <div class="pgx-stats">
-      <div><b data-pg-done>–</b><span>subjects complete</span></div>
-      <div><b data-pg-left>–</b><span>still to come</span></div>
-      <div><b data-pg-ch>–</b><span>chapters live</span></div>
-    </div>
-  </div>
-  <section class="pgx-next">
-    <p class="pgx-k">⏳ Next subject starts in</p>
-    <div class="pgx-clock" data-pg-clock>--:--:--</div>
-    <p class="pgx-sub">Up next: <b data-pg-next>…</b> · it usually goes live about an hour after it starts.</p>
-  </section>
-  <section class="bd-sec"><h2>Departments</h2><div class="pgx-depts" data-pg-depts></div></section>
-  <section class="bd-sec"><h2>Recently completed</h2><div class="pgx-recent" data-pg-recent><p class="empty">Loading…</p></div></section>
-  <p class="foot-small">A new subject starts every 3 hours (about 8 a day). Dates are estimates and can move by a few days.</p>
-</div>"""
-    return page(cfg, path="progress/", title="Library progress", description="Live progress of Prep Library: subjects complete, what is next and when.",
-                body=body, depth=1, body_class="is-progress", scripts=("progress-app.js?v=" + ASSET_V,))
-
-
 def build_my_study(cfg):
     root = "../"
     body = f"""<div class="wrap page-head">
@@ -2110,7 +2079,6 @@ def build(check=False):
         write(f"boards/{bslug}/index.html", build_board_paper(cfg, bslug))
     write("pyq/index.html", build_pyq(cfg))
     write("my-study/index.html", build_my_study(cfg))
-    write("progress/index.html", build_progress(cfg))
     write("languages/index.html", build_languages(cfg))
     write("notices/index.html", build_notices_page(cfg, notices))
     write("about/index.html", build_simple(cfg, "about", "About Prep Library",
@@ -2151,8 +2119,7 @@ def build(check=False):
                 "icons": [{"src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
                           {"src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
                           {"src": "assets/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}],
-                "shortcuts": [{"name": "Library progress", "short_name": "Progress", "url": "./progress/", "icons": [{"src": "assets/icons/icon-192.png", "sizes": "192x192"}]},
-                              {"name": "Board exams", "short_name": "Boards", "url": "./boards/", "icons": [{"src": "assets/icons/icon-192.png", "sizes": "192x192"}]},
+                "shortcuts": [                              {"name": "Board exams", "short_name": "Boards", "url": "./boards/", "icons": [{"src": "assets/icons/icon-192.png", "sizes": "192x192"}]},
                               {"name": "My study", "short_name": "My study", "url": "./my-study/", "icons": [{"src": "assets/icons/icon-192.png", "sizes": "192x192"}]},
                               {"name": "Today's quiz", "short_name": "Quiz", "url": "./quiz/", "icons": [{"src": "assets/icons/icon-192.png", "sizes": "192x192"}]}]}
     write("manifest.webmanifest", json.dumps(manifest, ensure_ascii=False, indent=2))

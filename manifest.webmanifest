@@ -33,17 +33,6 @@
   ],
   "shortcuts": [
     {
-      "name": "Library progress",
-      "short_name": "Progress",
-      "url": "./progress/",
-      "icons": [
-        {
-          "src": "assets/icons/icon-192.png",
-          "sizes": "192x192"
-        }
-      ]
-    },
-    {
       "name": "Board exams",
       "short_name": "Boards",
       "url": "./boards/",
