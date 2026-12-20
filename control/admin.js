@@ -173,7 +173,7 @@
     app.textContent = "";
     var rec = JSON.parse(load("pla-key") || "{}"); S.role = rec.role || "ceo";
     var code = "", dots = h("div", { class: "dots", "aria-live": "polite" }), errEl = h("p", { class: "err", role: "alert", style: "text-align:center" });
-    function draw() { dots.textContent = ""; var n = Math.max(4, code.length); for (var i = 0; i < n; i++) dots.appendChild(h("i", { class: i < code.length ? "on" : "" })); dots.setAttribute("aria-label", code.length + " digits entered"); }
+    function draw() { dots.textContent = ""; if (!code.length) dots.appendChild(h("span", { class: "soft", text: "4 to 8 digits" })); for (var i = 0; i < code.length; i++) dots.appendChild(h("i", { class: "on" })); dots.setAttribute("aria-label", code.length + " digits entered"); }
     function shake() { dots.classList.remove("shake"); void dots.offsetWidth; dots.classList.add("shake"); if (navigator.vibrate) navigator.vibrate(120); }
     async function tryOpen() {
       var fails = +(load("pla-fails") || 0), until = +(load("pla-wait") || 0);

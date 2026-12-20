@@ -76,7 +76,7 @@ textarea{min-height:160px;resize:vertical}
 /* lock screen */
 .lock{min-height:calc(100vh - 140px);display:flex;flex-direction:column;justify-content:center;text-align:center}
 .lock .avatar{width:84px;height:84px;margin:0 auto 14px;border-radius:28px;display:grid;place-items:center;font-size:40px;background:var(--grad);box-shadow:0 14px 40px rgba(99,102,241,.5)}
-.dots{display:flex;gap:14px;justify-content:center;margin:22px 0 8px;min-height:18px}
+.dots{display:flex;gap:14px;justify-content:center;align-items:center;margin:22px 0 8px;min-height:24px}
 .dots i{width:16px;height:16px;border-radius:50%;border:2px solid rgba(255,255,255,.35);transition:all .2s}
 .dots i.on{background:var(--grad);border-color:transparent;box-shadow:0 0 14px rgba(139,92,246,.8);transform:scale(1.1)}
 .shake{animation:shake .4s}
