@@ -1660,3 +1660,5 @@ body.is-dhome:has(.th-school) main,body.is-dhome:has(.th-upsc) main,body.is-dhom
 .home .hero--globe .hero-title .gl-rot.in{animation:glIn .45s cubic-bezier(.2,.8,.2,1)}
 .home .hero--globe .hero-title em.gl-shine{animation:glShine 5s ease-in-out infinite}
 .home .hero--globe .hero-title em.gl-shine{white-space:nowrap}
+/* Safari does not paint a gradient-clipped parent's colour into an inline-block child: give the changing word its own gold */
+.home .hero--globe .hero-title .gl-rot{color:#ffb547!important;-webkit-text-fill-color:#ffb547;background:none;text-shadow:0 0 16px rgba(255,170,60,.55)}
