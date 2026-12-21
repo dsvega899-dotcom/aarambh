@@ -29,12 +29,12 @@
     cap: "M2 9l10-5 10 5-10 5zM6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6", pillars: "M3 21h18M4 10h16M12 3l9 5H3zM6 10v8M10 10v8M14 10v8M18 10v8",
     scale: "M12 3v18M7 21h10M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0zM12 3l-2 2h4z", med: "M9 3h6v6h6v6h-6v6H9v-6H3V9h6z",
     sprout: "M12 21v-9M12 12c0-4 3-7 8-7 0 5-3 7-8 7zM12 14c0-3-2.5-5-7-5 0 4 2.5 5 7 5z", globe: "M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20",
-    news: "M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M7 9h7M7 13h7M7 16h4", mic: "M9 5a3 3 0 0 1 6 0v6a3 3 0 0 1-6 0zM5 11a7 7 0 0 0 14 0M12 18v3M9 21h6", book2: "M12 6c-2-1.5-5-2-9-2v15c4 0 7 .5 9 2 2-1.5 5-2 9-2V4c-4 0-7 .5-9 2zM12 6v15"
+    undo: "M9 14L4 9l5-5M4 9h11a5 5 0 0 1 0 10h-3", rocket: "M5 15c-1.5 1.5-2 5-2 5s3.5-.5 5-2M9 15l-3-3c1-4 4-8 10-9 0 6-5 9-9 10zM14 7.5a1.5 1.5 0 1 0 0 .01", timer: "M12 22a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM12 10v4l2 2M9 2h6", target: "M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM12 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10zM12 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2z", news: "M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M7 9h7M7 13h7M7 16h4", bell: "M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4", mic: "M9 5a3 3 0 0 1 6 0v6a3 3 0 0 1-6 0zM5 11a7 7 0 0 0 14 0M12 18v3M9 21h6", book2: "M12 6c-2-1.5-5-2-9-2v15c4 0 7 .5 9 2 2-1.5 5-2 9-2V4c-4 0-7 .5-9 2zM12 6v15"
   };
   var EMO = [["👨‍💼", "user"], ["☢️", "alert"], ["☢", "alert"], ["⚠️", "alert"], ["🗺️", "map"], ["🗺", "map"], ["✍️", "pen"], ["✍", "pen"], ["👁", "eye"],
     ["🏠", "home"], ["📚", "book"], ["➕", "plus"], ["🛠", "wrench"], ["🎛", "sliders"], ["👑", "crown"], ["✅", "check"], ["🔜", "next"], ["📖", "book2"],
     ["📥", "inbox"], ["⏳", "clock"], ["👀", "eye"], ["⚡", "bolt"], ["📅", "cal"], ["🔭", "clock"], ["👤", "user"], ["⏸", "pause"], ["⏭", "skip"], ["🔒", "lock"],
-    ["❌", "cross"], ["🧩", "spark"], ["🙈", "eyeoff"], ["🩺", "pulse"], ["💾", "save"], ["📡", "signal"], ["🧪", "flask"], ["📣", "mega"], ["📲", "phone"], ["📰", "news"], ["🎤", "mic"]];
+    ["❌", "cross"], ["🧩", "spark"], ["🙈", "eyeoff"], ["🩺", "pulse"], ["💾", "save"], ["📡", "signal"], ["🧪", "flask"], ["📣", "mega"], ["📲", "phone"], ["📰", "news"], ["🎤", "mic"], ["↩️", "undo"], ["↩", "undo"], ["🚀", "rocket"], ["⏱", "timer"], ["🎯", "target"], ["🔔", "bell"], ["🚨", "alert"], ["✋", "cross"], ["🔁", "undo"], ["▶", "next"]];
   var DOTS = { "🟢": "ok", "🔴": "bad" };
   function iconEl(name, cls) {
     var sp = document.createElement("span"); sp.className = "ic" + (cls ? " " + cls : ""); sp.setAttribute("aria-hidden", "true");
@@ -75,6 +75,10 @@
     return e;
   }
   function boss() { return S.role === "boss"; }
+  /* gold header banner for each screen */
+  function head(icon, title, sub) {
+    return h("div", { class: "phead" }, [iconEl(icon, "big"), h("div", {}, [h("h1", { text: title }), sub ? h("p", { class: "soft", text: sub }) : null])]);
+  }
   /* append children, skipping empty ones (Element.append would print "null") */
   function put() { for (var i = 0; i < arguments.length; i++) { var x = arguments[i]; if (x != null && x !== false) app.append(x); } }
   /* labels: Boss sees Hindi under English */
@@ -435,9 +439,12 @@
     var body = h("textarea", { placeholder: "Write or paste your notes here. Use ## for headings and - for points." });
     var mic = btn("", "🎤 Speak", "🎤 बोलिए", function () { dictate(body); });
     var errEl = h("p", { class: "err", role: "alert" });
-    app.append(h("h1", {}, L("Add content", "सामग्री जोड़ें")), h("p", { class: "soft" }, L("It goes live on the website in about 2 minutes, marked as added by " + who() + ".", "लगभग 2 मिनट में वेबसाइट पर दिखेगी।")),
-      h("label", {}, L("Department", "विभाग")), dept, h("label", {}, L("Subject / stream", "विषय")), subj, h("label", {}, L("Type", "आकार")), kind,
-      h("label", {}, L("Title", "शीर्षक")), title, h("label", {}, L("Topic", "टॉपिक")), topic, h("label", {}, L("Your notes", "आपके नोट्स")), body, h("div", { class: "row", style: "margin-top:8px" }, [mic]), errEl,
+    function step(n, t, kids) { return h("div", { class: "card step" }, [h("div", { class: "step-h" }, [h("span", { class: "step-n", text: String(n) }), h("b", { text: t })])].concat(kids)); }
+    app.append(head("plus", "Add content", "Goes live on the website in about 2 minutes, marked as added by " + who() + "."),
+      h("div", { class: "steps", "aria-hidden": "true" }, [h("span", { text: "1 Where" }), h("i"), h("span", { text: "2 What" }), h("i"), h("span", { text: "3 Write" })]),
+      step(1, "Where does it go?", [h("label", { text: "Department" }), dept, h("label", { text: "Subject / stream" }), subj, h("label", { text: "Type" }), kind]),
+      step(2, "What is it about?", [h("label", { text: "Title" }), title, h("label", { text: "Topic" }), topic]),
+      step(3, "Write it", [body, h("div", { class: "row", style: "margin-top:10px" }, [mic])]), errEl,
       btn("primary big", "Publish to the website", "वेबसाइट पर आकाशित करें", async function () {
         errEl.textContent = "";
         var t = title.value.replace(/[\r\n]+/g, " ").trim(), b = body.value.trim();
@@ -468,8 +475,17 @@
     var subs = await loadSubjects().catch(function () { return []; });
     var text = h("textarea", { placeholder: "e.g. Fix the date of Ajatashatru's reign in Ancient History chapter 5" });
     var errEl = h("p", { class: "err", role: "alert" });
-    app.append(h("h1", {}, L("Orders", "आदेश")), h("p", { class: "soft" }, L("Orders are carried out by the builder on its next run (within 3 hours), and you get a message. For something urgent, the CEO can also ask Claude directly.", "अगले रन में (3 घंटे के अंदर) पूरा होगा।")),
-      h("div", { class: "card" }, [h("label", {}, L("Give an order", "आदेश दीजिए")), text, h("div", { class: "row", style: "margin-top:8px" }, [
+    var SEG = [["order", "Order", "wrench"], ["news", "News & Notice", "news"], ["jobs", "Jobs", "bolt"], ["history", "History", "clock"]];
+    var panes = {}; SEG.forEach(function (x) { panes[x[0]] = h("div", { class: "pane" }); });
+    S.otab = S.otab || "order";
+    var seg = h("div", { class: "seg", role: "tablist" });
+    function showPane(k) { S.otab = k; SEG.forEach(function (x) { panes[x[0]].hidden = x[0] !== k; }); Array.prototype.forEach.call(seg.children, function (b, i) { b.className = SEG[i][0] === k ? "on" : ""; b.setAttribute("aria-selected", SEG[i][0] === k); }); }
+    SEG.forEach(function (x) { seg.appendChild(h("button", { type: "button", role: "tab", on: { click: function () { showPane(x[0]); } } }, [iconEl(x[2]), x[1]])); });
+    var realAppend = app.append.bind(app), cur = "order";
+    var app_ = { append: function () { panes[cur].append.apply(panes[cur], arguments); } };
+    realAppend(head("wrench", "Orders", "Done by the builder on its next run (within 3 hours). You get a message when it's done."), seg);
+    SEG.forEach(function (x) { realAppend(panes[x[0]]); });
+    app_.append(h("div", { class: "card" }, [h("label", {}, L("Give an order", "आदेश दीजिए")), text, h("div", { class: "row", style: "margin-top:8px" }, [
         btn("", "🎤 Speak", "🎤 बोलिए", function () { dictate(text); }),
         btn("primary", "Send order", "आदेश भेजें", async function () {
           errEl.textContent = ""; var t = text.value.trim();
@@ -479,10 +495,11 @@
         })]), errEl]));
 
     /* quick actions */
+    cur = "news";
     var news = h("input", { maxlength: "150", placeholder: "Headline (one line)" }), newsUrl = h("input", { placeholder: "Official link (https://…) or leave empty" }), newsDays = h("input", { type: "number", min: "1", max: "30", value: "3" });
     var nTitle = h("input", { maxlength: "60", placeholder: "Notice title" }), nText = h("textarea", { style: "min-height:90px", maxlength: "300", placeholder: "Notice text" });
     var e2 = h("p", { class: "err", role: "alert" });
-    app.append(h("h2", {}, L("📰 News strip", "📰 न्यूज़ पट्टी")), h("div", { class: "card" }, [news, h("label", { text: "Link" }), newsUrl, h("label", { text: "Show for how many days" }), newsDays,
+    app_.append(h("h2", {}, L("📰 News strip", "📰 न्यूज़ पट्टी")), h("div", { class: "card" }, [news, h("label", { text: "Link" }), newsUrl, h("label", { text: "Show for how many days" }), newsDays,
       btn("primary", "Add to the news strip", "न्यूज़ पट्टी में जोड़ें", async function () {
         e2.textContent = ""; var t = news.value.trim(), u = newsUrl.value.trim(), days = Math.min(30, Math.max(1, +newsDays.value || 3));
         if (t.length < 8) { e2.textContent = "Write the headline."; return; }
@@ -502,8 +519,9 @@
       })]), e2);
 
     /* priority */
+    cur = "jobs";
     var pSel = h("select", { "aria-label": "Subject to build next" }, subs.filter(function (s) { return !s.ch; }).map(function (s) { return h("option", { value: s.slug, text: DEPTS[s.dept] + " · " + s.name }); }));
-    app.append(h("h2", {}, L("🎯 Build this subject next", "🎯 यह विषय अगला बनाओ")), h("div", { class: "card" }, [pSel, h("div", { style: "margin-top:8px" }, [btn("primary", "Make it next", "अगला बनाओ", async function () {
+    app_.append(h("h2", {}, L("🎯 Build this subject next", "🎯 यह विषय अगला बनाओ")), h("div", { class: "card" }, [pSel, h("div", { style: "margin-top:8px" }, [btn("primary", "Make it next", "अगला बनाओ", async function () {
       if (!(await confirmBox("Make this next?", pSel.options[pSel.selectedIndex].text, "Yes"))) return;
       try { await editJSON(SITE, "ops/priority.json", [], function (a) { a = a.filter(function (x) { return x !== pSel.value; }); a.unshift(pSel.value); return a.slice(0, 20); }, who() + ": build " + pSel.value + " next"); toast("Done. It will be built next ✅"); }
       catch (e) { toast(e.message); }
@@ -522,8 +540,9 @@
         try { var it2 = await order(j[0], jt.value.trim()); jt.value = ""; await receipt(it2); loadQueue(); } catch (e) { toast(e.message); }
       }));
     });
-    app.append(h("h2", {}, L("⚡ One-tap jobs", "⚡ एक टैप काम")), h("div", { class: "card" }, [jt, h("div", { style: "height:10px" }), grid]));
-    var q = h("div", { class: "log" }); app.append(h("h2", {}, L("Your orders", "आपके आदेश")), h("div", { class: "card" }, [q]));
+    app_.append(h("h2", {}, L("⚡ One-tap jobs", "⚡ एक टैप काम")), h("div", { class: "card" }, [jt, h("div", { style: "height:10px" }), grid]));
+    cur = "history";
+    var q = h("div", { class: "log" }); app_.append(h("h2", {}, L("Your orders", "आपके आदेश")), h("div", { class: "card" }, [q]));
     async function loadQueue() {
       q.textContent = "";
       try {
@@ -540,21 +559,23 @@
         arr.slice(-10).reverse().forEach(function (x) { q.append(row(x.result === "failed" ? "⚠️ Problem" : x.result === "skipped" ? "⏭ Skipped" : "✅ Done", x.result === "failed" ? "b-bad" : "b-done", x.summary || x.type, x.at ? fmt(x.at) : "")); });
       } catch (e) { q.append(h("p", { class: "err", text: e.message })); }
     }
+    showPane(S.otab);
     loadQueue();
   }
 
   /* ---------------- CONTROL: stop, exam mode, kill switch ---------------- */
   function viewControl() {
     var st = S.state;
-    app.append(h("h1", {}, L("Control", "कंट्रोल")));
+    app.append(head("sliders", "Control", "Switch automatic work on or off, and manage access."));
     /* STOP */
-    var stopCard = h("div", { class: "card" }, [h("h2", { style: "margin-top:0" }, L("🚨 Automatic runs", "🚨 ऑटोमैटिक काम")),
+    var sw = h("span", { class: "switch" + (st.stop ? "" : " on"), "aria-hidden": "true" }, [h("i")]);
+    var stopCard = h("div", { class: "card ctl" }, [h("div", { class: "ctl-row" }, [h("div", {}, [h("b", { text: "Automatic runs" }), h("span", { class: "ctl-st " + (st.stop ? "off" : "on"), text: st.stop ? "OFF" : "ON" })]), sw]),
       h("p", { class: "soft", text: st.stop ? "Paused by " + (st.stopBy || "?") + " · " + (st.stopAt ? fmt(st.stopAt) : "") + (st.stopUntil ? " · resumes " + fmt(st.stopUntil) : "") : "Running normally." })]);
-    if (!st.stop) stopCard.append(btn("warn big", "⏸ STOP all automatic runs", "⏸ सारे ऑटोमैटिक काम रोकें", async function () {
+    if (!st.stop) stopCard.append(btn("warn big", "⏸ Switch OFF all automatic runs", "⏸ सारे ऑटोमैटिक काम रोकें", async function () {
       if (!(await confirmBox("Stop all automatic runs?", "The builder and nightly runs will do nothing until the CEO resumes them. The website stays online.", "STOP", "warn"))) return;
       await setState(function (s) { s.stop = true; s.stopBy = who(); s.stopAt = nowISO(); s.stopUntil = ""; }, "STOP"); toast("Stopped ⏸"); render();
     }));
-    else if (!boss()) stopCard.append(btn("ok big", "▶ Resume automatic runs", "", async function () {
+    else if (!boss()) stopCard.append(btn("ok big", "Switch automatic runs back ON", "", async function () {
       if (!(await confirmBox("Resume?", "Automatic runs start again from the next scheduled time.", "Resume", "ok"))) return;
       await setState(function (s) { s.stop = false; s.stopUntil = ""; }, "Resume"); toast("Resumed ▶"); render();
     }));
@@ -563,7 +584,7 @@
     /* exam mode (CEO) */
     if (!boss()) {
       var days = h("input", { type: "number", min: "1", max: "30", value: "3", "aria-label": "Days" });
-      app.append(h("div", { class: "card" }, [h("h2", { style: "margin-top:0", text: "📖 Exam mode" }), h("p", { class: "soft", text: "Pause everything for some days; it restarts by itself." }), h("label", { text: "Days" }), days,
+      app.append(h("div", { class: "card ctl" }, [h("div", { class: "ctl-row" }, [h("div", {}, [h("b", { text: "Exam mode" }), h("span", { class: "ctl-st " + (st.stopBy === "CEO (exam mode)" && st.stop ? "on" : "off"), text: st.stopBy === "CEO (exam mode)" && st.stop ? "ON until " + fmt(st.stopUntil) : "OFF" })]), iconEl("book2", "big")]), h("p", { class: "soft", text: "Pause everything for some days; it restarts by itself." }), h("label", { text: "Days" }), days,
         h("div", { style: "margin-top:8px" }, [btn("primary", "Start exam mode", "", async function () {
           var n = Math.min(30, Math.max(1, +days.value || 3)), until = new Date(Date.now() + n * 864e5).toISOString();
           if (!(await confirmBox("Exam mode for " + n + " days?", "Automatic runs pause until " + fmt(until) + ", then restart on their own.", "Start"))) return;
@@ -577,9 +598,9 @@
     if (!st.offline) kc.append(btn("danger big", "🔴 Take the website offline", "🔴 वेबसाइट बंद करें", killSwitch));
     else if (!boss()) kc.append(btn("ok big", "🔁 Bring the website back online", "", bringBack));
     else kc.append(h("p", { class: "soft" }, L("Only the CEO can bring it back.", "वापस सिर्फ़ CEO चालू कर सकते हैं।")));
-    app.append(kc);
     /* team (CEO) */
     if (!boss()) app.append(viewTeam());
+    app.append(h("h2", { text: "Emergency" }), kc);
     app.append(h("div", { class: "card" }, [h("p", { class: "soft", text: "Signed in on this device as " + who() + "." }), btn("", "Lock now", "लॉक करें", function () { S.token = ""; lockScreen(); })]));
   }
 
@@ -619,7 +640,7 @@
   function viewTeam() {
     var key = h("input", { type: "password", autocomplete: "off", placeholder: "Paste the Boss key (github_pat_…)" }), out = h("div");
     var active = !S.state.boss || S.state.boss.active !== false;
-    return h("div", { class: "card" }, [h("h2", { style: "margin-top:0", text: "👨‍💼 Boss access (your father)" }),
+    return h("div", { class: "card" }, [h("div", { class: "ctl-row" }, [h("div", { class: "boss-id" }, [h("span", { class: "boss-av", text: "B" }), h("div", {}, [h("b", { text: "Boss access" }), h("span", { class: "ctl-st " + ((!S.state.boss || S.state.boss.active !== false) ? "on" : "off"), text: (!S.state.boss || S.state.boss.active !== false) ? "ACTIVE" : "PAUSED" })])])]),
       h("p", { class: "soft", text: "Create the Boss key on GitHub (see the setup steps), paste it here, and send the link on WhatsApp. Delete the WhatsApp message after he has opened it." }),
       key, h("div", { class: "row", style: "margin-top:8px" }, [btn("primary", "Make invite link", "", async function () {
         out.textContent = ""; var k = key.value.trim(); if (!/^github_pat_|^ghp_/.test(k)) { toast("That does not look like a GitHub key."); return; }
@@ -652,11 +673,13 @@
   async function viewDanger() {
     await readState().catch(function () {});
     var n = (S.state && S.state.nuke) || {}, armed = approvalValid(n) && n.armedAt && !n.cancelledAt;
-    app.append(h("h1", {}, L("☢️ Danger zone", "☢️ ख़तरा")), h("p", { class: "soft" }, L("Destroys the whole website and all its content forever. Needs two keys: the Boss approves first, then the CEO gives the final order. Either of you can cancel during the 10-minute countdown.",
-      "पूरी वेबसाइट हमेशा के लिए नष्ट हो जाएगी। पहले बॉस मंज़ूरी देंगे, फिर CEO अंतिम आदेश देंगे। 10 मिनट के अंदर कोई भी रोक सकता है।")));
+    app.append(h("div", { class: "phead danger-h" }, [iconEl("alert", "big"), h("div", {}, [h("h1", { text: "Danger zone" }), h("p", { class: "soft", text: "Destroys the whole website forever. It needs two keys, and either of you can cancel during the 10-minute countdown." })])]));
+    var k1 = approvalValid(n), k2 = !!armed;
+    function keyTile(num, who_, ok, sub) { return h("div", { class: "key" + (ok ? " ok" : "") }, [h("span", { class: "key-n", text: "KEY " + num }), iconEl(ok ? "check" : "lock", "big"), h("b", { text: who_ }), h("small", { text: sub })]); }
+    app.append(h("div", { class: "keys2" }, [keyTile(1, "Boss approval", k1, k1 ? "Given · " + fmt(n.approvedAt) : "Not given"), h("i", { class: "key-link" }), keyTile(2, "CEO final order", k2, k2 ? "Countdown running" : (k1 ? "Ready" : "Locked until key 1"))]));
     var card = h("div", { class: "card nuke" });
     app.append(card);
-    card.append(h("p", {}, ["Boss approval: ", h("b", { text: approvalValid(n) ? "✅ given by Boss · " + fmt(n.approvedAt) + " (valid 24 hours)" : "❌ not given" })]));
+    if (approvalValid(n)) card.append(h("p", { class: "soft", text: "Boss approval is valid for 24 hours." }));
     if (armed) {
       var cd = h("div", { class: "count", text: "--:--" }); card.append(h("p", {}, L("☢️ COUNTDOWN RUNNING", "☢️ उलटी गिनती चल रही है")), cd,
         btn("ok big", "✋ CANCEL DESTRUCTION", "✋ नष्ट करना रोकें", async function () { await setState(function (s) { s.nuke.cancelledAt = nowISO(); s.nuke.armedAt = ""; }, "Nuke cancelled"); toast("Cancelled. Nothing was destroyed."); render(); }));
