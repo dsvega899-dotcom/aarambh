@@ -17,6 +17,9 @@ Site: https://dsvega899-dotcom.github.io/aarambh/ (GitHub Pages serves the repos
 - Photo of handwritten notes: transcribe faithfully into an entry. Mark anything unreadable as `[unclear]` rather than guessing.
 - Record each processed file in `processed` as `{"<id>": {"modified": "<modifiedTime>", "entry": "<entry id>"}}`.
 
+## Weekends (owner's rule, 21 Dec 2026)
+Saturday and Sunday (IST) are for developing the site, not uploading notes: on those nights SKIP "Board practice papers backfill" and any new notes or chapters. Reviews, mistake fixes, the news strip and the daily quiz still run every night.
+
 ## 1b. Student reviews (Google Form -> Google Sheet)
 - Read the owner's review sheet (id `reviews_sheet_id` in `ops/drive-processed.json`; if that fails, search Drive for its title). Columns: Timestamp (DD/MM/YYYY HH:MM:SS, IST), your name, rate 1 to 5, your review, which note. If "which note" holds review text instead of a note title, treat it as part of the review and file it under `site`.
 - Take only rows newer than `reviews_seen_until`.
