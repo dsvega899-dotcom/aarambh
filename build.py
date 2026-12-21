@@ -103,6 +103,7 @@ ID_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 
 HIDDEN = set()
 VIS = {"depts": [], "chapters": []}   # content/visibility.json, set from the CEO's admin app: hidden departments and chapters
+LANG_OPEN = False   # Language Lab closed by the CEO, 22 Dec 2026. Set True to reopen it everywhere.
 
 
 def load_config():
@@ -539,7 +540,7 @@ def build_home(cfg, entries):
         dcount[s_.get("dept", "upsc")] = dcount.get(s_.get("dept", "upsc"), 0) + 1
     dept_cards = "".join(
         f'<a class="dept-card" href="{root}{d["path"]}"><span class="dept-ico" aria-hidden="true">{d["icon"]}</span>'
-        f'<b>{ESC(d["long"])}</b><small>{ESC(d["blurb"])}</small><em>{dcount.get(d["key"],0)} subjects →</em></a>' for d in cfg["departments"]) + LANG_CARD.replace("{root}", root)
+        f'<b>{ESC(d["long"])}</b><small>{ESC(d["blurb"])}</small><em>{dcount.get(d["key"],0)} subjects →</em></a>' for d in cfg["departments"]) + (LANG_CARD.replace("{root}", root) if LANG_OPEN else "")
     body = f"""<section class="hero hero--calm hero--globe">
   {orbit}
   <div class="wrap hero-in">
@@ -669,6 +670,13 @@ DEPT_MOTIF = {
 }
 
 
+def lang_row(h, root):
+    if not LANG_OPEN:
+        return ""
+    return ('<a class="dh-lang" href="%slanguages/"><span>\U0001f5e3\ufe0f</span><b>Language courses for this department</b>'
+            '<small>%s</small><em>Coming January 2028</em></a>' % (root, ESC(h["langs"])))
+
+
 LANG_CARD = ('<a class="dept-card dept-card--lang" href="{root}languages/"><span class="dept-ico" aria-hidden="true">🗣️</span>'
              '<b>Language Lab</b><small>22 language courses for students everywhere: English (UK and US), French, German, Spanish, Chinese, Japanese, Arabic and more.</small>'
              '<em>Coming January 2028</em></a>')
@@ -698,7 +706,7 @@ def dept_hero(cfg, key, root):
     <div class="dh-art">{DEPT_MOTIF[h['theme']]}{count}</div>
   </div>
   <div class="wrap">{ready_html}
-    <a class="dh-lang" href="{root}languages/"><span>🗣️</span><b>Language courses for this department</b><small>{ESC(h['langs'])}</small><em>Coming January 2028</em></a>
+    {lang_row(h, root)}
   </div>
 </section>"""
 
@@ -823,15 +831,15 @@ def build_departments(cfg, entries):
         counts[s.get("dept", "upsc")] = counts.get(s.get("dept", "upsc"), 0) + 1
     cards = "".join(
         f'<a class="dept-card" href="{root}{d["path"]}"><span class="dept-ico" aria-hidden="true">{d["icon"]}</span>'
-        f'<b>{ESC(d["long"])}</b><small>{ESC(d["blurb"])}</small><em>{counts.get(d["key"],0)} subjects →</em></a>' for d in cfg["departments"]) + LANG_CARD.replace("{root}", root)
+        f'<b>{ESC(d["long"])}</b><small>{ESC(d["blurb"])}</small><em>{counts.get(d["key"],0)} subjects →</em></a>' for d in cfg["departments"]) + (LANG_CARD.replace("{root}", root) if LANG_OPEN else "")
     body = f'''<div class="wrap page-head">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>Departments</span></nav>
   <h1>Departments</h1>
-  <p class="lede">{len(cfg["subjects"])} subjects across school, UPSC, law, MBBS, personality development and the Global Scholars Desk. Pick where you study, or explore any department.</p>
+  <p class="lede">{len(cfg["subjects"])} subjects across school, UPSC, law and MBBS. Pick where you study, or explore any department.</p>
   <p><button class="btn" type="button" data-open-level>📚 Choose my level</button></p>
 </div>
 <div class="wrap"><div class="dept-grid">{cards}</div></div>'''
-    return page(cfg, path="departments/", title="Departments", description="All departments: School (Class 9–12), UPSC, Law, MBBS and Personality Development.",
+    return page(cfg, path="departments/", title="Departments", description="All departments: School (Class 9–12), UPSC, Law and MBBS.",
                 body=body, depth=1, body_class="is-departments")
 
 
@@ -2145,7 +2153,8 @@ def build(check=False):
         write(f"boards/{bslug}/index.html", build_board_paper(cfg, bslug))
     write("pyq/index.html", build_pyq(cfg))
     write("my-study/index.html", build_my_study(cfg))
-    write("languages/index.html", build_languages(cfg))
+    if LANG_OPEN:
+        write("languages/index.html", build_languages(cfg))
     write("notices/index.html", build_notices_page(cfg, notices))
     write("about/index.html", build_simple(cfg, "about", "About Aarambh",
           "What Aarambh is, how its notes are made, and who it is for.", ABOUT))
@@ -2169,6 +2178,8 @@ def build(check=False):
 
     today = dt.date.today().isoformat()
     urls = [("", today), ("subjects/", today), ("school/", today), ("departments/", today), ("law/", today), ("mbbs/", today), ("personality/", today), ("global/", today), ("languages/", today), ("terms/", today), ("search/", today), ("feedback/", today), ("about/", today), ("privacy/", today), ("quiz/", today), ("notices/", today), ("boards/", today), ("pyq/", today)]
+    closed = set(VIS["depts"]) | (set() if LANG_OPEN else {"languages"})
+    urls = [u for u in urls if u[0].strip("/") not in closed]
     urls += [("boards/%s/" % b, today) for b in BOARD_PAPERS]
     urls += [("subjects/%s/" % s["slug"], today) for s in cfg["subjects"]
              if CHAPTERS.get(s["slug"]) or counts_all.get(s["slug"], 0)]

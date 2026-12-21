@@ -1,74 +1,62 @@
 [
- {
-  "kind": "new",
-  "text": "🏫 Class 12 Humanities complete notes arriving daily: History chapters 1–6 live ✅ (new: Bhakti–Sufi Traditions) · new chapters added every few hours · Political Science next 📚",
-  "url": "subjects/c12-history/",
-  "until": "2026-12-31"
- },
- {
-  "kind": "news",
-  "text": "CLAT 2027 results are out. The grievance window for totalling and exam-centre issues closes on 24 December, 5 PM",
-  "url": "https://consortiumofnlus.ac.in/",
-  "until": "2026-12-24"
- },
- {
-  "kind": "news",
-  "text": "NTA: Joint CSIR UGC NET December exams on 22 and 27 December",
-  "url": "https://www.nta.ac.in/",
-  "until": "2026-12-27"
- },
- {
-  "kind": "news",
-  "text": "UPSC Civil Services 2027 notification on 13 January 2027 · Prelims on 23 May 2027",
-  "url": "https://upsc.gov.in/",
-  "until": "2027-01-14"
- },
- {
-  "kind": "news",
-  "text": "CBSE Class 10 and 12 board exams begin 16 February 2027 · Class 10 gets an optional second exam in May",
-  "url": "boards/",
-  "until": "2027-02-16"
- },
- {
-  "kind": "news",
-  "text": "CBSE Class 10 and 12 practical exams start 1 January 2027 in regular schools · check your date with your school",
-  "url": "https://www.cbse.gov.in/",
-  "until": "2027-01-10"
- },
- {
-  "kind": "news",
-  "text": "JEE Main 2027 Session 1 exams on 20–24 and 28 January 2027 · watch for the city slip and admit card on the NTA site",
-  "url": "https://www.nta.ac.in/",
-  "until": "2027-01-20"
- },
- {
-  "kind": "new",
-  "text": "New: Class 10 Science complete · 13 chapters, diagrams and animated video solutions",
-  "url": "subjects/c10-science/",
-  "until": "2026-12-27"
- },
- {
-  "kind": "soon",
-  "text": "हिंदी संस्करण जल्द आ रहा है · Hindi version coming soon for School and UPSC",
-  "url": "",
-  "until": "2027-03-31"
- },
- {
-  "kind": "new",
-  "text": "New: 🌍 Global Scholars Desk · 140 courses for students in any country, arriving through February 2027",
-  "url": "global/",
-  "until": "2027-01-10"
- },
- {
-  "kind": "soon",
-  "text": "New subjects with full chapters are added every hour",
-  "url": "departments/",
-  "until": "2027-03-31"
- },
- {
-  "kind": "soon",
-  "text": "Coming January 2028: 🗣️ Language Lab with 22 language courses",
-  "url": "languages/",
-  "until": "2028-01-31"
- }
+  {
+    "kind": "new",
+    "text": "🏫 Class 12 Humanities complete notes arriving daily: History chapters 1–6 live ✅ (new: Bhakti–Sufi Traditions) · new chapters added every few hours · Political Science next 📚",
+    "url": "subjects/c12-history/",
+    "until": "2026-12-31"
+  },
+  {
+    "kind": "news",
+    "text": "CLAT 2027 results are out. The grievance window for totalling and exam-centre issues closes on 24 December, 5 PM",
+    "url": "https://consortiumofnlus.ac.in/",
+    "until": "2026-12-24"
+  },
+  {
+    "kind": "news",
+    "text": "NTA: Joint CSIR UGC NET December exams on 22 and 27 December",
+    "url": "https://www.nta.ac.in/",
+    "until": "2026-12-27"
+  },
+  {
+    "kind": "news",
+    "text": "UPSC Civil Services 2027 notification on 13 January 2027 · Prelims on 23 May 2027",
+    "url": "https://upsc.gov.in/",
+    "until": "2027-01-14"
+  },
+  {
+    "kind": "news",
+    "text": "CBSE Class 10 and 12 board exams begin 16 February 2027 · Class 10 gets an optional second exam in May",
+    "url": "boards/",
+    "until": "2027-02-16"
+  },
+  {
+    "kind": "news",
+    "text": "CBSE Class 10 and 12 practical exams start 1 January 2027 in regular schools · check your date with your school",
+    "url": "https://www.cbse.gov.in/",
+    "until": "2027-01-10"
+  },
+  {
+    "kind": "news",
+    "text": "JEE Main 2027 Session 1 exams on 20–24 and 28 January 2027 · watch for the city slip and admit card on the NTA site",
+    "url": "https://www.nta.ac.in/",
+    "until": "2027-01-20"
+  },
+  {
+    "kind": "new",
+    "text": "New: Class 10 Science complete · 13 chapters, diagrams and animated video solutions",
+    "url": "subjects/c10-science/",
+    "until": "2026-12-27"
+  },
+  {
+    "kind": "soon",
+    "text": "हिंदी संस्करण जल्द आ रहा है · Hindi version coming soon for School and UPSC",
+    "url": "",
+    "until": "2027-03-31"
+  },
+  {
+    "kind": "soon",
+    "text": "New subjects with full chapters are added every hour",
+    "url": "departments/",
+    "until": "2027-03-31"
+  }
 ]
