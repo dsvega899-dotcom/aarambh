@@ -260,11 +260,25 @@
     var doneEl = h("p", { class: "soft", text: "Loading…" }), nextEl = h("p", { class: "soft" });
     var clock = h("div", { class: "clock", text: "--:--:--" });
     var depts = h("div"), log = h("div", { class: "log" }, [h("p", { class: "soft", text: "Loading…" })]);
+    var plan = h("div", { class: "plan" }, [h("p", { class: "soft", text: "Loading the plan…" })]);
+    getFile(ADMIN, "admin/roadmap.json").then(function (f) {
+      plan.textContent = ""; var r = f.text ? JSON.parse(f.text) : { steps: [] };
+      if (r.updated) plan.append(h("p", { class: "soft", text: "Updated " + fmt(r.updated) }));
+      var badge = { done: ["✅ Done", "b-done"], now: ["⚡ Now", "b-wait"], next: ["📅 Next", "b-plan"], later: ["🔭 Later", "b-plan"], you: ["👤 Your turn", "b-bad"] };
+      (r.steps || []).forEach(function (st) {
+        var b = badge[st.status] || badge.later;
+        plan.append(h("div", { class: "card plan-step" }, [
+          h("div", { class: "row", style: "justify-content:space-between" }, [h("b", { text: st.when }), h("span", { class: "badge " + b[1], text: b[0] })]),
+          h("p", { class: "plan-t", text: st.title }),
+          h("ul", {}, (st.items || []).map(function (x) { return h("li", { text: x }); }))]));
+      });
+    }).catch(function (e) { plan.textContent = ""; plan.append(h("p", { class: "err", text: "Could not load the plan: " + e.message })); });
     app.append(
       h("div", { class: "row", style: "justify-content:space-between" }, [h("div", {}, [h("span", { class: "role", text: who() === "Boss" ? "👨‍💼 Boss · बॉस" : "👑 CEO" }), h("h1", { text: "Aarambh" })]), status]),
       h("div", { class: "card row hero" }, [ring, h("div", {}, [doneEl, h("p", { class: "soft" }, L("Next subject starts in", "अगला विषय शुरू होगा")), clock, nextEl])]),
       h("h2", {}, L("Departments", "विभाग")), depts,
       h("h2", {}, L("Latest activity", "हाल की गतिविधि")), h("div", { class: "card" }, [log]),
+      h("h2", {}, L("🗺️ Future plan", "🗺️ आगे की योजना")), plan,
       h("p", {}, [h("a", { class: "btn", href: SITE_URL, target: "_blank", rel: "noopener" }, L("Open the website ↗", "वेबसाइट खोलें ↗"))])
     );
     clearInterval(clockTimer);
