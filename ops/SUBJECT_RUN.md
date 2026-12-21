@@ -27,6 +27,14 @@ repository's `admin/held-reviews.json` for the owner. Mention both in your repor
 - Personality Development: 6–10 practical chapters.
 - Aim for **6 to 16 chapters**. Never invent chapters that are not in the syllabus.
 
+## 2c. Write in your own words (avoids blocked runs)
+A run on 21 Dec 2026 stopped with an error while writing a History chapter, and long near-copies of textbook or source
+passages can be blocked by Claude's safety system. So: explain every NCERT section fully but IN YOUR OWN WORDS; never copy
+textbook paragraphs; quote a primary source (a traveller, an inscription, a speech) only in a short phrase of under 15
+words, and paraphrase the rest; describe sensitive practices (sati, slavery, violence) factually and briefly, without
+graphic detail. Save and push each finished chapter as soon as it passes the build check (one commit per chapter), so an
+error later in the run never loses finished work.
+
 ## 2b. COMPLETE AND DETAILED — the owner's rule (21 Dec 2026: students complained about "only selected topics")
 Every chapter must cover the WHOLE chapter, never a selection. Students must be able to study from these notes alone.
 - **School (CBSE/NCERT):** open the current NCERT chapter (ncert.nic.in textbook PDFs) and follow it section by section.
