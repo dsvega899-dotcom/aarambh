@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" font-family="Arial, sans-serif" font-size="11">
+<rect width="560" height="300" fill="#fff"/>
+<text x="280" y="18" text-anchor="middle" font-size="14" font-weight="bold">The Mughal land revenue system (as in the Ain-i Akbari)</text>
+<!-- flow -->
+<g text-anchor="middle">
+<rect x="15" y="34" width="120" height="54" rx="6" fill="#e7f5ff" stroke="#1c7ed6"/>
+<text x="75" y="54" font-weight="bold">1. Survey</text>
+<text x="75" y="68" font-size="10">measure cultivated and</text>
+<text x="75" y="80" font-size="10">cultivable land</text>
+<rect x="155" y="34" width="120" height="54" rx="6" fill="#fff3bf" stroke="#f08c00"/>
+<text x="215" y="54" font-weight="bold">2. Classify</text>
+<text x="215" y="68" font-size="10">polaj · parauti</text>
+<text x="215" y="80" font-size="10">chachar · banjar</text>
+<rect x="295" y="34" width="120" height="54" rx="6" fill="#ffe3e3" stroke="#c2255c"/>
+<text x="355" y="54" font-weight="bold">3. Assess = jama</text>
+<text x="355" y="68" font-size="10">amount fixed as due</text>
+<text x="355" y="80" font-size="10">(cash preferred)</text>
+<rect x="435" y="34" width="110" height="54" rx="6" fill="#ebfbee" stroke="#2f9e44"/>
+<text x="490" y="54" font-weight="bold">4. Collect = hasil</text>
+<text x="490" y="68" font-size="10">amount actually</text>
+<text x="490" y="80" font-size="10">collected</text>
+</g>
+<g stroke="#495057" stroke-width="1.5">
+<line x1="135" y1="61" x2="150" y2="61"/><line x1="275" y1="61" x2="290" y2="61"/><line x1="415" y1="61" x2="430" y2="61"/>
+</g>
+<g fill="#495057">
+<polygon points="148,56 148,66 155,61"/><polygon points="288,56 288,66 295,61"/><polygon points="428,56 428,66 435,61"/>
+</g>
+<!-- land classes -->
+<text x="140" y="112" text-anchor="middle" font-weight="bold">Land classes (Source 5)</text>
+<g font-size="10">
+<rect x="15" y="120" width="250" height="20" fill="#fff9db" stroke="#f08c00"/><text x="22" y="134">Polaj: cultivated every year, never fallow</text>
+<rect x="15" y="140" width="250" height="20" fill="#fff9db" stroke="#f08c00"/><text x="22" y="154">Parauti: rested for a short time</text>
+<rect x="15" y="160" width="250" height="20" fill="#fff9db" stroke="#f08c00"/><text x="22" y="174">Chachar: fallow for 3–4 years</text>
+<rect x="15" y="180" width="250" height="20" fill="#fff9db" stroke="#f08c00"/><text x="22" y="194">Banjar: uncultivated for 5 years or more</text>
+</g>
+<text x="140" y="218" text-anchor="middle" font-size="10">Polaj and parauti: good + middling + bad produce, ÷ 3</text>
+<text x="140" y="232" text-anchor="middle" font-size="10">= medium produce; royal dues = 1/3 of medium produce</text>
+<text x="140" y="250" text-anchor="middle" font-size="10" fill="#495057">e.g. (18 + 12 + 6) ÷ 3 = 12 maunds; dues = 4 maunds</text>
+<!-- kind methods -->
+<text x="415" y="112" text-anchor="middle" font-weight="bold">Payment in kind (Source 6)</text>
+<g font-size="10">
+<rect x="290" y="120" width="255" height="30" fill="#ebfbee" stroke="#2f9e44"/><text x="297" y="133" font-weight="bold">Kankut</text><text x="297" y="145">crop estimated in the field (kan = grain, kut = estimate)</text>
+<rect x="290" y="150" width="255" height="30" fill="#ebfbee" stroke="#2f9e44"/><text x="297" y="163" font-weight="bold">Batai / bhaoli</text><text x="297" y="175">crop reaped, stacked, divided in both parties' presence</text>
+<rect x="290" y="180" width="255" height="30" fill="#ebfbee" stroke="#2f9e44"/><text x="297" y="193" font-weight="bold">Khet batai</text><text x="297" y="205">fields divided after sowing</text>
+<rect x="290" y="210" width="255" height="30" fill="#ebfbee" stroke="#2f9e44"/><text x="297" y="223" font-weight="bold">Lang batai</text><text x="297" y="235">grain heaped and divided; each takes his share home</text>
+</g>
+<text x="280" y="272" text-anchor="middle" font-size="10" fill="#c2255c">Akbar: the amil-guzar should try to collect in cash, but keep payment in kind open</text>
+<text x="280" y="287" text-anchor="middle" font-size="10" fill="#c2255c">Aurangzeb (1665): annual records of the cultivators of each village</text>
+</svg>
