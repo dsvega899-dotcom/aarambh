@@ -21,7 +21,8 @@ repository's `admin/held-reviews.json` for the owner. Mention both in your repor
 The CEO drops his own handwritten or typed notes into the Google Drive folder **"Aarambh my notes"**
 (folder id `15UCLheLJ4kJKsMU_0lN7wKOw1Q_z_6Vk`), named after the subject they belong to.
 Before writing a subject, search that folder (Google Drive `search_files`, `'15UCLheLJ4kJKsMU_0lN7wKOw1Q_z_6Vk' in ancestors`)
-for a file whose name mentions this subject or its class. If one exists:
+for a file whose name mentions this subject or its class. `ops/ceo-notes.json` maps subject slugs to the Drive
+file ids already there (his spelling varies, so trust the ids). If one exists:
 - Read it (PDFs and photos: download and read the pages) and use it as the **skeleton** — his chapter order,
   his topics, the points he marks as important for the exam.
 - **Never copy it onto the site.** Write every chapter in your own words at full detail, and fact-check every
