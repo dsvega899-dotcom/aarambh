@@ -26,8 +26,19 @@ Site: https://dsvega899-dotcom.github.io/aarambh/ (GitHub Pages serves the repos
   Give every new review a random study username in the style AdjectiveNoun + two digits (e.g. CuriousComet27, BraveOwl42) that is
   not already used in content/reviews.json. Remove anything personal from the review text (names, phone numbers, emails, school or
   college names, addresses, social-media handles, links); if little is left after that, skip the review.
-- List the proposed reviews in the report (name, stars, short text, which note) and the ones left out with the reason.
-- On "publish", append the approved ones to `content/reviews.json` as {"name", "rating", "text", "date"} under the entry id (or `site`), and set `reviews_seen_until` to the newest timestamp you read.
+- OWNER'S RULE (21 Dec 2026): GOOD reviews go live automatically; BAD reviews are HELD for the owner to check.
+  - GOOD = 4 or 5 stars AND the text is positive or neutral. Append it straight away to `content/reviews.json` as
+    {"name", "rating", "text", "date"} under the entry id (or `site`), build and push. No approval needed.
+  - BAD = 1, 2 or 3 stars, OR any complaint/negative text whatever the stars (e.g. "wrong", "missing", "bad", "not
+    complete", "need more content" counts as a complaint), OR anything you are unsure about. Do NOT publish it. Add it to
+    the private admin repository file `admin/held-reviews.json` (dsvega899-dotcom/aarambh-admin; a list of
+    {"at", "rating", "text", "note", "username"}; never the student's name) and list it in your report under
+    "⚠️ Held for you to check", with the stars, the text and what it is about. The owner decides: reply "publish
+    review <n>" to put it live, or "drop review <n>". A complaint about content is also a to-do: say in the report what
+    could fix it.
+  - Spam, abuse and personal details are still left out completely (rules above), never held or published.
+  - Either way, set `reviews_seen_until` to the newest timestamp you read, so no review is handled twice.
+- Report: the reviews that went live (username, stars, short text) and the held ones.
 
 ## 2. Two new entries
 - Pick subjects with the fewest entries; one notes entry and one important-questions entry where sensible.

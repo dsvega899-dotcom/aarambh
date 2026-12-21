@@ -12,6 +12,11 @@ The owner approved **auto-publishing**: when the build passes, push to `main` wi
 - If it prints `ALL DONE`, send a short report saying the library is complete and stop. If it prints `ALL CLAIMED`,
   other runs are finishing the last subjects: stop without a message.
 
+## 1b. New reviews (quick, every run)
+Before the subject work, follow the review section "1b. Student reviews" of ops/NIGHTLY.md for any rows newer than
+`reviews_seen_until`: good reviews (4–5 stars, positive) go live; bad or complaining ones are held in the admin
+repository's `admin/held-reviews.json` for the owner. Mention both in your report. Keep this step short.
+
 ## 2. Get the chapter list right
 - School (CBSE): use the **current CBSE / NCERT syllabus** for the session (search cbseacademic.nic.in or ncert.nic.in
   and reputable education sites). Use the NCERT chapter order and names. For skill subjects, use the CBSE unit list.
