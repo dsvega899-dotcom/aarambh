@@ -94,6 +94,7 @@ def ticker_html(root):
             '<div class="tk-view"><div class="tk-track" data-tk-track>' + '<span class="tk-sep">◆</span>'.join(parts) + '<span class="tk-sep">◆</span></div></div>'
             '<button type="button" class="tk-x" data-tk-x aria-label="Hide the news strip for today">✕</button></div>')
 CHAPTERS = {}
+ALLCH = {}   # every chapter including ones the CEO hid (for the admin Content tab)
 ASSET_V = ""
 ID_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 
@@ -101,15 +102,25 @@ ID_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 # --------------------------------------------------------------------------- content
 
 HIDDEN = set()
+VIS = {"depts": [], "chapters": []}   # content/visibility.json, set from the CEO's admin app: hidden departments and chapters
 
 
 def load_config():
     with open(os.path.join(ROOT, "config.json"), encoding="utf-8") as f:
         cfg = json.load(f)
     cfg["base_url"] = cfg["base_url"].rstrip("/")
+    try:
+        with open(os.path.join(ROOT, "content", "visibility.json"), encoding="utf-8") as f:
+            v = json.load(f)
+    except Exception:
+        v = {}
+    VIS["depts"] = [d for d in v.get("depts", []) if isinstance(d, str)]
+    VIS["chapters"] = [c for c in v.get("chapters", []) if isinstance(c, str)]
+    cfg["all_subjects"] = list(cfg["subjects"])
     HIDDEN.clear()
-    HIDDEN.update(s["slug"] for s in cfg["subjects"] if s.get("hidden"))   # hidden from the admin app: kept, not built
-    cfg["subjects"] = [s for s in cfg["subjects"] if not s.get("hidden")]
+    HIDDEN.update(s["slug"] for s in cfg["subjects"] if s.get("hidden") or s.get("dept", "upsc") in VIS["depts"])   # hidden from the admin app: kept, not built
+    cfg["departments"] = [d for d in cfg["departments"] if d["key"] not in VIS["depts"]]
+    cfg["subjects"] = [s for s in cfg["subjects"] if s["slug"] not in HIDDEN]
     cfg["subject_map"] = {s["slug"]: s for s in cfg["subjects"]}
     fill_school_feel(cfg)
     return cfg
@@ -1100,18 +1111,28 @@ def content_status(cfg):
     base = os.path.join(ROOT, "content", "chapters")
     order = {slug: i for i, slug in enumerate(prio)}
     rows = []
-    for s in cfg["subjects"]:
+    def hidden_chapters(slug):   # titles of chapters of a hidden subject, read straight from the files
+        out, folder = [], os.path.join(ROOT, "content", "chapters", slug)
+        for name in sorted(os.listdir(folder)) if os.path.isdir(folder) else []:
+            m = re.match(r"^(\d\d)-([a-z0-9-]+)\.md$", name)
+            if m:
+                with open(os.path.join(folder, name), encoding="utf-8") as f:
+                    t = re.search(r"(?m)^title:\s*(.+)$", f.read(3000))
+                out.append({"num": int(m.group(1)), "slug": m.group(2), "title": t.group(1).strip() if t else m.group(2)})
+        return out
+    for s in cfg["all_subjects"]:
         slug = s["slug"]
-        chs = CHAPTERS.get(slug, [])
+        chs = hidden_chapters(slug) if slug in HIDDEN else ALLCH.get(slug, [])
         done = os.path.exists(os.path.join(base, slug, "COMPLETE"))
         names = syl.get(slug, [])
-        live = [[c["num"], c["title"].split(" — ")[0], c["slug"]] for c in chs]
+        live = [[c["num"], c["title"].split(" — ")[0], c["slug"], (slug + "/" + c["slug"]) in VIS["chapters"]] for c in chs]
         rows.append({"slug": slug, "name": s["name"], "dept": s.get("dept", "upsc"), "klass": s.get("klass", ""),
                      "group": s["group"], "live": live, "upcoming": [] if done else names[len(chs):],
                      "total": len(chs) if done else (max(len(names), len(chs)) or 0),
                      "status": "complete" if done else ("progress" if chs else "upcoming"),
+                     "hidden": bool(s.get("hidden")), "dept_hidden": s.get("dept", "upsc") in VIS["depts"],
                      "working": bool(claims.get(slug, 0) > now), "queue": order.get(slug, -1) + 1 if slug in order else 0})
-    return {"updated": dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30))).isoformat(timespec="minutes"), "subjects": rows}
+    return {"hidden_depts": VIS["depts"], "updated": dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30))).isoformat(timespec="minutes"), "subjects": rows}
 
 
 def load_chapters(cfg):
@@ -2061,7 +2082,11 @@ def build(check=False):
     CHAPTERS.clear()
     chs_all, chproblems = load_chapters(cfg)
     problems += chproblems + check_diagrams()
-    CHAPTERS.update(chs_all)
+    ALLCH.clear(); ALLCH.update(chs_all)
+    hide_ch = set(VIS["chapters"])
+    CHAPTERS.update({k: [c for c in v if k + "/" + c["slug"] not in hide_ch] for k, v in chs_all.items()})
+    for k in [k for k, v in CHAPTERS.items() if not v]:
+        del CHAPTERS[k]
     DONE_DATE.clear()
     for slug in CHAPTERS:
         try:
@@ -2089,7 +2114,7 @@ def build(check=False):
         "streams": s.get("streams", []), "n": counts_all.get(s["slug"], 0), "ch": len(CHAPTERS.get(s["slug"], [])),
         "done": DONE_DATE.get(s["slug"], "")} for s in cfg["subjects"]], ensure_ascii=False))
     write("content-status.json", json.dumps(content_status(cfg), ensure_ascii=False))
-    for key in ("law", "mbbs", "personality", "global"):
+    for key in [k for k in ("law", "mbbs", "personality", "global") if k not in VIS["depts"]]:
         write(key + "/index.html", build_dept_page(cfg, entries, key))
     for s in cfg["subjects"]:
         write("subjects/%s/index.html" % s["slug"], build_subject(cfg, s, entries))

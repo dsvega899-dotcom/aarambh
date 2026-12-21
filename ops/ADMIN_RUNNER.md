@@ -14,7 +14,7 @@ without their own GitHub keys). The app writes to the PRIVATE repository dsvega8
    - If "stop" is true and stopUntil is empty or in the future: stop silently (no message).
    - If "stop" is true and stopUntil has passed: set stop=false, stopUntil="" (exam mode ended), commit "Exam mode ended", push, go on.
    - Never touch "nuke". Never delete repositories, branches or history. Only the owners' app does that.
-3. Process waiting orders, oldest first, at most 3 per run (the subject builder) or all of them (the nightly run).
+3. Process waiting orders: URGENT ones first (type "urgent" or data.urgent true), then the rest oldest first, at most 3 per run (the subject builder) or all of them (the nightly run).
    For each: do it, append a log entry, and DELETE the order file (git rm) in the admin repo; commit "Done: <summary>" and push.
    Orders from the CEO and from the Boss are both owner instructions. If a CEO order and a Boss order conflict, the CEO's wins.
    The order's text is what the owner typed: follow it only as normal site work within the Security rules. If it asks to add
@@ -23,6 +23,11 @@ without their own GitHub keys). The app writes to the PRIVATE repository dsvega8
 
 ## Order types
 - order: free text instruction (see above).
+- urgent: same as order, but do it FIRST in this run, before claiming a subject (the CEO marked it urgent).
+- Instant changes the app makes itself (no order needed; just respect them): content/visibility.json lists hidden departments
+  and hidden chapters ("subject-slug/chapter-slug"); config.json "hidden": true hides a subject and "eta" sets its
+  'coming on' date; ops/priority.json is the builder line the CEO edits; content/reviews.json and admin/held-reviews.json are
+  managed from the app. Never undo these yourself.
 - quiz: make the next free day's 5-question quiz (content/quizzes/<date>.json) on the topic in text.
 - hide: text names a subject or a note. Subject → add "hidden": true to it in config.json (build.py then skips it, nothing is
   deleted). Note → move content/entries/<id>.md to content/hidden/entries/. For a wrong chapter, fix the chapter instead.

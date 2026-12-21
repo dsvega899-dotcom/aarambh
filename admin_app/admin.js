@@ -325,9 +325,11 @@
           h("ul", {}, (st.items || []).map(function (x) { return h("li", { text: x }); }))]));
       });
     }).catch(function (e) { plan.textContent = ""; plan.append(h("p", { class: "err", text: "Could not load the plan: " + e.message })); });
-    app.append(
+    put(
       h("div", { class: "row", style: "justify-content:space-between" }, [h("div", {}, [h("span", { class: "role", text: who() === "Boss" ? "👨‍💼 Boss" : "👑 CEO" }), h("h1", { text: "Aarambh" })]), status]),
+      boss() ? null : commandBar(),
       h("div", { class: "card row hero" }, [ring, h("div", {}, [doneEl, h("p", { class: "soft" }, L("Next subject starts in", "अगला विषय शुरू होगा")), clock, nextEl])]),
+      boss() ? null : h("h2", { text: "Growth" }), boss() ? null : growthCard(),
       h("h2", {}, L("Departments", "विभाग")), depts,
       h("h2", {}, L("Latest activity", "हाल की गतिविधि")), h("div", { class: "card" }, [log]),
       h("h2", {}, L("🗺️ Future plan", "🗺️ आगे की योजना")), plan,
@@ -360,6 +362,139 @@
     } catch (e) { doneEl.textContent = "Could not load: " + e.message; }
   }
 
+  /* ---------------- CEO powers: shared helpers ---------------- */
+  var VIS0 = { depts: [], chapters: [] };
+  function editVis(change, msg) { return editJSON(SITE, "content/visibility.json", VIS0, function (v) { v.depts = v.depts || []; v.chapters = v.chapters || []; change(v); return v; }, who() + ": " + msg); }
+  function editCfg(change, msg) { return editJSON(SITE, "config.json", {}, function (c) { change(c); return c; }, who() + ": " + msg); }
+  function form(title, fields, okText) {
+    return new Promise(function (res) {
+      var ins = fields.map(function (f) {
+        var el = f.options ? h("select", {}, f.options.map(function (o) { return h("option", { value: o[0], text: o[1], selected: o[0] === f.value ? true : false }); }))
+                           : h(f.long ? "textarea" : "input", { type: f.type || "text", value: f.value || "", placeholder: f.placeholder || "", maxlength: f.max || "300" });
+        if (f.long && f.value) el.value = f.value;
+        return [h("label", { text: f.label }), el];
+      });
+      var m = h("div", { class: "modal", role: "dialog", "aria-modal": "true" }, [h("div", { class: "card" }, [h("h2", { text: title })]
+        .concat([].concat.apply([], ins)).concat([h("div", { class: "row", style: "margin-top:14px" }, [
+          btn("primary", okText || "Save", "", function () { m.remove(); res(ins.map(function (x) { return x[1].value.trim(); })); }),
+          btn("", "Cancel", "", function () { m.remove(); res(null); })])]))]);
+      document.body.appendChild(m); var f0 = m.querySelector("input,textarea,select"); if (f0) f0.focus();
+    });
+  }
+  async function statusData() { if (!CS.data) CS.data = await loadStatus(); return CS.data; }
+  function norm(t) { return (t || "").toLowerCase().replace(/class\s*/g, "c").replace(/[^a-z0-9]+/g, " ").trim(); }
+  function findSubject(q, list) {
+    var n = norm(q); if (!n) return null;
+    var best = null, score = 0;
+    list.forEach(function (x) {
+      var a = norm(x.name), b = norm(x.slug.replace(/-/g, " "));
+      var sc = (a === n || b === n) ? 100 : (a.indexOf(n) >= 0 || b.indexOf(n) >= 0) ? 60 - Math.abs(a.length - n.length) / 10 : n.split(" ").filter(function (w) { return w.length > 1 && (a + " " + b).indexOf(w) >= 0; }).length * 10;
+      if (sc > score) { score = sc; best = x; }
+    });
+    return score >= 20 ? best : null;
+  }
+  var DEPT_WORDS = { school: ["school"], upsc: ["upsc"], law: ["law"], mbbs: ["mbbs", "medical"], personality: ["personality"], global: ["global", "global scholars"] };
+  function findDept(q) { var n = norm(q); return Object.keys(DEPT_WORDS).find(function (k) { return DEPT_WORDS[k].indexOf(n) >= 0 || n === k + " department"; }) || ""; }
+  async function setHidden(kind, key, hide) {
+    if (kind === "dept") await editVis(function (v) { v.depts = v.depts.filter(function (x) { return x !== key; }); if (hide) v.depts.push(key); }, (hide ? "hide" : "show") + " department " + key);
+    else if (kind === "chapter") await editVis(function (v) { v.chapters = v.chapters.filter(function (x) { return x !== key; }); if (hide) v.chapters.push(key); }, (hide ? "hide" : "show") + " chapter " + key);
+    else await editCfg(function (c) { (c.subjects || []).forEach(function (x) { if (x.slug === key) { if (hide) x.hidden = true; else delete x.hidden; } }); }, (hide ? "hide" : "show") + " subject " + key);
+    CS.data = null;
+  }
+  async function editPrio(change, msg) { return editJSON(SITE, "ops/priority.json", [], function (a) { a = change(a.slice()); return a; }, who() + ": " + msg); }
+
+  async function addSubject(dept) {
+    var data = await statusData(), groups = [];
+    data.subjects.forEach(function (x) { if (x.dept === dept && groups.indexOf(x.group) < 0) groups.push(x.group); });
+    var f = [{ label: "Subject name (e.g. Class 12 Fine Arts)", max: "80" }, { label: "Group", options: groups.map(function (g) { return [g, g]; }), value: groups[0] },
+             { label: "One-line description for students", max: "160", placeholder: "What this subject covers" }];
+    if (dept === "school") f.push({ label: "Class", options: [["9", "Class 9"], ["10", "Class 10"], ["11", "Class 11"], ["12", "Class 12"]], value: "12" });
+    var v = await form("Add a subject to " + DEPTS[dept], f, "Add subject"); if (!v) return;
+    if (v[0].length < 3 || v[2].length < 10) { toast("Write the name and a one-line description."); return; }
+    var pre = dept === "school" ? "c" + v[3] + "-" : dept === "upsc" ? "" : dept + "-";
+    var slug = slugify(pre + v[0].replace(/^class\s*\d+\s*/i, "")).slice(0, 48);
+    if (data.subjects.some(function (x) { return x.slug === slug; })) { toast("A subject with this name already exists."); return; }
+    var subj = { slug: slug, name: v[0], group: v[1], paper: dept === "school" ? "Class " + v[3] + " · CBSE" : DEPTS[dept], color: "#c9861a", blurb: v[2], level: dept, dept: dept };
+    if (dept === "school") { subj.klass = v[3]; subj.streams = []; subj.short = v[0].replace(/^class\s*\d+\s*/i, ""); }
+    if (!(await confirmBox("Add “" + v[0] + "”?", "It appears in " + DEPTS[dept] + " with an introduction page, and the builder will write its chapters when its turn comes.", "Add"))) return;
+    try {
+      var intro = v[2] + "\n\n## How to study it\nRead each chapter carefully, make short notes in your own words, and practise the questions at the end of every chapter.\n\n> Complete chapter-wise notes for this subject are on the way.\n";
+      await putFile(SITE, "content/subjects/" + slug + ".md", intro, who() + ": intro for new subject " + slug);
+      await editCfg(function (c) { c.subjects.push(subj); }, "new subject " + slug);
+      CS.data = null; toast("Subject added · live in about 2 minutes"); render();
+    } catch (e) { toast("Could not add it: " + e.message); }
+  }
+
+  /* ---------------- COMMAND BAR (CEO): plain-word commands that act straight away ---------------- */
+  async function runCommand(raw) {
+    var t = raw.trim(), lo = t.toLowerCase(), m, data = await statusData(), subs = data.subjects, plan = null;
+    if ((m = lo.match(/^(hide|show)\s+(.+?)\s+chapter\s+(\d+)$/)) || (m = lo.match(/^(hide|show)\s+chapter\s+(\d+)\s+(?:of|in)\s+(.+)$/))) {
+      var subjQ = /^\d+$/.test(m[2]) ? m[3] : m[2], num = /^\d+$/.test(m[2]) ? +m[2] : +m[3];
+      var sx = findSubject(subjQ, subs), ch = sx && sx.live.find(function (c) { return c[0] === num; });
+      if (ch) plan = [m[1] === "hide" ? "Hide" : "Show", "chapter " + num + " “" + ch[1] + "” of " + sx.name, function () { return setHidden("chapter", sx.slug + "/" + ch[2], m[1] === "hide"); }];
+    } else if ((m = lo.match(/^(hide|show)\s+(.+)$/))) {
+      var d = findDept(m[2].replace(/\bdepartment\b/, "").trim());
+      if (d) plan = [m[1] === "hide" ? "Hide" : "Show", "the whole " + DEPTS[d] + " department", function () { return setHidden("dept", d, m[1] === "hide"); }];
+      else { var s1 = findSubject(m[2], subs); if (s1) plan = [m[1] === "hide" ? "Hide" : "Show", "the subject " + s1.name, function () { return setHidden("subject", s1.slug, m[1] === "hide"); }]; }
+    } else if ((m = lo.match(/^(?:next|build next|make next)\s*:?\s+(.+)$/))) {
+      var s2 = findSubject(m[1], subs);
+      if (s2) plan = ["Build next", s2.name + " (moves to the front of the builder's line)", function () { return editPrio(function (a) { a = a.filter(function (x) { return x !== s2.slug; }); a.unshift(s2.slug); return a; }, "build " + s2.slug + " next"); }];
+    } else if ((m = t.match(/^urgent\s*:?\s+(.+)$/i))) {
+      plan = ["Urgent order", m[1], function () { return order("urgent", m[1], { urgent: true }).then(receipt); }];
+    } else if ((m = t.match(/^news\s*:?\s+(.+?)(?:\s+(https:\/\/\S+))?$/i))) {
+      var nt = m[1], nu = m[2] || "";
+      plan = ["Add to the news strip (3 days)", nt + (nu ? " → " + nu : ""), function () { var until = new Date(Date.now() + 3 * 864e5).toISOString().slice(0, 10); return editJSON(SITE, "content/ticker.json", [], function (a) { a.unshift({ kind: "news", text: nt, url: nu, until: until }); return a; }, who() + " added a news strip item"); }];
+    } else if ((m = t.match(/^notice\s*:?\s+(.+?)\s*\|\s*(.+)$/i))) {
+      var tt = m[1], tx = m[2];
+      plan = ["Post a notice", tt + ": " + tx, function () { return editJSON(SITE, "content/notices.json", [], function (a) { a.unshift({ id: slugify(tt) + "-" + Date.now().toString(36), date: new Date().toISOString().slice(0, 10), title: tt, text: tx }); return a; }, who() + " posted a notice"); }];
+    } else if ((m = lo.match(/^pause(?:\s+builder)?(?:\s+(?:for\s+)?(\d+)\s*days?)?$/))) {
+      var n = Math.min(30, Math.max(1, +(m[1] || 1))), until2 = new Date(Date.now() + n * 864e5).toISOString();
+      plan = ["Pause automatic runs", "for " + n + " day" + (n > 1 ? "s" : "") + ", until " + fmt(until2), function () { return setState(function (s0) { s0.stop = true; s0.stopBy = "CEO (command)"; s0.stopAt = nowISO(); s0.stopUntil = until2; }, "Pause " + n + " days"); }];
+    } else if (/^(resume|start builder|unpause)$/.test(lo)) {
+      plan = ["Resume automatic runs", "the builder starts again at its next run", function () { return setState(function (s0) { s0.stop = false; s0.stopUntil = ""; }, "Resume"); }];
+    }
+    if (!plan) plan = ["Send as an order", "I didn't recognise this as a command, so the builder will read it at its next run: “" + t + "”", function () { return order("order", t).then(receipt); }];
+    if (!(await confirmBox(plan[0] + "?", plan[1], "Do it"))) return false;
+    await plan[2](); toast("Done ✓ Live on the site in about 2 minutes"); CS.data = null; return true;
+  }
+  function commandBar() {
+    var inp = h("input", { placeholder: "Type a command… e.g. hide MBBS · next Class 12 Geography", "aria-label": "Command", autocomplete: "off" });
+    var go = async function () { var v = inp.value.trim(); if (!v) return; try { if (await runCommand(v)) inp.value = ""; } catch (e) { toast("Could not do it: " + e.message); } };
+    inp.addEventListener("keydown", function (e) { if (e.key === "Enter") go(); });
+    var help = h("details", { class: "cmd-help" }, [h("summary", { text: "What can I type?" }), h("ul", {}, [
+      "hide MBBS · show MBBS (whole department)", "hide Class 12 Physics · show Class 12 Physics", "hide Class 12 History chapter 2",
+      "next Class 12 Geography (builder does it next)", "urgent: fix the date in History chapter 5", "news: CBSE date sheet out https://cbse.gov.in",
+      "notice: Holiday | No new notes on 25 Dec", "pause 2 days · resume"].map(function (x) { return h("li", { text: x }); }))]);
+    return h("div", { class: "card cmd" }, [h("div", { class: "cmd-row" }, [iconEl("bolt", "cmd-ic"), inp,
+      btn("", "Speak", "", function () { dictate(inp); }, { "aria-label": "Speak a command" }), btn("primary", "Go", "", go)]), help]);
+  }
+
+  /* ---------------- GROWTH STATS ---------------- */
+  function growthCard() {
+    var box = h("div", { class: "card growth" }, [h("p", { class: "soft", text: "Loading growth…" })]);
+    (async function () {
+      try {
+        var data = await statusData(), subs = await loadSubjects();
+        var total = data.subjects.reduce(function (a, x) { return a + x.live.length; }, 0);
+        var done = data.subjects.filter(function (x) { return x.status === "complete"; }).length;
+        var week = subs.filter(function (x) { return x.done && Date.now() - new Date(x.done) < 7 * 864e5; }).length;
+        var since = new Date(Date.now() - 13 * 864e5); since.setHours(0, 0, 0, 0);
+        var cs = await gh("/repos/" + SITE + "/commits?path=content/chapters&per_page=100&since=" + since.toISOString());
+        var days = []; for (var i = 13; i >= 0; i--) { var d0 = new Date(Date.now() - i * 864e5); days.push({ k: d0.toLocaleDateString("en-CA", { timeZone: "Asia/Kolkata" }), l: d0.toLocaleDateString("en-IN", { day: "numeric", timeZone: "Asia/Kolkata" }), n: 0 }); }
+        cs.forEach(function (c) { var msg = c.commit.message; if (!/^Chapters?:|^Class 12 History ch/.test(msg)) return; var k = new Date(c.commit.author.date).toLocaleDateString("en-CA", { timeZone: "Asia/Kolkata" }); var dd = days.find(function (x) { return x.k === k; }); if (dd) dd.n++; });
+        var max = Math.max(1, Math.max.apply(null, days.map(function (x) { return x.n; })));
+        box.textContent = "";
+        box.append(h("div", { class: "g-tiles" }, [
+          h("div", {}, [h("b", { text: String(total) }), h("span", { text: "chapters live" })]),
+          h("div", {}, [h("b", { text: String(done) }), h("span", { text: "subjects complete" })]),
+          h("div", {}, [h("b", { text: String(week) }), h("span", { text: "finished this week" })])]),
+          h("p", { class: "g-cap", text: "Chapter uploads per day · last 14 days" }),
+          h("div", { class: "g-bars" }, days.map(function (x) { return h("div", { class: "g-col", title: x.k + ": " + x.n }, [h("small", { text: x.n ? String(x.n) : "" }), h("i", { style: "height:" + Math.max(3, x.n / max * 100) + "%" }), h("em", { text: x.l })]); })));
+      } catch (e) { box.textContent = ""; box.append(h("p", { class: "err", text: "Could not load growth: " + e.message })); }
+    })();
+    return box;
+  }
+
   /* ---------------- CONTENT: departments → subjects → chapter names ---------------- */
   var CS = { data: null, dept: "", subj: "" };
   async function loadStatus() {
@@ -374,7 +509,9 @@
     try { if (!CS.data) CS.data = await loadStatus(); }
     catch (e) { box.textContent = ""; box.append(h("p", { class: "err", text: "Could not load: " + e.message }), btn("", "Try again", "फिर कोशिश करें", function () { render(); })); return; }
     box.textContent = "";
-    var all = CS.data.subjects;
+    var all = CS.data.subjects, hd = CS.data.hidden_depts || [], ceo = !boss();
+    function hiddenTag(on) { return on ? h("span", { class: "badge b-bad", text: "Hidden" }) : null; }
+    async function act(fn, ok) { try { await fn(); toast(ok + " · live in about 2 minutes"); render(); } catch (e) { toast("Could not do it: " + e.message); } }
     function back(fn, en, hi) { return btn("", "← " + en, "← " + hi, fn); }
     function refresh() { CS.data = null; render(); }
     var upd = h("p", { class: "soft", text: "Updated " + fmt(CS.data.updated) + " · updates after every upload" });
@@ -386,7 +523,7 @@
         var c = l.filter(function (x) { return x.status === "complete"; }).length, p = l.filter(function (x) { return x.status === "progress"; }).length;
         var ch = l.reduce(function (a, x) { return a + liveCount(x); }, 0);
         box.append(h("button", { type: "button", class: "card dept cs-row", on: { click: function () { CS.dept = d; render(); } } }, [
-          h("div", { class: "row", style: "justify-content:space-between" }, [h("b", { class: "dname" }, [iconEl(DEPTICON[d], "dep"), DEPTS[d]]), h("span", { class: "soft", text: "›" })]),
+          h("div", { class: "row", style: "justify-content:space-between" }, [h("b", { class: "dname" }, [iconEl(DEPTICON[d], "dep"), DEPTS[d]]), h("span", { class: "row", style: "gap:8px" }, [hiddenTag(hd.indexOf(d) >= 0), h("span", { class: "soft", text: "›" })])]),
           h("p", { class: "soft", text: l.length + " subjects · ✅ " + c + " complete · ✍️ " + p + " in progress · 🔜 " + (l.length - c - p) + " upcoming" }),
           h("p", { class: "soft", text: "📖 " + ch + " chapters live" })]));
       });
@@ -397,24 +534,54 @@
       var l = all.filter(function (x) { return x.dept === CS.dept; });
       var rank = { progress: 0, complete: 1, upcoming: 2 };
       l.sort(function (a, b) { return rank[a.status] - rank[b.status] || (a.queue || 999) - (b.queue || 999); });
+      var dh = hd.indexOf(CS.dept) >= 0;
       box.append(back(function () { CS.dept = ""; render(); }, "Departments", "विभाग"), h("h1", { text: DEPTS[CS.dept] }), upd);
+      if (ceo) box.append(h("div", { class: "card tools" }, [h("b", { text: "Department tools" }), h("p", { class: "soft", text: dh ? "This department is HIDDEN from the website." : "This department is visible on the website." }),
+        h("div", { class: "row" }, [
+          btn(dh ? "ok" : "warn", dh ? "Show this department" : "Hide this department", "", async function () {
+            if (!(await confirmBox((dh ? "Show " : "Hide ") + DEPTS[CS.dept] + "?", dh ? "It comes back on the website with all its subjects." : "The whole department disappears from the website. Nothing is deleted; you can show it again.", dh ? "Show" : "Hide"))) return;
+            act(function () { return setHidden("dept", CS.dept, !dh); }, dh ? "Department shown" : "Department hidden");
+          }),
+          btn("", "Add a subject", "", async function () { addSubject(CS.dept); })])]));
       l.forEach(function (x) {
         var s = ST[x.status], n = liveCount(x);
         var info = x.status === "upcoming" ? (x.queue ? "#" + x.queue + " in the builder's line" : "Waiting in line") : n + (x.total ? " of " + x.total : "") + " chapters live";
         box.append(h("button", { type: "button", class: "card cs-row", on: { click: function () { CS.subj = x.slug; render(); } } }, [
-          h("div", { class: "row", style: "justify-content:space-between;gap:8px" }, [h("b", { text: x.name }), h("span", { class: "badge " + s[1], text: s[0] })]),
+          h("div", { class: "row", style: "justify-content:space-between;gap:8px" }, [h("b", { text: x.name }), h("span", { class: "row", style: "gap:6px" }, [hiddenTag(x.hidden), h("span", { class: "badge " + s[1], text: s[0] })])]),
           h("p", { class: "soft", text: info + (x.working ? " · 🛠 builder working on it now" : "") })]));
       });
       return;
     }
     var x = all.find(function (y) { return y.slug === CS.subj; });
     box.append(back(function () { CS.subj = ""; render(); }, DEPTS[CS.dept], "वापस"), h("h1", { text: x.name }),
-      h("p", {}, [h("span", { class: "badge " + ST[x.status][1], text: ST[x.status][0] }), x.working ? h("span", { class: "soft", text: "  🛠 builder working on it now" }) : null]));
+      h("p", { class: "row", style: "gap:8px" }, [h("span", { class: "badge " + ST[x.status][1], text: ST[x.status][0] }), hiddenTag(x.hidden), x.working ? h("span", { class: "soft", text: "🛠 builder working on it now" }) : null]));
+    if (ceo) box.append(h("div", { class: "card tools" }, [h("b", { text: "Subject tools" }), h("div", { class: "row", style: "margin-top:10px" }, [
+      btn(x.hidden ? "ok" : "warn", x.hidden ? "Show subject" : "Hide subject", "", async function () {
+        if (!(await confirmBox((x.hidden ? "Show " : "Hide ") + x.name + "?", x.hidden ? "It comes back on the website." : "It disappears from the website. Nothing is deleted.", x.hidden ? "Show" : "Hide"))) return;
+        act(function () { return setHidden("subject", x.slug, !x.hidden); }, x.hidden ? "Subject shown" : "Subject hidden");
+      }),
+      btn("", "Rename", "", async function () {
+        var v = await form("Rename subject", [{ label: "New name", value: x.name, max: "80" }], "Rename"); if (!v || v[0].length < 3) return;
+        act(function () { return editCfg(function (c) { c.subjects.forEach(function (y) { if (y.slug === x.slug) y.name = v[0]; }); }, "rename " + x.slug); }, "Renamed");
+      }),
+      btn("", "Coming-on date", "", async function () {
+        var v = await form("When is it coming?", [{ label: "Shown on the subject page, e.g. “by 1 Feb 2027” (leave empty to remove)", value: "", max: "40" }], "Save"); if (!v) return;
+        act(function () { return editCfg(function (c) { c.subjects.forEach(function (y) { if (y.slug === x.slug) { if (v[0]) y.eta = v[0]; else delete y.eta; } }); }, "date for " + x.slug); }, "Date saved");
+      }),
+      x.status !== "complete" ? btn("", "Build it next", "", async function () {
+        act(function () { return editPrio(function (a) { a = a.filter(function (z) { return z !== x.slug; }); a.unshift(x.slug); return a; }, "build " + x.slug + " next"); }, "It's next in the builder's line");
+      }) : null])]));
     var list = h("div", { class: "card" });
     if (x.live.length) list.append(h("h2", {}, L("✅ Live chapters (" + x.live.length + ")", "✅ प्रकाशित अध्याय")));
     x.live.forEach(function (c) {
-      list.append(h("div", { class: "cs-ch" }, [h("span", { text: c[0] + ". " + c[1] }),
-        h("a", { href: SITE_URL + "subjects/" + x.slug + "/" + c[2] + "/", target: "_blank", rel: "noopener", text: "Open ↗" })]));
+      var hid = !!c[3];
+      list.append(h("div", { class: "cs-ch" + (hid ? " hid" : "") }, [h("span", { text: c[0] + ". " + c[1] + (hid ? "  (hidden)" : "") }),
+        h("span", { class: "row", style: "gap:10px;flex:none" }, [
+          hid ? null : h("a", { href: SITE_URL + "subjects/" + x.slug + "/" + c[2] + "/", target: "_blank", rel: "noopener", text: "Open ↗" }),
+          ceo ? h("button", { type: "button", class: "mini", on: { click: async function () {
+            if (!(await confirmBox((hid ? "Show" : "Hide") + " chapter " + c[0] + "?", c[1], hid ? "Show" : "Hide"))) return;
+            act(function () { return setHidden("chapter", x.slug + "/" + c[2], !hid); }, hid ? "Chapter shown" : "Chapter hidden");
+          } } }, [hid ? "Show" : "Hide"]) : null])]));
     });
     if (x.upcoming.length) {
       list.append(h("h2", {}, L("🔜 Upcoming chapters (" + x.upcoming.length + ")", "🔜 आने वाले अध्याय")));
@@ -475,7 +642,8 @@
     var subs = await loadSubjects().catch(function () { return []; });
     var text = h("textarea", { placeholder: "e.g. Fix the date of Ajatashatru's reign in Ancient History chapter 5" });
     var errEl = h("p", { class: "err", role: "alert" });
-    var SEG = [["order", "Order", "wrench"], ["news", "News & Notice", "news"], ["jobs", "Jobs", "bolt"], ["history", "History", "clock"]];
+    var urg = h("input", { type: "checkbox", id: "urg" });
+    var SEG = [["order", "Order", "wrench"], ["news", "News & Notice", "news"], ["jobs", "Jobs", "bolt"]].concat(boss() ? [] : [["reviews", "Reviews", "spark"]]).concat([["history", "History", "clock"]]);
     var panes = {}; SEG.forEach(function (x) { panes[x[0]] = h("div", { class: "pane" }); });
     S.otab = S.otab || "order";
     var seg = h("div", { class: "seg", role: "tablist" });
@@ -490,9 +658,10 @@
         btn("primary", "Send order", "आदेश भेजें", async function () {
           errEl.textContent = ""; var t = text.value.trim();
           if (t.length < 8) { errEl.textContent = "Write the order first."; return; }
-          if (!(await confirmBox("Send this order?", t, "Send"))) return;
-          try { var it = await order("order", t); text.value = ""; await receipt(it); loadQueue(); } catch (e) { errEl.textContent = e.message; }
-        })]), errEl]));
+          var u_ = urg.checked && !boss();
+          if (!(await confirmBox((u_ ? "Send this URGENT order?" : "Send this order?"), t + (u_ ? "\n\nThe builder does it first at its next run." : ""), "Send"))) return;
+          try { var it = await order(u_ ? "urgent" : "order", t, u_ ? { urgent: true } : {}); text.value = ""; urg.checked = false; await receipt(it); loadQueue(); } catch (e) { errEl.textContent = e.message; }
+        })]), boss() ? null : h("label", { class: "urg", for: "urg" }, [urg, iconEl("bolt"), "Urgent: the builder does this first"]), errEl]));
 
     /* quick actions */
     cur = "news";
@@ -517,15 +686,86 @@
         try { await editJSON(SITE, "content/notices.json", [], function (a) { a.unshift({ id: slugify(t) + "-" + Date.now().toString(36), date: new Date().toISOString().slice(0, 10), title: t, text: x }); return a; }, who() + " posted a notice"); toast("Posted. Live in about 2 minutes ✅"); nTitle.value = nText.value = ""; }
         catch (e) { e2.textContent = e.message; }
       })]), e2);
+    if (!boss()) {
+      var live = h("div", { class: "card" }, [h("p", { class: "soft", text: "Loading…" })]);
+      app_.append(h("h2", { text: "Live on the site now" }), live);
+      (async function loadLive() {
+        try {
+          var tk = await getFile(SITE, "content/ticker.json"), nt = await getFile(SITE, "content/notices.json");
+          var items = tk.text ? JSON.parse(tk.text) : [], notes = nt.text ? JSON.parse(nt.text) : [];
+          live.textContent = "";
+          live.append(h("b", { text: "News strip (" + items.length + ")" }));
+          items.forEach(function (it, i) {
+            live.append(h("div", { class: "mgr" }, [h("div", {}, [it.text, h("small", { text: (it.kind === "new" ? "Site update" : "News") + (it.until ? " · until " + it.until : "") })]),
+              h("span", { class: "row", style: "gap:6px;flex:none" }, [
+                h("button", { type: "button", class: "mini", on: { click: async function () {
+                  var v = await form("Edit news item", [{ label: "Text", value: it.text, long: true, max: "200" }, { label: "Link", value: it.url || "", max: "300" }, { label: "Show until (YYYY-MM-DD)", value: it.until || "", max: "10" }], "Save");
+                  if (!v || v[0].length < 5) return;
+                  try { await editJSON(SITE, "content/ticker.json", [], function (a) { var k = a.findIndex(function (z) { return z.text === it.text; }); if (k >= 0) { a[k].text = v[0]; a[k].url = v[1]; if (v[2]) a[k].until = v[2]; else delete a[k].until; } return a; }, who() + " edited a news strip item"); toast("Saved · live in about 2 minutes"); loadLive(); } catch (e) { toast(e.message); }
+                } } }, ["Edit"]),
+                h("button", { type: "button", class: "mini bad", on: { click: async function () {
+                  if (!(await confirmBox("Remove this news item?", it.text, "Remove", "danger"))) return;
+                  try { await editJSON(SITE, "content/ticker.json", [], function (a) { return a.filter(function (z) { return z.text !== it.text; }); }, who() + " removed a news strip item"); toast("Removed · live in about 2 minutes"); loadLive(); } catch (e) { toast(e.message); }
+                } } }, ["Remove"])])]));
+          });
+          live.append(h("b", { style: "display:block;margin-top:16px", text: "Notices (" + notes.length + ")" }));
+          notes.forEach(function (it) {
+            live.append(h("div", { class: "mgr" }, [h("div", {}, [it.title, h("small", { text: (it.date || "") + " · " + (it.text || "").slice(0, 80) })]),
+              h("button", { type: "button", class: "mini bad", on: { click: async function () {
+                if (!(await confirmBox("Remove this notice?", it.title, "Remove", "danger"))) return;
+                try { await editJSON(SITE, "content/notices.json", [], function (a) { return a.filter(function (z) { return z.id !== it.id; }); }, who() + " removed a notice"); toast("Removed · live in about 2 minutes"); loadLive(); } catch (e) { toast(e.message); }
+              } } }, ["Remove"])]));
+          });
+        } catch (e) { live.textContent = ""; live.append(h("p", { class: "err", text: e.message })); }
+      })();
+    }
 
     /* priority */
     cur = "jobs";
+    if (boss()) {
     var pSel = h("select", { "aria-label": "Subject to build next" }, subs.filter(function (s) { return !s.ch; }).map(function (s) { return h("option", { value: s.slug, text: DEPTS[s.dept] + " · " + s.name }); }));
     app_.append(h("h2", {}, L("🎯 Build this subject next", "🎯 यह विषय अगला बनाओ")), h("div", { class: "card" }, [pSel, h("div", { style: "margin-top:8px" }, [btn("primary", "Make it next", "अगला बनाओ", async function () {
       if (!(await confirmBox("Make this next?", pSel.options[pSel.selectedIndex].text, "Yes"))) return;
-      try { await editJSON(SITE, "ops/priority.json", [], function (a) { a = a.filter(function (x) { return x !== pSel.value; }); a.unshift(pSel.value); return a.slice(0, 20); }, who() + ": build " + pSel.value + " next"); toast("Done. It will be built next ✅"); }
+      try { await editJSON(SITE, "ops/priority.json", [], function (a) { a = a.filter(function (x) { return x !== pSel.value; }); a.unshift(pSel.value); return a; }, who() + ": build " + pSel.value + " next"); toast("Done. It will be built next ✅"); }
       catch (e) { toast(e.message); }
     })])]));
+
+    } else {
+      var qbox = h("div", { class: "card" }, [h("p", { class: "soft", text: "Loading the builder's line…" })]);
+      app_.append(h("h2", { text: "Builder's line" }), qbox);
+      (async function () {
+        try {
+          var pf = await getFile(SITE, "ops/priority.json"), line = pf.text ? JSON.parse(pf.text) : [], dirty = false;
+          var name = {}; subs.forEach(function (x) { name[x.slug] = x; });
+          var saveB = btn("primary", "Save the new line", "", async function () {
+            if (!(await confirmBox("Save the builder's line?", "The builder follows this order from its next run. Unfinished subjects are always finished first.", "Save"))) return;
+            try { await editJSON(SITE, "ops/priority.json", [], function () { return line.slice(); }, who() + ": reordered the builder's line"); dirty = false; draw(); toast("Saved ✓ The builder follows the new line"); } catch (e) { toast(e.message); }
+          });
+          var addSel = h("select", { "aria-label": "Add a subject to the line" }, subs.filter(function (x) { return !x.ch; }).map(function (x) { return h("option", { value: x.slug, text: DEPTS[x.dept] + " · " + x.name }); }));
+          function mv(i, d) { var j = i + d; if (j < 0 || j >= line.length) return; var t0 = line[i]; line[i] = line[j]; line[j] = t0; dirty = true; draw(); }
+          function draw() {
+            qbox.textContent = "";
+            qbox.append(h("p", { class: "soft", text: "The builder writes subjects in this order (" + line.length + " in line). Unfinished subjects are always completed first." }));
+            var ol = h("div", { class: "qlist" });
+            line.forEach(function (sl, i) {
+              var sx = name[sl];
+              ol.append(h("div", { class: "qrow" + (i === 0 ? " first" : "") }, [h("span", { class: "qn", text: String(i + 1) }),
+                h("span", { class: "qt", text: sx ? sx.name : sl }), h("span", { class: "row", style: "gap:4px;flex:none" }, [
+                  h("button", { type: "button", class: "mini", "aria-label": "Move up", disabled: i === 0 ? true : false, on: { click: function () { mv(i, -1); } } }, ["↑"]),
+                  h("button", { type: "button", class: "mini", "aria-label": "Move down", disabled: i === line.length - 1 ? true : false, on: { click: function () { mv(i, 1); } } }, ["↓"]),
+                  h("button", { type: "button", class: "mini", "aria-label": "Move to the top", on: { click: function () { line.splice(i, 1); line.unshift(sl); dirty = true; draw(); } } }, ["Top"]),
+                  h("button", { type: "button", class: "mini bad", "aria-label": "Remove from the line", on: { click: function () { line.splice(i, 1); dirty = true; draw(); } } }, ["✕"])])]));
+            });
+            qbox.append(ol, h("label", { text: "Add a subject to the line" }), addSel,
+              h("div", { class: "row", style: "margin-top:8px" }, [
+                btn("", "Add at the top", "", function () { line = line.filter(function (z) { return z !== addSel.value; }); line.unshift(addSel.value); dirty = true; draw(); }),
+                btn("", "Add at the end", "", function () { line = line.filter(function (z) { return z !== addSel.value; }); line.push(addSel.value); dirty = true; draw(); })]));
+            if (dirty) qbox.append(h("div", { style: "margin-top:12px" }, [saveB]));
+          }
+          draw();
+        } catch (e) { qbox.textContent = ""; qbox.append(h("p", { class: "err", text: e.message })); }
+      })();
+    }
 
     /* one-tap jobs */
     var jobs = [["quiz", "🧩 Make tomorrow's quiz on a topic", "🧩 कल का क्विज़"], ["hide", "🙈 Hide a subject/chapter (say which)", "🙈 कुछ छुपाओ"], ["show", "👁 Show it again", "👁 फिर दिखाओ"],
@@ -541,6 +781,50 @@
       }));
     });
     app_.append(h("h2", {}, L("⚡ One-tap jobs", "⚡ एक टैप काम")), h("div", { class: "card" }, [jt, h("div", { style: "height:10px" }), grid]));
+    if (!boss()) {
+      cur = "reviews";
+      var rv = h("div", {}, [h("p", { class: "soft", text: "Loading reviews…" })]);
+      app_.append(rv);
+      var WORDS = ["Curious", "Brave", "Bright", "Calm", "Clever", "Swift", "Keen", "Bold", "Wise", "Lucky"], ANIM = ["Comet", "Eagle", "Tiger", "Owl", "Falcon", "Lotus", "Panda", "Star", "River", "Peak"];
+      function uname() { return WORDS[Math.floor(Math.random() * 10)] + ANIM[Math.floor(Math.random() * 10)] + (10 + Math.floor(Math.random() * 90)); }
+      function stars(n) { return "★★★★★".slice(0, n) + "☆☆☆☆☆".slice(0, 5 - n); }
+      (async function loadReviews() {
+        try {
+          var hf = await getFile(ADMIN, "admin/held-reviews.json"), held = hf.text ? JSON.parse(hf.text) : [];
+          var lf = await getFile(SITE, "content/reviews.json"), lv = lf.text ? JSON.parse(lf.text) : {};
+          rv.textContent = "";
+          var hc = h("div", { class: "card" }, [h("b", { text: "Held for you (" + held.length + ")" }), h("p", { class: "soft", text: "Low-star or complaining reviews wait here. Publish puts it on the site with a random study username." })]);
+          if (!held.length) hc.append(h("p", { class: "soft", text: "Nothing held right now." }));
+          held.forEach(function (r) {
+            hc.append(h("div", { class: "mgr" }, [h("div", {}, [h("span", { class: "stars", text: stars(+r.rating || 0) }), " " + (r.text || ""), h("small", { text: (r.note || "") + (r.at ? " · " + fmt(r.at) : "") })]),
+              h("span", { class: "row", style: "gap:6px;flex:none" }, [
+                h("button", { type: "button", class: "mini", on: { click: async function () {
+                  if (!(await confirmBox("Publish this review?", r.text, "Publish"))) return;
+                  try {
+                    await editJSON(SITE, "content/reviews.json", {}, function (o) { o.site = o.site || []; o.site.unshift({ name: r.username || uname(), rating: Math.max(1, Math.min(5, +r.rating || 3)), text: r.text, date: (r.at || nowISO()).slice(0, 10) }); return o; }, who() + " published a held review");
+                    await editJSON(ADMIN, "admin/held-reviews.json", [], function (a) { return a.filter(function (z) { return !(z.at === r.at && z.text === r.text); }); }, who() + ": review published");
+                    toast("Published · live in about 2 minutes"); loadReviews();
+                  } catch (e) { toast(e.message); }
+                } } }, ["Publish"]),
+                h("button", { type: "button", class: "mini bad", on: { click: async function () {
+                  if (!(await confirmBox("Delete this held review?", r.text, "Delete", "danger"))) return;
+                  try { await editJSON(ADMIN, "admin/held-reviews.json", [], function (a) { return a.filter(function (z) { return !(z.at === r.at && z.text === r.text); }); }, who() + ": review dropped"); toast("Deleted"); loadReviews(); } catch (e) { toast(e.message); }
+                } } }, ["Delete"])])]));
+          });
+          var lc = h("div", { class: "card" }, [h("b", { text: "Live on the site" })]);
+          Object.keys(lv).filter(function (k) { return k[0] !== "_" && Array.isArray(lv[k]); }).forEach(function (k) {
+            lv[k].forEach(function (r) {
+              lc.append(h("div", { class: "mgr" }, [h("div", {}, [h("span", { class: "stars", text: stars(+r.rating || 0) }), " " + r.text, h("small", { text: r.name + " · " + (k === "site" ? "Feedback page" : k) + " · " + (r.date || "") })]),
+                h("button", { type: "button", class: "mini bad", on: { click: async function () {
+                  if (!(await confirmBox("Remove this review from the site?", r.text, "Remove", "danger"))) return;
+                  try { await editJSON(SITE, "content/reviews.json", {}, function (o) { o[k] = (o[k] || []).filter(function (z) { return !(z.name === r.name && z.text === r.text); }); return o; }, who() + " removed a review"); toast("Removed · live in about 2 minutes"); loadReviews(); } catch (e) { toast(e.message); }
+                } } }, ["Remove"])]));
+            });
+          });
+          rv.append(hc, lc);
+        } catch (e) { rv.textContent = ""; rv.append(h("p", { class: "err", text: e.message })); }
+      })();
+    }
     cur = "history";
     var q = h("div", { class: "log" }); app_.append(h("h2", {}, L("Your orders", "आपके आदेश")), h("div", { class: "card" }, [q]));
     async function loadQueue() {
