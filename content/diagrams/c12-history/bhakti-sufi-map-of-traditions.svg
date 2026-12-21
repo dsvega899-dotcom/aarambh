@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 280" font-family="Arial, sans-serif" font-size="11">
+<rect width="520" height="280" fill="#fff"/>
+<text x="260" y="20" text-anchor="middle" font-size="13" font-weight="bold">Devotional paths, c. 8th–18th century</text>
+<g text-anchor="middle">
+<rect x="10" y="34" width="160" height="236" rx="6" fill="#fff4e6" stroke="#e8590c"/>
+<text x="90" y="52" font-weight="bold" font-size="12" fill="#c2410c">Saguna bhakti</text>
+<text x="90" y="67">god WITH attributes</text>
+<text x="90" y="81">(Shiva, Vishnu, avatars, Devi)</text>
+<text x="90" y="104" font-weight="bold">Alvars (Vishnu)</text>
+<text x="90" y="118">Nayanars (Shiva)</text>
+<text x="90" y="132">Tamil Nadu, from c. 6th c.</text>
+<text x="90" y="154" font-weight="bold">Virashaivas</text>
+<text x="90" y="168">Basavanna, Karnataka, 12th c.</text>
+<text x="90" y="190" font-weight="bold">Mirabai (Krishna)</text>
+<text x="90" y="204">Rajasthan, 15th–16th c.</text>
+<text x="90" y="226" font-weight="bold">Shankaradeva (Vishnu)</text>
+<text x="90" y="240">Assam, late 15th c.</text>
+<rect x="180" y="34" width="160" height="236" rx="6" fill="#e7f5ff" stroke="#1971c2"/>
+<text x="260" y="52" font-weight="bold" font-size="12" fill="#1864ab">Nirguna bhakti</text>
+<text x="260" y="67">god WITHOUT attributes</text>
+<text x="260" y="81">(formless Ultimate Reality)</text>
+<text x="260" y="104" font-weight="bold">Kabir</text>
+<text x="260" y="118">14th–15th c., sant bhasha</text>
+<text x="260" y="132">Bijak · Granthavali · Adi Granth</text>
+<text x="260" y="160" font-weight="bold">Baba Guru Nanak</text>
+<text x="260" y="174">1469–1539, Punjab</text>
+<text x="260" y="188">shabad in Punjabi, sangat</text>
+<text x="260" y="202">Adi Granth (Guru Arjan, 1604)</text>
+<text x="260" y="226" font-weight="bold">Raidas (Ravidas)</text>
+<text x="260" y="240">15th c.; hymns in Adi Granth</text>
+<rect x="350" y="34" width="160" height="236" rx="6" fill="#ebfbee" stroke="#2f9e44"/>
+<text x="430" y="52" font-weight="bold" font-size="12" fill="#2b8a3e">Sufism (tasawwuf)</text>
+<text x="430" y="67">love of God, personal</text>
+<text x="430" y="81">experience of the Qur'an</text>
+<text x="430" y="104" font-weight="bold">Ba-shari'a</text>
+<text x="430" y="118">follow shari'a; khanqahs</text>
+<text x="430" y="132">Chishti · Suhrawardi ·</text>
+<text x="430" y="146">Qadiri · Naqshbandi</text>
+<text x="430" y="172" font-weight="bold">Be-shari'a</text>
+<text x="430" y="186">defy shari'a; no khanqah</text>
+<text x="430" y="200">Qalandars, Madaris,</text>
+<text x="430" y="214">Malangs, Haidaris</text>
+<text x="430" y="240">practices: zikr, sama', ziyarat</text>
+</g>
+</svg>
