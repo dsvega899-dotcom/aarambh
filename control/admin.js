@@ -14,6 +14,54 @@
   var app = document.getElementById("app");
   var S = { role: "", token: "", user: null, tab: "home", subjects: null, state: null, stateSha: "" };
 
+  /* ---------------- gold line icons (replace emoji everywhere; drawn here, nothing loaded from outside) ---------------- */
+  var P = {
+    home: "M3 11l9-8 9 8M5 9.5V20h5v-6h4v6h5V9.5", book: "M4 19.5V5a2 2 0 0 1 2-2h14v15H6a2 2 0 0 0-2 2 2 2 0 0 0 2 2h14", plus: "M12 5v14M5 12h14",
+    wrench: "M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z", sliders: "M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6",
+    alert: "M12 3l10 18H2zM12 10v4M12 17.5v.5", crown: "M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z", check: "M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM8 12.5l3 3 5-6.5",
+    pen: "M4 20h4L20 8l-4-4L4 16zM14 6l4 4", next: "M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM8 12h8M13 8l4 4-4 4", inbox: "M3 13h5l2 3h4l2-3h5M5 5h14l2 8v6H3v-6z",
+    eye: "M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12zM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z", map: "M9 4L3 6v14l6-2 6 2 6-2V4l-6 2zM9 4v14M15 6v14",
+    bolt: "M13 2L4 14h7l-1 8 9-12h-7z", cal: "M4 6h16v14H4zM4 10h16M8 3v4M16 3v4", clock: "M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM12 6v6l4 2",
+    user: "M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21a8 8 0 0 1 16 0", pause: "M8 5v14M16 5v14", skip: "M5 5l9 7-9 7zM19 5v14", lock: "M6 11h12v10H6zM8 11V7a4 4 0 0 1 8 0v4",
+    cross: "M6 6l12 12M18 6L6 18", spark: "M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z", eyeoff: "M3 3l18 18M10.6 6.1A10 10 0 0 1 22 12s-1.3 2.3-3.6 4.2M6.6 6.6C3.9 8.4 2 12 2 12s4 7 10 7c1.6 0 3-.4 4.3-1",
+    pulse: "M3 12h4l3-7 4 14 3-7h4", save: "M5 3h11l5 5v13H5zM8 3v6h8M8 21v-7h8v7", signal: "M2 9a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M12 19.5v.5",
+    flask: "M9 3h6M10 3v6l-5 10a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-10V3", mega: "M3 11v2l13 5V6zM16 9h1a3 3 0 0 1 0 6h-1M6 14l1 5h3l-1-4", phone: "M7 2h10v20H7zM11 18h2",
+    cap: "M2 9l10-5 10 5-10 5zM6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6", pillars: "M3 21h18M4 10h16M12 3l9 5H3zM6 10v8M10 10v8M14 10v8M18 10v8",
+    scale: "M12 3v18M7 21h10M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0zM12 3l-2 2h4z", med: "M9 3h6v6h6v6h-6v6H9v-6H3V9h6z",
+    sprout: "M12 21v-9M12 12c0-4 3-7 8-7 0 5-3 7-8 7zM12 14c0-3-2.5-5-7-5 0 4 2.5 5 7 5z", globe: "M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20",
+    news: "M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M7 9h7M7 13h7M7 16h4", mic: "M9 5a3 3 0 0 1 6 0v6a3 3 0 0 1-6 0zM5 11a7 7 0 0 0 14 0M12 18v3M9 21h6", book2: "M12 6c-2-1.5-5-2-9-2v15c4 0 7 .5 9 2 2-1.5 5-2 9-2V4c-4 0-7 .5-9 2zM12 6v15"
+  };
+  var EMO = [["👨‍💼", "user"], ["☢️", "alert"], ["☢", "alert"], ["⚠️", "alert"], ["🗺️", "map"], ["🗺", "map"], ["✍️", "pen"], ["✍", "pen"], ["👁", "eye"],
+    ["🏠", "home"], ["📚", "book"], ["➕", "plus"], ["🛠", "wrench"], ["🎛", "sliders"], ["👑", "crown"], ["✅", "check"], ["🔜", "next"], ["📖", "book2"],
+    ["📥", "inbox"], ["⏳", "clock"], ["👀", "eye"], ["⚡", "bolt"], ["📅", "cal"], ["🔭", "clock"], ["👤", "user"], ["⏸", "pause"], ["⏭", "skip"], ["🔒", "lock"],
+    ["❌", "cross"], ["🧩", "spark"], ["🙈", "eyeoff"], ["🩺", "pulse"], ["💾", "save"], ["📡", "signal"], ["🧪", "flask"], ["📣", "mega"], ["📲", "phone"], ["📰", "news"], ["🎤", "mic"]];
+  var DOTS = { "🟢": "ok", "🔴": "bad" };
+  function iconEl(name, cls) {
+    var sp = document.createElement("span"); sp.className = "ic" + (cls ? " " + cls : ""); sp.setAttribute("aria-hidden", "true");
+    sp.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="' + P[name] + '"/></svg>';
+    return sp;
+  }
+  var EMO_RE = new RegExp("(" + EMO.map(function (e) { return e[0]; }).concat(Object.keys(DOTS)).map(function (x) { return x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }).join("|") + ")\uFE0F?\\s?", "g");
+  function iconize(root) {
+    var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), list = [], n;
+    while ((n = w.nextNode())) { EMO_RE.lastIndex = 0; if (EMO_RE.test(n.data) && !(n.parentNode && /^(TEXTAREA|INPUT|SCRIPT|STYLE)$/.test(n.parentNode.nodeName))) list.push(n); }
+    list.forEach(function (t) {
+      var frag = document.createDocumentFragment(), last = 0, m; EMO_RE.lastIndex = 0;
+      while ((m = EMO_RE.exec(t.data))) {
+        if (m.index > last) frag.appendChild(document.createTextNode(t.data.slice(last, m.index)));
+        var e = m[1];
+        if (DOTS[e]) { var d = document.createElement("span"); d.className = "live-dot " + DOTS[e]; frag.appendChild(d); }
+        else frag.appendChild(iconEl(EMO.find(function (x) { return x[0] === e; })[1]));
+        last = m.index + m[0].length;
+      }
+      frag.appendChild(document.createTextNode(t.data.slice(last)));
+      t.parentNode.replaceChild(frag, t);
+    });
+  }
+  new MutationObserver(function (ms) { ms.forEach(function (m) { m.addedNodes.forEach(function (x) { if (x.nodeType === 1) iconize(x); else if (x.nodeType === 3 && x.parentNode) iconize(x.parentNode); }); }); })
+    .observe(document.documentElement, { childList: true, subtree: true });
+  var DEPTICON = { school: "cap", upsc: "pillars", law: "scale", mbbs: "med", personality: "sprout", global: "globe" };
+
   /* ---------------- small helpers ---------------- */
   function h(tag, attrs, kids) {
     var e = document.createElement(tag);
@@ -213,7 +261,7 @@
       } } }, [k]));
     });
     draw();
-    app.append(h("div", { class: "lock" }, [h("div", { class: "avatar", "aria-hidden": "true", text: S.role === "boss" ? "👨‍💼" : "👑" }),
+    app.append(h("div", { class: "lock" }, [h("div", { class: "avatar", "aria-hidden": "true", text: "आ" }), h("p", { class: "lock-role", text: S.role === "boss" ? "Boss" : "CEO" }),
       h("h1", {}, L(S.role === "boss" ? "Welcome back, Boss" : "Welcome back, CEO", S.role === "boss" ? "अपना कोड डालिए" : "")),
       h("p", { class: "soft", text: "Enter your code to open Aarambh Admin" }), dots, errEl, keys,
       h("p", { style: "text-align:center;margin-top:24px" }, [btn("", "Forget this device", "यह फ़ोन भूल जाएँ", async function () {
@@ -253,7 +301,7 @@
     else if (st.stop) status = h("span", { class: "pill p-warn", text: "⏸ Automatic runs paused" + (st.stopUntil ? " until " + fmt(st.stopUntil) : "") });
     else status = h("span", { class: "pill p-ok", text: "🟢 All systems running" });
     var ringFg = h("circle", { class: "fg", cx: "60", cy: "60", r: "50" });
-    var ring = h("div", { class: "ring" }); ring.innerHTML = '<svg viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="plg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset=".5" stop-color="#6366f1"/><stop offset="1" stop-color="#38bdf8"/></linearGradient></defs><circle class="bg" cx="60" cy="60" r="50"/></svg>';
+    var ring = h("div", { class: "ring" }); ring.innerHTML = '<svg viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="plg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe29a"/><stop offset=".5" stop-color="#f5b942"/><stop offset="1" stop-color="#c9861a"/></linearGradient></defs><circle class="bg" cx="60" cy="60" r="50"/></svg>';
     ring.querySelector("svg").appendChild(document.createElementNS("http://www.w3.org/2000/svg", "circle"));
     var fg = ring.querySelector("svg circle:last-child"); fg.setAttribute("class", "fg"); fg.setAttribute("cx", "60"); fg.setAttribute("cy", "60"); fg.setAttribute("r", "50");
     var pct = h("b", { text: "–" }); ring.appendChild(h("div", {}, [pct, h("span", { text: "complete" })]));
@@ -298,7 +346,7 @@
       order_.forEach(function (d) {
         var all = subs.filter(function (s) { return s.dept === d; }), dn = all.filter(function (s) { return s.ch > 0; }).length;
         var bar = h("div", { class: "bar" }, [h("i", { style: "width:" + Math.max(all.length ? dn / all.length * 100 : 0, dn ? 2 : 0) + "%" })]);
-        depts.appendChild(h("div", { class: "card dept" }, [h("div", { class: "row", style: "justify-content:space-between" }, [h("b", { text: DEPTS[d] }), h("span", { class: "soft", text: dn + " / " + all.length })]), bar]));
+        depts.appendChild(h("div", { class: "card dept" }, [h("div", { class: "row", style: "justify-content:space-between" }, [h("b", { class: "dname" }, [iconEl(DEPTICON[d], "dep"), DEPTS[d]]), h("span", { class: "soft", text: dn + " / " + all.length })]), bar]));
       });
       var commits = await gh("/repos/" + SITE + "/commits?per_page=12");
       log.textContent = "";
@@ -334,7 +382,7 @@
         var c = l.filter(function (x) { return x.status === "complete"; }).length, p = l.filter(function (x) { return x.status === "progress"; }).length;
         var ch = l.reduce(function (a, x) { return a + liveCount(x); }, 0);
         box.append(h("button", { type: "button", class: "card dept cs-row", on: { click: function () { CS.dept = d; render(); } } }, [
-          h("div", { class: "row", style: "justify-content:space-between" }, [h("b", { text: DEPTS[d] }), h("span", { class: "soft", text: "›" })]),
+          h("div", { class: "row", style: "justify-content:space-between" }, [h("b", { class: "dname" }, [iconEl(DEPTICON[d], "dep"), DEPTS[d]]), h("span", { class: "soft", text: "›" })]),
           h("p", { class: "soft", text: l.length + " subjects · ✅ " + c + " complete · ✍️ " + p + " in progress · 🔜 " + (l.length - c - p) + " upcoming" }),
           h("p", { class: "soft", text: "📖 " + ch + " chapters live" })]));
       });
