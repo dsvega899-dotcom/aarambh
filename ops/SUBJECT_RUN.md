@@ -17,6 +17,19 @@ Before the subject work, follow the review section "1b. Student reviews" of ops/
 `reviews_seen_until`: good reviews (4–5 stars, positive) go live; bad or complaining ones are held in the admin
 repository's `admin/held-reviews.json` for the owner. Mention both in your report. Keep this step short.
 
+## 1c. The CEO's own notes (check EVERY run, before writing)
+The CEO drops his own handwritten or typed notes into the Google Drive folder **"Aarambh my notes"**
+(folder id `15UCLheLJ4kJKsMU_0lN7wKOw1Q_z_6Vk`), named after the subject they belong to.
+Before writing a subject, search that folder (Google Drive `search_files`, `'15UCLheLJ4kJKsMU_0lN7wKOw1Q_z_6Vk' in ancestors`)
+for a file whose name mentions this subject or its class. If one exists:
+- Read it (PDFs and photos: download and read the pages) and use it as the **skeleton** — his chapter order,
+  his topics, the points he marks as important for the exam.
+- **Never copy it onto the site.** Write every chapter in your own words at full detail, and fact-check every
+  date, number, name and claim against the NCERT/official syllabus source; handwritten notes contain slips, and
+  disputed figures must be marked as disputed.
+- Record the Drive file id in `ops/drive-processed.json` with the subject slug, so later runs know it was used.
+If Drive cannot be reached, say so in the report and write the subject from the official syllabus as usual.
+
 ## 2. Get the chapter list right
 - School (CBSE): use the **current CBSE / NCERT syllabus** for the session (search cbseacademic.nic.in or ncert.nic.in
   and reputable education sites). Use the NCERT chapter order and names. For skill subjects, use the CBSE unit list.
