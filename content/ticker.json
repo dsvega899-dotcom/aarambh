@@ -30,21 +30,21 @@
   "until": "2027-02-16"
  },
  {
-  "kind": "new",
-  "text": "New: Ancient History complete · 12 chapters with video solutions",
-  "url": "subjects/ancient-history/",
-  "until": "2026-12-25"
+  "kind": "news",
+  "text": "CBSE Class 10 and 12 practical exams start 1 January 2027 in regular schools · check your date with your school",
+  "url": "https://www.cbse.gov.in/",
+  "until": "2027-01-10"
+ },
+ {
+  "kind": "news",
+  "text": "JEE Main 2027 Session 1 exams on 20–24 and 28 January 2027 · watch for the city slip and admit card on the NTA site",
+  "url": "https://www.nta.ac.in/",
+  "until": "2027-01-20"
  },
  {
   "kind": "new",
   "text": "New: Class 10 Science complete · 13 chapters, diagrams and animated video solutions",
   "url": "subjects/c10-science/",
-  "until": "2026-12-27"
- },
- {
-  "kind": "new",
-  "text": "New: Board exam corner, PYQ bank and My study progress tracker",
-  "url": "boards/",
   "until": "2026-12-27"
  },
  {

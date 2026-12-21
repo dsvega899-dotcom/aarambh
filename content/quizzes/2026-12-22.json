@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-22",
+  "title": "Mixed GS: Polity, Geography, Economy, Environment, Ancient History",
+  "questions": [
+    {"q": "Which Article of the Constitution of India abolishes untouchability?",
+     "options": ["Article 14", "Article 15", "Article 17", "Article 21"],
+     "answer": 2, "subject": "polity",
+     "explain": "Article 17 abolishes untouchability and forbids its practice in any form. Article 14 is equality before law; Article 21 is the right to life and personal liberty."},
+    {"q": "The Tropic of Cancer does NOT pass through which of these states?",
+     "options": ["Gujarat", "Odisha", "Tripura", "Mizoram"],
+     "answer": 1, "subject": "geography",
+     "explain": "It passes through 8 states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram. Odisha lies south of it."},
+    {"q": "Who chairs the Monetary Policy Committee (MPC) that fixes the repo rate?",
+     "options": ["The Union Finance Minister", "The Governor of the RBI", "The Chief Economic Adviser", "The Chairman of NITI Aayog"],
+     "answer": 1, "subject": "economy",
+     "explain": "The six-member MPC is chaired by the RBI Governor, who has a casting vote in case of a tie."},
+    {"q": "Most of the ozone layer is found in which layer of the atmosphere?",
+     "options": ["Troposphere", "Stratosphere", "Mesosphere", "Thermosphere"],
+     "answer": 1, "subject": "environment-ecology",
+     "explain": "The ozone layer lies in the stratosphere and absorbs most of the Sun's harmful ultraviolet (UV) radiation."},
+    {"q": "Where did Gautama Buddha deliver his first sermon?",
+     "options": ["Bodh Gaya", "Kushinagar", "Sarnath", "Lumbini"],
+     "answer": 2, "subject": "ancient-history",
+     "explain": "The first sermon was at the Deer Park in Sarnath, near Varanasi. He attained enlightenment at Bodh Gaya, was born at Lumbini and died at Kushinagar."}
+  ]
+}
