@@ -30,7 +30,7 @@
   /* append children, skipping empty ones (Element.append would print "null") */
   function put() { for (var i = 0; i < arguments.length; i++) { var x = arguments[i]; if (x != null && x !== false) app.append(x); } }
   /* labels: Boss sees Hindi under English */
-  function L(en, hi) { return boss() && hi ? [en, h("span", { class: "hi", text: hi })] : [en]; }
+  function L(en, hi) { return [en]; }  /* English only for CEO and Boss (owner, 21 Dec 2026) */
   function btn(cls, en, hi, fn, extra) { var b = h("button", Object.assign({ type: "button", class: cls || "", on: { click: fn } }, extra || {}), L(en, hi)); return b; }
   function toast(msg) { var t = h("div", { class: "toast", role: "status", text: msg }); document.body.appendChild(t); setTimeout(function () { t.remove(); }, 3200); }
   function nowISO() { return new Date().toISOString(); }
@@ -231,17 +231,17 @@
     }
     render();
   }
-  var TABS = [["home", "🏠", "Home", "होम"], ["add", "➕", "Add", "जोड़ें"], ["orders", "🛠", "Orders", "आदेश"], ["control", "🎛", "Control", "कंट्रोल"], ["danger", "☢️", "Danger", "ख़तरा"]];
+  var TABS = [["home", "🏠", "Home", "होम"], ["content", "📚", "Content", "सामग्री"], ["add", "➕", "Add", "जोड़ें"], ["orders", "🛠", "Orders", "आदेश"], ["control", "🎛", "Control", "कंट्रोल"], ["danger", "☢️", "Danger", "ख़तरा"]];
   function render() {
     app.textContent = "";
     var nav = document.querySelector("nav.tabs"); if (nav) nav.remove();
     nav = h("nav", { class: "tabs", "aria-label": "Sections" });
     TABS.forEach(function (t) {
       nav.appendChild(h("button", { type: "button", class: S.tab === t[0] ? "on" : "", "aria-current": S.tab === t[0] ? "page" : false, on: { click: function () { S.tab = t[0]; render(); } } },
-        [h("b", { text: t[1] }), boss() ? t[3] : t[2]]));
+        [h("b", { text: t[1] }), t[2]]));
     });
     document.body.appendChild(nav);
-    ({ home: viewHome, add: viewAdd, orders: viewOrders, control: viewControl, danger: viewDanger })[S.tab]();
+    ({ home: viewHome, content: viewContent, add: viewAdd, orders: viewOrders, control: viewControl, danger: viewDanger })[S.tab]();
   }
 
   /* ---------------- HOME ---------------- */
@@ -274,7 +274,7 @@
       });
     }).catch(function (e) { plan.textContent = ""; plan.append(h("p", { class: "err", text: "Could not load the plan: " + e.message })); });
     app.append(
-      h("div", { class: "row", style: "justify-content:space-between" }, [h("div", {}, [h("span", { class: "role", text: who() === "Boss" ? "👨‍💼 Boss · बॉस" : "👑 CEO" }), h("h1", { text: "Aarambh" })]), status]),
+      h("div", { class: "row", style: "justify-content:space-between" }, [h("div", {}, [h("span", { class: "role", text: who() === "Boss" ? "👨‍💼 Boss" : "👑 CEO" }), h("h1", { text: "Aarambh" })]), status]),
       h("div", { class: "card row hero" }, [ring, h("div", {}, [doneEl, h("p", { class: "soft" }, L("Next subject starts in", "अगला विषय शुरू होगा")), clock, nextEl])]),
       h("h2", {}, L("Departments", "विभाग")), depts,
       h("h2", {}, L("Latest activity", "हाल की गतिविधि")), h("div", { class: "card" }, [log]),
@@ -306,6 +306,72 @@
         log.appendChild(h("div", {}, [c.commit.message.split("\n")[0], h("small", { text: fmt(c.commit.author.date) })]));
       });
     } catch (e) { doneEl.textContent = "Could not load: " + e.message; }
+  }
+
+  /* ---------------- CONTENT: departments → subjects → chapter names ---------------- */
+  var CS = { data: null, dept: "", subj: "" };
+  async function loadStatus() {
+    var raw = await gh("/repos/" + SITE + "/contents/content-status.json?ref=main", { accept: "application/vnd.github.raw+json" });
+    return typeof raw === "string" ? JSON.parse(raw) : raw;
+  }
+  var ST = { complete: ["✅ Complete", "b-done"], progress: ["✍️ In progress", "b-wait"], upcoming: ["🔜 Upcoming", "b-plan"] };
+  function liveCount(x) { return x.live.length; }
+  async function viewContent() {
+    var box = h("div", {}, [h("p", { class: "soft", text: "Loading…" })]);
+    app.append(box);
+    try { if (!CS.data) CS.data = await loadStatus(); }
+    catch (e) { box.textContent = ""; box.append(h("p", { class: "err", text: "Could not load: " + e.message }), btn("", "Try again", "फिर कोशिश करें", function () { render(); })); return; }
+    box.textContent = "";
+    var all = CS.data.subjects;
+    function back(fn, en, hi) { return btn("", "← " + en, "← " + hi, fn); }
+    function refresh() { CS.data = null; render(); }
+    var upd = h("p", { class: "soft", text: "Updated " + fmt(CS.data.updated) + " · updates after every upload" });
+    if (!CS.dept) {
+      box.append(h("h1", {}, L("Content", "सामग्री")), upd,
+        h("p", { class: "soft" }, L("Tap a department to see its subjects and chapters.", "विषय और अध्याय देखने के लिए विभाग पर टैप करें।")));
+      Object.keys(DEPTS).forEach(function (d) {
+        var l = all.filter(function (x) { return x.dept === d; });
+        var c = l.filter(function (x) { return x.status === "complete"; }).length, p = l.filter(function (x) { return x.status === "progress"; }).length;
+        var ch = l.reduce(function (a, x) { return a + liveCount(x); }, 0);
+        box.append(h("button", { type: "button", class: "card dept cs-row", on: { click: function () { CS.dept = d; render(); } } }, [
+          h("div", { class: "row", style: "justify-content:space-between" }, [h("b", { text: DEPTS[d] }), h("span", { class: "soft", text: "›" })]),
+          h("p", { class: "soft", text: l.length + " subjects · ✅ " + c + " complete · ✍️ " + p + " in progress · 🔜 " + (l.length - c - p) + " upcoming" }),
+          h("p", { class: "soft", text: "📖 " + ch + " chapters live" })]));
+      });
+      box.append(btn("", "↻ Refresh", "↻ ताज़ा करें", refresh));
+      return;
+    }
+    if (!CS.subj) {
+      var l = all.filter(function (x) { return x.dept === CS.dept; });
+      var rank = { progress: 0, complete: 1, upcoming: 2 };
+      l.sort(function (a, b) { return rank[a.status] - rank[b.status] || (a.queue || 999) - (b.queue || 999); });
+      box.append(back(function () { CS.dept = ""; render(); }, "Departments", "विभाग"), h("h1", { text: DEPTS[CS.dept] }), upd);
+      l.forEach(function (x) {
+        var s = ST[x.status], n = liveCount(x);
+        var info = x.status === "upcoming" ? (x.queue ? "#" + x.queue + " in the builder's line" : "Waiting in line") : n + (x.total ? " of " + x.total : "") + " chapters live";
+        box.append(h("button", { type: "button", class: "card cs-row", on: { click: function () { CS.subj = x.slug; render(); } } }, [
+          h("div", { class: "row", style: "justify-content:space-between;gap:8px" }, [h("b", { text: x.name }), h("span", { class: "badge " + s[1], text: s[0] })]),
+          h("p", { class: "soft", text: info + (x.working ? " · 🛠 builder working on it now" : "") })]));
+      });
+      return;
+    }
+    var x = all.find(function (y) { return y.slug === CS.subj; });
+    box.append(back(function () { CS.subj = ""; render(); }, DEPTS[CS.dept], "वापस"), h("h1", { text: x.name }),
+      h("p", {}, [h("span", { class: "badge " + ST[x.status][1], text: ST[x.status][0] }), x.working ? h("span", { class: "soft", text: "  🛠 builder working on it now" }) : null]));
+    var list = h("div", { class: "card" });
+    if (x.live.length) list.append(h("h2", {}, L("✅ Live chapters (" + x.live.length + ")", "✅ प्रकाशित अध्याय")));
+    x.live.forEach(function (c) {
+      list.append(h("div", { class: "cs-ch" }, [h("span", { text: c[0] + ". " + c[1] }),
+        h("a", { href: SITE_URL + "subjects/" + x.slug + "/" + c[2] + "/", target: "_blank", rel: "noopener", text: "Open ↗" })]));
+    });
+    if (x.upcoming.length) {
+      list.append(h("h2", {}, L("🔜 Upcoming chapters (" + x.upcoming.length + ")", "🔜 आने वाले अध्याय")));
+      x.upcoming.forEach(function (t, i) { list.append(h("div", { class: "cs-ch up" }, [h("span", { text: (x.live.length + i + 1) + ". " + t })])); });
+      list.append(h("p", { class: "soft", text: "Names from the official NCERT/CBSE 2025–26 syllabus. The builder checks the syllabus again before writing." }));
+    } else if (x.status !== "complete") {
+      list.append(h("p", { class: "soft" }, L("🔜 Chapter list coming: it's added when the builder starts this subject.", "🔜 अध्यायों की सूची तब आएगी जब यह विषय शुरू होगा।")));
+    }
+    box.append(list);
   }
 
   /* ---------------- ADD CONTENT ---------------- */
@@ -343,7 +409,7 @@
   function dictate(target) {
     var R = window.SpeechRecognition || window.webkitSpeechRecognition;
     if (!R) { toast("Voice typing is not available in this browser. Use your keyboard's 🎤 button."); return; }
-    var r = new R(); r.lang = boss() ? "hi-IN" : "en-IN"; r.interimResults = false;
+    var r = new R(); r.lang = "en-IN"; r.interimResults = false;
     r.onresult = function (e) { target.value = (target.value ? target.value + " " : "") + e.results[0][0].transcript; };
     r.onerror = function () { toast("Could not hear you. Try again."); };
     r.start(); toast("Listening… speak now 🎤");
@@ -352,7 +418,7 @@
   /* ---------------- ORDERS + quick actions ---------------- */
   async function viewOrders() {
     var subs = await loadSubjects().catch(function () { return []; });
-    var text = h("textarea", { placeholder: boss() ? "जैसे: कक्षा 12 के लिए बोर्ड परीक्षा का नोटिस जोड़ो" : "e.g. Fix the date of Ajatashatru's reign in Ancient History chapter 5" });
+    var text = h("textarea", { placeholder: "e.g. Fix the date of Ajatashatru's reign in Ancient History chapter 5" });
     var errEl = h("p", { class: "err", role: "alert" });
     app.append(h("h1", {}, L("Orders", "आदेश")), h("p", { class: "soft" }, L("Orders are carried out by the builder on its next run (within 3 hours), and you get a message. For something urgent, the CEO can also ask Claude directly.", "अगले रन में (3 घंटे के अंदर) पूरा होगा।")),
       h("div", { class: "card" }, [h("label", {}, L("Give an order", "आदेश दीजिए")), text, h("div", { class: "row", style: "margin-top:8px" }, [

@@ -41,7 +41,7 @@ CONTENT = os.path.join(ROOT, "content", "entries")
 FILES = os.path.join(ROOT, "files")
 STATIC = os.path.join(ROOT, "static")
 OUT = ROOT  # GitHub Pages serves the repository root
-GENERATED = ["index.html", "404.html", "assets", "notes", "subjects", "school", "departments", "law", "mbbs", "personality", "subjects.json", "search", "feedback", "about", "privacy", "quiz", "notices", "search-index.json",
+GENERATED = ["index.html", "404.html", "assets", "notes", "subjects", "school", "departments", "law", "mbbs", "personality", "subjects.json", "content-status.json", "search", "feedback", "about", "privacy", "quiz", "notices", "search-index.json",
              "quizzes.json", "notices.json", "boards", "pyq", "my-study", "global", "languages", "terms", "progress", "control",
              "manifest.webmanifest", "sw.js",
              "sitemap.xml", "robots.txt", ".nojekyll"]
@@ -1084,6 +1084,36 @@ def build_subject(cfg, subj, entries):
 
 
 # ---------------------------------------------------------------- chapters (content/chapters/<subject>/NN-name.md)
+def content_status(cfg):
+    """Private-panel overview: per subject, live chapters and the official chapter names still to come.
+    Read by the admin app's Content tab. No student data."""
+    def rd(path, default):
+        try:
+            with open(os.path.join(ROOT, path), encoding="utf-8") as f:
+                return json.load(f)
+        except Exception:
+            return default
+    syl = rd("content/syllabus.json", {})
+    prio = rd("ops/priority.json", [])
+    claims = rd("ops/claims.json", {})
+    now = dt.datetime.now().timestamp()
+    base = os.path.join(ROOT, "content", "chapters")
+    order = {slug: i for i, slug in enumerate(prio)}
+    rows = []
+    for s in cfg["subjects"]:
+        slug = s["slug"]
+        chs = CHAPTERS.get(slug, [])
+        done = os.path.exists(os.path.join(base, slug, "COMPLETE"))
+        names = syl.get(slug, [])
+        live = [[c["num"], c["title"].split(" — ")[0], c["slug"]] for c in chs]
+        rows.append({"slug": slug, "name": s["name"], "dept": s.get("dept", "upsc"), "klass": s.get("klass", ""),
+                     "group": s["group"], "live": live, "upcoming": [] if done else names[len(chs):],
+                     "total": len(chs) if done else (max(len(names), len(chs)) or 0),
+                     "status": "complete" if done else ("progress" if chs else "upcoming"),
+                     "working": bool(claims.get(slug, 0) > now), "queue": order.get(slug, -1) + 1 if slug in order else 0})
+    return {"updated": dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30))).isoformat(timespec="minutes"), "subjects": rows}
+
+
 def load_chapters(cfg):
     base = os.path.join(ROOT, "content", "chapters")
     out, problems = {}, []
@@ -2058,6 +2088,7 @@ def build(check=False):
         "color": s.get("color", "#ff9f1c"), "dept": s.get("dept", "upsc"), "group": s["group"], "klass": s.get("klass", ""),
         "streams": s.get("streams", []), "n": counts_all.get(s["slug"], 0), "ch": len(CHAPTERS.get(s["slug"], [])),
         "done": DONE_DATE.get(s["slug"], "")} for s in cfg["subjects"]], ensure_ascii=False))
+    write("content-status.json", json.dumps(content_status(cfg), ensure_ascii=False))
     for key in ("law", "mbbs", "personality", "global"):
         write(key + "/index.html", build_dept_page(cfg, entries, key))
     for s in cfg["subjects"]:
