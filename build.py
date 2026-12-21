@@ -377,7 +377,7 @@ def page(cfg, *, path, title, description, body, depth, og_type="website", jsonl
     """path is the site path of this page, e.g. 'notes/x/' or ''."""
     root = root_override if root_override is not None else "../" * depth
     canonical = cfg["base_url"] + "/" + path
-    full_title = title if title == cfg["site_name"] else "%s · %s" % (title, cfg["site_name"])
+    full_title = title if title == cfg["site_name"] or title.startswith(cfg["site_name"] + " —") else "%s · %s" % (title, cfg["site_name"])
     verify = ('<meta name="google-site-verification" content="%s">\n' % ESC(cfg["google_site_verification"])
               if cfg.get("google_site_verification") else "")
     ld = "".join('<script type="application/ld+json">%s</script>\n'
@@ -613,7 +613,8 @@ def build_home(cfg, entries):
            "potentialAction": {"@type": "SearchAction",
                                "target": cfg["base_url"] + "/search/?q={search_term_string}",
                                "query-input": "required name=search_term_string"}}]
-    return page(cfg, path="", title=cfg["site_name"], description=cfg["description"], body=body,
+    return page(cfg, path="", title=cfg["site_name"] + " — free notes for Class 9–12, UPSC, Law and MBBS",
+                description=cfg["description"], body=body,
                 depth=0, jsonld=ld, body_class="home", scripts=("globe.js?v=" + ASSET_V,))
 
 
@@ -1088,6 +1089,7 @@ def build_subject(cfg, subj, entries):
         {"@type": "ListItem", "position": 2, "name": "Subjects", "item": cfg["base_url"] + "/subjects/"},
         {"@type": "ListItem", "position": 3, "name": subj["name"], "item": cfg["base_url"] + "/subjects/%s/" % subj["slug"]}]}]
     return page(cfg, path="subjects/%s/" % subj["slug"], title="%s notes and questions" % subj["name"],
+                noindex=not (notes or qs or CHAPTERS.get(subj["slug"])),
                 description="%s notes and important questions for UPSC (%s) and college exams. %s" % (subj["name"], subj["paper"], subj.get("blurb", "")),
                 body=body, depth=2, jsonld=ld, body_class="is-subject",
                 intro=dict(INTRO.get(subj["slug"], {"scene": "timeline", "year": 1900, "words": []}),
@@ -2168,7 +2170,8 @@ def build(check=False):
     today = dt.date.today().isoformat()
     urls = [("", today), ("subjects/", today), ("school/", today), ("departments/", today), ("law/", today), ("mbbs/", today), ("personality/", today), ("global/", today), ("languages/", today), ("terms/", today), ("search/", today), ("feedback/", today), ("about/", today), ("privacy/", today), ("quiz/", today), ("notices/", today), ("boards/", today), ("pyq/", today)]
     urls += [("boards/%s/" % b, today) for b in BOARD_PAPERS]
-    urls += [("subjects/%s/" % s["slug"], today) for s in cfg["subjects"]]
+    urls += [("subjects/%s/" % s["slug"], today) for s in cfg["subjects"]
+             if CHAPTERS.get(s["slug"]) or counts_all.get(s["slug"], 0)]
     urls += [("notes/%s/" % e["id"], e["updated"] or e["date"]) for e in entries]
     for slug, chs in CHAPTERS.items():
         urls += [("subjects/%s/%s/" % (slug, c["slug"]), today) for c in chs] + [("subjects/%s/all/" % slug, today)]
