@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 330" font-family="Arial, sans-serif" font-size="12">
+<rect width="560" height="330" fill="#fff"/>
+<defs>
+<marker id="b" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#1c7ed6"/></marker>
+<marker id="r" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#e03131"/></marker>
+</defs>
+<text x="280" y="20" text-anchor="middle" font-size="14" font-weight="bold">Double circulation: blood passes through the heart twice in one cycle</text>
+<!-- lungs -->
+<rect x="180" y="36" width="200" height="44" rx="10" fill="#f3f0ff" stroke="#7048e8"/>
+<text x="280" y="56" text-anchor="middle" font-weight="bold">Lungs</text>
+<text x="280" y="72" text-anchor="middle" font-size="11">blood takes in O2, gives out CO2</text>
+<!-- heart -->
+<text x="280" y="122" text-anchor="middle" font-size="11" fill="#495057">HEART</text>
+<rect x="180" y="128" width="95" height="36" rx="8" fill="#d0ebff" stroke="#1c7ed6"/><text x="227" y="150" text-anchor="middle">Right atrium</text>
+<rect x="180" y="186" width="95" height="36" rx="8" fill="#d0ebff" stroke="#1c7ed6"/><text x="227" y="208" text-anchor="middle">Right ventricle</text>
+<rect x="285" y="128" width="95" height="36" rx="8" fill="#ffe3e3" stroke="#e03131"/><text x="332" y="150" text-anchor="middle">Left atrium</text>
+<rect x="285" y="186" width="95" height="36" rx="8" fill="#ffe3e3" stroke="#e03131"/><text x="332" y="208" text-anchor="middle">Left ventricle</text>
+<line x1="227" y1="165" x2="227" y2="185" stroke="#1c7ed6" stroke-width="2" marker-end="url(#b)"/>
+<line x1="332" y1="165" x2="332" y2="185" stroke="#e03131" stroke-width="2" marker-end="url(#r)"/>
+<!-- body -->
+<rect x="200" y="262" width="160" height="44" rx="10" fill="#ebfbee" stroke="#2f9e44"/>
+<text x="280" y="282" text-anchor="middle" font-weight="bold">Body organs</text>
+<text x="280" y="298" text-anchor="middle" font-size="11">cells take O2, give CO2</text>
+<!-- pulmonary circuit -->
+<path d="M180,204 L120,204 L120,58 L178,58" fill="none" stroke="#1c7ed6" stroke-width="3" marker-end="url(#b)"/>
+<text x="112" y="100" text-anchor="end" fill="#1c7ed6">Pulmonary</text><text x="112" y="114" text-anchor="end" fill="#1c7ed6">artery</text>
+<path d="M380,58 L420,58 L420,146 L382,146" fill="none" stroke="#e03131" stroke-width="3" marker-end="url(#r)"/>
+<text x="428" y="100" fill="#e03131">Pulmonary</text><text x="428" y="114" fill="#e03131">veins</text>
+<!-- systemic circuit -->
+<path d="M380,204 L470,204 L470,284 L362,284" fill="none" stroke="#e03131" stroke-width="3" marker-end="url(#r)"/>
+<text x="478" y="246" fill="#e03131">Aorta</text>
+<path d="M200,284 L60,284 L60,146 L178,146" fill="none" stroke="#fff" stroke-width="9"/>
+<path d="M200,284 L60,284 L60,146 L178,146" fill="none" stroke="#1c7ed6" stroke-width="3" marker-end="url(#b)"/>
+<text x="52" y="226" text-anchor="end" fill="#1c7ed6" font-size="11">Vena</text><text x="52" y="240" text-anchor="end" fill="#1c7ed6" font-size="11">cavae</text>
+<!-- circuit names -->
+<text x="478" y="60" font-size="11" font-weight="bold" fill="#7048e8">Pulmonary</text>
+<text x="478" y="74" font-size="11" font-weight="bold" fill="#7048e8">circulation</text>
+<text x="478" y="88" font-size="10" fill="#495057">heart ⇄ lungs</text>
+<text x="478" y="300" font-size="11" font-weight="bold" fill="#2b8a3e">Systemic</text>
+<text x="478" y="313" font-size="11" font-weight="bold" fill="#2b8a3e">circulation</text>
+<text x="478" y="326" font-size="10" fill="#495057">heart ⇄ body</text>
+<text x="280" y="246" text-anchor="middle" font-size="11" fill="#495057">Blue = deoxygenated · Red = oxygenated</text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 330" font-family="Arial, sans-serif" font-size="11">
+<rect width="560" height="330" fill="#fff"/>
+<defs>
+<marker id="k" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#f08c00"/></marker>
+</defs>
+<text x="135" y="18" text-anchor="middle" font-size="13" font-weight="bold">(a) Excretory system in humans</text>
+<text x="420" y="18" text-anchor="middle" font-size="13" font-weight="bold">(b) A nephron (schematic)</text>
+<line x1="275" y1="28" x2="275" y2="320" stroke="#dee2e6"/>
+<!-- aorta and vena cava -->
+<line x1="128" y1="40" x2="128" y2="190" stroke="#e03131" stroke-width="7"/>
+<line x1="144" y1="40" x2="144" y2="190" stroke="#1c7ed6" stroke-width="7"/>
+<text x="120" y="38" text-anchor="end" fill="#e03131">Aorta</text>
+<text x="152" y="38" fill="#1c7ed6">Vena cava</text>
+<!-- kidneys -->
+<ellipse cx="62" cy="110" rx="30" ry="46" fill="#c0392b" fill-opacity="0.35" stroke="#a61e4d" stroke-width="2"/>
+<ellipse cx="210" cy="110" rx="30" ry="46" fill="#c0392b" fill-opacity="0.35" stroke="#a61e4d" stroke-width="2"/>
+<!-- renal vessels -->
+<line x1="88" y1="98" x2="125" y2="98" stroke="#e03131" stroke-width="3"/>
+<line x1="88" y1="110" x2="141" y2="110" stroke="#1c7ed6" stroke-width="3"/>
+<line x1="131" y1="98" x2="184" y2="98" stroke="#e03131" stroke-width="3"/>
+<line x1="147" y1="110" x2="184" y2="110" stroke="#1c7ed6" stroke-width="3"/>
+<text x="62" y="58" text-anchor="middle" font-weight="bold">Kidney</text>
+<text x="210" y="58" text-anchor="middle" font-weight="bold">Kidney</text>
+<text x="194" y="176" font-size="9.5" fill="#e03131">Renal artery (in)</text>
+<text x="194" y="190" font-size="9.5" fill="#1c7ed6">Renal vein (out)</text>
+<!-- ureters -->
+<path d="M80,140 C92,175 110,200 122,228" fill="none" stroke="#f08c00" stroke-width="4"/>
+<path d="M192,140 C180,175 162,200 150,228" fill="none" stroke="#f08c00" stroke-width="4"/>
+<text x="18" y="198" fill="#d9480f">Ureter</text>
+<line x1="50" y1="194" x2="98" y2="186" stroke="#868e96" stroke-width="1"/>
+<!-- bladder and urethra -->
+<ellipse cx="136" cy="248" rx="34" ry="24" fill="#fff3bf" stroke="#f08c00" stroke-width="2"/>
+<line x1="136" y1="272" x2="136" y2="306" stroke="#f08c00" stroke-width="4"/>
+<text x="176" y="256" font-size="10" fill="#d9480f">Urinary bladder</text>
+<text x="146" y="300" fill="#d9480f">Urethra</text>
+<text x="18" y="318" font-size="10" fill="#495057">kidney → ureter → bladder (stores urine) → urethra</text>
+<!-- nephron -->
+<!-- afferent and efferent arterioles -->
+<line x1="284" y1="66" x2="312" y2="70" stroke="#e03131" stroke-width="3"/>
+<line x1="312" y1="86" x2="284" y2="92" stroke="#e03131" stroke-width="2"/>
+<text x="282" y="46" font-size="10" fill="#e03131">Afferent arteriole (in)</text>
+<text x="282" y="120" font-size="10" fill="#e03131">Efferent arteriole (out)</text>
+<!-- Bowman's capsule as a cup open to the left, glomerulus inside -->
+<path d="M318,58 A26,26 0 1,1 318,98" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="3"/>
+<circle cx="330" cy="78" r="13" fill="#ffc9c9" stroke="#e03131" stroke-width="2"/>
+<path d="M321,74 q4,-8 8,0 t8,0 M321,82 q4,8 8,0 t8,0" fill="none" stroke="#e03131" stroke-width="1.5"/>
+<text x="368" y="58" font-size="10">Bowman's capsule</text>
+<text x="368" y="70" font-size="10">+ glomerulus</text>
+<!-- tubule: PCT, loop of Henle, DCT -->
+<path d="M356,90 C372,118 386,78 398,104 C408,124 418,96 424,112 L424,222 Q438,250 452,222 L452,150 C458,126 470,160 478,136 C490,114 506,146 524,128" fill="none" stroke="#f08c00" stroke-width="5"/>
+<!-- collecting duct -->
+<line x1="530" y1="44" x2="530" y2="300" stroke="#e8590c" stroke-width="8"/>
+<line x1="530" y1="300" x2="530" y2="318" stroke="#e8590c" stroke-width="3" marker-end="url(#k)"/>
+<text x="366" y="138" font-size="10">Proximal</text><text x="366" y="150" font-size="10">convoluted</text><text x="366" y="162" font-size="10">tubule</text>
+<text x="378" y="206" font-size="10">Loop of</text><text x="378" y="218" font-size="10">Henle</text>
+<text x="462" y="180" font-size="10">Distal</text><text x="462" y="192" font-size="10">convoluted</text><text x="462" y="204" font-size="10">tubule</text>
+<text x="544" y="130" font-size="10" transform="rotate(90 544 130)">Collecting duct</text>
+<text x="522" y="314" font-size="10" text-anchor="end">urine → ureter</text>
+<!-- steps -->
+<g font-size="10" fill="#495057">
+<text x="286" y="276">1 Filtration: glomerulus → capsule</text>
+<text x="286" y="290">2 Reabsorption of glucose, amino</text>
+<text x="286" y="302">   acids, salts, water in the tubule</text>
+<text x="286" y="316">3 What remains is urine</text>
+</g>
+</svg>
