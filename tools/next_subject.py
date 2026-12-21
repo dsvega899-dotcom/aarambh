@@ -12,7 +12,11 @@ chdir = os.path.join(ROOT, "content", "chapters")
 started = {d for d in os.listdir(chdir) if any(f.endswith(".md") for f in os.listdir(os.path.join(chdir, d)))} if os.path.isdir(chdir) else set()
 done = {d for d in started if os.path.exists(os.path.join(chdir, d, "COMPLETE"))}
 partial = started - done
-order = ["school", "upsc", "law", "mbbs", "personality", "global"]
+try:   # departments closed by the CEO (content/visibility.json) are never built
+    CLOSED = json.load(open(os.path.join(ROOT, "content", "visibility.json"))).get("depts", [])
+except Exception:
+    CLOSED = []
+order = [d for d in ["school", "upsc", "law", "mbbs", "personality", "global"] if d not in CLOSED]
 cpath = os.path.join(ROOT, "ops", "claims.json")
 claims = json.load(open(cpath)) if os.path.exists(cpath) else {}
 fresh = {k for k, t in claims.items() if time.time() - t < 2.5 * 3600}
