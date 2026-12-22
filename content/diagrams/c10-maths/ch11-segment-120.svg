@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="260" fill="#fff"/>
+<circle cx="170" cy="115" r="100" fill="#f8f9fa" stroke="#495057" stroke-width="2"/>
+<path d="M83.4,165 A100,100 0 0,0 256.6,165 Z" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2"/>
+<line x1="170" y1="115" x2="83.4" y2="165" stroke="#1c7ed6" stroke-width="2"/>
+<line x1="170" y1="115" x2="256.6" y2="165" stroke="#1c7ed6" stroke-width="2"/>
+<line x1="170" y1="115" x2="170" y2="165" stroke="#e03131" stroke-width="2" stroke-dasharray="5,4"/>
+<path d="M170,155 L180,155 L180,165" fill="none" stroke="#e03131" stroke-width="1.5"/>
+<path d="M157,122.5 A15,15 0 0,0 170,130" fill="none" stroke="#e03131" stroke-width="1.5"/>
+<text x="140" y="141" fill="#e03131" font-size="12">60°</text>
+<circle cx="170" cy="115" r="3" fill="#495057"/>
+<text x="164" y="106" fill="#495057">O</text>
+<text x="66" y="172" fill="#495057">A</text>
+<text x="262" y="172" fill="#495057">B</text>
+<text x="164" y="182" fill="#e03131">M</text>
+<text x="170" y="232" text-anchor="middle" fill="#495057">Y</text>
+<text x="104" y="132" fill="#1c7ed6" font-size="12">r</text>
+<text x="170" y="203" text-anchor="middle" fill="#2f9e44" font-size="12">segment AYB</text>
+<text x="300" y="50" fill="#495057" font-weight="bold">∠AOB = 120°, OM ⟂ AB</text>
+<text x="300" y="80" fill="#495057">∠AOM = ∠BOM = 60°</text>
+<text x="300" y="108" fill="#495057">OM = r cos 60° = r/2</text>
+<text x="300" y="136" fill="#495057">AM = r sin 60° = (√3/2)r</text>
+<text x="300" y="164" fill="#495057">area △OAB = ½ × AB × OM</text>
+<text x="300" y="186" fill="#495057">               = (√3/4)r²</text>
+<text x="300" y="220" fill="#2f9e44">segment = sector − triangle</text>
+</svg>
