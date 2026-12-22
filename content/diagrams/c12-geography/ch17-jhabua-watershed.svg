@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 260" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="560" height="260" fill="#ffffff"/>
+  <defs>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#555555"/>
+    </marker>
+  </defs>
+  <text x="280" y="24" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a1a1a">Jhabua (Madhya Pradesh): reviving degraded commons</text>
+  <g font-size="11" fill="#1a1a1a">
+    <rect x="10" y="44" width="125" height="162" rx="8" fill="#fbe9e7" stroke="#b3261e" stroke-width="1.5"/>
+    <text x="72" y="64" text-anchor="middle" font-weight="bold" fill="#b3261e">1. Problem</text>
+    <text x="18" y="84">Backward tribal</text>
+    <text x="18" y="98">district (Bhils)</text>
+    <text x="18" y="116">Degraded forest and</text>
+    <text x="18" y="130">common land</text>
+    <text x="18" y="148">Erosion; little</text>
+    <text x="18" y="162">fodder and fuel</text>
+
+    <rect x="148" y="44" width="125" height="162" rx="8" fill="#e6f0fb" stroke="#1c5fa8" stroke-width="1.5"/>
+    <text x="210" y="64" text-anchor="middle" font-weight="bold" fill="#1c5fa8">2. Programme</text>
+    <text x="156" y="84">Watershed projects:</text>
+    <text x="156" y="98">Ministries of Rural</text>
+    <text x="156" y="112">Development and</text>
+    <text x="156" y="126">Agriculture</text>
+    <text x="156" y="144">Rajiv Gandhi Mission</text>
+    <text x="156" y="158">~20% of district</text>
+    <text x="156" y="172">treated in 5 years</text>
+
+    <rect x="286" y="44" width="135" height="162" rx="8" fill="#fff4e0" stroke="#c77700" stroke-width="1.5"/>
+    <text x="353" y="64" text-anchor="middle" font-weight="bold" fill="#c77700">3. Community action</text>
+    <text x="294" y="82">Petlawad block, Sat</text>
+    <text x="294" y="96">Rundi hamlet:</text>
+    <text x="294" y="114">one tree per household</text>
+    <text x="294" y="128">fodder grass on pasture</text>
+    <text x="294" y="142">social fencing 2+ years</text>
+    <text x="294" y="156">stall-feeding cattle</text>
+    <text x="294" y="174">encroacher made a</text>
+    <text x="294" y="188">user-group member</text>
+
+    <rect x="434" y="44" width="116" height="162" rx="8" fill="#eef6e8" stroke="#3d7a1f" stroke-width="1.5"/>
+    <text x="492" y="64" text-anchor="middle" font-weight="bold" fill="#3d7a1f">4. Result</text>
+    <text x="442" y="84">Commons green</text>
+    <text x="442" y="98">again</text>
+    <text x="442" y="116">Fodder and</text>
+    <text x="442" y="130">fuelwood locally</text>
+    <text x="442" y="148">Less erosion,</text>
+    <text x="442" y="162">better soil</text>
+  </g>
+  <g stroke="#555555" stroke-width="1.5" marker-end="url(#ar)">
+    <line x1="135" y1="125" x2="146" y2="125"/>
+    <line x1="273" y1="125" x2="284" y2="125"/>
+    <line x1="421" y1="125" x2="432" y2="125"/>
+  </g>
+  <text x="280" y="232" text-anchor="middle" font-size="12" fill="#333333">Lesson: man-made degradation can be reversed when the community</text>
+  <text x="280" y="250" text-anchor="middle" font-size="12" fill="#333333">owns the solution, with government and NGO support.</text>
+</svg>
