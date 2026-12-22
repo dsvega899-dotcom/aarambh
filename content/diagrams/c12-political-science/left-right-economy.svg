@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 230" font-family="Arial, sans-serif" font-size="10">
+<rect width="560" height="230" fill="#fff"/>
+<text x="280" y="20" text-anchor="middle" font-size="14" font-weight="bold">Left and Right on the economy (1950s–60s)</text>
+<defs><linearGradient id="lr" x1="0" x2="1"><stop offset="0" stop-color="#ffc9c9"/><stop offset="0.5" stop-color="#f1f3f5"/><stop offset="1" stop-color="#a5d8ff"/></linearGradient></defs>
+<rect x="30" y="80" width="500" height="26" rx="13" fill="url(#lr)" stroke="#868e96"/>
+<text x="40" y="70" font-weight="bold" fill="#c92a2a">LEFT</text><text x="520" y="70" text-anchor="end" font-weight="bold" fill="#1864ab">RIGHT</text>
+<text x="40" y="128">pro-poor; state controls and</text><text x="40" y="141">regulates; redistribution</text>
+<text x="520" y="128" text-anchor="end">free competition and market;</text><text x="520" y="141" text-anchor="end">minimal state intervention</text>
+<g text-anchor="middle" font-size="9.5">
+<circle cx="80" cy="93" r="6" fill="#c92a2a"/><text x="80" y="170">CPI</text>
+<circle cx="150" cy="93" r="6" fill="#e8590c"/><text x="150" y="170">Socialists</text>
+<circle cx="280" cy="93" r="8" fill="#2f9e44"/><text x="280" y="170" font-weight="bold">Congress (centre)</text><text x="280" y="183">socialist pattern +</text><text x="280" y="196">private industry</text>
+<circle cx="470" cy="93" r="6" fill="#1864ab"/><text x="470" y="170">Swatantra Party</text>
+</g>
+<text x="280" y="220" text-anchor="middle" font-size="9.5" fill="#495057">India's choice: a planned, state-led mixed economy — growth with social justice</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 250" font-family="Arial, sans-serif" font-size="10">
+<rect width="560" height="250" fill="#fff"/>
+<text x="280" y="20" text-anchor="middle" font-size="14" font-weight="bold">The early Five Year Plans, 1951–1969</text>
+<g text-anchor="middle">
+<rect x="10" y="36" width="126" height="40" rx="6" fill="#f1f3f5" stroke="#868e96"/><text x="73" y="53" font-weight="bold">March 1950</text><text x="73" y="67">Planning Commission</text>
+<rect x="146" y="36" width="126" height="160" rx="6" fill="#ebfbee" stroke="#2f9e44"/><text x="209" y="54" font-weight="bold">First Plan</text><text x="209" y="68">1951–56</text><text x="209" y="92">agriculture first</text><text x="209" y="106">dams, irrigation</text><text x="209" y="120">(Bhakra Nangal)</text><text x="209" y="134">land reforms</text><text x="209" y="158">K.N. Raj:</text><text x="209" y="172">"hasten slowly"</text>
+<rect x="282" y="36" width="126" height="160" rx="6" fill="#e7f5ff" stroke="#1864ab"/><text x="345" y="54" font-weight="bold">Second Plan</text><text x="345" y="68">1956–61</text><text x="345" y="92">heavy industry</text><text x="345" y="106">P.C. Mahalanobis</text><text x="345" y="120">socialist pattern</text><text x="345" y="134">(Avadi, 1955)</text><text x="345" y="158">tariffs; public sector:</text><text x="345" y="172">steel, power, railways</text>
+<rect x="418" y="36" width="132" height="160" rx="6" fill="#fff4e6" stroke="#e8590c"/><text x="484" y="54" font-weight="bold">Third Plan</text><text x="484" y="68">1961–66</text><text x="484" y="92">same strategy</text><text x="484" y="106">foreign exchange</text><text x="484" y="120">spent on technology</text><text x="484" y="134">food shortage looms</text><text x="484" y="158">critics: "urban bias",</text><text x="484" y="172">agriculture neglected</text>
+<rect x="10" y="96" width="126" height="40" rx="6" fill="#fff9db" stroke="#f08c00"/><text x="73" y="113" font-weight="bold">1944</text><text x="73" y="127">Bombay Plan</text>
+<rect x="146" y="206" width="404" height="34" rx="6" fill="#fff5f5" stroke="#c92a2a"/><text x="348" y="221" font-weight="bold">1966–69: plan holiday (economic crisis); Fourth Plan from 1969</text><text x="348" y="234">2015: Planning Commission replaced by NITI Aayog</text>
+</g>
+<g stroke="#495057" stroke-width="1.5"><line x1="136" y1="56" x2="146" y2="56"/><line x1="272" y1="116" x2="282" y2="116"/><line x1="408" y1="116" x2="418" y2="116"/></g>
+</svg>
