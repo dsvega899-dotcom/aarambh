@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 270" font-family="Arial, sans-serif" font-size="10">
+<rect width="560" height="270" fill="#fff"/>
+<text x="280" y="20" text-anchor="middle" font-size="14" font-weight="bold">How the Congress split in 1969</text>
+<g text-anchor="middle">
+<rect x="10" y="34" width="250" height="62" rx="6" fill="#f1f3f5" stroke="#868e96"/><text x="135" y="51" font-weight="bold">The Syndicate</text><text x="135" y="66">Kamaraj, S.K. Patil, Nijalingappa,</text><text x="135" y="79">Sanjeeva Reddy, Atulya Ghosh</text><text x="135" y="92" font-size="9">controls the party organisation</text>
+<rect x="300" y="34" width="250" height="62" rx="6" fill="#e7f5ff" stroke="#1864ab"/><text x="425" y="51" font-weight="bold">Indira Gandhi</text><text x="425" y="66">Ten Point Programme (May 1967);</text><text x="425" y="79">14 banks nationalised (1969);</text><text x="425" y="92" font-size="9">move to end privy purses</text>
+<rect x="110" y="114" width="340" height="62" rx="6" fill="#fff9db" stroke="#f08c00"/><text x="280" y="131" font-weight="bold">Presidential election, 1969</text><text x="280" y="146">official candidate N. Sanjeeva Reddy (whip by Nijalingappa)</text><text x="280" y="159">vs independent V.V. Giri — Indira calls for a "conscience vote"</text><text x="280" y="172" font-weight="bold" fill="#2b8a3e">Giri wins</text>
+<rect x="10" y="196" width="250" height="60" rx="6" fill="#fff5f5" stroke="#c92a2a"/><text x="135" y="213" font-weight="bold">Congress (Organisation)</text><text x="135" y="228">"Old Congress", Syndicate-led</text><text x="135" y="243">1971: 16 seats</text>
+<rect x="300" y="196" width="250" height="60" rx="6" fill="#ebfbee" stroke="#2f9e44"/><text x="425" y="213" font-weight="bold">Congress (Requisitionists)</text><text x="425" y="228">"New Congress", Indira-led</text><text x="425" y="243">1971: 352 seats</text>
+</g>
+<g stroke="#495057" stroke-width="1.5"><line x1="135" y1="96" x2="200" y2="112"/><line x1="425" y1="96" x2="360" y2="112"/><line x1="230" y1="176" x2="150" y2="194"/><line x1="330" y1="176" x2="410" y2="194"/></g>
+<text x="280" y="267" text-anchor="middle" font-size="9" fill="#495057">Indira expelled; split formalised, November 1969</text>
+</svg>
