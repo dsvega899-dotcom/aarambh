@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 280" font-family="Arial, sans-serif" font-size="11">
+<rect width="540" height="280" fill="#fff"/>
+<text x="270" y="22" text-anchor="middle" font-size="14" font-weight="bold">Caste as a system: two principles working together</text>
+<rect x="20" y="40" width="240" height="150" rx="8" fill="#f3f0ff" stroke="#7048e8" stroke-width="1.5"/>
+<text x="140" y="60" text-anchor="middle" font-weight="bold" font-size="12">1. Separation (division)</text>
+<text x="34" y="82">Each caste is distinct and kept apart:</text>
+<text x="40" y="100">• marriage only within the caste (endogamy)</text>
+<text x="40" y="118">• rules on food and sharing food</text>
+<text x="40" y="136">• limits on social contact</text>
+<text x="40" y="154">• hereditary occupation</text>
+<text x="40" y="172">• castes split into sub-castes (segmental)</text>
+<rect x="280" y="40" width="240" height="150" rx="8" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="400" y="60" text-anchor="middle" font-weight="bold" font-size="12">2. Wholism and hierarchy</text>
+<text x="294" y="82">Castes exist only as parts of a whole,</text>
+<text x="294" y="98">ranked from highest to lowest.</text>
+<line x1="300" y1="110" x2="300" y2="180" stroke="#e8590c" stroke-width="2"/>
+<polygon points="300,106 295,116 305,116" fill="#e8590c"/>
+<text x="310" y="118" font-weight="bold">Purity</text><text x="352" y="118">= nearer to the sacred</text>
+<text x="310" y="146">ranking of castes</text>
+<text x="310" y="178" font-weight="bold">Pollution</text><text x="366" y="178">= far from sacred</text>
+<rect x="60" y="210" width="420" height="54" rx="8" fill="#e7f5ff" stroke="#1864ab" stroke-width="1.5"/>
+<text x="270" y="230" text-anchor="middle" font-weight="bold">Result: a ranked social division of labour</text>
+<text x="270" y="250" text-anchor="middle">castes are complementary and non-competing; in principle, no mobility</text>
+<line x1="140" y1="190" x2="200" y2="210" stroke="#495057" stroke-width="1.2"/>
+<line x1="400" y1="190" x2="340" y2="210" stroke="#495057" stroke-width="1.2"/>
+</svg>

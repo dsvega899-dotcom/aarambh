@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 290" font-family="Arial, sans-serif" font-size="10.5">
+<rect width="540" height="290" fill="#fff"/>
+<text x="270" y="20" text-anchor="middle" font-size="14" font-weight="bold">How tribes in India are classified</text>
+<rect x="195" y="32" width="150" height="28" rx="6" fill="#ebfbee" stroke="#2b8a3e" stroke-width="1.5"/>
+<text x="270" y="50" text-anchor="middle" font-weight="bold">Tribal communities</text>
+<line x1="230" y1="60" x2="135" y2="80" stroke="#495057" stroke-width="1.2"/>
+<line x1="310" y1="60" x2="405" y2="80" stroke="#495057" stroke-width="1.2"/>
+<rect x="20" y="80" width="235" height="28" rx="6" fill="#e7f5ff" stroke="#1864ab" stroke-width="1.5"/>
+<text x="137" y="98" text-anchor="middle" font-weight="bold">Permanent traits</text>
+<rect x="285" y="80" width="235" height="28" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="402" y="98" text-anchor="middle" font-weight="bold">Acquired traits</text>
+<rect x="20" y="116" width="235" height="164" rx="6" fill="#f8f9fa" stroke="#adb5bd"/>
+<text x="30" y="134" font-weight="bold">Region:</text><text x="78" y="134">~85% in middle India,</text>
+<text x="30" y="148">over 11% North-East, just over 3% elsewhere</text>
+<text x="30" y="168" font-weight="bold">Language (tribal share of speakers):</text>
+<text x="30" y="182">Indo-Aryan ~1% · Dravidian ~3%</text>
+<text x="30" y="196">Austric: all · Tibeto-Burman: over 80%</text>
+<text x="30" y="216" font-weight="bold">Physical-racial:</text><text x="112" y="216">Negrito, Australoid,</text>
+<text x="30" y="230">Mongoloid, Dravidian, Aryan</text>
+<text x="30" y="250" font-weight="bold">Size:</text><text x="62" y="250">about 7 million (largest) to</text>
+<text x="30" y="264">under 100 (some Andamanese groups)</text>
+<rect x="285" y="116" width="235" height="164" rx="6" fill="#f8f9fa" stroke="#adb5bd"/>
+<text x="295" y="134" font-weight="bold">1. Mode of livelihood:</text>
+<text x="295" y="150">fishers · food gatherers and hunters</text>
+<text x="295" y="164">shifting cultivators · peasants</text>
+<text x="295" y="178">plantation and industrial workers</text>
+<text x="295" y="202" font-weight="bold">2. Extent of incorporation into</text>
+<text x="295" y="216" font-weight="bold">Hindu society:</text>
+<text x="295" y="232">tribes' side: welcoming or resisting</text>
+<text x="295" y="246">mainstream side: status given to the tribe</text>
+<text x="295" y="260">(mostly low, a few high)</text>
+</svg>
