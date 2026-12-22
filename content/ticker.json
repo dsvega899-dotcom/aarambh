@@ -1,104 +1,104 @@
 [
-  {
-    "kind": "new",
-    "text": "New: Class 10 Mathematics complete · 14 chapters, every NCERT exercise solved, video solutions + board practice paper",
-    "url": "subjects/c10-maths/",
-    "until": "2026-12-28"
-  },
-  {
-    "kind": "new",
-    "text": "New: Class 10 Social Science complete · 22 chapters with video solutions + board practice paper",
-    "url": "subjects/c10-social-science/",
-    "until": "2026-12-27"
-  },
-  {
-    "kind": "new",
-    "text": "New: Class 12 Sociology complete · 11 chapters with video solutions + board practice paper",
-    "url": "subjects/c12-sociology/",
-    "until": "2026-12-27"
-  },
-  {
-    "kind": "new",
-    "text": "New: Class 12 Geography complete · 17 chapters with video solutions + board practice paper",
-    "url": "subjects/c12-geography/",
-    "until": "2026-12-27"
-  },
-  {
-    "kind": "new",
-    "text": "New: Class 12 Political Science complete · 15 chapters with video solutions + board practice paper",
-    "url": "subjects/c12-political-science/",
-    "until": "2026-12-27"
-  },
-  {
-    "kind": "new",
-    "text": "New: Class 12 History complete · 12 chapters with video solutions",
-    "url": "subjects/c12-history/",
-    "until": "2026-12-27"
-  },
-  {
-    "kind": "news",
-    "text": "CLAT 2027: UG counselling is on hold while the Delhi High Court hears result challenges · next hearing 7 January · result grievances close 24 December",
-    "url": "https://consortiumofnlus.ac.in/",
-    "until": "2027-01-07"
-  },
-  {
-    "kind": "news",
-    "text": "UPSC Civil Services 2027 notification on 13 January 2027 · Prelims on 23 May 2027",
-    "url": "https://upsc.gov.in/",
-    "until": "2027-01-14"
-  },
-  {
-    "kind": "news",
-    "text": "CBSE boards from 16 Feb 2027 · Class 10: Maths 17 Feb, Science 22 Feb, Social Science 8 Mar · Class 12: Physics 16 Feb, Chemistry 27 Feb, Maths 9 Mar",
-    "url": "https://www.cbse.gov.in/",
-    "until": "2027-01-21"
-  },
-  {
-    "kind": "news",
-    "text": "CBSE Class 10 and 12 practical exams start 1 January 2027 in regular schools · check your date with your school",
-    "url": "https://www.cbse.gov.in/",
-    "until": "2027-01-10"
-  },
-  {
-    "kind": "news",
-    "text": "JEE Main 2027 Session 1 exams on 20–24 and 28 January 2027 · watch for the city slip and admit card on the NTA site",
-    "url": "https://www.nta.ac.in/",
-    "until": "2027-01-20"
-  },
-  {
-    "kind": "soon",
-    "text": "हिंदी संस्करण जल्द आ रहा है · Hindi version coming soon for School and UPSC",
-    "url": "",
-    "until": "2027-03-31"
-  },
-  {
-    "kind": "soon",
-    "text": "New subjects with full chapters come every few hours on weekdays",
-    "url": "departments/",
-    "until": "2027-03-31"
-  },
-  {
-    "kind": "soon",
-    "text": "Class 12 complete chapter-wise notes · all streams by mid-January 2027",
-    "url": "school/",
-    "until": "2027-01-31"
-  },
-  {
-    "kind": "soon",
-    "text": "Class 10 complete chapter-wise notes · by end of January 2027, before the boards",
-    "url": "school/",
-    "until": "2027-02-15"
-  },
-  {
-    "kind": "soon",
-    "text": "Class 9 and Class 11 complete notes · by mid-February 2027 · UPSC by mid-March",
-    "url": "departments/",
-    "until": "2027-03-31"
-  },
-  {
-    "kind": "soon",
-    "text": "Law and MBBS complete notes · by end of April 2027 · Hindi version after that",
-    "url": "departments/",
-    "until": "2027-04-30"
-  }
+ {
+  "kind": "new",
+  "text": "New: Class 10 English complete · 21 chapters (Reading, Writing, Grammar, all of First Flight and Footprints) with video solutions + board practice paper",
+  "url": "subjects/c10-english/",
+  "until": "2026-12-28"
+ },
+ {
+  "kind": "new",
+  "text": "New: Class 10 Mathematics complete · 14 chapters, every NCERT exercise solved, video solutions + board practice paper",
+  "url": "subjects/c10-maths/",
+  "until": "2026-12-28"
+ },
+ {
+  "kind": "new",
+  "text": "New: Class 10 Social Science complete · 22 chapters with video solutions + board practice paper",
+  "url": "subjects/c10-social-science/",
+  "until": "2026-12-27"
+ },
+ {
+  "kind": "new",
+  "text": "New: Class 12 Sociology complete · 11 chapters with video solutions + board practice paper",
+  "url": "subjects/c12-sociology/",
+  "until": "2026-12-27"
+ },
+ {
+  "kind": "new",
+  "text": "New: Class 12 Geography complete · 17 chapters with video solutions + board practice paper",
+  "url": "subjects/c12-geography/",
+  "until": "2026-12-27"
+ },
+ {
+  "kind": "new",
+  "text": "New: Class 12 Political Science complete · 15 chapters with video solutions + board practice paper",
+  "url": "subjects/c12-political-science/",
+  "until": "2026-12-27"
+ },
+ {
+  "kind": "news",
+  "text": "CLAT 2027: UG counselling is on hold while the Delhi High Court hears result challenges · next hearing 7 January · result grievances close 24 December",
+  "url": "https://consortiumofnlus.ac.in/",
+  "until": "2027-01-07"
+ },
+ {
+  "kind": "news",
+  "text": "UPSC Civil Services 2027 notification on 13 January 2027 · Prelims on 23 May 2027",
+  "url": "https://upsc.gov.in/",
+  "until": "2027-01-14"
+ },
+ {
+  "kind": "news",
+  "text": "CBSE boards from 16 Feb 2027 · Class 10: Maths 17 Feb, Science 22 Feb, Social Science 8 Mar · Class 12: Physics 16 Feb, Chemistry 27 Feb, Maths 9 Mar",
+  "url": "https://www.cbse.gov.in/",
+  "until": "2027-01-21"
+ },
+ {
+  "kind": "news",
+  "text": "CBSE Class 10 and 12 practical exams start 1 January 2027 in regular schools · check your date with your school",
+  "url": "https://www.cbse.gov.in/",
+  "until": "2027-01-10"
+ },
+ {
+  "kind": "news",
+  "text": "JEE Main 2027 Session 1 exams on 20–24 and 28 January 2027 · watch for the city slip and admit card on the NTA site",
+  "url": "https://www.nta.ac.in/",
+  "until": "2027-01-20"
+ },
+ {
+  "kind": "soon",
+  "text": "हिंदी संस्करण जल्द आ रहा है · Hindi version coming soon for School and UPSC",
+  "url": "",
+  "until": "2027-03-31"
+ },
+ {
+  "kind": "soon",
+  "text": "New subjects with full chapters come every few hours on weekdays",
+  "url": "departments/",
+  "until": "2027-03-31"
+ },
+ {
+  "kind": "soon",
+  "text": "Class 12 complete chapter-wise notes · all streams by mid-January 2027",
+  "url": "school/",
+  "until": "2027-01-31"
+ },
+ {
+  "kind": "soon",
+  "text": "Class 10 complete chapter-wise notes · by end of January 2027, before the boards",
+  "url": "school/",
+  "until": "2027-02-15"
+ },
+ {
+  "kind": "soon",
+  "text": "Class 9 and Class 11 complete notes · by mid-February 2027 · UPSC by mid-March",
+  "url": "departments/",
+  "until": "2027-03-31"
+ },
+ {
+  "kind": "soon",
+  "text": "Law and MBBS complete notes · by end of April 2027 · Hindi version after that",
+  "url": "departments/",
+  "until": "2027-04-30"
+ }
 ]
