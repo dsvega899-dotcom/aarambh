@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 290" font-family="Arial, sans-serif" font-size="10">
+<rect width="540" height="290" fill="#fff"/>
+<text x="270" y="20" text-anchor="middle" font-size="14" font-weight="bold">The Green Revolution and its social consequences</text>
+<rect x="20" y="34" width="500" height="44" rx="4" fill="#e7f5ff" stroke="#1864ab"/>
+<text x="270" y="50" text-anchor="middle" font-weight="bold">1960s–70s: HYV / hybrid seeds + fertilisers + pesticides + assured irrigation</text>
+<text x="270" y="66" text-anchor="middle">Wheat and rice areas: Punjab, western U.P., coastal Andhra Pradesh, parts of Tamil Nadu</text>
+<line x1="270" y1="78" x2="270" y2="92" stroke="#495057" stroke-width="1.2"/>
+<polygon points="266,90 274,90 270,97" fill="#495057"/>
+<rect x="150" y="98" width="240" height="24" rx="4" fill="#ebfbee" stroke="#2b8a3e"/>
+<text x="270" y="114" text-anchor="middle" font-weight="bold" fill="#2b8a3e">Output rose sharply: India self-sufficient in foodgrains</text>
+<line x1="270" y1="122" x2="270" y2="134" stroke="#495057" stroke-width="1.2"/>
+<line x1="95" y1="134" x2="445" y2="134" stroke="#495057" stroke-width="1.2"/>
+<line x1="95" y1="134" x2="95" y2="144" stroke="#495057" stroke-width="1.2"/>
+<line x1="270" y1="134" x2="270" y2="144" stroke="#495057" stroke-width="1.2"/>
+<line x1="445" y1="134" x2="445" y2="144" stroke="#495057" stroke-width="1.2"/>
+<g text-anchor="middle">
+<rect x="20" y="146" width="150" height="128" rx="4" fill="#fff5f5" stroke="#c92a2a"/>
+<text x="95" y="162" font-weight="bold" fill="#c92a2a">First phase (inequality)</text>
+<text x="95" y="178">medium and large farmers</text>
+<text x="95" y="190">gained most</text>
+<text x="95" y="204">tenants evicted; machines</text>
+<text x="95" y="216">displaced service castes</text>
+<text x="95" y="230">payment in kind → cash</text>
+<text x="95" y="244">"differentiation": rich</text>
+<text x="95" y="256">richer, poor stagnant</text>
+<rect x="195" y="146" width="150" height="128" rx="4" fill="#fff9db" stroke="#e67700"/>
+<text x="270" y="162" font-weight="bold" fill="#e67700">Second phase (1980s on)</text>
+<text x="270" y="178">dry and semi-arid areas</text>
+<text x="270" y="192">cash crops such as cotton</text>
+<text x="270" y="206">multi-cropping →</text>
+<text x="270" y="218">mono-cropping</text>
+<text x="270" y="232">market dependence: a price</text>
+<text x="270" y="244">fall or crop failure can</text>
+<text x="270" y="256">ruin the farmer</text>
+<rect x="370" y="146" width="150" height="128" rx="4" fill="#f3f0ff" stroke="#5f3dc4"/>
+<text x="445" y="162" font-weight="bold" fill="#5f3dc4">Regional and ecological</text>
+<text x="445" y="178">west and south gained;</text>
+<text x="445" y="190">east lagged behind</text>
+<text x="445" y="204">feudal pockets: caste and</text>
+<text x="445" y="216">class violence</text>
+<text x="445" y="230">loss of traditional seeds</text>
+<text x="445" y="242">and knowledge; calls for</text>
+<text x="445" y="254">organic methods</text>
+</g>
+</svg>
