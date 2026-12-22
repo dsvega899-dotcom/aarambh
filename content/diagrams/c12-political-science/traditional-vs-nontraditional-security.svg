@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" font-family="Arial, sans-serif" font-size="10">
+<rect width="560" height="280" fill="#fff"/>
+<text x="280" y="20" text-anchor="middle" font-size="14" font-weight="bold">Two ways of looking at security</text>
+<rect x="10" y="34" width="262" height="232" rx="6" fill="#e7f5ff" stroke="#1864ab"/>
+<text x="141" y="52" text-anchor="middle" font-size="12" font-weight="bold" fill="#1864ab">Traditional</text>
+<g><text x="22" y="74" font-weight="bold">Security for whom?</text><text x="22" y="87">the state: sovereignty, independence,</text><text x="22" y="99">territorial integrity</text>
+<text x="22" y="119" font-weight="bold">Threats</text><text x="22" y="132">military attack by another state;</text><text x="22" y="144">armed separatism inside</text>
+<text x="22" y="164" font-weight="bold">Means</text><text x="22" y="177">deterrence, defence, balance of power,</text><text x="22" y="189">alliances</text>
+<text x="22" y="209" font-weight="bold">Cooperation</text><text x="22" y="222">just-war limits, disarmament (BWC, CWC),</text><text x="22" y="234">arms control (ABM, SALT, START, NPT),</text><text x="22" y="246">confidence building</text></g>
+<rect x="288" y="34" width="262" height="232" rx="6" fill="#ebfbee" stroke="#2f9e44"/>
+<text x="419" y="52" text-anchor="middle" font-size="12" font-weight="bold" fill="#2b8a3e">Non-traditional</text>
+<g><text x="300" y="74" font-weight="bold">Security for whom?</text><text x="300" y="87">individuals, communities, humankind</text><text x="300" y="99">(human security, global security)</text>
+<text x="300" y="119" font-weight="bold">Threats</text><text x="300" y="132">terrorism, human rights abuse, poverty,</text><text x="300" y="144">migration, epidemics, climate change</text>
+<text x="300" y="164" font-weight="bold">Means</text><text x="300" y="177">cooperation: bilateral, regional, global;</text><text x="300" y="189">UN, WHO, NGOs, businesses, individuals</text>
+<text x="300" y="209" font-weight="bold">Force?</text><text x="300" y="222">only as a last resort, sanctioned and</text><text x="300" y="234">applied collectively by the</text><text x="300" y="246">international community</text></g>
+</svg>
