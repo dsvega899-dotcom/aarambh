@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 242" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="520" height="242" fill="#ffffff"/>
+  <text x="260.0" y="24" text-anchor="middle" font-size="14" font-weight="bold" fill="#ae3ec9">The Trees (Adrienne Rich): trees leave the house</text>
+  <defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#ae3ec9"/></marker></defs>
+  <rect x="33" y="42" width="210" height="69" rx="7" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.4"/>
+  <text x="138" y="60" text-anchor="middle" font-size="11" font-weight="bold" fill="#ae3ec9">Empty forest</text>
+  <text x="138" y="76" text-anchor="middle" font-size="9.5" fill="#333333">no bird can sit, no</text>
+  <text x="138" y="89" text-anchor="middle" font-size="9.5" fill="#333333">insect hide, no sun</text>
+  <text x="138" y="102" text-anchor="middle" font-size="9.5" fill="#333333">'bury its feet'</text>
+  <rect x="277" y="42" width="210" height="69" rx="7" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.4"/>
+  <text x="382" y="60" text-anchor="middle" font-size="11" font-weight="bold" fill="#ae3ec9">Trees struggle</text>
+  <text x="382" y="76" text-anchor="middle" font-size="9.5" fill="#333333">roots, leaves, twigs,</text>
+  <text x="382" y="89" text-anchor="middle" font-size="9.5" fill="#333333">boughs push out like</text>
+  <text x="382" y="102" text-anchor="middle" font-size="9.5" fill="#333333">discharged patients</text>
+  <rect x="33" y="145" width="210" height="69" rx="7" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.4"/>
+  <text x="138" y="163" text-anchor="middle" font-size="11" font-weight="bold" fill="#ae3ec9">Poet indoors</text>
+  <text x="138" y="179" text-anchor="middle" font-size="9.5" fill="#333333">writes letters, barely</text>
+  <text x="138" y="192" text-anchor="middle" font-size="9.5" fill="#333333">mentions the forest</text>
+  <text x="138" y="205" text-anchor="middle" font-size="9.5" fill="#333333">leaving; moon whole</text>
+  <rect x="277" y="145" width="210" height="69" rx="7" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.4"/>
+  <text x="382" y="163" text-anchor="middle" font-size="11" font-weight="bold" fill="#ae3ec9">Escape</text>
+  <text x="382" y="179" text-anchor="middle" font-size="9.5" fill="#333333">glass breaks; trees</text>
+  <text x="382" y="192" text-anchor="middle" font-size="9.5" fill="#333333">stumble into the night;</text>
+  <text x="382" y="205" text-anchor="middle" font-size="9.5" fill="#333333">moon broken like a mirror</text>
+  <line x1="245" y1="76" x2="273" y2="76" stroke="#ae3ec9" stroke-width="1.6" marker-end="url(#ah)"/>
+  <path d="M382 111 L382 128 L138 128 L138 141" fill="none" stroke="#ae3ec9" stroke-width="1.6" marker-end="url(#ah)"/>
+  <line x1="245" y1="180" x2="273" y2="180" stroke="#ae3ec9" stroke-width="1.6" marker-end="url(#ah)"/>
+  <text x="260.0" y="232" text-anchor="middle" font-size="10" font-style="italic" fill="#555555">Nature, cramped indoors, frees itself; also read as a person (or woman) breaking free.</text>
+</svg>

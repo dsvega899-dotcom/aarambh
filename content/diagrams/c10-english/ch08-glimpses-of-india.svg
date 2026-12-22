@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 152" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="520" height="152" fill="#ffffff"/>
+  <text x="260.0" y="24" text-anchor="middle" font-size="14" font-weight="bold" fill="#ae3ec9">Glimpses of India: three places, three pieces</text>
+  <defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#ae3ec9"/></marker></defs>
+  <rect x="18" y="42" width="150" height="82" rx="7" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.4"/>
+  <text x="92" y="60" text-anchor="middle" font-size="11" font-weight="bold" fill="#ae3ec9">A Baker from Goa</text>
+  <text x="92" y="76" text-anchor="middle" font-size="9.5" fill="#333333">Lucio Rodrigues</text>
+  <text x="92" y="89" text-anchor="middle" font-size="9.5" fill="#333333">pader, bamboo staff,</text>
+  <text x="92" y="102" text-anchor="middle" font-size="9.5" fill="#333333">bread-bangles, kabai,</text>
+  <text x="92" y="115" text-anchor="middle" font-size="9.5" fill="#333333">Portuguese legacy</text>
+  <rect x="185" y="42" width="150" height="82" rx="7" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.4"/>
+  <text x="260" y="60" text-anchor="middle" font-size="11" font-weight="bold" fill="#ae3ec9">Coorg</text>
+  <text x="260" y="76" text-anchor="middle" font-size="9.5" fill="#333333">Lokesh Abrol</text>
+  <text x="260" y="89" text-anchor="middle" font-size="9.5" fill="#333333">Kodagu, Karnataka;</text>
+  <text x="260" y="102" text-anchor="middle" font-size="9.5" fill="#333333">Kodavus, coffee, Coorg</text>
+  <text x="260" y="115" text-anchor="middle" font-size="9.5" fill="#333333">Regiment, adventure</text>
+  <rect x="352" y="42" width="150" height="82" rx="7" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.4"/>
+  <text x="428" y="60" text-anchor="middle" font-size="11" font-weight="bold" fill="#ae3ec9">Tea from Assam</text>
+  <text x="428" y="76" text-anchor="middle" font-size="9.5" fill="#333333">Arup Kumar Datta</text>
+  <text x="428" y="89" text-anchor="middle" font-size="9.5" fill="#333333">Rajvir and Pranjol;</text>
+  <text x="428" y="102" text-anchor="middle" font-size="9.5" fill="#333333">legends of tea;</text>
+  <text x="428" y="115" text-anchor="middle" font-size="9.5" fill="#333333">Dhekiabari estate</text>
+  <text x="260.0" y="142" text-anchor="middle" font-size="10" font-style="italic" fill="#555555">West coast (Goa), south (Coorg, Karnataka), north-east (Assam): food, land and crop.</text>
+</svg>
