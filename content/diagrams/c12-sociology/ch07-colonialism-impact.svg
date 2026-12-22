@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 280" font-family="Arial, sans-serif" font-size="10">
+<rect width="540" height="280" fill="#fff"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#495057"/></marker></defs>
+<text x="270" y="20" text-anchor="middle" font-size="14" font-weight="bold">Capitalist colonialism and its effects</text>
+<rect x="20" y="40" width="150" height="70" rx="6" fill="#f3f0ff" stroke="#7048e8"/>
+<text x="95" y="58" text-anchor="middle" font-weight="bold">Pre-capitalist empires</text>
+<text x="95" y="76" text-anchor="middle">took tribute;</text>
+<text x="95" y="90" text-anchor="middle">economic base left</text>
+<text x="95" y="102" text-anchor="middle">largely untouched</text>
+<rect x="195" y="40" width="150" height="70" rx="6" fill="#9c36b5" stroke="#862e9c"/>
+<text x="270" y="60" text-anchor="middle" font-weight="bold" fill="#fff">British capitalist</text>
+<text x="270" y="74" text-anchor="middle" font-weight="bold" fill="#fff">colonialism</text>
+<text x="270" y="92" text-anchor="middle" fill="#fff">direct intervention</text>
+<text x="270" y="104" text-anchor="middle" fill="#fff">for maximum profit</text>
+<text x="182" y="80" text-anchor="middle" font-size="9" fill="#495057">vs</text>
+<rect x="370" y="40" width="150" height="70" rx="6" fill="#fff4e6" stroke="#e8590c"/>
+<text x="445" y="58" text-anchor="middle" font-weight="bold">Linked to</text>
+<text x="445" y="76" text-anchor="middle">western capitalism:</text>
+<text x="445" y="90" text-anchor="middle">raw materials and</text>
+<text x="445" y="102" text-anchor="middle">markets for Britain</text>
+<line x1="345" y1="75" x2="368" y2="75" stroke="#495057" marker-end="url(#a)"/>
+<line x1="270" y1="110" x2="80" y2="148" stroke="#495057" marker-end="url(#a)"/>
+<line x1="270" y1="110" x2="210" y2="148" stroke="#495057" marker-end="url(#a)"/>
+<line x1="270" y1="110" x2="335" y2="148" stroke="#495057" marker-end="url(#a)"/>
+<line x1="270" y1="110" x2="460" y2="148" stroke="#495057" marker-end="url(#a)"/>
+<g text-anchor="middle">
+<rect x="20" y="150" width="115" height="80" rx="5" fill="#f1f3f5" stroke="#868e96"/>
+<text x="77" y="167" font-weight="bold">Land and crops</text>
+<text x="77" y="185">new land laws;</text>
+<text x="77" y="198">cash crops chosen</text>
+<text x="77" y="211">by rulers</text>
+<rect x="150" y="150" width="115" height="80" rx="5" fill="#f1f3f5" stroke="#868e96"/>
+<text x="207" y="167" font-weight="bold">Manufacturing</text>
+<text x="207" y="185">crafts ruined:</text>
+<text x="207" y="198">deindustrialisation;</text>
+<text x="207" y="211">more people in farming</text>
+<rect x="280" y="150" width="115" height="80" rx="5" fill="#f1f3f5" stroke="#868e96"/>
+<text x="337" y="167" font-weight="bold">Forests and labour</text>
+<text x="337" y="185">forests cleared for tea;</text>
+<text x="337" y="198">Forest Acts exclude</text>
+<text x="337" y="211">pastoralists</text>
+<rect x="410" y="150" width="115" height="80" rx="5" fill="#f1f3f5" stroke="#868e96"/>
+<text x="467" y="167" font-weight="bold">Movement of people</text>
+<text x="467" y="185">Jharkhand to Assam;</text>
+<text x="467" y="198" font-size="9">middle class across India;</text>
+<text x="467" y="211">indenture to Mauritius</text>
+</g>
+<rect x="60" y="244" width="420" height="28" rx="5" fill="#ebfbee" stroke="#2f9e44"/>
+<text x="270" y="262" text-anchor="middle">Unintended result: western education for clerks produced nationalists demanding swaraj</text>
+</svg>
