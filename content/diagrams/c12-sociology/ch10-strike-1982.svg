@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 270" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="270" fill="#fff"/>
+<text x="260" y="20" text-anchor="middle" font-size="14" font-weight="bold">The Bombay textile strike of 1982: causes, course, results</text>
+<defs><marker id="ch10arrowB" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#555"/></marker></defs>
+<g text-anchor="middle">
+<rect x="12" y="40" width="155" height="200" rx="6" fill="#f3e8f7" stroke="#9c36b5"/>
+<text x="89" y="58" font-weight="bold" font-size="11">Causes / demands</text>
+<text x="89" y="80">better wages</text>
+<text x="89" y="96">(workers got only basic</text><text x="89" y="108">wage + dearness allowance)</text>
+<text x="89" y="128">right to form their</text><text x="89" y="140">own union</text>
+<text x="89" y="160">BIR Act: only an</text><text x="89" y="172">"approved" union (RMMS)</text><text x="89" y="184">could represent workers,</text><text x="89" y="196">and it had to give up</text><text x="89" y="208">the right to strike</text>
+<rect x="183" y="40" width="155" height="200" rx="6" fill="#fff3bf" stroke="#e67700"/>
+<text x="260" y="58" font-weight="bold" font-size="11">Course</text>
+<text x="260" y="80">led by Dr Datta Samant</text>
+<text x="260" y="98">about 2.5 lakh workers</text>
+<text x="260" y="116">lasted nearly two years</text>
+<text x="260" y="136">gate sit-ins, marches,</text><text x="260" y="148">arrests</text>
+<text x="260" y="168">RMMS and the state help</text><text x="260" y="180">bring in strike-breakers</text>
+<text x="260" y="200">government ignores</text><text x="260" y="212">the demands</text>
+<rect x="354" y="40" width="155" height="200" rx="6" fill="#e7f5ff" stroke="#1864ab"/>
+<text x="431" y="58" font-weight="bold" font-size="11">Results</text>
+<text x="431" y="80">workers drift back,</text><text x="431" y="92">demands not met</text>
+<text x="431" y="112">nearly 1 lakh lose jobs</text>
+<text x="431" y="132">many go back to villages,</text><text x="431" y="144">casual work, or powerloom</text><text x="431" y="156">towns (Bhiwandi, Malegaon,</text><text x="431" y="168">Ichalkaranji)</text>
+<text x="431" y="188">mills not modernised;</text><text x="431" y="200">mill land later sold to</text><text x="431" y="212">real-estate developers</text>
+</g>
+<g stroke="#555" stroke-width="1.5" marker-end="url(#ch10arrowB)"><line x1="167" y1="140" x2="181" y2="140"/><line x1="338" y1="140" x2="352" y2="140"/></g>
+<text x="260" y="258" text-anchor="middle" font-size="10" fill="#333">Strike = workers stop work · Lockout = management shuts the gates</text>
+</svg>
