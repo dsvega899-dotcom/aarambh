@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="260" fill="#fff"/>
+<circle cx="95.0" cy="115.0" r="55" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<circle cx="95.0" cy="115.0" r="3" fill="#212529"/>
+<text x="105.0" y="120.0" fill="#212529" text-anchor="start" font-size="13">O</text>
+<line x1="30.0" y1="192.0" x2="160.0" y2="192.0" stroke="#e03131" stroke-width="2"/>
+<text x="25.0" y="197.0" fill="#212529" text-anchor="end" font-size="13" font-weight="bold">P</text>
+<text x="165.0" y="197.0" fill="#212529" text-anchor="start" font-size="13" font-weight="bold">Q</text>
+<text x="95.0" y="250.0" fill="#212529" text-anchor="middle" font-size="13" font-weight="bold">(i) non-intersecting line</text>
+<circle cx="260.0" cy="115.0" r="55" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<circle cx="260.0" cy="115.0" r="3" fill="#212529"/>
+<text x="270.0" y="120.0" fill="#212529" text-anchor="start" font-size="13">O</text>
+<line x1="192.0" y1="140.0" x2="328.0" y2="140.0" stroke="#e03131" stroke-width="2"/>
+<circle cx="211.0" cy="140.0" r="3" fill="#e03131"/>
+<circle cx="309.0" cy="140.0" r="3" fill="#e03131"/>
+<text x="207.0" y="132.0" fill="#212529" text-anchor="end" font-size="13" font-weight="bold">A</text>
+<text x="313.0" y="132.0" fill="#212529" text-anchor="start" font-size="13" font-weight="bold">B</text>
+<text x="187.0" y="145.0" fill="#212529" text-anchor="end" font-size="13" font-weight="bold">P</text>
+<text x="333.0" y="145.0" fill="#212529" text-anchor="start" font-size="13" font-weight="bold">Q</text>
+<text x="260.0" y="250.0" fill="#212529" text-anchor="middle" font-size="13" font-weight="bold">(ii) secant</text>
+<circle cx="420.0" cy="115.0" r="55" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<circle cx="420.0" cy="115.0" r="3" fill="#212529"/>
+<text x="430.0" y="120.0" fill="#212529" text-anchor="start" font-size="13">O</text>
+<line x1="355.0" y1="170.0" x2="485.0" y2="170.0" stroke="#e03131" stroke-width="2"/>
+<circle cx="420.0" cy="170.0" r="3" fill="#e03131"/>
+<text x="420.0" y="188.0" fill="#212529" text-anchor="middle" font-size="13" font-weight="bold">A</text>
+<text x="350.0" y="175.0" fill="#212529" text-anchor="end" font-size="13" font-weight="bold">P</text>
+<text x="490.0" y="175.0" fill="#212529" text-anchor="start" font-size="13" font-weight="bold">Q</text>
+<text x="420.0" y="250.0" fill="#212529" text-anchor="middle" font-size="13" font-weight="bold">(iii) tangent</text>
+<text x="95.0" y="30.0" fill="#495057" text-anchor="middle" font-size="12">no common point</text>
+<text x="260.0" y="30.0" fill="#495057" text-anchor="middle" font-size="12">two common points</text>
+<text x="420.0" y="30.0" fill="#495057" text-anchor="middle" font-size="12">one common point</text>
+</svg>

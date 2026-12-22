@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="260" fill="#fff"/>
+<polygon points="50,215 330,215 330,45" fill="#e7f5ff" stroke="#495057" stroke-width="2"/>
+<line x1="50" y1="215" x2="330" y2="45" stroke="#1c7ed6" stroke-width="3"/>
+<line x1="50" y1="215" x2="330" y2="215" stroke="#2f9e44" stroke-width="3"/>
+<line x1="330" y1="215" x2="330" y2="45" stroke="#e03131" stroke-width="3"/>
+<path d="M316,215 L316,201 L330,201" fill="none" stroke="#495057" stroke-width="1.5"/>
+<path d="M100,215 A50,50 0 0 0 92.7,189.0" fill="none" stroke="#495057" stroke-width="1.5"/>
+<text x="106" y="207" fill="#495057" font-size="13">∠A</text>
+<text x="30" y="232" fill="#495057" font-weight="bold">A</text>
+<text x="330" y="235" fill="#495057" font-weight="bold">B</text>
+<text x="324" y="36" fill="#495057" font-weight="bold">C</text>
+<text x="110" y="236" fill="#2f9e44" font-weight="bold">side adjacent to ∠A (AB)</text>
+<text x="340" y="125" fill="#e03131" font-weight="bold">side opposite</text>
+<text x="340" y="143" fill="#e03131" font-weight="bold">to ∠A (BC)</text>
+<text x="100" y="122" fill="#1c7ed6" font-weight="bold" transform="rotate(-31.3 160 120)">hypotenuse (AC)</text>
+<text x="340" y="200" fill="#495057" font-size="13">right angle at B</text>
+</svg>

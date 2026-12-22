@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="260" fill="#fff"/>
+<line x1="40" y1="225" x2="500" y2="225" stroke="#495057" stroke-width="1.5"/>
+<line x1="60" y1="250" x2="60" y2="8" stroke="#495057" stroke-width="1.5"/>
+<text x="490" y="244" fill="#495057">X</text>
+<text x="68" y="18" fill="#495057">Y</text>
+<text x="44" y="242" fill="#495057">O</text>
+<line x1="140" y1="185" x2="140" y2="225" stroke="#868e96" stroke-dasharray="4 3"/>
+<line x1="380" y1="185" x2="380" y2="225" stroke="#868e96" stroke-dasharray="4 3"/>
+<line x1="60" y1="185" x2="140" y2="185" stroke="#868e96" stroke-dasharray="4 3"/>
+<line x1="60" y1="25" x2="380" y2="25" stroke="#868e96" stroke-dasharray="4 3"/>
+<line x1="140" y1="185" x2="380" y2="185" stroke="#2f9e44" stroke-width="2.5"/>
+<line x1="380" y1="185" x2="380" y2="25" stroke="#e03131" stroke-width="2.5"/>
+<line x1="140" y1="185" x2="380" y2="25" stroke="#1c7ed6" stroke-width="3"/>
+<path d="M368,185 L368,173 L380,173" fill="none" stroke="#495057" stroke-width="1.5"/>
+<circle cx="140" cy="185" r="4" fill="#1c7ed6"/>
+<circle cx="380" cy="25" r="4" fill="#1c7ed6"/>
+<circle cx="380" cy="185" r="3.5" fill="#495057"/>
+<text x="92" y="178" fill="#1c7ed6" font-weight="bold">P(x₁, y₁)</text>
+<text x="390" y="30" fill="#1c7ed6" font-weight="bold">Q(x₂, y₂)</text>
+<text x="388" y="182" fill="#495057">T(x₂, y₁)</text>
+<text x="228" y="203" fill="#2f9e44" font-weight="bold">x₂ − x₁</text>
+<text x="388" y="110" fill="#e03131" font-weight="bold">y₂ − y₁</text>
+<text x="200" y="100" fill="#1c7ed6" font-weight="bold">d = PQ</text>
+<text x="132" y="242" fill="#495057">x₁</text>
+<text x="372" y="242" fill="#495057">x₂</text>
+<text x="32" y="190" fill="#495057">y₁</text>
+<text x="32" y="30" fill="#495057">y₂</text>
+<text x="146" y="220" fill="#495057" font-size="12">R</text>
+<text x="386" y="220" fill="#495057" font-size="12">S</text>
+</svg>

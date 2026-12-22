@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="260" fill="#fff"/>
+<text x="260" y="22" text-anchor="middle" font-weight="bold">Histogram of Example 6: modal class 40–55</text>
+<rect x="70.0" y="175.0" width="69.0" height="45.0" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="139.0" y="152.5" width="69.0" height="67.5" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="208.0" y="62.5" width="69.0" height="157.5" fill="#ffd8a8" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="277.0" y="85.0" width="69.0" height="135.0" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="346.0" y="85.0" width="69.0" height="135.0" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.5"/>
+<rect x="415.0" y="85.0" width="69.0" height="135.0" fill="#d0ebff" stroke="#1c7ed6" stroke-width="1.5"/>
+<line x1="70.0" y1="220" x2="493.99999999999994" y2="220" stroke="#495057" stroke-width="1.5"/>
+<line x1="70.0" y1="220" x2="70.0" y2="45" stroke="#495057" stroke-width="1.5"/>
+<text x="70.0" y="236" text-anchor="middle" font-size="12">10</text>
+<text x="139.0" y="236" text-anchor="middle" font-size="12">25</text>
+<text x="208.0" y="236" text-anchor="middle" font-size="12">40</text>
+<text x="277.0" y="236" text-anchor="middle" font-size="12">55</text>
+<text x="346.0" y="236" text-anchor="middle" font-size="12">70</text>
+<text x="415.0" y="236" text-anchor="middle" font-size="12">85</text>
+<text x="484.0" y="236" text-anchor="middle" font-size="12">100</text>
+<text x="64.0" y="224.0" text-anchor="end" font-size="12">0</text>
+<line x1="67.0" y1="220.0" x2="70.0" y2="220.0" stroke="#495057"/>
+<text x="64.0" y="201.5" text-anchor="end" font-size="12">1</text>
+<line x1="67.0" y1="197.5" x2="70.0" y2="197.5" stroke="#495057"/>
+<text x="64.0" y="179.0" text-anchor="end" font-size="12">2</text>
+<line x1="67.0" y1="175.0" x2="70.0" y2="175.0" stroke="#495057"/>
+<text x="64.0" y="156.5" text-anchor="end" font-size="12">3</text>
+<line x1="67.0" y1="152.5" x2="70.0" y2="152.5" stroke="#495057"/>
+<text x="64.0" y="134.0" text-anchor="end" font-size="12">4</text>
+<line x1="67.0" y1="130.0" x2="70.0" y2="130.0" stroke="#495057"/>
+<text x="64.0" y="111.5" text-anchor="end" font-size="12">5</text>
+<line x1="67.0" y1="107.5" x2="70.0" y2="107.5" stroke="#495057"/>
+<text x="64.0" y="89.0" text-anchor="end" font-size="12">6</text>
+<line x1="67.0" y1="85.0" x2="70.0" y2="85.0" stroke="#495057"/>
+<text x="64.0" y="66.5" text-anchor="end" font-size="12">7</text>
+<line x1="67.0" y1="62.5" x2="70.0" y2="62.5" stroke="#495057"/>
+<text x="491.99999999999994" y="252" text-anchor="end" font-size="12">Marks</text>
+<text x="18" y="130" font-size="12" transform="rotate(-90 18 130)" text-anchor="middle">Number of students</text>
+<line x1="208.0" y1="62.5" x2="277.0" y2="85.0" stroke="#e03131" stroke-width="2"/>
+<line x1="277.0" y1="62.5" x2="208.0" y2="152.5" stroke="#e03131" stroke-width="2"/>
+<circle cx="263.2" cy="80.5" r="3.5" fill="#e03131"/>
+<line x1="263.2" y1="80.5" x2="263.2" y2="220" stroke="#e03131" stroke-dasharray="4 3" stroke-width="1.5"/>
+<text x="263.2" y="250" text-anchor="middle" fill="#e03131" font-weight="bold" font-size="13">mode 52</text>
+<text x="173.5" y="146.5" text-anchor="middle" fill="#1c7ed6" font-size="13">f₀ = 3</text>
+<text x="242.5" y="56.5" text-anchor="middle" fill="#e8590c" font-size="13">f₁ = 7</text>
+<text x="311.5" y="79.0" text-anchor="middle" fill="#1c7ed6" font-size="13">f₂ = 6</text>
+<text x="79.2" y="68" font-size="12" fill="#495057">Red lines cross at</text>
+<text x="79.2" y="84" font-size="12" fill="#495057">x = 52, the value</text>
+<text x="79.2" y="100" font-size="12" fill="#495057">the mode formula gives</text>
+</svg>

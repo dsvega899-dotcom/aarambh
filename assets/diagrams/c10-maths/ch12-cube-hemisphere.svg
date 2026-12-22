@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="260" fill="#fff"/>
+<path d="M50,110 L190,110 L190,240 L50,240 Z" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+<path d="M50,110 L100,70 L240,70 L190,110 Z" fill="#d0ebff" stroke="#1c7ed6" stroke-width="2"/>
+<path d="M190,110 L240,70 L240,200 L190,240 Z" fill="#a5d8ff" stroke="#1c7ed6" stroke-width="2"/>
+<ellipse cx="145" cy="90" rx="38" ry="10" fill="#fff5f5" stroke="#e03131" stroke-width="1.5" stroke-dasharray="4,3"/>
+<path d="M107,90 A38,38 0 0,1 183,90 Z" fill="#ffe3e3" stroke="#e03131" stroke-width="2"/>
+<line x1="145" y1="90" x2="183" y2="90" stroke="#495057" stroke-width="1.2"/>
+<text x="158" y="104" fill="#495057" font-size="12">r</text>
+<text x="120" y="258" text-anchor="middle" fill="#495057" font-size="12">edge a</text>
+<text x="268" y="40" fill="#495057" font-weight="bold">Cube with a hemisphere on top</text>
+<text x="268" y="74" fill="#495057">Top face loses a circle: − πr²</text>
+<text x="268" y="100" fill="#495057">Hemisphere adds its curved</text>
+<text x="268" y="120" fill="#495057">surface: + 2πr²</text>
+<text x="268" y="152" fill="#2f9e44">TSA = 6a² − πr² + 2πr²</text>
+<text x="268" y="174" fill="#2f9e44">       = 6a² + πr²</text>
+<text x="268" y="208" fill="#495057" font-size="13">Example 2: a = 5 cm, r = 2.1 cm</text>
+<text x="268" y="230" fill="#495057" font-size="13">150 + 13.86 = 163.86 cm²</text>
+</svg>

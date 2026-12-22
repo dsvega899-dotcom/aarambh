@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="260" fill="#fff"/>
+<text x="130" y="22" text-anchor="middle" font-weight="bold" fill="#495057">Sector</text>
+<text x="390" y="22" text-anchor="middle" font-weight="bold" fill="#495057">Segment</text>
+<circle cx="130" cy="135" r="95" fill="#f1f3f5" stroke="#495057" stroke-width="2"/>
+<path d="M130,135 L184.49,57.18 A95,95 0 0,0 75.51,57.18 Z" fill="#a5d8ff" stroke="#1c7ed6" stroke-width="2"/>
+<path d="M141.5,118.6 A20,20 0 0,0 118.5,118.6" fill="none" stroke="#e03131" stroke-width="2"/>
+<text x="130" y="108" text-anchor="middle" fill="#e03131">θ</text>
+<circle cx="130" cy="135" r="3" fill="#495057"/>
+<text x="136" y="152" fill="#495057">O</text>
+<text x="190" y="54" fill="#495057">A</text>
+<text x="58" y="54" fill="#495057">B</text>
+<text x="130" y="36" text-anchor="middle" fill="#495057">P</text>
+<text x="130" y="72" text-anchor="middle" fill="#1c7ed6" font-size="13">minor sector</text>
+<text x="130" y="190" text-anchor="middle" fill="#495057" font-size="13">major sector</text>
+<text x="130" y="252" text-anchor="middle" fill="#495057" font-size="12">region between two radii and an arc</text>
+<circle cx="390" cy="135" r="95" fill="#f1f3f5" stroke="#495057" stroke-width="2"/>
+<path d="M307.73,182.5 A95,95 0 0,0 472.27,182.5 Z" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2"/>
+<circle cx="390" cy="135" r="3" fill="#495057"/>
+<text x="396" y="130" fill="#495057">O</text>
+<text x="292" y="188" fill="#495057">A</text>
+<text x="476" y="188" fill="#495057">B</text>
+<text x="390" y="212" text-anchor="middle" fill="#2f9e44" font-size="13">minor segment</text>
+<text x="390" y="96" text-anchor="middle" fill="#495057" font-size="13">major segment</text>
+<text x="390" y="176" text-anchor="middle" fill="#495057" font-size="12">chord AB</text>
+<text x="390" y="252" text-anchor="middle" fill="#495057" font-size="12">region between a chord and its arc</text>
+</svg>

@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-palette="saffron">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://docs.google.com; frame-src 'none'; worker-src 'self'; manifest-src 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coordinate Geometry · Class 10 Mathematics · Aarambh</title>
+<meta name="description" content="Locating points with coordinates, the distance formula and how it comes from Pythagoras theorem, the distance of a point from the origin, testing for collinear ">
+<link rel="canonical" href="https://dsvega899-dotcom.github.io/aarambh/subjects/c10-maths/coordinate-geometry/">
+<meta property="og:site_name" content="Aarambh">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Coordinate Geometry · Class 10 Mathematics">
+<meta property="og:description" content="Locating points with coordinates, the distance formula and how it comes from Pythagoras theorem, the distance of a point from the origin, testing for collinear ">
+<meta property="og:url" content="https://dsvega899-dotcom.github.io/aarambh/subjects/c10-maths/coordinate-geometry/">
+<meta property="og:image" content="https://dsvega899-dotcom.github.io/aarambh/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aarambh: free UPSC and college notes">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://dsvega899-dotcom.github.io/aarambh/assets/og.png">
+<meta name="theme-color" content="#060a14">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../../assets/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Aarambh">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="../../../assets/site.css?v=da087dc71c">
+<script src="../../../assets/boot.js?v=da087dc71c"></script>
+</head>
+<body class="is-entry is-chapter" data-root="../../../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <a class="mark" href="../../../" title="Go to the Aarambh home page" aria-label="Aarambh home"><span class="mark-glyph" aria-hidden="true">आ</span><span class="mark-name">Aarambh</span></a>
+  <nav class="topnav" aria-label="Main">
+    <button type="button" class="lvl-chip" data-open-level aria-label="Change what you are studying"><span data-lvl-label>📚 Choose level</span> ▾</button>
+    <a href="../../../departments/" data-nav="departments">Departments</a>
+    <a href="../../../boards/" data-nav="boards">🎯 Boards</a>
+    <a href="../../../pyq/" data-nav="pyq">PYQs</a>
+    <a href="../../../my-study/" data-nav="mystudy">📌 My study</a>
+    <a href="../../../search/?kind=question" data-nav="questions">Questions</a>
+    <a href="../../../quiz/" data-nav="quiz">Quiz</a>
+    <a href="../../../search/" data-nav="search">Search</a>
+    <a href="../../../feedback/" data-nav="feedback">Feedback</a>
+    <a href="../../../notices/" data-nav="notices" class="bell" aria-label="Notifications"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="bell-n" data-bell hidden></span></a>
+    <button class="install-btn" type="button" data-install hidden>Install app</button>
+  </nav>
+</header>
+<div class="ticker" data-ticker role="region" aria-label="Today's news and updates"><span class="tk-badge"><i></i>TODAY</span><div class="tk-view"><div class="tk-track" data-tk-track><a class="tk-item tk-soon" data-until="2026-12-25" href="../../../subjects/c10-english/"><span class="tk-ico">🔜</span>Writing now: Class 10 English · 4 chapters live · new chapters every few hours</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2026-12-25" href="../../../subjects/ancient-history/"><span class="tk-ico">🆕</span>Complete: Ancient History · all 12 chapters live</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2026-12-25" href="../../../subjects/c10-science/"><span class="tk-ico">🆕</span>Complete: Class 10 Science · all 13 chapters live</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2026-12-28" href="../../../subjects/c10-maths/"><span class="tk-ico">🆕</span>New: Class 10 Mathematics complete · 14 chapters, every NCERT exercise solved, video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2026-12-27" href="../../../subjects/c10-social-science/"><span class="tk-ico">🆕</span>New: Class 10 Social Science complete · 22 chapters with video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2026-12-27" href="../../../subjects/c12-sociology/"><span class="tk-ico">🆕</span>New: Class 12 Sociology complete · 11 chapters with video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2026-12-27" href="../../../subjects/c12-geography/"><span class="tk-ico">🆕</span>New: Class 12 Geography complete · 17 chapters with video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2026-12-27" href="../../../subjects/c12-political-science/"><span class="tk-ico">🆕</span>New: Class 12 Political Science complete · 15 chapters with video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2026-12-27" href="../../../subjects/c12-history/"><span class="tk-ico">🆕</span>New: Class 12 History complete · 12 chapters with video solutions</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-07" href="https://consortiumofnlus.ac.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CLAT 2027: UG counselling is on hold while the Delhi High Court hears result challenges · next hearing 7 January · result grievances close 24 December</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-14" href="https://upsc.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>UPSC Civil Services 2027 notification on 13 January 2027 · Prelims on 23 May 2027</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-21" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE boards from 16 Feb 2027 · Class 10: Maths 17 Feb, Science 22 Feb, Social Science 8 Mar · Class 12: Physics 16 Feb, Chemistry 27 Feb, Maths 9 Mar</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-10" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE Class 10 and 12 practical exams start 1 January 2027 in regular schools · check your date with your school</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-20" href="https://www.nta.ac.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>JEE Main 2027 Session 1 exams on 20–24 and 28 January 2027 · watch for the city slip and admit card on the NTA site</a><span class="tk-sep">◆</span><span class="tk-item tk-soon" data-until="2027-03-31"><span class="tk-ico">🔜</span>हिंदी संस्करण जल्द आ रहा है · Hindi version coming soon for School and UPSC</span><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-03-31" href="../../../departments/"><span class="tk-ico">🔜</span>New subjects with full chapters come every few hours on weekdays</a><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-01-31" href="../../../school/"><span class="tk-ico">🔜</span>Class 12 complete chapter-wise notes · all streams by mid-January 2027</a><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-02-15" href="../../../school/"><span class="tk-ico">🔜</span>Class 10 complete chapter-wise notes · by end of January 2027, before the boards</a><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-03-31" href="../../../departments/"><span class="tk-ico">🔜</span>Class 9 and Class 11 complete notes · by mid-February 2027 · UPSC by mid-March</a><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-04-30" href="../../../departments/"><span class="tk-ico">🔜</span>Law and MBBS complete notes · by end of April 2027 · Hindi version after that</a><span class="tk-sep">◆</span></div></div><button type="button" class="tk-x" data-tk-x aria-label="Hide the news strip for today">✕</button></div>
+<main id="main">
+<article class="entry entry--note chapter" style="--c:#3b5bdb">
+  <div class="wrap entry-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a><span>/</span><a href="../../../subjects/c10-maths/">Class 10 Mathematics</a><span>/</span><span>Chapter 7</span></nav>
+    <p class="eyebrow"><span class="kind">Chapter 7 of 14</span> · Class 10 · CBSE</p>
+    <h1>Coordinate Geometry</h1>
+    <p class="entry-meta"><span class="rt">35 min read</span> · Notes, diagrams and practice questions</p>
+    <div class="entry-actions">
+      <button class="btn" type="button" data-print>⬇ Download this chapter (PDF)</button>
+      <a class="btn btn--quiet" href="../../../subjects/c10-maths/all/">⬇ Whole subject (PDF)</a>
+      <button class="btn btn--quiet" type="button" data-save data-key="c10-maths/coordinate-geometry" data-title="Coordinate Geometry" data-sub="Class 10 Mathematics">☆ Save</button>
+      <button class="btn btn--quiet" type="button" data-share>Copy link</button>
+      <a class="btn btn--quiet btn--wa" href="https://wa.me/?text=Coordinate%20Geometry%20%28Class%2010%20Mathematics%29%3A%20free%20notes%20on%20Aarambh%20https%3A%2F%2Fdsvega899-dotcom.github.io%2Faarambh%2Fsubjects%2Fc10-maths%2Fcoordinate-geometry%2F" target="_blank" rel="noopener noreferrer">🟢 Share on WhatsApp</a>
+      <a class="btn btn--quiet btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2010%20Mathematics%20%2F%20Chapter%207%20Coordinate%20Geometry.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a>
+    </div>
+  </div>
+  <div class="wrap entry-grid">
+    <nav class="toc" aria-label="In this chapter"><p>In this chapter</p><ol><li class="toc-2"><a href="#chapter-coverage">Chapter coverage</a></li><li class="toc-2"><a href="#7-1-introduction">7.1 Introduction</a></li><li class="toc-2"><a href="#7-2-distance-formula">7.2 Distance Formula</a></li><li class="toc-2"><a href="#7-3-section-formula">7.3 Section Formula</a></li><li class="toc-2"><a href="#7-4-summary">7.4 Summary</a></li><li class="toc-2"><a href="#key-formulas">Key formulas</a></li><li class="toc-2"><a href="#common-mistakes">Common mistakes</a></li><li class="toc-2"><a href="#ncert-exercise-solutions">NCERT exercise solutions</a></li><li class="toc-2"><a href="#think-deeper-short-and-long-answers">Think deeper: short and long answers</a></li><li class="toc-2"><a href="#practice-questions">Practice questions</a></li></ol></nav>
+    <div class="sheet"><div class="prose">
+<h2 id="chapter-coverage">Chapter coverage</h2>
+<p>Every part of the NCERT chapter (Mathematics, Class 10, Chapter 7, current rationalised book), in book order:</p>
+<ul><li>✅ 7.1 Introduction · coordinate axes, abscissa and ordinate · points on the axes · graph-paper activity (the picture from points A to L and three small triangles) · lines and parabolas from equations</li><li>✅ 7.2 Distance Formula · towns A and B (36 km east, 15 km north) · points on the same axis · points in one quadrant and in different quadrants · the distance formula · distance from the origin · Examples 1–5 · notes on the perpendicular bisector</li><li>✅ 7.3 Section Formula · relay tower P(12, 5) · derivation by similar triangles · section formula for m₁ : m₂ · the k : 1 form · mid-point formula · Examples 6–10 · notes after Examples 7 and 8</li><li>✅ 7.4 Summary</li><li>✅ A Note to the Reader (external division, for higher classes)</li><li>✅ All NCERT exercise questions solved (Exercise 7.1, 7.2)</li></ul>
+<blockquote><p><strong>CBSE 2026-27:</strong> Coordinate Geometry is Unit III of the board syllabus and carries <strong>6 marks</strong> out of 80. The syllabus lists a review of coordinate geometry and graphs of linear equations, the <strong>distance formula</strong>, and the <strong>section formula (internal division only)</strong>. The formula for the <strong>area of a triangle</strong> from its vertices was removed when the book was rationalised, so it is not in this chapter and will not be asked. External division (see the Note to the Reader at the end) is also not in the syllabus.</p></blockquote>
+<h2 id="7-1-introduction">7.1 Introduction</h2>
+<p>You already know from Class IX how to fix the position of a point in a plane. We draw two perpendicular number lines, the <strong>x-axis</strong> (horizontal) and the <strong>y-axis</strong> (vertical), meeting at the <strong>origin O(0, 0)</strong>.</p>
+<ul><li>The <strong>x-coordinate</strong> or <strong>abscissa</strong> of a point is its distance from the <strong>y-axis</strong> (positive to the right, negative to the left).</li><li>The <strong>y-coordinate</strong> or <strong>ordinate</strong> of a point is its distance from the <strong>x-axis</strong> (positive above, negative below).</li><li>A point on the <strong>x-axis</strong> has the form <strong>(x, 0)</strong>; a point on the <strong>y-axis</strong> has the form <strong>(0, y)</strong>.</li><li>The axes divide the plane into four quadrants. Signs of (x, y): Quadrant I (+, +), II (−, +), III (−, −), IV (+, −).</li></ul>
+<p><strong>Activity (graph paper).</strong> Plot these points and join them in order with line segments:</p>
+<ul><li>A(4, 8), B(3, 9), C(3, 8), D(1, 6), E(1, 5), F(3, 3), G(6, 3), H(8, 5), I(8, 6), J(6, 8), K(6, 9), L(5, 8), and back to A.</li><li>Join P(3.5, 7), Q(3, 6) and R(4, 6) to form a triangle.</li><li>Join X(5.5, 7), Y(5, 6) and Z(6, 6) to form a triangle.</li><li>Join S(4, 5), T(4.5, 4) and U(5, 5) to form a triangle.</li><li>Join S to (0, 5) and to (0, 6), and join U to (9, 5) and to (9, 6).</li></ul>
+<p>The outline is a face with two pointed ears, the two upper small triangles are the eyes, the lower one is the nose, and the four lines from S and U are whiskers: you get the picture of a <strong>cat&#x27;s face</strong>. The point of the activity is that a set of coordinates completely describes a shape.</p>
+<p>You have also seen that an equation of the form <strong>ax + by + c = 0</strong> (a and b not both zero) has a <strong>straight line</strong> as its graph, and in Chapter 2 that the graph of <strong>y = ax² + bx + c</strong> (a ≠ 0) is a <strong>parabola</strong>. Coordinate geometry is the branch of mathematics that studies geometric figures with the help of algebra, and it is used in physics, engineering, navigation, seismology and art.</p>
+<p>In this chapter we learn two tools:</p>
+<ol><li>how to find the <strong>distance</strong> between two points whose coordinates are known, and</li><li>how to find the coordinates of the point that <strong>divides</strong> a line segment joining two given points in a given ratio.</li></ol>
+<h2 id="7-2-distance-formula">7.2 Distance Formula</h2>
+<p><strong>The question.</strong> Town B is <strong>36 km east and 15 km north</strong> of town A. How can we find the straight-line distance from A to B without measuring it? Represent the towns as points on a graph with A at the origin: then B is (36, 15), the eastward and northward displacements are the two legs of a right triangle, and Pythagoras theorem gives the distance. (We find it in Exercise 7.1, Q2.)</p>
+<p><strong>Points on the same axis.</strong></p>
+<ul><li>A(4, 0) and B(6, 0) lie on the x-axis. The distance between them is simply 6 − 4 = <strong>2 units</strong>.</li><li>C(0, 3) and D(0, 8) lie on the y-axis. CD = 8 − 3 = <strong>5 units</strong>.</li><li>For A(4, 0) and C(0, 3), triangle OAC has a right angle at O, with OA = 4 and OC = 3. So AC = √(4² + 3²) = √25 = <strong>5 units</strong>.</li><li>Similarly, for B(6, 0) and D(0, 8): BD = √(6² + 8²) = √100 = <strong>10 units</strong>.</li></ul>
+<p><strong>Two points in the same quadrant.</strong> Take P(4, 6) and Q(6, 8). Draw PR and QS perpendicular to the x-axis, and draw PT perpendicular to QS, meeting it at T. Then T = (6, 6), so</p>
+<ul><li>PT = RS = 6 − 4 = 2 and QT = QS − TS = 8 − 6 = 2.</li><li>In right triangle PTQ: PQ² = PT² + QT² = 2² + 2² = 8, so <strong>PQ = 2√2 units</strong>.</li></ul>
+<p><strong>Two points in different quadrants.</strong> Take P(6, 4) and Q(−5, −3). Draw QT perpendicular to the x-axis; let PT be the perpendicular from P to the line QT (extended), meeting it at T(−5, 4). Then PT = 6 − (−5) = <strong>11</strong> and QT = 4 − (−3) = <strong>7</strong>, so PQ = √(11² + 7²) = √(121 + 49) = <strong>√170 units</strong>.</p>
+<p><strong>The general formula.</strong> Let P(x₁, y₁) and Q(x₂, y₂) be any two points. Draw PR and QS perpendicular to the x-axis, and through P draw a line parallel to the x-axis meeting QS at T. Then T is (x₂, y₁), and</p>
+<ul><li>the horizontal leg is PT = RS = x₂ − x₁ (in size),</li><li>the vertical leg is QT = QS − ST = y₂ − y₁ (in size),</li><li>and △PTQ is right-angled at T.</li></ul>
+<figure class="diagram"><img src="../../../assets/diagrams/c10-maths/ch07-distance-formula.svg" alt="Two points P(x₁, y₁) and Q(x₂, y₂) with T(x₂, y₁) forming a right triangle whose legs are x₂ − x₁ and y₂ − y₁; the hypotenuse PQ is the distance" loading="lazy"><figcaption>Two points P(x₁, y₁) and Q(x₂, y₂) with T(x₂, y₁) forming a right triangle whose legs are x₂ − x₁ and y₂ − y₁; the hypotenuse PQ is the distance</figcaption></figure>
+<p>By Pythagoras theorem, PQ² = PT² + QT² = (x₂ − x₁)² + (y₂ − y₁)². Since a distance is never negative, we take the positive square root:</p>
+<blockquote><p><strong>Distance formula:</strong> PQ = √[(x₂ − x₁)² + (y₂ − y₁)²]</p></blockquote>
+<ul><li>Because (x₂ − x₁)² = (x₁ − x₂)², the formula can equally be written PQ = √[(x₁ − x₂)² + (y₁ − y₂)²]. The order of the points does not matter.</li><li>The same formula holds whichever quadrants the points lie in; squaring removes all signs.</li><li><strong>Distance from the origin:</strong> the distance of P(x, y) from O(0, 0) is <strong>OP = √(x² + y²)</strong>.</li></ul>
+<p><strong>Useful tests with the distance formula</strong></p>
+<div class="table"><table><thead><tr><th>To show the points form…</th><th>Check that…</th></tr></thead><tbody><tr><td>collinear points A, B, C</td><td>the sum of two distances equals the third, e.g. AB + BC = AC</td></tr><tr><td>a triangle</td><td>the sum of any two sides is greater than the third side</td></tr><tr><td>an isosceles triangle</td><td>two sides are equal</td></tr><tr><td>an equilateral triangle</td><td>all three sides are equal</td></tr><tr><td>a right triangle</td><td>the square of one side equals the sum of the squares of the other two</td></tr><tr><td>a square</td><td>all four sides equal <strong>and</strong> both diagonals equal</td></tr><tr><td>a rhombus</td><td>all four sides equal, diagonals not equal</td></tr><tr><td>a rectangle</td><td>opposite sides equal <strong>and</strong> diagonals equal</td></tr><tr><td>a parallelogram</td><td>both pairs of opposite sides equal (or the diagonals bisect each other)</td></tr></tbody></table></div>
+<p><strong>Example 1.</strong> Do the points (3, 2), (−2, −3) and (2, 3) form a triangle? If so, name the type of triangle.</p>
+<p><em>Solution.</em> Let P(3, 2), Q(−2, −3), R(2, 3).</p>
+<ul><li>PQ = √[(−2 − 3)² + (−3 − 2)²] = √(25 + 25) = √50 ≈ 7.07</li><li>QR = √[(2 + 2)² + (3 + 3)²] = √(16 + 36) = √52 ≈ 7.21</li><li>PR = √[(2 − 3)² + (3 − 2)²] = √(1 + 1) = √2 ≈ 1.41</li></ul>
+<p>The sum of any two of these is greater than the third (for example 7.07 + 1.41 = 8.48 &gt; 7.21), so the points <strong>form a triangle</strong>. Also PQ² + PR² = 50 + 2 = 52 = QR², so by the converse of Pythagoras theorem <strong>∠P = 90°</strong>. The triangle is a <strong>right triangle</strong>.</p>
+<p><strong>Example 2.</strong> Show that the points (1, 7), (4, 2), (−1, −1) and (−4, 4) are the vertices of a square.</p>
+<p><em>Solution.</em> Let A(1, 7), B(4, 2), C(−1, −1), D(−4, 4).</p>
+<ul><li>AB = √[(4 − 1)² + (2 − 7)²] = √(9 + 25) = √34</li><li>BC = √[(−1 − 4)² + (−1 − 2)²] = √(25 + 9) = √34</li><li>CD = √[(−4 + 1)² + (4 + 1)²] = √(9 + 25) = √34</li><li>DA = √[(1 + 4)² + (7 − 4)²] = √(25 + 9) = √34</li><li>Diagonal AC = √[(−1 − 1)² + (−1 − 7)²] = √(4 + 64) = √68</li><li>Diagonal BD = √[(−4 − 4)² + (4 − 2)²] = √(64 + 4) = √68</li></ul>
+<p>All four sides are equal and the two diagonals are equal, so <strong>ABCD is a square</strong>.</p>
+<p><strong>Example 3.</strong> In a classroom the desks are arranged in rows and columns. Ashima, Bharti and Camella sit at A(3, 1), B(6, 4) and C(8, 6). Are they seated in a line? Give reasons.</p>
+<p><em>Solution.</em></p>
+<ul><li>AB = √[(6 − 3)² + (4 − 1)²] = √(9 + 9) = √18 = 3√2</li><li>BC = √[(8 − 6)² + (6 − 4)²] = √(4 + 4) = √8 = 2√2</li><li>AC = √[(8 − 3)² + (6 − 1)²] = √(25 + 25) = √50 = 5√2</li></ul>
+<p>Since AB + BC = 3√2 + 2√2 = 5√2 = AC, the points A, B and C are <strong>collinear</strong>: the three girls <strong>are seated in a line</strong>.</p>
+<p><strong>Example 4.</strong> Find a relation between x and y such that the point (x, y) is equidistant from (7, 1) and (3, 5).</p>
+<p><em>Solution.</em> Let P(x, y), A(7, 1), B(3, 5). PA = PB, so PA² = PB²:</p>
+<p>(x − 7)² + (y − 1)² = (x − 3)² + (y − 5)²</p>
+<p>x² − 14x + 49 + y² − 2y + 1 = x² − 6x + 9 + y² − 10y + 25</p>
+<p>−14x − 2y + 50 = −6x − 10y + 34</p>
+<p>−8x + 8y = −16, which gives <strong>x − y = 2</strong>.</p>
+<p><em>Note.</em> The graph of x − y = 2 is a straight line. A point equidistant from A and B lies on the <strong>perpendicular bisector</strong> of AB, so the line x − y = 2 is the perpendicular bisector of AB.</p>
+<p><strong>Example 5.</strong> Find a point on the y-axis which is equidistant from A(6, 5) and B(−4, 3).</p>
+<p><em>Solution.</em> A point on the y-axis is P(0, y). PA = PB gives</p>
+<p>(6 − 0)² + (5 − y)² = (−4 − 0)² + (3 − y)²</p>
+<p>36 + 25 − 10y + y² = 16 + 9 − 6y + y²</p>
+<p>61 − 10y = 25 − 6y, so 4y = 36 and y = 9.</p>
+<p>The required point is <strong>(0, 9)</strong>. Check: PA = √(36 + 16) = √52 and PB = √(16 + 36) = √52. ✓</p>
+<p><em>Note.</em> (0, 9) is exactly where the y-axis meets the perpendicular bisector of AB.</p>
+<h2 id="7-3-section-formula">7.3 Section Formula</h2>
+<p><strong>The relay tower.</strong> Go back to towns A and B, with A at the origin and B(36, 15) (1 km = 1 unit). A telephone company wants to put a relay tower at a point P on AB such that its distance from B is <strong>twice</strong> its distance from A. Then AP : PB = 1 : 2.</p>
+<p>Let P be (x, y). Draw PD and BE perpendicular to the x-axis, and PC perpendicular to BE. Triangles POD and BPC are similar (AA: both have a right angle, and ∠POD = ∠BPC as corresponding angles because PC ∥ OE). So</p>
+<p>OD/PC = PD/BC = OP/PB = 1/2</p>
+<ul><li>x/(36 − x) = 1/2 gives 2x = 36 − x, so x = 12.</li><li>y/(15 − y) = 1/2 gives 2y = 15 − y, so y = 5.</li></ul>
+<p>The tower should be at <strong>P(12, 5)</strong>. You can check this: OP = √(144 + 25) = 13 km and PB = √(24² + 10²) = √676 = 26 km, and 13 : 26 = 1 : 2.</p>
+<p><strong>General derivation.</strong> Let A(x₁, y₁) and B(x₂, y₂) be two points, and let P(x, y) divide AB <strong>internally</strong> in the ratio m₁ : m₂, that is, PA/PB = m₁/m₂.</p>
+<p>Draw AR, PS and BT perpendicular to the x-axis. Through A draw AQ parallel to the x-axis meeting PS at Q, and through P draw PC parallel to the x-axis meeting BT at C.</p>
+<figure class="diagram"><img src="../../../assets/diagrams/c10-maths/ch07-section-formula.svg" alt="Section formula figure: P(x, y) on AB with AP : PB = m₁ : m₂; perpendiculars AR, PS, BT to the x-axis; AQ and PC parallel to the x-axis make two similar right triangles PAQ and BPC" loading="lazy"><figcaption>Section formula figure: P(x, y) on AB with AP : PB = m₁ : m₂; perpendiculars AR, PS, BT to the x-axis; AQ and PC parallel to the x-axis make two similar right triangles PAQ and BPC</figcaption></figure>
+<ul><li>△PAQ ~ △BPC (AA similarity: ∠PAQ = ∠BPC as corresponding angles, and ∠AQP = ∠PCB = 90°).</li><li>Therefore PA/BP = AQ/PC = PQ/BC.</li><li>AQ = RS = x − x₁, PC = ST = x₂ − x, PQ = PS − QS = y − y₁, BC = BT − CT = y₂ − y.</li></ul>
+<p>So m₁/m₂ = (x − x₁)/(x₂ − x) = (y − y₁)/(y₂ − y).</p>
+<p>From the first equation: m₁(x₂ − x) = m₂(x − x₁), so m₁x₂ + m₂x₁ = (m₁ + m₂)x. In the same way for y.</p>
+<blockquote><p><strong>Section formula (internal division):</strong> the point P dividing the join of A(x₁, y₁) and B(x₂, y₂) internally in the ratio m₁ : m₂ is  P = ( (m₁x₂ + m₂x₁)/(m₁ + m₂) , (m₁y₂ + m₂y₁)/(m₁ + m₂) )</p></blockquote>
+<p>The same result can be obtained by drawing perpendiculars from A, P and B to the <strong>y-axis</strong> and arguing in the same way.</p>
+<ul><li><strong>Memory aid:</strong> &quot;cross-multiply&quot;: m₁ goes with the far end B, m₂ goes with the near end A.</li><li><strong>The k : 1 form.</strong> If the ratio is k : 1, then P = ( (kx₂ + x₁)/(k + 1) , (ky₂ + y₁)/(k + 1) ). This form is handy when the ratio is the unknown: one unknown k instead of two.</li><li><strong>Mid-point formula.</strong> The mid-point divides the segment in the ratio 1 : 1, so the mid-point of the join of (x₁, y₁) and (x₂, y₂) is <strong>( (x₁ + x₂)/2 , (y₁ + y₂)/2 )</strong>.</li></ul>
+<p><strong>Example 6.</strong> Find the coordinates of the point which divides the line segment joining (4, −3) and (8, 5) internally in the ratio 3 : 1.</p>
+<p><em>Solution.</em> Here m₁ = 3, m₂ = 1, (x₁, y₁) = (4, −3), (x₂, y₂) = (8, 5).</p>
+<p>x = (3 × 8 + 1 × 4)/(3 + 1) = 28/4 = 7</p>
+<p>y = (3 × 5 + 1 × (−3))/(3 + 1) = 12/4 = 3</p>
+<p>The required point is <strong>(7, 3)</strong>.</p>
+<p><strong>Example 7.</strong> In what ratio does the point (−4, 6) divide the line segment joining A(−6, 10) and B(3, −8)?</p>
+<p><em>Solution.</em> Let (−4, 6) divide AB in the ratio m₁ : m₂. Using the x-coordinate:</p>
+<p>−4 = (3m₁ − 6m₂)/(m₁ + m₂)</p>
+<p>−4m₁ − 4m₂ = 3m₁ − 6m₂, so 7m₁ = 2m₂, that is m₁ : m₂ = <strong>2 : 7</strong>.</p>
+<p>Check with the y-coordinate: (2 × (−8) + 7 × 10)/(2 + 7) = (−16 + 70)/9 = 54/9 = 6. ✓ So the ratio is <strong>2 : 7</strong>.</p>
+<p><em>Note.</em> The ratio could also be found from the distances PA and PB, after first checking that A, P and B are collinear.</p>
+<p><strong>Example 8.</strong> Find the coordinates of the points of trisection of the line segment joining A(2, −2) and B(−7, 4). (Points of trisection divide the segment into three equal parts.)</p>
+<p><em>Solution.</em> Let P and Q be the points, with AP = PQ = QB. Then P divides AB in 1 : 2 and Q divides AB in 2 : 1.</p>
+<p>P = ( (1 × (−7) + 2 × 2)/3 , (1 × 4 + 2 × (−2))/3 ) = (−3/3, 0/3) = <strong>(−1, 0)</strong></p>
+<p>Q = ( (2 × (−7) + 1 × 2)/3 , (2 × 4 + 1 × (−2))/3 ) = (−12/3, 6/3) = <strong>(−4, 2)</strong></p>
+<p><em>Note.</em> Q could also be found as the mid-point of PB: ( (−1 − 7)/2 , (0 + 4)/2 ) = (−4, 2).</p>
+<p><strong>Example 9.</strong> Find the ratio in which the y-axis divides the line segment joining (5, −6) and (−1, −4). Also find the point of intersection.</p>
+<p><em>Solution.</em> Let the ratio be k : 1. The dividing point is ( (−k + 5)/(k + 1) , (−4k − 6)/(k + 1) ). It lies on the y-axis, so its x-coordinate is 0:</p>
+<p>(−k + 5)/(k + 1) = 0, so k = 5.</p>
+<p>The ratio is <strong>5 : 1</strong>. Putting k = 5, the y-coordinate is (−20 − 6)/6 = −26/6 = −13/3. The point of intersection is <strong>(0, −13/3)</strong>.</p>
+<p><strong>Example 10.</strong> If A(6, 1), B(8, 2), C(9, 4) and D(p, 3) are the vertices of a parallelogram taken in order, find p.</p>
+<p><em>Solution.</em> The diagonals of a parallelogram bisect each other, so the mid-point of AC equals the mid-point of BD.</p>
+<ul><li>Mid-point of AC = ( (6 + 9)/2 , (1 + 4)/2 ) = (15/2, 5/2)</li><li>Mid-point of BD = ( (8 + p)/2 , (2 + 3)/2 ) = ( (8 + p)/2 , 5/2 )</li></ul>
+<p>So 15/2 = (8 + p)/2, which gives <strong>p = 7</strong>.</p>
+<h2 id="7-4-summary">7.4 Summary</h2>
+<ol><li>The distance between P(x₁, y₁) and Q(x₂, y₂) is √[(x₂ − x₁)² + (y₂ − y₁)²]; it comes straight from Pythagoras theorem.</li><li>The distance of a point P(x, y) from the origin is √(x² + y²).</li><li>The point P(x, y) that divides the join of A(x₁, y₁) and B(x₂, y₂) internally in the ratio m₁ : m₂ is ( (m₁x₂ + m₂x₁)/(m₁ + m₂) , (m₁y₂ + m₂y₁)/(m₁ + m₂) ).</li><li>The mid-point of the join of (x₁, y₁) and (x₂, y₂) is ( (x₁ + x₂)/2 , (y₁ + y₂)/2 ).</li></ol>
+<p><strong>A Note to the Reader.</strong> In this chapter, P lies <strong>on the segment</strong> AB with PA : PB = m₁ : m₂; this is <strong>internal</strong> division. If P lies on the line AB but <strong>outside</strong> the segment AB, and PA : PB = m₁ : m₂, we say that P divides AB <strong>externally</strong>. External division is studied in higher classes and is not part of the Class 10 syllabus.</p>
+<h2 id="key-formulas">Key formulas</h2>
+<div class="table"><table><thead><tr><th>Idea</th><th>Formula</th></tr></thead><tbody><tr><td>Distance between (x₁, y₁) and (x₂, y₂)</td><td>√[(x₂ − x₁)² + (y₂ − y₁)²]</td></tr><tr><td>Distance of (x, y) from the origin</td><td>√(x² + y²)</td></tr><tr><td>Distance between (x₁, 0) and (x₂, 0) on the x-axis</td><td>the size of x₂ − x₁</td></tr><tr><td>Internal division in m₁ : m₂</td><td>( (m₁x₂ + m₂x₁)/(m₁ + m₂) , (m₁y₂ + m₂y₁)/(m₁ + m₂) )</td></tr><tr><td>Internal division in k : 1</td><td>( (kx₂ + x₁)/(k + 1) , (ky₂ + y₁)/(k + 1) )</td></tr><tr><td>Mid-point</td><td>( (x₁ + x₂)/2 , (y₁ + y₂)/2 )</td></tr><tr><td>Point on x-axis / y-axis</td><td>(x, 0) / (0, y)</td></tr></tbody></table></div>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul><li>Pairing the ratio the wrong way round: in the section formula m₁ multiplies the coordinates of <strong>B</strong> (the far end), not A.</li><li>Forgetting brackets with negative coordinates: (−1 − 4)² = 25, not −25 and not 9.</li><li>Writing the distance as (x₂ − x₁) + (y₂ − y₁): you must square, add and then take the square root.</li><li>Calling four points a square after checking only the sides: a rhombus also has four equal sides, so the diagonals must be checked too.</li><li>Taking a negative value of k as a valid ratio: for internal division k must be positive.</li><li>On the x-axis the <strong>y</strong>-coordinate is 0; on the y-axis the <strong>x</strong>-coordinate is 0. Students often swap these.</li></ul>
+<h2 id="ncert-exercise-solutions">NCERT exercise solutions</h2>
+<h3 id="exercise-7-1">Exercise 7.1</h3>
+<p><strong>1.</strong> Find the distance between the following pairs of points: (i) (2, 3), (4, 1) (ii) (−5, 7), (−1, 3) (iii) (a, b), (−a, −b)</p>
+<p>(i) d = √[(4 − 2)² + (1 − 3)²] = √(4 + 4) = √8 = <strong>2√2 units</strong>.</p>
+<p>(ii) d = √[(−1 + 5)² + (3 − 7)²] = √(16 + 16) = √32 = <strong>4√2 units</strong>.</p>
+<p>(iii) d = √[(−a − a)² + (−b − b)²] = √(4a² + 4b²) = <strong>2√(a² + b²) units</strong>.</p>
+<p><strong>2.</strong> Find the distance between (0, 0) and (36, 15). Can you now find the distance between towns A and B discussed in Section 7.2?</p>
+<p>d = √(36² + 15²) = √(1296 + 225) = √1521 = <strong>39 units</strong>.</p>
+<p>Yes. Town A was placed at the origin and town B at (36, 15), with 1 unit = 1 km, so the distance between the two towns is <strong>39 km</strong>.</p>
+<p><strong>3.</strong> Determine whether the points (1, 5), (2, 3) and (−2, −11) are collinear.</p>
+<p>Let A(1, 5), B(2, 3), C(−2, −11).</p>
+<ul><li>AB = √[(2 − 1)² + (3 − 5)²] = √(1 + 4) = √5 ≈ 2.24</li><li>BC = √[(−2 − 2)² + (−11 − 3)²] = √(16 + 196) = √212 ≈ 14.56</li><li>AC = √[(−2 − 1)² + (−11 − 5)²] = √(9 + 256) = √265 ≈ 16.28</li></ul>
+<p>The largest distance is AC, and AB + BC ≈ 2.24 + 14.56 = 16.80 ≠ 16.28. No distance equals the sum of the other two, so the points are <strong>not collinear</strong>.</p>
+<p><strong>4.</strong> Check whether (5, −2), (6, 4) and (7, −2) are the vertices of an isosceles triangle.</p>
+<p>Let A(5, −2), B(6, 4), C(7, −2).</p>
+<ul><li>AB = √[(6 − 5)² + (4 + 2)²] = √(1 + 36) = √37</li><li>BC = √[(7 − 6)² + (−2 − 4)²] = √(1 + 36) = √37</li><li>AC = √[(7 − 5)² + (−2 + 2)²] = √4 = 2</li></ul>
+<p>AB = BC = √37, and the three points form a triangle (√37 + 2 &gt; √37), so <strong>yes, they are the vertices of an isosceles triangle</strong>.</p>
+<p><strong>5.</strong> In a classroom, four friends sit at the points A, B, C and D shown in Fig. 7.8. Champa and Chameli walk in, and after looking for a few minutes Champa asks Chameli, &quot;Don&#x27;t you think ABCD is a square?&quot; Chameli disagrees. Using the distance formula, find which of them is correct.</p>
+<p>Reading the figure (columns along the x-axis, rows along the y-axis), the points are A(3, 4), B(6, 7), C(9, 4) and D(6, 1).</p>
+<ul><li>AB = √[(6 − 3)² + (7 − 4)²] = √(9 + 9) = √18 = 3√2</li><li>BC = √[(9 − 6)² + (4 − 7)²] = √(9 + 9) = 3√2</li><li>CD = √[(6 − 9)² + (1 − 4)²] = √(9 + 9) = 3√2</li><li>DA = √[(3 − 6)² + (4 − 1)²] = √(9 + 9) = 3√2</li><li>AC = √[(9 − 3)² + 0²] = 6 and BD = √[0² + (1 − 7)²] = 6</li></ul>
+<p>All sides are equal and the diagonals are equal, so ABCD is a square. <strong>Champa is correct.</strong></p>
+<p><strong>6.</strong> Name the type of quadrilateral formed, if any, by the following points, and give reasons: (i) (−1, −2), (1, 0), (−1, 2), (−3, 0) (ii) (−3, 5), (3, 1), (0, 3), (−1, −4) (iii) (4, 5), (7, 6), (4, 3), (1, 2)</p>
+<p>(i) A(−1, −2), B(1, 0), C(−1, 2), D(−3, 0).</p>
+<ul><li>AB = √(2² + 2²) = √8, BC = √[(−2)² + 2²] = √8, CD = √[(−2)² + (−2)²] = √8, DA = √[2² + (−2)²] = √8</li><li>AC = √(0² + 4²) = 4, BD = √[(−4)² + 0²] = 4</li></ul>
+<p>Four equal sides and equal diagonals: <strong>a square</strong>.</p>
+<p>(ii) A(−3, 5), B(3, 1), C(0, 3), D(−1, −4).</p>
+<ul><li>AC = √[(0 + 3)² + (3 − 5)²] = √(9 + 4) = √13</li><li>CB = √[(3 − 0)² + (1 − 3)²] = √(9 + 4) = √13</li><li>AB = √[(3 + 3)² + (1 − 5)²] = √(36 + 16) = √52 = 2√13</li></ul>
+<p>AC + CB = √13 + √13 = 2√13 = AB, so A, C and B are <strong>collinear</strong> (C is in fact the mid-point of AB). Three of the four points lie on one line, so <strong>no quadrilateral is formed</strong>.</p>
+<p>(iii) A(4, 5), B(7, 6), C(4, 3), D(1, 2).</p>
+<ul><li>AB = √(3² + 1²) = √10, BC = √[(−3)² + (−3)²] = √18, CD = √[(−3)² + (−1)²] = √10, DA = √(3² + 3²) = √18</li><li>AC = √(0² + (−2)²) = 2, BD = √[(−6)² + (−4)²] = √52</li></ul>
+<p>Opposite sides are equal (AB = CD, BC = DA) but the diagonals are unequal: <strong>a parallelogram</strong> (not a rectangle).</p>
+<p><strong>7.</strong> Find the point on the x-axis which is equidistant from (2, −5) and (−2, 9).</p>
+<p>Let the point be P(x, 0). Then</p>
+<p>(x − 2)² + (0 + 5)² = (x + 2)² + (0 − 9)²</p>
+<p>x² − 4x + 4 + 25 = x² + 4x + 4 + 81</p>
+<p>−4x + 29 = 4x + 85, so −8x = 56 and x = −7.</p>
+<p>The point is <strong>(−7, 0)</strong>. Check: both distances are √106.</p>
+<p><strong>8.</strong> Find the values of y for which the distance between P(2, −3) and Q(10, y) is 10 units.</p>
+<p>(10 − 2)² + (y + 3)² = 10²</p>
+<p>64 + (y + 3)² = 100, so (y + 3)² = 36 and y + 3 = ±6.</p>
+<p><strong>y = 3 or y = −9.</strong></p>
+<p><strong>9.</strong> If Q(0, 1) is equidistant from P(5, −3) and R(x, 6), find the values of x. Also find the distances QR and PR.</p>
+<p>QP² = (5 − 0)² + (−3 − 1)² = 25 + 16 = 41.</p>
+<p>QR² = (x − 0)² + (6 − 1)² = x² + 25.</p>
+<p>QP = QR gives x² + 25 = 41, so x² = 16 and <strong>x = 4 or x = −4</strong>.</p>
+<p>QR = QP = <strong>√41 units</strong> in both cases.</p>
+<ul><li>If R is (4, 6): PR = √[(4 − 5)² + (6 + 3)²] = √(1 + 81) = <strong>√82 units</strong>.</li><li>If R is (−4, 6): PR = √[(−4 − 5)² + (6 + 3)²] = √(81 + 81) = √162 = <strong>9√2 units</strong>.</li></ul>
+<p><strong>10.</strong> Find a relation between x and y such that the point (x, y) is equidistant from (3, 6) and (−3, 4).</p>
+<p>(x − 3)² + (y − 6)² = (x + 3)² + (y − 4)²</p>
+<p>x² − 6x + 9 + y² − 12y + 36 = x² + 6x + 9 + y² − 8y + 16</p>
+<p>−6x − 12y + 45 = 6x − 8y + 25</p>
+<p>−12x − 4y + 20 = 0, which gives <strong>3x + y − 5 = 0</strong> (that is, 3x + y = 5).</p>
+<h3 id="exercise-7-2">Exercise 7.2</h3>
+<p><strong>1.</strong> Find the coordinates of the point which divides the join of (−1, 7) and (4, −3) in the ratio 2 : 3.</p>
+<p>m₁ = 2, m₂ = 3, (x₁, y₁) = (−1, 7), (x₂, y₂) = (4, −3).</p>
+<p>x = (2 × 4 + 3 × (−1))/5 = (8 − 3)/5 = 1</p>
+<p>y = (2 × (−3) + 3 × 7)/5 = (−6 + 21)/5 = 3</p>
+<p>The point is <strong>(1, 3)</strong>.</p>
+<p><strong>2.</strong> Find the coordinates of the points of trisection of the line segment joining (4, −1) and (−2, −3).</p>
+<p>Let A(4, −1), B(−2, −3), and let P, Q be the points of trisection with AP = PQ = QB.</p>
+<p>P divides AB in 1 : 2: P = ( (1 × (−2) + 2 × 4)/3 , (1 × (−3) + 2 × (−1))/3 ) = (6/3, −5/3) = <strong>(2, −5/3)</strong>.</p>
+<p>Q divides AB in 2 : 1: Q = ( (2 × (−2) + 1 × 4)/3 , (2 × (−3) + 1 × (−1))/3 ) = (0/3, −7/3) = <strong>(0, −7/3)</strong>.</p>
+<p><strong>3.</strong> For Sports Day, lines have been drawn with chalk powder 1 m apart in the rectangular school ground ABCD, and 100 flower pots have been placed 1 m apart along AD (Fig. 7.12). Niharika runs 1/4 of the distance AD on the 2nd line and posts a green flag. Preet runs 1/5 of AD on the eighth line and posts a red flag. What is the distance between the two flags? If Rashmi has to post a blue flag exactly halfway between them, where should she post it?</p>
+<p>With 100 pots 1 m apart along AD, AD = 100 m. Take A as the origin, the direction along AB (across the lines) as the x-axis and AD as the y-axis.</p>
+<ul><li>Niharika: 2nd line, 1/4 × 100 = 25 m. Green flag at <strong>G(2, 25)</strong>.</li><li>Preet: 8th line, 1/5 × 100 = 20 m. Red flag at <strong>R(8, 20)</strong>.</li></ul>
+<p>Distance GR = √[(8 − 2)² + (20 − 25)²] = √(36 + 25) = <strong>√61 m</strong> (about 7.81 m).</p>
+<p>Blue flag at the mid-point of GR: ( (2 + 8)/2 , (25 + 20)/2 ) = <strong>(5, 22.5)</strong>. Rashmi should post her flag on the <strong>5th line, at a distance of 22.5 m</strong> (measured in the direction of AD).</p>
+<p><strong>4.</strong> Find the ratio in which the segment joining (−3, 10) and (6, −8) is divided by (−1, 6).</p>
+<p>Let the ratio be k : 1. Using x: −1 = (6k − 3)/(k + 1), so −k − 1 = 6k − 3, 7k = 2, k = 2/7.</p>
+<p>Check with y: (2/7 × (−8) + 10)/(2/7 + 1) = ( (−16 + 70)/7 )/(9/7) = 54/9 = 6. ✓</p>
+<p>The ratio is <strong>2 : 7</strong>.</p>
+<p><strong>5.</strong> Find the ratio in which the line segment joining A(1, −5) and B(−4, 5) is divided by the x-axis. Also find the point of division.</p>
+<p>Let the ratio be k : 1. The point is ( (−4k + 1)/(k + 1) , (5k − 5)/(k + 1) ). On the x-axis the y-coordinate is 0, so 5k − 5 = 0 and k = 1.</p>
+<p>The ratio is <strong>1 : 1</strong> (the x-axis bisects AB). The point is ( (−4 + 1)/2 , 0 ) = <strong>(−3/2, 0)</strong>.</p>
+<p><strong>6.</strong> If (1, 2), (4, y), (x, 6) and (3, 5) are the vertices of a parallelogram taken in order, find x and y.</p>
+<p>Let A(1, 2), B(4, y), C(x, 6), D(3, 5). The diagonals AC and BD bisect each other, so their mid-points coincide.</p>
+<ul><li>Mid-point of AC = ( (1 + x)/2 , (2 + 6)/2 ) = ( (1 + x)/2 , 4 )</li><li>Mid-point of BD = ( (4 + 3)/2 , (y + 5)/2 ) = ( 7/2 , (y + 5)/2 )</li></ul>
+<p>(1 + x)/2 = 7/2 gives <strong>x = 6</strong>; 4 = (y + 5)/2 gives <strong>y = 3</strong>.</p>
+<p><strong>7.</strong> Find the coordinates of a point A, where AB is a diameter of a circle with centre (2, −3) and B is (1, 4).</p>
+<p>The centre is the mid-point of the diameter AB. Let A = (x, y).</p>
+<p>(x + 1)/2 = 2 gives x = 3; (y + 4)/2 = −3 gives y = −10.</p>
+<p><strong>A = (3, −10).</strong></p>
+<p><strong>8.</strong> If A and B are (−2, −2) and (2, −4), find the coordinates of P such that AP = (3/7)AB and P lies on the line segment AB.</p>
+<p>AP = (3/7)AB means PB = (4/7)AB, so AP : PB = 3 : 4.</p>
+<p>x = (3 × 2 + 4 × (−2))/7 = (6 − 8)/7 = −2/7</p>
+<p>y = (3 × (−4) + 4 × (−2))/7 = (−12 − 8)/7 = −20/7</p>
+<p><strong>P = (−2/7, −20/7).</strong></p>
+<p><strong>9.</strong> Find the coordinates of the points which divide the line segment joining A(−2, 2) and B(2, 8) into four equal parts.</p>
+<p>Let P, Q, R divide AB into four equal parts. Then AP : PB = 1 : 3, Q is the mid-point, and AR : RB = 3 : 1.</p>
+<ul><li>P = ( (1 × 2 + 3 × (−2))/4 , (1 × 8 + 3 × 2)/4 ) = (−4/4, 14/4) = <strong>(−1, 7/2)</strong></li><li>Q = ( (−2 + 2)/2 , (2 + 8)/2 ) = <strong>(0, 5)</strong></li><li>R = ( (3 × 2 + 1 × (−2))/4 , (3 × 8 + 1 × 2)/4 ) = (4/4, 26/4) = <strong>(1, 13/2)</strong></li></ul>
+<p><strong>10.</strong> Find the area of a rhombus whose vertices, taken in order, are (3, 0), (4, 5), (−1, 4) and (−2, −1). [Hint: area of a rhombus = ½ × product of its diagonals.]</p>
+<p>Let A(3, 0), B(4, 5), C(−1, 4), D(−2, −1). (Each side is √26, so it is indeed a rhombus.)</p>
+<ul><li>Diagonal AC = √[(−1 − 3)² + (4 − 0)²] = √(16 + 16) = √32 = 4√2</li><li>Diagonal BD = √[(−2 − 4)² + (−1 − 5)²] = √(36 + 36) = √72 = 6√2</li></ul>
+<p>Area = ½ × 4√2 × 6√2 = ½ × 48 = <strong>24 square units</strong>.</p>
+<h2 id="think-deeper-short-and-long-answers">Think deeper: short and long answers</h2>
+<h3 id="short-answer-questions-3-marks-each">Short answer questions (3 marks each)</h3>
+<p><strong>Q1.</strong> The point P(m, 6) divides the line segment joining A(−4, 3) and B(2, 8). Find the ratio in which P divides AB, and the value of m.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">Let the ratio be k : 1. The y-coordinate of P is (8k + 3)/(k + 1).</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">Set it equal to 6: 8k + 3 = 6k + 6, so 2k = 3 and k = 3/2. The ratio is 3 : 2.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">Use the x-coordinate with m₁ = 3, m₂ = 2: m = (3 × 2 + 2 × (−4))/5 = (6 − 8)/5.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">So m = −2/5.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>Let P divide AB in the ratio k : 1. By the section formula the y-coordinate of P is (8k + 3)/(k + 1). This equals 6, so 8k + 3 = 6k + 6, giving k = 3/2. Hence P divides AB in the ratio 3 : 2. Now the x-coordinate of P is m = (3 × 2 + 2 × (−4))/(3 + 2) = (6 − 8)/5 = −2/5. So the ratio is 3 : 2 and m = −2/5.</p></div></div>
+<p><strong>Q2.</strong> Show that A(2, −2), B(−2, 1) and C(5, 2) are the vertices of a right isosceles triangle, and find its area.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">AB = √[(−4)² + 3²] = √25 = 5 and AC = √(3² + 4²) = √25 = 5.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">BC = √(7² + 1²) = √50 = 5√2.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">AB = AC, so the triangle is isosceles; AB² + AC² = 25 + 25 = 50 = BC², so ∠A = 90°.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">Area = ½ × AB × AC = ½ × 5 × 5 = 12.5 square units.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>By the distance formula, AB = √[(−2 − 2)² + (1 + 2)²] = √25 = 5, AC = √[(5 − 2)² + (2 + 2)²] = √25 = 5 and BC = √[(5 + 2)² + (2 − 1)²] = √50. Since AB = AC, the triangle is isosceles. Also AB² + AC² = 25 + 25 = 50 = BC², so by the converse of Pythagoras theorem ∠A = 90°. Hence ABC is a right isosceles triangle. Its legs AB and AC are perpendicular, so its area is ½ × 5 × 5 = 12.5 square units.</p></div></div>
+<h3 id="long-answer-question-5-marks">Long answer question (5 marks)</h3>
+<p><strong>Q3.</strong> A circle passes through the points A(6, −6), B(3, −7) and C(3, 3). Find the coordinates of its centre and its radius. Then decide whether the point D(−2, −2) lies inside, on or outside the circle.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">Let the centre be O(x, y). Then OA = OB = OC, so OA² = OB² = OC².</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">OB² = OC²: (x − 3)² + (y + 7)² = (x − 3)² + (y − 3)², so (y + 7)² = (y − 3)², giving 20y = −40 and y = −2.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">OA² = OB²: (x − 6)² + (y + 6)² = (x − 3)² + (y + 7)² simplifies to 3x + y = 7, so x = 3.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">Radius = OC = √[(3 − 3)² + (3 + 2)²] = 5 units.</span></li><li class="sv-step"><span class="sv-n">5</span><span class="sv-t">OD = √[(−2 − 3)² + (−2 + 2)²] = √25 = 5, which equals the radius.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>Let O(x, y) be the centre. All points of a circle are at the same distance from its centre, so OA² = OB² = OC². From OB² = OC² we get (x − 3)² + (y + 7)² = (x − 3)² + (y − 3)². The x-terms cancel, leaving y² + 14y + 49 = y² − 6y + 9, so 20y = −40 and y = −2.</p><p>From OA² = OB²: (x − 6)² + (y + 6)² = (x − 3)² + (y + 7)². Expanding, x² − 12x + 36 + y² + 12y + 36 = x² − 6x + 9 + y² + 14y + 49, which gives −6x − 2y + 14 = 0, that is 3x + y = 7. Putting y = −2 gives 3x = 9, so x = 3. The centre is O(3, −2).</p><p>The radius is OC = √[(3 − 3)² + (3 − (−2))²] = √25 = 5 units. As a check, OA = √[(6 − 3)² + (−6 + 2)²] = √(9 + 16) = 5 and OB = √[0² + (−7 + 2)²] = 5. For D(−2, −2), OD = √[(−2 − 3)² + (−2 + 2)²] = √25 = 5, which equals the radius. So the centre is (3, −2), the radius is 5 units, and D lies on the circle.</p></div></div>
+<h2 id="practice-questions">Practice questions</h2>
+<ol><li>Find the distance of the point (−6, 8) from the origin. <em>(1 mark)</em></li><li>Find the mid-point of the segment joining (−3, 7) and (5, −1). <em>(1 mark)</em></li><li>The distance between (2, −3) and (k, 5) is 10 units. Find the possible values of k. <em>(2 marks)</em></li><li>Find the ratio in which the x-axis divides the segment joining (2, −3) and (5, 6), and the point of division. <em>(2 marks)</em></li><li>If P(a/3, 4) is the mid-point of the segment joining A(−6, 5) and B(−2, 3), find a. <em>(2 marks)</em></li><li>Find y if the point A(3, y) is equidistant from P(6, 5) and Q(0, −3). <em>(2 marks)</em></li><li>Show that (7, 10), (−2, 5) and (3, −4) are the vertices of an isosceles right triangle. <em>(3 marks)</em></li><li>Find the point on the x-axis that is equidistant from (−2, 5) and (2, −3). <em>(3 marks)</em></li><li>The vertices of △ABC are A(1, −1), B(−4, 6) and C(−3, −5). (a) Find the mid-point D of BC. (b) Find the point G on the median AD with AG : GD = 2 : 1. (c) Show that G = ( (x₁ + x₂ + x₃)/3 , (y₁ + y₂ + y₃)/3 ) for these vertices. <em>(5 marks)</em></li><li><strong>Case study.</strong> On a town map drawn on a grid (1 unit = 100 m), the school is at S(2, 3) and the library at L(8, 11). (a) How far apart are the school and the library, in metres? (b) A bus stop B lies on SL with SB : BL = 1 : 3. Find its coordinates. (c) A café is at C(5, 7). Is it exactly halfway between the school and the library? <em>(4 marks)</em></li></ol>
+<h3 id="answers">Answers</h3>
+<ol><li>√(36 + 64) = √100 = <strong>10 units</strong>.</li><li>( (−3 + 5)/2 , (7 − 1)/2 ) = <strong>(1, 3)</strong>.</li><li>(k − 2)² + 8² = 100, so (k − 2)² = 36, k − 2 = ±6: <strong>k = 8 or k = −4</strong>.</li><li>Ratio k : 1, y-coordinate (6k − 3)/(k + 1) = 0 gives k = 1/2: ratio <strong>1 : 2</strong>. Point: ( (1 × 5 + 2 × 2)/3 , 0 ) = <strong>(3, 0)</strong>.</li><li>Mid-point of AB = (−4, 4), so a/3 = −4 and <strong>a = −12</strong>.</li><li>3² + (y − 5)² = 3² + (y + 3)² gives −10y + 25 = 6y + 9, so 16y = 16 and <strong>y = 1</strong>.</li><li>AB² = 81 + 25 = 106, BC² = 25 + 81 = 106, AC² = 16 + 196 = 212. AB = BC (isosceles) and AB² + BC² = 212 = AC², so ∠B = 90°.</li><li>Point (x, 0): (x + 2)² + 25 = (x − 2)² + 9 gives 8x = −16, x = −2. Point <strong>(−2, 0)</strong> (both distances 5).</li><li>(a) D = ( (−4 − 3)/2 , (6 − 5)/2 ) = <strong>(−7/2, 1/2)</strong>. (b) G = ( (2 × (−7/2) + 1)/3 , (2 × ½ − 1)/3 ) = <strong>(−2, 0)</strong>. (c) (1 − 4 − 3)/3 = −2 and (−1 + 6 − 5)/3 = 0, so G = (−2, 0) agrees. (This point is the centroid.)</li><li>(a) SL = √(6² + 8²) = 10 units = <strong>1000 m (1 km)</strong>. (b) B = ( (1 × 8 + 3 × 2)/4 , (1 × 11 + 3 × 3)/4 ) = <strong>(3.5, 5)</strong>. (c) Mid-point of SL = ( (2 + 8)/2 , (3 + 11)/2 ) = (5, 7), so <strong>yes</strong>, the café is exactly halfway.</li></ol>
+    </div></div>
+  </div>
+  <div class="wrap"><aside class="safe" role="note" aria-label="Important: please read"><p class="safe-h">🛡️ Please read before you study</p><ul><li><span aria-hidden="true">📘</span> For study only. These notes are prepared with the help of AI and checked, but they can still contain mistakes. Confirm important facts with your textbook, official sources and teachers. Always check the current CBSE syllabus for your session and follow your NCERT textbook and teachers.</li><li><span aria-hidden="true">🏛️</span> Aarambh is an independent, free library. It is not connected with or approved by CBSE, NCERT, UPSC, NTA, NMC, BCI, any university or any exam board.</li></ul><p class="safe-f">Found an error? <a class="lnk btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2010%20Mathematics%20%2F%20Chapter%207%20Coordinate%20Geometry.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a> · Read the full <a href="../../../terms/">Terms of use and disclaimer</a>.</p></aside></div>
+  <div class="wrap ch-end">
+    <button class="btn ch-done" type="button" data-done data-key="c10-maths/coordinate-geometry" data-subj="c10-maths" data-title="Coordinate Geometry" data-sub="Class 10 Mathematics">✓ Mark this chapter as done</button>
+    <p class="ch-report">Spotted an error in this chapter? <a class="lnk btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2010%20Mathematics%20%2F%20Chapter%207%20Coordinate%20Geometry.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a> and it will be checked and fixed.</p>
+  </div>
+  <div class="wrap"><nav class="pn" aria-label="Chapters"><a class="pn-prev" href="../../../subjects/c10-maths/triangles/"><span>Chapter 6</span>Triangles</a><a class="pn-next" href="../../../subjects/c10-maths/introduction-to-trigonometry/"><span>Chapter 8</span>Introduction to Trigonometry</a></nav></div>
+</article>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p class="foot-name">Aarambh</p>
+    <p>Notes for school, UPSC, law, MBBS and personality development. Free to read, download and share for study.</p>
+    <p class="foot-links"><a href="../../../about/">About</a><a href="../../../privacy/">Privacy policy</a><a href="../../../terms/">Terms and disclaimer</a><a href="../../../feedback/">Feedback</a></p>
+    <p class="foot-small">Aarambh is an independent study resource. It is not affiliated with the Union Public Service Commission (UPSC), any government body, or any university.</p>
+    <p class="foot-small">Notes are prepared for exam revision. Check figures, dates and sections against your standard textbooks and the current syllabus before relying on them. MBBS notes are for exam study, not medical advice.</p>
+  </div>
+</footer>
+<script src="../../../assets/site.js?v=da087dc71c" defer></script>
+<script src="../../../assets/quiz.js?v=da087dc71c" defer></script>
+<script src="../../../assets/anim.js?v=da087dc71c" defer></script>
+<script src="../../../assets/level.js?v=da087dc71c" defer></script>
+<script src="../../../assets/solve.js?v=da087dc71c" defer></script>
+<script src="../../../assets/progress.js?v=da087dc71c" defer></script>
+<script src="../../../assets/ticker.js?v=da087dc71c" defer></script>
+<script src="../../../assets/mindmap.js?v=da087dc71c" defer></script>
+<script src="../../../assets/scenes.js?v=da087dc71c" defer></script>
+
+</body>
+</html>
