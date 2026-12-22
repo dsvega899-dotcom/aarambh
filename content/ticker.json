@@ -31,15 +31,9 @@
   },
   {
     "kind": "news",
-    "text": "CLAT 2027 results are out. The grievance window for totalling and exam-centre issues closes on 24 December, 5 PM",
+    "text": "CLAT 2027: UG counselling is on hold while the Delhi High Court hears result challenges · next hearing 7 January · result grievances close 24 December",
     "url": "https://consortiumofnlus.ac.in/",
-    "until": "2026-12-24"
-  },
-  {
-    "kind": "news",
-    "text": "NTA: Joint CSIR UGC NET December exams on 22 and 27 December",
-    "url": "https://www.nta.ac.in/",
-    "until": "2026-12-27"
+    "until": "2027-01-07"
   },
   {
     "kind": "news",
@@ -49,9 +43,9 @@
   },
   {
     "kind": "news",
-    "text": "CBSE Class 10 and 12 board exams begin 16 February 2027 · Class 10 gets an optional second exam in May",
-    "url": "boards/",
-    "until": "2027-02-16"
+    "text": "CBSE boards from 16 Feb 2027 · Class 10: Maths 17 Feb, Science 22 Feb, Social Science 8 Mar · Class 12: Physics 16 Feb, Chemistry 27 Feb, Maths 9 Mar",
+    "url": "https://www.cbse.gov.in/",
+    "until": "2027-01-21"
   },
   {
     "kind": "news",

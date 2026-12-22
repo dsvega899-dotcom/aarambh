@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-23",
+  "title": "Mixed GS: Medieval History, Science & Tech, World History, IR, Law",
+  "questions": [
+    {"q": "Who founded the Khalji dynasty of the Delhi Sultanate in 1290?",
+     "options": ["Alauddin Khalji", "Jalaluddin Khalji", "Qutbuddin Aibak", "Ghiyasuddin Tughlaq"],
+     "answer": 1, "subject": "medieval-history",
+     "explain": "Jalaluddin Firuz Khalji founded the Khalji dynasty in 1290. His nephew Alauddin Khalji succeeded him in 1296; Aibak founded the Mamluk (Slave) dynasty and Ghiyasuddin the Tughlaq dynasty."},
+    {"q": "Aditya-L1, launched by ISRO in 2023, is India's first mission to study which body?",
+     "options": ["The Moon", "Mars", "The Sun", "Venus"],
+     "answer": 2, "subject": "science-technology",
+     "explain": "Aditya-L1 is India's first solar observatory in space. It studies the Sun from a halo orbit around Lagrange point L1, about 1.5 million km from Earth."},
+    {"q": "The French Revolution began in which year?",
+     "options": ["1776", "1789", "1815", "1848"],
+     "answer": 1, "subject": "world-history",
+     "explain": "It began in 1789; the storming of the Bastille on 14 July 1789 is its symbol. 1776 is the American Declaration of Independence and 1815 the Battle of Waterloo."},
+    {"q": "Where is the headquarters of the International Court of Justice (ICJ)?",
+     "options": ["Geneva", "New York", "The Hague", "Vienna"],
+     "answer": 2, "subject": "international-relations",
+     "explain": "The ICJ, the main judicial organ of the United Nations, sits in the Peace Palace at The Hague, Netherlands. It is the only one of the six main UN organs not based in New York."},
+    {"q": "Under Article 124 of the Constitution, who appoints the judges of the Supreme Court of India?",
+     "options": ["The Prime Minister", "The President", "Parliament", "The Chief Justice of India"],
+     "answer": 1, "subject": "law-legal-gk",
+     "explain": "Article 124(2) says every Supreme Court judge is appointed by the President. In practice the President acts on the recommendation of the collegium led by the Chief Justice."}
+  ]
+}
