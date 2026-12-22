@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 250" font-family="Arial, sans-serif" font-size="10">
+<rect width="560" height="250" fill="#fff"/>
+<text x="280" y="20" text-anchor="middle" font-size="14" font-weight="bold">Pakistan: civilian and military rule since 1947</text>
+<text x="20" y="58" font-weight="bold" fill="#2f9e44">Civilian</text>
+<text x="20" y="168" font-weight="bold" fill="#c92a2a">Military</text>
+<line x1="20" y1="112" x2="545" y2="112" stroke="#495057" stroke-width="1.5"/>
+<g font-size="9" text-anchor="middle" fill="#495057"><text x="40" y="126">1947</text><text x="110" y="126">1958</text><text x="196" y="126">1971</text><text x="236" y="126">1977</text><text x="320" y="126">1988</text><text x="395" y="126">1999</text><text x="460" y="126">2008</text><text x="530" y="126">today</text></g>
+<g text-anchor="middle">
+<rect x="22" y="66" width="86" height="40" fill="#ebfbee" stroke="#2f9e44"/><text x="65" y="82">civilian rule;</text><text x="65" y="95">1956 constitution</text>
+<rect x="110" y="132" width="86" height="56" fill="#fff5f5" stroke="#c92a2a"/><text x="153" y="148">Gen. Ayub Khan</text><text x="153" y="161">(1958), then</text><text x="153" y="174">Gen. Yahya Khan</text>
+<rect x="196" y="66" width="40" height="40" fill="#ebfbee" stroke="#2f9e44"/><text x="216" y="82">Z.A.</text><text x="216" y="95">Bhutto</text>
+<rect x="236" y="132" width="84" height="56" fill="#fff5f5" stroke="#c92a2a"/><text x="278" y="148">Gen. Zia-ul-Haq</text><text x="278" y="161">(1977); pro-</text><text x="278" y="174">democracy stir 1982</text>
+<rect x="320" y="66" width="75" height="40" fill="#ebfbee" stroke="#2f9e44"/><text x="357" y="82">Benazir Bhutto,</text><text x="357" y="95">Nawaz Sharif</text>
+<rect x="395" y="132" width="65" height="56" fill="#fff5f5" stroke="#c92a2a"/><text x="427" y="148">Gen.</text><text x="427" y="161">Musharraf;</text><text x="427" y="174">President 2001</text>
+<rect x="460" y="66" width="85" height="40" fill="#ebfbee" stroke="#2f9e44"/><text x="502" y="82">elected leaders;</text><text x="502" y="95">army still strong</text>
+</g>
+<text x="196" y="208" text-anchor="middle" font-size="9" fill="#c92a2a">1971: war with India; East Pakistan becomes Bangladesh</text>
+<text x="280" y="232" text-anchor="middle" font-size="9" fill="#495057">Why democracy is weak: power of army, clergy and landlords · conflict with India · Western support for military rulers</text>
+</svg>

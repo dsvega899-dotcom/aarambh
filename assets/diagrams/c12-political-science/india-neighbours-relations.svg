@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" font-family="Arial, sans-serif" font-size="9">
+<rect width="560" height="300" fill="#fff"/>
+<text x="280" y="18" text-anchor="middle" font-size="14" font-weight="bold">India and its neighbours: cooperation and friction</text>
+<g stroke="#adb5bd" stroke-width="1.5"><line x1="280" y1="160" x2="95" y2="70"/><line x1="280" y1="160" x2="280" y2="62"/><line x1="280" y1="160" x2="465" y2="70"/><line x1="280" y1="160" x2="95" y2="245"/><line x1="280" y1="160" x2="280" y2="255"/><line x1="280" y1="160" x2="465" y2="245"/></g>
+<circle cx="280" cy="160" r="34" fill="#1864ab"/><text x="280" y="164" text-anchor="middle" font-size="13" font-weight="bold" fill="#fff">India</text>
+<g text-anchor="middle">
+<rect x="10" y="32" width="170" height="70" rx="6" fill="#fff5f5" stroke="#c92a2a"/><text x="95" y="47" font-size="11" font-weight="bold">Pakistan</text><text x="95" y="61" fill="#c92a2a">− Kashmir, Siachen, terrorism,</text><text x="95" y="73" fill="#c92a2a">arms race, Sir Creek</text><text x="95" y="87" fill="#2f9e44">+ Indus Waters Treaty 1960,</text><text x="95" y="98" fill="#2f9e44">CBMs, bus routes</text>
+<rect x="195" y="28" width="170" height="54" rx="6" fill="#f8f9fa" stroke="#868e96"/><text x="280" y="43" font-size="11" font-weight="bold">Nepal</text><text x="280" y="57" fill="#2f9e44">+ open border: no visa or passport</text><text x="280" y="70" fill="#c92a2a">− ties with China, rivers, sea access</text>
+<rect x="380" y="32" width="170" height="70" rx="6" fill="#f8f9fa" stroke="#868e96"/><text x="465" y="47" font-size="11" font-weight="bold">Bangladesh</text><text x="465" y="61" fill="#c92a2a">− Ganga/Brahmaputra waters,</text><text x="465" y="73" fill="#c92a2a">migration, transit, gas</text><text x="465" y="87" fill="#2f9e44">+ trade, Act East, disasters,</text><text x="465" y="98" fill="#2f9e44">enclaves swapped 2015</text>
+<rect x="10" y="218" width="170" height="58" rx="6" fill="#ebfbee" stroke="#2f9e44"/><text x="95" y="233" font-size="11" font-weight="bold">Bhutan</text><text x="95" y="247" fill="#2f9e44">+ flushed out NE militants;</text><text x="95" y="260" fill="#2f9e44">hydropower; India its biggest</text><text x="95" y="271" fill="#2f9e44">source of development aid</text>
+<rect x="195" y="230" width="170" height="58" rx="6" fill="#f8f9fa" stroke="#868e96"/><text x="280" y="245" font-size="11" font-weight="bold">Sri Lanka</text><text x="280" y="259" fill="#c92a2a">− Tamil issue; IPKF 1987–90</text><text x="280" y="272" fill="#2f9e44">+ FTA 1998; tsunami help;</text><text x="280" y="283" fill="#2f9e44">now disengagement policy</text>
+<rect x="380" y="218" width="170" height="58" rx="6" fill="#ebfbee" stroke="#2f9e44"/><text x="465" y="233" font-size="11" font-weight="bold">Maldives</text><text x="465" y="247" fill="#2f9e44">+ 1988: India foils attack</text><text x="465" y="260" fill="#2f9e44">by mercenaries; aid for</text><text x="465" y="271" fill="#2f9e44">tourism and fisheries</text>
+</g>
+<text x="280" y="214" text-anchor="middle" fill="#495057">+ cooperation   − friction</text>
+</svg>
