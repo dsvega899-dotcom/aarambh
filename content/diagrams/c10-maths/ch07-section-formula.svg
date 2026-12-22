@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="260" fill="#fff"/>
+<line x1="30" y1="235" x2="505" y2="235" stroke="#495057" stroke-width="1.5"/>
+<line x1="50" y1="252" x2="50" y2="8" stroke="#495057" stroke-width="1.5"/>
+<text x="494" y="252" fill="#495057">X</text>
+<text x="58" y="18" fill="#495057">Y</text>
+<text x="34" y="252" fill="#495057">O</text>
+<line x1="80" y1="205" x2="80" y2="235" stroke="#868e96" stroke-dasharray="4 3"/>
+<line x1="200" y1="145" x2="200" y2="235" stroke="#868e96" stroke-dasharray="4 3"/>
+<line x1="440" y1="25" x2="440" y2="235" stroke="#868e96" stroke-dasharray="4 3"/>
+<line x1="80" y1="205" x2="200" y2="205" stroke="#2f9e44" stroke-width="2"/>
+<line x1="200" y1="205" x2="200" y2="145" stroke="#2f9e44" stroke-width="2"/>
+<line x1="200" y1="145" x2="440" y2="145" stroke="#e03131" stroke-width="2"/>
+<line x1="440" y1="145" x2="440" y2="25" stroke="#e03131" stroke-width="2"/>
+<line x1="80" y1="205" x2="440" y2="25" stroke="#1c7ed6" stroke-width="3"/>
+<path d="M190,205 L190,195 L200,195" fill="none" stroke="#495057" stroke-width="1.3"/>
+<path d="M430,145 L430,135 L440,135" fill="none" stroke="#495057" stroke-width="1.3"/>
+<circle cx="80" cy="205" r="4" fill="#1c7ed6"/>
+<circle cx="200" cy="145" r="4" fill="#e03131"/>
+<circle cx="440" cy="25" r="4" fill="#1c7ed6"/>
+<text x="56" y="226" fill="#1c7ed6" font-weight="bold">A(x₁, y₁)</text>
+<text x="150" y="138" fill="#e03131" font-weight="bold">P(x, y)</text>
+<text x="400" y="18" fill="#1c7ed6" font-weight="bold">B(x₂, y₂)</text>
+<text x="124" y="164" fill="#1c7ed6" font-weight="bold">m₁</text>
+<text x="300" y="82" fill="#1c7ed6" font-weight="bold">m₂</text>
+<text x="205" y="212" fill="#495057">Q</text>
+<text x="446" y="150" fill="#495057">C</text>
+<text x="74" y="252" fill="#495057">R</text>
+<text x="194" y="252" fill="#495057">S</text>
+<text x="434" y="252" fill="#495057">T</text>
+<text x="124" y="200" fill="#2f9e44" font-size="13">x − x₁</text>
+<text x="206" y="180" fill="#2f9e44" font-size="13">y − y₁</text>
+<text x="290" y="163" fill="#e03131" font-size="13">x₂ − x</text>
+<text x="448" y="90" fill="#e03131" font-size="13">y₂ − y</text>
+</svg>
