@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" font-family="Arial, sans-serif">
+<rect width="560" height="280" fill="#ffffff"/>
+<text x="280" y="24" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">Human–nature relationship: three approaches</text>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs>
+<line x1="40" y1="60" x2="520" y2="60" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<line x1="520" y1="60" x2="40" y2="60" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<text x="40" y="50" font-size="11" fill="#555">Nature dominates</text>
+<text x="520" y="50" text-anchor="end" font-size="11" fill="#555">Humans dominate</text>
+<rect x="20" y="80" width="160" height="180" rx="8" fill="#e8f4ea" stroke="#2f7d3b"/>
+<text x="100" y="104" text-anchor="middle" font-size="13" font-weight="bold" fill="#2f7d3b">Environmental</text>
+<text x="100" y="120" text-anchor="middle" font-size="13" font-weight="bold" fill="#2f7d3b">determinism</text>
+<text x="100" y="144" text-anchor="middle" font-size="11" fill="#222">Naturalisation of humans</text>
+<text x="100" y="164" text-anchor="middle" font-size="11" fill="#222">Low technology</text>
+<text x="100" y="182" text-anchor="middle" font-size="11" fill="#222">Fear and worship of</text>
+<text x="100" y="198" text-anchor="middle" font-size="11" fill="#222">"Mother Nature"</text>
+<text x="100" y="222" text-anchor="middle" font-size="11" fill="#222">Absolute necessity</text>
+<text x="100" y="246" text-anchor="middle" font-size="11" font-style="italic" fill="#2f7d3b">e.g. Benda, Abujh Maad</text>
+<rect x="200" y="80" width="160" height="180" rx="8" fill="#fff6e0" stroke="#b7791f"/>
+<text x="280" y="104" text-anchor="middle" font-size="13" font-weight="bold" fill="#b7791f">Neo-determinism</text>
+<text x="280" y="120" text-anchor="middle" font-size="11" fill="#222">Griffith Taylor</text>
+<text x="280" y="138" text-anchor="middle" font-size="11" fill="#222">"Stop and go determinism"</text>
+<rect x="262" y="146" width="36" height="76" rx="6" fill="#333"/>
+<circle cx="280" cy="160" r="9" fill="#e03131"/>
+<circle cx="280" cy="184" r="9" fill="#f2b705"/>
+<circle cx="280" cy="208" r="9" fill="#2f9e44"/>
+<text x="280" y="240" text-anchor="middle" font-size="11" fill="#222">Develop within</text>
+<text x="280" y="254" text-anchor="middle" font-size="11" fill="#222">nature's limits</text>
+<rect x="380" y="80" width="160" height="180" rx="8" fill="#e7f0fb" stroke="#1c5fa8"/>
+<text x="460" y="104" text-anchor="middle" font-size="13" font-weight="bold" fill="#1c5fa8">Possibilism</text>
+<text x="460" y="128" text-anchor="middle" font-size="11" fill="#222">Humanisation of nature</text>
+<text x="460" y="148" text-anchor="middle" font-size="11" fill="#222">High technology</text>
+<text x="460" y="166" text-anchor="middle" font-size="11" fill="#222">Nature offers</text>
+<text x="460" y="182" text-anchor="middle" font-size="11" fill="#222">opportunities; humans</text>
+<text x="460" y="198" text-anchor="middle" font-size="11" fill="#222">use them</text>
+<text x="460" y="222" text-anchor="middle" font-size="11" fill="#222">Freedom of choice</text>
+<text x="460" y="246" text-anchor="middle" font-size="11" font-style="italic" fill="#1c5fa8">e.g. Kari, Trondheim</text>
+</svg>

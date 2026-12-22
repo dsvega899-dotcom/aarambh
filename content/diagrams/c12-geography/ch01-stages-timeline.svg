@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" font-family="Arial, sans-serif">
+<rect width="600" height="300" fill="#ffffff"/>
+<text x="300" y="24" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">Broad stages of human geography (Table 1.1)</text>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b7285"/></marker></defs>
+<line x1="20" y1="150" x2="585" y2="150" stroke="#0b7285" stroke-width="3" marker-end="url(#a)"/>
+<g font-size="11" fill="#222" text-anchor="middle">
+<circle cx="60" cy="150" r="7" fill="#0b7285"/>
+<text x="60" y="122" font-weight="bold">Early colonial</text>
+<rect x="8" y="58" width="104" height="48" rx="6" fill="#e3f4f6" stroke="#0b7285"/>
+<text x="60" y="78">Exploration and</text><text x="60" y="94">description</text>
+<circle cx="155" cy="150" r="7" fill="#0b7285"/>
+<text x="155" y="176" font-weight="bold">Later colonial</text>
+<rect x="103" y="188" width="104" height="48" rx="6" fill="#e3f4f6" stroke="#0b7285"/>
+<text x="155" y="208">Regional</text><text x="155" y="224">analysis</text>
+<circle cx="250" cy="150" r="7" fill="#0b7285"/>
+<text x="250" y="122" font-weight="bold">1930s–inter-war</text>
+<rect x="198" y="58" width="104" height="48" rx="6" fill="#e3f4f6" stroke="#0b7285"/>
+<text x="250" y="78">Areal</text><text x="250" y="94">differentiation</text>
+<circle cx="345" cy="150" r="7" fill="#0b7285"/>
+<text x="345" y="176" font-weight="bold">Late 1950s–late 1960s</text>
+<rect x="290" y="188" width="110" height="62" rx="6" fill="#e3f4f6" stroke="#0b7285"/>
+<text x="345" y="208">Spatial organisation</text><text x="345" y="224">(quantitative</text><text x="345" y="240">revolution)</text>
+<circle cx="440" cy="150" r="7" fill="#0b7285"/>
+<text x="440" y="122" font-weight="bold">1970s</text>
+<rect x="385" y="42" width="110" height="64" rx="6" fill="#e3f4f6" stroke="#0b7285"/>
+<text x="440" y="62">Humanistic,</text><text x="440" y="78">radical and</text><text x="440" y="94">behavioural schools</text>
+<circle cx="535" cy="150" r="7" fill="#0b7285"/>
+<text x="535" y="176" font-weight="bold">1990s</text>
+<rect x="483" y="188" width="104" height="48" rx="6" fill="#e3f4f6" stroke="#0b7285"/>
+<text x="535" y="208">Post-modernism</text><text x="535" y="224">(local context)</text>
+</g>
+<text x="300" y="285" text-anchor="middle" font-size="11" fill="#555">Approaches changed over time; the concern (human–environment interaction) stayed the same.</text>
+</svg>
