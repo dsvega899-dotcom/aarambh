@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+<rect x="0" y="0" width="520" height="260" fill="#ffffff"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#555"/></marker></defs>
+<rect x="180" y="8" width="160" height="28" rx="5" fill="#2f6f4f"/>
+<text x="260" y="27" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff">Types of farming in India</text>
+<line x1="230" y1="36" x2="90" y2="60" stroke="#555" marker-end="url(#a)"/>
+<line x1="260" y1="36" x2="260" y2="60" stroke="#555" marker-end="url(#a)"/>
+<line x1="290" y1="36" x2="430" y2="60" stroke="#555" marker-end="url(#a)"/>
+<rect x="10" y="62" width="160" height="110" rx="5" fill="#eef6ee" stroke="#4f9a4e"/>
+<text x="90" y="80" font-size="11" font-weight="bold" text-anchor="middle" fill="#222">Primitive subsistence</text>
+<g font-size="10" fill="#333"><text x="18" y="98">Slash and burn on small</text><text x="18" y="112">patches; hoe, dao, digging</text><text x="18" y="126">sticks; family labour.</text><text x="18" y="140">Depends on monsoon and</text><text x="18" y="154">natural fertility. Jhumming</text><text x="18" y="168">in the north-east.</text></g>
+<rect x="180" y="62" width="160" height="110" rx="5" fill="#eef3fb" stroke="#6a8fc7"/>
+<text x="260" y="80" font-size="11" font-weight="bold" text-anchor="middle" fill="#222">Intensive subsistence</text>
+<g font-size="10" fill="#333"><text x="188" y="98">Where population pressure</text><text x="188" y="112">on land is high. Labour-</text><text x="188" y="126">intensive; heavy biochemical</text><text x="188" y="140">inputs and irrigation. Small</text><text x="188" y="154">holdings from the right of</text><text x="188" y="168">inheritance.</text></g>
+<rect x="350" y="62" width="160" height="110" rx="5" fill="#fdf3e2" stroke="#e0a030"/>
+<text x="430" y="80" font-size="11" font-weight="bold" text-anchor="middle" fill="#222">Commercial</text>
+<g font-size="10" fill="#333"><text x="358" y="98">High doses of modern inputs:</text><text x="358" y="112">HYV seeds, chemical</text><text x="358" y="126">fertilisers, insecticides,</text><text x="358" y="140">pesticides. Rice: commercial</text><text x="358" y="154">in Punjab and Haryana, but</text><text x="358" y="168">subsistence in Odisha.</text></g>
+<line x1="430" y1="172" x2="430" y2="186" stroke="#555" marker-end="url(#a)"/>
+<rect x="250" y="188" width="260" height="68" rx="5" fill="#fbeaea" stroke="#c06060"/>
+<text x="380" y="205" font-size="11" font-weight="bold" text-anchor="middle" fill="#222">Plantation (a kind of commercial farming)</text>
+<g font-size="10" fill="#333"><text x="258" y="221">One crop on a large area; capital-intensive; migrant</text><text x="258" y="235">labour; produce is industrial raw material. Tea, coffee,</text><text x="258" y="249">rubber, sugarcane, banana.</text></g>
+<text x="10" y="200" font-size="10" fill="#555">Left to right: rising use of</text>
+<text x="10" y="214" font-size="10" fill="#555">modern inputs and capital,</text>
+<text x="10" y="228" font-size="10" fill="#555">and more output for the market.</text>
+</svg>

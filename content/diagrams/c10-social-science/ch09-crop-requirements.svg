@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+<rect x="0" y="0" width="520" height="260" fill="#ffffff"/>
+<text x="260" y="17" font-size="13" font-weight="bold" text-anchor="middle" fill="#222">What major crops need (as given in NCERT)</text>
+<rect x="10" y="26" width="500" height="20" fill="#2f6f4f"/>
+<g font-size="10" font-weight="bold" fill="#fff"><text x="15" y="40">Crop</text><text x="80" y="40">Temperature</text><text x="210" y="40">Rainfall / water</text><text x="340" y="40">Soil and other needs</text></g>
+<g fill="#eef6ee"><rect x="10" y="46" width="500" height="24"/><rect x="10" y="94" width="500" height="24"/><rect x="10" y="142" width="500" height="24"/><rect x="10" y="190" width="500" height="24"/></g>
+<g font-size="10" fill="#222">
+<text x="15" y="62" font-weight="bold">Rice</text><text x="80" y="62">above 25°C, humid</text><text x="210" y="62">above 100 cm</text><text x="340" y="62">plains, coasts, deltas</text>
+<text x="15" y="86" font-weight="bold">Wheat</text><text x="80" y="86">cool; sunny ripening</text><text x="210" y="86">50–75 cm, even spread</text><text x="340" y="86">NW plains, Deccan black soil</text>
+<text x="15" y="110" font-weight="bold">Maize</text><text x="80" y="110">21°C to 27°C</text><text x="210" y="110">kharif (monsoon) crop</text><text x="340" y="110">old alluvial soil</text>
+<text x="15" y="134" font-weight="bold">Sugarcane</text><text x="80" y="134">21–27°C, hot, humid</text><text x="210" y="134">75–100 cm; irrigation</text><text x="340" y="134">variety of soils; manual work</text>
+<text x="15" y="158" font-weight="bold">Tea</text><text x="80" y="158">warm, moist, frost-free</text><text x="210" y="158">frequent even showers</text><text x="340" y="158">deep, well-drained, humus-rich</text>
+<text x="15" y="182" font-weight="bold">Rubber</text><text x="80" y="182">above 25°C</text><text x="210" y="182">above 200 cm</text><text x="340" y="182">moist, humid; equatorial crop</text>
+<text x="15" y="206" font-weight="bold">Cotton</text><text x="80" y="206">high temperature</text><text x="210" y="206">light rain or irrigation</text><text x="340" y="206">black soil; 210 frost-free days</text>
+<text x="15" y="230" font-weight="bold">Jute</text><text x="80" y="230">high temperature</text><text x="210" y="230">grows in flood plains</text><text x="340" y="230">fertile soil renewed every year</text>
+</g>
+<line x1="10" y1="238" x2="510" y2="238" stroke="#999"/>
+<text x="260" y="253" font-size="9" text-anchor="middle" fill="#555">Rubber needs the most rain (over 200 cm); wheat needs only 50–75 cm.</text>
+</svg>
