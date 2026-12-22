@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 270" font-family="Arial, sans-serif" font-size="10">
+<rect width="540" height="270" fill="#fff"/>
+<text x="270" y="20" text-anchor="middle" font-size="14" font-weight="bold">The ASEAN Community (agreed in 2003)</text>
+<polygon points="70,62 270,32 470,62" fill="#e7f5ff" stroke="#1864ab" stroke-width="1.5"/>
+<text x="270" y="56" text-anchor="middle" font-weight="bold">ASEAN Community</text>
+<rect x="70" y="64" width="400" height="10" fill="#1864ab"/>
+<g text-anchor="middle">
+<rect x="85" y="80" width="110" height="130" fill="#f1f3f5" stroke="#868e96"/>
+<text x="140" y="98" font-weight="bold">Security</text><text x="140" y="111" font-weight="bold">Community</text>
+<text x="140" y="130">disputes must not</text><text x="140" y="142">become armed</text><text x="140" y="154">conflict; peace,</text><text x="140" y="166">non-interference,</text><text x="140" y="178">sovereignty</text><text x="140" y="196" fill="#1864ab">ARF (1994)</text>
+<rect x="215" y="80" width="110" height="130" fill="#f1f3f5" stroke="#868e96"/>
+<text x="270" y="98" font-weight="bold">Economic</text><text x="270" y="111" font-weight="bold">Community</text>
+<text x="270" y="130">common market and</text><text x="270" y="142">production base;</text><text x="270" y="154">free trade area;</text><text x="270" y="166">dispute settlement</text><text x="270" y="178">mechanism</text><text x="270" y="196" fill="#1864ab" font-size="9">ASEAN–India FTA 2010</text>
+<rect x="345" y="80" width="110" height="130" fill="#f1f3f5" stroke="#868e96"/>
+<text x="400" y="98" font-weight="bold">Socio-Cultural</text><text x="400" y="111" font-weight="bold">Community</text>
+<text x="400" y="130">education, health,</text><text x="400" y="142">environment,</text><text x="400" y="154">culture; shared</text><text x="400" y="166">ASEAN identity</text>
+</g>
+<rect x="60" y="212" width="420" height="34" fill="#ebfbee" stroke="#2f9e44"/>
+<text x="270" y="227" text-anchor="middle" font-weight="bold">Foundation: the ASEAN Way</text>
+<text x="270" y="240" text-anchor="middle">informal · non-confrontationist · cooperative · respect for national sovereignty</text>
+<text x="270" y="262" text-anchor="middle" font-size="9" fill="#495057">Founded 1967 (Bangkok Declaration): Indonesia, Malaysia, Philippines, Singapore, Thailand</text>
+</svg>

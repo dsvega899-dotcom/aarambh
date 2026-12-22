@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="560" height="260" fill="#fff"/>
+<text x="280" y="20" text-anchor="middle" font-size="14" font-weight="bold">Steps of European integration, 1951–2016</text>
+<line x1="20" y1="130" x2="540" y2="130" stroke="#495057" stroke-width="2"/>
+<polygon points="540,125 550,130 540,135" fill="#495057"/>
+<g fill="#1864ab"><circle cx="45" cy="130" r="5"/><circle cx="110" cy="130" r="5"/><circle cx="175" cy="130" r="5"/><circle cx="240" cy="130" r="5"/><circle cx="305" cy="130" r="5"/><circle cx="370" cy="130" r="5"/><circle cx="435" cy="130" r="5"/><circle cx="510" cy="130" r="6" fill="#c92a2a"/></g>
+<g stroke="#adb5bd"><line x1="45" y1="88" x2="45" y2="125"/><line x1="175" y1="88" x2="175" y2="125"/><line x1="305" y1="88" x2="305" y2="125"/><line x1="435" y1="88" x2="435" y2="125"/><line x1="110" y1="135" x2="110" y2="172"/><line x1="240" y1="135" x2="240" y2="172"/><line x1="370" y1="135" x2="370" y2="172"/><line x1="510" y1="135" x2="510" y2="172"/></g>
+<g text-anchor="middle">
+<rect x="5" y="36" width="80" height="52" rx="5" fill="#e7f5ff" stroke="#1864ab"/><text x="45" y="51" font-weight="bold">1951</text><text x="45" y="64">ECSC: Treaty</text><text x="45" y="76">of Paris (six)</text>
+<rect x="128" y="36" width="94" height="52" rx="5" fill="#e7f5ff" stroke="#1864ab"/><text x="175" y="51" font-weight="bold">1979</text><text x="175" y="64">first direct</text><text x="175" y="76">Parliament vote</text>
+<rect x="258" y="36" width="94" height="52" rx="5" fill="#fff9db" stroke="#f08c00"/><text x="305" y="51" font-weight="bold">2002</text><text x="305" y="64">euro in 12</text><text x="305" y="76">member states</text>
+<rect x="388" y="36" width="94" height="52" rx="5" fill="#e7f5ff" stroke="#1864ab"/><text x="435" y="51" font-weight="bold">2009</text><text x="435" y="64">Lisbon Treaty</text><text x="435" y="76">in force</text>
+<rect x="63" y="172" width="94" height="52" rx="5" fill="#e7f5ff" stroke="#1864ab"/><text x="110" y="187" font-weight="bold">1957</text><text x="110" y="200">Treaties of Rome:</text><text x="110" y="212">EEC + Euratom</text>
+<rect x="193" y="172" width="94" height="52" rx="5" fill="#fff9db" stroke="#f08c00"/><text x="240" y="187" font-weight="bold">1992</text><text x="240" y="200">Maastricht:</text><text x="240" y="212">European Union</text>
+<rect x="323" y="172" width="94" height="52" rx="5" fill="#e7f5ff" stroke="#1864ab"/><text x="370" y="187" font-weight="bold">2004</text><text x="370" y="200">ten new members</text><text x="370" y="212">from the east</text>
+<rect x="460" y="172" width="94" height="52" rx="5" fill="#fff5f5" stroke="#c92a2a"/><text x="507" y="187" font-weight="bold">2016</text><text x="507" y="200">UK votes to leave</text><text x="507" y="212">(51.9%): Brexit</text>
+</g>
+<text x="280" y="250" text-anchor="middle" font-size="9" fill="#495057">Also: OEEC 1948 · Council of Europe 1949 · Nobel Peace Prize 2012 · Croatia 28th member 2013 · UK left in 2020</text>
+</svg>
