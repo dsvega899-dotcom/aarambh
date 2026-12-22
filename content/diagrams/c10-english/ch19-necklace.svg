@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 242" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="520" height="242" fill="#ffffff"/>
+  <text x="260.0" y="24" text-anchor="middle" font-size="14" font-weight="bold" fill="#ae3ec9">The Necklace: one evening, ten years of debt</text>
+  <defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#ae3ec9"/></marker></defs>
+  <rect x="18" y="42" width="150" height="69" rx="7" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.4"/>
+  <text x="92" y="60" text-anchor="middle" font-size="11" font-weight="bold" fill="#ae3ec9">Discontent</text>
+  <text x="92" y="76" text-anchor="middle" font-size="9.5" fill="#333333">Matilda, wife of a</text>
+  <text x="92" y="89" text-anchor="middle" font-size="9.5" fill="#333333">petty clerk, dreams</text>
+  <text x="92" y="102" text-anchor="middle" font-size="9.5" fill="#333333">of luxury</text>
+  <rect x="185" y="42" width="150" height="69" rx="7" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.4"/>
+  <text x="260" y="60" text-anchor="middle" font-size="11" font-weight="bold" fill="#ae3ec9">The ball</text>
+  <text x="260" y="76" text-anchor="middle" font-size="9.5" fill="#333333">dress from husband's</text>
+  <text x="260" y="89" text-anchor="middle" font-size="9.5" fill="#333333">400 francs; borrows</text>
+  <text x="260" y="102" text-anchor="middle" font-size="9.5" fill="#333333">Mme Forestier's diamonds</text>
+  <rect x="352" y="42" width="150" height="69" rx="7" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.4"/>
+  <text x="428" y="60" text-anchor="middle" font-size="11" font-weight="bold" fill="#ae3ec9">The loss</text>
+  <text x="428" y="76" text-anchor="middle" font-size="9.5" fill="#333333">necklace lost after the</text>
+  <text x="428" y="89" text-anchor="middle" font-size="9.5" fill="#333333">ball; replaced for</text>
+  <text x="428" y="102" text-anchor="middle" font-size="9.5" fill="#333333">36,000 francs</text>
+  <rect x="73" y="145" width="150" height="69" rx="7" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.4"/>
+  <text x="148" y="163" text-anchor="middle" font-size="11" font-weight="bold" fill="#ae3ec9">Ten years</text>
+  <text x="148" y="179" text-anchor="middle" font-size="9.5" fill="#333333">garret, hard work,</text>
+  <text x="148" y="192" text-anchor="middle" font-size="9.5" fill="#333333">debts paid; Matilda</text>
+  <text x="148" y="205" text-anchor="middle" font-size="9.5" fill="#333333">grows old and coarse</text>
+  <rect x="297" y="145" width="150" height="69" rx="7" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.4"/>
+  <text x="372" y="163" text-anchor="middle" font-size="11" font-weight="bold" fill="#ae3ec9">The twist</text>
+  <text x="372" y="179" text-anchor="middle" font-size="9.5" fill="#333333">the necklace was</text>
+  <text x="372" y="192" text-anchor="middle" font-size="9.5" fill="#333333">paste, worth at most</text>
+  <text x="372" y="205" text-anchor="middle" font-size="9.5" fill="#333333">500 francs</text>
+  <line x1="170" y1="76" x2="181" y2="76" stroke="#ae3ec9" stroke-width="1.6" marker-end="url(#ah)"/>
+  <line x1="337" y1="76" x2="348" y2="76" stroke="#ae3ec9" stroke-width="1.6" marker-end="url(#ah)"/>
+  <path d="M428 111 L428 128 L148 128 L148 141" fill="none" stroke="#ae3ec9" stroke-width="1.6" marker-end="url(#ah)"/>
+  <line x1="225" y1="180" x2="293" y2="180" stroke="#ae3ec9" stroke-width="1.6" marker-end="url(#ah)"/>
+  <text x="260.0" y="232" text-anchor="middle" font-size="10" font-style="italic" fill="#555555">Pride and fear of the truth cost far more than honesty would have.</text>
+</svg>

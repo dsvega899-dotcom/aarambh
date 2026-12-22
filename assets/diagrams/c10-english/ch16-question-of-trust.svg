@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 242" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="520" height="242" fill="#ffffff"/>
+  <text x="260.0" y="24" text-anchor="middle" font-size="14" font-weight="bold" fill="#ae3ec9">A Question of Trust: the thief who was robbed</text>
+  <defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#ae3ec9"/></marker></defs>
+  <rect x="33" y="42" width="210" height="69" rx="7" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.4"/>
+  <text x="138" y="60" text-anchor="middle" font-size="11" font-weight="bold" fill="#ae3ec9">Horace Danby</text>
+  <text x="138" y="76" text-anchor="middle" font-size="9.5" fill="#333333">50, lock-maker, unmarried;</text>
+  <text x="138" y="89" text-anchor="middle" font-size="9.5" fill="#333333">steals once a year to</text>
+  <text x="138" y="102" text-anchor="middle" font-size="9.5" fill="#333333">buy rare books</text>
+  <rect x="277" y="42" width="210" height="69" rx="7" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.4"/>
+  <text x="382" y="60" text-anchor="middle" font-size="11" font-weight="bold" fill="#ae3ec9">Shotover Grange</text>
+  <text x="382" y="76" text-anchor="middle" font-size="9.5" fill="#333333">family away, servants</text>
+  <text x="382" y="89" text-anchor="middle" font-size="9.5" fill="#333333">at the cinema; he gets</text>
+  <text x="382" y="102" text-anchor="middle" font-size="9.5" fill="#333333">in to reach the safe</text>
+  <rect x="33" y="145" width="210" height="69" rx="7" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.4"/>
+  <text x="138" y="163" text-anchor="middle" font-size="11" font-weight="bold" fill="#ae3ec9">Lady in red</text>
+  <text x="138" y="179" text-anchor="middle" font-size="9.5" fill="#333333">says it is her house; he</text>
+  <text x="138" y="192" text-anchor="middle" font-size="9.5" fill="#333333">sneezes (hay fever); she</text>
+  <text x="138" y="205" text-anchor="middle" font-size="9.5" fill="#333333">asks him to open the safe</text>
+  <rect x="277" y="145" width="210" height="69" rx="7" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.4"/>
+  <text x="382" y="163" text-anchor="middle" font-size="11" font-weight="bold" fill="#ae3ec9">Trapped</text>
+  <text x="382" y="179" text-anchor="middle" font-size="9.5" fill="#333333">opens it without gloves;</text>
+  <text x="382" y="192" text-anchor="middle" font-size="9.5" fill="#333333">she takes the jewels;</text>
+  <text x="382" y="205" text-anchor="middle" font-size="9.5" fill="#333333">his fingerprints jail him</text>
+  <line x1="245" y1="76" x2="273" y2="76" stroke="#ae3ec9" stroke-width="1.6" marker-end="url(#ah)"/>
+  <path d="M382 111 L382 128 L138 128 L138 141" fill="none" stroke="#ae3ec9" stroke-width="1.6" marker-end="url(#ah)"/>
+  <line x1="245" y1="180" x2="273" y2="180" stroke="#ae3ec9" stroke-width="1.6" marker-end="url(#ah)"/>
+  <text x="260.0" y="232" text-anchor="middle" font-size="10" font-style="italic" fill="#555555">He trusted a stranger and was robbed by a cleverer thief.</text>
+</svg>
