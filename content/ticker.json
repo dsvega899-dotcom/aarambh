@@ -1,6 +1,12 @@
 [
   {
     "kind": "new",
+    "text": "New: Class 12 Geography complete · 17 chapters with video solutions + board practice paper",
+    "url": "subjects/c12-geography/",
+    "until": "2026-12-27"
+  },
+  {
+    "kind": "new",
     "text": "New: Class 12 Political Science complete · 15 chapters with video solutions + board practice paper",
     "url": "subjects/c12-political-science/",
     "until": "2026-12-27"

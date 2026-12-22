@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="560" height="320" fill="#ffffff"/>
+  <text x="280" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#0b4f5c">Mineral belts of India (schematic, not a map)</text>
+  <rect x="10" y="36" width="265" height="128" rx="8" fill="#e7f5ff" stroke="#1971c2"/>
+  <text x="142" y="56" text-anchor="middle" font-size="13" font-weight="bold" fill="#1864ab">1. North-Eastern Plateau</text>
+  <text x="20" y="76" font-size="11" fill="#333">Where: Chotanagpur (Jharkhand), Odisha</text>
+  <text x="20" y="91" font-size="11" fill="#333">plateau, West Bengal, parts of Chhattisgarh</text>
+  <text x="20" y="111" font-size="11" fill="#333">Minerals: iron ore, coal, manganese,</text>
+  <text x="20" y="126" font-size="11" fill="#333">bauxite, mica — the greatest variety</text>
+  <text x="20" y="146" font-size="11" fill="#333">Plus: iron ore close to coal (steel plants)</text>
+  <rect x="285" y="36" width="265" height="128" rx="8" fill="#fff4e6" stroke="#e8590c"/>
+  <text x="417" y="56" text-anchor="middle" font-size="13" font-weight="bold" fill="#a33b00">2. South-Western Plateau</text>
+  <text x="295" y="76" font-size="11" fill="#333">Where: Karnataka, Goa, Tamil Nadu</text>
+  <text x="295" y="91" font-size="11" fill="#333">uplands and Kerala</text>
+  <text x="295" y="111" font-size="11" fill="#333">Minerals: high-grade iron ore, manganese,</text>
+  <text x="295" y="126" font-size="11" fill="#333">bauxite, limestone; Kerala: monazite</text>
+  <text x="295" y="146" font-size="11" fill="#333">Lacks coal, except Neyveli lignite (TN)</text>
+  <rect x="10" y="174" width="265" height="110" rx="8" fill="#f4fce3" stroke="#5c940d"/>
+  <text x="142" y="194" text-anchor="middle" font-size="13" font-weight="bold" fill="#365f0a">3. North-Western Region</text>
+  <text x="20" y="214" font-size="11" fill="#333">Where: Aravali in Rajasthan, part of Gujarat</text>
+  <text x="20" y="234" font-size="11" fill="#333">Minerals: copper, zinc; building stone,</text>
+  <text x="20" y="249" font-size="11" fill="#333">gypsum, Fuller's earth, dolomite, limestone</text>
+  <text x="20" y="269" font-size="11" fill="#333">Gujarat: petroleum; Gujarat + Rajasthan: salt</text>
+  <rect x="285" y="174" width="265" height="110" rx="8" fill="#f8f0fc" stroke="#862e9c"/>
+  <text x="417" y="194" text-anchor="middle" font-size="13" font-weight="bold" fill="#5f1d73">Also</text>
+  <text x="295" y="214" font-size="11" fill="#333">Himalayan belt: copper, lead, zinc,</text>
+  <text x="295" y="229" font-size="11" fill="#333">cobalt, tungsten (east and west)</text>
+  <text x="295" y="249" font-size="11" fill="#333">Assam valley: mineral oil</text>
+  <text x="295" y="269" font-size="11" fill="#333">Offshore: Mumbai High (Arabian Sea)</text>
+  <text x="280" y="306" text-anchor="middle" font-size="11" fill="#555">Northern alluvial plains: almost no minerals of economic use</text>
+</svg>

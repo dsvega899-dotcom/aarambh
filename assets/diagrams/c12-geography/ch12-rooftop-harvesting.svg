@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" font-family="Arial, sans-serif">
+<rect width="560" height="300" fill="#ffffff"/>
+<text x="280" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#0b3954">Rooftop rainwater harvesting</text>
+<g stroke="#1c7ed6" stroke-width="1.5">
+<line x1="60" y1="36" x2="52" y2="54"/><line x1="90" y1="36" x2="82" y2="54"/><line x1="120" y1="36" x2="112" y2="54"/><line x1="150" y1="36" x2="142" y2="54"/><line x1="180" y1="36" x2="172" y2="54"/>
+</g>
+<text x="200" y="50" font-size="11" fill="#1c7ed6">rain</text>
+<polygon points="40,90 120,58 200,90" fill="#ffa8a8" stroke="#c92a2a"/>
+<rect x="55" y="90" width="130" height="80" fill="#fff4e6" stroke="#868e96"/>
+<text x="120" y="135" text-anchor="middle" font-size="12" fill="#333">House</text>
+<text x="212" y="76" font-size="11" fill="#333">roof = catchment</text>
+<rect x="196" y="88" width="10" height="110" fill="#adb5bd"/>
+<text x="212" y="110" font-size="11" fill="#333">down-pipe</text>
+<rect x="190" y="198" width="70" height="26" rx="4" fill="#ffe066" stroke="#e67700"/>
+<text x="225" y="215" text-anchor="middle" font-size="11" fill="#333">Filter</text>
+<line x1="260" y1="211" x2="320" y2="170" stroke="#1971c2" stroke-width="2"/>
+<polygon points="314,168 324,166 319,176" fill="#1971c2"/>
+<line x1="260" y1="211" x2="320" y2="240" stroke="#1971c2" stroke-width="2"/>
+<polygon points="314,234 324,242 312,244" fill="#1971c2"/>
+<rect x="326" y="132" width="110" height="60" rx="6" fill="#a5d8ff" stroke="#1864ab"/>
+<text x="381" y="156" text-anchor="middle" font-size="12" font-weight="bold" fill="#0b3954">Storage tank</text>
+<text x="381" y="173" text-anchor="middle" font-size="10" fill="#333">(like a kund / tanka)</text>
+<text x="381" y="186" text-anchor="middle" font-size="10" fill="#333">for use at home</text>
+<rect x="326" y="220" width="110" height="40" rx="6" fill="#d3f9d8" stroke="#2b8a3e"/>
+<text x="381" y="238" text-anchor="middle" font-size="12" font-weight="bold" fill="#0b3954">Recharge pit</text>
+<text x="381" y="252" text-anchor="middle" font-size="10" fill="#333">or old well / borewell</text>
+<line x1="436" y1="240" x2="476" y2="270" stroke="#2b8a3e" stroke-width="2" stroke-dasharray="4 3"/>
+<rect x="20" y="268" width="520" height="24" fill="#e6fcf5" stroke="#087f5b"/>
+<text x="280" y="285" text-anchor="middle" font-size="12" fill="#0b3954">Aquifer (groundwater): water table rises, fluoride and nitrates are diluted</text>
+<text x="450" y="96" font-size="11" fill="#333">Benefits:</text>
+<text x="450" y="112" font-size="10" fill="#333">more water</text>
+<text x="450" y="125" text-anchor="start" font-size="10" fill="#333">less flooding</text>
+<text x="450" y="138" font-size="10" fill="#333">less erosion</text>
+<text x="450" y="151" font-size="10" fill="#333">stops salt intrusion</text>
+</svg>

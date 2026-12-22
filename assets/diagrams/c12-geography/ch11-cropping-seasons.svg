@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 290" width="560" height="290" font-family="Arial, sans-serif">
+<rect x="0" y="0" width="560" height="290" fill="#ffffff"/>
+<text x="280" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#0b3954">Cropping seasons of India (Table 3.2)</text>
+<rect x="10" y="36" width="110" height="34" fill="#0b7285"/><text x="65" y="58" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">Season</text>
+<rect x="120" y="36" width="215" height="34" fill="#0b7285"/><text x="227" y="58" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">Major crops: northern states</text>
+<rect x="335" y="36" width="215" height="34" fill="#0b7285"/><text x="442" y="58" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">Major crops: southern states</text>
+<g font-size="11.5" fill="#212529">
+<rect x="10" y="70" width="110" height="64" fill="#fff4e6" stroke="#ced4da"/><text x="65" y="96" text-anchor="middle" font-weight="bold">Kharif</text><text x="65" y="114" text-anchor="middle" font-size="10.5">June–September</text><text x="65" y="127" text-anchor="middle" font-size="10">(SW monsoon)</text>
+<rect x="120" y="70" width="215" height="64" fill="#fff" stroke="#ced4da"/><text x="128" y="96">Rice, cotton, bajra, maize,</text><text x="128" y="113">jowar, tur</text>
+<rect x="335" y="70" width="215" height="64" fill="#fff" stroke="#ced4da"/><text x="343" y="96">Rice, maize, ragi, jowar,</text><text x="343" y="113">groundnut</text>
+<rect x="10" y="134" width="110" height="64" fill="#e7f5ff" stroke="#ced4da"/><text x="65" y="160" text-anchor="middle" font-weight="bold">Rabi</text><text x="65" y="178" text-anchor="middle" font-size="10.5">October–March</text><text x="65" y="191" text-anchor="middle" font-size="10">(winter)</text>
+<rect x="120" y="134" width="215" height="64" fill="#fff" stroke="#ced4da"/><text x="128" y="160">Wheat, gram, rapeseed and</text><text x="128" y="177">mustard, barley</text>
+<rect x="335" y="134" width="215" height="64" fill="#fff" stroke="#ced4da"/><text x="343" y="160">Rice, maize, ragi, groundnut,</text><text x="343" y="177">jowar</text>
+<rect x="10" y="198" width="110" height="64" fill="#ebfbee" stroke="#ced4da"/><text x="65" y="224" text-anchor="middle" font-weight="bold">Zaid</text><text x="65" y="242" text-anchor="middle" font-size="10.5">April–June</text><text x="65" y="255" text-anchor="middle" font-size="10">(summer, irrigated)</text>
+<rect x="120" y="198" width="215" height="64" fill="#fff" stroke="#ced4da"/><text x="128" y="224">Vegetables, fruits, fodder</text>
+<rect x="335" y="198" width="215" height="64" fill="#fff" stroke="#ced4da"/><text x="343" y="224">Rice, vegetables, fodder</text>
+</g>
+<text x="280" y="281" text-anchor="middle" font-size="10.5" fill="#495057">South India: no distinct seasons — high temperatures allow crops all year where soil moisture is enough.</text>
+</svg>

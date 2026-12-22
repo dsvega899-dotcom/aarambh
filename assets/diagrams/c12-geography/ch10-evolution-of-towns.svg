@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" font-family="Arial, sans-serif">
+<rect width="560" height="300" fill="#ffffff"/>
+<text x="280" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">Evolution of towns in India</text>
+<line x1="20" y1="70" x2="540" y2="70" stroke="#0b7285" stroke-width="3"/>
+<polygon points="540,64 552,70 540,76" fill="#0b7285"/>
+<circle cx="82" cy="70" r="7" fill="#ffffff" stroke="#0b7285" stroke-width="3"/>
+<text x="82" y="52" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">Ancient</text>
+<rect x="20" y="88" width="124" height="196" rx="6" fill="#e3f2f4" stroke="#0b7285"/>
+<text x="82" y="106" text-anchor="middle" font-size="10.5" font-style="italic" fill="#333">2,000+ years old</text>
+<text x="82" y="126" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0b4f5c">Religious and</text>
+<text x="82" y="140" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0b4f5c">cultural centres</text>
+<line x1="30" y1="152" x2="134" y2="152" stroke="#9cc"/>
+<text x="82" y="172" text-anchor="middle" font-size="10.5" fill="#222">Varanasi</text>
+<text x="82" y="190" text-anchor="middle" font-size="10.5" fill="#222">Prayag (Allahabad)</text>
+<text x="82" y="208" text-anchor="middle" font-size="10.5" fill="#222">Pataliputra (Patna)</text>
+<text x="82" y="226" text-anchor="middle" font-size="10.5" fill="#222">Madurai</text>
+<circle cx="214" cy="70" r="7" fill="#ffffff" stroke="#0b7285" stroke-width="3"/>
+<text x="214" y="52" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">Medieval</text>
+<rect x="152" y="88" width="124" height="196" rx="6" fill="#e3f2f4" stroke="#0b7285"/>
+<text x="214" y="106" text-anchor="middle" font-size="10.5" font-style="italic" fill="#333">about 100 towns</text>
+<text x="214" y="126" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0b4f5c">Capitals of kingdoms;</text>
+<text x="214" y="140" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0b4f5c">fort towns on ruins</text>
+<line x1="162" y1="152" x2="266" y2="152" stroke="#9cc"/>
+<text x="214" y="172" text-anchor="middle" font-size="10.5" fill="#222">Delhi, Hyderabad</text>
+<text x="214" y="190" text-anchor="middle" font-size="10.5" fill="#222">Jaipur, Lucknow</text>
+<text x="214" y="208" text-anchor="middle" font-size="10.5" fill="#222">Agra, Nagpur</text>
+<circle cx="346" cy="70" r="7" fill="#ffffff" stroke="#0b7285" stroke-width="3"/>
+<text x="346" y="52" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">Modern (European)</text>
+<rect x="284" y="88" width="124" height="196" rx="6" fill="#e3f2f4" stroke="#0b7285"/>
+<text x="346" y="106" text-anchor="middle" font-size="10.5" font-style="italic" fill="#333">18th century on</text>
+<text x="346" y="126" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0b4f5c">Ports, British nodes,</text>
+<text x="346" y="140" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0b4f5c">hill towns, industry</text>
+<line x1="294" y1="152" x2="398" y2="152" stroke="#9cc"/>
+<text x="346" y="172" text-anchor="middle" font-size="10.5" fill="#222">Surat, Daman, Goa,</text>
+<text x="346" y="190" text-anchor="middle" font-size="10.5" fill="#222">Pondicherry</text>
+<text x="346" y="208" text-anchor="middle" font-size="10.5" fill="#222">Mumbai, Chennai,</text><text x="346" y="226" text-anchor="middle" font-size="10.5" fill="#222">Kolkata</text>
+<text x="346" y="244" text-anchor="middle" font-size="10.5" fill="#222">Jamshedpur (after 1850)</text>
+<circle cx="478" cy="70" r="7" fill="#ffffff" stroke="#0b7285" stroke-width="3"/>
+<text x="478" y="52" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">After 1947</text>
+<rect x="416" y="88" width="124" height="196" rx="6" fill="#e3f2f4" stroke="#0b7285"/>
+<text x="478" y="106" text-anchor="middle" font-size="10.5" font-style="italic" fill="#333">planned growth</text>
+<text x="478" y="126" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0b4f5c">Administrative,</text>
+<text x="478" y="140" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0b4f5c">industrial, satellite</text>
+<line x1="426" y1="152" x2="530" y2="152" stroke="#9cc"/>
+<text x="478" y="172" text-anchor="middle" font-size="9.5" fill="#222">Chandigarh, Gandhinagar</text>
+<text x="478" y="190" text-anchor="middle" font-size="10.5" fill="#222">Bhubaneswar, Dispur</text>
+<text x="478" y="208" text-anchor="middle" font-size="10.5" fill="#222">Durgapur, Bhilai</text>
+<text x="478" y="226" text-anchor="middle" font-size="10.5" fill="#222">Ghaziabad, Gurugram</text><text x="478" y="244" text-anchor="middle" font-size="10.5" fill="#222">(satellite towns)</text>
+<text x="20" y="296" font-size="9.5" fill="#555">Before all these: Harappa and Mohenjodaro (Indus Valley Civilisation).</text>
+</svg>

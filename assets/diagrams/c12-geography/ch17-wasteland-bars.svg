@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 290" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="560" height="290" fill="#ffffff"/>
+  <text x="280" y="24" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a1a1a">Wastelands of India by process (% of geographical area)</text>
+  <text x="280" y="42" text-anchor="middle" font-size="11" fill="#555555">Source: Wasteland Atlas of India, NRSA, 2000</text>
+  <!-- axis: x0 = 200, 20 px per 1% -->
+  <line x1="200" y1="55" x2="200" y2="255" stroke="#333333" stroke-width="1.5"/>
+  <line x1="200" y1="255" x2="560" y2="255" stroke="#333333" stroke-width="1.5"/>
+  <g font-size="10" fill="#555555" text-anchor="middle">
+    <text x="200" y="270">0</text><text x="300" y="270">5</text><text x="400" y="270">10</text><text x="500" y="270">15</text>
+  </g>
+  <g stroke="#dddddd" stroke-width="1">
+    <line x1="300" y1="55" x2="300" y2="255"/><line x1="400" y1="55" x2="400" y2="255"/><line x1="500" y1="55" x2="500" y2="255"/>
+  </g>
+  <g font-size="11" fill="#1a1a1a" text-anchor="end">
+    <text x="194" y="76">Barren and uncultivable</text>
+    <text x="194" y="106">Natural causes</text>
+    <text x="194" y="136">Natural + man-made</text>
+    <text x="194" y="166">Man-made causes</text>
+    <text x="194" y="200" font-weight="bold">Total degraded cultivable</text>
+    <text x="194" y="236" font-weight="bold">Total wasteland</text>
+  </g>
+  <!-- bars: width = value * 20 -->
+  <rect x="200" y="64" width="43.6" height="18" fill="#8d8d8d"/>
+  <rect x="200" y="94" width="48" height="18" fill="#3d7a1f"/>
+  <rect x="200" y="124" width="150.2" height="18" fill="#c77700"/>
+  <rect x="200" y="154" width="117.6" height="18" fill="#b3261e"/>
+  <rect x="200" y="188" width="316" height="18" fill="#0b7285"/>
+  <rect x="200" y="224" width="359.6" height="18" fill="#1c5fa8" opacity="0.85"/>
+  <g font-size="11" font-weight="bold" fill="#1a1a1a">
+    <text x="249" y="77">2.18</text>
+    <text x="254" y="107">2.40</text>
+    <text x="356" y="137">7.51</text>
+    <text x="323" y="167">5.88</text>
+    <text x="508" y="201" text-anchor="end" fill="#ffffff">15.80</text>
+    <text x="552" y="237" text-anchor="end" fill="#ffffff">17.98</text>
+  </g>
+</svg>
