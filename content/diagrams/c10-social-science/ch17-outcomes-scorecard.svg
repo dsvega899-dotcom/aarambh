@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+<rect x="0" y="0" width="520" height="260" fill="#ffffff"/>
+<text x="260" y="16" font-size="13" font-weight="bold" text-anchor="middle" fill="#222222">Outcomes of democracy: what the chapter finds</text>
+<g stroke="#7a7a7a" stroke-width="1">
+<rect x="5" y="24" width="150" height="24" fill="#1f5f99"/><rect x="155" y="24" width="360" height="24" fill="#1f5f99"/>
+<rect x="5" y="48" width="150" height="40" fill="#e7f4ec"/><rect x="155" y="48" width="360" height="40" fill="#e7f4ec"/>
+<rect x="5" y="88" width="150" height="40" fill="#fdf3e1"/><rect x="155" y="88" width="360" height="40" fill="#fdf3e1"/>
+<rect x="5" y="128" width="150" height="40" fill="#fbeeea"/><rect x="155" y="128" width="360" height="40" fill="#fbeeea"/>
+<rect x="5" y="168" width="150" height="40" fill="#e7f4ec"/><rect x="155" y="168" width="360" height="40" fill="#e7f4ec"/>
+<rect x="5" y="208" width="150" height="40" fill="#e7f4ec"/><rect x="155" y="208" width="360" height="40" fill="#e7f4ec"/>
+</g>
+<g font-size="11" font-weight="bold" fill="#ffffff"><text x="12" y="40">Outcome</text><text x="162" y="40">Record of democracies (NCERT's assessment)</text></g>
+<g font-size="11" fill="#1a1a1a">
+<text x="12" y="65" font-weight="bold">Accountable, responsive,</text><text x="12" y="79" font-weight="bold">legitimate government</text>
+<text x="162" y="65">Better than any other form: regular elections, open debate,</text><text x="162" y="79">transparency; weak on fairness, responsiveness and corruption</text>
+<text x="12" y="105" font-weight="bold">Economic growth and</text><text x="12" y="119" font-weight="bold">development</text>
+<text x="162" y="105">Dictatorships grew slightly faster (4.42 vs 3.95 per cent);</text><text x="162" y="119">for poor countries the gap is negligible (4.34 vs 4.28)</text>
+<text x="12" y="145" font-weight="bold">Reduction of inequality</text><text x="12" y="159" font-weight="bold">and poverty</text>
+<text x="162" y="145">Disappointing: political equality, but economic inequality</text><text x="162" y="159">and poverty persist in many democracies</text>
+<text x="12" y="185" font-weight="bold">Accommodation of</text><text x="12" y="199" font-weight="bold">social diversity</text>
+<text x="162" y="185">A definite plus point, if majority works with minorities and</text><text x="162" y="199">majority rule is not rule of one community</text>
+<text x="12" y="225" font-weight="bold">Dignity and freedom</text><text x="12" y="239" font-weight="bold">of citizens</text>
+<text x="162" y="225">Far ahead of other forms: stronger claims for women and</text><text x="162" y="239">disadvantaged castes; complaints show citizens are alert</text>
+</g>
+</svg>
