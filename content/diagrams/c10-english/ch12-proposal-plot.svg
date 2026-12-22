@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 242" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="520" height="242" fill="#ffffff"/>
+  <text x="260.0" y="24" text-anchor="middle" font-size="14" font-weight="bold" fill="#ae3ec9">The Proposal: a proposal lost in quarrels</text>
+  <defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#ae3ec9"/></marker></defs>
+  <rect x="18" y="42" width="150" height="69" rx="7" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.4"/>
+  <text x="92" y="60" text-anchor="middle" font-size="11" font-weight="bold" fill="#ae3ec9">Arrival</text>
+  <text x="92" y="76" text-anchor="middle" font-size="9.5" fill="#333333">Lomov in evening dress;</text>
+  <text x="92" y="89" text-anchor="middle" font-size="9.5" fill="#333333">Chubukov fears a loan,</text>
+  <text x="92" y="102" text-anchor="middle" font-size="9.5" fill="#333333">then rejoices</text>
+  <rect x="185" y="42" width="150" height="69" rx="7" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.4"/>
+  <text x="260" y="60" text-anchor="middle" font-size="11" font-weight="bold" fill="#ae3ec9">Quarrel 1</text>
+  <text x="260" y="76" text-anchor="middle" font-size="9.5" fill="#333333">Oxen Meadows: Lomov's</text>
+  <text x="260" y="89" text-anchor="middle" font-size="9.5" fill="#333333">or Chubukovs'? insults</text>
+  <text x="260" y="102" text-anchor="middle" font-size="9.5" fill="#333333">about families</text>
+  <rect x="352" y="42" width="150" height="69" rx="7" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.4"/>
+  <text x="428" y="60" text-anchor="middle" font-size="11" font-weight="bold" fill="#ae3ec9">The truth</text>
+  <text x="428" y="76" text-anchor="middle" font-size="9.5" fill="#333333">Natalya learns he came</text>
+  <text x="428" y="89" text-anchor="middle" font-size="9.5" fill="#333333">to propose; hysterical:</text>
+  <text x="428" y="102" text-anchor="middle" font-size="9.5" fill="#333333">'Bring him back!'</text>
+  <rect x="73" y="145" width="150" height="69" rx="7" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.4"/>
+  <text x="148" y="163" text-anchor="middle" font-size="11" font-weight="bold" fill="#ae3ec9">Quarrel 2</text>
+  <text x="148" y="179" text-anchor="middle" font-size="9.5" fill="#333333">dogs: Guess versus</text>
+  <text x="148" y="192" text-anchor="middle" font-size="9.5" fill="#333333">Squeezer; Lomov</text>
+  <text x="148" y="205" text-anchor="middle" font-size="9.5" fill="#333333">collapses</text>
+  <rect x="297" y="145" width="150" height="69" rx="7" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.4"/>
+  <text x="372" y="163" text-anchor="middle" font-size="11" font-weight="bold" fill="#ae3ec9">'Bliss'</text>
+  <text x="372" y="179" text-anchor="middle" font-size="9.5" fill="#333333">Chubukov joins their</text>
+  <text x="372" y="192" text-anchor="middle" font-size="9.5" fill="#333333">hands; they quarrel on;</text>
+  <text x="372" y="205" text-anchor="middle" font-size="9.5" fill="#333333">'Champagne!'</text>
+  <line x1="170" y1="76" x2="181" y2="76" stroke="#ae3ec9" stroke-width="1.6" marker-end="url(#ah)"/>
+  <line x1="337" y1="76" x2="348" y2="76" stroke="#ae3ec9" stroke-width="1.6" marker-end="url(#ah)"/>
+  <path d="M428 111 L428 128 L148 128 L148 141" fill="none" stroke="#ae3ec9" stroke-width="1.6" marker-end="url(#ah)"/>
+  <line x1="225" y1="180" x2="293" y2="180" stroke="#ae3ec9" stroke-width="1.6" marker-end="url(#ah)"/>
+  <text x="260.0" y="232" text-anchor="middle" font-size="10" font-style="italic" fill="#555555">A one-act farce by Anton Chekhov: marriage as a property deal among quarrelsome landowners.</text>
+</svg>
