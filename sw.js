@@ -1,6 +1,6 @@
 /* Aarambh offline support. Pages: network first, cached copy when offline.
    Styles, scripts, icons and the search index: cached, refreshed in the background. */
-const CACHE = "aarambh-20261222073833";
+const CACHE = "aarambh-20261222073850";
 const CORE = ["./", "search-index.json", "assets/icons/icon-192.png", "manifest.webmanifest"];
 
 self.addEventListener("install", (e) => {
