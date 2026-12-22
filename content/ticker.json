@@ -73,8 +73,32 @@
   },
   {
     "kind": "soon",
-    "text": "New subjects with full chapters are added every hour",
+    "text": "New subjects with full chapters come every few hours on weekdays",
     "url": "departments/",
     "until": "2027-03-31"
+  },
+  {
+    "kind": "soon",
+    "text": "Class 12 complete chapter-wise notes · all streams by mid-January 2027",
+    "url": "school/",
+    "until": "2027-01-31"
+  },
+  {
+    "kind": "soon",
+    "text": "Class 10 complete chapter-wise notes · by end of January 2027, before the boards",
+    "url": "school/",
+    "until": "2027-02-15"
+  },
+  {
+    "kind": "soon",
+    "text": "Class 9 and Class 11 complete notes · by mid-February 2027 · UPSC by mid-March",
+    "url": "departments/",
+    "until": "2027-03-31"
+  },
+  {
+    "kind": "soon",
+    "text": "Law and MBBS complete notes · by end of April 2027 · Hindi version after that",
+    "url": "departments/",
+    "until": "2027-04-30"
   }
 ]

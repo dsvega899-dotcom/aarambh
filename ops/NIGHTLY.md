@@ -119,5 +119,5 @@ content/ticker.json feeds the TV-style strip under the menu. Each night:
    https:// site (cbse.gov.in, upsc.gov.in, nta.ac.in, consortiumofnlus.ac.in …) or a page on our site. One plain line each, max 150
    characters, no rumours, no politics, no paid coaching promotion. "until": the day the news stops mattering (deadline or exam day),
    at most 30 days ahead.
-3. Keep the "soon" items (Hindi version, notes for students around the world, new subjects every hour) unless the owner says otherwise.
+3. Keep the "soon" items (Hindi version, notes for students around the world, new subjects every few hours on weekdays) unless the owner says otherwise.
 Keep 6–12 items in total.
