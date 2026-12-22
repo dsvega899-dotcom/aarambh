@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 270" font-family="Arial, sans-serif" font-size="10">
+<rect width="560" height="270" fill="#fff"/>
+<text x="280" y="20" text-anchor="middle" font-size="14" font-weight="bold">Globalisation: flows that create worldwide interconnectedness</text>
+<g text-anchor="middle">
+<rect x="10" y="36" width="122" height="46" rx="6" fill="#e7f5ff" stroke="#1864ab"/><text x="71" y="54" font-weight="bold">Ideas</text><text x="71" y="70">internet, media</text>
+<rect x="148" y="36" width="122" height="46" rx="6" fill="#e7f5ff" stroke="#1864ab"/><text x="209" y="54" font-weight="bold">Capital</text><text x="209" y="70">investment abroad</text>
+<rect x="286" y="36" width="122" height="46" rx="6" fill="#e7f5ff" stroke="#1864ab"/><text x="347" y="54" font-weight="bold">Commodities</text><text x="347" y="70">Chinese bicycle</text>
+<rect x="424" y="36" width="126" height="46" rx="6" fill="#fff4e6" stroke="#e8590c"/><text x="487" y="54" font-weight="bold">People</text><text x="487" y="70">slowest: visa limits</text>
+<rect x="150" y="112" width="260" height="42" rx="6" fill="#1864ab"/><text x="280" y="130" fill="#fff" font-weight="bold">Worldwide interconnectedness</text><text x="280" y="145" fill="#fff" font-size="9">driven by technology: telegraph, telephone, microchip</text>
+<rect x="10" y="190" width="172" height="66" rx="6" fill="#f8f9fa" stroke="#868e96"/><text x="96" y="207" font-weight="bold">Political</text><text x="96" y="222">welfare → minimalist state;</text><text x="96" y="235">MNCs; but state stays and</text><text x="96" y="248">gains new tools</text>
+<rect x="194" y="190" width="172" height="66" rx="6" fill="#f8f9fa" stroke="#868e96"/><text x="280" y="207" font-weight="bold">Economic</text><text x="280" y="222">more trade and capital flows;</text><text x="280" y="235">uneven gains; critics vs</text><text x="280" y="248">advocates</text>
+<rect x="378" y="190" width="172" height="66" rx="6" fill="#f8f9fa" stroke="#868e96"/><text x="464" y="207" font-weight="bold">Cultural</text><text x="464" y="222">homogenisation fears</text><text x="464" y="235">(McDonaldisation) and</text><text x="464" y="248">heterogenisation (jeans + kurta)</text>
+</g>
+<g stroke="#495057" stroke-width="1.3"><line x1="71" y1="82" x2="220" y2="110"/><line x1="209" y1="82" x2="250" y2="110"/><line x1="347" y1="82" x2="310" y2="110"/><line x1="487" y1="82" x2="340" y2="110"/><line x1="230" y1="154" x2="96" y2="188"/><line x1="280" y1="154" x2="280" y2="188"/><line x1="330" y1="154" x2="464" y2="188"/></g>
+</svg>
