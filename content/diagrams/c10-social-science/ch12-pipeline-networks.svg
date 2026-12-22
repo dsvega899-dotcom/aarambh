@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+<rect x="0" y="0" width="520" height="260" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker></defs>
+<text x="260" y="18" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#222">Three important pipeline networks of India</text>
+<text x="10" y="40" font-size="11" text-anchor="start" font-weight="bold" fill="#222">1. Oil: upper Assam oil fields to Kanpur (Uttar Pradesh)</text>
+<rect x="26" y="47" width="84" height="24" rx="5" fill="#fde68a" stroke="#555"/>
+<text x="68.0" y="63" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#222">Upper Assam</text>
+<line x1="112" y1="59" x2="132" y2="59" stroke="#444" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="134" y="47" width="72" height="24" rx="5" fill="#fde68a" stroke="#555"/>
+<text x="170.0" y="63" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#222">Guwahati</text>
+<line x1="208" y1="59" x2="228" y2="59" stroke="#444" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="230" y="47" width="72" height="24" rx="5" fill="#fde68a" stroke="#555"/>
+<text x="266.0" y="63" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#222">Barauni</text>
+<line x1="304" y1="59" x2="324" y2="59" stroke="#444" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="326" y="47" width="72" height="24" rx="5" fill="#fde68a" stroke="#555"/>
+<text x="362.0" y="63" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#222">Prayagraj</text>
+<line x1="400" y1="59" x2="420" y2="59" stroke="#444" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="422" y="47" width="72" height="24" rx="5" fill="#fde68a" stroke="#555"/>
+<text x="458.0" y="63" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#222">Kanpur</text>
+<text x="10" y="88" font-size="10" text-anchor="start" font-weight="normal" fill="#222">Branches: Barauni to Haldia via Rajbandh; Rajbandh to Maurigram; Guwahati to Siliguri</text>
+<text x="10" y="114" font-size="11" text-anchor="start" font-weight="bold" fill="#222">2. Oil: Salaya (Gujarat) to Jalandhar (Punjab)</text>
+<rect x="12" y="121" width="66" height="24" rx="5" fill="#fde68a" stroke="#555"/>
+<text x="45.0" y="137" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#222">Salaya</text>
+<line x1="80" y1="133" x2="96" y2="133" stroke="#444" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="98" y="121" width="66" height="24" rx="5" fill="#fde68a" stroke="#555"/>
+<text x="131.0" y="137" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#222">Viramgam</text>
+<line x1="166" y1="133" x2="182" y2="133" stroke="#444" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="184" y="121" width="66" height="24" rx="5" fill="#fde68a" stroke="#555"/>
+<text x="217.0" y="137" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#222">Mathura</text>
+<line x1="252" y1="133" x2="268" y2="133" stroke="#444" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="270" y="121" width="66" height="24" rx="5" fill="#fde68a" stroke="#555"/>
+<text x="303.0" y="137" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#222">Delhi</text>
+<line x1="338" y1="133" x2="354" y2="133" stroke="#444" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="356" y="121" width="66" height="24" rx="5" fill="#fde68a" stroke="#555"/>
+<text x="389.0" y="137" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#222">Sonipat</text>
+<line x1="424" y1="133" x2="440" y2="133" stroke="#444" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="442" y="121" width="66" height="24" rx="5" fill="#fde68a" stroke="#555"/>
+<text x="475.0" y="137" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#222">Jalandhar</text>
+<text x="10" y="162" font-size="10" text-anchor="start" font-weight="normal" fill="#222">Branches connect Koyali (near Vadodara), Chakshu and other places</text>
+<text x="10" y="188" font-size="11" text-anchor="start" font-weight="bold" fill="#222">3. Gas: Hazira-Vijaipur-Jagdishpur (HVJ), 1,700 km</text>
+<rect x="38" y="195" width="130" height="24" rx="5" fill="#bfdbfe" stroke="#555"/>
+<text x="103.0" y="211" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#222">Mumbai High, Bassein</text>
+<line x1="170" y1="207" x2="196" y2="207" stroke="#444" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="198" y="195" width="72" height="24" rx="5" fill="#bfdbfe" stroke="#555"/>
+<text x="234.0" y="211" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#222">Hazira</text>
+<line x1="272" y1="207" x2="298" y2="207" stroke="#444" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="300" y="195" width="72" height="24" rx="5" fill="#bfdbfe" stroke="#555"/>
+<text x="336.0" y="211" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#222">Vijaipur</text>
+<line x1="374" y1="207" x2="400" y2="207" stroke="#444" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="402" y="195" width="80" height="24" rx="5" fill="#bfdbfe" stroke="#555"/>
+<text x="442.0" y="211" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#222">Jagdishpur</text>
+<text x="10" y="240" font-size="10" text-anchor="start" font-weight="normal" fill="#222">HVJ, the first cross-country gas pipeline, links offshore gas to fertiliser, power and</text>
+<text x="10" y="253" font-size="10" text-anchor="start" font-weight="normal" fill="#222">industrial plants of western and northern India. The gas network has grown to 18,500 km.</text>
+</svg>
