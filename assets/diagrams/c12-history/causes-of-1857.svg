@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" font-family="Arial, sans-serif" font-size="11">
+<rect width="560" height="300" fill="#fff"/>
+<text x="280" y="20" text-anchor="middle" font-size="14" font-weight="bold">Why 1857 happened: grievances that came together</text>
+<g text-anchor="middle">
+<ellipse cx="280" cy="160" rx="78" ry="34" fill="#ffe3e3" stroke="#c2255c" stroke-width="1.5"/>
+<text x="280" y="156" font-weight="bold">Revolt of 1857</text>
+<text x="280" y="171" font-size="10">"firangi raj" rejected</text>
+<rect x="14" y="36" width="170" height="74" rx="6" fill="#e7f5ff" stroke="#1c7ed6"/>
+<text x="99" y="54" font-weight="bold">Sepoys</text>
+<text x="99" y="69" font-size="10">greased Enfield cartridges,</text>
+<text x="99" y="82" font-size="10">bone-dust rumour; low pay,</text>
+<text x="99" y="95" font-size="10">no leave, racial abuse</text>
+<rect x="376" y="36" width="170" height="74" rx="6" fill="#fff3bf" stroke="#f08c00"/>
+<text x="461" y="54" font-weight="bold">Rulers and courts</text>
+<text x="461" y="69" font-size="10">annexation of Awadh (1856),</text>
+<text x="461" y="82" font-size="10">Jhansi, Satara; adoption not</text>
+<text x="461" y="95" font-size="10">recognised; Nawab exiled</text>
+<rect x="14" y="212" width="170" height="74" rx="6" fill="#ebfbee" stroke="#2f9e44"/>
+<text x="99" y="230" font-weight="bold">Taluqdars and peasants</text>
+<text x="99" y="245" font-size="10">Summary Settlement 1856:</text>
+<text x="99" y="258" font-size="10">villages 67% → 38%; revenue</text>
+<text x="99" y="271" font-size="10">up 30–70% in places</text>
+<rect x="376" y="212" width="170" height="74" rx="6" fill="#f3d9fa" stroke="#9c36b5"/>
+<text x="461" y="230" font-weight="bold">Religion and society</text>
+<text x="461" y="245" font-size="10">Western education, sati ban</text>
+<text x="461" y="258" font-size="10">(1829), widow remarriage law,</text>
+<text x="461" y="271" font-size="10">missionaries → fear of conversion</text>
+<rect x="200" y="40" width="160" height="56" rx="6" fill="#f8f9fa" stroke="#868e96"/>
+<text x="280" y="58" font-weight="bold">Economy</text>
+<text x="280" y="73" font-size="10">artisans ruined by British</text>
+<text x="280" y="86" font-size="10">goods; trade monopolies</text>
+<rect x="200" y="226" width="160" height="56" rx="6" fill="#f8f9fa" stroke="#868e96"/>
+<text x="280" y="244" font-weight="bold">Rumours and prophecy</text>
+<text x="280" y="259" font-size="10">end of British rule 100 years</text>
+<text x="280" y="272" font-size="10">after Plassey; chapattis</text>
+</g>
+<g stroke="#495057" stroke-width="1.5">
+<line x1="184" y1="105" x2="222" y2="134"/>
+<line x1="376" y1="105" x2="338" y2="134"/>
+<line x1="184" y1="215" x2="222" y2="186"/>
+<line x1="376" y1="215" x2="338" y2="186"/>
+<line x1="280" y1="96" x2="280" y2="122"/>
+<line x1="280" y1="226" x2="280" y2="198"/>
+</g>
+<g fill="#495057">
+<polygon points="226,137 215,134 221,127"/>
+<polygon points="334,137 345,134 339,127"/>
+<polygon points="226,183 221,193 215,186"/>
+<polygon points="334,183 339,193 345,186"/>
+<polygon points="275,120 285,120 280,127"/>
+<polygon points="275,200 285,200 280,193"/>
+</g>
+</svg>
