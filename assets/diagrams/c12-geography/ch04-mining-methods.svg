@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="560" height="300" fill="#ffffff"/>
+  <text x="280" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#5c3d0b">Methods of mining (schematic cross-section)</text>
+  <rect x="0" y="70" width="560" height="230" fill="#e9dcc3"/>
+  <rect x="0" y="70" width="560" height="12" fill="#8fbf6a"/>
+  <text x="10" y="64" font-size="10" fill="#555555">ground surface</text>
+  <path d="M40 82 L80 140 L200 140 L240 82 Z" fill="#ffffff" stroke="#5c3d0b" stroke-width="1.5"/>
+  <path d="M80 140 L200 140 L190 125 L90 125 Z" fill="#495057"/>
+  <path d="M60 110 L220 110" stroke="#5c3d0b" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="140" y="104" text-anchor="middle" font-size="10" fill="#5c3d0b">benches (steps)</text>
+  <text x="140" y="136" text-anchor="middle" font-size="10" fill="#ffffff">shallow deposit</text>
+  <text x="140" y="164" text-anchor="middle" font-size="12" font-weight="bold" fill="#5c3d0b">Surface (open-cast) mining</text>
+  <text x="140" y="180" text-anchor="middle" font-size="10" fill="#333333">mineral close to the surface</text>
+  <text x="140" y="194" text-anchor="middle" font-size="10" fill="#333333">easiest and cheapest; low overheads</text>
+  <text x="140" y="208" text-anchor="middle" font-size="10" fill="#333333">output large and rapid</text>
+  <rect x="360" y="50" width="30" height="20" fill="#868e96"/>
+  <path d="M352 50 L398 50 L375 36 Z" fill="#868e96"/>
+  <rect x="368" y="82" width="14" height="180" fill="#ffffff" stroke="#5c3d0b" stroke-width="1.5"/>
+  <text x="362" y="160" text-anchor="end" font-size="10" fill="#5c3d0b">vertical shaft</text>
+  <path d="M375 120 V130" stroke="#1971c2" stroke-width="2"/>
+  <path d="M371 126 L375 118 L379 126" fill="#1971c2"/>
+  <rect x="382" y="200" width="150" height="12" fill="#ffffff" stroke="#5c3d0b" stroke-width="1.2"/>
+  <rect x="382" y="244" width="120" height="12" fill="#ffffff" stroke="#5c3d0b" stroke-width="1.2"/>
+  <text x="458" y="196" text-anchor="middle" font-size="10" fill="#5c3d0b">gallery</text>
+  <rect x="470" y="214" width="80" height="30" fill="#495057"/>
+  <text x="510" y="233" text-anchor="middle" font-size="10" fill="#ffffff">deep ore</text>
+  <text x="458" y="276" text-anchor="middle" font-size="12" font-weight="bold" fill="#5c3d0b">Underground (shaft) mining</text>
+  <text x="458" y="292" text-anchor="middle" font-size="10" fill="#333333">needs lifts, drills, haulage, ventilation</text>
+  <rect x="236" y="226" width="130" height="58" rx="6" fill="#fff5f5" stroke="#c92a2a"/>
+  <text x="301" y="242" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#c92a2a">Risks underground</text>
+  <text x="301" y="257" text-anchor="middle" font-size="10" fill="#7a1010">poisonous gases, fires</text>
+  <text x="301" y="272" text-anchor="middle" font-size="10" fill="#7a1010">floods, caving-in</text>
+  <text x="388" y="128" font-size="10" fill="#1971c2">mineral lifted up</text>
+</svg>

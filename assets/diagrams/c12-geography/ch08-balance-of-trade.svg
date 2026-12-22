@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 250" font-family="Arial, sans-serif" font-size="10">
+<rect width="540" height="250" fill="#fff"/>
+<text x="270" y="20" text-anchor="middle" font-size="14" font-weight="bold">Balance of trade = value of exports − value of imports</text>
+<g text-anchor="middle">
+<text x="135" y="44" font-weight="bold" font-size="12" fill="#2b8a3e">Positive (favourable)</text>
+<text x="405" y="44" font-weight="bold" font-size="12" fill="#c92a2a">Negative (unfavourable)</text>
+<rect x="60" y="80" width="60" height="110" fill="#2b8a3e"/><rect x="150" y="130" width="60" height="60" fill="#868e96"/>
+<text x="90" y="74">Exports</text><text x="180" y="124">Imports</text>
+<rect x="330" y="130" width="60" height="60" fill="#2b8a3e"/><rect x="420" y="80" width="60" height="110" fill="#868e96"/>
+<text x="360" y="124">Exports</text><text x="450" y="74">Imports</text>
+<line x1="40" y1="190" x2="230" y2="190" stroke="#495057"/><line x1="310" y1="190" x2="500" y2="190" stroke="#495057"/>
+<text x="135" y="208">exports &gt; imports: trade surplus</text>
+<text x="135" y="222">earns foreign exchange</text>
+<text x="405" y="208">imports &gt; exports: trade deficit</text>
+<text x="405" y="222">if it persists, drains financial reserves</text>
+</g>
+<line x1="270" y1="34" x2="270" y2="232" stroke="#dee2e6" stroke-dasharray="4 3"/>
+<text x="270" y="244" text-anchor="middle" font-size="9" fill="#495057">Balance of payments is wider: it also counts income, transfers and capital flows.</text>
+</svg>

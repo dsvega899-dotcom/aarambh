@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" font-family="Arial, sans-serif">
+<rect width="600" height="320" fill="#ffffff"/>
+<text x="300" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">Fields of human geography and sister disciplines</text>
+<rect x="225" y="140" width="150" height="40" rx="20" fill="#0b7285"/>
+<text x="300" y="165" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">Human geography</text>
+<g stroke="#888" stroke-width="1.5">
+<line x1="300" y1="140" x2="110" y2="80"/><line x1="300" y1="140" x2="300" y2="80"/><line x1="300" y1="140" x2="490" y2="80"/>
+<line x1="300" y1="180" x2="110" y2="240"/><line x1="300" y1="180" x2="300" y2="240"/><line x1="300" y1="180" x2="490" y2="240"/>
+</g>
+<g font-size="11" text-anchor="middle" fill="#222">
+<rect x="15" y="34" width="190" height="62" rx="8" fill="#eef6ff" stroke="#1c5fa8"/>
+<text x="110" y="52" font-weight="bold" font-size="12">Social geography</text>
+<text x="110" y="68">→ Sociology</text>
+<text x="110" y="84">(behavioural, cultural, medical…)</text>
+<rect x="215" y="34" width="170" height="62" rx="8" fill="#eef6ff" stroke="#1c5fa8"/>
+<text x="300" y="56" font-weight="bold" font-size="12">Urban geography</text>
+<text x="300" y="74">→ Urban studies</text>
+<text x="300" y="88">and planning</text>
+<rect x="395" y="34" width="190" height="62" rx="8" fill="#eef6ff" stroke="#1c5fa8"/>
+<text x="490" y="52" font-weight="bold" font-size="12">Political geography</text>
+<text x="490" y="68">→ Political science</text>
+<text x="490" y="84">(electoral → psephology)</text>
+<rect x="15" y="224" width="190" height="62" rx="8" fill="#eef6ff" stroke="#1c5fa8"/>
+<text x="110" y="246" font-weight="bold" font-size="12">Population geography</text>
+<text x="110" y="266">→ Demography</text>
+<rect x="215" y="224" width="170" height="62" rx="8" fill="#eef6ff" stroke="#1c5fa8"/>
+<text x="300" y="246" font-weight="bold" font-size="12">Settlement geography</text>
+<text x="300" y="266">→ Urban/rural planning</text>
+<rect x="395" y="224" width="190" height="62" rx="8" fill="#eef6ff" stroke="#1c5fa8"/>
+<text x="490" y="242" font-weight="bold" font-size="12">Economic geography</text>
+<text x="490" y="258">→ Economics</text>
+<text x="490" y="274">(resources, agriculture, trade…)</text>
+</g>
+<text x="300" y="310" text-anchor="middle" font-size="11" fill="#555">Medical geography → epidemiology · Military geography → military science</text>
+</svg>

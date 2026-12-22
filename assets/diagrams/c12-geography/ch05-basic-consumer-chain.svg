@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 200" font-family="Arial, sans-serif" font-size="10">
+<rect width="560" height="200" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#495057"/></marker></defs>
+<text x="280" y="20" text-anchor="middle" font-size="14" font-weight="bold">Basic industries feed other industries; consumer goods go to people</text>
+<g text-anchor="middle">
+<rect x="10" y="60" width="110" height="46" rx="6" fill="#f1f3f5" stroke="#868e96"/><text x="65" y="80" font-weight="bold">Iron ore, coal</text><text x="65" y="95" font-size="9">primary activity</text>
+<rect x="150" y="60" width="110" height="46" rx="6" fill="#e3fafc" stroke="#0b7285"/><text x="205" y="80" font-weight="bold">Iron and steel</text><text x="205" y="95" font-size="9">basic industry</text>
+<rect x="290" y="60" width="110" height="46" rx="6" fill="#e3fafc" stroke="#0b7285"/><text x="345" y="80" font-weight="bold">Textile machinery</text><text x="345" y="95" font-size="9">uses steel as input</text>
+<rect x="430" y="60" width="120" height="46" rx="6" fill="#fff4e6" stroke="#e8590c"/><text x="490" y="80" font-weight="bold">Clothes</text><text x="490" y="95" font-size="9">consumer goods industry</text>
+</g>
+<g stroke="#495057" stroke-width="1.5" marker-end="url(#a)">
+<line x1="120" y1="83" x2="148" y2="83"/><line x1="260" y1="83" x2="288" y2="83"/><line x1="400" y1="83" x2="428" y2="83"/>
+</g>
+<text x="280" y="140" text-anchor="middle">Basic (producer) industries: output is an input for other industries</text>
+<text x="280" y="158" text-anchor="middle">Consumer goods (non-basic) industries: bread, biscuits, tea, soap, writing paper, TV sets, cosmetics</text>
+<text x="280" y="182" text-anchor="middle" font-size="9" fill="#495057">Each step adds value: this is why secondary activities are called value-adding activities</text>
+</svg>

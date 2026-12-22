@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" font-family="Arial, sans-serif" font-size="10">
+<rect width="560" height="300" fill="#fff"/>
+<text x="280" y="20" text-anchor="middle" font-size="14" font-weight="bold">Classification of manufacturing industries (NCERT Fig. 5.1)</text>
+<rect x="190" y="32" width="180" height="30" rx="6" fill="#0b7285"/>
+<text x="280" y="51" text-anchor="middle" fill="#fff" font-weight="bold" font-size="11">Manufacturing industries</text>
+<g stroke="#495057" stroke-width="1.2" fill="none">
+<path d="M280 62 V78 M72 78 H488 M72 78 V92 M210 78 V92 M350 78 V92 M488 78 V92"/>
+</g>
+<g text-anchor="middle">
+<rect x="10" y="92" width="124" height="34" rx="5" fill="#e3fafc" stroke="#0b7285"/><text x="72" y="107" font-weight="bold">Based on size</text><text x="72" y="120" font-size="9">capital, workers, output</text>
+<rect x="148" y="92" width="124" height="34" rx="5" fill="#e3fafc" stroke="#0b7285"/><text x="210" y="107" font-weight="bold">Based on inputs</text><text x="210" y="120" font-size="9">raw material used</text>
+<rect x="288" y="92" width="124" height="34" rx="5" fill="#e3fafc" stroke="#0b7285"/><text x="350" y="107" font-weight="bold">Based on output</text><text x="350" y="120" font-size="9">type of product</text>
+<rect x="426" y="92" width="124" height="34" rx="5" fill="#e3fafc" stroke="#0b7285"/><text x="488" y="107" font-weight="bold">Based on ownership</text><text x="488" y="120" font-size="9">who owns and manages</text>
+</g>
+<g font-size="10">
+<rect x="10" y="140" width="124" height="74" rx="5" fill="#f8f9fa" stroke="#adb5bd"/>
+<text x="18" y="158">• Household / cottage</text><text x="18" y="178">• Small-scale</text><text x="18" y="198">• Large-scale</text>
+<rect x="148" y="140" width="124" height="114" rx="5" fill="#f8f9fa" stroke="#adb5bd"/>
+<text x="156" y="158">• Agro-based</text><text x="156" y="178">• Mineral-based</text><text x="156" y="198">• Chemical-based</text><text x="156" y="218">• Forest-based</text><text x="156" y="238">• Animal-based</text>
+<rect x="288" y="140" width="124" height="74" rx="5" fill="#f8f9fa" stroke="#adb5bd"/>
+<text x="296" y="158">• Basic industries</text><text x="296" y="178">• Consumer goods</text><text x="304" y="192" font-size="9">(non-basic) industries</text>
+<rect x="426" y="140" width="124" height="74" rx="5" fill="#f8f9fa" stroke="#adb5bd"/>
+<text x="434" y="158">• Public sector</text><text x="434" y="178">• Private sector</text><text x="434" y="198">• Joint sector</text>
+</g>
+<text x="280" y="285" text-anchor="middle" font-size="9" fill="#495057">One industry can be classified in all four ways: e.g. a steel plant is large-scale, mineral-based, basic and (in India) often public sector.</text>
+</svg>
