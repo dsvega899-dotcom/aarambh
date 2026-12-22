@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" font-family="Arial, sans-serif" font-size="10">
+<rect width="560" height="280" fill="#fff"/>
+<text x="280" y="20" text-anchor="middle" font-size="14" font-weight="bold">1952 Lok Sabha: votes won vs seats won</text>
+<line x1="60" y1="230" x2="500" y2="230" stroke="#495057" stroke-width="1.5"/>
+<g stroke="#e9ecef"><line x1="60" y1="140" x2="500" y2="140"/><line x1="60" y1="50" x2="500" y2="50"/></g>
+<g font-size="9" fill="#868e96" text-anchor="end"><text x="56" y="233">0%</text><text x="56" y="143">50%</text><text x="56" y="53">100%</text></g>
+<rect x="90" y="149.0" width="56" height="81.0" fill="#74c0fc"/><text x="118" y="143.0" text-anchor="middle" font-weight="bold">45%</text><rect x="150" y="96.8" width="56" height="133.2" fill="#1864ab"/><text x="178" y="90.8" text-anchor="middle" font-weight="bold">74%</text><rect x="330" y="210.9" width="56" height="19.1" fill="#ffc078"/><text x="358" y="204.9" text-anchor="middle" font-weight="bold">over 10%</text><rect x="390" y="225.5" width="56" height="4.5" fill="#e8590c"/><text x="418" y="219.5" text-anchor="middle" font-weight="bold">under 3%</text>
+<g text-anchor="middle"><text x="148" y="248" font-weight="bold">Congress</text><text x="388" y="248" font-weight="bold">Socialist Party</text></g>
+<text x="230" y="265" text-anchor="end">light bar = share of votes</text>
+<text x="250" y="265">dark bar = share of seats</text>
+<text x="280" y="38" text-anchor="middle" font-size="9.5" fill="#495057">First-past-the-post rewards the party that leads a divided field</text>
+</svg>
