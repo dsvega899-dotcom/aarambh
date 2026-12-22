@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" font-family="Arial, sans-serif">
+<rect x="0" y="0" width="560" height="320" fill="#ffffff"/>
+<text x="280" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#0b4f5c">Indira Gandhi Canal: schematic (not to scale)</text>
+<rect x="20" y="40" width="130" height="40" rx="6" fill="#e7f5ff" stroke="#1971c2"/>
+<text x="85" y="57" text-anchor="middle" font-size="11" font-weight="bold" fill="#0b3d75">Harike barrage</text>
+<text x="85" y="72" text-anchor="middle" font-size="10" fill="#0b3d75">Punjab (Satluj–Beas)</text>
+<line x1="150" y1="60" x2="200" y2="60" stroke="#1971c2" stroke-width="5"/>
+<text x="175" y="52" text-anchor="middle" font-size="9" fill="#333">feeder</text>
+<rect x="200" y="40" width="340" height="110" rx="8" fill="#ebfbee" stroke="#2b8a3e"/>
+<text x="370" y="58" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e5e2b">Stage I · CCA 5.53 lakh ha · irrigation from early 1960s</text>
+<text x="370" y="76" text-anchor="middle" font-size="11" fill="#333">Ganganagar, Hanumangarh, northern Bikaner</text>
+<text x="370" y="92" text-anchor="middle" font-size="11" fill="#333">gently undulating land</text>
+<text x="370" y="110" text-anchor="middle" font-size="11" fill="#333">plan: protective irrigation</text>
+<line x1="230" y1="128" x2="510" y2="128" stroke="#1971c2" stroke-width="5"/>
+<line x1="510" y1="128" x2="510" y2="175" stroke="#1971c2" stroke-width="5"/>
+<text x="500" y="166" text-anchor="end" font-size="10" fill="#0b3d75">main canal, ~40 km from the Pakistan border</text>
+<rect x="200" y="175" width="340" height="110" rx="8" fill="#fff4e6" stroke="#d9480f"/>
+<text x="370" y="193" text-anchor="middle" font-size="12" font-weight="bold" fill="#8a2e06">Stage II · CCA 14.10 lakh ha · irrigation from mid-1980s</text>
+<text x="370" y="211" text-anchor="middle" font-size="11" fill="#333">Bikaner, Jaisalmer, Barmer, Jodhpur, Nagaur, Churu</text>
+<text x="370" y="227" text-anchor="middle" font-size="11" fill="#333">shifting sand dunes; summer up to 50°C</text>
+<text x="370" y="243" text-anchor="middle" font-size="11" fill="#333">plan: extensive irrigation of crops + pasture</text>
+<rect x="20" y="110" width="160" height="175" rx="8" fill="#f8f9fa" stroke="#868e96"/>
+<text x="100" y="130" text-anchor="middle" font-size="11" font-weight="bold" fill="#333">Key numbers</text>
+<text x="30" y="150" font-size="10" fill="#333">Planned length: 9,060 km</text>
+<text x="30" y="167" font-size="10" fill="#333">Total CCA: 19.63 lakh ha</text>
+<text x="30" y="184" font-size="10" fill="#333">  (5.53 + 14.10 = 19.63)</text>
+<text x="30" y="201" font-size="10" fill="#333">~70% by flow system</text>
+<text x="30" y="218" font-size="10" fill="#333">~30% by lift system</text>
+<text x="30" y="235" font-size="10" fill="#333">Lift canals: left bank</text>
+<text x="30" y="252" font-size="10" fill="#333">Flow channels: right bank</text>
+<text x="30" y="269" font-size="10" fill="#333">Launched 31 March 1958</text>
+<text x="280" y="308" text-anchor="middle" font-size="10" fill="#555">CCA = culturable command area. Conceived by Kanwar Sain (1948); formerly the Rajasthan Canal.</text>
+</svg>
