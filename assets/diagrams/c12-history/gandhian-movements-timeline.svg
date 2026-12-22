@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 290" font-family="Arial, sans-serif" font-size="10">
+<rect width="560" height="290" fill="#fff"/>
+<text x="280" y="20" text-anchor="middle" font-size="14" font-weight="bold">Gandhi and the national movement, 1915–1948</text>
+<line x1="20" y1="145" x2="540" y2="145" stroke="#495057" stroke-width="2"/>
+<polygon points="540,140 550,145 540,150" fill="#495057"/>
+<g fill="#495057" text-anchor="middle" font-size="9">
+<text x="30.0" y="160">1915</text><text x="105.8" y="160">1920</text><text x="181.5" y="160">1925</text><text x="257.3" y="160">1930</text><text x="333.0" y="160">1935</text><text x="408.8" y="160">1940</text><text x="484.5" y="160">1945</text>
+</g>
+<rect x="30.0" y="128" width="60.599999999999994" height="12" fill="#adb5bd"/>
+<rect x="105.8" y="128" width="30.299999999999997" height="12" fill="#c2255c"/>
+<rect x="257.3" y="128" width="60.599999999999966" height="12" fill="#e8590c"/>
+<rect x="439.1" y="128" width="30.299999999999955" height="12" fill="#1c7ed6"/>
+<g text-anchor="middle">
+<rect x="5" y="40" width="110" height="64" rx="5" fill="#f1f3f5" stroke="#868e96"/>
+<text x="60" y="56" font-weight="bold">1915–1919</text><text x="60" y="70">Return from S. Africa;</text><text x="60" y="83">Champaran, Kheda,</text><text x="60" y="96">Ahmedabad; Rowlatt</text>
+<rect x="125" y="40" width="120" height="64" rx="5" fill="#ffe3e3" stroke="#c2255c"/>
+<text x="185" y="56" font-weight="bold" font-size="9">1920–22 Non-cooperation</text><text x="185" y="70">with Khilafat; 396 strikes</text><text x="185" y="83">(1921); ended after</text><text x="185" y="96">Chauri Chaura, Feb 1922</text>
+<rect x="255" y="40" width="140" height="64" rx="5" fill="#fff4e6" stroke="#e8590c"/>
+<text x="325" y="56" font-weight="bold">1930–34 Civil Disobedience</text><text x="325" y="70">Purna Swaraj (Dec 1929);</text><text x="325" y="83">Dandi March 1930; Gandhi–</text><text x="325" y="96">Irwin Pact; Round Tables</text>
+<rect x="405" y="40" width="145" height="64" rx="5" fill="#e7f5ff" stroke="#1c7ed6"/>
+<text x="477" y="56" font-weight="bold">1942 Quit India</text><text x="477" y="70">after Cripps failed;</text><text x="477" y="83">"Do or die"; Satara and</text><text x="477" y="96">Medinipur governments</text>
+<rect x="125" y="185" width="140" height="52" rx="5" fill="#f8f9fa" stroke="#868e96"/>
+<text x="195" y="201" font-weight="bold">1924–28 Social reform</text><text x="195" y="215">khadi, untouchability,</text><text x="195" y="228">Hindu–Muslim harmony</text>
+<rect x="290" y="185" width="140" height="52" rx="5" fill="#f8f9fa" stroke="#868e96"/>
+<text x="360" y="201" font-weight="bold">1935 Act, 1937 ministries</text><text x="360" y="215">8 of 11 provinces; resign</text><text x="360" y="228">October 1939 (war)</text>
+<rect x="440" y="185" width="115" height="52" rx="5" fill="#f3f0ff" stroke="#7048e8"/>
+<text x="497" y="201" font-weight="bold">1946–48</text><text x="497" y="215">riots, partition; peace</text><text x="497" y="228">missions; 30 Jan 1948</text>
+</g>
+<g stroke="#adb5bd"><line x1="60" y1="104" x2="60.3" y2="128"/><line x1="185" y1="104" x2="120.9" y2="128"/><line x1="325" y1="104" x2="287.6" y2="128"/><line x1="477" y1="104" x2="454.2" y2="128"/>
+<line x1="195" y1="185" x2="196.7" y2="150"/><line x1="360" y1="185" x2="363.3" y2="150"/><line x1="497" y1="185" x2="514.8" y2="150"/></g>
+<text x="280" y="268" text-anchor="middle" fill="#495057">The three mass movements (coloured bars) grew from local struggles and alternated with phases of social reform and talks</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="Arial, sans-serif" font-size="11">
+<rect width="520" height="300" fill="#fff"/>
+<text x="260" y="20" text-anchor="middle" font-size="14" font-weight="bold">The Dandi March, 12 March – 6 April 1930 (schematic, not to scale)</text>
+<path d="M 40 70 C 30 150 30 220 50 295" fill="none" stroke="#74c0fc" stroke-width="22" opacity="0.5"/>
+<text x="22" y="185" font-size="10" fill="#1864ab" text-anchor="middle" transform="rotate(-90 22 185)">Gulf of Khambhat / Arabian Sea (west)</text>
+<line x1="110" y1="50" x2="110" y2="270" stroke="#e8590c" stroke-width="3" stroke-dasharray="6 3"/>
+<polygon points="104,262 116,262 110,274" fill="#e8590c"/>
+<g fill="#e8590c"><circle cx="110" cy="50" r="6"/><circle cx="110" cy="72" r="4"/><circle cx="110" cy="94" r="4"/><circle cx="110" cy="116" r="4"/><circle cx="110" cy="138" r="4"/><circle cx="110" cy="172" r="4"/><circle cx="110" cy="206" r="4"/><circle cx="110" cy="228" r="4"/><circle cx="110" cy="248" r="4"/></g>
+<circle cx="110" cy="280" r="7" fill="#c92a2a"/>
+<line x1="80" y1="155" x2="140" y2="155" stroke="#1c7ed6" stroke-width="2"/><text x="146" y="159" fill="#1c7ed6">river Mahi</text>
+<line x1="80" y1="189" x2="140" y2="189" stroke="#1c7ed6" stroke-width="2"/><text x="146" y="193" fill="#1c7ed6">river Narmada (near Bharuch)</text>
+<g>
+<text x="124" y="54" font-weight="bold">Sabarmati Ashram, Ahmedabad: start, 12 March (78 volunteers)</text>
+<text x="124" y="76">Aslali (first night halt)</text>
+<text x="124" y="98">Nadiad</text>
+<text x="124" y="120">Anand</text>
+<text x="124" y="142">Borsad</text>
+<text x="124" y="176">Jambusar</text>
+<text x="124" y="210">Ankleshwar</text>
+<text x="124" y="232">Surat</text>
+<text x="124" y="252">Navsari</text>
+<text x="124" y="284" font-weight="bold" fill="#c92a2a">Dandi (coast): arrived 5 April; salt made, 6 April 1930</text>
+</g>
+<rect x="350" y="90" width="140" height="62" rx="6" fill="#fff4e6" stroke="#e8590c"/>
+<text x="420" y="110" text-anchor="middle" font-weight="bold">About 385 km</text>
+<text x="420" y="126" text-anchor="middle">(about 240 miles)</text>
+<text x="420" y="142" text-anchor="middle">walked in 24 days</text>
+</svg>
