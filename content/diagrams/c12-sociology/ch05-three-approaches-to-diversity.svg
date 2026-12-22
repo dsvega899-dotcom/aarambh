@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 270" font-family="Arial, sans-serif" font-size="10">
+<rect width="540" height="270" fill="#fff"/>
+<text x="270" y="20" text-anchor="middle" font-size="14" font-weight="bold">How states respond to cultural diversity</text>
+<g text-anchor="middle">
+<rect x="20" y="40" width="160" height="190" rx="6" fill="#fff5f5" stroke="#c92a2a" stroke-width="1.5"/>
+<text x="100" y="60" font-size="12" font-weight="bold" fill="#c92a2a">Assimilation</text>
+<text x="100" y="82">all citizens must adopt</text>
+<text x="100" y="95">the dominant group's</text>
+<text x="100" y="108">culture and values</text>
+<text x="100" y="130">minority identities are</text>
+<text x="100" y="143">suppressed or erased</text>
+<text x="100" y="170" font-style="italic">assumes one single</text>
+<text x="100" y="183" font-style="italic">national identity</text>
+<text x="100" y="212" fill="#c92a2a">risk: alienation, revolt</text>
+<rect x="190" y="40" width="160" height="190" rx="6" fill="#fff9db" stroke="#e67700" stroke-width="1.5"/>
+<text x="270" y="60" font-size="12" font-weight="bold" fill="#e67700">Integration</text>
+<text x="270" y="82">public culture is kept</text>
+<text x="270" y="95">"national" (in practice,</text>
+<text x="270" y="108">the dominant culture)</text>
+<text x="270" y="130">other cultures pushed</text>
+<text x="270" y="143">into the private sphere</text>
+<text x="270" y="170" font-style="italic">also assumes one single</text>
+<text x="270" y="183" font-style="italic">national identity</text>
+<text x="270" y="212" fill="#e67700">risk: hidden exclusion</text>
+<rect x="360" y="40" width="160" height="190" rx="6" fill="#ebfbee" stroke="#2b8a3e" stroke-width="1.5"/>
+<text x="440" y="60" font-size="12" font-weight="bold" fill="#2b8a3e">India: "state-nation"</text>
+<text x="440" y="82">many nations/communities</text>
+<text x="440" y="95">live in one polity</text>
+<text x="440" y="117">religion and language stay</text>
+<text x="440" y="130">in public life; secular</text>
+<text x="440" y="143">state; Arts 29 and 30</text>
+<text x="440" y="170" font-style="italic">multiple, complementary</text>
+<text x="440" y="183" font-style="italic">identities ("we" feeling)</text>
+<text x="440" y="212" fill="#2b8a3e">cohesion with diversity</text>
+</g>
+<text x="270" y="255" text-anchor="middle" font-size="9" fill="#495057">Assimilation and integration are both "nation-building" strategies; India fits neither model.</text>
+</svg>
