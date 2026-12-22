@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="260" fill="#fff"/>
+<line x1="15.0" y1="225.0" x2="250.0" y2="225.0" stroke="#868e96" stroke-width="2"/>
+<circle cx="44" cy="185" r="6" fill="none" stroke="#495057" stroke-width="2"/>
+<line x1="44.0" y1="191.0" x2="44.0" y2="207.0" stroke="#495057" stroke-width="2"/>
+<line x1="44.0" y1="207.0" x2="37.0" y2="225.0" stroke="#495057" stroke-width="2"/>
+<line x1="44.0" y1="207.0" x2="51.0" y2="225.0" stroke="#495057" stroke-width="2"/>
+<line x1="35.0" y1="201.0" x2="53.0" y2="201.0" stroke="#495057" stroke-width="2"/>
+<rect x="207" y="55" width="16" height="170" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+<line x1="50.0" y1="185.0" x2="207.0" y2="185.0" stroke="#495057" stroke-width="1.5" stroke-dasharray="6 4"/>
+<line x1="50.0" y1="185.0" x2="215.0" y2="55.0" stroke="#e03131" stroke-width="2"/>
+<path d="M 197.0 185.0 L 197.0 175.0 L 207.0 175.0" fill="none" stroke="#495057" stroke-width="1.5"/>
+<path d="M 90.0 185.0 A 40 40 0 0 0 81.4 160.2" fill="none" stroke="#2f9e44" stroke-width="2"/>
+<text x="100.0" y="179.0" fill="#2f9e44" text-anchor="start" font-size="12">elevation</text>
+<text x="227.0" y="60.0" fill="#212529" text-anchor="start" font-size="12">top of tower</text>
+<text x="120.0" y="110.0" fill="#e03131" text-anchor="middle" font-size="12">line of sight</text>
+<text x="130.0" y="201.0" fill="#495057" text-anchor="middle" font-size="12">horizontal</text>
+<text x="130.0" y="250.0" fill="#212529" text-anchor="middle" font-size="13" font-weight="bold">(a) Looking up: angle of elevation</text>
+<line x1="275.0" y1="225.0" x2="510.0" y2="225.0" stroke="#868e96" stroke-width="2"/>
+<rect x="280" y="80" width="40" height="145" fill="#f1f3f5" stroke="#495057" stroke-width="2"/>
+<circle cx="305" cy="45" r="6" fill="none" stroke="#495057" stroke-width="2"/>
+<line x1="305.0" y1="51.0" x2="305.0" y2="62.0" stroke="#495057" stroke-width="2"/>
+<line x1="305.0" y1="62.0" x2="298.0" y2="80.0" stroke="#495057" stroke-width="2"/>
+<line x1="305.0" y1="62.0" x2="312.0" y2="80.0" stroke="#495057" stroke-width="2"/>
+<line x1="296.0" y1="61.0" x2="314.0" y2="61.0" stroke="#495057" stroke-width="2"/>
+<rect x="442" y="211" width="16" height="14" fill="#ffe3e3" stroke="#e03131" stroke-width="1.5"/>
+<line x1="311.0" y1="45.0" x2="505.0" y2="45.0" stroke="#495057" stroke-width="1.5" stroke-dasharray="6 4"/>
+<line x1="311.0" y1="45.0" x2="450.0" y2="211.0" stroke="#e03131" stroke-width="2"/>
+<path d="M 356.0 45.0 A 45 45 0 0 1 339.9 79.5" fill="none" stroke="#2f9e44" stroke-width="2"/>
+<text x="362.0" y="75.0" fill="#2f9e44" text-anchor="start" font-size="12">depression</text>
+<text x="470.0" y="37.0" fill="#495057" text-anchor="middle" font-size="12">horizontal</text>
+<text x="462.0" y="207.0" fill="#212529" text-anchor="start" font-size="12">object</text>
+<text x="440.0" y="140.0" fill="#e03131" text-anchor="middle" font-size="12">line of sight</text>
+<text x="395.0" y="250.0" fill="#212529" text-anchor="middle" font-size="13" font-weight="bold">(b) Looking down: angle of depression</text>
+</svg>
