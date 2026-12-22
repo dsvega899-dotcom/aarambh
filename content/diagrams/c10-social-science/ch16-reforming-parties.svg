@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+<rect x="0" y="0" width="520" height="260" fill="#ffffff"/>
+<text x="260" y="17" font-size="13" font-weight="bold" text-anchor="middle" fill="#222222">How can political parties be reformed?</text>
+<g font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">
+<rect x="8" y="28" width="160" height="26" rx="4" fill="#1f5f99"/><text x="88" y="45">Steps already taken</text>
+<rect x="180" y="28" width="160" height="26" rx="4" fill="#b9472f"/><text x="260" y="45">Suggestions made</text>
+<rect x="352" y="28" width="160" height="26" rx="4" fill="#2e7d4f"/><text x="432" y="45">Other routes</text>
+</g>
+<g stroke-width="1" font-size="11" fill="#1a1a1a">
+<rect x="8" y="62" width="160" height="56" rx="4" fill="#e8f0f8" stroke="#1f5f99"/>
+<text x="15" y="80">Anti-defection law: an</text><text x="15" y="94">MP or MLA who changes</text><text x="15" y="108">party loses the seat</text>
+<rect x="8" y="124" width="160" height="56" rx="4" fill="#e8f0f8" stroke="#1f5f99"/>
+<text x="15" y="142">Supreme Court: every</text><text x="15" y="156">candidate files affidavit</text><text x="15" y="170">on property and cases</text>
+<rect x="8" y="186" width="160" height="56" rx="4" fill="#e8f0f8" stroke="#1f5f99"/>
+<text x="15" y="204">Election Commission:</text><text x="15" y="218">party elections and</text><text x="15" y="232">income tax returns</text>
+<rect x="180" y="62" width="160" height="56" rx="4" fill="#fbeeea" stroke="#b9472f"/>
+<text x="187" y="80">A law on parties' inner</text><text x="187" y="94">working: members list,</text><text x="187" y="108">open elections</text>
+<rect x="180" y="124" width="160" height="56" rx="4" fill="#fbeeea" stroke="#b9472f"/>
+<text x="187" y="142">About one-third of</text><text x="187" y="156">tickets for women, and</text><text x="187" y="170">a quota in party bodies</text>
+<rect x="180" y="186" width="160" height="56" rx="4" fill="#fbeeea" stroke="#b9472f"/>
+<text x="187" y="204">State funding of</text><text x="187" y="218">elections, in kind or</text><text x="187" y="232">in cash by votes won</text>
+<rect x="352" y="62" width="160" height="87" rx="4" fill="#e7f4ec" stroke="#2e7d4f"/>
+<text x="359" y="82">Pressure from people:</text><text x="359" y="96">petitions, publicity,</text><text x="359" y="110">agitations, media,</text><text x="359" y="124">pressure groups and</text><text x="359" y="138">movements</text>
+<rect x="352" y="155" width="160" height="87" rx="4" fill="#e7f4ec" stroke="#2e7d4f"/>
+<text x="359" y="175">Reform from inside:</text><text x="359" y="189">people who want change</text><text x="359" y="203">join political parties</text><text x="359" y="221" font-style="italic">"more and better</text><text x="359" y="235" font-style="italic">politics"</text>
+</g>
+</svg>
