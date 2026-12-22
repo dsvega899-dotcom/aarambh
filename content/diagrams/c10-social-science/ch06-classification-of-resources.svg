@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+<rect x="0" y="0" width="520" height="260" fill="#ffffff"/>
+<rect x="200" y="8" width="120" height="28" rx="6" fill="#333333"/>
+<text x="260" y="27" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">Resources</text>
+<line x1="260" y1="36" x2="68.0" y2="62" stroke="#666666" stroke-width="1.2"/>
+<line x1="68.0" y1="102" x2="68.0" y2="172" stroke="#3c8d4f" stroke-width="1.2"/>
+<rect x="6" y="62" width="124" height="40" rx="5" fill="#e8f4ea" stroke="#3c8d4f" stroke-width="1.5"/>
+<text x="68.0" y="77" font-size="9.5" fill="#555555" text-anchor="middle">on the basis of</text>
+<text x="68.0" y="94" font-size="11" font-weight="bold" fill="#222222" text-anchor="middle">Origin</text>
+<rect x="18" y="130" width="100" height="24" rx="4" fill="#ffffff" stroke="#3c8d4f" stroke-width="1"/>
+<text x="68.0" y="146" font-size="11" fill="#222222" text-anchor="middle">Biotic</text>
+<rect x="18" y="160" width="100" height="24" rx="4" fill="#ffffff" stroke="#3c8d4f" stroke-width="1"/>
+<text x="68.0" y="176" font-size="11" fill="#222222" text-anchor="middle">Abiotic</text>
+<line x1="260" y1="36" x2="196.0" y2="62" stroke="#666666" stroke-width="1.2"/>
+<line x1="196.0" y1="102" x2="196.0" y2="172" stroke="#3a6fb0" stroke-width="1.2"/>
+<rect x="134" y="62" width="124" height="40" rx="5" fill="#e7f0fb" stroke="#3a6fb0" stroke-width="1.5"/>
+<text x="196.0" y="77" font-size="9.5" fill="#555555" text-anchor="middle">on the basis of</text>
+<text x="196.0" y="94" font-size="11" font-weight="bold" fill="#222222" text-anchor="middle">Exhaustibility</text>
+<rect x="146" y="130" width="100" height="24" rx="4" fill="#ffffff" stroke="#3a6fb0" stroke-width="1"/>
+<text x="196.0" y="146" font-size="11" fill="#222222" text-anchor="middle">Renewable</text>
+<rect x="146" y="160" width="100" height="24" rx="4" fill="#ffffff" stroke="#3a6fb0" stroke-width="1"/>
+<text x="196.0" y="176" font-size="11" fill="#222222" text-anchor="middle">Non-renewable</text>
+<line x1="260" y1="36" x2="324.0" y2="62" stroke="#666666" stroke-width="1.2"/>
+<line x1="324.0" y1="102" x2="324.0" y2="232" stroke="#c47a1f" stroke-width="1.2"/>
+<rect x="262" y="62" width="124" height="40" rx="5" fill="#fdf1e3" stroke="#c47a1f" stroke-width="1.5"/>
+<text x="324.0" y="77" font-size="9.5" fill="#555555" text-anchor="middle">on the basis of</text>
+<text x="324.0" y="94" font-size="11" font-weight="bold" fill="#222222" text-anchor="middle">Ownership</text>
+<rect x="274" y="130" width="100" height="24" rx="4" fill="#ffffff" stroke="#c47a1f" stroke-width="1"/>
+<text x="324.0" y="146" font-size="11" fill="#222222" text-anchor="middle">Individual</text>
+<rect x="274" y="160" width="100" height="24" rx="4" fill="#ffffff" stroke="#c47a1f" stroke-width="1"/>
+<text x="324.0" y="176" font-size="11" fill="#222222" text-anchor="middle">Community</text>
+<rect x="274" y="190" width="100" height="24" rx="4" fill="#ffffff" stroke="#c47a1f" stroke-width="1"/>
+<text x="324.0" y="206" font-size="11" fill="#222222" text-anchor="middle">National</text>
+<rect x="274" y="220" width="100" height="24" rx="4" fill="#ffffff" stroke="#c47a1f" stroke-width="1"/>
+<text x="324.0" y="236" font-size="11" fill="#222222" text-anchor="middle">International</text>
+<line x1="260" y1="36" x2="452.0" y2="62" stroke="#666666" stroke-width="1.2"/>
+<line x1="452.0" y1="102" x2="452.0" y2="232" stroke="#7b4bb0" stroke-width="1.2"/>
+<rect x="390" y="62" width="124" height="40" rx="5" fill="#f3eafb" stroke="#7b4bb0" stroke-width="1.5"/>
+<text x="452.0" y="77" font-size="9.5" fill="#555555" text-anchor="middle">on the basis of</text>
+<text x="452.0" y="94" font-size="11" font-weight="bold" fill="#222222" text-anchor="middle">Development status</text>
+<rect x="402" y="130" width="100" height="24" rx="4" fill="#ffffff" stroke="#7b4bb0" stroke-width="1"/>
+<text x="452.0" y="146" font-size="11" fill="#222222" text-anchor="middle">Potential</text>
+<rect x="402" y="160" width="100" height="24" rx="4" fill="#ffffff" stroke="#7b4bb0" stroke-width="1"/>
+<text x="452.0" y="176" font-size="11" fill="#222222" text-anchor="middle">Developed</text>
+<rect x="402" y="190" width="100" height="24" rx="4" fill="#ffffff" stroke="#7b4bb0" stroke-width="1"/>
+<text x="452.0" y="206" font-size="11" fill="#222222" text-anchor="middle">Stock</text>
+<rect x="402" y="220" width="100" height="24" rx="4" fill="#ffffff" stroke="#7b4bb0" stroke-width="1"/>
+<text x="452.0" y="236" font-size="11" fill="#222222" text-anchor="middle">Reserves</text>
+</svg>
