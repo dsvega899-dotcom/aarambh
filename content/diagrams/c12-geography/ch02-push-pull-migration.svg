@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" font-family="Arial, sans-serif">
+<rect x="0" y="0" width="560" height="280" fill="#ffffff"/>
+<text x="280" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">Migration: push factors and pull factors</text>
+<rect x="20" y="45" width="190" height="215" rx="10" fill="#ffe3e3" stroke="#c92a2a"/>
+<text x="115" y="68" text-anchor="middle" font-size="13" font-weight="bold" fill="#a51111">Place of origin</text>
+<text x="115" y="84" text-anchor="middle" font-size="11" fill="#a51111">(loses people: emigrants)</text>
+<text x="32" y="108" font-size="12" fill="#333">PUSH factors:</text>
+<text x="32" y="128" font-size="11" fill="#333">• Unemployment</text>
+<text x="32" y="146" font-size="11" fill="#333">• Poor living conditions</text>
+<text x="32" y="164" font-size="11" fill="#333">• Political turmoil</text>
+<text x="32" y="182" font-size="11" fill="#333">• Unpleasant climate</text>
+<text x="32" y="200" font-size="11" fill="#333">• Natural disasters</text>
+<text x="32" y="218" font-size="11" fill="#333">• Epidemics</text>
+<text x="32" y="236" font-size="11" fill="#333">• Socio-economic backwardness</text>
+<rect x="350" y="45" width="190" height="215" rx="10" fill="#d3f9d8" stroke="#2b8a3e"/>
+<text x="445" y="68" text-anchor="middle" font-size="13" font-weight="bold" fill="#1b5e2b">Place of destination</text>
+<text x="445" y="84" text-anchor="middle" font-size="11" fill="#1b5e2b">(gains people: immigrants)</text>
+<text x="362" y="108" font-size="12" fill="#333">PULL factors:</text>
+<text x="362" y="128" font-size="11" fill="#333">• Better job opportunities</text>
+<text x="362" y="146" font-size="11" fill="#333">• Better living conditions</text>
+<text x="362" y="164" font-size="11" fill="#333">• Peace and stability</text>
+<text x="362" y="182" font-size="11" fill="#333">• Security of life and</text>
+<text x="372" y="198" font-size="11" fill="#333">property</text>
+<text x="362" y="216" font-size="11" fill="#333">• Pleasant climate</text>
+<line x1="215" y1="150" x2="340" y2="150" stroke="#333" stroke-width="3"/>
+<polygon points="345,150 330,142 330,158" fill="#333"/>
+<text x="280" y="138" text-anchor="middle" font-size="12" font-weight="bold" fill="#333">Migrants move</text>
+<text x="280" y="175" text-anchor="middle" font-size="10" fill="#555">permanent / temporary /</text>
+<text x="280" y="189" text-anchor="middle" font-size="10" fill="#555">seasonal</text>
+</svg>

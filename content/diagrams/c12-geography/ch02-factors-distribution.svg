@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" font-family="Arial, sans-serif">
+<rect x="0" y="0" width="560" height="280" fill="#ffffff"/>
+<rect x="160" y="14" width="240" height="36" rx="8" fill="#0b7285"/>
+<text x="280" y="37" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff">Factors influencing distribution</text>
+<line x1="280" y1="50" x2="280" y2="66" stroke="#333" stroke-width="1.5"/>
+<line x1="95" y1="66" x2="465" y2="66" stroke="#333" stroke-width="1.5"/>
+<line x1="95" y1="66" x2="95" y2="80" stroke="#333" stroke-width="1.5"/>
+<line x1="280" y1="66" x2="280" y2="80" stroke="#333" stroke-width="1.5"/>
+<line x1="465" y1="66" x2="465" y2="80" stroke="#333" stroke-width="1.5"/>
+<rect x="15" y="80" width="160" height="34" rx="6" fill="#e3fafc" stroke="#0b7285"/>
+<text x="95" y="102" text-anchor="middle" font-size="12" font-weight="bold" fill="#0b4f5c">I. Geographical</text>
+<rect x="200" y="80" width="160" height="34" rx="6" fill="#fff4e6" stroke="#d9480f"/>
+<text x="280" y="102" text-anchor="middle" font-size="12" font-weight="bold" fill="#8a2e06">II. Economic</text>
+<rect x="385" y="80" width="160" height="34" rx="6" fill="#f3f0ff" stroke="#5f3dc4"/>
+<text x="465" y="102" text-anchor="middle" font-size="12" font-weight="bold" fill="#3b2381">III. Social and cultural</text>
+<text x="25" y="140" font-size="11" fill="#333">• Availability of water</text>
+<text x="35" y="155" font-size="10" fill="#555">(river valleys)</text>
+<text x="25" y="175" font-size="11" fill="#333">• Landforms</text>
+<text x="35" y="190" font-size="10" fill="#555">(Ganga plains vs Himalayas)</text>
+<text x="25" y="210" font-size="11" fill="#333">• Climate</text>
+<text x="35" y="225" font-size="10" fill="#555">(Mediterranean pleasant)</text>
+<text x="25" y="245" font-size="11" fill="#333">• Soils</text>
+<text x="35" y="260" font-size="10" fill="#555">(fertile loamy soils)</text>
+<text x="210" y="140" font-size="11" fill="#333">• Minerals</text>
+<text x="220" y="155" font-size="10" fill="#555">(Katanga–Zambia copper belt)</text>
+<text x="210" y="180" font-size="11" fill="#333">• Urbanisation</text>
+<text x="220" y="195" font-size="10" fill="#555">(jobs, schools, hospitals)</text>
+<text x="210" y="220" font-size="11" fill="#333">• Industrialisation</text>
+<text x="220" y="235" font-size="10" fill="#555">(Kobe–Osaka, Japan)</text>
+<text x="395" y="140" font-size="11" fill="#333">• Religious / cultural</text>
+<text x="405" y="155" font-size="10" fill="#555">significance attracts</text>
+<text x="395" y="180" font-size="11" fill="#333">• Social and political</text>
+<text x="405" y="195" font-size="10" fill="#555">unrest drives people away</text>
+<text x="395" y="220" font-size="11" fill="#333">• Government incentives</text>
+<text x="405" y="235" font-size="10" fill="#555">to settle sparse areas or</text>
+<text x="405" y="249" font-size="10" fill="#555">move from crowded ones</text>
+</svg>
