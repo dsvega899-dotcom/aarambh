@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 268" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="520" height="268" fill="#ffffff"/>
+  <text x="260.0" y="24" text-anchor="middle" font-size="14" font-weight="bold" fill="#ae3ec9">Kisa Gotami's two journeys from house to house</text>
+  <defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#ae3ec9"/></marker></defs>
+  <rect x="33" y="42" width="210" height="82" rx="7" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.4"/>
+  <text x="138" y="60" text-anchor="middle" font-size="11" font-weight="bold" fill="#ae3ec9">First round</text>
+  <text x="138" y="76" text-anchor="middle" font-size="9.5" fill="#333333">asks for MEDICINE to</text>
+  <text x="138" y="89" text-anchor="middle" font-size="9.5" fill="#333333">revive her dead son;</text>
+  <text x="138" y="102" text-anchor="middle" font-size="9.5" fill="#333333">people say she has lost</text>
+  <text x="138" y="115" text-anchor="middle" font-size="9.5" fill="#333333">her senses</text>
+  <rect x="277" y="42" width="210" height="82" rx="7" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.4"/>
+  <text x="382" y="60" text-anchor="middle" font-size="11" font-weight="bold" fill="#ae3ec9">The Buddha</text>
+  <text x="382" y="76" text-anchor="middle" font-size="9.5" fill="#333333">asks for a handful of</text>
+  <text x="382" y="89" text-anchor="middle" font-size="9.5" fill="#333333">MUSTARD SEED from a house</text>
+  <text x="382" y="102" text-anchor="middle" font-size="9.5" fill="#333333">where no one has died</text>
+  <text x="382" y="115" text-anchor="middle" font-size="9.5" fill="#333333">(child, husband, parent, friend)</text>
+  <rect x="33" y="158" width="210" height="82" rx="7" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.4"/>
+  <text x="138" y="176" text-anchor="middle" font-size="11" font-weight="bold" fill="#ae3ec9">Second round</text>
+  <text x="138" y="192" text-anchor="middle" font-size="9.5" fill="#333333">everyone offers seed, but</text>
+  <text x="138" y="205" text-anchor="middle" font-size="9.5" fill="#333333">every house has lost</text>
+  <text x="138" y="218" text-anchor="middle" font-size="9.5" fill="#333333">someone: 'the living are</text>
+  <text x="138" y="231" text-anchor="middle" font-size="9.5" fill="#333333">few, the dead are many'</text>
+  <rect x="277" y="158" width="210" height="82" rx="7" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.4"/>
+  <text x="382" y="176" text-anchor="middle" font-size="11" font-weight="bold" fill="#ae3ec9">Realisation</text>
+  <text x="382" y="192" text-anchor="middle" font-size="9.5" fill="#333333">death is common to all;</text>
+  <text x="382" y="205" text-anchor="middle" font-size="9.5" fill="#333333">grief is selfish; draw out</text>
+  <text x="382" y="218" text-anchor="middle" font-size="9.5" fill="#333333">the 'arrow of lamentation'</text>
+  <text x="382" y="231" text-anchor="middle" font-size="9.5" fill="#333333">to find peace</text>
+  <line x1="245" y1="83" x2="273" y2="83" stroke="#ae3ec9" stroke-width="1.6" marker-end="url(#ah)"/>
+  <path d="M382 124 L382 141 L138 141 L138 154" fill="none" stroke="#ae3ec9" stroke-width="1.6" marker-end="url(#ah)"/>
+  <line x1="245" y1="199" x2="273" y2="199" stroke="#ae3ec9" stroke-width="1.6" marker-end="url(#ah)"/>
+  <text x="260.0" y="258" text-anchor="middle" font-size="10" font-style="italic" fill="#555555">The Buddha teaches by experience, not by argument.</text>
+</svg>
