@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 270" font-family="Arial, sans-serif" font-size="10">
+<rect width="560" height="270" fill="#fff"/>
+<text x="280" y="20" text-anchor="middle" font-size="14" font-weight="bold">The global commons (res communis humanitatis)</text>
+<circle cx="280" cy="140" r="52" fill="#e7f5ff" stroke="#1864ab" stroke-width="1.5"/>
+<text x="280" y="134" text-anchor="middle" font-weight="bold">Outside any</text><text x="280" y="147" text-anchor="middle" font-weight="bold">state's sovereign</text><text x="280" y="160" text-anchor="middle" font-weight="bold">jurisdiction</text>
+<g stroke="#adb5bd" stroke-width="1.5"><line x1="238" y1="110" x2="196" y2="84"/><line x1="322" y1="110" x2="364" y2="84"/><line x1="238" y1="170" x2="196" y2="196"/><line x1="322" y1="170" x2="364" y2="196"/></g>
+<g text-anchor="middle">
+<rect x="16" y="36" width="180" height="70" rx="6" fill="#f8f9fa" stroke="#868e96"/><text x="106" y="53" font-weight="bold">Earth's atmosphere</text><text x="106" y="69">global warming; ozone hole</text><text x="106" y="82">(mid-1980s)</text><text x="106" y="97" fill="#2b8a3e">Montreal Protocol 1987</text>
+<rect x="364" y="36" width="180" height="70" rx="6" fill="#f8f9fa" stroke="#868e96"/><text x="454" y="53" font-weight="bold">Antarctica</text><text x="454" y="69">90% of land ice, 70% of fresh</text><text x="454" y="82">water; 7 claimant states</text><text x="454" y="97" fill="#2b8a3e">Treaty 1959 · Protocol 1991</text>
+<rect x="16" y="180" width="180" height="70" rx="6" fill="#f8f9fa" stroke="#868e96"/><text x="106" y="197" font-weight="bold">Ocean floor</text><text x="106" y="213">overfishing, coastal pollution,</text><text x="106" y="226">oil spills, seabed mining</text>
+<rect x="364" y="180" width="180" height="70" rx="6" fill="#f8f9fa" stroke="#868e96"/><text x="454" y="197" font-weight="bold">Outer space</text><text x="454" y="213">benefits go to countries with</text><text x="454" y="226">technology: North–South gap</text>
+</g>
+</svg>

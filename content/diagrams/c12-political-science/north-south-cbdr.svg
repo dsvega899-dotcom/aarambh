@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 270" font-family="Arial, sans-serif" font-size="10">
+<rect width="560" height="270" fill="#fff"/>
+<text x="280" y="20" text-anchor="middle" font-size="14" font-weight="bold">North, South and "common but differentiated responsibilities"</text>
+<rect x="10" y="34" width="250" height="118" rx="6" fill="#e7f5ff" stroke="#1864ab"/>
+<text x="135" y="52" text-anchor="middle" font-weight="bold" fill="#1864ab">Global North (developed)</text>
+<text x="22" y="74">• worried most about ozone depletion</text><text x="22" y="88">  and global warming</text><text x="22" y="106">• discuss the environment as it is now</text><text x="22" y="124">• everyone should be equally</text><text x="22" y="138">  responsible</text>
+<rect x="300" y="34" width="250" height="118" rx="6" fill="#fff9db" stroke="#f08c00"/>
+<text x="425" y="52" text-anchor="middle" font-weight="bold" fill="#e8590c">Global South (developing)</text>
+<text x="312" y="74">• link development with environment</text><text x="312" y="92">• the North's industrialisation caused</text><text x="312" y="106">  most of the damage — it must do more</text><text x="312" y="124">• we need room to industrialise;</text><text x="312" y="138">  per capita emissions are low</text>
+<g stroke="#495057" stroke-width="1.5"><line x1="135" y1="152" x2="230" y2="176"/><line x1="425" y1="152" x2="330" y2="176"/></g>
+<rect x="110" y="176" width="340" height="80" rx="6" fill="#ebfbee" stroke="#2f9e44"/>
+<text x="280" y="194" text-anchor="middle" font-weight="bold" fill="#2b8a3e">Compromise: common but differentiated responsibilities</text>
+<text x="280" y="212" text-anchor="middle">Rio Declaration and UNFCCC (1992): all protect the Earth,</text>
+<text x="280" y="226" text-anchor="middle">developed countries bear the larger share</text>
+<text x="280" y="244" text-anchor="middle">Kyoto Protocol (1997): targets only for industrialised countries</text>
+</svg>
