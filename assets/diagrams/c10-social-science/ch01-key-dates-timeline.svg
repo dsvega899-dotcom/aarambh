@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="520" height="260" fill="#ffffff"/>
+  <text x="260" y="24" text-anchor="middle" font-size="14" font-weight="bold" fill="#1c3d5a">Key dates: French Revolution to First World War</text>
+  <path d="M20 140 H496" stroke="#1c3d5a" stroke-width="2.5"/>
+  <path d="M496 134 L508 140 L496 146 Z" fill="#1c3d5a"/>
+  <path d="M40 112 V140" stroke="#5c7cfa" stroke-width="1.2"/>
+  <text x="40" y="76" text-anchor="middle" font-size="11" font-weight="bold" fill="#c92a2a">1789</text>
+  <text x="40" y="90" text-anchor="middle" font-size="9.5" fill="#333333">French</text>
+  <text x="40" y="103" text-anchor="middle" font-size="9.5" fill="#333333">Revolution</text>
+  <circle cx="40" cy="140" r="4.5" fill="#ffffff" stroke="#c92a2a" stroke-width="2"/>
+  <path d="M84 140 V168" stroke="#5c7cfa" stroke-width="1.2"/>
+  <text x="84" y="182" text-anchor="middle" font-size="11" font-weight="bold" fill="#c92a2a">1804</text>
+  <text x="84" y="196" text-anchor="middle" font-size="9.5" fill="#333333">Civil Code</text>
+  <text x="84" y="209" text-anchor="middle" font-size="9.5" fill="#333333">(Napoleon)</text>
+  <circle cx="84" cy="140" r="4.5" fill="#ffffff" stroke="#c92a2a" stroke-width="2"/>
+  <path d="M128 112 V140" stroke="#5c7cfa" stroke-width="1.2"/>
+  <text x="128" y="76" text-anchor="middle" font-size="11" font-weight="bold" fill="#c92a2a">1815</text>
+  <text x="128" y="90" text-anchor="middle" font-size="9.5" fill="#333333">Congress of</text>
+  <text x="128" y="103" text-anchor="middle" font-size="9.5" fill="#333333">Vienna</text>
+  <circle cx="128" cy="140" r="4.5" fill="#ffffff" stroke="#c92a2a" stroke-width="2"/>
+  <path d="M172 140 V168" stroke="#5c7cfa" stroke-width="1.2"/>
+  <text x="172" y="182" text-anchor="middle" font-size="11" font-weight="bold" fill="#c92a2a">1821</text>
+  <text x="172" y="196" text-anchor="middle" font-size="9.5" fill="#333333">Greek war of</text>
+  <text x="172" y="209" text-anchor="middle" font-size="9.5" fill="#333333">independence</text>
+  <circle cx="172" cy="140" r="4.5" fill="#ffffff" stroke="#c92a2a" stroke-width="2"/>
+  <path d="M216 112 V140" stroke="#5c7cfa" stroke-width="1.2"/>
+  <text x="216" y="76" text-anchor="middle" font-size="11" font-weight="bold" fill="#c92a2a">1830</text>
+  <text x="216" y="90" text-anchor="middle" font-size="9.5" fill="#333333">July</text>
+  <text x="216" y="103" text-anchor="middle" font-size="9.5" fill="#333333">Revolution</text>
+  <circle cx="216" cy="140" r="4.5" fill="#ffffff" stroke="#c92a2a" stroke-width="2"/>
+  <path d="M260 140 V168" stroke="#5c7cfa" stroke-width="1.2"/>
+  <text x="260" y="182" text-anchor="middle" font-size="11" font-weight="bold" fill="#c92a2a">1832</text>
+  <text x="260" y="196" text-anchor="middle" font-size="9.5" fill="#333333">Greece</text>
+  <text x="260" y="209" text-anchor="middle" font-size="9.5" fill="#333333">independent</text>
+  <circle cx="260" cy="140" r="4.5" fill="#ffffff" stroke="#c92a2a" stroke-width="2"/>
+  <path d="M304 112 V140" stroke="#5c7cfa" stroke-width="1.2"/>
+  <text x="304" y="76" text-anchor="middle" font-size="11" font-weight="bold" fill="#c92a2a">1834</text>
+  <text x="304" y="90" text-anchor="middle" font-size="9.5" fill="#333333">Zollverein</text>
+  <text x="304" y="103" text-anchor="middle" font-size="9.5" fill="#333333">formed</text>
+  <circle cx="304" cy="140" r="4.5" fill="#ffffff" stroke="#c92a2a" stroke-width="2"/>
+  <path d="M348 140 V168" stroke="#5c7cfa" stroke-width="1.2"/>
+  <text x="348" y="182" text-anchor="middle" font-size="11" font-weight="bold" fill="#c92a2a">1848</text>
+  <text x="348" y="196" text-anchor="middle" font-size="9.5" fill="#333333">Revolutions;</text>
+  <text x="348" y="209" text-anchor="middle" font-size="9.5" fill="#333333">Frankfurt parl.</text>
+  <circle cx="348" cy="140" r="4.5" fill="#ffffff" stroke="#c92a2a" stroke-width="2"/>
+  <path d="M392 112 V140" stroke="#5c7cfa" stroke-width="1.2"/>
+  <text x="392" y="76" text-anchor="middle" font-size="11" font-weight="bold" fill="#c92a2a">1861</text>
+  <text x="392" y="90" text-anchor="middle" font-size="9.5" fill="#333333">Kingdom of</text>
+  <text x="392" y="103" text-anchor="middle" font-size="9.5" fill="#333333">Italy</text>
+  <circle cx="392" cy="140" r="4.5" fill="#ffffff" stroke="#c92a2a" stroke-width="2"/>
+  <path d="M436 140 V168" stroke="#5c7cfa" stroke-width="1.2"/>
+  <text x="436" y="182" text-anchor="middle" font-size="11" font-weight="bold" fill="#c92a2a">1871</text>
+  <text x="436" y="196" text-anchor="middle" font-size="9.5" fill="#333333">German Empire</text>
+  <text x="436" y="209" text-anchor="middle" font-size="9.5" fill="#333333">proclaimed</text>
+  <circle cx="436" cy="140" r="4.5" fill="#ffffff" stroke="#c92a2a" stroke-width="2"/>
+  <path d="M480 112 V140" stroke="#5c7cfa" stroke-width="1.2"/>
+  <text x="480" y="76" text-anchor="middle" font-size="11" font-weight="bold" fill="#c92a2a">1914</text>
+  <text x="480" y="90" text-anchor="middle" font-size="9.5" fill="#333333">First World</text>
+  <text x="480" y="103" text-anchor="middle" font-size="9.5" fill="#333333">War</text>
+  <circle cx="480" cy="140" r="4.5" fill="#ffffff" stroke="#c92a2a" stroke-width="2"/>
+  <text x="260" y="240" text-anchor="middle" font-size="9.5" fill="#555555">Unification of Italy 1859–70 · Unification of Germany 1866–71 · Balkan tension after 1871</text>
+</svg>

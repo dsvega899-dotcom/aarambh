@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="520" height="260" fill="#ffffff"/>
+  <text x="260" y="24" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Three flows of international economic exchange (1815-1914)</text>
+
+  <rect x="10" y="42" width="160" height="150" rx="8" fill="#e8f1fb" stroke="#2b6cb0" stroke-width="1.5"/>
+  <text x="90" y="64" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e3a5f">1. Trade</text>
+  <text x="90" y="80" text-anchor="middle" font-size="10" fill="#1e3a5f">(flow of goods)</text>
+  <text x="90" y="104" text-anchor="middle" font-size="10" fill="#1f2937">Mostly cloth and wheat</text>
+  <text x="90" y="120" text-anchor="middle" font-size="10" fill="#1f2937">India exported raw</text>
+  <text x="90" y="136" text-anchor="middle" font-size="10" fill="#1f2937">cotton, indigo, opium,</text>
+  <text x="90" y="152" text-anchor="middle" font-size="10" fill="#1f2937">grain; imported British</text>
+  <text x="90" y="168" text-anchor="middle" font-size="10" fill="#1f2937">manufactures</text>
+
+  <rect x="180" y="42" width="160" height="150" rx="8" fill="#eaf6ec" stroke="#2f855a" stroke-width="1.5"/>
+  <text x="260" y="64" text-anchor="middle" font-size="13" font-weight="bold" fill="#1c4532">2. Labour</text>
+  <text x="260" y="80" text-anchor="middle" font-size="10" fill="#1c4532">(migration of people)</text>
+  <text x="260" y="104" text-anchor="middle" font-size="10" fill="#1f2937">About 50 million Europeans</text>
+  <text x="260" y="120" text-anchor="middle" font-size="10" fill="#1f2937">to America and Australia</text>
+  <text x="260" y="136" text-anchor="middle" font-size="10" fill="#1f2937">India: indentured workers</text>
+  <text x="260" y="152" text-anchor="middle" font-size="10" fill="#1f2937">to Trinidad, Guyana, Fiji,</text>
+  <text x="260" y="168" text-anchor="middle" font-size="10" fill="#1f2937">Mauritius, Ceylon, Malaya</text>
+
+  <rect x="350" y="42" width="160" height="150" rx="8" fill="#fdf1e4" stroke="#c05621" stroke-width="1.5"/>
+  <text x="430" y="64" text-anchor="middle" font-size="13" font-weight="bold" fill="#7b341e">3. Capital</text>
+  <text x="430" y="80" text-anchor="middle" font-size="10" fill="#7b341e">(investment and loans)</text>
+  <text x="430" y="104" text-anchor="middle" font-size="10" fill="#1f2937">Short- and long-term</text>
+  <text x="430" y="120" text-anchor="middle" font-size="10" fill="#1f2937">loans over long distances,</text>
+  <text x="430" y="136" text-anchor="middle" font-size="10" fill="#1f2937">e.g. capital from London</text>
+  <text x="430" y="152" text-anchor="middle" font-size="10" fill="#1f2937">India: Shikaripuri shroffs,</text>
+  <text x="430" y="168" text-anchor="middle" font-size="10" fill="#1f2937">Nattukottai Chettiars</text>
+
+  <rect x="10" y="206" width="500" height="40" rx="6" fill="#f3f4f6" stroke="#6b7280" stroke-width="1"/>
+  <text x="260" y="223" text-anchor="middle" font-size="11" fill="#1f2937">The three flows were closely interwoven and affected people's lives.</text>
+  <text x="260" y="238" text-anchor="middle" font-size="11" fill="#1f2937">Labour migration was more restricted than flows of goods or capital.</text>
+</svg>

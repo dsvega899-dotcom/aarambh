@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="520" height="260" fill="#ffffff"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#444444"/></marker></defs>
+  <text x="260" y="22" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f3a5f">Textile industry: one complete value chain within India</text>
+  <rect x="10" y="40" width="88" height="46" rx="6" fill="#1f3a5f" stroke="#1f3a5f" stroke-width="1.2"/>
+  <text x="54.0" y="59" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">Fibre</text>
+  <text x="54.0" y="75" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">production</text>
+  <text x="54.0" y="102" text-anchor="middle" font-size="9" fill="#333333">cotton, jute, silk,</text>
+  <text x="54.0" y="114" text-anchor="middle" font-size="9" fill="#333333">wool, synthetic</text>
+  <line x1="99" y1="63" x2="112" y2="63" stroke="#444444" stroke-width="1.3" marker-end="url(#ah)"/>
+  <rect x="113" y="40" width="88" height="46" rx="6" fill="#1f3a5f" stroke="#1f3a5f" stroke-width="1.2"/>
+  <text x="157.0" y="68" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">Spinning</text>
+  <text x="157.0" y="102" text-anchor="middle" font-size="9" fill="#333333">fibre made</text>
+  <text x="157.0" y="114" text-anchor="middle" font-size="9" fill="#333333">into yarn</text>
+  <line x1="202" y1="63" x2="215" y2="63" stroke="#444444" stroke-width="1.3" marker-end="url(#ah)"/>
+  <rect x="216" y="40" width="88" height="46" rx="6" fill="#1f3a5f" stroke="#1f3a5f" stroke-width="1.2"/>
+  <text x="260.0" y="59" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">Weaving /</text>
+  <text x="260.0" y="75" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">knitting</text>
+  <text x="260.0" y="102" text-anchor="middle" font-size="9" fill="#333333">yarn made</text>
+  <text x="260.0" y="114" text-anchor="middle" font-size="9" fill="#333333">into fabric</text>
+  <line x1="305" y1="63" x2="318" y2="63" stroke="#444444" stroke-width="1.3" marker-end="url(#ah)"/>
+  <rect x="319" y="40" width="88" height="46" rx="6" fill="#1f3a5f" stroke="#1f3a5f" stroke-width="1.2"/>
+  <text x="363.0" y="59" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">Dyeing and</text>
+  <text x="363.0" y="75" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">finishing</text>
+  <text x="363.0" y="102" text-anchor="middle" font-size="9" fill="#333333">colour, print,</text>
+  <text x="363.0" y="114" text-anchor="middle" font-size="9" fill="#333333">processing</text>
+  <line x1="408" y1="63" x2="421" y2="63" stroke="#444444" stroke-width="1.3" marker-end="url(#ah)"/>
+  <rect x="422" y="40" width="88" height="46" rx="6" fill="#1f3a5f" stroke="#1f3a5f" stroke-width="1.2"/>
+  <text x="466.0" y="59" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">Garment</text>
+  <text x="466.0" y="75" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">making</text>
+  <text x="466.0" y="102" text-anchor="middle" font-size="9" fill="#333333">fabric made</text>
+  <text x="466.0" y="114" text-anchor="middle" font-size="9" fill="#333333">into clothes</text>
+  <rect x="10" y="130" width="245" height="56" rx="6" fill="#dbe7f3" stroke="#1f3a5f" stroke-width="1.2"/>
+  <text x="132" y="148" text-anchor="middle" font-size="10" font-weight="bold" fill="#1f3a5f">Spinning: centralised</text>
+  <text x="132" y="162" text-anchor="middle" font-size="9" fill="#222222">Maharashtra, Gujarat, Tamil Nadu</text>
+  <text x="132" y="175" text-anchor="middle" font-size="9" fill="#222222">world-class, competitive yarn</text>
+  <rect x="265" y="130" width="245" height="56" rx="6" fill="#dbe7f3" stroke="#1f3a5f" stroke-width="1.2"/>
+  <text x="387" y="148" text-anchor="middle" font-size="10" font-weight="bold" fill="#1f3a5f">Weaving: decentralised</text>
+  <text x="387" y="162" text-anchor="middle" font-size="9" fill="#222222">handloom, powerloom and mills</text>
+  <text x="387" y="175" text-anchor="middle" font-size="9" fill="#222222">keeps traditional skills and designs</text>
+  <rect x="10" y="196" width="500" height="54" rx="6" fill="#fff4dc" stroke="#b07d12" stroke-width="1.2"/>
+  <text x="260" y="214" text-anchor="middle" font-size="10" font-weight="bold" fill="#5c3d0b">The mismatch (a major drawback)</text>
+  <text x="260" y="228" text-anchor="middle" font-size="9" fill="#222222">Weaving units cannot use much of the high-quality yarn made in India,</text>
+  <text x="260" y="241" text-anchor="middle" font-size="9" fill="#222222">so spinners export yarn while garment makers import fabric.</text>
+</svg>

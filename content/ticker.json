@@ -1,6 +1,12 @@
 [
   {
     "kind": "new",
+    "text": "New: Class 10 Social Science complete · 22 chapters with video solutions + board practice paper",
+    "url": "subjects/c10-social-science/",
+    "until": "2026-12-27"
+  },
+  {
+    "kind": "new",
     "text": "New: Class 12 Sociology complete · 11 chapters with video solutions + board practice paper",
     "url": "subjects/c12-sociology/",
     "until": "2026-12-27"

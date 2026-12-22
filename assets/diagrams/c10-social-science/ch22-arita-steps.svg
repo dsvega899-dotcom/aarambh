@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="520" height="260" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333333"/>
+    </marker>
+  </defs>
+  <text x="260" y="20" font-size="13" font-weight="bold" text-anchor="middle">Arita's complaint, step by step</text>
+
+  <rect x="10" y="40" width="115" height="52" rx="6" fill="#e6f0fa" stroke="#3a6ea5"/>
+  <text x="67" y="58" font-size="10" text-anchor="middle" font-weight="bold">1 (g)</text>
+  <text x="67" y="72" font-size="10" text-anchor="middle">Buys a wall clock</text>
+  <text x="67" y="85" font-size="10" text-anchor="middle">from a retail outlet</text>
+
+  <rect x="137" y="40" width="115" height="52" rx="6" fill="#e6f0fa" stroke="#3a6ea5"/>
+  <text x="194" y="58" font-size="10" text-anchor="middle" font-weight="bold">2 (c)</text>
+  <text x="194" y="72" font-size="10" text-anchor="middle">Finds the clock</text>
+  <text x="194" y="85" font-size="10" text-anchor="middle">is defective</text>
+
+  <rect x="264" y="40" width="115" height="52" rx="6" fill="#fdecdf" stroke="#c0622f"/>
+  <text x="321" y="58" font-size="10" text-anchor="middle" font-weight="bold">3 (e)</text>
+  <text x="321" y="72" font-size="10" text-anchor="middle">Complains in vain to</text>
+  <text x="321" y="85" font-size="10" text-anchor="middle">dealer and branch</text>
+
+  <rect x="391" y="40" width="115" height="52" rx="6" fill="#fff4d6" stroke="#b8860b"/>
+  <text x="448" y="58" font-size="10" text-anchor="middle" font-weight="bold">4 (b)</text>
+  <text x="448" y="72" font-size="10" text-anchor="middle">Engages a</text>
+  <text x="448" y="85" font-size="10" text-anchor="middle">professional</text>
+
+  <line x1="126" y1="66" x2="135" y2="66" stroke="#333333" marker-end="url(#a)"/>
+  <line x1="253" y1="66" x2="262" y2="66" stroke="#333333" marker-end="url(#a)"/>
+  <line x1="380" y1="66" x2="389" y2="66" stroke="#333333" marker-end="url(#a)"/>
+  <path d="M448,94 L448,118 L448,140" fill="none" stroke="#333333" marker-end="url(#a)"/>
+
+  <rect x="391" y="142" width="115" height="52" rx="6" fill="#fff4d6" stroke="#b8860b"/>
+  <text x="448" y="160" font-size="10" text-anchor="middle" font-weight="bold">5 (a)</text>
+  <text x="448" y="174" font-size="10" text-anchor="middle">Files a case in the</text>
+  <text x="448" y="187" font-size="10" text-anchor="middle">District Commission</text>
+
+  <rect x="264" y="142" width="115" height="52" rx="6" fill="#fff4d6" stroke="#b8860b"/>
+  <text x="321" y="160" font-size="10" text-anchor="middle" font-weight="bold">6 (f)</text>
+  <text x="321" y="174" font-size="10" text-anchor="middle">Shows bill and</text>
+  <text x="321" y="187" font-size="10" text-anchor="middle">warranty card</text>
+
+  <rect x="137" y="142" width="115" height="52" rx="6" fill="#fff4d6" stroke="#b8860b"/>
+  <text x="194" y="160" font-size="10" text-anchor="middle" font-weight="bold">7 (d)</text>
+  <text x="194" y="174" font-size="10" text-anchor="middle">Attends the</text>
+  <text x="194" y="187" font-size="10" text-anchor="middle">proceedings</text>
+
+  <rect x="10" y="142" width="115" height="52" rx="6" fill="#e3f2e5" stroke="#3d8b4a"/>
+  <text x="67" y="160" font-size="10" text-anchor="middle" font-weight="bold">8 (h)</text>
+  <text x="67" y="174" font-size="10" text-anchor="middle">Gets a new clock</text>
+  <text x="67" y="187" font-size="10" text-anchor="middle">at no extra cost</text>
+
+  <line x1="390" y1="168" x2="381" y2="168" stroke="#333333" marker-end="url(#a)"/>
+  <line x1="263" y1="168" x2="254" y2="168" stroke="#333333" marker-end="url(#a)"/>
+  <line x1="136" y1="168" x2="127" y2="168" stroke="#333333" marker-end="url(#a)"/>
+
+  <text x="260" y="224" font-size="11" text-anchor="middle" fill="#444444">Correct order: g, c, e, b, a, f, d, h</text>
+  <text x="260" y="242" font-size="10" text-anchor="middle" fill="#444444">Letters are those of the jumbled list in the NCERT activity.</text>
+</svg>

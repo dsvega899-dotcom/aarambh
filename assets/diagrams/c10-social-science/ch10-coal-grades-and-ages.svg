@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="520" height="260" fill="#ffffff"/>
+  <text x="260" y="20" font-size="12.5" font-weight="bold" fill="#222222" text-anchor="middle">Grades of coal (by depth and time of burial)</text>
+  <!-- four boxes -->
+  <rect x="10" y="32" width="110" height="64" rx="6" fill="#d9c7a7" stroke="#7f6000"/>
+  <text x="65" y="52" font-size="12" font-weight="bold" fill="#3b2d00" text-anchor="middle">Peat</text>
+  <text x="65" y="68" font-size="9.5" fill="#222222" text-anchor="middle">swamp plants decay</text>
+  <text x="65" y="82" font-size="9.5" fill="#222222" text-anchor="middle">low carbon, moist</text>
+  <rect x="142" y="32" width="110" height="64" rx="6" fill="#a68a5b" stroke="#5c4500"/>
+  <text x="197" y="52" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">Lignite</text>
+  <text x="197" y="68" font-size="9.5" fill="#ffffff" text-anchor="middle">soft brown coal</text>
+  <text x="197" y="82" font-size="9.5" fill="#ffffff" text-anchor="middle">Neyveli (Tamil Nadu)</text>
+  <rect x="274" y="32" width="110" height="64" rx="6" fill="#5a4a3a" stroke="#2b2118"/>
+  <text x="329" y="52" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">Bituminous</text>
+  <text x="329" y="68" font-size="9.5" fill="#ffffff" text-anchor="middle">most common in use</text>
+  <text x="329" y="82" font-size="9.5" fill="#ffffff" text-anchor="middle">metallurgical grade</text>
+  <rect x="406" y="32" width="104" height="64" rx="6" fill="#222222" stroke="#000000"/>
+  <text x="458" y="52" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">Anthracite</text>
+  <text x="458" y="68" font-size="9.5" fill="#ffffff" text-anchor="middle">highest quality</text>
+  <text x="458" y="82" font-size="9.5" fill="#ffffff" text-anchor="middle">hard coal</text>
+  <!-- arrows between boxes -->
+  <line x1="120" y1="64" x2="136" y2="64" stroke="#333333" stroke-width="1.8"/>
+  <polygon points="142,64 134,60 134,68" fill="#333333"/>
+  <line x1="252" y1="64" x2="268" y2="64" stroke="#333333" stroke-width="1.8"/>
+  <polygon points="274,64 266,60 266,68" fill="#333333"/>
+  <line x1="384" y1="64" x2="400" y2="64" stroke="#333333" stroke-width="1.8"/>
+  <polygon points="406,64 398,60 398,68" fill="#333333"/>
+  <!-- long arrow -->
+  <line x1="20" y1="114" x2="492" y2="114" stroke="#c00000" stroke-width="2"/>
+  <polygon points="502,114 490,108 490,120" fill="#c00000"/>
+  <text x="260" y="132" font-size="10.5" fill="#c00000" text-anchor="middle">carbon content and heating value increase; moisture decreases</text>
+  <!-- ages -->
+  <text x="260" y="156" font-size="12.5" font-weight="bold" fill="#222222" text-anchor="middle">Two geological ages of Indian coal</text>
+  <rect x="10" y="166" width="500" height="40" rx="6" fill="#e2efda" stroke="#548235"/>
+  <text x="20" y="182" font-size="10.5" font-weight="bold" fill="#375623">Gondwana (a little over 200 million years) - most metallurgical coal</text>
+  <text x="20" y="198" font-size="10" fill="#222222">Damodar valley (Jharia, Raniganj, Bokaro); Godavari, Mahanadi, Son, Wardha valleys</text>
+  <rect x="10" y="212" width="500" height="40" rx="6" fill="#fbe5d6" stroke="#bf6a00"/>
+  <text x="20" y="228" font-size="10.5" font-weight="bold" fill="#843c0c">Tertiary (about 55 million years old)</text>
+  <text x="20" y="244" font-size="10" fill="#222222">North-east: Meghalaya, Assam, Arunachal Pradesh, Nagaland</text>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="520" height="260" fill="#ffffff"/>
+  <!-- root -->
+  <rect x="205" y="8" width="110" height="26" rx="5" fill="#1f4e79"/>
+  <text x="260" y="26" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">Minerals</text>
+  <!-- connectors root to level 2 -->
+  <line x1="260" y1="34" x2="260" y2="48" stroke="#555555" stroke-width="1.5"/>
+  <line x1="157" y1="48" x2="467" y2="48" stroke="#555555" stroke-width="1.5"/>
+  <line x1="157" y1="48" x2="157" y2="62" stroke="#555555" stroke-width="1.5"/>
+  <line x1="364" y1="48" x2="364" y2="62" stroke="#555555" stroke-width="1.5"/>
+  <line x1="467" y1="48" x2="467" y2="62" stroke="#555555" stroke-width="1.5"/>
+  <!-- level 2 -->
+  <rect x="102" y="62" width="110" height="26" rx="5" fill="#2e75b6"/>
+  <text x="157" y="80" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">Metallic</text>
+  <rect x="318" y="62" width="92" height="26" rx="5" fill="#548235"/>
+  <text x="364" y="80" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">Non-metallic</text>
+  <rect x="420" y="62" width="94" height="26" rx="5" fill="#bf6a00"/>
+  <text x="467" y="79" font-size="10.5" font-weight="bold" fill="#ffffff" text-anchor="middle">Energy minerals</text>
+  <!-- metallic to level 3 -->
+  <line x1="157" y1="88" x2="157" y2="100" stroke="#555555" stroke-width="1.5"/>
+  <line x1="56" y1="100" x2="260" y2="100" stroke="#555555" stroke-width="1.5"/>
+  <line x1="56" y1="100" x2="56" y2="112" stroke="#555555" stroke-width="1.5"/>
+  <line x1="158" y1="100" x2="158" y2="112" stroke="#555555" stroke-width="1.5"/>
+  <line x1="260" y1="100" x2="260" y2="112" stroke="#555555" stroke-width="1.5"/>
+  <line x1="364" y1="88" x2="364" y2="112" stroke="#555555" stroke-width="1.5"/>
+  <line x1="467" y1="88" x2="467" y2="112" stroke="#555555" stroke-width="1.5"/>
+  <!-- level 3: ferrous -->
+  <rect x="8" y="112" width="96" height="120" rx="5" fill="#deebf7" stroke="#2e75b6"/>
+  <text x="56" y="129" font-size="11.5" font-weight="bold" fill="#1f4e79" text-anchor="middle">Ferrous</text>
+  <text x="56" y="152" font-size="10.5" fill="#222222" text-anchor="middle">Iron ore</text>
+  <text x="56" y="170" font-size="10.5" fill="#222222" text-anchor="middle">Manganese</text>
+  <text x="56" y="188" font-size="10.5" fill="#222222" text-anchor="middle">Nickel</text>
+  <text x="56" y="206" font-size="10.5" fill="#222222" text-anchor="middle">Cobalt, etc.</text>
+  <!-- non-ferrous -->
+  <rect x="110" y="112" width="96" height="120" rx="5" fill="#deebf7" stroke="#2e75b6"/>
+  <text x="158" y="129" font-size="11.5" font-weight="bold" fill="#1f4e79" text-anchor="middle">Non-ferrous</text>
+  <text x="158" y="152" font-size="10.5" fill="#222222" text-anchor="middle">Copper</text>
+  <text x="158" y="170" font-size="10.5" fill="#222222" text-anchor="middle">Lead</text>
+  <text x="158" y="188" font-size="10.5" fill="#222222" text-anchor="middle">Tin</text>
+  <text x="158" y="206" font-size="10.5" fill="#222222" text-anchor="middle">Bauxite, etc.</text>
+  <!-- precious -->
+  <rect x="212" y="112" width="96" height="120" rx="5" fill="#deebf7" stroke="#2e75b6"/>
+  <text x="260" y="129" font-size="11.5" font-weight="bold" fill="#1f4e79" text-anchor="middle">Precious</text>
+  <text x="260" y="152" font-size="10.5" fill="#222222" text-anchor="middle">Gold</text>
+  <text x="260" y="170" font-size="10.5" fill="#222222" text-anchor="middle">Silver</text>
+  <text x="260" y="188" font-size="10.5" fill="#222222" text-anchor="middle">Platinum, etc.</text>
+  <!-- non-metallic list -->
+  <rect x="318" y="112" width="92" height="140" rx="5" fill="#e2efda" stroke="#548235"/>
+  <text x="364" y="128" font-size="10.5" fill="#222222" text-anchor="middle">Mica</text>
+  <text x="364" y="143" font-size="10.5" fill="#222222" text-anchor="middle">Salt</text>
+  <text x="364" y="158" font-size="10.5" fill="#222222" text-anchor="middle">Potash</text>
+  <text x="364" y="173" font-size="10.5" fill="#222222" text-anchor="middle">Sulphur</text>
+  <text x="364" y="188" font-size="10.5" fill="#222222" text-anchor="middle">Granite</text>
+  <text x="364" y="203" font-size="10.5" fill="#222222" text-anchor="middle">Limestone</text>
+  <text x="364" y="218" font-size="10.5" fill="#222222" text-anchor="middle">Marble</text>
+  <text x="364" y="233" font-size="10.5" fill="#222222" text-anchor="middle">Sandstone, etc.</text>
+  <!-- energy list -->
+  <rect x="420" y="112" width="94" height="80" rx="5" fill="#fbe5d6" stroke="#bf6a00"/>
+  <text x="467" y="134" font-size="10.5" fill="#222222" text-anchor="middle">Coal</text>
+  <text x="467" y="154" font-size="10.5" fill="#222222" text-anchor="middle">Petroleum</text>
+  <text x="467" y="174" font-size="10.5" fill="#222222" text-anchor="middle">Natural gas</text>
+  <text x="158" y="252" font-size="10" fill="#555555" text-anchor="middle">Ferrous = contains iron; non-ferrous = no iron</text>
+</svg>

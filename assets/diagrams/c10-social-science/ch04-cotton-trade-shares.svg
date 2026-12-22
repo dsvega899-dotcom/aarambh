@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="520" height="260" fill="#ffffff"/>
+  <text x="260" y="20" text-anchor="middle" font-size="13" font-weight="bold" fill="#333333">Cotton piece-goods in India's foreign trade (per cent of value)</text>
+  <!-- axis: baseline y=210, 2.5 px per per cent -->
+  <line x1="50" y1="210" x2="505" y2="210" stroke="#333333" stroke-width="1"/>
+  <line x1="50" y1="60" x2="50" y2="210" stroke="#333333" stroke-width="1"/>
+  <line x1="50" y1="160" x2="505" y2="160" stroke="#dddddd" stroke-width="1"/>
+  <line x1="50" y1="110" x2="505" y2="110" stroke="#dddddd" stroke-width="1"/>
+  <line x1="50" y1="60" x2="505" y2="60" stroke="#dddddd" stroke-width="1"/>
+  <text x="44" y="213" text-anchor="end" font-size="10" fill="#555555">0</text>
+  <text x="44" y="163" text-anchor="end" font-size="10" fill="#555555">20</text>
+  <text x="44" y="113" text-anchor="end" font-size="10" fill="#555555">40</text>
+  <text x="44" y="63" text-anchor="end" font-size="10" fill="#555555">60</text>
+  <!-- exports group -->
+  <rect x="75" y="127.5" width="56" height="82.5" fill="#2f5d8a"/>
+  <text x="103" y="121" text-anchor="middle" font-size="11" font-weight="bold" fill="#2f5d8a">33%</text>
+  <text x="103" y="224" text-anchor="middle" font-size="10" fill="#333333">1811-12</text>
+  <rect x="150" y="202.5" width="56" height="7.5" fill="#2f5d8a"/>
+  <text x="178" y="196" text-anchor="middle" font-size="11" font-weight="bold" fill="#2f5d8a">3%</text>
+  <text x="178" y="224" text-anchor="middle" font-size="10" fill="#333333">1850-51</text>
+  <text x="140" y="244" text-anchor="middle" font-size="11" font-weight="bold" fill="#2f5d8a">Share of India's EXPORTS</text>
+  <!-- imports group -->
+  <rect x="270" y="209" width="56" height="1" fill="#b5541c"/>
+  <text x="298" y="200" text-anchor="middle" font-size="11" font-weight="bold" fill="#b5541c">almost 0</text>
+  <text x="298" y="224" text-anchor="middle" font-size="10" fill="#333333">late 1700s</text>
+  <rect x="345" y="132.5" width="56" height="77.5" fill="#b5541c"/>
+  <text x="373" y="126" text-anchor="middle" font-size="11" font-weight="bold" fill="#b5541c">31%</text>
+  <text x="373" y="224" text-anchor="middle" font-size="10" fill="#333333">1850</text>
+  <rect x="420" y="85" width="56" height="125" fill="#b5541c"/>
+  <text x="448" y="79" text-anchor="middle" font-size="11" font-weight="bold" fill="#b5541c">over 50%</text>
+  <text x="448" y="224" text-anchor="middle" font-size="10" fill="#333333">1870s</text>
+  <text x="373" y="244" text-anchor="middle" font-size="11" font-weight="bold" fill="#b5541c">Share of India's IMPORTS</text>
+  <line x1="235" y1="50" x2="235" y2="232" stroke="#999999" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="260" y="38" text-anchor="middle" font-size="10" fill="#555555">From exporter of fine cloth to market for Manchester cloth</text>
+</svg>

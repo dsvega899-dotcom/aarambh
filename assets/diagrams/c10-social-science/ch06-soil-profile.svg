@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+<rect x="0" y="0" width="520" height="260" fill="#ffffff"/>
+<text x="10" y="18" font-size="12" font-weight="bold" fill="#222222">Soil profile: layers (horizons) from surface to rock</text>
+<line x1="30" y1="38" x2="190" y2="38" stroke="#3c8d4f" stroke-width="3"/>
+<text x="110" y="33" font-size="9" fill="#3c8d4f" text-anchor="middle">ground surface</text>
+<rect x="30" y="40" width="160" height="30" fill="#5a3e2b" stroke="#ffffff" stroke-width="1"/>
+<line x1="190" y1="55.0" x2="214" y2="55.0" stroke="#555555" stroke-width="1"/>
+<text x="218" y="52.0" font-size="11" font-weight="bold" fill="#222222">Top soil (A horizon)</text>
+<text x="218" y="66.0" font-size="9.5" fill="#444444">Dark, humus-rich; roots, worms, microbes live here</text>
+<rect x="30" y="72" width="160" height="50" fill="#8a5a3a" stroke="#ffffff" stroke-width="1"/>
+<line x1="190" y1="97.0" x2="214" y2="97.0" stroke="#555555" stroke-width="1"/>
+<text x="218" y="94.0" font-size="11" font-weight="bold" fill="#222222">Subsoil (B horizon)</text>
+<text x="218" y="108.0" font-size="9.5" fill="#444444">Less humus; minerals washed down from above collect</text>
+<rect x="30" y="124" width="160" height="50" fill="#b98a5e" stroke="#ffffff" stroke-width="1"/>
+<line x1="190" y1="149.0" x2="214" y2="149.0" stroke="#555555" stroke-width="1"/>
+<text x="218" y="146.0" font-size="11" font-weight="bold" fill="#222222">Weathered rock (C horizon)</text>
+<text x="218" y="160.0" font-size="9.5" fill="#444444">Loose, broken pieces of the parent rock</text>
+<rect x="30" y="176" width="160" height="52" fill="#8f8f8f" stroke="#ffffff" stroke-width="1"/>
+<line x1="190" y1="202.0" x2="214" y2="202.0" stroke="#555555" stroke-width="1"/>
+<text x="218" y="199.0" font-size="11" font-weight="bold" fill="#222222">Parent rock / bedrock</text>
+<text x="218" y="213.0" font-size="9.5" fill="#444444">Unweathered rock from which the soil forms</text>
+<text x="10" y="248" font-size="9.5" fill="#555555">Top soil forms very slowly, so losing it to erosion is a serious loss.</text>
+</svg>

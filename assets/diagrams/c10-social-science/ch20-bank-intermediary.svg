@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="520" height="260" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333333"/>
+    </marker>
+  </defs>
+  <text x="260" y="20" font-size="13" font-weight="bold" text-anchor="middle">How a bank links savers and borrowers</text>
+
+  <rect x="185" y="34" width="150" height="34" rx="6" fill="#efe6f7" stroke="#7a4fa3"/>
+  <text x="260" y="49" font-size="11" text-anchor="middle" font-weight="bold">Reserve Bank of India</text>
+  <text x="260" y="62" font-size="10" text-anchor="middle">supervises the banks</text>
+  <line x1="260" y1="70" x2="260" y2="98" stroke="#7a4fa3" stroke-dasharray="4 3" marker-end="url(#a)"/>
+
+  <rect x="15" y="100" width="130" height="62" rx="6" fill="#e6f0fa" stroke="#3a6ea5"/>
+  <text x="80" y="122" font-size="11" text-anchor="middle" font-weight="bold">Depositors</text>
+  <text x="80" y="138" font-size="10" text-anchor="middle">people with extra</text>
+  <text x="80" y="151" font-size="10" text-anchor="middle">money (surplus)</text>
+
+  <rect x="195" y="100" width="130" height="62" rx="6" fill="#fff4d6" stroke="#b8860b"/>
+  <text x="260" y="122" font-size="11" text-anchor="middle" font-weight="bold">Bank</text>
+  <text x="260" y="138" font-size="10" text-anchor="middle">keeps about 15% as</text>
+  <text x="260" y="151" font-size="10" text-anchor="middle">cash, lends the rest</text>
+
+  <rect x="375" y="100" width="130" height="62" rx="6" fill="#e3f2e5" stroke="#3d8b4a"/>
+  <text x="440" y="122" font-size="11" text-anchor="middle" font-weight="bold">Borrowers</text>
+  <text x="440" y="138" font-size="10" text-anchor="middle">people who need</text>
+  <text x="440" y="151" font-size="10" text-anchor="middle">money (loans)</text>
+
+  <line x1="147" y1="118" x2="193" y2="118" stroke="#333333" marker-end="url(#a)"/>
+  <text x="170" y="112" font-size="9" text-anchor="middle">deposits</text>
+  <line x1="193" y1="146" x2="147" y2="146" stroke="#333333" marker-end="url(#a)"/>
+  <text x="170" y="160" font-size="9" text-anchor="middle">interest</text>
+
+  <line x1="327" y1="118" x2="373" y2="118" stroke="#333333" marker-end="url(#a)"/>
+  <text x="350" y="112" font-size="9" text-anchor="middle">loans</text>
+  <line x1="373" y1="146" x2="327" y2="146" stroke="#333333" marker-end="url(#a)"/>
+  <text x="350" y="160" font-size="9" text-anchor="middle">interest</text>
+
+  <text x="80" y="186" font-size="10" text-anchor="middle">bank pays a LOWER</text>
+  <text x="80" y="199" font-size="10" text-anchor="middle">rate on deposits</text>
+  <text x="440" y="186" font-size="10" text-anchor="middle">bank charges a HIGHER</text>
+  <text x="440" y="199" font-size="10" text-anchor="middle">rate on loans</text>
+
+  <rect x="110" y="214" width="300" height="34" rx="6" fill="#f4f4f4" stroke="#888888"/>
+  <text x="260" y="229" font-size="11" text-anchor="middle" font-weight="bold">Loan rate minus deposit rate</text>
+  <text x="260" y="242" font-size="10" text-anchor="middle">= the main source of income of banks</text>
+</svg>
