@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" font-family="Arial, sans-serif" font-size="10">
+<rect width="560" height="280" fill="#fff"/>
+<text x="280" y="20" text-anchor="middle" font-size="14" font-weight="bold">Lok Sabha seats won: BJP and Congress, 2004–2019</text>
+<line x1="60" y1="240" x2="530" y2="240" stroke="#495057" stroke-width="1.5"/>
+<line x1="60" y1="87.0" x2="530" y2="87.0" stroke="#c92a2a" stroke-dasharray="5 4"/>
+<text x="64" y="83.0" font-size="9" fill="#c92a2a">majority mark: 272 of 543</text>
+<rect x="90" y="162.4" width="34" height="77.6" fill="#f08c00"/><text x="107" y="158.4" text-anchor="middle" font-weight="bold">138</text><rect x="130" y="158.4" width="34" height="81.6" fill="#1864ab"/><text x="147" y="154.4" text-anchor="middle" font-weight="bold">145</text><text x="127" y="255" text-anchor="middle" font-weight="bold">2004</text><rect x="205" y="174.8" width="34" height="65.2" fill="#f08c00"/><text x="222" y="170.8" text-anchor="middle" font-weight="bold">116</text><rect x="245" y="124.1" width="34" height="115.9" fill="#1864ab"/><text x="262" y="120.1" text-anchor="middle" font-weight="bold">206</text><text x="242" y="255" text-anchor="middle" font-weight="bold">2009</text><rect x="320" y="81.4" width="34" height="158.6" fill="#f08c00"/><text x="337" y="77.4" text-anchor="middle" font-weight="bold">282</text><rect x="360" y="215.2" width="34" height="24.8" fill="#1864ab"/><text x="377" y="211.2" text-anchor="middle" font-weight="bold">44</text><text x="357" y="255" text-anchor="middle" font-weight="bold">2014</text><rect x="435" y="69.6" width="34" height="170.4" fill="#f08c00"/><text x="452" y="65.6" text-anchor="middle" font-weight="bold">303</text><rect x="475" y="210.8" width="34" height="29.2" fill="#1864ab"/><text x="492" y="206.8" text-anchor="middle" font-weight="bold">52</text><text x="472" y="255" text-anchor="middle" font-weight="bold">2019</text>
+<rect x="170" y="262" width="12" height="10" fill="#f08c00"/><text x="186" y="271">BJP</text>
+<rect x="250" y="262" width="12" height="10" fill="#1864ab"/><text x="266" y="271">Congress (INC)</text>
+<text x="370" y="271" font-size="9" fill="#495057">source: NCERT table</text>
+</svg>
