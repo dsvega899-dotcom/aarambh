@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="260" fill="#fff"/>
+<text x="260" y="24" text-anchor="middle" font-weight="bold">Every probability lies between 0 and 1</text>
+<line x1="50" y1="130" x2="470" y2="130" stroke="#495057" stroke-width="3"/>
+<line x1="50.0" y1="120" x2="50.0" y2="140" stroke="#e03131" stroke-width="2.5"/>
+<text x="50.0" y="112" text-anchor="middle" font-weight="bold" fill="#e03131">0</text>
+<line x1="120.0" y1="120" x2="120.0" y2="140" stroke="#1c7ed6" stroke-width="2.5"/>
+<text x="120.0" y="112" text-anchor="middle" font-weight="bold" fill="#1c7ed6">1/6</text>
+<line x1="260.0" y1="120" x2="260.0" y2="140" stroke="#1c7ed6" stroke-width="2.5"/>
+<text x="260.0" y="112" text-anchor="middle" font-weight="bold" fill="#1c7ed6">1/2</text>
+<line x1="365.0" y1="120" x2="365.0" y2="140" stroke="#1c7ed6" stroke-width="2.5"/>
+<text x="365.0" y="112" text-anchor="middle" font-weight="bold" fill="#1c7ed6">3/4</text>
+<line x1="470.0" y1="120" x2="470.0" y2="140" stroke="#2f9e44" stroke-width="2.5"/>
+<text x="470.0" y="112" text-anchor="middle" font-weight="bold" fill="#2f9e44">1</text>
+<text x="42.0" y="162" text-anchor="start" font-size="12" fill="#e03131" font-weight="bold">Impossible</text>
+<text x="42.0" y="178" text-anchor="start" font-size="12" fill="#e03131">getting 8 on</text>
+<text x="42.0" y="194" text-anchor="start" font-size="12" fill="#e03131">one die</text>
+<text x="120.0" y="66" text-anchor="middle" font-size="12" fill="#343a40">getting a 6</text>
+<text x="120.0" y="82" text-anchor="middle" font-size="12" fill="#343a40">on one die</text>
+<text x="260.0" y="66" text-anchor="middle" font-size="12" fill="#343a40">head on one</text>
+<text x="260.0" y="82" text-anchor="middle" font-size="12" fill="#343a40">coin toss</text>
+<text x="365.0" y="66" text-anchor="middle" font-size="12" fill="#343a40">at least one</text>
+<text x="365.0" y="82" text-anchor="middle" font-size="12" fill="#343a40">head, 2 coins</text>
+<text x="478.0" y="162" text-anchor="end" font-size="12" fill="#2f9e44" font-weight="bold">Sure</text>
+<text x="478.0" y="178" text-anchor="end" font-size="12" fill="#2f9e44">number less</text>
+<text x="478.0" y="194" text-anchor="end" font-size="12" fill="#2f9e44">than 7 on a die</text>
+<text x="190" y="214" text-anchor="end" font-size="12" fill="#495057">less likely</text>
+<line x1="200" y1="210" x2="320" y2="210" stroke="#495057" stroke-width="1.5"/>
+<polygon points="320,210 312,206 312,214" fill="#495057"/>
+<text x="330" y="214" font-size="12" fill="#495057">more likely</text>
+<text x="260" y="240" text-anchor="middle" font-size="12" fill="#495057">P(E) + P(not E) = 1, so if P(E) = 1/6 then P(not E) = 5/6</text>
+</svg>
