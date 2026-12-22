@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" font-family="Arial, sans-serif" font-size="11">
+<rect width="560" height="300" fill="#fff"/>
+<text x="280" y="20" text-anchor="middle" font-size="14" font-weight="bold">Power in rural Bengal after the Permanent Settlement (1793)</text>
+<g text-anchor="middle">
+<rect x="200" y="34" width="160" height="40" rx="6" fill="#e7f5ff" stroke="#1c7ed6"/>
+<text x="280" y="52" font-weight="bold">East India Company</text>
+<text x="280" y="66" font-size="10">fixes the jama for each zamindari</text>
+<rect x="200" y="112" width="160" height="40" rx="6" fill="#fff3bf" stroke="#f08c00"/>
+<text x="280" y="130" font-weight="bold">Zamindar</text>
+<text x="280" y="144" font-size="10">collects rent through his amlah</text>
+<rect x="200" y="190" width="160" height="40" rx="6" fill="#ebfbee" stroke="#2f9e44"/>
+<text x="280" y="208" font-weight="bold">Ryots (raiyats)</text>
+<text x="280" y="222" font-size="10">cultivate; sublet some land</text>
+<rect x="180" y="256" width="200" height="36" rx="6" fill="#f8f9fa" stroke="#868e96"/>
+<text x="280" y="272" font-weight="bold">Under-ryots</text>
+<text x="280" y="285" font-size="10">sharecroppers (adhiyars, bargadars)</text>
+<rect x="420" y="150" width="130" height="62" rx="6" fill="#ffe3e3" stroke="#c2255c"/>
+<text x="485" y="170" font-weight="bold">Jotedar</text>
+<text x="485" y="184" font-size="10">rich peasant: land,</text>
+<text x="485" y="197" font-size="10">trade, moneylending</text>
+</g>
+<g stroke="#495057" stroke-width="1.5" fill="none">
+<line x1="280" y1="112" x2="280" y2="80"/>
+<line x1="280" y1="190" x2="280" y2="158"/>
+<line x1="280" y1="256" x2="280" y2="236"/>
+<line x1="420" y1="172" x2="366" y2="200"/>
+<line x1="366" y1="218" x2="420" y2="198"/>
+</g>
+<g fill="#495057">
+<polygon points="275,82 285,82 280,74"/>
+<polygon points="275,160 285,160 280,152"/>
+<polygon points="275,238 285,238 280,230"/>
+<polygon points="368,195 362,204 372,203"/>
+<polygon points="416,193 420,202 427,195"/>
+</g>
+<g font-size="10" fill="#c92a2a">
+<text x="288" y="98">revenue (fixed, due by sunset)</text>
+<text x="288" y="176">rent</text>
+<text x="288" y="248">rent / half the crop</text>
+<text x="372" y="178">loans</text>
+<text x="380" y="226">interest, produce</text>
+</g>
+<g font-size="10" fill="#495057">
+<text x="12" y="120">Default → estate</text>
+<text x="12" y="133">auctioned (Sunset Law)</text>
+<text x="12" y="160">Zamindars fought back:</text>
+<text x="12" y="173">benami (fictitious) buying,</text>
+<text x="12" y="186">transfers to women,</text>
+<text x="12" y="199">lathyals against buyers</text>
+<text x="420" y="236">Jotedars delayed rent,</text>
+<text x="420" y="249">mobilised ryots, bought</text>
+<text x="420" y="262">zamindari estates</text>
+</g>
+</svg>

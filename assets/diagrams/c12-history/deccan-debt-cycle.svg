@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" font-family="Arial, sans-serif" font-size="11">
+<rect width="560" height="300" fill="#fff"/>
+<text x="280" y="20" text-anchor="middle" font-size="14" font-weight="bold">The Bombay Deccan: from cotton boom to the 1875 revolt</text>
+<g text-anchor="middle">
+<rect x="12" y="38" width="124" height="66" rx="6" fill="#e7f5ff" stroke="#1c7ed6"/>
+<text x="74" y="56" font-weight="bold">1820s–1840s</text>
+<text x="74" y="70" font-size="10">high ryotwari demand,</text>
+<text x="74" y="83" font-size="10">prices fall after 1832,</text>
+<text x="74" y="96" font-size="10">famine 1832–34</text>
+<rect x="148" y="38" width="124" height="66" rx="6" fill="#fff3bf" stroke="#f08c00"/>
+<text x="210" y="56" font-weight="bold">1861–1864</text>
+<text x="210" y="70" font-size="10">American Civil War:</text>
+<text x="210" y="83" font-size="10">cotton boom, advances</text>
+<text x="210" y="96" font-size="10">of Rs 100 per acre</text>
+<rect x="284" y="38" width="124" height="66" rx="6" fill="#ffe3e3" stroke="#c2255c"/>
+<text x="346" y="56" font-weight="bold">From 1865</text>
+<text x="346" y="70" font-size="10">US exports revive,</text>
+<text x="346" y="83" font-size="10">credit dries up, loans</text>
+<text x="346" y="96" font-size="10">recalled</text>
+<rect x="420" y="38" width="128" height="66" rx="6" fill="#f3d9fa" stroke="#9c36b5"/>
+<text x="484" y="56" font-weight="bold">New settlement</text>
+<text x="484" y="70" font-size="10">revenue demand raised</text>
+<text x="484" y="83" font-size="10">by 50 to 100 per cent;</text>
+<text x="484" y="96" font-size="10">no fresh loans</text>
+</g>
+<g stroke="#495057" stroke-width="1.5"><line x1="136" y1="71" x2="143" y2="71"/><line x1="272" y1="71" x2="279" y2="71"/><line x1="408" y1="71" x2="415" y2="71"/><line x1="484" y1="104" x2="484" y2="124"/></g>
+<g fill="#495057"><polygon points="142,66 142,76 148,71"/><polygon points="278,66 278,76 284,71"/><polygon points="414,66 414,76 420,71"/><polygon points="479,122 489,122 484,130"/></g>
+<text x="280" y="148" text-anchor="middle" font-weight="bold">The debt trap (how a loan kept growing)</text>
+<g text-anchor="middle" font-size="10">
+<rect x="20" y="160" width="120" height="50" rx="6" fill="#ebfbee" stroke="#2f9e44"/>
+<text x="80" y="180">ryot borrows on a</text><text x="80" y="194">written bond</text>
+<rect x="160" y="160" width="120" height="50" rx="6" fill="#ebfbee" stroke="#2f9e44"/>
+<text x="220" y="180">interest piles up;</text><text x="220" y="194">no receipts given</text>
+<rect x="300" y="160" width="120" height="50" rx="6" fill="#ebfbee" stroke="#2f9e44"/>
+<text x="360" y="174">Limitation Law 1859:</text><text x="360" y="188">bond valid 3 years →</text><text x="360" y="202">new bond signed</text>
+<rect x="440" y="160" width="110" height="50" rx="6" fill="#ebfbee" stroke="#2f9e44"/>
+<text x="495" y="174">old interest</text><text x="495" y="188">becomes new</text><text x="495" y="202">principal</text>
+</g>
+<g stroke="#495057" stroke-width="1.5" fill="none"><line x1="140" y1="185" x2="155" y2="185"/><line x1="280" y1="185" x2="295" y2="185"/><line x1="420" y1="185" x2="435" y2="185"/><path d="M495 210 V232 H80 V215"/></g>
+<g fill="#495057"><polygon points="154,180 154,190 160,185"/><polygon points="294,180 294,190 300,185"/><polygon points="434,180 434,190 440,185"/><polygon points="75,217 85,217 80,210"/></g>
+<text x="290" y="228" text-anchor="middle" font-size="10" fill="#495057">the cycle repeats: land, carts and bullocks are lost</text>
+<rect x="110" y="246" width="340" height="44" rx="6" fill="#fff5f5" stroke="#c92a2a"/>
+<text x="280" y="264" text-anchor="middle" font-weight="bold">12 May 1875, Supa (Poona): account books and bonds burnt</text>
+<text x="280" y="280" text-anchor="middle" font-size="10">spreads to Ahmednagar · 951 arrested · Deccan Riots Commission report, 1878</text>
+</svg>
