@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="560" height="260" fill="#fff"/>
+<text x="280" y="20" text-anchor="middle" font-size="14" font-weight="bold">Non-alignment in the Cold War</text>
+<g text-anchor="middle">
+<rect x="10" y="40" width="160" height="96" rx="8" fill="#e7f5ff" stroke="#1864ab"/><text x="90" y="60" font-weight="bold" fill="#1864ab">Western bloc (USA)</text><text x="90" y="80">NATO (1949)</text><text x="90" y="94">SEATO, CENTO</text><text x="90" y="114">Pakistan joined</text><text x="90" y="127">US-led alliances</text>
+<rect x="390" y="40" width="160" height="96" rx="8" fill="#fff5f5" stroke="#c92a2a"/><text x="470" y="60" font-weight="bold" fill="#c92a2a">Eastern bloc (USSR)</text><text x="470" y="80">Warsaw Pact (1955)</text><text x="470" y="100">India–USSR Treaty of</text><text x="470" y="113">Peace and Friendship,</text><text x="470" y="126">August 1971 (not an alliance)</text>
+<rect x="190" y="40" width="180" height="96" rx="8" fill="#ebfbee" stroke="#2f9e44"/><text x="280" y="60" font-weight="bold" fill="#2b8a3e">India: non-aligned</text><text x="280" y="80">joins no military bloc</text><text x="280" y="94">judges issues on merit</text><text x="280" y="108">friendly with all;</text><text x="280" y="121">aid from both blocs</text>
+<rect x="60" y="164" width="440" height="80" rx="8" fill="#fff9db" stroke="#f08c00"/><text x="280" y="183" font-weight="bold">Building Afro-Asian unity</text>
+<text x="280" y="201">Asian Relations Conference (March 1947) · conference for Indonesia (1949)</text>
+<text x="280" y="217">Bandung Afro-Asian Conference (1955) → first NAM summit, Belgrade (September 1961)</text>
+<text x="280" y="233">NAM core: Nehru, Nasser, Sukarno, Tito, Nkrumah</text>
+</g>
+<g stroke="#495057" stroke-width="1.5"><line x1="280" y1="136" x2="280" y2="162"/></g>
+<g stroke="#868e96" stroke-width="1.5" stroke-dasharray="5 4"><line x1="170" y1="88" x2="190" y2="88"/><line x1="370" y1="88" x2="390" y2="88"/></g>
+</svg>
