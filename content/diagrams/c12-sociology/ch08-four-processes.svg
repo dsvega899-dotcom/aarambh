@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 270" font-family="Arial, sans-serif" font-size="10">
+<rect width="540" height="270" fill="#fff"/>
+<text x="270" y="20" text-anchor="middle" font-size="14" font-weight="bold">Four processes of cultural change</text>
+<g text-anchor="middle">
+<rect x="15" y="36" width="122" height="36" rx="5" fill="#9c36b5"/>
+<text x="76" y="58" fill="#fff" font-weight="bold">Sanskritisation</text>
+<rect x="143" y="36" width="122" height="36" rx="5" fill="#1864ab"/>
+<text x="204" y="58" fill="#fff" font-weight="bold">Westernisation</text>
+<rect x="271" y="36" width="122" height="36" rx="5" fill="#2f9e44"/>
+<text x="332" y="58" fill="#fff" font-weight="bold">Modernisation</text>
+<rect x="399" y="36" width="126" height="36" rx="5" fill="#e8590c"/>
+<text x="462" y="58" fill="#fff" font-weight="bold">Secularisation</text>
+<rect x="15" y="76" width="122" height="150" rx="5" fill="#f8f0fc" stroke="#9c36b5"/>
+<text x="76" y="94">pre-colonial</text>
+<text x="76" y="114">low caste adopts</text>
+<text x="76" y="127">customs of</text>
+<text x="76" y="140">dwija castes</text>
+<text x="76" y="160">positional</text>
+<text x="76" y="173">mobility in</text>
+<text x="76" y="186">caste hierarchy</text>
+<text x="76" y="210" font-size="9">M.N. Srinivas</text>
+<rect x="143" y="76" width="122" height="150" rx="5" fill="#e7f5ff" stroke="#1864ab"/>
+<text x="204" y="94">response to colonialism</text>
+<text x="204" y="114">150+ years of British</text>
+<text x="204" y="127">rule: technology,</text>
+<text x="204" y="140">institutions, ideology</text>
+<text x="204" y="160">often only external</text>
+<text x="204" y="173">forms copied; not</text>
+<text x="204" y="186">always democratic</text>
+<text x="204" y="210" font-size="9">M.N. Srinivas</text>
+<rect x="271" y="76" width="122" height="150" rx="5" fill="#ebfbee" stroke="#2f9e44"/>
+<text x="332" y="94">response to colonialism</text>
+<text x="332" y="114">universal, scientific,</text>
+<text x="332" y="127">individual, chosen,</text>
+<text x="332" y="140">achieved, bureaucratic</text>
+<text x="332" y="160">India's path differs:</text>
+<text x="332" y="173">capitalism began</text>
+<text x="332" y="186">under colonial rule</text>
+<text x="332" y="210" font-size="9">Rudolph and Rudolph</text>
+<rect x="399" y="76" width="126" height="150" rx="5" fill="#fff4e6" stroke="#e8590c"/>
+<text x="462" y="94">response to colonialism</text>
+<text x="462" y="114">expected decline</text>
+<text x="462" y="127">of religion; but</text>
+<text x="462" y="140">religiosity has risen</text>
+<text x="462" y="160">rituals: secular uses</text>
+<text x="462" y="173">caste: political</text>
+<text x="462" y="186">interest group</text>
+<text x="462" y="210" font-size="9">Kothari on caste</text>
+</g>
+<rect x="15" y="234" width="510" height="28" rx="5" fill="#f1f3f5" stroke="#868e96"/>
+<text x="270" y="252" text-anchor="middle">They overlap and coexist: one person can be modern in some ways and traditional in others</text>
+</svg>
