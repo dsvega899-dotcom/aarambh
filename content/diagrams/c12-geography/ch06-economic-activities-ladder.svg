@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 330" font-family="Arial, sans-serif">
+<rect x="0" y="0" width="560" height="330" fill="#ffffff"/>
+<text x="280" y="24" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f2933">Levels of economic activity</text>
+<text x="280" y="42" font-size="11" text-anchor="middle" fill="#52606d">Each level relies more on knowledge and skill, less on land and machines</text>
+<g font-size="12">
+<rect x="30" y="262" width="360" height="44" rx="6" fill="#fde2e1" stroke="#b42318"/>
+<text x="42" y="281" font-weight="bold" fill="#7a1a12">Primary</text>
+<text x="42" y="298" fill="#1f2933">hunting, gathering, farming, fishing, mining</text>
+<text x="400" y="290" fill="#b42318" font-weight="bold">red collar</text>
+<rect x="60" y="210" width="360" height="44" rx="6" fill="#dbeafe" stroke="#1d4ed8"/>
+<text x="72" y="229" font-weight="bold" fill="#1e3a8a">Secondary</text>
+<text x="72" y="246" fill="#1f2933">processing, manufacturing, construction</text>
+<text x="430" y="238" fill="#1d4ed8" font-weight="bold">blue collar</text>
+<rect x="90" y="158" width="360" height="44" rx="6" fill="#e0f2f1" stroke="#0b7285"/>
+<text x="102" y="177" font-weight="bold" fill="#0b4f5c">Tertiary (services)</text>
+<text x="102" y="194" fill="#1f2933">trade, transport, communication, services</text>
+<rect x="120" y="106" width="360" height="44" rx="6" fill="#f1f5f9" stroke="#475569"/>
+<text x="132" y="125" font-weight="bold" fill="#334155">Quaternary (knowledge)</text>
+<text x="132" y="142" fill="#1f2933">information, research and development</text>
+<text x="488" y="134" fill="#475569" font-weight="bold">white collar</text>
+<rect x="150" y="54" width="360" height="44" rx="6" fill="#fef3c7" stroke="#b45309"/>
+<text x="162" y="73" font-weight="bold" fill="#78350f">Quinary (decisions)</text>
+<text x="162" y="90" fill="#1f2933">top executives, officials, scientists, consultants</text>
+<text x="472" y="49" fill="#b45309" font-weight="bold">gold collar</text>
+</g>
+<line x1="18" y1="300" x2="18" y2="70" stroke="#1f2933" stroke-width="2"/>
+<polygon points="18,60 12,74 24,74" fill="#1f2933"/>
+<text x="12" y="185" font-size="10" fill="#1f2933" transform="rotate(-90 12 185)" text-anchor="middle">more knowledge, higher pay</text>
+</svg>
