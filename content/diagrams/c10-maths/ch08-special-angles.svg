@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="260" fill="#fff"/>
+<polygon points="40,215 200,215 200,55" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2.5"/>
+<path d="M186,215 L186,201 L200,201" fill="none" stroke="#495057" stroke-width="1.5"/>
+<path d="M78,215 A38,38 0 0 0 66.9,188.1" fill="none" stroke="#495057" stroke-width="1.5"/>
+<path d="M200,93 A38,38 0 0 1 173.1,81.9" fill="none" stroke="#495057" stroke-width="1.5"/>
+<text x="82" y="207" fill="#495057" font-size="13">45°</text>
+<text x="166" y="106" fill="#495057" font-size="13">45°</text>
+<text x="24" y="232" fill="#495057" font-weight="bold">A</text>
+<text x="202" y="234" fill="#495057" font-weight="bold">B</text>
+<text x="196" y="46" fill="#495057" font-weight="bold">C</text>
+<text x="114" y="234" fill="#2f9e44" font-weight="bold">a</text>
+<text x="208" y="140" fill="#2f9e44" font-weight="bold">a</text>
+<text x="76" y="124" fill="#e03131" font-weight="bold">a√2</text>
+<text x="70" y="252" fill="#495057" font-size="13">isosceles right △</text>
+<polygon points="280,215 480,215 380,41.8" fill="#fff4e6" stroke="#1c7ed6" stroke-width="2.5"/>
+<line x1="380" y1="41.8" x2="380" y2="215" stroke="#e03131" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M366,215 L366,201 L380,201" fill="none" stroke="#495057" stroke-width="1.5"/>
+<path d="M314,215 A34,34 0 0 0 297,185.6" fill="none" stroke="#495057" stroke-width="1.5"/>
+<path d="M380,79.8 A38,38 0 0 1 361,74.7" fill="none" stroke="#495057" stroke-width="1.5"/>
+<text x="316" y="207" fill="#495057" font-size="13">60°</text>
+<text x="353" y="102" fill="#495057" font-size="12">30°</text>
+<text x="264" y="232" fill="#495057" font-weight="bold">B</text>
+<text x="484" y="232" fill="#495057" font-weight="bold">C</text>
+<text x="375" y="34" fill="#495057" font-weight="bold">A</text>
+<text x="375" y="234" fill="#495057" font-weight="bold">D</text>
+<text x="326" y="234" fill="#2f9e44" font-weight="bold">a</text>
+<text x="426" y="234" fill="#2f9e44" font-weight="bold">a</text>
+<text x="296" y="120" fill="#1c7ed6" font-weight="bold">2a</text>
+<text x="446" y="120" fill="#1c7ed6" font-weight="bold">2a</text>
+<text x="386" y="150" fill="#e03131" font-weight="bold">a√3</text>
+<text x="322" y="252" fill="#495057" font-size="13">equilateral △, side 2a</text>
+</svg>
