@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 242" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="520" height="242" fill="#ffffff"/>
+  <text x="260.0" y="24" text-anchor="middle" font-size="14" font-weight="bold" fill="#ae3ec9">A Letter to God: the plot in six steps</text>
+  <defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#ae3ec9"/></marker></defs>
+  <rect x="18" y="42" width="150" height="69" rx="7" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.4"/>
+  <text x="92" y="60" text-anchor="middle" font-size="11" font-weight="bold" fill="#ae3ec9">1. Hope</text>
+  <text x="92" y="76" text-anchor="middle" font-size="9.5" fill="#333333">corn ripe; Lencho waits</text>
+  <text x="92" y="89" text-anchor="middle" font-size="9.5" fill="#333333">for rain: drops are</text>
+  <text x="92" y="102" text-anchor="middle" font-size="9.5" fill="#333333">'new coins'</text>
+  <rect x="185" y="42" width="150" height="69" rx="7" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.4"/>
+  <text x="260" y="60" text-anchor="middle" font-size="11" font-weight="bold" fill="#ae3ec9">2. Disaster</text>
+  <text x="260" y="76" text-anchor="middle" font-size="9.5" fill="#333333">hailstorm for an hour;</text>
+  <text x="260" y="89" text-anchor="middle" font-size="9.5" fill="#333333">field white 'as if</text>
+  <text x="260" y="102" text-anchor="middle" font-size="9.5" fill="#333333">covered with salt'</text>
+  <rect x="352" y="42" width="150" height="69" rx="7" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.4"/>
+  <text x="428" y="60" text-anchor="middle" font-size="11" font-weight="bold" fill="#ae3ec9">3. Faith</text>
+  <text x="428" y="76" text-anchor="middle" font-size="9.5" fill="#333333">Lencho writes to God</text>
+  <text x="428" y="89" text-anchor="middle" font-size="9.5" fill="#333333">for 100 pesos and</text>
+  <text x="428" y="102" text-anchor="middle" font-size="9.5" fill="#333333">posts the letter</text>
+  <rect x="18" y="145" width="150" height="69" rx="7" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.4"/>
+  <text x="92" y="163" text-anchor="middle" font-size="11" font-weight="bold" fill="#ae3ec9">4. Kindness</text>
+  <text x="92" y="179" text-anchor="middle" font-size="9.5" fill="#333333">postmaster collects</text>
+  <text x="92" y="192" text-anchor="middle" font-size="9.5" fill="#333333">money, sends a little</text>
+  <text x="92" y="205" text-anchor="middle" font-size="9.5" fill="#333333">over half, signs 'God'</text>
+  <rect x="185" y="145" width="150" height="69" rx="7" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.4"/>
+  <text x="260" y="163" text-anchor="middle" font-size="11" font-weight="bold" fill="#ae3ec9">5. Anger</text>
+  <text x="260" y="179" text-anchor="middle" font-size="9.5" fill="#333333">Lencho counts 70 pesos;</text>
+  <text x="260" y="192" text-anchor="middle" font-size="9.5" fill="#333333">God cannot err, so the</text>
+  <text x="260" y="205" text-anchor="middle" font-size="9.5" fill="#333333">staff must have stolen</text>
+  <rect x="352" y="145" width="150" height="69" rx="7" fill="#f8f0fc" stroke="#ae3ec9" stroke-width="1.4"/>
+  <text x="428" y="163" text-anchor="middle" font-size="11" font-weight="bold" fill="#ae3ec9">6. Irony</text>
+  <text x="428" y="179" text-anchor="middle" font-size="9.5" fill="#333333">second letter calls the</text>
+  <text x="428" y="192" text-anchor="middle" font-size="9.5" fill="#333333">helpers 'a bunch of</text>
+  <text x="428" y="205" text-anchor="middle" font-size="9.5" fill="#333333">crooks'</text>
+  <line x1="170" y1="76" x2="181" y2="76" stroke="#ae3ec9" stroke-width="1.6" marker-end="url(#ah)"/>
+  <line x1="337" y1="76" x2="348" y2="76" stroke="#ae3ec9" stroke-width="1.6" marker-end="url(#ah)"/>
+  <path d="M428 111 L428 128 L92 128 L92 141" fill="none" stroke="#ae3ec9" stroke-width="1.6" marker-end="url(#ah)"/>
+  <line x1="170" y1="180" x2="181" y2="180" stroke="#ae3ec9" stroke-width="1.6" marker-end="url(#ah)"/>
+  <line x1="337" y1="180" x2="348" y2="180" stroke="#ae3ec9" stroke-width="1.6" marker-end="url(#ah)"/>
+  <text x="260.0" y="232" text-anchor="middle" font-size="10" font-style="italic" fill="#555555">Two conflicts: human vs nature (the hail) and human vs human (Lencho's suspicion of the post office).</text>
+</svg>
