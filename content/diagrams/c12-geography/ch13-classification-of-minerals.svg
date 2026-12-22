@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="560" height="300" fill="#ffffff"/>
+  <text x="280" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#0b4f5c">Classification of minerals (NCERT Fig. 5.1, simplified)</text>
+  <rect x="220" y="36" width="120" height="30" rx="8" fill="#0b7285"/>
+  <text x="280" y="56" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff">Minerals</text>
+  <line x1="280" y1="66" x2="280" y2="80" stroke="#555" stroke-width="1.5"/>
+  <line x1="140" y1="80" x2="420" y2="80" stroke="#555" stroke-width="1.5"/>
+  <line x1="140" y1="80" x2="140" y2="94" stroke="#555" stroke-width="1.5"/>
+  <line x1="420" y1="80" x2="420" y2="94" stroke="#555" stroke-width="1.5"/>
+  <rect x="70" y="94" width="140" height="30" rx="8" fill="#e8590c"/>
+  <text x="140" y="114" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff">Metallic</text>
+  <rect x="350" y="94" width="140" height="30" rx="8" fill="#5c940d"/>
+  <text x="420" y="114" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff">Non-metallic</text>
+  <line x1="140" y1="124" x2="140" y2="138" stroke="#555" stroke-width="1.5"/>
+  <line x1="75" y1="138" x2="205" y2="138" stroke="#555" stroke-width="1.5"/>
+  <line x1="75" y1="138" x2="75" y2="152" stroke="#555" stroke-width="1.5"/>
+  <line x1="205" y1="138" x2="205" y2="152" stroke="#555" stroke-width="1.5"/>
+  <rect x="15" y="152" width="120" height="30" rx="6" fill="#fff4e6" stroke="#e8590c"/>
+  <text x="75" y="172" text-anchor="middle" font-size="12" font-weight="bold" fill="#a33b00">Ferrous</text>
+  <rect x="145" y="152" width="120" height="30" rx="6" fill="#fff4e6" stroke="#e8590c"/>
+  <text x="205" y="172" text-anchor="middle" font-size="12" font-weight="bold" fill="#a33b00">Non-ferrous</text>
+  <text x="75" y="200" text-anchor="middle" font-size="11" fill="#333">contain iron:</text>
+  <text x="75" y="215" text-anchor="middle" font-size="11" fill="#333">iron ore, manganese,</text>
+  <text x="75" y="230" text-anchor="middle" font-size="11" fill="#333">chromite</text>
+  <text x="205" y="200" text-anchor="middle" font-size="11" fill="#333">no iron:</text>
+  <text x="205" y="215" text-anchor="middle" font-size="11" fill="#333">copper, bauxite</text>
+  <text x="205" y="230" text-anchor="middle" font-size="11" fill="#333">(also gold, silver)</text>
+  <line x1="420" y1="124" x2="420" y2="138" stroke="#555" stroke-width="1.5"/>
+  <line x1="355" y1="138" x2="485" y2="138" stroke="#555" stroke-width="1.5"/>
+  <line x1="355" y1="138" x2="355" y2="152" stroke="#555" stroke-width="1.5"/>
+  <line x1="485" y1="138" x2="485" y2="152" stroke="#555" stroke-width="1.5"/>
+  <rect x="295" y="152" width="120" height="30" rx="6" fill="#f4fce3" stroke="#5c940d"/>
+  <text x="355" y="172" text-anchor="middle" font-size="12" font-weight="bold" fill="#365f0a">Organic (fuels)</text>
+  <rect x="425" y="152" width="120" height="30" rx="6" fill="#f4fce3" stroke="#5c940d"/>
+  <text x="485" y="172" text-anchor="middle" font-size="12" font-weight="bold" fill="#365f0a">Inorganic</text>
+  <text x="355" y="200" text-anchor="middle" font-size="11" fill="#333">fossil fuels formed</text>
+  <text x="355" y="215" text-anchor="middle" font-size="11" fill="#333">from buried life:</text>
+  <text x="355" y="230" text-anchor="middle" font-size="11" fill="#333">coal, petroleum</text>
+  <text x="485" y="200" text-anchor="middle" font-size="11" fill="#333">mica, limestone,</text>
+  <text x="485" y="215" text-anchor="middle" font-size="11" fill="#333">graphite</text>
+  <rect x="15" y="250" width="530" height="40" rx="6" fill="#f1f3f5"/>
+  <text x="280" y="267" text-anchor="middle" font-size="11" fill="#333">Characteristics: unevenly distributed · quality and quantity inversely related</text>
+  <text x="280" y="282" text-anchor="middle" font-size="11" fill="#333">(high grade = small amount) · exhaustible, cannot be replenished quickly</text>
+</svg>
