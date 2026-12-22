@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 270" font-family="Arial, sans-serif" font-size="10">
+<rect width="560" height="270" fill="#fff"/>
+<text x="280" y="20" text-anchor="middle" font-size="14" font-weight="bold">How the Soviet Union came apart, 1985–1991</text>
+<line x1="20" y1="135" x2="540" y2="135" stroke="#495057" stroke-width="2"/>
+<polygon points="540,130 550,135 540,140" fill="#495057"/>
+<g fill="#1c7ed6"><circle cx="45" cy="135" r="5"/><circle cx="115" cy="135" r="5"/><circle cx="185" cy="135" r="5"/><circle cx="255" cy="135" r="5"/><circle cx="325" cy="135" r="5"/><circle cx="395" cy="135" r="5"/><circle cx="465" cy="135" r="5"/><circle cx="525" cy="135" r="6" fill="#c92a2a"/></g>
+<g stroke="#adb5bd"><line x1="45" y1="90" x2="45" y2="130"/><line x1="185" y1="90" x2="185" y2="130"/><line x1="325" y1="90" x2="325" y2="130"/><line x1="465" y1="90" x2="465" y2="130"/><line x1="115" y1="140" x2="115" y2="180"/><line x1="255" y1="140" x2="255" y2="180"/><line x1="395" y1="140" x2="395" y2="180"/><line x1="525" y1="140" x2="525" y2="180"/></g>
+<g text-anchor="middle">
+<rect x="5" y="38" width="80" height="52" rx="5" fill="#e7f5ff" stroke="#1c7ed6"/><text x="45" y="53" font-weight="bold">Mar 1985</text><text x="45" y="66">Gorbachev:</text><text x="45" y="78">reforms begin</text>
+<rect x="140" y="38" width="90" height="52" rx="5" fill="#e7f5ff" stroke="#1c7ed6"/><text x="185" y="53" font-weight="bold">Oct–Nov 1989</text><text x="185" y="66">bloc free to choose;</text><text x="185" y="78">Berlin Wall falls</text>
+<rect x="280" y="38" width="90" height="52" rx="5" fill="#e7f5ff" stroke="#1c7ed6"/><text x="325" y="53" font-weight="bold">Mar 1990</text><text x="325" y="66">Lithuania first to</text><text x="325" y="78">declare independence</text>
+<rect x="420" y="38" width="90" height="52" rx="5" fill="#fff4e6" stroke="#e8590c"/><text x="465" y="53" font-weight="bold">Aug 1991</text><text x="465" y="66">hardliners' coup</text><text x="465" y="78">fails; Yeltsin hero</text>
+<rect x="70" y="180" width="90" height="52" rx="5" fill="#e7f5ff" stroke="#1c7ed6"/><text x="115" y="195" font-weight="bold">Jun 1988</text><text x="115" y="208">Lithuania's</text><text x="115" y="220">movement begins</text>
+<rect x="208" y="180" width="94" height="52" rx="5" fill="#e7f5ff" stroke="#1c7ed6"/><text x="255" y="195" font-weight="bold">Feb 1990</text><text x="255" y="208">party's 72-year</text><text x="255" y="220">monopoly ends</text>
+<rect x="348" y="180" width="94" height="52" rx="5" fill="#e7f5ff" stroke="#1c7ed6"/><text x="395" y="195" font-weight="bold">Jun 1991</text><text x="395" y="208">Yeltsin elected</text><text x="395" y="220">President of Russia</text>
+<rect x="456" y="180" width="100" height="64" rx="5" fill="#fff5f5" stroke="#c92a2a"/><text x="506" y="195" font-weight="bold">Dec 1991</text><text x="506" y="208">Russia, Ukraine,</text><text x="506" y="220">Belarus form CIS;</text><text x="506" y="232">25 Dec: USSR ends</text>
+</g>
+<text x="280" y="262" text-anchor="middle" font-size="9" fill="#495057">Russia takes the USSR's UN Security Council seat · Baltic states join the UN in September 1991</text>
+</svg>
