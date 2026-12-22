@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" font-family="Arial, sans-serif" font-size="10">
+<rect width="560" height="300" fill="#fff"/>
+<text x="280" y="20" text-anchor="middle" font-size="14" font-weight="bold">The powers of the State: a Constitution with a bias to the Union</text>
+<g text-anchor="middle">
+<rect x="10" y="34" width="170" height="74" rx="6" fill="#e7f5ff" stroke="#1c7ed6"/>
+<text x="95" y="51" font-weight="bold">Union List (Centre)</text><text x="95" y="66">long list: defence, foreign</text><text x="95" y="80">affairs, currency, railways;</text><text x="95" y="94">minerals, key industries</text>
+<rect x="195" y="34" width="170" height="74" rx="6" fill="#f3f0ff" stroke="#7048e8"/>
+<text x="280" y="51" font-weight="bold">Concurrent List (both)</text><text x="280" y="66">criminal law, marriage,</text><text x="280" y="80">planning; Union law</text><text x="280" y="94">generally prevails</text>
+<rect x="380" y="34" width="170" height="74" rx="6" fill="#ebfbee" stroke="#2f9e44"/>
+<text x="465" y="51" font-weight="bold">State List (states)</text><text x="465" y="66">police, public order,</text><text x="465" y="80">land, agriculture</text><text x="465" y="94">(shorter in practice)</text>
+<rect x="10" y="118" width="540" height="26" rx="6" fill="#fff5f5" stroke="#c92a2a"/>
+<text x="280" y="135">Article 356: the Centre can take over a state's administration on the Governor's recommendation</text>
+<rect x="10" y="154" width="130" height="58" rx="6" fill="#e7f5ff" stroke="#1c7ed6"/>
+<text x="75" y="170" font-weight="bold">Only Centre</text><text x="75" y="185">customs duties,</text><text x="75" y="199">Company taxes</text>
+<rect x="147" y="154" width="130" height="58" rx="6" fill="#f3f0ff" stroke="#7048e8"/>
+<text x="212" y="170" font-weight="bold">Shared</text><text x="212" y="185">income tax,</text><text x="212" y="199">excise duties</text>
+<rect x="284" y="154" width="130" height="58" rx="6" fill="#ebfbee" stroke="#2f9e44"/>
+<text x="349" y="170" font-weight="bold">Assigned to states</text><text x="349" y="185">estate duties</text>
+<rect x="421" y="154" width="129" height="58" rx="6" fill="#ebfbee" stroke="#2f9e44"/>
+<text x="485" y="170" font-weight="bold">Levied by states</text><text x="485" y="185">land, property, sales</text><text x="485" y="199">tax, bottled liquor</text>
+<rect x="10" y="222" width="268" height="68" rx="6" fill="#fff9db" stroke="#e67700"/>
+<text x="144" y="239" font-weight="bold">For a strong Centre</text><text x="144" y="254">Nehru, Ambedkar, G. Ayyangar, B. Sharma:</text><text x="144" y="268">riots, Partition, planning, resources,</text><text x="144" y="282">administration, defence</text>
+<rect x="284" y="222" width="266" height="68" rx="6" fill="#f8f9fa" stroke="#868e96"/>
+<text x="417" y="239" font-weight="bold">For stronger provinces</text><text x="417" y="254">K. Santhanam: finances will cripple states;</text><text x="417" y="268">Orissa member: "Centre likely to break";</text><text x="417" y="282">Mudaliar: "Who is a better patriot?"</text>
+</g>
+</svg>

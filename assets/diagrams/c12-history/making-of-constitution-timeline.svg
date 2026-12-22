@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 270" font-family="Arial, sans-serif" font-size="10">
+<rect width="560" height="270" fill="#fff"/>
+<text x="280" y="20" text-anchor="middle" font-size="14" font-weight="bold">Making the Constitution, 1945–1950</text>
+<line x1="20" y1="135" x2="540" y2="135" stroke="#495057" stroke-width="2"/>
+<polygon points="540,130 550,135 540,140" fill="#495057"/>
+<g fill="#1c7ed6"><circle cx="50" cy="135" r="5"/><circle cx="130" cy="135" r="5"/><circle cx="210" cy="135" r="5"/><circle cx="290" cy="135" r="5"/><circle cx="370" cy="135" r="5"/><circle cx="450" cy="135" r="5"/><circle cx="520" cy="135" r="6" fill="#2f9e44"/></g>
+<g stroke="#adb5bd"><line x1="50" y1="88" x2="50" y2="130"/><line x1="210" y1="88" x2="210" y2="130"/><line x1="370" y1="88" x2="370" y2="130"/><line x1="130" y1="140" x2="130" y2="180"/><line x1="290" y1="140" x2="290" y2="180"/><line x1="450" y1="140" x2="450" y2="180"/><line x1="520" y1="88" x2="520" y2="130"/></g>
+<g text-anchor="middle">
+<rect x="5" y="40" width="94" height="48" rx="5" fill="#f1f3f5" stroke="#868e96"/><text x="52" y="56" font-weight="bold">1945–46</text><text x="52" y="69">provincial</text><text x="52" y="81">elections</text>
+<rect x="155" y="40" width="110" height="48" rx="5" fill="#e7f5ff" stroke="#1c7ed6"/><text x="210" y="56" font-weight="bold">9 Dec 1946</text><text x="210" y="69">Assembly meets;</text><text x="210" y="81">League boycotts</text>
+<rect x="315" y="40" width="110" height="48" rx="5" fill="#e7f5ff" stroke="#1c7ed6"/><text x="370" y="56" font-weight="bold">27 Aug 1947</text><text x="370" y="69">debate: separate</text><text x="370" y="81">electorates</text>
+<rect x="470" y="40" width="85" height="48" rx="5" fill="#ebfbee" stroke="#2f9e44"/><text x="512" y="56" font-weight="bold">26 Jan 1950</text><text x="512" y="69">in force;</text><text x="512" y="81">Republic</text>
+<rect x="70" y="180" width="120" height="48" rx="5" fill="#f1f3f5" stroke="#868e96"/><text x="130" y="196" font-weight="bold">16 May 1946</text><text x="130" y="209">Cabinet Mission</text><text x="130" y="221">scheme</text>
+<rect x="225" y="180" width="130" height="48" rx="5" fill="#e7f5ff" stroke="#1c7ed6"/><text x="290" y="196" font-weight="bold">13 Dec 1946</text><text x="290" y="209">Objectives Resolution</text><text x="290" y="221">(Nehru)</text>
+<rect x="385" y="180" width="130" height="48" rx="5" fill="#e7f5ff" stroke="#1c7ed6"/><text x="450" y="196" font-weight="bold">26 Nov 1949</text><text x="450" y="209">Constitution adopted</text><text x="450" y="221">(Constitution Day)</text>
+</g>
+<text x="280" y="255" text-anchor="middle" fill="#495057">11 sessions · 165 days of sittings · 300 members · debates fill 11 printed volumes</text>
+</svg>
