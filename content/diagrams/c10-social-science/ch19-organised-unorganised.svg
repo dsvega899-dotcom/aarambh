@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+<rect x="0" y="0" width="520" height="260" fill="#ffffff"/>
+<text x="260" y="22" font-size="13" font-weight="bold" text-anchor="middle" fill="#222">Workers in different sectors, in millions (Table 2.3)</text>
+<text x="100" y="79" font-size="11" text-anchor="end" fill="#222">Primary</text>
+<rect x="110" y="60" width="2" height="28" fill="#2c5a8a"/>
+<rect x="112" y="60" width="300.3" height="28" fill="#e0a46a"/>
+<text x="262" y="79" font-size="10" text-anchor="middle" fill="#222">231 unorganised</text>
+<text x="418" y="79" font-size="10" fill="#222">232 (1 organised)</text>
+<text x="100" y="124" font-size="11" text-anchor="end" fill="#222">Secondary</text>
+<rect x="110" y="105" width="53.3" height="28" fill="#2c5a8a"/>
+<rect x="163.3" y="105" width="96.2" height="28" fill="#e0a46a"/>
+<text x="136.6" y="124" font-size="10" text-anchor="middle" fill="#ffffff">41</text>
+<text x="211.4" y="124" font-size="10" text-anchor="middle" fill="#222">74</text>
+<text x="266" y="124" font-size="10" fill="#222">115</text>
+<text x="100" y="169" font-size="11" text-anchor="end" fill="#222">Tertiary</text>
+<rect x="110" y="150" width="52" height="28" fill="#2c5a8a"/>
+<rect x="162" y="150" width="114.4" height="28" fill="#e0a46a"/>
+<text x="136" y="169" font-size="10" text-anchor="middle" fill="#ffffff">40</text>
+<text x="219.2" y="169" font-size="10" text-anchor="middle" fill="#222">88</text>
+<text x="283" y="169" font-size="10" fill="#222">128</text>
+<rect x="150" y="194" width="12" height="12" fill="#2c5a8a"/>
+<text x="167" y="204" font-size="10" fill="#222">Organised</text>
+<rect x="260" y="194" width="12" height="12" fill="#e0a46a"/>
+<text x="277" y="204" font-size="10" fill="#222">Unorganised</text>
+<text x="260" y="230" font-size="10" text-anchor="middle" fill="#222">All sectors: 82 million organised (about 17%) + 393 million unorganised (about 83%)</text>
+<text x="260" y="246" font-size="10" text-anchor="middle" fill="#222">= 475 million workers</text>
+</svg>
