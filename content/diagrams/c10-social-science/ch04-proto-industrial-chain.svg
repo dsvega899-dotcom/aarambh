@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="520" height="260" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#5c3d0b"/>
+    </marker>
+  </defs>
+  <rect x="100" y="8" width="320" height="40" rx="6" fill="#fdf1dc" stroke="#5c3d0b" stroke-width="1.5"/>
+  <text x="260" y="25" text-anchor="middle" font-size="12" font-weight="bold" fill="#5c3d0b">Merchant clothier (based in a town)</text>
+  <text x="260" y="40" text-anchor="middle" font-size="10" fill="#333333">gives advances and moves the material from stage to stage</text>
+  <!-- row 1 -->
+  <rect x="12" y="70" width="112" height="50" rx="5" fill="#eef4fb" stroke="#2f5d8a"/>
+  <text x="68" y="91" text-anchor="middle" font-size="11" font-weight="bold" fill="#1f3f5f">1. Wool stapler</text>
+  <text x="68" y="107" text-anchor="middle" font-size="10" fill="#333333">sorts the wool</text>
+  <rect x="140" y="70" width="112" height="50" rx="5" fill="#eef4fb" stroke="#2f5d8a"/>
+  <text x="196" y="91" text-anchor="middle" font-size="11" font-weight="bold" fill="#1f3f5f">2. Spinners</text>
+  <text x="196" y="107" text-anchor="middle" font-size="10" fill="#333333">spin it into yarn</text>
+  <rect x="268" y="70" width="112" height="50" rx="5" fill="#eef4fb" stroke="#2f5d8a"/>
+  <text x="324" y="91" text-anchor="middle" font-size="11" font-weight="bold" fill="#1f3f5f">3. Weavers</text>
+  <text x="324" y="107" text-anchor="middle" font-size="10" fill="#333333">weave the cloth</text>
+  <rect x="396" y="70" width="112" height="50" rx="5" fill="#eef4fb" stroke="#2f5d8a"/>
+  <text x="452" y="91" text-anchor="middle" font-size="11" font-weight="bold" fill="#1f3f5f">4. Fullers</text>
+  <text x="452" y="107" text-anchor="middle" font-size="10" fill="#333333">full the cloth</text>
+  <line x1="124" y1="95" x2="139" y2="95" stroke="#5c3d0b" stroke-width="1.5" marker-end="url(#ah)"/>
+  <line x1="252" y1="95" x2="267" y2="95" stroke="#5c3d0b" stroke-width="1.5" marker-end="url(#ah)"/>
+  <line x1="380" y1="95" x2="395" y2="95" stroke="#5c3d0b" stroke-width="1.5" marker-end="url(#ah)"/>
+  <line x1="452" y1="120" x2="452" y2="169" stroke="#5c3d0b" stroke-width="1.5" marker-end="url(#ah)"/>
+  <!-- row 2 (right to left) -->
+  <rect x="396" y="170" width="112" height="50" rx="5" fill="#eef4fb" stroke="#2f5d8a"/>
+  <text x="452" y="191" text-anchor="middle" font-size="11" font-weight="bold" fill="#1f3f5f">5. Dyers</text>
+  <text x="452" y="207" text-anchor="middle" font-size="10" fill="#333333">dye the cloth</text>
+  <rect x="268" y="170" width="112" height="50" rx="5" fill="#eef4fb" stroke="#2f5d8a"/>
+  <text x="324" y="191" text-anchor="middle" font-size="11" font-weight="bold" fill="#1f3f5f">6. London</text>
+  <text x="324" y="207" text-anchor="middle" font-size="10" fill="#333333">finishing centre</text>
+  <rect x="140" y="170" width="112" height="50" rx="5" fill="#eef4fb" stroke="#2f5d8a"/>
+  <text x="196" y="191" text-anchor="middle" font-size="11" font-weight="bold" fill="#1f3f5f">7. Export merchant</text>
+  <text x="196" y="207" text-anchor="middle" font-size="10" fill="#333333">sells it abroad</text>
+  <rect x="12" y="170" width="112" height="50" rx="5" fill="#fdf1dc" stroke="#5c3d0b"/>
+  <text x="68" y="191" text-anchor="middle" font-size="11" font-weight="bold" fill="#5c3d0b">International</text>
+  <text x="68" y="207" text-anchor="middle" font-size="10" fill="#333333">market</text>
+  <line x1="396" y1="195" x2="381" y2="195" stroke="#5c3d0b" stroke-width="1.5" marker-end="url(#ah)"/>
+  <line x1="268" y1="195" x2="253" y2="195" stroke="#5c3d0b" stroke-width="1.5" marker-end="url(#ah)"/>
+  <line x1="140" y1="195" x2="125" y2="195" stroke="#5c3d0b" stroke-width="1.5" marker-end="url(#ah)"/>
+  <text x="260" y="242" text-anchor="middle" font-size="10" fill="#333333">Most work was done in village homes by peasant families; 20 to 25 workers per stage</text>
+  <text x="260" y="255" text-anchor="middle" font-size="10" fill="#333333">for each merchant, so one clothier controlled hundreds of workers</text>
+</svg>
