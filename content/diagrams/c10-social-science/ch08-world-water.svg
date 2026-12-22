@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+<rect x="0" y="0" width="520" height="260" fill="#ffffff"/>
+<text x="260" y="22" font-size="13" font-weight="bold" text-anchor="middle" fill="#1f2937">How little of the world's water is fresh (NCERT figures)</text>
+<text x="20" y="46" font-size="11" font-weight="bold" fill="#1f2937">All water on earth</text>
+<rect x="20" y="54" width="463" height="34" fill="#1d4ed8"/>
+<rect x="483" y="54" width="12" height="34" fill="#38bdf8"/>
+<rect x="495" y="54" width="5" height="34" fill="#9ca3af"/>
+<text x="250" y="76" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">Oceans 96.5%</text>
+<line x1="489" y1="88" x2="489" y2="104" stroke="#0369a1"/>
+<text x="495" y="116" font-size="11" text-anchor="end" fill="#0369a1">Freshwater only 2.5%</text>
+<text x="20" y="146" font-size="11" font-weight="bold" fill="#1f2937">The 2.5% that is freshwater</text>
+<rect x="20" y="154" width="336" height="34" fill="#bae6fd" stroke="#0369a1"/>
+<rect x="356" y="154" width="134" height="34" fill="#a16207"/>
+<rect x="490" y="154" width="10" height="34" fill="#22c55e"/>
+<text x="188" y="168" font-size="11" font-weight="bold" text-anchor="middle" fill="#0c4a6e">Ice sheets and glaciers</text>
+<text x="188" y="182" font-size="11" text-anchor="middle" fill="#0c4a6e">nearly 70%</text>
+<text x="423" y="168" font-size="11" font-weight="bold" text-anchor="middle" fill="#ffffff">Groundwater</text>
+<text x="423" y="182" font-size="11" text-anchor="middle" fill="#ffffff">a little under 30%</text>
+<text x="20" y="206" font-size="10" fill="#374151">(small green part: rivers, lakes and other surface water)</text>
+<rect x="20" y="216" width="480" height="34" rx="6" fill="#f0f9ff" stroke="#0369a1"/>
+<text x="260" y="237" font-size="11" text-anchor="middle" fill="#1f2937">India: ~4% of world precipitation; ranks 133 in water per person per year</text>
+</svg>
