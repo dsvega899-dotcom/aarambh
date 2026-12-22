@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 290" font-family="Arial, sans-serif">
+<rect width="520" height="290" fill="#ffffff"/>
+<text x="260" y="24" font-size="15" font-weight="bold" text-anchor="middle" fill="#1f2933">India's roads: share of total road length (NCERT)</text>
+<text x="260" y="42" font-size="11" text-anchor="middle" fill="#52606d">Total road network about 62.16 lakh km (MoRTH Annual Report 2020-21)</text>
+<g font-size="12" fill="#1f2933">
+<text x="20" y="80">National Highways</text>
+<rect x="160" y="66" width="7" height="20" fill="#c0392b"/>
+<text x="174" y="80">about 2% of length, but about 40% of road traffic</text>
+<text x="20" y="120">State Highways</text>
+<rect x="160" y="106" width="13" height="20" fill="#e67e22"/>
+<text x="180" y="120">about 4%</text>
+<text x="20" y="160">District Roads</text>
+<rect x="160" y="146" width="46" height="20" fill="#2e86c1"/>
+<text x="212" y="160">about 14%</text>
+<text x="20" y="200">Rural Roads</text>
+<rect x="160" y="186" width="264" height="20" fill="#27ae60"/>
+<text x="430" y="200">about 80%</text>
+</g>
+<line x1="160" y1="216" x2="490" y2="216" stroke="#9aa5b1"/>
+<g font-size="10" fill="#52606d" text-anchor="middle">
+<text x="160" y="230">0%</text><text x="242" y="230">25%</text><text x="325" y="230">50%</text><text x="407" y="230">75%</text><text x="490" y="230">100%</text>
+</g>
+<text x="260" y="256" font-size="11" text-anchor="middle" fill="#1f2933">NH: built and maintained by the Central Government (NHAI operational since 1995)</text>
+<text x="260" y="274" font-size="11" text-anchor="middle" fill="#1f2933">SH: built by State Governments · Rural roads: special push under PMGSY</text>
+</svg>
