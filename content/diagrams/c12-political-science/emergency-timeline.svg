@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="560" height="260" fill="#fff"/>
+<text x="280" y="20" text-anchor="middle" font-size="14" font-weight="bold">From protest to Emergency and after, 1973–1980</text>
+<line x1="20" y1="130" x2="540" y2="130" stroke="#495057" stroke-width="2"/>
+<polygon points="540,125 550,130 540,135" fill="#495057"/>
+<g fill="#1864ab"><circle cx="40" cy="130" r="5"/><circle cx="105" cy="130" r="5"/><circle cx="170" cy="130" r="5"/><circle cx="240" cy="130" r="5"/><circle cx="300" cy="130" r="7" fill="#c92a2a"/><circle cx="365" cy="130" r="5"/><circle cx="430" cy="130" r="5"/><circle cx="505" cy="130" r="5"/></g>
+<g stroke="#adb5bd"><line x1="40" y1="90" x2="40" y2="124"/><line x1="170" y1="90" x2="170" y2="124"/><line x1="300" y1="90" x2="300" y2="122"/><line x1="430" y1="90" x2="430" y2="124"/><line x1="105" y1="136" x2="105" y2="172"/><line x1="240" y1="136" x2="240" y2="172"/><line x1="365" y1="136" x2="365" y2="172"/><line x1="505" y1="136" x2="505" y2="172"/></g>
+<g text-anchor="middle">
+<rect x="4" y="36" width="92" height="54" rx="5" fill="#e7f5ff" stroke="#1864ab"/><text x="50" y="51" font-weight="bold">1973</text><text x="50" y="64">Kesavananda;</text><text x="50" y="77">judges superseded</text>
+<rect x="120" y="36" width="100" height="54" rx="5" fill="#e7f5ff" stroke="#1864ab"/><text x="170" y="51" font-weight="bold">May 1974</text><text x="170" y="64">railway strike</text><text x="170" y="77">(George Fernandes)</text>
+<rect x="244" y="30" width="112" height="60" rx="5" fill="#fff5f5" stroke="#c92a2a"/><text x="300" y="45" font-weight="bold" fill="#c92a2a">25 June 1975</text><text x="300" y="58">JP's rally; Emergency</text><text x="300" y="71">under Article 352</text><text x="300" y="84" font-size="9">("internal disturbance")</text>
+<rect x="380" y="36" width="100" height="54" rx="5" fill="#ebfbee" stroke="#2f9e44"/><text x="430" y="51" font-weight="bold">March 1977</text><text x="430" y="64">Janata 295 seats;</text><text x="430" y="77">Congress 154</text>
+<rect x="52" y="172" width="106" height="54" rx="5" fill="#e7f5ff" stroke="#1864ab"/><text x="105" y="187" font-weight="bold">Jan–Mar 1974</text><text x="105" y="200">Gujarat and Bihar</text><text x="105" y="213">movements; JP</text>
+<rect x="186" y="172" width="108" height="54" rx="5" fill="#fff9db" stroke="#f08c00"/><text x="240" y="187" font-weight="bold">12 June 1975</text><text x="240" y="200">Allahabad HC voids</text><text x="240" y="213">Indira's election</text>
+<rect x="312" y="172" width="106" height="54" rx="5" fill="#fff5f5" stroke="#c92a2a"/><text x="365" y="187" font-weight="bold">1975–77</text><text x="365" y="200">censorship, detention,</text><text x="365" y="213">42nd Amendment</text>
+<rect x="452" y="172" width="104" height="54" rx="5" fill="#e7f5ff" stroke="#1864ab"/><text x="504" y="187" font-weight="bold">January 1980</text><text x="504" y="200">Janata falls; Congress</text><text x="504" y="213">returns, 353 seats</text>
+</g>
+<text x="280" y="248" text-anchor="middle" font-size="9" fill="#495057">Shah Commission (May 1977) · Morarji Desai PM 1977–79 · Charan Singh PM July 1979–January 1980</text>
+</svg>

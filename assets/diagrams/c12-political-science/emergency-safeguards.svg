@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 230" font-family="Arial, sans-serif" font-size="10">
+<rect width="560" height="230" fill="#fff"/>
+<text x="280" y="20" text-anchor="middle" font-size="14" font-weight="bold">Emergency provisions: 1975 and after the 44th Amendment (1978)</text>
+<rect x="10" y="36" width="250" height="180" rx="8" fill="#fff5f5" stroke="#c92a2a"/>
+<text x="135" y="56" text-anchor="middle" font-weight="bold" fill="#c92a2a">In 1975</text>
+<text x="22" y="80">• ground: "internal disturbance"</text><text x="22" y="102">• PM advised the President alone;</text><text x="34" y="115">Cabinet told after the proclamation</text><text x="22" y="137">• Fundamental Rights and the right to</text><text x="34" y="150">move courts suspended</text><text x="22" y="172">• habeas corpus denied (April 1976)</text><text x="22" y="194">• legislature term made six years</text>
+<rect x="300" y="36" width="250" height="180" rx="8" fill="#ebfbee" stroke="#2f9e44"/>
+<text x="425" y="56" text-anchor="middle" font-weight="bold" fill="#2b8a3e">After 1978</text>
+<text x="312" y="80">• internal emergency only for</text><text x="324" y="93">"armed rebellion"</text><text x="312" y="115">• Council of Ministers must advise</text><text x="324" y="128">the President in writing</text><text x="312" y="150">• Articles 20 and 21 (life and</text><text x="324" y="163">liberty) cannot be suspended</text><text x="312" y="185">• legislature term back to five years</text><text x="312" y="205">• active courts, civil liberties groups</text>
+<g stroke="#495057" stroke-width="2"><line x1="262" y1="126" x2="296" y2="126"/></g><polygon points="292,121 300,126 292,131" fill="#495057"/>
+</svg>
