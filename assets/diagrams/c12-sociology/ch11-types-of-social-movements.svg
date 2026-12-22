@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 270" font-family="Arial, sans-serif" font-size="11">
+<rect width="540" height="270" fill="#fff"/>
+<text x="270" y="22" text-anchor="middle" font-size="14" font-weight="bold">Three types of social movements (by the change they seek)</text>
+<g text-anchor="middle">
+<rect x="20" y="40" width="160" height="40" rx="6" fill="#e7f5ff" stroke="#1864ab" stroke-width="1.5"/>
+<text x="100" y="58" font-weight="bold">Redemptive</text><text x="100" y="72">(transformatory)</text>
+<rect x="190" y="40" width="160" height="40" rx="6" fill="#ebfbee" stroke="#2b8a3e" stroke-width="1.5"/>
+<text x="270" y="64" font-weight="bold">Reformist</text>
+<rect x="360" y="40" width="160" height="40" rx="6" fill="#fff5f5" stroke="#c92a2a" stroke-width="1.5"/>
+<text x="440" y="64" font-weight="bold">Revolutionary</text>
+<text x="100" y="102">Aims to change the</text><text x="100" y="116">personal consciousness</text><text x="100" y="130">and actions of its</text><text x="100" y="144">members</text>
+<text x="270" y="102">Aims to change existing</text><text x="270" y="116">social and political</text><text x="270" y="130">arrangements through</text><text x="270" y="144">gradual, step-by-step means</text>
+<text x="440" y="102">Aims to transform</text><text x="440" y="116">social relations</text><text x="440" y="130">radically, often by</text><text x="440" y="144">capturing state power</text>
+<rect x="20" y="158" width="160" height="58" fill="#f1f3f5" stroke="#868e96"/>
+<text x="100" y="176" font-weight="bold" fill="#1864ab">Example</text><text x="100" y="192">Narayana Guru and the</text><text x="100" y="206">Ezhava community, Kerala</text>
+<rect x="190" y="158" width="160" height="58" fill="#f1f3f5" stroke="#868e96"/>
+<text x="270" y="176" font-weight="bold" fill="#2b8a3e">Examples</text><text x="270" y="192">Linguistic reorganisation</text><text x="270" y="206">of states; Right to Information</text>
+<rect x="360" y="158" width="160" height="58" fill="#f1f3f5" stroke="#868e96"/>
+<text x="440" y="176" font-weight="bold" fill="#c92a2a">Examples</text><text x="440" y="192">Bolshevik revolution;</text><text x="440" y="206">Naxalite movement</text>
+</g>
+<text x="270" y="240" text-anchor="middle" font-size="10.5">Most movements mix types, and a movement's orientation can change over time.</text>
+<text x="270" y="256" text-anchor="middle" font-size="10.5">(Dalit movements show features of all three — Box 8.7)</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 280" font-family="Arial, sans-serif" font-size="10">
+<rect width="540" height="280" fill="#fff"/>
+<text x="270" y="20" text-anchor="middle" font-size="14" font-weight="bold">Land reform laws in independent India (1950s–1970s)</text>
+<g text-anchor="middle">
+<rect x="20" y="36" width="160" height="34" rx="4" fill="#e7f5ff" stroke="#1864ab"/>
+<text x="100" y="51" font-weight="bold">1. Abolition of zamindari</text>
+<text x="100" y="64">removed the intermediaries</text>
+<rect x="190" y="36" width="160" height="34" rx="4" fill="#e7f5ff" stroke="#1864ab"/>
+<text x="270" y="51" font-weight="bold">2. Tenancy abolition /</text>
+<text x="270" y="64" font-weight="bold">regulation</text>
+<rect x="360" y="36" width="160" height="34" rx="4" fill="#e7f5ff" stroke="#1864ab"/>
+<text x="440" y="51" font-weight="bold">3. Land Ceiling Acts</text>
+<text x="440" y="64">upper limit per family</text>
+</g>
+<g stroke="#495057" stroke-width="1.2">
+<line x1="100" y1="70" x2="100" y2="92"/><line x1="270" y1="70" x2="270" y2="92"/><line x1="440" y1="70" x2="440" y2="92"/>
+</g>
+<g fill="#495057"><polygon points="96,90 104,90 100,97"/><polygon points="266,90 274,90 270,97"/><polygon points="436,90 444,90 440,97"/></g>
+<g text-anchor="middle">
+<rect x="20" y="98" width="160" height="96" rx="4" fill="#ebfbee" stroke="#2b8a3e"/>
+<text x="100" y="114" font-weight="bold" fill="#2b8a3e">Most effective</text>
+<text x="100" y="130">no layer between the</text>
+<text x="100" y="143">cultivator and the state;</text>
+<text x="100" y="156">zamindars' economic and</text>
+<text x="100" y="169">political power weakened;</text>
+<text x="100" y="182">cultivators strengthened</text>
+<rect x="190" y="98" width="160" height="96" rx="4" fill="#fff9db" stroke="#e67700"/>
+<text x="270" y="114" font-weight="bold" fill="#e67700">Poorly implemented</text>
+<text x="270" y="130">banned tenancy or</text>
+<text x="270" y="143">regulated rent to protect</text>
+<text x="270" y="156">tenants; radical change</text>
+<text x="270" y="169">only in West Bengal</text>
+<text x="270" y="182">and Kerala</text>
+<rect x="360" y="98" width="160" height="96" rx="4" fill="#fff5f5" stroke="#c92a2a"/>
+<text x="440" y="114" font-weight="bold" fill="#c92a2a">Largely toothless</text>
+<text x="440" y="130">surplus land was to go to</text>
+<text x="440" y="143">landless, SC and ST families;</text>
+<text x="440" y="156">loopholes and benami</text>
+<text x="440" y="169">transfers (land put in</text>
+<text x="440" y="182">others' names) defeated it</text>
+</g>
+<rect x="20" y="210" width="500" height="54" rx="4" fill="#f1f3f5" stroke="#868e96"/>
+<text x="270" y="228" text-anchor="middle" font-weight="bold">Result</text>
+<text x="270" y="243" text-anchor="middle">The agrarian structure changed a lot since colonial times but is still highly unequal.</text>
+<text x="270" y="257" text-anchor="middle">Land reform is still needed for farm growth, less rural poverty and social justice.</text>
+</svg>

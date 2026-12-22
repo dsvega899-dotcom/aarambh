@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 270" font-family="Arial, sans-serif" font-size="10">
+<rect width="540" height="270" fill="#fff"/>
+<text x="270" y="20" text-anchor="middle" font-size="14" font-weight="bold">Circulation of labour (seasonal migration)</text>
+<g text-anchor="middle">
+<rect x="20" y="40" width="160" height="120" rx="4" fill="#fff9db" stroke="#e67700"/>
+<text x="100" y="58" font-weight="bold">Sending areas</text>
+<text x="100" y="76">drought-prone, less</text>
+<text x="100" y="89">productive regions</text>
+<text x="100" y="105">patronage ties broken;</text>
+<text x="100" y="118">growing rural inequality</text>
+<text x="100" y="134">households take up</text>
+<text x="100" y="147">multiple occupations</text>
+<rect x="360" y="40" width="160" height="120" rx="4" fill="#e7f5ff" stroke="#1864ab"/>
+<text x="440" y="58" font-weight="bold">Receiving areas</text>
+<text x="440" y="76">Punjab and Haryana farms</text>
+<text x="440" y="90">(harvest season)</text>
+<text x="440" y="106">U.P. brick kilns</text>
+<text x="440" y="122">building sites in cities</text>
+<text x="440" y="136">like Delhi and Bangalore</text>
+<text x="440" y="150">sugarcane areas</text>
+</g>
+<line x1="182" y1="80" x2="352" y2="80" stroke="#495057" stroke-width="1.5"/>
+<polygon points="350,75 360,80 350,85" fill="#495057"/>
+<text x="270" y="73" text-anchor="middle">men migrate for work</text>
+<line x1="358" y1="120" x2="188" y2="120" stroke="#495057" stroke-width="1.5" stroke-dasharray="4,3"/>
+<polygon points="190,115 180,120 190,125" fill="#495057"/>
+<text x="270" y="113" text-anchor="middle">return home after the season</text>
+<text x="270" y="140" text-anchor="middle" font-style="italic">"footloose labour" (Jan Breman)</text>
+<text x="270" y="153" text-anchor="middle" font-style="italic">— but footloose does not mean free</text>
+<rect x="20" y="176" width="245" height="80" rx="4" fill="#fff5f5" stroke="#c92a2a"/>
+<text x="142" y="193" text-anchor="middle" font-weight="bold" fill="#c92a2a">For the migrants</text>
+<text x="142" y="209" text-anchor="middle">few rights; often below minimum wage</text>
+<text x="142" y="223" text-anchor="middle">preferred by rich farmers: cheaper and</text>
+<text x="142" y="237" text-anchor="middle">easier to control; poor living and</text>
+<text x="142" y="251" text-anchor="middle">working conditions, insecurity</text>
+<rect x="275" y="176" width="245" height="80" rx="4" fill="#f3f0ff" stroke="#5f3dc4"/>
+<text x="397" y="193" text-anchor="middle" font-weight="bold" fill="#5f3dc4">For women left behind</text>
+<text x="397" y="209" text-anchor="middle">women and children stay with the elderly</text>
+<text x="397" y="223" text-anchor="middle">farm work becomes mainly women's work:</text>
+<text x="397" y="237" text-anchor="middle">feminisation of agricultural labour —</text>
+<text x="397" y="251" text-anchor="middle">lower wages, no land ownership</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 270" font-family="Arial, sans-serif" font-size="10">
+<rect width="540" height="270" fill="#fff"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#495057"/></marker></defs>
+<text x="270" y="20" text-anchor="middle" font-size="14" font-weight="bold">Sanskritisation (M.N. Srinivas)</text>
+<g text-anchor="middle">
+<rect x="15" y="40" width="150" height="80" rx="6" fill="#f1f3f5" stroke="#868e96"/>
+<text x="90" y="58" font-weight="bold">Conditions</text>
+<text x="90" y="76">economic or political gain</text>
+<text x="90" y="90">or contact with the</text>
+<text x="90" y="104">Great Tradition</text>
+<rect x="195" y="40" width="150" height="80" rx="6" fill="#9c36b5"/>
+<text x="270" y="58" fill="#fff" font-weight="bold">Process</text>
+<text x="270" y="76" fill="#fff">"low" caste or tribe adopts</text>
+<text x="270" y="90" fill="#fff">customs, rituals, lifestyle</text>
+<text x="270" y="104" fill="#fff">of dwija (high) castes</text>
+<rect x="375" y="40" width="150" height="80" rx="6" fill="#ebfbee" stroke="#2f9e44"/>
+<text x="450" y="58" font-weight="bold">Aim / result</text>
+<text x="450" y="76">higher position in the</text>
+<text x="450" y="90">local caste hierarchy</text>
+<text x="450" y="104" font-size="9">(often resisted by dominant castes)</text>
+</g>
+<line x1="165" y1="80" x2="193" y2="80" stroke="#495057" marker-end="url(#a)"/>
+<line x1="345" y1="80" x2="373" y2="80" stroke="#495057" marker-end="url(#a)"/>
+<text x="270" y="145" text-anchor="middle" font-size="12" font-weight="bold" fill="#c92a2a">Criticisms</text>
+<g text-anchor="middle">
+<rect x="15" y="155" width="96" height="100" rx="5" fill="#fff5f5" stroke="#c92a2a"/>
+<text x="63" y="175" font-weight="bold">Positional,</text>
+<text x="63" y="189" font-weight="bold">not structural</text>
+<text x="63" y="207" font-size="9">the hierarchy</text>
+<text x="63" y="219" font-size="9">itself stays</text>
+<rect x="117" y="155" width="96" height="100" rx="5" fill="#fff5f5" stroke="#c92a2a"/>
+<text x="165" y="175" font-weight="bold">Upper-caste</text>
+<text x="165" y="189" font-weight="bold">bias</text>
+<text x="165" y="207" font-size="9">imitation seen as</text>
+<text x="165" y="219" font-size="9">natural, desirable</text>
+<rect x="219" y="155" width="96" height="100" rx="5" fill="#fff5f5" stroke="#c92a2a"/>
+<text x="267" y="175" font-weight="bold">Justifies</text>
+<text x="267" y="189" font-weight="bold">inequality</text>
+<text x="267" y="207" font-size="9">purity and</text>
+<text x="267" y="219" font-size="9">pollution accepted</text>
+<rect x="321" y="155" width="96" height="100" rx="5" fill="#fff5f5" stroke="#c92a2a"/>
+<text x="369" y="175" font-weight="bold">Gendered</text>
+<text x="369" y="193" font-size="9">dowry replaces</text>
+<text x="369" y="205" font-size="9">bride-price;</text>
+<text x="369" y="217" font-size="9">seclusion of women</text>
+<rect x="423" y="155" width="102" height="100" rx="5" fill="#fff5f5" stroke="#c92a2a"/>
+<text x="474" y="175" font-weight="bold">Erodes Dalit</text>
+<text x="474" y="189" font-weight="bold">culture</text>
+<text x="474" y="207" font-size="9">labour, crafts,</text>
+<text x="474" y="219" font-size="9">knowledge devalued</text>
+</g>
+</svg>

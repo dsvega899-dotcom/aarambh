@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="540" height="260" fill="#fff"/>
+<text x="270" y="20" text-anchor="middle" font-size="14" font-weight="bold">M.S.A. Rao (1974): three ways cities affect villages</text>
+<g text-anchor="middle">
+<rect x="15" y="38" width="160" height="40" rx="6" fill="#9c36b5"/>
+<text x="95" y="55" fill="#fff" font-weight="bold">1. Migrant-sending</text>
+<text x="95" y="69" fill="#fff" font-weight="bold">villages</text>
+<rect x="15" y="82" width="160" height="165" rx="6" fill="#f8f0fc" stroke="#9c36b5"/>
+<text x="95" y="100">Madhopur: 77 of 298</text>
+<text x="95" y="113">households had migrants</text>
+<text x="95" y="126">(just under half in</text>
+<text x="95" y="139">Bombay and Calcutta)</text>
+<text x="95" y="158">about 75% sent money;</text>
+<text x="95" y="171">83% visited regularly</text>
+<text x="95" y="190">Gujarati migrants abroad</text>
+<text x="95" y="203">built houses, schools,</text>
+<text x="95" y="216">trusts at home</text>
+<text x="95" y="236" font-style="italic" fill="#495057">far away, but linked</text>
+<rect x="190" y="38" width="160" height="40" rx="6" fill="#1864ab"/>
+<text x="270" y="55" fill="#fff" font-weight="bold">2. Villages near an</text>
+<text x="270" y="69" fill="#fff" font-weight="bold">industrial town</text>
+<rect x="190" y="82" width="160" height="165" rx="6" fill="#e7f5ff" stroke="#1864ab"/>
+<text x="270" y="100">Example: Bhilai</text>
+<text x="270" y="119">some villages totally</text>
+<text x="270" y="132">uprooted; others partly</text>
+<text x="270" y="145">acquired</text>
+<text x="270" y="164">immigrant workers raise</text>
+<text x="270" y="177">demand for housing and</text>
+<text x="270" y="190">markets</text>
+<text x="270" y="209">tension between residents</text>
+<text x="270" y="222">and newcomers</text>
+<rect x="365" y="38" width="160" height="40" rx="6" fill="#2f9e44"/>
+<text x="445" y="55" fill="#fff" font-weight="bold">3. Villages near a</text>
+<text x="445" y="69" fill="#fff" font-weight="bold">metropolitan city</text>
+<rect x="365" y="82" width="160" height="165" rx="6" fill="#ebfbee" stroke="#2f9e44"/>
+<text x="445" y="100">a few villages wholly</text>
+<text x="445" y="113">absorbed by the city</text>
+<text x="445" y="132">many lose only their</text>
+<text x="445" y="145">non-inhabited land</text>
+<text x="445" y="158">(fields, grazing land)</text>
+<text x="445" y="177">to urban development</text>
+<text x="445" y="200">result: "urban villages"</text>
+<text x="445" y="213">inside the city</text>
+</g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#fff"/>
+<text x="260" y="18" text-anchor="middle" font-size="13" font-weight="bold">Theory of demographic transition: three stages</text>
+<line x1="60" y1="35" x2="60" y2="200" stroke="#333"/><line x1="60" y1="200" x2="500" y2="200" stroke="#333"/>
+<text x="22" y="120" transform="rotate(-90 22 120)" text-anchor="middle">Rate per 1,000 people</text>
+<text x="40" y="56" text-anchor="end" font-size="9">high</text><text x="40" y="196" text-anchor="end" font-size="9">low</text>
+<line x1="200" y1="35" x2="200" y2="200" stroke="#adb5bd" stroke-dasharray="4 3"/><line x1="350" y1="35" x2="350" y2="200" stroke="#adb5bd" stroke-dasharray="4 3"/>
+<polygon points="200,61 260,62 300,105 350,172 350,177 300,175 260,155 230,110 200,64" fill="#ffe3e3"/>
+<polyline points="60,60 260,62 300,105 350,172 500,178" fill="none" stroke="#1864ab" stroke-width="2.5"/>
+<polyline points="60,70 80,56 100,74 120,58 140,72 160,57 180,70 200,64 230,110 260,155 300,175 500,184" fill="none" stroke="#c92a2a" stroke-width="2.5"/>
+<text x="300" y="80" fill="#1864ab" font-weight="bold">Birth rate</text>
+<text x="180" y="132" fill="#c92a2a" font-weight="bold">Death rate</text>
+<text x="300" y="148" text-anchor="middle" font-size="9" fill="#c92a2a">gap = population</text><text x="300" y="159" text-anchor="middle" font-size="9" fill="#c92a2a">explosion</text>
+<g text-anchor="middle"><text x="130" y="215" font-weight="bold">Stage 1</text><text x="130" y="228">both rates high</text><text x="130" y="240">low growth</text><text x="130" y="252" font-size="9">(underdeveloped society)</text><text x="275" y="215" font-weight="bold">Stage 2: transition</text><text x="275" y="228">death rate falls fast,</text><text x="275" y="240">birth rate falls slowly</text><text x="275" y="252" font-size="9">(high growth)</text><text x="425" y="215" font-weight="bold">Stage 3</text><text x="425" y="228">both rates low</text><text x="425" y="240">low growth</text><text x="425" y="252" font-size="9">(developed society)</text></g>
+</svg>

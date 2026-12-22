@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 270" font-family="Arial, sans-serif" font-size="10">
+<rect width="540" height="270" fill="#fff"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#495057"/></marker></defs>
+<text x="270" y="20" text-anchor="middle" font-size="14" font-weight="bold">Colonial urbanisation: core and periphery</text>
+<rect x="20" y="40" width="150" height="150" rx="6" fill="#fff5f5" stroke="#c92a2a"/>
+<text x="95" y="58" text-anchor="middle" font-weight="bold" fill="#c92a2a">Old centres declined</text>
+<g text-anchor="middle">
+<text x="95" y="80">Surat, Masulipatnam</text>
+<text x="95" y="93" font-size="9">(trade and cloth ruined by</text>
+<text x="95" y="105" font-size="9">Manchester competition)</text>
+<text x="95" y="128">Thanjavur, Dhaka,</text>
+<text x="95" y="141">Murshidabad</text>
+<text x="95" y="154" font-size="9">(lost their courts</text>
+<text x="95" y="166" font-size="9">and patrons)</text>
+</g>
+<rect x="195" y="40" width="150" height="150" rx="6" fill="#f3f0ff" stroke="#7048e8"/>
+<text x="270" y="58" text-anchor="middle" font-weight="bold" fill="#5f3dc4">Port cities grew</text>
+<g text-anchor="middle">
+<text x="270" y="82" font-weight="bold">Bombay</text>
+<text x="270" y="95" font-size="9">about 3/4 of raw cotton by 1900</text>
+<text x="270" y="117" font-weight="bold">Calcutta</text>
+<text x="270" y="130" font-size="9">jute to Dundee; Charnock 1690,</text>
+<text x="270" y="142" font-size="9">Fort William 1698</text>
+<text x="270" y="164" font-weight="bold">Madras</text>
+<text x="270" y="177" font-size="9">coffee, sugar, indigo, cotton</text>
+</g>
+<rect x="390" y="70" width="130" height="90" rx="6" fill="#e7f5ff" stroke="#1864ab"/>
+<text x="455" y="95" text-anchor="middle" font-weight="bold">Britain (core)</text>
+<text x="455" y="113" text-anchor="middle">factories, Manchester,</text>
+<text x="455" y="126" text-anchor="middle">Dundee</text>
+<line x1="345" y1="95" x2="388" y2="95" stroke="#495057" marker-end="url(#a)"/>
+<text x="367" y="88" text-anchor="middle" font-size="8">raw goods</text>
+<line x1="388" y1="135" x2="347" y2="135" stroke="#495057" marker-end="url(#a)"/>
+<text x="367" y="149" text-anchor="middle" font-size="8">factory goods</text>
+<rect x="20" y="205" width="500" height="55" rx="6" fill="#f8f9fa" stroke="#868e96"/>
+<text x="270" y="222" text-anchor="middle" font-weight="bold">Inside the colonial city (Dutt, 1993)</text>
+<text x="145" y="240" text-anchor="middle">European town: bungalows, clubs,</text>
+<text x="145" y="252" text-anchor="middle">race course; full water, power, sewage</text>
+<text x="395" y="240" text-anchor="middle">Native town: crowded; use of</text>
+<text x="395" y="252" text-anchor="middle">modern services very restricted</text>
+<line x1="270" y1="230" x2="270" y2="256" stroke="#868e96"/>
+</svg>

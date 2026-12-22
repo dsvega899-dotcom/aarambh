@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#fff"/>
+<text x="260" y="18" text-anchor="middle" font-size="13" font-weight="bold">Sex ratio in India, 1901–2011 (females per 1,000 males)</text>
+<line x1="70" y1="35" x2="70" y2="200" stroke="#333"/><line x1="70" y1="200" x2="495" y2="200" stroke="#333"/>
+<line x1="70" y1="200.0" x2="495" y2="200.0" stroke="#e9ecef"/><text x="64" y="203.0" text-anchor="end" font-size="9">910</text>
+<line x1="70" y1="154.3" x2="495" y2="154.3" stroke="#e9ecef"/><text x="64" y="157.3" text-anchor="end" font-size="9">930</text>
+<line x1="70" y1="108.6" x2="495" y2="108.6" stroke="#e9ecef"/><text x="64" y="111.6" text-anchor="end" font-size="9">950</text>
+<line x1="70" y1="62.9" x2="495" y2="62.9" stroke="#e9ecef"/><text x="64" y="65.9" text-anchor="end" font-size="9">970</text>
+<text x="70.0" y="214" text-anchor="middle" font-size="9">1901</text>
+<text x="108.2" y="214" text-anchor="middle" font-size="9">1911</text>
+<text x="146.4" y="214" text-anchor="middle" font-size="9">1921</text>
+<text x="184.5" y="214" text-anchor="middle" font-size="9">1931</text>
+<text x="222.7" y="214" text-anchor="middle" font-size="9">1941</text>
+<text x="260.9" y="214" text-anchor="middle" font-size="9">1951</text>
+<text x="299.1" y="214" text-anchor="middle" font-size="9">1961</text>
+<text x="337.3" y="214" text-anchor="middle" font-size="9">1971</text>
+<text x="375.5" y="214" text-anchor="middle" font-size="9">1981</text>
+<text x="413.6" y="214" text-anchor="middle" font-size="9">1991</text>
+<text x="451.8" y="214" text-anchor="middle" font-size="9">2001</text>
+<text x="490.0" y="214" text-anchor="middle" font-size="9">2011</text>
+<polyline points="70.0,58.3 108.2,76.6 146.4,97.1 184.5,108.6 222.7,120.0 260.9,117.7 299.1,129.1 337.3,154.3 375.5,145.1 413.6,161.1 451.8,147.4 490.0,124.6" fill="none" stroke="#1864ab" stroke-width="2.5"/>
+<circle cx="70.0" cy="58.3" r="2.5" fill="#1864ab"/><text x="70.0" y="52.3" text-anchor="middle" font-size="8" fill="#1864ab">972</text>
+<circle cx="108.2" cy="76.6" r="2.5" fill="#1864ab"/><text x="108.2" y="70.6" text-anchor="middle" font-size="8" fill="#1864ab">964</text>
+<circle cx="146.4" cy="97.1" r="2.5" fill="#1864ab"/><text x="146.4" y="91.1" text-anchor="middle" font-size="8" fill="#1864ab">955</text>
+<circle cx="184.5" cy="108.6" r="2.5" fill="#1864ab"/><text x="184.5" y="102.6" text-anchor="middle" font-size="8" fill="#1864ab">950</text>
+<circle cx="222.7" cy="120.0" r="2.5" fill="#1864ab"/><text x="222.7" y="114.0" text-anchor="middle" font-size="8" fill="#1864ab">945</text>
+<circle cx="260.9" cy="117.7" r="2.5" fill="#1864ab"/><text x="260.9" y="111.7" text-anchor="middle" font-size="8" fill="#1864ab">946</text>
+<circle cx="299.1" cy="129.1" r="2.5" fill="#1864ab"/><text x="299.1" y="123.1" text-anchor="middle" font-size="8" fill="#1864ab">941</text>
+<circle cx="337.3" cy="154.3" r="2.5" fill="#1864ab"/><text x="337.3" y="148.3" text-anchor="middle" font-size="8" fill="#1864ab">930</text>
+<circle cx="375.5" cy="145.1" r="2.5" fill="#1864ab"/><text x="375.5" y="139.1" text-anchor="middle" font-size="8" fill="#1864ab">934</text>
+<circle cx="413.6" cy="161.1" r="2.5" fill="#1864ab"/><text x="413.6" y="155.1" text-anchor="middle" font-size="8" fill="#1864ab">927</text>
+<circle cx="451.8" cy="147.4" r="2.5" fill="#1864ab"/><text x="451.8" y="141.4" text-anchor="middle" font-size="8" fill="#1864ab">933</text>
+<circle cx="490.0" cy="124.6" r="2.5" fill="#1864ab"/><text x="490.0" y="118.6" text-anchor="middle" font-size="8" fill="#1864ab">943</text>
+<polyline points="299.1,49.1 337.3,76.6 375.5,81.1 413.6,120.0 451.8,161.1 490.0,179.4" fill="none" stroke="#c92a2a" stroke-width="2.5" stroke-dasharray="6 3"/>
+<circle cx="299.1" cy="49.1" r="2.5" fill="#c92a2a"/><text x="305.1" y="52.1" text-anchor="start" font-size="8" fill="#c92a2a">976</text>
+<circle cx="337.3" cy="76.6" r="2.5" fill="#c92a2a"/><text x="343.3" y="79.6" text-anchor="start" font-size="8" fill="#c92a2a">964</text>
+<circle cx="375.5" cy="81.1" r="2.5" fill="#c92a2a"/><text x="381.5" y="84.1" text-anchor="start" font-size="8" fill="#c92a2a">962</text>
+<circle cx="413.6" cy="120.0" r="2.5" fill="#c92a2a"/><text x="419.6" y="123.0" text-anchor="start" font-size="8" fill="#c92a2a">945</text>
+<circle cx="451.8" cy="161.1" r="2.5" fill="#c92a2a"/><text x="457.8" y="164.1" text-anchor="start" font-size="8" fill="#c92a2a">927</text>
+<circle cx="490.0" cy="179.4" r="2.5" fill="#c92a2a"/><text x="496.0" y="182.4" text-anchor="start" font-size="8" fill="#c92a2a">919</text>
+<line x1="90" y1="232" x2="115" y2="232" stroke="#1864ab" stroke-width="2.5"/><text x="120" y="235">overall sex ratio</text>
+<line x1="230" y1="232" x2="255" y2="232" stroke="#c92a2a" stroke-width="2.5" stroke-dasharray="6 3"/><text x="260" y="235">child sex ratio (0–6 years), from 1961</text>
+<text x="260" y="252" text-anchor="middle" font-size="9">Lowest overall: 927 (1991). Child ratio fell below the overall ratio in 2001, then to 919 (2011).</text>
+</svg>
