@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 330" font-family="Arial, sans-serif" font-size="10">
+<rect width="600" height="330" fill="#fff"/>
+<text x="300" y="20" text-anchor="middle" font-size="14" font-weight="bold">Types of ports (NCERT classification)</text>
+<g text-anchor="middle">
+<rect x="230" y="32" width="140" height="30" rx="6" fill="#0b7285"/><text x="300" y="51" fill="#fff" font-weight="bold" font-size="12">PORTS</text>
+<rect x="15" y="92" width="170" height="28" rx="6" fill="#e3fafc" stroke="#0b7285"/><text x="100" y="110" font-weight="bold">By cargo handled</text>
+<rect x="215" y="92" width="170" height="28" rx="6" fill="#e3fafc" stroke="#0b7285"/><text x="300" y="110" font-weight="bold">By location</text>
+<rect x="415" y="92" width="170" height="28" rx="6" fill="#e3fafc" stroke="#0b7285"/><text x="500" y="110" font-weight="bold">By specialised function</text>
+</g>
+<g stroke="#495057" stroke-width="1.3"><line x1="300" y1="62" x2="100" y2="90"/><line x1="300" y1="62" x2="300" y2="90"/><line x1="300" y1="62" x2="500" y2="90"/></g>
+<g font-size="9.5">
+<rect x="15" y="132" width="170" height="54" rx="4" fill="#f8f9fa" stroke="#adb5bd"/>
+<text x="22" y="147" font-weight="bold">Industrial</text><text x="22" y="160">bulk cargo: grain, sugar, ore,</text><text x="22" y="173">oil, chemicals</text>
+<rect x="15" y="192" width="170" height="44" rx="4" fill="#f8f9fa" stroke="#adb5bd"/>
+<text x="22" y="207" font-weight="bold">Commercial</text><text x="22" y="220">general cargo: packaged and</text><text x="22" y="231">manufactured goods; passengers</text>
+<rect x="15" y="242" width="170" height="44" rx="4" fill="#f8f9fa" stroke="#adb5bd"/>
+<text x="22" y="257" font-weight="bold">Comprehensive</text><text x="22" y="270">bulk + general cargo in large</text><text x="22" y="281">volumes: most great world ports</text>
+<rect x="215" y="132" width="170" height="78" rx="4" fill="#f8f9fa" stroke="#adb5bd"/>
+<text x="222" y="147" font-weight="bold">Inland ports</text><text x="222" y="160">away from the coast, on a river</text><text x="222" y="173">or canal: Manchester (canal),</text><text x="222" y="186">Memphis (Mississippi), Mannheim,</text><text x="222" y="199">Duisburg (Rhine), Kolkata (Hooghly)</text>
+<rect x="215" y="218" width="170" height="68" rx="4" fill="#f8f9fa" stroke="#adb5bd"/>
+<text x="222" y="233" font-weight="bold">Out ports</text><text x="222" y="246">deep-water port built away from</text><text x="222" y="259">the main port for big ships:</text><text x="222" y="272">Piraeus serves Athens (Greece)</text>
+<rect x="415" y="132" width="170" height="30" rx="4" fill="#f8f9fa" stroke="#adb5bd"/>
+<text x="422" y="145" font-weight="bold">Oil ports</text><text x="422" y="157">Maracaibo, Esskhira, Tripoli; Abadan</text>
+<rect x="415" y="166" width="170" height="30" rx="4" fill="#f8f9fa" stroke="#adb5bd"/>
+<text x="422" y="179" font-weight="bold">Ports of call</text><text x="422" y="191">Aden, Honolulu, Singapore</text>
+<rect x="415" y="200" width="170" height="30" rx="4" fill="#f8f9fa" stroke="#adb5bd"/>
+<text x="422" y="213" font-weight="bold">Packet stations (ferry ports)</text><text x="422" y="225">Dover (England) – Calais (France)</text>
+<rect x="415" y="234" width="170" height="30" rx="4" fill="#f8f9fa" stroke="#adb5bd"/>
+<text x="422" y="247" font-weight="bold">Entrepôt ports</text><text x="422" y="259">Singapore, Rotterdam, Copenhagen</text>
+<rect x="415" y="268" width="170" height="30" rx="4" fill="#f8f9fa" stroke="#adb5bd"/>
+<text x="422" y="281" font-weight="bold">Naval ports</text><text x="422" y="293">Kochi, Karwar (India)</text>
+</g>
+<text x="300" y="320" text-anchor="middle" font-size="9.5" fill="#495057">The size of a port's cargo reflects how developed its hinterland is.</text>
+</svg>
