@@ -77,6 +77,38 @@ def load_ticker():
     return problems
 
 
+def auto_ticker(cfg):
+    """News-bar items written by every build, so the bar always matches what is live (CEO asked: automate it every time).
+    1) subjects completed in the last 5 days (unless an item already links to them); 2) what the builder is writing now."""
+    names = {x["slug"]: x["name"] for x in cfg["subjects"]}
+    base = os.path.join(ROOT, "content", "chapters")
+    linked = {it["url"] for it in TICKER}
+    try:
+        with open(os.path.join(ROOT, "ops", "priority.json"), encoding="utf-8") as f:
+            prio = [x for x in json.load(f) if x in names]
+    except Exception:
+        prio = []
+    order = prio + [x for x in names if x not in prio]
+    until = (dt.date.today() + dt.timedelta(days=2)).isoformat()
+    done = [x for x in order if x in CHAPTERS and os.path.exists(os.path.join(base, x, "COMPLETE"))]
+    fresh = []
+    for x in done:
+        d = (DONE_DATE.get(x) or "")[:10]
+        if d and (dt.date.today() - dt.date.fromisoformat(d)).days <= 5 and f"subjects/{x}/" not in linked:
+            fresh.append({"kind": "new", "text": f"Complete: {names[x]} · all {len(CHAPTERS[x])} chapters live"[:180], "url": f"subjects/{x}/", "until": until})
+    nowx = next((x for x in order if x in CHAPTERS and x not in done), None)
+    if nowx:
+        total = len(SYLLABUS.get(nowx, [])) or 0
+        n = len(CHAPTERS[nowx])
+        txt = f"Writing now: {names[nowx]} · {n}{' of ' + str(total) if total > n else ''} chapters live · new chapters every few hours"
+        fresh.insert(0, {"kind": "soon", "text": txt[:180], "url": f"subjects/{nowx}/", "until": until})
+    else:
+        nxt = next((x for x in prio if x not in done), None)
+        if nxt:
+            fresh.insert(0, {"kind": "soon", "text": f"Up next: {names[nxt]} · complete chapter-wise notes coming soon", "url": f"subjects/{nxt}/", "until": until})
+    TICKER[:0] = fresh
+
+
 def ticker_html(root):
     if not TICKER:
         return ""
@@ -94,6 +126,7 @@ def ticker_html(root):
             '<div class="tk-view"><div class="tk-track" data-tk-track>' + '<span class="tk-sep">◆</span>'.join(parts) + '<span class="tk-sep">◆</span></div></div>'
             '<button type="button" class="tk-x" data-tk-x aria-label="Hide the news strip for today">✕</button></div>')
 CHAPTERS = {}
+SYLLABUS = {}   # content/syllabus.json: official chapter names per subject
 ALLCH = {}   # every chapter including ones the CEO hid (for the admin Content tab)
 ASSET_V = ""
 ID_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
@@ -2108,6 +2141,12 @@ def build(check=False):
     SUBJ_ETA.update({x["slug"]: x["eta"] for x in cfg["subjects"] if x.get("eta")})
     TICKER.clear()
     problems += load_ticker()
+    try:
+        with open(os.path.join(ROOT, "content", "syllabus.json"), encoding="utf-8") as f:
+            SYLLABUS.clear(); SYLLABUS.update({k: v for k, v in json.load(f).items() if not k.startswith("_")})
+    except Exception:
+        pass
+    auto_ticker(cfg)
     dsrc = os.path.join(ROOT, "content", "diagrams")
     if os.path.isdir(dsrc):
         shutil.copytree(dsrc, os.path.join(OUT, "assets", "diagrams"))
