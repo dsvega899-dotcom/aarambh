@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 250" font-family="Arial, sans-serif" font-size="10">
+<rect width="540" height="250" fill="#fff"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#495057"/></marker></defs>
+<text x="270" y="20" text-anchor="middle" font-size="14" font-weight="bold">From attitude to action to exclusion</text>
+<g text-anchor="middle">
+<rect x="15" y="45" width="115" height="120" rx="6" fill="#fff9db" stroke="#e67700"/>
+<text x="72" y="64" font-weight="bold" font-size="11">Prejudice</text>
+<text x="72" y="82">pre-judgement of a</text>
+<text x="72" y="95">group before knowing</text>
+<text x="72" y="108">it; often hearsay;</text>
+<text x="72" y="121">resists new evidence;</text>
+<text x="72" y="134">can be +ve or -ve</text>
+<text x="72" y="154" fill="#e67700" font-weight="bold">ATTITUDE</text>
+<rect x="148" y="45" width="115" height="120" rx="6" fill="#fff9db" stroke="#e67700"/>
+<text x="205" y="64" font-weight="bold" font-size="11">Stereotype</text>
+<text x="205" y="82">fixed image of a whole</text>
+<text x="205" y="95">group as all alike</text>
+<text x="205" y="108">(many made in colonial</text>
+<text x="205" y="121">times: "martial races",</text>
+<text x="205" y="134">"lazy", "cunning")</text>
+<text x="205" y="154" fill="#e67700" font-weight="bold">FIXED IDEA</text>
+<rect x="281" y="45" width="115" height="120" rx="6" fill="#fff5f5" stroke="#c92a2a"/>
+<text x="338" y="64" font-weight="bold" font-size="11">Discrimination</text>
+<text x="338" y="82">actual behaviour that</text>
+<text x="338" y="95">denies a group what</text>
+<text x="338" y="108">others get (e.g. a job);</text>
+<text x="338" y="121">hard to prove; hidden</text>
+<text x="338" y="134">behind "merit"</text>
+<text x="338" y="154" fill="#c92a2a" font-weight="bold">ACTION</text>
+<rect x="414" y="45" width="115" height="120" rx="6" fill="#fff5f5" stroke="#c92a2a"/>
+<text x="471" y="64" font-weight="bold" font-size="11">Social exclusion</text>
+<text x="471" y="82">cut off from full part</text>
+<text x="471" y="95">in society: education,</text>
+<text x="471" y="108">health, banking, police,</text>
+<text x="471" y="121">courts, worship, water;</text>
+<text x="471" y="134">systematic, structural</text>
+<text x="471" y="154" fill="#c92a2a" font-weight="bold">OUTCOME</text>
+</g>
+<line x1="130" y1="105" x2="146" y2="105" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="263" y1="105" x2="279" y2="105" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="396" y1="105" x2="412" y2="105" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="270" y="195" text-anchor="middle" font-size="10.5">Excluded groups studied: Dalits, adivasis, women, the differently abled (also transgender people)</text>
+<text x="270" y="215" text-anchor="middle" font-size="10.5">Laws alone cannot end exclusion: prejudice survives and takes new forms,</text>
+<text x="270" y="231" text-anchor="middle" font-size="10.5">so sustained social campaigns are needed alongside legal change.</text>
+</svg>
