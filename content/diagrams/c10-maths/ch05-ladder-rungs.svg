@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="260" fill="#fff"/>
+<line x1="107.2" y1="250.0" x2="136.0" y2="26.0" stroke="#495057" stroke-width="3"/>
+<line x1="272.8" y1="250.0" x2="244.0" y2="26.0" stroke="#495057" stroke-width="3"/>
+<line x1="109.0" y1="236" x2="271.0" y2="236" stroke="#1c7ed6" stroke-width="6"/>
+<text x="283.0" y="241" fill="#495057">rung 1: 45 cm</text>
+<line x1="112.6" y1="208" x2="267.4" y2="208" stroke="#1c7ed6" stroke-width="6"/>
+<text x="279.4" y="213" fill="#495057">rung 2: 43 cm</text>
+<line x1="116.2" y1="180" x2="263.8" y2="180" stroke="#1c7ed6" stroke-width="6"/>
+<text x="275.8" y="185" fill="#495057">rung 3: 41 cm</text>
+<line x1="119.8" y1="152" x2="260.2" y2="152" stroke="#1c7ed6" stroke-width="6"/>
+<text x="272.2" y="157" fill="#495057">rung 4: 39 cm</text>
+<line x1="123.4" y1="124" x2="256.6" y2="124" stroke="#1c7ed6" stroke-width="6"/>
+<text x="268.6" y="129" fill="#495057">rung 5: 37 cm</text>
+<line x1="127.0" y1="96" x2="253.0" y2="96" stroke="#1c7ed6" stroke-width="6"/>
+<text x="265.0" y="101" fill="#495057">rung 6: 35 cm</text>
+<line x1="130.6" y1="68" x2="249.4" y2="68" stroke="#1c7ed6" stroke-width="6"/>
+<text x="261.4" y="73" fill="#495057">rung 7: 33 cm</text>
+<line x1="134.2" y1="40" x2="245.8" y2="40" stroke="#1c7ed6" stroke-width="6"/>
+<text x="257.8" y="45" fill="#495057">rung 8: 31 cm</text>
+<text x="430" y="40" fill="#e03131" font-weight="bold">d = −2 cm</text>
+<text x="430" y="60" fill="#495057" font-size="12">each rung is</text>
+<text x="430" y="75" fill="#495057" font-size="12">2 cm shorter</text>
+<text x="430" y="90" fill="#495057" font-size="12">than the one</text>
+<text x="430" y="105" fill="#495057" font-size="12">below it</text>
+</svg>

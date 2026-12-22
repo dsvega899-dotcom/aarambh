@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="260" fill="#fff"/>
+<rect x="30" y="206" width="56" height="24" fill="#d0ebff" stroke="#1c7ed6" stroke-width="2"/>
+<text x="58.0" y="223.0" text-anchor="middle" fill="#1c7ed6" font-weight="bold">2</text>
+<rect x="30" y="38" width="56" height="168" fill="#ffe3e3" stroke="#e03131" stroke-width="2"/>
+<text x="58.0" y="127.0" text-anchor="middle" fill="#e03131" font-weight="bold">14</text>
+<rect x="86" y="170" width="56" height="60" fill="#d0ebff" stroke="#1c7ed6" stroke-width="2"/>
+<text x="114.0" y="205.0" text-anchor="middle" fill="#1c7ed6" font-weight="bold">5</text>
+<rect x="86" y="38" width="56" height="132" fill="#ffe3e3" stroke="#e03131" stroke-width="2"/>
+<text x="114.0" y="109.0" text-anchor="middle" fill="#e03131" font-weight="bold">11</text>
+<rect x="142" y="134" width="56" height="96" fill="#d0ebff" stroke="#1c7ed6" stroke-width="2"/>
+<text x="170.0" y="187.0" text-anchor="middle" fill="#1c7ed6" font-weight="bold">8</text>
+<rect x="142" y="38" width="56" height="96" fill="#ffe3e3" stroke="#e03131" stroke-width="2"/>
+<text x="170.0" y="91.0" text-anchor="middle" fill="#e03131" font-weight="bold">8</text>
+<rect x="198" y="98" width="56" height="132" fill="#d0ebff" stroke="#1c7ed6" stroke-width="2"/>
+<text x="226.0" y="169.0" text-anchor="middle" fill="#1c7ed6" font-weight="bold">11</text>
+<rect x="198" y="38" width="56" height="60" fill="#ffe3e3" stroke="#e03131" stroke-width="2"/>
+<text x="226.0" y="73.0" text-anchor="middle" fill="#e03131" font-weight="bold">5</text>
+<rect x="254" y="62" width="56" height="168" fill="#d0ebff" stroke="#1c7ed6" stroke-width="2"/>
+<text x="282.0" y="151.0" text-anchor="middle" fill="#1c7ed6" font-weight="bold">14</text>
+<rect x="254" y="38" width="56" height="24" fill="#ffe3e3" stroke="#e03131" stroke-width="2"/>
+<text x="282.0" y="55.0" text-anchor="middle" fill="#e03131" font-weight="bold">2</text>
+<text x="170.0" y="252" text-anchor="middle" fill="#495057">n = 5 columns</text>
+<text x="330" y="70" fill="#1c7ed6" font-size="13">Blue: S = 2 + 5 + 8 + 11 + 14</text>
+<text x="330" y="100" fill="#e03131" font-size="13">Red: S = 14 + 11 + 8 + 5 + 2</text>
+<text x="330" y="130" fill="#495057" font-size="13">Each column: a + l = 2 + 14 = 16</text>
+<text x="330" y="160" fill="#495057" font-size="13">Together: 2S = 5 × 16 = 80</text>
+<text x="330" y="190" fill="#2f9e44" font-size="13">So S = 40 = (n/2)(a + l)</text>
+</svg>
