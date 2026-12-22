@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="520" height="260" fill="#ffffff"/>
+  <text x="260" y="20" font-size="13" font-weight="bold" text-anchor="middle" fill="#1f2937">Non-Cooperation (1921–22): one movement, many meanings of swaraj</text>
+
+  <rect x="10" y="34" width="235" height="88" rx="6" fill="#eff6ff" stroke="#2563eb"/>
+  <text x="20" y="52" font-size="11" font-weight="bold" fill="#1e3a8a">Towns: middle class</text>
+  <text x="20" y="68" font-size="10" fill="#111827">Students, teachers, lawyers leave</text>
+  <text x="20" y="82" font-size="10" fill="#111827">government schools, courts; foreign</text>
+  <text x="20" y="96" font-size="10" fill="#111827">cloth burnt, liquor shops picketed.</text>
+  <text x="20" y="112" font-size="10" font-style="italic" fill="#1e3a8a">Swaraj: Indian goods, Indian rule</text>
+
+  <rect x="275" y="34" width="235" height="88" rx="6" fill="#f0fdf4" stroke="#16a34a"/>
+  <text x="285" y="52" font-size="11" font-weight="bold" fill="#14532d">Awadh peasants</text>
+  <text x="285" y="68" font-size="10" fill="#111827">Led by Baba Ramchandra; against</text>
+  <text x="285" y="82" font-size="10" fill="#111827">talukdars, high rents, begar,</text>
+  <text x="285" y="96" font-size="10" fill="#111827">evictions; nai-dhobi bandhs.</text>
+  <text x="285" y="112" font-size="10" font-style="italic" fill="#14532d">Swaraj: no rent, no begar, land</text>
+
+  <rect x="10" y="164" width="235" height="88" rx="6" fill="#fefce8" stroke="#ca8a04"/>
+  <text x="20" y="182" font-size="11" font-weight="bold" fill="#713f12">Tribals of Gudem Hills (Andhra)</text>
+  <text x="20" y="198" font-size="10" fill="#111827">Led by Alluri Sitaram Raju; forests</text>
+  <text x="20" y="212" font-size="10" fill="#111827">closed, begar on roads; guerrilla</text>
+  <text x="20" y="226" font-size="10" fill="#111827">attacks on police stations.</text>
+  <text x="20" y="242" font-size="10" font-style="italic" fill="#713f12">Swaraj: free use of forests</text>
+
+  <rect x="275" y="164" width="235" height="88" rx="6" fill="#fdf2f8" stroke="#db2777"/>
+  <text x="285" y="182" font-size="11" font-weight="bold" fill="#831843">Assam plantation workers</text>
+  <text x="285" y="198" font-size="10" fill="#111827">Inland Emigration Act, 1859 kept</text>
+  <text x="285" y="212" font-size="10" fill="#111827">them inside tea gardens; thousands</text>
+  <text x="285" y="226" font-size="10" fill="#111827">left for home in 1921.</text>
+  <text x="285" y="242" font-size="10" font-style="italic" fill="#831843">Swaraj: freedom to move, go home</text>
+
+  <rect x="175" y="128" width="170" height="30" rx="15" fill="#1f2937"/>
+  <text x="260" y="147" font-size="11" font-weight="bold" text-anchor="middle" fill="#ffffff">Gandhi's call for swaraj</text>
+</svg>
