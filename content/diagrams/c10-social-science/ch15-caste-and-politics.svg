@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 290" font-family="Arial, sans-serif">
+<rect width="520" height="290" fill="#ffffff"/>
+<defs><marker id="a2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#555555"/></marker></defs>
+<text x="260" y="22" font-size="14" font-weight="bold" text-anchor="middle" fill="#191919">Caste and politics: a two-way relationship</text>
+<rect x="15" y="40" width="200" height="40" rx="8" fill="#e8f1fc" stroke="#257de0"/><text x="115" y="65" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">CASTE</text>
+<rect x="305" y="40" width="200" height="40" rx="8" fill="#fdf0e6" stroke="#f47230"/><text x="405" y="65" font-size="13" font-weight="bold" text-anchor="middle" fill="#191919">POLITICS</text>
+<line x1="220" y1="52" x2="298" y2="52" stroke="#555555" stroke-width="1.5" marker-end="url(#a2)"/>
+<line x1="300" y1="70" x2="222" y2="70" stroke="#555555" stroke-width="1.5" marker-end="url(#a2)"/>
+<rect x="15" y="100" width="210" height="150" rx="6" fill="#ffffff" stroke="#257de0"/>
+<text x="25" y="122" font-size="11" font-weight="bold" fill="#191919">Caste in politics</text>
+<text x="25" y="141" font-size="11" fill="#191919">Candidates chosen by caste make-up</text>
+<text x="25" y="160" font-size="11" fill="#191919">Cabinets balance castes</text>
+<text x="25" y="179" font-size="11" fill="#191919">Appeals to caste sentiment</text>
+<text x="25" y="198" font-size="11" fill="#191919">Adult franchise: leaders mobilise</text>
+<text x="25" y="217" font-size="11" fill="#191919">castes; new consciousness among</text>
+<text x="25" y="236" font-size="11" fill="#191919">castes once seen as inferior</text>
+<rect x="295" y="100" width="210" height="150" rx="6" fill="#ffffff" stroke="#f47230"/>
+<text x="305" y="122" font-size="11" font-weight="bold" fill="#191919">Politics in caste</text>
+<text x="305" y="141" font-size="11" fill="#191919">Castes absorb sub-castes to grow</text>
+<text x="305" y="160" font-size="11" fill="#191919">Castes form coalitions with others</text>
+<text x="305" y="179" font-size="11" fill="#191919">New groups: backward and forward</text>
+<text x="305" y="198" font-size="11" fill="#191919">Gains: Dalits, OBCs get access to</text>
+<text x="305" y="217" font-size="11" fill="#191919">decision making. Risk: ignores</text>
+<text x="305" y="236" font-size="11" fill="#191919">poverty, causes tension, violence</text>
+<text x="260" y="270" font-size="10.5" text-anchor="middle" fill="#333333">Caste matters, but no constituency has a single-caste majority and</text>
+<text x="260" y="284" font-size="10.5" text-anchor="middle" fill="#333333">no party gets all the votes of a caste: caste alone does not decide elections.</text>
+</svg>
