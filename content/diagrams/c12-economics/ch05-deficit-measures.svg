@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 280" font-family="Arial, sans-serif" font-size="11">
+<rect width="520" height="280" fill="#fff"/>
+<text x="260" y="18" text-anchor="middle" font-size="13" font-weight="bold">Measures of deficit: Central Government, 2020-21 (PA)</text>
+<text x="260" y="34" text-anchor="middle" font-size="10" fill="#495057">per cent of GDP, figures from NCERT Table 5.1 (Economic Survey 2020-21)</text>
+<g font-size="11">
+<text x="10" y="70" font-weight="bold">Revenue deficit</text>
+<text x="10" y="85" font-size="10">= Revenue exp. − Revenue rec.</text>
+<text x="10" y="135" font-weight="bold">Fiscal deficit</text>
+<text x="10" y="150" font-size="10">= Total exp. − (Revenue rec.</text>
+<text x="10" y="163" font-size="10">+ non-debt capital rec.)</text>
+<text x="10" y="205" font-weight="bold">Primary deficit</text>
+<text x="10" y="220" font-size="10">= Fiscal deficit − interest</text>
+</g>
+<rect x="175" y="60" width="216" height="30" fill="#e67700"/>
+<text x="283" y="80" text-anchor="middle" fill="#fff" font-weight="bold">2.7 = 11.7 − 9.0</text>
+<rect x="175" y="128" width="248" height="30" fill="#1864ab"/>
+<rect x="423" y="128" width="32" height="30" fill="#c92a2a"/>
+<text x="299" y="148" text-anchor="middle" fill="#fff" font-weight="bold">interest payments 3.1</text>
+<text x="439" y="148" text-anchor="middle" fill="#fff" font-weight="bold">0.4</text>
+<text x="462" y="140" font-size="10">FD = 3.5</text>
+<text x="462" y="153" font-size="9">= 13.5 − 10.0</text>
+<rect x="175" y="196" width="32" height="30" fill="#c92a2a"/>
+<text x="214" y="215" font-weight="bold">0.4 = 3.5 − 3.1</text>
+<line x1="439" y1="160" x2="200" y2="194" stroke="#c92a2a" stroke-dasharray="3 3"/>
+<line x1="175" y1="50" x2="175" y2="240" stroke="#333"/>
+<line x1="175" y1="240" x2="455" y2="240" stroke="#333"/>
+<g font-size="9" text-anchor="middle" fill="#495057">
+<line x1="255" y1="240" x2="255" y2="244" stroke="#333"/><line x1="335" y1="240" x2="335" y2="244" stroke="#333"/><line x1="415" y1="240" x2="415" y2="244" stroke="#333"/>
+<text x="175" y="254">0</text><text x="255" y="254">1</text><text x="335" y="254">2</text><text x="415" y="254">3</text>
+</g>
+<text x="260" y="270" text-anchor="middle" font-size="10">FD 3.5 = interest on past debt 3.1 + primary deficit 0.4</text>
+</svg>
