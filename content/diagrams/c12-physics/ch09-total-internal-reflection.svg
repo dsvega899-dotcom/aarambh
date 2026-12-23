@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="12">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#c62828"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#1f4e9c"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2e7d32"/></marker><marker id="ma" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#c62828"/></marker><marker id="mb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#6a1b9a"/></marker><marker id="mc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2e7d32"/></marker></defs>
+<rect x="0" y="130" width="520" height="130" fill="#dcecfb"/>
+<line x1="0.0" y1="130.0" x2="520.0" y2="130.0" stroke="#1f4e9c" stroke-width="1.5"/>
+<text x="12.0" y="122.0" font-size="11" fill="#333" text-anchor="start">Air (rarer, n = 1)</text>
+<text x="12.0" y="148.0" font-size="11" fill="#1f4e9c" text-anchor="start">Water (denser, n = 1.33)</text>
+<text x="12.0" y="20.0" font-size="11.5" fill="#222" text-anchor="start" font-weight="bold">Light from water to air: refraction, the critical angle, and total internal reflection</text>
+<circle cx="150" cy="238" r="4" fill="#f9a825" stroke="#000" stroke-width="0.8"/>
+<text x="142.0" y="242.0" font-size="12" fill="#222" text-anchor="end" font-weight="bold">O</text>
+<line x1="150.0" y1="238.0" x2="200.4" y2="130.0" stroke="#c62828" stroke-width="1.8"/>
+<path d="M150,238 L175.2,184.0" fill="none" marker-end="url(#ma)"/>
+<line x1="200.4" y1="85.0" x2="200.4" y2="175.0" stroke="#666" stroke-width="1" stroke-dasharray="4,3"/>
+<line x1="200.4" y1="130.0" x2="253.8" y2="51.4" stroke="#c62828" stroke-width="1.8" marker-end="url(#ma)"/>
+<line x1="200.4" y1="130.0" x2="225.7" y2="184.4" stroke="#c62828" stroke-width="1" stroke-dasharray="3,3" marker-end="url(#ma)"/>
+<text x="197.4" y="168.0" font-size="11" fill="#c62828" text-anchor="end" font-style="italic">i</text>
+<text x="208.4" y="100.0" font-size="11" fill="#c62828" text-anchor="start" font-style="italic">r</text>
+<text x="257.8" y="47.4" font-size="10.5" fill="#c62828" text-anchor="start">i = 25°, r = 34°</text>
+<line x1="150.0" y1="238.0" x2="273.2" y2="130.0" stroke="#6a1b9a" stroke-width="1.8"/>
+<path d="M150,238 L211.6,184.0" fill="none" marker-end="url(#mb)"/>
+<line x1="273.2" y1="85.0" x2="273.2" y2="175.0" stroke="#666" stroke-width="1" stroke-dasharray="4,3"/>
+<line x1="273.2" y1="128.5" x2="423.2" y2="128.5" stroke="#6a1b9a" stroke-width="1.8" marker-end="url(#mb)"/>
+<text x="423.2" y="122.0" font-size="10.5" fill="#6a1b9a" text-anchor="end">r = 90° (grazing)</text>
+<line x1="273.2" y1="130.0" x2="303.2" y2="156.4" stroke="#6a1b9a" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="269.2" y="170.0" font-size="11" fill="#6a1b9a" text-anchor="end" font-style="italic">i꜀</text>
+<line x1="150.0" y1="238.0" x2="381.6" y2="130.0" stroke="#2e7d32" stroke-width="1.8"/>
+<path d="M150,238 L265.8,184.0" fill="none" marker-end="url(#mc)"/>
+<line x1="381.6" y1="85.0" x2="381.6" y2="175.0" stroke="#666" stroke-width="1" stroke-dasharray="4,3"/>
+<line x1="381.6" y1="130.0" x2="506.2" y2="188.1" stroke="#2e7d32" stroke-width="1.8" marker-end="url(#mc)"/>
+<text x="425.6" y="200.0" font-size="10.5" fill="#2e7d32" text-anchor="start">i = 65° &gt; i꜀:</text>
+<text x="425.6" y="214.0" font-size="10.5" fill="#2e7d32" text-anchor="start">totally reflected</text>
+<text x="12.0" y="48.0" font-size="11" fill="#333" text-anchor="start">sin i꜀ = 1/n  →  i꜀ = sin⁻¹(1/1.33) ≈ 48.8°</text>
+</svg>

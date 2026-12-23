@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="12">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#c62828"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#1f4e9c"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#2e7d32"/></marker></defs>
+<text x="260.0" y="20.0" font-size="11.5" fill="#222" text-anchor="middle" font-weight="bold">Concave mirror: object beyond C gives a real, inverted, diminished image between C and F</text>
+<line x1="20.0" y1="150.0" x2="505.0" y2="150.0" stroke="#555" stroke-width="1"/>
+<path d="M438.2,50 A240,240 0 0 1 438.2,250" fill="none" stroke="#333" stroke-width="3"/>
+<line x1="442.3" y1="56.0" x2="449.8" y2="63.0" stroke="#777" stroke-width="1"/>
+<line x1="447.1" y1="68.0" x2="454.6" y2="75.0" stroke="#777" stroke-width="1"/>
+<line x1="451.1" y1="80.0" x2="458.6" y2="87.0" stroke="#777" stroke-width="1"/>
+<line x1="454.4" y1="92.0" x2="461.9" y2="99.0" stroke="#777" stroke-width="1"/>
+<line x1="457.1" y1="104.0" x2="464.6" y2="111.0" stroke="#777" stroke-width="1"/>
+<line x1="459.1" y1="116.0" x2="466.6" y2="123.0" stroke="#777" stroke-width="1"/>
+<line x1="460.5" y1="128.0" x2="468.0" y2="135.0" stroke="#777" stroke-width="1"/>
+<line x1="461.3" y1="140.0" x2="468.8" y2="147.0" stroke="#777" stroke-width="1"/>
+<line x1="461.5" y1="152.0" x2="469.0" y2="159.0" stroke="#777" stroke-width="1"/>
+<line x1="461.1" y1="164.0" x2="468.6" y2="171.0" stroke="#777" stroke-width="1"/>
+<line x1="460.1" y1="176.0" x2="467.6" y2="183.0" stroke="#777" stroke-width="1"/>
+<line x1="458.5" y1="188.0" x2="466.0" y2="195.0" stroke="#777" stroke-width="1"/>
+<line x1="456.2" y1="200.0" x2="463.7" y2="207.0" stroke="#777" stroke-width="1"/>
+<line x1="453.4" y1="212.0" x2="460.9" y2="219.0" stroke="#777" stroke-width="1"/>
+<line x1="449.8" y1="224.0" x2="457.3" y2="231.0" stroke="#777" stroke-width="1"/>
+<line x1="445.6" y1="236.0" x2="453.1" y2="243.0" stroke="#777" stroke-width="1"/>
+<line x1="440.6" y1="248.0" x2="448.1" y2="255.0" stroke="#777" stroke-width="1"/>
+<line x1="130.0" y1="100.0" x2="454.7" y2="100.0" stroke="#c62828" stroke-width="1.6"/>
+<path d="M130.0,100.0 L292.4,100.0" stroke="none" fill="none" marker-end="url(#ar)"/>
+<line x1="454.7" y1="100.0" x2="216.3" y2="202.2" stroke="#c62828" stroke-width="1.6"/>
+<path d="M454.7,100.0 L363.1,139.3" fill="none" marker-end="url(#ar)"/>
+<line x1="130.0" y1="100.0" x2="458.3" y2="178.2" stroke="#c62828" stroke-width="1.6"/>
+<path d="M130.0,100.0 L294.2,139.1" stroke="none" fill="none" marker-end="url(#ar)"/>
+<line x1="458.3" y1="178.2" x2="211.4" y2="178.7" stroke="#c62828" stroke-width="1.6"/>
+<path d="M458.3,178.2 L364.9,178.4" fill="none" marker-end="url(#ar)"/>
+<line x1="130.0" y1="100.0" x2="460.0" y2="150.0" stroke="#c62828" stroke-width="1.6"/>
+<path d="M130.0,100.0 L295.0,125.0" stroke="none" fill="none" marker-end="url(#ar)"/>
+<line x1="460.0" y1="150.0" x2="212.1" y2="187.6" stroke="#c62828" stroke-width="1.6"/>
+<path d="M460,150 L365.7,164.3" fill="none" marker-end="url(#ar)"/>
+<line x1="130.0" y1="150.0" x2="130.0" y2="100.0" stroke="#1f4e9c" stroke-width="2.4" marker-end="url(#ab)"/>
+<text x="118.0" y="104.0" font-size="12" fill="#222" text-anchor="end">B</text>
+<text x="130.0" y="166.0" font-size="12" fill="#222" text-anchor="middle">A</text>
+<line x1="271.4" y1="150.0" x2="271.4" y2="178.6" stroke="#2e7d32" stroke-width="2.4" marker-end="url(#ag)"/>
+<text x="277.4" y="194.6" font-size="12" fill="#2e7d32" text-anchor="start">B′</text>
+<text x="265.4" y="144.0" font-size="12" fill="#2e7d32" text-anchor="end">A′</text>
+<circle cx="220.0" cy="150" r="2.8" fill="#000"/>
+<text x="220.0" y="167.0" font-size="12" fill="#222" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="340.0" cy="150" r="2.8" fill="#000"/>
+<text x="340.0" y="167.0" font-size="12" fill="#222" text-anchor="middle" font-weight="bold">F</text>
+<circle cx="460.0" cy="150" r="2.8" fill="#000"/>
+<text x="468.0" y="144.0" font-size="12" fill="#222" text-anchor="middle" font-weight="bold">P</text>
+<text x="18.0" y="250.0" font-size="10.5" fill="#444" text-anchor="start">Rays: parallel → through F;  through F → parallel;  at P → equal angles with the axis.</text>
+<text x="18.0" y="236.0" font-size="10.5" fill="#444" text-anchor="start">Here |u| = 2.75|f| gives |v| = 1.57|f| and m = −v/u = −0.57 (mirror formula)</text>
+</svg>
