@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#fff"/>
+<text x="260" y="18" text-anchor="middle" font-size="13" font-weight="bold">Symptoms of schizophrenia: three groups</text>
+<rect x="180" y="30" width="160" height="28" rx="6" fill="#e5dbff" stroke="#7048e8"/>
+<text x="260" y="48" text-anchor="middle" font-weight="bold">Schizophrenia symptoms</text>
+<line x1="260" y1="58" x2="90" y2="78" stroke="#495057"/><line x1="260" y1="58" x2="260" y2="78" stroke="#495057"/><line x1="260" y1="58" x2="430" y2="78" stroke="#495057"/>
+<rect x="8" y="78" width="164" height="170" rx="8" fill="#ffe3e3" stroke="#c92a2a"/>
+<text x="90" y="95" text-anchor="middle" font-weight="bold" fill="#c92a2a">Positive (excesses)</text>
+<text x="16" y="114" font-size="9">• Delusions: persecution,</text><text x="24" y="126" font-size="9">reference, grandeur, control</text>
+<text x="16" y="144" font-size="9">• Disorganised thinking and</text><text x="24" y="156" font-size="9">speech: derailment (loosening</text><text x="24" y="168" font-size="9">of associations), neologisms,</text><text x="24" y="180" font-size="9">perseveration</text>
+<text x="16" y="198" font-size="9">• Hallucinations (mostly</text><text x="24" y="210" font-size="9">auditory: hearing voices)</text>
+<text x="16" y="228" font-size="9">• Inappropriate affect</text>
+<rect x="178" y="78" width="164" height="170" rx="8" fill="#d0ebff" stroke="#1864ab"/>
+<text x="260" y="95" text-anchor="middle" font-weight="bold" fill="#1864ab">Negative (deficits)</text>
+<text x="186" y="116" font-size="9">• Alogia: poverty of speech</text>
+<text x="186" y="136" font-size="9">• Blunted or flat affect</text>
+<text x="186" y="156" font-size="9">• Avolition: loss of will,</text><text x="194" y="168" font-size="9">apathy, unable to start or</text><text x="194" y="180" font-size="9">finish tasks</text>
+<text x="186" y="200" font-size="9">• Social withdrawal</text>
+<rect x="348" y="78" width="164" height="170" rx="8" fill="#d3f9d8" stroke="#2b8a3e"/>
+<text x="430" y="95" text-anchor="middle" font-weight="bold" fill="#2b8a3e">Psychomotor</text>
+<text x="356" y="116" font-size="9">• Move less spontaneously;</text><text x="364" y="128" font-size="9">odd grimaces and gestures</text>
+<text x="356" y="148" font-size="9">• Catatonia (extreme):</text>
+<text x="364" y="162" font-size="9">stupor: motionless, silent</text>
+<text x="364" y="176" font-size="9">rigidity: rigid upright</text><text x="364" y="188" font-size="9">posture for hours</text>
+<text x="364" y="202" font-size="9">posturing: awkward,</text><text x="364" y="214" font-size="9">bizarre positions for</text><text x="364" y="226" font-size="9">long periods</text>
+</svg>

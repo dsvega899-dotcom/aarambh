@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#fff"/>
+<text x="260" y="18" text-anchor="middle" font-size="13" font-weight="bold">The diathesis–stress model of psychological disorders</text>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#495057"/></marker></defs>
+<rect x="15" y="40" width="150" height="80" rx="8" fill="#e5dbff" stroke="#7048e8"/>
+<text x="90" y="58" text-anchor="middle" font-weight="bold">1 Diathesis</text>
+<text x="90" y="74" text-anchor="middle" font-size="9">a biological aberration or</text><text x="90" y="86" text-anchor="middle" font-size="9">predisposition, which may</text><text x="90" y="98" text-anchor="middle" font-size="9">be inherited (genes,</text><text x="90" y="110" text-anchor="middle" font-size="9">neurotransmitters)</text>
+<rect x="185" y="40" width="150" height="80" rx="8" fill="#d0ebff" stroke="#1864ab"/>
+<text x="260" y="58" text-anchor="middle" font-weight="bold">2 Vulnerability</text>
+<text x="260" y="76" text-anchor="middle" font-size="9">the diathesis carries a</text><text x="260" y="88" text-anchor="middle" font-size="9">vulnerability: the person</text><text x="260" y="100" text-anchor="middle" font-size="9">is "at risk" or predisposed</text>
+<rect x="355" y="40" width="150" height="80" rx="8" fill="#ffe3e3" stroke="#c92a2a"/>
+<text x="430" y="58" text-anchor="middle" font-weight="bold">3 Pathogenic stressors</text>
+<text x="430" y="76" text-anchor="middle" font-size="9">factors or stressors that</text><text x="430" y="88" text-anchor="middle" font-size="9">can lead to psychopathology</text><text x="430" y="100" text-anchor="middle" font-size="9">(loss, trauma, family conflict)</text>
+<line x1="165" y1="80" x2="183" y2="80" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="345" y="84" text-anchor="middle" font-size="16" font-weight="bold">+</text>
+<line x1="260" y1="120" x2="260" y2="160" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="430" y1="120" x2="300" y2="165" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="160" y="165" width="200" height="40" rx="8" fill="#fff3bf" stroke="#e67700"/>
+<text x="260" y="182" text-anchor="middle" font-weight="bold">Psychological disorder</text>
+<text x="260" y="196" text-anchor="middle" font-size="9">develops when risk meets stress</text>
+<text x="260" y="232" text-anchor="middle" font-size="9" fill="#495057">Risk without stress, or stress without risk, may not produce the disorder.</text>
+<text x="260" y="245" text-anchor="middle" font-size="9" fill="#495057">Explains why only some people exposed to the same stress develop a disorder.</text>
+</svg>
