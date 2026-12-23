@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="Arial, sans-serif" font-size="11">
+<rect width="520" height="300" fill="#fff"/>
+<text x="260" y="20" text-anchor="middle" font-size="14" font-weight="bold">Formal and informal sectors of the Indian workforce</text>
+<rect x="15" y="34" width="235" height="30" fill="#1864ab"/>
+<text x="132" y="54" text-anchor="middle" fill="#fff" font-weight="bold">Formal (organised) sector</text>
+<rect x="270" y="34" width="235" height="30" fill="#e8590c"/>
+<text x="387" y="54" text-anchor="middle" fill="#fff" font-weight="bold">Informal (unorganised) sector</text>
+<rect x="15" y="64" width="235" height="150" fill="#e7f5ff" stroke="#1c7ed6"/>
+<rect x="270" y="64" width="235" height="150" fill="#fff4e6" stroke="#e8590c"/>
+<g fill="#212529">
+<text x="25" y="84" font-weight="bold">Public sector establishments, and</text>
+<text x="25" y="99" font-weight="bold">private units with 10+ hired workers</text>
+<text x="25" y="122">• regular income, higher earnings</text>
+<text x="25" y="140">• protected by labour laws</text>
+<text x="25" y="158">• trade unions, wage bargaining</text>
+<text x="25" y="176">• PF, gratuity, pension, maternity</text>
+<text x="25" y="194">• cannot be dismissed easily</text>
+<text x="280" y="84" font-weight="bold">Farmers, farm labourers, small units,</text>
+<text x="280" y="99" font-weight="bold">self-employed, casual labourers</text>
+<text x="280" y="122">• irregular income, lower earnings</text>
+<text x="280" y="140">• no protection or regulation</text>
+<text x="280" y="158">• no social security</text>
+<text x="280" y="176">• dismissal without compensation</text>
+<text x="280" y="194">• old technology, no accounts</text>
+</g>
+<text x="260" y="238" text-anchor="middle" font-weight="bold">India, 2011–12: about 473 million workers (NCERT data)</text>
+<rect x="15" y="248" width="30" height="24" fill="#1864ab"/>
+<rect x="45" y="248" width="460" height="24" fill="#e8590c"/>
+<text x="30" y="264" text-anchor="middle" fill="#fff" font-size="10" font-weight="bold">6%</text>
+<text x="275" y="264" text-anchor="middle" fill="#fff" font-weight="bold">94% informal</text>
+<text x="15" y="290" fill="#1864ab" font-size="10.5">Formal: about 30 million (18 million in the public sector, 2012)</text>
+</svg>
