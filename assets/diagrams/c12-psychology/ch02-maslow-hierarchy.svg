@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#fff"/>
+<text x="260" y="18" text-anchor="middle" font-size="13" font-weight="bold">Maslow’s hierarchy of needs</text>
+<polygon points="170.0,30 170.0,30 202.0,74 138.0,74" fill="#e5dbff" stroke="#7048e8" stroke-width="1.5"/>
+<line x1="190.0" y1="52.0" x2="345" y2="52.0" stroke="#adb5bd" stroke-dasharray="3 2"/>
+<text x="350" y="52.0" font-weight="bold" fill="#7048e8">Self-actualisation</text><text x="350" y="64.0" font-size="9">realising one’s full potential</text>
+<polygon points="138.0,74 202.0,74 234.0,118 106.0,118" fill="#d0ebff" stroke="#1864ab" stroke-width="1.5"/>
+<line x1="222.0" y1="96.0" x2="345" y2="96.0" stroke="#adb5bd" stroke-dasharray="3 2"/>
+<text x="350" y="96.0" font-weight="bold" fill="#1864ab">Esteem needs</text><text x="350" y="108.0" font-size="9">respect, recognition, competence</text>
+<polygon points="106.0,118 234.0,118 266.0,162 74.0,162" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="1.5"/>
+<line x1="254.0" y1="140.0" x2="345" y2="140.0" stroke="#adb5bd" stroke-dasharray="3 2"/>
+<text x="350" y="140.0" font-weight="bold" fill="#2b8a3e">Belongingness and love</text><text x="350" y="152.0" font-size="9">affiliation, acceptance, affection</text>
+<polygon points="74.0,162 266.0,162 298.0,206 42.0,206" fill="#fff3bf" stroke="#e67700" stroke-width="1.5"/>
+<line x1="286.0" y1="184.0" x2="345" y2="184.0" stroke="#adb5bd" stroke-dasharray="3 2"/>
+<text x="350" y="184.0" font-weight="bold" fill="#e67700">Safety and security</text><text x="350" y="196.0" font-size="9">protection from danger, stability</text>
+<polygon points="42.0,206 298.0,206 330.0,250 10.0,250" fill="#ffe3e3" stroke="#c92a2a" stroke-width="1.5"/>
+<line x1="318.0" y1="228.0" x2="345" y2="228.0" stroke="#adb5bd" stroke-dasharray="3 2"/>
+<text x="350" y="228.0" font-weight="bold" fill="#c92a2a">Physiological (biological)</text><text x="350" y="240.0" font-size="9">food, water, air, sleep</text>
+<text x="10" y="246" font-size="9" fill="#495057">Lower needs (base) must be satisfied first; higher needs then motivate behaviour. Top = growth need.</text>
+</svg>
