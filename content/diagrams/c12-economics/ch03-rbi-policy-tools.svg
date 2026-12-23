@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="Arial, sans-serif" font-size="11">
+<rect width="520" height="300" fill="#fff"/>
+<text x="260" y="20" text-anchor="middle" font-size="13" font-weight="bold">Tools of the RBI to control money supply and credit</text>
+<rect x="190" y="32" width="140" height="28" rx="5" fill="#1864ab"/><text x="260" y="50" text-anchor="middle" fill="#fff" font-weight="bold">RBI (central bank)</text>
+<line x1="260" y1="60" x2="260" y2="72" stroke="#333"/><line x1="135" y1="72" x2="395" y2="72" stroke="#333"/>
+<line x1="135" y1="72" x2="135" y2="82" stroke="#333"/><line x1="395" y1="72" x2="395" y2="82" stroke="#333"/>
+<rect x="10" y="82" width="250" height="26" rx="5" fill="#d0ebff" stroke="#1864ab"/><text x="135" y="99" text-anchor="middle" font-weight="bold">Quantitative: volume of credit</text>
+<rect x="280" y="82" width="230" height="26" rx="5" fill="#fff3bf" stroke="#e67700"/><text x="395" y="99" text-anchor="middle" font-weight="bold">Qualitative: direction of credit</text>
+<rect x="10" y="116" width="250" height="24" fill="#f8f9fa" stroke="#adb5bd"/>
+<text x="18" y="132" font-weight="bold">CRR</text><text x="254" y="132" text-anchor="end" font-size="10" fill="#495057">cash kept with RBI</text>
+<rect x="10" y="144" width="250" height="24" fill="#f8f9fa" stroke="#adb5bd"/>
+<text x="18" y="160" font-weight="bold">SLR</text><text x="254" y="160" text-anchor="end" font-size="10" fill="#495057">liquid assets kept by banks</text>
+<rect x="10" y="172" width="250" height="24" fill="#f8f9fa" stroke="#adb5bd"/>
+<text x="18" y="188" font-weight="bold">Repo rate</text><text x="254" y="188" text-anchor="end" font-size="10" fill="#495057">RBI lends to banks</text>
+<rect x="10" y="200" width="250" height="24" fill="#f8f9fa" stroke="#adb5bd"/>
+<text x="18" y="216" font-weight="bold">Reverse repo rate</text><text x="254" y="216" text-anchor="end" font-size="10" fill="#495057">RBI absorbs bank funds</text>
+<rect x="10" y="228" width="250" height="24" fill="#f8f9fa" stroke="#adb5bd"/>
+<text x="18" y="244" font-weight="bold">Bank rate</text><text x="254" y="244" text-anchor="end" font-size="10" fill="#495057">RBI's lending rate</text>
+<rect x="10" y="256" width="250" height="24" fill="#f8f9fa" stroke="#adb5bd"/>
+<text x="18" y="272" font-weight="bold">Open market operations</text><text x="254" y="272" text-anchor="end" font-size="10" fill="#495057">buy / sell bonds</text>
+<rect x="280" y="116" width="230" height="24" fill="#f8f9fa" stroke="#adb5bd"/>
+<text x="288" y="132" font-weight="bold">Margin requirement</text><text x="504" y="132" text-anchor="end" font-size="10" fill="#495057">loan = value − margin</text>
+<rect x="280" y="144" width="230" height="24" fill="#f8f9fa" stroke="#adb5bd"/>
+<text x="288" y="160" font-weight="bold">Moral suasion</text><text x="504" y="160" text-anchor="end" font-size="10" fill="#495057">advice, persuasion</text>
+<rect x="280" y="180" width="230" height="96" rx="5" fill="#fff5f5" stroke="#c92a2a"/>
+<text x="395" y="196" text-anchor="middle" font-weight="bold" font-size="10.5">To reduce money supply (inflation):</text>
+<text x="395" y="211" text-anchor="middle" font-size="10.5">raise CRR, SLR, repo rate, reverse</text>
+<text x="395" y="226" text-anchor="middle" font-size="10.5">repo rate, bank rate and margins;</text>
+<text x="395" y="241" text-anchor="middle" font-size="10.5">sell government bonds.</text>
+<text x="395" y="256" text-anchor="middle" font-weight="bold" font-size="10.5">To raise it (deflation):</text>
+<text x="395" y="271" text-anchor="middle" font-size="10.5">do the opposite; buy bonds.</text>
+<text x="135" y="294" text-anchor="middle" font-size="10" fill="#495057">Repo and reverse repo are forms of open market operation</text>
+</svg>

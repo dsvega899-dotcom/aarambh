@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="11">
+<rect width="520" height="260" fill="#fff"/>
+<text x="260" y="20" text-anchor="middle" font-size="13" font-weight="bold">Measures of money supply in India (RBI)</text>
+<text x="32" y="56" text-anchor="middle" font-weight="bold" font-size="13">M1</text>
+<text x="32" y="68" text-anchor="middle" font-size="9" fill="#495057">narrow</text>
+<rect x="60" y="42" width="72" height="26" fill="#1864ab" stroke="#fff"/>
+<text x="96.0" y="59" text-anchor="middle" fill="#fff" font-size="10">CU: currency</text>
+<rect x="132" y="42" width="116" height="26" fill="#4dabf7" stroke="#fff"/>
+<text x="190.0" y="59" text-anchor="middle" fill="#000" font-size="10">DD: demand deposits</text>
+<text x="32" y="100" text-anchor="middle" font-weight="bold" font-size="13">M2</text>
+<text x="32" y="112" text-anchor="middle" font-size="9" fill="#495057">narrow</text>
+<rect x="60" y="86" width="72" height="26" fill="#1864ab" stroke="#fff"/>
+<text x="96.0" y="103" text-anchor="middle" fill="#fff" font-size="10">CU: currency</text>
+<rect x="132" y="86" width="116" height="26" fill="#4dabf7" stroke="#fff"/>
+<text x="190.0" y="103" text-anchor="middle" fill="#000" font-size="10">DD: demand deposits</text>
+<rect x="248" y="86" width="120" height="26" fill="#ffd43b" stroke="#fff"/>
+<text x="308.0" y="103" text-anchor="middle" fill="#000" font-size="10">PO savings deposits</text>
+<text x="32" y="144" text-anchor="middle" font-weight="bold" font-size="13">M3</text>
+<text x="32" y="156" text-anchor="middle" font-size="9" fill="#495057">broad</text>
+<rect x="60" y="130" width="72" height="26" fill="#1864ab" stroke="#fff"/>
+<text x="96.0" y="147" text-anchor="middle" fill="#fff" font-size="10">CU: currency</text>
+<rect x="132" y="130" width="116" height="26" fill="#4dabf7" stroke="#fff"/>
+<text x="190.0" y="147" text-anchor="middle" fill="#000" font-size="10">DD: demand deposits</text>
+<rect x="248" y="130" width="112" height="26" fill="#69db7c" stroke="#fff"/>
+<text x="304.0" y="147" text-anchor="middle" fill="#000" font-size="10">Net time deposits</text>
+<text x="32" y="188" text-anchor="middle" font-weight="bold" font-size="13">M4</text>
+<text x="32" y="200" text-anchor="middle" font-size="9" fill="#495057">broad</text>
+<rect x="60" y="174" width="72" height="26" fill="#1864ab" stroke="#fff"/>
+<text x="96.0" y="191" text-anchor="middle" fill="#fff" font-size="10">CU: currency</text>
+<rect x="132" y="174" width="116" height="26" fill="#4dabf7" stroke="#fff"/>
+<text x="190.0" y="191" text-anchor="middle" fill="#000" font-size="10">DD: demand deposits</text>
+<rect x="248" y="174" width="112" height="26" fill="#69db7c" stroke="#fff"/>
+<text x="304.0" y="191" text-anchor="middle" fill="#000" font-size="10">Net time deposits</text>
+<rect x="360" y="174" width="150" height="26" fill="#ffa94d" stroke="#fff"/>
+<text x="435.0" y="191" text-anchor="middle" fill="#000" font-size="10">All PO deposits (excl. NSC)</text>
+<text x="260" y="214" font-size="10" fill="#495057" text-anchor="middle">CU and DD are held by the public; "net" = inter-bank deposits excluded; PO = Post Office.</text>
+<text x="260" y="227" font-size="10" fill="#495057" text-anchor="middle">M2 and M3 both build on M1; M4 = M3 + all PO deposits. M3 is the most used measure.</text>
+<line x1="60" y1="238" x2="490" y2="238" stroke="#c92a2a" stroke-width="2"/><polygon points="498,238 488,233 488,243" fill="#c92a2a"/>
+<text x="60" y="253" fill="#c92a2a" font-size="10">most liquid (M1)</text><text x="260" y="253" fill="#c92a2a" font-size="10" text-anchor="middle">liquidity falls</text><text x="498" y="253" fill="#c92a2a" font-size="10" text-anchor="end">least liquid (M4)</text>
+</svg>
