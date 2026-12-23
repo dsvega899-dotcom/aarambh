@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <line x1="175" y1="30" x2="175" y2="235" stroke="#cccccc" stroke-width="1"/>
+  <text x="88" y="24" font-size="13" text-anchor="middle" font-weight="bold" fill="#222">(a) Chromate, CrO₄²⁻</text>
+  <text x="88" y="130" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f5fa8">Cr</text>
+  <text x="88" y="70" font-size="14" text-anchor="middle" font-weight="bold" fill="#c0392b">O</text>
+  <line x1="91.0" y1="112.0" x2="91.0" y2="76.0" stroke="#222" stroke-width="2"/>
+  <line x1="85.0" y1="112.0" x2="85.0" y2="76.0" stroke="#222" stroke-width="2"/>
+  <text x="88" y="190" font-size="14" text-anchor="middle" font-weight="bold" fill="#c0392b">O</text>
+  <line x1="85.0" y1="138.0" x2="85.0" y2="174.0" stroke="#222" stroke-width="2"/>
+  <line x1="91.0" y1="138.0" x2="91.0" y2="174.0" stroke="#222" stroke-width="2"/>
+  <text x="33" y="130" font-size="14" text-anchor="middle" font-weight="bold" fill="#c0392b">O⁻</text>
+  <line x1="75.0" y1="125.0" x2="44.0" y2="125.0" stroke="#222" stroke-width="2"/>
+  <text x="143" y="130" font-size="14" text-anchor="middle" font-weight="bold" fill="#c0392b">O⁻</text>
+  <line x1="101.0" y1="125.0" x2="132.0" y2="125.0" stroke="#222" stroke-width="2"/>
+  <text x="88" y="214" font-size="11" text-anchor="middle" fill="#222">tetrahedral; yellow</text>
+  <text x="88" y="230" font-size="11" text-anchor="middle" fill="#555">Cr in +6 state</text>
+  <text x="347" y="24" font-size="13" text-anchor="middle" font-weight="bold" fill="#222">(b) Dichromate, Cr₂O₇²⁻</text>
+  <text x="275" y="145" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f5fa8">Cr</text>
+  <text x="419" y="145" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f5fa8">Cr</text>
+  <text x="347" y="100" font-size="14" text-anchor="middle" font-weight="bold" fill="#c0392b">O</text>
+  <line x1="286.0" y1="133.1" x2="338.5" y2="100.3" stroke="#222" stroke-width="2"/>
+  <line x1="408.0" y1="133.1" x2="355.5" y2="100.3" stroke="#222" stroke-width="2"/>
+  <text x="225" y="115" font-size="14" text-anchor="middle" font-weight="bold" fill="#c0392b">O</text>
+  <line x1="265.4" y1="130.7" x2="235.9" y2="113.1" stroke="#222" stroke-width="2"/>
+  <line x1="262.4" y1="135.9" x2="232.9" y2="118.3" stroke="#222" stroke-width="2"/>
+  <text x="265" y="197" font-size="14" text-anchor="middle" font-weight="bold" fill="#c0392b">O</text>
+  <line x1="269.6" y1="152.2" x2="264.2" y2="180.6" stroke="#222" stroke-width="2"/>
+  <line x1="275.4" y1="153.4" x2="270.0" y2="181.8" stroke="#222" stroke-width="2"/>
+  <text x="320" y="185" font-size="14" text-anchor="middle" font-weight="bold" fill="#c0392b">O⁻</text>
+  <line x1="284.7" y1="148.6" x2="311.8" y2="172.7" stroke="#222" stroke-width="2"/>
+  <text x="469" y="115" font-size="14" text-anchor="middle" font-weight="bold" fill="#c0392b">O</text>
+  <line x1="431.6" y1="135.9" x2="461.1" y2="118.3" stroke="#222" stroke-width="2"/>
+  <line x1="428.6" y1="130.7" x2="458.1" y2="113.1" stroke="#222" stroke-width="2"/>
+  <text x="429" y="197" font-size="14" text-anchor="middle" font-weight="bold" fill="#c0392b">O</text>
+  <line x1="418.6" y1="153.4" x2="424.0" y2="181.8" stroke="#222" stroke-width="2"/>
+  <line x1="424.4" y1="152.2" x2="429.8" y2="180.6" stroke="#222" stroke-width="2"/>
+  <text x="374" y="185" font-size="14" text-anchor="middle" font-weight="bold" fill="#c0392b">O⁻</text>
+  <line x1="409.3" y1="148.6" x2="382.2" y2="172.7" stroke="#222" stroke-width="2"/>
+  <path d="M 331,107 Q 347,122 363,107" fill="none" stroke="#1e8449" stroke-width="1.5"/>
+  <text x="347" y="136" font-size="12" text-anchor="middle" fill="#1e8449">126°</text>
+  <text x="347" y="62" font-size="11" text-anchor="middle" fill="#555">bridging Cr–O 179 pm</text>
+  <text x="347" y="218" font-size="11" text-anchor="middle" fill="#222">two CrO₄ tetrahedra sharing one corner O; orange</text>
+  <text x="347" y="234" font-size="11" text-anchor="middle" fill="#555">terminal Cr–O 163 pm; each Cr in +6 state</text>
+</svg>
