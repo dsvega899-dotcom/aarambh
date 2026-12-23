@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="Arial, sans-serif" font-size="11">
+<rect width="520" height="300" fill="#fff"/>
+<text x="260" y="20" text-anchor="middle" font-size="13" font-weight="bold">Carrying capacity, absorptive capacity and environmental crisis</text>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#495057"/></marker></defs>
+<rect x="20" y="36" width="225" height="46" rx="6" fill="#e7f5ff" stroke="#1864ab"/>
+<text x="132.5" y="56.0" text-anchor="middle" font-weight="bold">Resource side (carrying capacity)</text>
+<text x="132.5" y="70.0" text-anchor="middle">rate of extraction vs rate of regeneration</text>
+<rect x="275" y="36" width="225" height="46" rx="6" fill="#e7f5ff" stroke="#1864ab"/>
+<text x="387.5" y="56.0" text-anchor="middle" font-weight="bold">Waste side (absorptive capacity)</text>
+<text x="387.5" y="70.0" text-anchor="middle">waste generated vs ability to absorb it</text>
+<rect x="20" y="110" width="108" height="52" rx="6" fill="#ebfbee" stroke="#2b8a3e"/>
+<text x="74.0" y="126.0" text-anchor="middle">Extraction ≤</text>
+<text x="74.0" y="140.0" text-anchor="middle">regeneration</text>
+<text x="74.0" y="154.0" text-anchor="middle">→ sustainable</text>
+<rect x="137" y="110" width="108" height="52" rx="6" fill="#fff5f5" stroke="#c92a2a"/>
+<text x="191.0" y="126.0" text-anchor="middle">Extraction ></text>
+<text x="191.0" y="140.0" text-anchor="middle">regeneration</text>
+<text x="191.0" y="154.0" text-anchor="middle">→ depletion</text>
+<rect x="275" y="110" width="108" height="52" rx="6" fill="#ebfbee" stroke="#2b8a3e"/>
+<text x="329.0" y="126.0" text-anchor="middle">Waste ≤</text>
+<text x="329.0" y="140.0" text-anchor="middle">absorptive capacity</text>
+<text x="329.0" y="154.0" text-anchor="middle">→ assimilated</text>
+<rect x="392" y="110" width="108" height="52" rx="6" fill="#fff5f5" stroke="#c92a2a"/>
+<text x="446.0" y="126.0" text-anchor="middle">Waste ></text>
+<text x="446.0" y="140.0" text-anchor="middle">absorptive capacity</text>
+<text x="446.0" y="154.0" text-anchor="middle">→ pollution</text>
+<line x1="90" y1="82" x2="74" y2="108" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="175" y1="82" x2="191" y2="108" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="345" y1="82" x2="329" y2="108" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="430" y1="82" x2="446" y2="108" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="191" y1="162" x2="240" y2="196" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="446" y1="162" x2="290" y2="196" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="130" y="198" width="260" height="48" rx="6" fill="#fff5f5" stroke="#c92a2a"/>
+<text x="260.0" y="219.0" text-anchor="middle" font-weight="bold">Environmental crisis</text>
+<text x="260.0" y="233.0" text-anchor="middle">environment fails in its life-sustaining function</text>
+<text x="260" y="270" text-anchor="middle" font-size="10">Carrying capacity: resources used no faster than they regenerate, wastes within assimilating capacity.</text>
+<text x="260" y="286" text-anchor="middle" font-size="10">Absorptive capacity: the ability of the environment to absorb degradation (wastes and pollution).</text>
+</svg>
