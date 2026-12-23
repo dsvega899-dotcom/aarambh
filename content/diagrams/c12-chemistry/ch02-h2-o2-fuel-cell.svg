@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ag" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#1e8449"/>
+    </marker>
+    <marker id="ak" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <marker id="ap" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#8e44ad"/>
+    </marker>
+  </defs>
+  <text x="260" y="18" font-size="14" text-anchor="middle" font-weight="bold" fill="#222">Hydrogen–oxygen fuel cell (alkaline electrolyte)</text>
+  <!-- external circuit -->
+  <polyline points="172,95 172,45 235,45" fill="none" stroke="#222" stroke-width="2"/>
+  <polyline points="285,45 348,45 348,95" fill="none" stroke="#222" stroke-width="2"/>
+  <rect x="235" y="35" width="50" height="20" fill="#fdf2d0" stroke="#222" stroke-width="2"/>
+  <text x="260" y="49" font-size="11" text-anchor="middle" fill="#222">load</text>
+  <line x1="188" y1="62" x2="228" y2="62" stroke="#1e8449" stroke-width="2" marker-end="url(#ag)"/>
+  <line x1="292" y1="62" x2="332" y2="62" stroke="#1e8449" stroke-width="2" marker-end="url(#ag)"/>
+  <text x="208" y="80" font-size="11" text-anchor="middle" fill="#1e8449">e⁻</text>
+  <text x="312" y="80" font-size="11" text-anchor="middle" fill="#1e8449">e⁻</text>
+  <!-- cell body -->
+  <rect x="160" y="95" width="200" height="110" fill="#e8f1fb" stroke="#222" stroke-width="2"/>
+  <rect x="160" y="95" width="24" height="110" fill="#555" stroke="#222" stroke-width="1"/>
+  <rect x="336" y="95" width="24" height="110" fill="#555" stroke="#222" stroke-width="1"/>
+  <text x="260" y="118" font-size="11" text-anchor="middle" fill="#1f5fa8" font-weight="bold">conc. aq. NaOH / KOH</text>
+  <line x1="322" y1="165" x2="198" y2="165" stroke="#8e44ad" stroke-width="2" marker-end="url(#ap)"/>
+  <text x="260" y="157" font-size="12" text-anchor="middle" fill="#8e44ad">OH⁻ ions</text>
+  <!-- gases -->
+  <line x1="40" y1="125" x2="156" y2="125" stroke="#222" stroke-width="2" marker-end="url(#ak)"/>
+  <text x="40" y="117" font-size="12" fill="#222" font-weight="bold">H₂ in</text>
+  <line x1="156" y1="180" x2="40" y2="180" stroke="#222" stroke-width="2" marker-end="url(#ak)"/>
+  <text x="20" y="197" font-size="11" fill="#222">H₂O + unused H₂ out</text>
+  <line x1="480" y1="125" x2="364" y2="125" stroke="#222" stroke-width="2" marker-end="url(#ak)"/>
+  <text x="440" y="117" font-size="12" fill="#222" font-weight="bold">O₂ in</text>
+  <line x1="364" y1="180" x2="480" y2="180" stroke="#222" stroke-width="2" marker-end="url(#ak)"/>
+  <text x="400" y="197" font-size="11" fill="#222">unused O₂ out</text>
+  <text x="156" y="88" font-size="11" text-anchor="end" fill="#222">anode (−)</text>
+  <text x="364" y="88" font-size="11" text-anchor="start" fill="#222">cathode (+)</text>
+  <text x="260" y="219" font-size="10" text-anchor="middle" fill="#555">porous carbon electrodes containing finely divided Pt or Pd catalyst</text>
+  <text x="140" y="236" font-size="11" text-anchor="middle" fill="#c0392b">Anode: 2H₂ + 4OH⁻ → 4H₂O + 4e⁻</text>
+  <text x="380" y="236" font-size="11" text-anchor="middle" fill="#1e8449">Cathode: O₂ + 2H₂O + 4e⁻ → 4OH⁻</text>
+  <text x="260" y="254" font-size="12" text-anchor="middle" font-weight="bold" fill="#222">Overall: 2H₂(g) + O₂(g) → 2H₂O(l)</text>
+</svg>
