@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="Arial, sans-serif" font-size="11">
+<rect width="520" height="300" fill="#fff"/>
+<text x="260" y="20" text-anchor="middle" font-size="13" font-weight="bold">Sectoral shares of GVA and workforce (%), 2018-19 (NCERT Table 8.3)</text>
+<text x="124" y="65" text-anchor="end" font-size="10">India – GVA</text>
+<rect x="131.0" y="48" width="57.2" height="26" rx="3" fill="#2b8a3e"/>
+<text x="159.6" y="65" text-anchor="middle" font-size="10" font-weight="bold" fill="#fff">16</text>
+<rect x="190.2" y="48" width="109.0" height="26" rx="3" fill="#f2a600"/>
+<text x="244.7" y="65" text-anchor="middle" font-size="10" font-weight="bold" fill="#191919">30</text>
+<rect x="301.2" y="48" width="197.8" height="26" rx="3" fill="#6a4ce2"/>
+<text x="400.1" y="65" text-anchor="middle" font-size="10" font-weight="bold" fill="#fff">54</text>
+<text x="124" y="101" text-anchor="end" font-size="10">India – workforce</text>
+<rect x="131.0" y="84" width="157.1" height="26" rx="3" fill="#2b8a3e"/>
+<text x="209.6" y="101" text-anchor="middle" font-size="10" font-weight="bold" fill="#fff">43</text>
+<rect x="290.1" y="84" width="90.5" height="26" rx="3" fill="#f2a600"/>
+<text x="335.4" y="101" text-anchor="middle" font-size="10" font-weight="bold" fill="#191919">25</text>
+<rect x="382.6" y="84" width="116.4" height="26" rx="3" fill="#6a4ce2"/>
+<text x="440.8" y="101" text-anchor="middle" font-size="10" font-weight="bold" fill="#fff">32</text>
+<text x="124" y="145" text-anchor="end" font-size="10">China – GVA</text>
+<rect x="131.0" y="128" width="23.9" height="26" rx="3" fill="#2b8a3e"/>
+<text x="142.9" y="145" text-anchor="middle" font-size="10" font-weight="bold" fill="#fff">7</text>
+<rect x="156.9" y="128" width="149.7" height="26" rx="3" fill="#f2a600"/>
+<text x="231.8" y="145" text-anchor="middle" font-size="10" font-weight="bold" fill="#191919">41</text>
+<rect x="308.6" y="128" width="190.4" height="26" rx="3" fill="#6a4ce2"/>
+<text x="403.8" y="145" text-anchor="middle" font-size="10" font-weight="bold" fill="#fff">52</text>
+<text x="124" y="181" text-anchor="end" font-size="10">China – workforce</text>
+<rect x="131.0" y="164" width="94.2" height="26" rx="3" fill="#2b8a3e"/>
+<text x="178.1" y="181" text-anchor="middle" font-size="10" font-weight="bold" fill="#fff">26</text>
+<rect x="227.2" y="164" width="101.6" height="26" rx="3" fill="#f2a600"/>
+<text x="278.0" y="181" text-anchor="middle" font-size="10" font-weight="bold" fill="#191919">28</text>
+<rect x="330.8" y="164" width="168.2" height="26" rx="3" fill="#6a4ce2"/>
+<text x="414.9" y="181" text-anchor="middle" font-size="10" font-weight="bold" fill="#fff">46</text>
+<text x="124" y="225" text-anchor="end" font-size="10">Pakistan – GVA</text>
+<rect x="131.0" y="208" width="86.8" height="26" rx="3" fill="#2b8a3e"/>
+<text x="174.4" y="225" text-anchor="middle" font-size="10" font-weight="bold" fill="#fff">24</text>
+<rect x="219.8" y="208" width="68.3" height="26" rx="3" fill="#f2a600"/>
+<text x="254.0" y="225" text-anchor="middle" font-size="10" font-weight="bold" fill="#191919">19</text>
+<rect x="290.1" y="208" width="208.9" height="26" rx="3" fill="#6a4ce2"/>
+<text x="394.6" y="225" text-anchor="middle" font-size="10" font-weight="bold" fill="#fff">57</text>
+<text x="124" y="261" text-anchor="end" font-size="10">Pakistan – workforce</text>
+<rect x="131.0" y="244" width="149.7" height="26" rx="3" fill="#2b8a3e"/>
+<text x="205.8" y="261" text-anchor="middle" font-size="10" font-weight="bold" fill="#fff">41</text>
+<rect x="282.7" y="244" width="86.8" height="26" rx="3" fill="#f2a600"/>
+<text x="326.1" y="261" text-anchor="middle" font-size="10" font-weight="bold" fill="#191919">24</text>
+<rect x="371.5" y="244" width="127.5" height="26" rx="3" fill="#6a4ce2"/>
+<text x="435.2" y="261" text-anchor="middle" font-size="10" font-weight="bold" fill="#fff">35</text>
+<rect x="150" y="282" width="10" height="10" rx="2" fill="#2b8a3e"/><text x="164" y="291" font-size="10">Agriculture</text>
+<rect x="260" y="282" width="10" height="10" rx="2" fill="#f2a600"/><text x="274" y="291" font-size="10">Industry</text>
+<rect x="370" y="282" width="10" height="10" rx="2" fill="#6a4ce2"/><text x="384" y="291" font-size="10">Services</text>
+</svg>

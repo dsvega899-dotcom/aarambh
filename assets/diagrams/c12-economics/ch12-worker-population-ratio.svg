@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 290" font-family="Arial, sans-serif" font-size="11">
+<rect width="520" height="290" fill="#fff"/>
+<text x="260" y="20" text-anchor="middle" font-size="14" font-weight="bold">Worker-population ratio, India 2017–18 (PLFS, NCERT Table 6.1)</text>
+<line x1="60" y1="230.0" x2="500" y2="230.0" stroke="#e9ecef"/>
+<text x="54" y="234.0" text-anchor="end" fill="#495057">0</text>
+<line x1="60" y1="200.0" x2="500" y2="200.0" stroke="#e9ecef"/>
+<text x="54" y="204.0" text-anchor="end" fill="#495057">10</text>
+<line x1="60" y1="170.0" x2="500" y2="170.0" stroke="#e9ecef"/>
+<text x="54" y="174.0" text-anchor="end" fill="#495057">20</text>
+<line x1="60" y1="140.0" x2="500" y2="140.0" stroke="#e9ecef"/>
+<text x="54" y="144.0" text-anchor="end" fill="#495057">30</text>
+<line x1="60" y1="110.0" x2="500" y2="110.0" stroke="#e9ecef"/>
+<text x="54" y="114.0" text-anchor="end" fill="#495057">40</text>
+<line x1="60" y1="80.0" x2="500" y2="80.0" stroke="#e9ecef"/>
+<text x="54" y="84.0" text-anchor="end" fill="#495057">50</text>
+<line x1="60" y1="50.0" x2="500" y2="50.0" stroke="#e9ecef"/>
+<text x="54" y="54.0" text-anchor="end" fill="#495057">60</text>
+<line x1="60" y1="230" x2="500" y2="230" stroke="#495057"/><line x1="60" y1="230" x2="60" y2="50" stroke="#495057"/>
+<text x="18" y="140.0" text-anchor="middle" transform="rotate(-90 18 140.0)" fill="#495057">Workers per 100 persons</text>
+<rect x="75" y="74.9" width="34" height="155.1" fill="#1864ab"/>
+<text x="92.0" y="70.9" text-anchor="middle" font-size="10.5">51.7</text>
+<rect x="113" y="177.5" width="34" height="52.5" fill="#e8590c"/>
+<text x="130.0" y="173.5" text-anchor="middle" font-size="10.5">17.5</text>
+<rect x="151" y="125.0" width="34" height="105.0" fill="#495057"/>
+<text x="168.0" y="121.0" text-anchor="middle" font-size="10.5">35.0</text>
+<text x="130.0" y="246" text-anchor="middle" font-weight="bold">Rural</text>
+<rect x="215" y="71.0" width="34" height="159.0" fill="#1864ab"/>
+<text x="232.0" y="67.0" text-anchor="middle" font-size="10.5">53.0</text>
+<rect x="253" y="187.4" width="34" height="42.6" fill="#e8590c"/>
+<text x="270.0" y="183.4" text-anchor="middle" font-size="10.5">14.2</text>
+<rect x="291" y="128.3" width="34" height="101.7" fill="#495057"/>
+<text x="308.0" y="124.3" text-anchor="middle" font-size="10.5">33.9</text>
+<text x="270.0" y="246" text-anchor="middle" font-weight="bold">Urban</text>
+<rect x="355" y="73.7" width="34" height="156.3" fill="#1864ab"/>
+<text x="372.0" y="69.7" text-anchor="middle" font-size="10.5">52.1</text>
+<rect x="393" y="180.5" width="34" height="49.5" fill="#e8590c"/>
+<text x="410.0" y="176.5" text-anchor="middle" font-size="10.5">16.5</text>
+<rect x="431" y="125.9" width="34" height="104.1" fill="#495057"/>
+<text x="448.0" y="121.9" text-anchor="middle" font-size="10.5">34.7</text>
+<text x="410.0" y="246" text-anchor="middle" font-weight="bold">All India</text>
+<rect x="150" y="262" width="12" height="12" fill="#1864ab"/><text x="167" y="272">Men</text>
+<rect x="230" y="262" width="12" height="12" fill="#e8590c"/><text x="247" y="272">Women</text>
+<rect x="310" y="262" width="12" height="12" fill="#495057"/><text x="327" y="272">Total</text>
+</svg>

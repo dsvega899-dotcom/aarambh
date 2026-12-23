@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="Arial, sans-serif" font-size="11">
+<rect width="520" height="300" fill="#fff"/>
+<text x="260" y="18" text-anchor="middle" font-size="13" font-weight="bold">Paradox of thrift: MPC falls from 0.8 to 0.5 (Ā = 50)</text>
+<line x1="70.0" y1="265.0" x2="280.8" y2="265.0" stroke="#333"/><polygon points="284.8,265.0 277.8,268.5 277.8,261.5" fill="#333"/>
+<line x1="70.0" y1="265.0" x2="70.0" y2="54.19999999999999" stroke="#333"/><polygon points="70.0,50.2 73.5,57.2 66.5,57.2" fill="#333"/>
+<text x="280.8" y="295.0" text-anchor="end">Output, income (Y)</text>
+<text x="76.0" y="52.19999999999999">AD</text>
+<text x="66.0" y="277.0" text-anchor="end" fill="#868e96">O</text>
+<line x1="70.0" y1="265.0" x2="274.6" y2="60.4" stroke="#868e96" stroke-width="1.5"/>
+<text x="268.6" y="56.4" text-anchor="end" fill="#495057">45° line</text>
+<line x1="70.0" y1="234.0" x2="274.6" y2="70.3" stroke="#1864ab" stroke-width="2.2"/>
+<text x="278.6" y="78.3" text-anchor="start" fill="#1864ab">AD₁ = 50 + 0.8Y</text>
+<line x1="70.0" y1="234.0" x2="274.6" y2="131.7" stroke="#c92a2a" stroke-width="2.2"/>
+<text x="278.6" y="135.7" text-anchor="start" fill="#c92a2a">AD₂ = 50 + 0.5Y</text>
+<line x1="225.0" y1="110.0" x2="225.0" y2="265.0" stroke="#868e96" stroke-dasharray="4 3"/>
+<line x1="70.0" y1="110.0" x2="225.0" y2="110.0" stroke="#868e96" stroke-dasharray="4 3"/>
+<circle cx="225.0" cy="110.0" r="3.5" fill="#212529"/>
+<text x="207.0" y="108.0" text-anchor="start" fill="#212529" font-weight="bold">E₁</text>
+<text x="225.0" y="279.0" text-anchor="middle" fill="#212529">250</text>
+<text x="66.0" y="114.0" text-anchor="end" fill="#212529">250</text>
+<line x1="132.0" y1="203.0" x2="132.0" y2="265.0" stroke="#868e96" stroke-dasharray="4 3"/>
+<line x1="70.0" y1="203.0" x2="132.0" y2="203.0" stroke="#868e96" stroke-dasharray="4 3"/>
+<circle cx="132.0" cy="203.0" r="3.5" fill="#212529"/>
+<text x="114.0" y="201.0" text-anchor="start" fill="#212529" font-weight="bold">E₂</text>
+<text x="132.0" y="279.0" text-anchor="middle" fill="#212529">100</text>
+<text x="66.0" y="207.0" text-anchor="end" fill="#212529">100</text>
+<text x="66.0" y="238.0" text-anchor="end" fill="#212529">50</text>
+<line x1="229.0" y1="110.0" x2="229.0" y2="153.5" stroke="#c92a2a" stroke-width="1.5"/><polygon points="229.0,156.5 225.5,149.5 232.5,149.5" fill="#c92a2a"/>
+<text x="233.0" y="133.6" text-anchor="start" fill="#c92a2a" font-size="10">fall of 75</text>
+<rect x="330" y="160" width="180" height="80" rx="5" fill="#f8f9fa" stroke="#adb5bd"/>
+<text x="420" y="180" text-anchor="middle" font-size="10.5">AD swings down about 50</text>
+<text x="420" y="197" text-anchor="middle" font-size="10.5">Y falls: 250 → 100 (by 150)</text>
+<text x="420" y="214" text-anchor="middle" font-size="10.5">Saving at 250: 250 − 240 = 10</text>
+<text x="420" y="231" text-anchor="middle" font-size="10.5">Saving at 100: 100 − 90 = 10</text>
+<text x="60" y="296" font-size="10" fill="#495057">Drawn to scale (C̄ = 40, Ī = 10).</text>
+</svg>

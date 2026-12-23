@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="Arial, sans-serif" font-size="11">
+<rect width="520" height="300" fill="#fff"/>
+<text x="260" y="20" text-anchor="middle" font-size="13" font-weight="bold">Four functions of the environment</text>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#495057"/></marker></defs>
+<ellipse cx="260" cy="160" rx="92" ry="44" fill="#e7f5ff" stroke="#1864ab" stroke-width="2"/>
+<text x="260" y="152" text-anchor="middle" font-weight="bold" font-size="12">ENVIRONMENT</text>
+<text x="260" y="168" text-anchor="middle" font-size="10">biotic (living) +</text>
+<text x="260" y="181" text-anchor="middle" font-size="10">abiotic (non-living) factors</text>
+<rect x="20" y="40" width="170" height="58" rx="6" fill="#f8f9fa" stroke="#495057"/>
+<text x="105" y="58" text-anchor="middle" font-weight="bold">1. Supplies resources</text>
+<text x="105" y="74" text-anchor="middle" font-size="10">renewable: forests, fish</text>
+<text x="105" y="88" text-anchor="middle" font-size="10">non-renewable: fossil fuels</text>
+<line x1="180" y1="130" x2="190" y2="98" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="330" y="40" width="170" height="58" rx="6" fill="#f8f9fa" stroke="#495057"/>
+<text x="415" y="58" text-anchor="middle" font-weight="bold">2. Assimilates waste</text>
+<text x="415" y="74" text-anchor="middle" font-size="10">absorbs the wastes of</text>
+<text x="415" y="88" text-anchor="middle" font-size="10">production and consumption</text>
+<line x1="340" y1="130" x2="330" y2="98" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="20" y="220" width="170" height="58" rx="6" fill="#f8f9fa" stroke="#495057"/>
+<text x="105" y="238" text-anchor="middle" font-weight="bold">3. Sustains life</text>
+<text x="105" y="254" text-anchor="middle" font-size="10">genetic and biological</text>
+<text x="105" y="268" text-anchor="middle" font-size="10">diversity (biodiversity)</text>
+<line x1="180" y1="190" x2="190" y2="220" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="330" y="220" width="170" height="58" rx="6" fill="#f8f9fa" stroke="#495057"/>
+<text x="415" y="238" text-anchor="middle" font-weight="bold">4. Aesthetic services</text>
+<text x="415" y="254" text-anchor="middle" font-size="10">scenery, mountains,</text>
+<text x="415" y="268" text-anchor="middle" font-size="10">rivers, clean air</text>
+<line x1="340" y1="190" x2="330" y2="220" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="260" y="292" text-anchor="middle" font-size="10" fill="#c92a2a">All four work smoothly only while demand stays within the carrying capacity of the environment.</text>
+</svg>

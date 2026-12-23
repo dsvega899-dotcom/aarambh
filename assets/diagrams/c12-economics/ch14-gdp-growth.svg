@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 270" font-family="Arial, sans-serif" font-size="11">
+<rect width="520" height="270" fill="#fff"/>
+<text x="260" y="20" text-anchor="middle" font-size="13" font-weight="bold">Annual growth of GDP (%), NCERT Table 8.2</text>
+<line x1="60" y1="220" x2="500" y2="220" stroke="#333"/>
+<text x="54" y="223.0" text-anchor="end" font-size="9" fill="#666">0</text>
+<line x1="60" y1="193.3" x2="500" y2="193.3" stroke="#e9ecef"/>
+<text x="54" y="196.3" text-anchor="end" font-size="9" fill="#666">2</text>
+<line x1="60" y1="166.7" x2="500" y2="166.7" stroke="#e9ecef"/>
+<text x="54" y="169.7" text-anchor="end" font-size="9" fill="#666">4</text>
+<line x1="60" y1="140.0" x2="500" y2="140.0" stroke="#e9ecef"/>
+<text x="54" y="143.0" text-anchor="end" font-size="9" fill="#666">6</text>
+<line x1="60" y1="113.3" x2="500" y2="113.3" stroke="#e9ecef"/>
+<text x="54" y="116.3" text-anchor="end" font-size="9" fill="#666">8</text>
+<line x1="60" y1="86.7" x2="500" y2="86.7" stroke="#e9ecef"/>
+<text x="54" y="89.7" text-anchor="end" font-size="9" fill="#666">10</text>
+<line x1="60" y1="60.0" x2="500" y2="60.0" stroke="#e9ecef"/>
+<text x="54" y="63.0" text-anchor="end" font-size="9" fill="#666">12</text>
+<text x="20" y="130" font-size="9" fill="#666" transform="rotate(-90 20 130)" text-anchor="middle">growth rate (% per year)</text>
+<rect x="110" y="144.0" width="48" height="76.0" rx="3" fill="#257de0"/>
+<text x="134" y="140.0" text-anchor="middle" font-size="10">5.7</text>
+<rect x="162" y="82.7" width="48" height="137.3" rx="3" fill="#f47230"/>
+<text x="186" y="78.7" text-anchor="middle" font-size="10">10.3</text>
+<rect x="214" y="136.0" width="48" height="84.0" rx="3" fill="#00b894"/>
+<text x="238" y="132.0" text-anchor="middle" font-size="10">6.3</text>
+<text x="186" y="236" text-anchor="middle" font-weight="bold">1980–90</text>
+<rect x="320" y="122.7" width="48" height="97.3" rx="3" fill="#257de0"/>
+<text x="344" y="118.7" text-anchor="middle" font-size="10">7.3</text>
+<rect x="372" y="129.3" width="48" height="90.7" rx="3" fill="#f47230"/>
+<text x="396" y="125.3" text-anchor="middle" font-size="10">6.8</text>
+<rect x="424" y="149.3" width="48" height="70.7" rx="3" fill="#00b894"/>
+<text x="448" y="145.3" text-anchor="middle" font-size="10">5.3</text>
+<text x="396" y="236" text-anchor="middle" font-weight="bold">2015–17</text>
+<rect x="150" y="252" width="10" height="10" rx="2" fill="#257de0"/><text x="164" y="261" font-size="10">India</text>
+<rect x="240" y="252" width="10" height="10" rx="2" fill="#f47230"/><text x="254" y="261" font-size="10">China</text>
+<rect x="330" y="252" width="10" height="10" rx="2" fill="#00b894"/><text x="344" y="261" font-size="10">Pakistan</text>
+</svg>

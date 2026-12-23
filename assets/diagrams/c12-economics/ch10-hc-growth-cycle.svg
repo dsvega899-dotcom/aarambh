@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="Arial, sans-serif" font-size="11">
+<rect width="520" height="300" fill="#fff"/>
+<text x="260" y="20" text-anchor="middle" font-size="14" font-weight="bold">Human capital and economic growth: a two-way cycle</text>
+<rect x="160" y="36" width="200" height="46" rx="5" fill="#1864ab"/>
+<text x="260" y="55" text-anchor="middle" fill="#fff" font-weight="bold">Investment in education,</text>
+<text x="260" y="71" text-anchor="middle" fill="#fff" font-weight="bold">health and training</text>
+<rect x="340" y="124" width="170" height="52" rx="5" fill="#e7f5ff" stroke="#1864ab"/>
+<text x="425" y="144" text-anchor="middle" font-weight="bold">More skilled, healthier</text>
+<text x="425" y="160" text-anchor="middle">workers; innovation and</text>
+<text x="425" y="173" text-anchor="middle" font-size="10">absorption of new technology</text>
+<rect x="160" y="222" width="200" height="46" rx="5" fill="#2b8a3e"/>
+<text x="260" y="241" text-anchor="middle" fill="#fff" font-weight="bold">Higher productivity, output</text>
+<text x="260" y="257" text-anchor="middle" fill="#fff" font-weight="bold">and real national income</text>
+<rect x="10" y="124" width="170" height="52" rx="5" fill="#ebfbee" stroke="#2b8a3e"/>
+<text x="95" y="144" text-anchor="middle" font-weight="bold">Higher incomes and</text>
+<text x="95" y="160" text-anchor="middle">revenue: more can be</text>
+<text x="95" y="173" text-anchor="middle">spent on schools, hospitals</text>
+<g stroke="#495057" stroke-width="1.8" fill="none">
+<path d="M360 70 Q420 85 425 118"/>
+<path d="M425 176 Q420 225 366 240"/>
+<path d="M160 245 Q100 230 95 182"/>
+<path d="M95 124 Q100 80 154 64"/>
+</g>
+<g fill="#495057">
+<polygon points="420,116 430,116 425,124"/>
+<polygon points="368,234 368,246 360,241"/>
+<polygon points="90,184 100,184 95,176"/>
+<polygon points="152,58 152,70 160,63"/>
+</g>
+<text x="260" y="140" text-anchor="middle" fill="#c92a2a" font-weight="bold">Causation runs</text>
+<text x="260" y="156" text-anchor="middle" fill="#c92a2a" font-weight="bold">both ways</text>
+<text x="260" y="174" text-anchor="middle" font-size="10" fill="#555">income → human capital</text>
+<text x="260" y="188" text-anchor="middle" font-size="10" fill="#555">human capital → income</text>
+<text x="260" y="290" text-anchor="middle" font-size="10" fill="#555">Evidence is hard to measure: years of schooling or spending may not reflect quality.</text>
+</svg>

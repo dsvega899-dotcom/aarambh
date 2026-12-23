@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 280" font-family="Arial, sans-serif" font-size="11">
+<rect width="520" height="280" fill="#fff"/>
+<text x="260" y="20" text-anchor="middle" font-size="14" font-weight="bold">How the 1991 crisis built up and how India responded</text>
+<g stroke="#1864ab" fill="#e7f5ff">
+<rect x="10" y="34" width="180" height="44" rx="4"/>
+<rect x="10" y="86" width="180" height="44" rx="4"/>
+<rect x="10" y="138" width="180" height="44" rx="4"/>
+<rect x="10" y="190" width="180" height="44" rx="4"/>
+</g>
+<text x="100" y="52" text-anchor="middle" font-weight="bold">Spending above revenue</text>
+<text x="100" y="68" text-anchor="middle">fiscal deficit met by borrowing</text>
+<text x="100" y="104" text-anchor="middle" font-weight="bold">Low returns on spending</text>
+<text x="100" y="120" text-anchor="middle">social sector, defence, weak PSUs</text>
+<text x="100" y="156" text-anchor="middle" font-weight="bold">Imports grew faster than exports</text>
+<text x="100" y="172" text-anchor="middle">borrowed forex spent, not earned</text>
+<text x="100" y="208" text-anchor="middle" font-weight="bold">Prices of essentials rose sharply</text>
+<text x="100" y="224" text-anchor="middle">high inflation</text>
+<g stroke="#495057" stroke-width="1.5">
+<line x1="190" y1="56" x2="230" y2="128"/>
+<line x1="190" y1="108" x2="230" y2="132"/>
+<line x1="190" y1="160" x2="230" y2="138"/>
+<line x1="190" y1="212" x2="230" y2="142"/>
+</g>
+<rect x="230" y="96" width="130" height="80" rx="4" fill="#c92a2a"/>
+<text x="295" y="118" text-anchor="middle" fill="#fff" font-weight="bold">1991 crisis</text>
+<text x="295" y="134" text-anchor="middle" fill="#fff">cannot repay foreign</text>
+<text x="295" y="148" text-anchor="middle" fill="#fff">debt; reserves below</text>
+<text x="295" y="162" text-anchor="middle" fill="#fff">2 weeks of imports</text>
+<line x1="360" y1="136" x2="378" y2="136" stroke="#495057" stroke-width="1.5"/>
+<polygon points="376,131 376,141 384,136" fill="#495057"/>
+<rect x="384" y="70" width="128" height="62" rx="4" fill="#fff4e6" stroke="#e8590c"/>
+<text x="448" y="88" text-anchor="middle" font-weight="bold">Loan of about</text>
+<text x="448" y="103" text-anchor="middle" font-weight="bold">US$ 7 billion</text>
+<text x="448" y="118" text-anchor="middle">from IBRD and IMF</text>
+<rect x="384" y="140" width="128" height="94" rx="4" fill="#f8f9fa" stroke="#adb5bd"/>
+<text x="448" y="157" text-anchor="middle" font-weight="bold">Conditions</text>
+<text x="448" y="173" text-anchor="middle">liberalise the economy</text>
+<text x="448" y="188" text-anchor="middle">free the private sector</text>
+<text x="448" y="203" text-anchor="middle">smaller role of state</text>
+<text x="448" y="218" text-anchor="middle">lower trade barriers</text>
+<text x="260" y="262" text-anchor="middle" fill="#c92a2a">India accepted the conditions and announced the New Economic Policy (1991).</text>
+</svg>

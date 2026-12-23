@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="11">
+<rect width="520" height="260" fill="#fff"/>
+<defs><marker id="b" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#333"/></marker></defs>
+<text x="260" y="20" text-anchor="middle" font-size="13" font-weight="bold">The two-fold motive behind de-industrialisation</text>
+<rect x="160" y="36" width="200" height="34" rx="6" fill="#495057"/>
+<text x="260" y="58" text-anchor="middle" fill="#fff" font-weight="bold">Colonial industrial policy</text>
+<line x1="220" y1="70" x2="120" y2="96" stroke="#333" stroke-width="1.5" marker-end="url(#b)"/>
+<line x1="300" y1="70" x2="400" y2="96" stroke="#333" stroke-width="1.5" marker-end="url(#b)"/>
+<rect x="20" y="98" width="210" height="52" rx="6" fill="#ebfbee" stroke="#2b8a3e"/>
+<text x="125" y="116" text-anchor="middle" font-weight="bold">Motive 1</text>
+<text x="125" y="131" text-anchor="middle" font-size="10">make India an exporter of raw</text>
+<text x="125" y="144" text-anchor="middle" font-size="10">materials for British factories</text>
+<rect x="290" y="98" width="210" height="52" rx="6" fill="#e7f5ff" stroke="#1864ab"/>
+<text x="395" y="116" text-anchor="middle" font-weight="bold">Motive 2</text>
+<text x="395" y="131" text-anchor="middle" font-size="10">make India a large market for</text>
+<text x="395" y="144" text-anchor="middle" font-size="10">Britain's finished goods</text>
+<line x1="125" y1="150" x2="230" y2="176" stroke="#333" stroke-width="1.5" marker-end="url(#b)"/>
+<line x1="395" y1="150" x2="290" y2="176" stroke="#333" stroke-width="1.5" marker-end="url(#b)"/>
+<rect x="110" y="178" width="300" height="34" rx="6" fill="#fff5f5" stroke="#c92a2a"/>
+<text x="260" y="192" text-anchor="middle" font-weight="bold">Decline of Indian handicrafts</text>
+<text x="260" y="206" text-anchor="middle" font-size="10">no modern industry grew up to replace them</text>
+<text x="260" y="234" text-anchor="middle" font-size="10">Results: mass unemployment of artisans; home demand met by cheap British imports;</text>
+<text x="260" y="248" text-anchor="middle" font-size="10">more people pushed back to agriculture.</text>
+</svg>

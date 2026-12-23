@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#fff"/>
+<text x="260" y="20" text-anchor="middle" font-size="13" font-weight="bold">Timeline: the Indian economy, 1947–1991</text>
+<line x1="50" y1="150" x2="50" y2="116" stroke="#adb5bd" stroke-dasharray="3 2"/>
+<line x1="70" y1="150" x2="70" y2="84" stroke="#adb5bd" stroke-dasharray="3 2"/>
+<line x1="120" y1="150" x2="120" y2="52" stroke="#adb5bd" stroke-dasharray="3 2"/>
+<line x1="220" y1="150" x2="220" y2="116" stroke="#adb5bd" stroke-dasharray="3 2"/>
+<line x1="420" y1="150" x2="420" y2="84" stroke="#adb5bd" stroke-dasharray="3 2"/>
+<line x1="80" y1="150" x2="80" y2="176" stroke="#adb5bd" stroke-dasharray="3 2"/>
+<line x1="130" y1="150" x2="130" y2="202" stroke="#adb5bd" stroke-dasharray="3 2"/>
+<line x1="320" y1="150" x2="320" y2="176" stroke="#adb5bd" stroke-dasharray="3 2"/>
+<line x1="480" y1="150" x2="480" y2="202" stroke="#adb5bd" stroke-dasharray="3 2"/>
+<line x1="40" y1="150" x2="495" y2="150" stroke="#333" stroke-width="2"/>
+<line x1="70" y1="146" x2="70" y2="154" stroke="#333"/><text x="67" y="164" text-anchor="end" font-size="8" fill="#868e96">1950</text>
+<line x1="170" y1="146" x2="170" y2="154" stroke="#333"/><text x="170" y="164" text-anchor="middle" font-size="8" fill="#868e96">1960</text>
+<line x1="270" y1="146" x2="270" y2="154" stroke="#333"/><text x="270" y="164" text-anchor="middle" font-size="8" fill="#868e96">1970</text>
+<line x1="370" y1="146" x2="370" y2="154" stroke="#333"/><text x="370" y="164" text-anchor="middle" font-size="8" fill="#868e96">1980</text>
+<line x1="470" y1="146" x2="470" y2="154" stroke="#333"/><text x="470" y="164" text-anchor="middle" font-size="8" fill="#868e96">1990</text>
+<circle cx="50" cy="150" r="3.5" fill="#1864ab"/>
+<text x="46" y="112" text-anchor="start"><tspan font-weight="bold">1948</tspan> IPR 1948</text>
+<circle cx="70" cy="150" r="3.5" fill="#1864ab"/>
+<text x="66" y="80" text-anchor="start"><tspan font-weight="bold">1950</tspan> Planning Commission set up</text>
+<circle cx="120" cy="150" r="3.5" fill="#1864ab"/>
+<text x="116" y="48" text-anchor="start"><tspan font-weight="bold">1955</tspan> Karve Committee</text>
+<circle cx="220" cy="150" r="3.5" fill="#1864ab"/>
+<text x="216" y="112" text-anchor="start"><tspan font-weight="bold">1965</tspan> Green Revolution, phase 1 (mid-1960s)</text>
+<circle cx="420" cy="150" r="3.5" fill="#1864ab"/>
+<text x="424" y="80" text-anchor="end"><tspan font-weight="bold">1985</tspan> Seventh Plan (1985–90)</text>
+<circle cx="80" cy="150" r="3.5" fill="#1864ab"/>
+<text x="76" y="186" text-anchor="start"><tspan font-weight="bold">1951</tspan> First Plan begins (1951–56)</text>
+<circle cx="130" cy="150" r="3.5" fill="#1864ab"/>
+<text x="126" y="212" text-anchor="start"><tspan font-weight="bold">1956</tspan> IPR 1956; Second Plan (Mahalanobis)</text>
+<circle cx="320" cy="150" r="3.5" fill="#1864ab"/>
+<text x="316" y="186" text-anchor="start"><tspan font-weight="bold">1975</tspan> Green Revolution, phase 2</text>
+<circle cx="480" cy="150" r="3.5" fill="#1864ab"/>
+<text x="484" y="212" text-anchor="end"><tspan font-weight="bold">1991</tspan> New Economic Policy</text>
+<text x="260" y="236" text-anchor="middle" font-size="9">1950–1990: planning, land reform, Green Revolution, public sector, import substitution.</text>
+<text x="260" y="250" text-anchor="middle" font-size="9" fill="#555">(Green Revolution dates are approximate: mid-1960s and mid-1970s.)</text>
+</svg>

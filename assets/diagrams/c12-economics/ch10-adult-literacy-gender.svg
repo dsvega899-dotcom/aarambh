@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 280" font-family="Arial, sans-serif" font-size="11">
+<rect width="520" height="280" fill="#fff"/>
+<text x="260" y="20" text-anchor="middle" font-size="13" font-weight="bold">Adult literacy rate (age 15+), India, % (NCERT Table 4.2)</text>
+<rect x="190" y="31" width="12" height="12" rx="2" fill="#257de0"/><text x="207" y="41" fill="#333">Male</text>
+<rect x="280" y="31" width="12" height="12" rx="2" fill="#f47230"/><text x="297" y="41" fill="#333">Female</text>
+<line x1="50" y1="220" x2="500" y2="220" stroke="#868e96"/>
+<text x="44" y="224" text-anchor="end" fill="#555">0</text>
+<line x1="50" y1="186" x2="500" y2="186" stroke="#e9ecef"/>
+<text x="44" y="190" text-anchor="end" fill="#555">20</text>
+<line x1="50" y1="152" x2="500" y2="152" stroke="#e9ecef"/>
+<text x="44" y="156" text-anchor="end" fill="#555">40</text>
+<line x1="50" y1="118" x2="500" y2="118" stroke="#e9ecef"/>
+<text x="44" y="122" text-anchor="end" fill="#555">60</text>
+<line x1="50" y1="84" x2="500" y2="84" stroke="#e9ecef"/>
+<text x="44" y="88" text-anchor="end" fill="#555">80</text>
+<line x1="50" y1="50" x2="500" y2="50" stroke="#e9ecef"/>
+<text x="44" y="54" text-anchor="end" fill="#555">100</text>
+<text x="14" y="135" text-anchor="middle" fill="#555" transform="rotate(-90 14 135)">Per cent</text>
+<rect x="71.2" y="114.8" width="34" height="105.2" fill="#257de0"/>
+<text x="88.2" y="110.8" text-anchor="middle" font-size="10" fill="#333">61.9</text>
+<rect x="107.2" y="155.6" width="34" height="64.4" fill="#f47230"/>
+<text x="124.2" y="151.6" text-anchor="middle" font-size="10" fill="#333">37.9</text>
+<text x="106.2" y="236" text-anchor="middle" fill="#333">1990</text>
+<text x="106.2" y="251" text-anchor="middle" font-size="10" fill="#c92a2a">gap 24 points</text>
+<rect x="183.8" y="103.7" width="34" height="116.3" fill="#257de0"/>
+<text x="200.8" y="99.7" text-anchor="middle" font-size="10" fill="#333">68.4</text>
+<rect x="219.8" y="142.8" width="34" height="77.2" fill="#f47230"/>
+<text x="236.8" y="138.8" text-anchor="middle" font-size="10" fill="#333">45.4</text>
+<text x="218.8" y="236" text-anchor="middle" fill="#333">2000</text>
+<text x="218.8" y="251" text-anchor="middle" font-size="10" fill="#c92a2a">gap 23 points</text>
+<rect x="296.2" y="85.7" width="34" height="134.3" fill="#257de0"/>
+<text x="313.2" y="81.7" text-anchor="middle" font-size="10" fill="#333">79</text>
+<rect x="332.2" y="119.7" width="34" height="100.3" fill="#f47230"/>
+<text x="349.2" y="115.7" text-anchor="middle" font-size="10" fill="#333">59</text>
+<text x="331.2" y="236" text-anchor="middle" fill="#333">2011</text>
+<text x="331.2" y="251" text-anchor="middle" font-size="10" fill="#c92a2a">gap 20 points</text>
+<rect x="408.8" y="80.6" width="34" height="139.4" fill="#257de0"/>
+<text x="425.8" y="76.6" text-anchor="middle" font-size="10" fill="#333">82</text>
+<rect x="444.8" y="107.8" width="34" height="112.2" fill="#f47230"/>
+<text x="461.8" y="103.8" text-anchor="middle" font-size="10" fill="#333">66</text>
+<text x="443.8" y="236" text-anchor="middle" fill="#333">2017-18</text>
+<text x="443.8" y="251" text-anchor="middle" font-size="10" fill="#c92a2a">gap 16 points</text>
+<text x="260" y="272" text-anchor="middle" font-size="10" fill="#555">The male–female gap narrowed from 24 points (1990) to 16 points (2017-18) but has not closed.</text>
+</svg>

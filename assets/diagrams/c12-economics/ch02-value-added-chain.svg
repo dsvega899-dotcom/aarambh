@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 280" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="280" fill="#fff"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#495057"/></marker></defs>
+<text x="260" y="18" text-anchor="middle" font-size="13" font-weight="bold">Value added: the farmer and the baker (NCERT Table 2.1, Rs per year)</text>
+<g text-anchor="middle">
+<rect x="15" y="40" width="140" height="92" rx="6" fill="#ebfbee" stroke="#2b8a3e"/>
+<text x="85" y="58" font-weight="bold" font-size="12" fill="#2b8a3e">Farmer</text>
+<text x="85" y="76">produces wheat: 100</text>
+<text x="85" y="92">intermediate goods: 0</text>
+<text x="85" y="116" font-weight="bold">value added: 100</text>
+<rect x="195" y="40" width="140" height="92" rx="6" fill="#fff9db" stroke="#e67700"/>
+<text x="265" y="58" font-weight="bold" font-size="12" fill="#e67700">Baker</text>
+<text x="265" y="76">produces bread: 200</text>
+<text x="265" y="92">uses wheat: 50</text>
+<text x="265" y="116" font-weight="bold">value added: 150</text>
+<rect x="375" y="40" width="130" height="92" rx="6" fill="#e7f5ff" stroke="#1864ab"/>
+<text x="440" y="58" font-weight="bold" font-size="12" fill="#1864ab">Final users</text>
+<text x="440" y="76">buy bread: 200</text>
+<text x="440" y="92">buy wheat: 50</text>
+<text x="440" y="116" font-weight="bold">final spending: 250</text>
+</g>
+<line x1="157" y1="70" x2="191" y2="70" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="175" y="63" text-anchor="middle" font-size="8.5">wheat</text><text x="175" y="84" text-anchor="middle" font-size="8.5">50</text>
+<line x1="337" y1="70" x2="371" y2="70" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="355" y="63" text-anchor="middle" font-size="8.5">bread</text><text x="355" y="84" text-anchor="middle" font-size="8.5">200</text>
+<polyline points="85,134 85,156 440,156 440,138" fill="none" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="262" y="151" text-anchor="middle" font-size="9">remaining wheat 50 sold for final use</text>
+<rect x="15" y="172" width="490" height="96" rx="6" fill="#f8f9fa" stroke="#adb5bd"/>
+<text x="30" y="192" fill="#c92a2a" font-weight="bold">Wrong: value of all output = 100 + 200 = 300</text>
+<text x="30" y="207">The 50 of wheat is counted twice: once in the farmer's output and again inside the bread.</text>
+<text x="30" y="229" fill="#2b8a3e" font-weight="bold">Right (product method): value added = 100 + 150 = 250</text>
+<text x="30" y="246" fill="#2b8a3e" font-weight="bold">Same answer (expenditure method): final goods = 200 + 50 = 250</text>
+<text x="30" y="262">Value added = value of output − value of intermediate goods used.</text>
+</svg>
