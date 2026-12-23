@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ar" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#1e8449"/>
+    </marker>
+    <marker id="ak" markerWidth="6" markerHeight="5" refX="5.4" refY="2.5" orient="auto">
+      <path d="M0,0 L6,2.5 L0,5 z" fill="#222"/>
+    </marker>
+    <marker id="arr" markerWidth="7" markerHeight="6" refX="6.3" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 z" fill="#c0392b"/>
+    </marker>
+  </defs>
+  <text x="260.0" y="22.0" font-size="14" text-anchor="middle" fill="#222" font-weight="bold">Resonance structures of the phenoxide ion</text>
+  <polygon points="52.0,102.0 74.5,115.0 74.5,141.0 52.0,154.0 29.5,141.0 29.5,115.0" fill="none" stroke="#222" stroke-width="2"/>
+  <line x1="54.1" y1="108.9" x2="67.5" y2="116.6" stroke="#222" stroke-width="2"/>
+  <line x1="67.5" y1="139.4" x2="54.1" y2="147.1" stroke="#222" stroke-width="2"/>
+  <line x1="34.4" y1="135.7" x2="34.4" y2="120.3" stroke="#222" stroke-width="2"/>
+  <line x1="52.0" y1="102.0" x2="52.0" y2="81.0" stroke="#222" stroke-width="2"/>
+  <text x="52.0" y="77.0" font-size="15" text-anchor="middle" fill="#c0392b" font-weight="bold">O</text>
+  <text x="65.0" y="70.0" font-size="15" text-anchor="middle" fill="#c0392b" font-weight="bold">−</text>
+  <text x="52.0" y="198.0" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">I</text>
+  <text x="104.0" y="133.0" font-size="18" text-anchor="middle" fill="#222">⟷</text>
+  <polygon points="156.0,102.0 178.5,115.0 178.5,141.0 156.0,154.0 133.5,141.0 133.5,115.0" fill="none" stroke="#222" stroke-width="2"/>
+  <line x1="171.5" y1="139.4" x2="158.1" y2="147.1" stroke="#222" stroke-width="2"/>
+  <line x1="138.4" y1="135.7" x2="138.4" y2="120.3" stroke="#222" stroke-width="2"/>
+  <line x1="153.0" y1="102.0" x2="153.0" y2="81.0" stroke="#222" stroke-width="2"/>
+  <line x1="159.0" y1="102.0" x2="159.0" y2="81.0" stroke="#222" stroke-width="2"/>
+  <text x="156.0" y="77.0" font-size="15" text-anchor="middle" fill="#c0392b" font-weight="bold">O</text>
+  <circle cx="188.6" cy="109.2" r="7" fill="#ffffff" stroke="#c0392b" stroke-width="1.3"/>
+  <text x="188.6" y="113.7" font-size="13" text-anchor="middle" fill="#c0392b" font-weight="bold">−</text>
+  <text x="156.0" y="198.0" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">II</text>
+  <text x="208.0" y="133.0" font-size="18" text-anchor="middle" fill="#222">⟷</text>
+  <polygon points="260.0,102.0 282.5,115.0 282.5,141.0 260.0,154.0 237.5,141.0 237.5,115.0" fill="none" stroke="#222" stroke-width="2"/>
+  <line x1="277.6" y1="120.3" x2="277.6" y2="135.7" stroke="#222" stroke-width="2"/>
+  <line x1="242.4" y1="135.7" x2="242.4" y2="120.3" stroke="#222" stroke-width="2"/>
+  <line x1="257.0" y1="102.0" x2="257.0" y2="81.0" stroke="#222" stroke-width="2"/>
+  <line x1="263.0" y1="102.0" x2="263.0" y2="81.0" stroke="#222" stroke-width="2"/>
+  <text x="260.0" y="77.0" font-size="15" text-anchor="middle" fill="#c0392b" font-weight="bold">O</text>
+  <circle cx="260.0" cy="165.7" r="7" fill="#ffffff" stroke="#c0392b" stroke-width="1.3"/>
+  <text x="260.0" y="170.2" font-size="13" text-anchor="middle" fill="#c0392b" font-weight="bold">−</text>
+  <text x="260.0" y="198.0" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">III</text>
+  <text x="312.0" y="133.0" font-size="18" text-anchor="middle" fill="#222">⟷</text>
+  <polygon points="364.0,102.0 386.5,115.0 386.5,141.0 364.0,154.0 341.5,141.0 341.5,115.0" fill="none" stroke="#222" stroke-width="2"/>
+  <line x1="381.6" y1="120.3" x2="381.6" y2="135.7" stroke="#222" stroke-width="2"/>
+  <line x1="361.9" y1="147.1" x2="348.5" y2="139.4" stroke="#222" stroke-width="2"/>
+  <line x1="361.0" y1="102.0" x2="361.0" y2="81.0" stroke="#222" stroke-width="2"/>
+  <line x1="367.0" y1="102.0" x2="367.0" y2="81.0" stroke="#222" stroke-width="2"/>
+  <text x="364.0" y="77.0" font-size="15" text-anchor="middle" fill="#c0392b" font-weight="bold">O</text>
+  <circle cx="331.4" cy="109.2" r="7" fill="#ffffff" stroke="#c0392b" stroke-width="1.3"/>
+  <text x="331.4" y="113.7" font-size="13" text-anchor="middle" fill="#c0392b" font-weight="bold">−</text>
+  <text x="364.0" y="198.0" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">IV</text>
+  <text x="416.0" y="133.0" font-size="18" text-anchor="middle" fill="#222">⟷</text>
+  <polygon points="468.0,102.0 490.5,115.0 490.5,141.0 468.0,154.0 445.5,141.0 445.5,115.0" fill="none" stroke="#222" stroke-width="2"/>
+  <line x1="485.6" y1="120.3" x2="485.6" y2="135.7" stroke="#222" stroke-width="2"/>
+  <line x1="465.9" y1="147.1" x2="452.5" y2="139.4" stroke="#222" stroke-width="2"/>
+  <line x1="452.5" y1="116.6" x2="465.9" y2="108.9" stroke="#222" stroke-width="2"/>
+  <line x1="468.0" y1="102.0" x2="468.0" y2="81.0" stroke="#222" stroke-width="2"/>
+  <text x="468.0" y="77.0" font-size="15" text-anchor="middle" fill="#c0392b" font-weight="bold">O</text>
+  <text x="481.0" y="70.0" font-size="15" text-anchor="middle" fill="#c0392b" font-weight="bold">−</text>
+  <text x="468.0" y="198.0" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">V</text>
+  <text x="260.0" y="226.0" font-size="11" text-anchor="middle" fill="#555">Charge on O (I, V) or on the two ortho carbons and the para carbon (II, III, IV)</text>
+  <text x="260.0" y="242.0" font-size="11" text-anchor="middle" fill="#555">No charge separation is needed, so phenoxide is far more stabilised than phenol</text>
+</svg>

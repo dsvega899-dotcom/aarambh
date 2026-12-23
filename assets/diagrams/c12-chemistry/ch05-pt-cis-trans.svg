@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <line x1="260" y1="30" x2="260" y2="240" stroke="#cccccc" stroke-width="1"/>
+  <text x="130" y="24" font-size="14" text-anchor="middle" font-weight="bold" fill="#222">(a) cis-[Pt(NH₃)₂Cl₂]</text>
+  <text x="390" y="24" font-size="14" text-anchor="middle" font-weight="bold" fill="#222">(b) trans-[Pt(NH₃)₂Cl₂]</text>
+  <!-- guide square (the square plane) -->
+  <g stroke="#bbbbbb" stroke-width="1" stroke-dasharray="4,3" fill="none">
+    <polygon points="130,66 194,130 130,194 66,130"/>
+    <polygon points="390,66 454,130 390,194 326,130"/>
+  </g>
+  <!-- bonds -->
+  <g stroke="#222" stroke-width="2">
+    <line x1="130" y1="118" x2="130" y2="76"/>
+    <line x1="130" y1="142" x2="130" y2="184"/>
+    <line x1="116" y1="130" x2="80" y2="130"/>
+    <line x1="144" y1="130" x2="180" y2="130"/>
+    <line x1="390" y1="118" x2="390" y2="76"/>
+    <line x1="390" y1="142" x2="390" y2="184"/>
+    <line x1="376" y1="130" x2="340" y2="130"/>
+    <line x1="404" y1="130" x2="440" y2="130"/>
+  </g>
+  <g font-size="15" font-weight="bold" text-anchor="middle">
+    <text x="130" y="135" fill="#222">Pt</text>
+    <text x="390" y="135" fill="#222">Pt</text>
+    <!-- cis: Cl up and left; NH3 down and right -->
+    <text x="130" y="70" fill="#1e8449">Cl</text>
+    <text x="64" y="135" fill="#1e8449">Cl</text>
+    <text x="130" y="203" fill="#1f5fa8">NH₃</text>
+    <text x="200" y="135" fill="#1f5fa8">NH₃</text>
+    <!-- trans: Cl left and right; NH3 up and down -->
+    <text x="390" y="70" fill="#1f5fa8">NH₃</text>
+    <text x="390" y="203" fill="#1f5fa8">NH₃</text>
+    <text x="324" y="135" fill="#1e8449">Cl</text>
+    <text x="456" y="135" fill="#1e8449">Cl</text>
+  </g>
+  <g font-size="12" text-anchor="middle" fill="#555">
+    <text x="130" y="228">two Cl on the same side (90°)</text>
+    <text x="390" y="228">two Cl opposite each other (180°)</text>
+    <text x="260" y="252">Square planar MX₂L₂: both isomers lie in one plane; neither is optically active.</text>
+  </g>
+</svg>

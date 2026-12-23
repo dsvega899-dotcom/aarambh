@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ar" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#1e8449"/>
+    </marker>
+  </defs>
+  <text x="260" y="14" font-size="13" text-anchor="middle" font-weight="bold" fill="#222">Conversion map: named reactions of Chapter 8</text>
+
+  <!-- source boxes (left) -->
+  <g stroke="#1f5fa8" stroke-width="1.2" fill="#eef4fb">
+    <rect x="4" y="24" width="168" height="30" rx="4"/>
+    <rect x="4" y="60" width="168" height="30" rx="4"/>
+    <rect x="4" y="96" width="168" height="30" rx="4"/>
+    <rect x="4" y="132" width="168" height="30" rx="4"/>
+    <rect x="4" y="168" width="168" height="30" rx="4"/>
+    <rect x="4" y="204" width="168" height="40" rx="4"/>
+  </g>
+  <g font-size="10" fill="#222">
+    <text x="10" y="37" font-weight="bold">1°/2° alcohol</text>
+    <text x="10" y="49">PCC; K₂Cr₂O₇/H⁺; Cu, 573 K</text>
+    <text x="10" y="73" font-weight="bold">Alkene</text>
+    <text x="10" y="85">O₃, then Zn/H₂O</text>
+    <text x="10" y="109" font-weight="bold">Alkyne</text>
+    <text x="10" y="121">H₂O, HgSO₄/H₂SO₄</text>
+    <text x="10" y="145" font-weight="bold">RCOCl</text>
+    <text x="10" y="157" font-size="9.5">H₂, Pd–BaSO₄ (Rosenmund); R₂Cd</text>
+    <text x="10" y="181" font-weight="bold">RCN / ester</text>
+    <text x="10" y="193" font-size="9">SnCl₂/HCl (Stephen); DIBAL-H; R′MgX</text>
+    <text x="10" y="217" font-weight="bold">Toluene / benzene</text>
+    <text x="10" y="229">CrO₂Cl₂ (Etard); CO + HCl</text>
+    <text x="10" y="240">(Gatterman–Koch); RCOCl/AlCl₃</text>
+  </g>
+
+  <!-- arrows to centre -->
+  <g stroke="#1e8449" stroke-width="1.5" fill="none" marker-end="url(#ar)">
+    <line x1="172" y1="39" x2="210" y2="112"/>
+    <line x1="172" y1="75" x2="210" y2="118"/>
+    <line x1="172" y1="111" x2="210" y2="124"/>
+    <line x1="172" y1="147" x2="210" y2="130"/>
+    <line x1="172" y1="183" x2="210" y2="136"/>
+    <line x1="172" y1="224" x2="210" y2="142"/>
+  </g>
+
+  <!-- centre: aldehydes and ketones -->
+  <rect x="212" y="104" width="96" height="48" rx="6" stroke="#c0392b" stroke-width="2" fill="#fdf2e9"/>
+  <text x="260" y="124" font-size="12" text-anchor="middle" font-weight="bold" fill="#c0392b">Aldehydes</text>
+  <text x="260" y="140" font-size="12" text-anchor="middle" font-weight="bold" fill="#c0392b">and ketones</text>
+
+  <!-- products of carbonyl compounds (above and below centre) -->
+  <g stroke="#555" stroke-width="1" fill="#f7f7f7">
+    <rect x="196" y="24" width="128" height="40" rx="4"/>
+    <rect x="196" y="190" width="128" height="54" rx="4"/>
+  </g>
+  <g font-size="10" fill="#222" text-anchor="middle">
+    <text x="260" y="37">Alcohols: NaBH₄, LiAlH₄</text>
+    <text x="260" y="49">Alkanes: Zn–Hg/HCl;</text>
+    <text x="260" y="60">NH₂NH₂, KOH (W–K)</text>
+    <text x="260" y="203">HCN, NaHSO₃, R′OH/H⁺,</text>
+    <text x="260" y="215">H₂N–Z; aldol (α-H);</text>
+    <text x="260" y="227">Cannizzaro (no α-H);</text>
+    <text x="260" y="239">NaOI → CHI₃ (CH₃CO–)</text>
+  </g>
+  <g stroke="#1e8449" stroke-width="1.5" fill="none" marker-end="url(#ar)">
+    <line x1="260" y1="104" x2="260" y2="66"/>
+    <line x1="260" y1="152" x2="260" y2="188"/>
+  </g>
+
+  <!-- arrow to acids -->
+  <line x1="308" y1="128" x2="354" y2="128" stroke="#1e8449" stroke-width="1.5" marker-end="url(#ar)"/>
+  <text x="331" y="122" font-size="10" text-anchor="middle" fill="#1e8449">[O]</text>
+  <text x="331" y="140" font-size="8" text-anchor="middle" fill="#1e8449">Tollens'</text>
+  <text x="331" y="150" font-size="8" text-anchor="middle" fill="#1e8449">KMnO₄</text>
+
+  <!-- acids -->
+  <rect x="356" y="104" width="88" height="48" rx="6" stroke="#c0392b" stroke-width="2" fill="#fdf2e9"/>
+  <text x="400" y="124" font-size="12" text-anchor="middle" font-weight="bold" fill="#c0392b">Carboxylic</text>
+  <text x="400" y="140" font-size="12" text-anchor="middle" font-weight="bold" fill="#c0392b">acids</text>
+
+  <!-- other routes to acids (top right) -->
+  <rect x="340" y="24" width="176" height="54" rx="4" stroke="#1f5fa8" stroke-width="1.2" fill="#eef4fb"/>
+  <g font-size="10" fill="#222">
+    <text x="346" y="37">RCN or RCONH₂ + H₃O⁺</text>
+    <text x="346" y="49">RMgX + CO₂, then H₃O⁺</text>
+    <text x="346" y="61">ArCH₂R + KMnO₄/KOH, H₃O⁺</text>
+    <text x="346" y="73">RCOOR′, RCOCl, (RCO)₂O + H₂O</text>
+  </g>
+  <line x1="420" y1="78" x2="408" y2="102" stroke="#1e8449" stroke-width="1.5" marker-end="url(#ar)"/>
+
+  <!-- reactions of acids (bottom right) -->
+  <rect x="340" y="170" width="176" height="74" rx="4" stroke="#555" stroke-width="1" fill="#f7f7f7"/>
+  <g font-size="10" fill="#222">
+    <text x="346" y="183">RCOCl: SOCl₂, PCl₅, PCl₃</text>
+    <text x="346" y="195">Ester: R′OH, conc. H₂SO₄</text>
+    <text x="346" y="207">Amide: NH₃, heat; (RCO)₂O: P₂O₅</text>
+    <text x="346" y="219">RCH₂OH: LiAlH₄ or B₂H₆</text>
+    <text x="346" y="231">R–H: NaOH/CaO; R–R: Kolbe</text>
+    <text x="346" y="243">α-Halo acid: X₂/red P (HVZ)</text>
+  </g>
+  <line x1="400" y1="152" x2="410" y2="168" stroke="#1e8449" stroke-width="1.5" marker-end="url(#ar)"/>
+</svg>

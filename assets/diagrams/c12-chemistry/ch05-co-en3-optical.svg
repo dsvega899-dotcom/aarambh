@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="260" y="20" font-size="14" text-anchor="middle" font-weight="bold" fill="#222">Optical isomers (enantiomers) of [Co(en)₃]³⁺</text>
+  <line x1="260" y1="34" x2="260" y2="222" stroke="#7f8c8d" stroke-width="2" stroke-dasharray="8,5"/>
+  <text x="260" y="236" font-size="11" text-anchor="middle" fill="#555">mirror</text>
+  <line x1="130" y1="47" x2="80" y2="147" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="130" y1="47" x2="202" y2="147" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="130" y1="47" x2="180" y2="103" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="130" y1="47" x2="58" y2="103" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="130" y1="203" x2="80" y2="147" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="130" y1="203" x2="202" y2="147" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="130" y1="203" x2="180" y2="103" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="130" y1="203" x2="58" y2="103" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="80" y1="147" x2="202" y2="147" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="202" y1="147" x2="180" y2="103" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="180" y1="103" x2="58" y2="103" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="58" y1="103" x2="80" y2="147" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="130.0" y1="113.0" x2="130.0" y2="61.0" stroke="#222" stroke-width="2"/>
+  <line x1="130.0" y1="137.0" x2="130.0" y2="189.0" stroke="#222" stroke-width="2"/>
+  <line x1="119.0" y1="129.8" x2="92.8" y2="141.4" stroke="#222" stroke-width="2"/>
+  <line x1="141.5" y1="128.5" x2="188.6" y2="142.9" stroke="#222" stroke-width="2"/>
+  <line x1="141.0" y1="120.2" x2="167.2" y2="108.6" stroke="#222" stroke-width="2"/>
+  <line x1="118.5" y1="121.5" x2="71.4" y2="107.1" stroke="#222" stroke-width="2"/>
+  <text x="130" y="130" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">Co</text>
+  <path d="M130,47 Q85.0,74.6 80,147" fill="none" stroke="#8e44ad" stroke-width="3"/>
+  <text x="89.0" y="83.1" font-size="11" font-weight="bold" text-anchor="middle" fill="#8e44ad">en</text>
+  <path d="M202,147 Q221.0,125.0 180,103" fill="none" stroke="#8e44ad" stroke-width="3"/>
+  <text x="215.0" y="129.0" font-size="11" font-weight="bold" text-anchor="middle" fill="#8e44ad">en</text>
+  <path d="M130,203 Q70.3,171.4 58,103" fill="none" stroke="#8e44ad" stroke-width="3"/>
+  <text x="75.1" y="171.7" font-size="11" font-weight="bold" text-anchor="middle" fill="#8e44ad">en</text>
+  <circle cx="130" cy="47" r="5" fill="#1f5fa8"/>
+  <circle cx="130" cy="203" r="5" fill="#1f5fa8"/>
+  <circle cx="80" cy="147" r="5" fill="#1f5fa8"/>
+  <circle cx="202" cy="147" r="5" fill="#1f5fa8"/>
+  <circle cx="180" cy="103" r="5" fill="#1f5fa8"/>
+  <circle cx="58" cy="103" r="5" fill="#1f5fa8"/>
+  <text x="130" y="236" font-size="13" text-anchor="middle" font-weight="bold" fill="#222">d-isomer</text>
+  <line x1="390" y1="47" x2="340" y2="147" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="390" y1="47" x2="462" y2="147" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="390" y1="47" x2="440" y2="103" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="390" y1="47" x2="318" y2="103" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="390" y1="203" x2="340" y2="147" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="390" y1="203" x2="462" y2="147" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="390" y1="203" x2="440" y2="103" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="390" y1="203" x2="318" y2="103" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="340" y1="147" x2="462" y2="147" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="462" y1="147" x2="440" y2="103" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="440" y1="103" x2="318" y2="103" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="318" y1="103" x2="340" y2="147" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="390.0" y1="113.0" x2="390.0" y2="61.0" stroke="#222" stroke-width="2"/>
+  <line x1="390.0" y1="137.0" x2="390.0" y2="189.0" stroke="#222" stroke-width="2"/>
+  <line x1="379.0" y1="129.8" x2="352.8" y2="141.4" stroke="#222" stroke-width="2"/>
+  <line x1="401.5" y1="128.5" x2="448.6" y2="142.9" stroke="#222" stroke-width="2"/>
+  <line x1="401.0" y1="120.2" x2="427.2" y2="108.6" stroke="#222" stroke-width="2"/>
+  <line x1="378.5" y1="121.5" x2="331.4" y2="107.1" stroke="#222" stroke-width="2"/>
+  <text x="390" y="130" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">Co</text>
+  <path d="M390,47 Q449.7,78.6 462,147" fill="none" stroke="#8e44ad" stroke-width="3"/>
+  <text x="444.9" y="86.3" font-size="11" font-weight="bold" text-anchor="middle" fill="#8e44ad">en</text>
+  <path d="M340,147 Q299.0,125.0 318,103" fill="none" stroke="#8e44ad" stroke-width="3"/>
+  <text x="305.0" y="129.0" font-size="11" font-weight="bold" text-anchor="middle" fill="#8e44ad">en</text>
+  <path d="M390,203 Q435.0,175.4 440,103" fill="none" stroke="#8e44ad" stroke-width="3"/>
+  <text x="431.0" y="174.9" font-size="11" font-weight="bold" text-anchor="middle" fill="#8e44ad">en</text>
+  <circle cx="390" cy="47" r="5" fill="#1f5fa8"/>
+  <circle cx="390" cy="203" r="5" fill="#1f5fa8"/>
+  <circle cx="340" cy="147" r="5" fill="#1f5fa8"/>
+  <circle cx="462" cy="147" r="5" fill="#1f5fa8"/>
+  <circle cx="440" cy="103" r="5" fill="#1f5fa8"/>
+  <circle cx="318" cy="103" r="5" fill="#1f5fa8"/>
+  <text x="390" y="236" font-size="13" text-anchor="middle" font-weight="bold" fill="#222">l-isomer</text>
+  <text x="260" y="254" font-size="11" text-anchor="middle" fill="#555">Blue dots = donor N atoms; each en spans two cis positions. Non-superimposable mirror images.</text>
+</svg>

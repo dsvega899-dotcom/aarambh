@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ax" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <marker id="ar" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#1e8449"/>
+    </marker>
+    <marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#c0392b"/>
+    </marker>
+    <marker id="arb" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#1f5fa8"/>
+    </marker>
+    <marker id="arbs" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+      <path d="M10,0 L0,4 L10,8 z" fill="#1f5fa8"/>
+    </marker>
+    <marker id="arrs" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+      <path d="M10,0 L0,4 L10,8 z" fill="#c0392b"/>
+    </marker>
+    <marker id="ars" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+      <path d="M10,0 L0,4 L10,8 z" fill="#1e8449"/>
+    </marker>
+  </defs>
+  <line x1="70" y1="220" x2="470" y2="220" stroke="#222" stroke-width="1.5" marker-end="url(#ax)"/>
+  <line x1="70" y1="220" x2="70" y2="40" stroke="#222" stroke-width="1.5" marker-end="url(#ax)"/>
+  <text x="466" y="238" font-size="12" text-anchor="end" fill="#222">Time, t</text>
+  <text x="62" y="44" font-size="12" text-anchor="end" fill="#222">[R]</text>
+  <polyline points="70.0,60.0 74.1,63.5 78.2,67.0 82.3,70.3 86.4,73.6 90.6,76.8 94.7,80.0 98.8,83.0 102.9,86.1 107.0,89.0 111.1,91.9 115.2,94.7 119.3,97.5 123.4,100.1 127.6,102.8 131.7,105.4 135.8,107.9 139.9,110.3 144.0,112.7 148.1,115.1 152.2,117.4 156.3,119.7 160.4,121.9 164.6,124.0 168.7,126.1 172.8,128.2 176.9,130.2 181.0,132.2 185.1,134.1 189.2,136.0 193.3,137.9 197.4,139.7 201.6,141.4 205.7,143.2 209.8,144.8 213.9,146.5 218.0,148.1 222.1,149.7 226.2,151.2 230.3,152.7 234.4,154.2 238.6,155.7 242.7,157.1 246.8,158.5 250.9,159.8 255.0,161.1 259.1,162.4 263.2,163.7 267.3,164.9 271.4,166.1 275.6,167.3 279.7,168.5 283.8,169.6 287.9,170.7 292.0,171.8 296.1,172.9 300.2,173.9 304.3,174.9 308.4,175.9 312.6,176.9 316.7,177.8 320.8,178.8 324.9,179.7 329.0,180.5 333.1,181.4 337.2,182.3 341.3,183.1 345.4,183.9 349.6,184.7 353.7,185.5 357.8,186.2 361.9,187.0 366.0,187.7 370.1,188.4 374.2,189.1 378.3,189.8 382.4,190.4 386.6,191.1 390.7,191.7 394.8,192.4 398.9,193.0 403.0,193.6 407.1,194.1 411.2,194.7 415.3,195.3 419.4,195.8 423.6,196.3 427.7,196.9 431.8,197.4 435.9,197.9 440.0,198.3" fill="none" stroke="#1f5fa8" stroke-width="2.5"/>
+  <line x1="131.7" y1="105.4" x2="316.7" y2="177.8" stroke="#c0392b" stroke-width="2" stroke-dasharray="6,4"/>
+  <circle cx="131.7" cy="105.4" r="4" fill="#c0392b"/>
+  <line x1="131.7" y1="105.4" x2="131.7" y2="220" stroke="#999" stroke-width="1" stroke-dasharray="3,3"/>
+  <circle cx="316.7" cy="177.8" r="4" fill="#c0392b"/>
+  <line x1="316.7" y1="177.8" x2="316.7" y2="220" stroke="#999" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="131.66666666666666" y="236" font-size="12" text-anchor="middle" fill="#222">t₁</text>
+  <text x="316.66666666666663" y="236" font-size="12" text-anchor="middle" fill="#222">t₂</text>
+  <text x="123.66666666666666" y="97.35499030819372" font-size="12" text-anchor="end" fill="#222">[R]₁</text>
+  <text x="322.66666666666663" y="167.82445790148373" font-size="12" text-anchor="start" fill="#222">[R]₂</text>
+  <line x1="119.3" y1="108.9" x2="320.8" y2="189.0" stroke="#1e8449" stroke-width="2"/>
+  <circle cx="213.9" cy="146.5" r="4" fill="#1e8449"/>
+  <text x="330" y="60" font-size="12" text-anchor="start" fill="#c0392b">Average rate (slope of chord, red)</text>
+  <text x="330" y="76" font-size="12" text-anchor="start" fill="#c0392b">= −([R]₂ − [R]₁)/(t₂ − t₁)</text>
+  <text x="330" y="100" font-size="12" text-anchor="start" fill="#1e8449">Instantaneous rate at t (slope</text>
+  <text x="330" y="116" font-size="12" text-anchor="start" fill="#1e8449">of tangent, green) = −d[R]/dt</text>
+  <text x="260" y="20" font-size="14" text-anchor="middle" fill="#222" font-weight="bold">Reactant concentration falls with time</text>
+</svg>

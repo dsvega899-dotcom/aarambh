@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="287" y="20" font-size="13" text-anchor="middle" font-weight="bold" fill="#222">Lanthanoid contraction: radius of Ln³⁺ ions, La (57) → Lu (71)</text>
+  <line x1="70" y1="205.0" x2="505" y2="205.0" stroke="#e5e5e5" stroke-width="1"/>
+  <text x="64" y="209.0" font-size="10" text-anchor="end" fill="#555">80</text>
+  <line x1="70" y1="176.7" x2="505" y2="176.7" stroke="#e5e5e5" stroke-width="1"/>
+  <text x="64" y="180.7" font-size="10" text-anchor="end" fill="#555">85</text>
+  <line x1="70" y1="148.3" x2="505" y2="148.3" stroke="#e5e5e5" stroke-width="1"/>
+  <text x="64" y="152.3" font-size="10" text-anchor="end" fill="#555">90</text>
+  <line x1="70" y1="120.0" x2="505" y2="120.0" stroke="#e5e5e5" stroke-width="1"/>
+  <text x="64" y="124.0" font-size="10" text-anchor="end" fill="#555">95</text>
+  <line x1="70" y1="91.7" x2="505" y2="91.7" stroke="#e5e5e5" stroke-width="1"/>
+  <text x="64" y="95.7" font-size="10" text-anchor="end" fill="#555">100</text>
+  <line x1="70" y1="63.3" x2="505" y2="63.3" stroke="#e5e5e5" stroke-width="1"/>
+  <text x="64" y="67.3" font-size="10" text-anchor="end" fill="#555">105</text>
+  <line x1="70" y1="35.0" x2="505" y2="35.0" stroke="#e5e5e5" stroke-width="1"/>
+  <text x="64" y="39.0" font-size="10" text-anchor="end" fill="#555">110</text>
+  <line x1="70" y1="30" x2="70" y2="205" stroke="#222" stroke-width="1.5"/>
+  <line x1="70" y1="205" x2="505" y2="205" stroke="#222" stroke-width="1.5"/>
+  <text x="22" y="120.0" font-size="11" text-anchor="middle" fill="#222" transform="rotate(-90 22 120.0)">radius of Ln³⁺ / pm</text>
+  <polyline points="85.0,57.7 113.9,74.7 142.9,86.0 171.8,97.3 200.7,103.0 229.6,114.3 258.6,120.0 287.5,125.7 316.4,137.0 345.4,142.7 374.3,154.0 403.2,159.7 432.1,165.3 461.1,171.0 490.0,176.7" fill="none" stroke="#1f5fa8" stroke-width="2"/>
+  <circle cx="85.0" cy="57.7" r="3.5" fill="#1f5fa8"/>
+  <text x="85.0" y="219" font-size="10" text-anchor="middle" fill="#222">La</text>
+  <circle cx="113.9" cy="74.7" r="3.5" fill="#1f5fa8"/>
+  <text x="113.9" y="219" font-size="10" text-anchor="middle" fill="#222">Ce</text>
+  <circle cx="142.9" cy="86.0" r="3.5" fill="#1f5fa8"/>
+  <text x="142.9" y="219" font-size="10" text-anchor="middle" fill="#222">Pr</text>
+  <circle cx="171.8" cy="97.3" r="3.5" fill="#1f5fa8"/>
+  <text x="171.8" y="219" font-size="10" text-anchor="middle" fill="#222">Nd</text>
+  <circle cx="200.7" cy="103.0" r="3.5" fill="#1f5fa8"/>
+  <text x="200.7" y="219" font-size="10" text-anchor="middle" fill="#222">Pm</text>
+  <circle cx="229.6" cy="114.3" r="3.5" fill="#1f5fa8"/>
+  <text x="229.6" y="219" font-size="10" text-anchor="middle" fill="#222">Sm</text>
+  <circle cx="258.6" cy="120.0" r="3.5" fill="#1f5fa8"/>
+  <text x="258.6" y="219" font-size="10" text-anchor="middle" fill="#222">Eu</text>
+  <circle cx="287.5" cy="125.7" r="3.5" fill="#1f5fa8"/>
+  <text x="287.5" y="219" font-size="10" text-anchor="middle" fill="#222">Gd</text>
+  <circle cx="316.4" cy="137.0" r="3.5" fill="#1f5fa8"/>
+  <text x="316.4" y="219" font-size="10" text-anchor="middle" fill="#222">Tb</text>
+  <circle cx="345.4" cy="142.7" r="3.5" fill="#1f5fa8"/>
+  <text x="345.4" y="219" font-size="10" text-anchor="middle" fill="#222">Dy</text>
+  <circle cx="374.3" cy="154.0" r="3.5" fill="#1f5fa8"/>
+  <text x="374.3" y="219" font-size="10" text-anchor="middle" fill="#222">Ho</text>
+  <circle cx="403.2" cy="159.7" r="3.5" fill="#1f5fa8"/>
+  <text x="403.2" y="219" font-size="10" text-anchor="middle" fill="#222">Er</text>
+  <circle cx="432.1" cy="165.3" r="3.5" fill="#1f5fa8"/>
+  <text x="432.1" y="219" font-size="10" text-anchor="middle" fill="#222">Tm</text>
+  <circle cx="461.1" cy="171.0" r="3.5" fill="#1f5fa8"/>
+  <text x="461.1" y="219" font-size="10" text-anchor="middle" fill="#222">Yb</text>
+  <circle cx="490.0" cy="176.7" r="3.5" fill="#1f5fa8"/>
+  <text x="490.0" y="219" font-size="10" text-anchor="middle" fill="#222">Lu</text>
+  <text x="89.0" y="50.7" font-size="10" fill="#222">106</text>
+  <text x="490.0" y="168.7" font-size="10" text-anchor="middle" fill="#222">85</text>
+  <text x="287" y="237" font-size="10" text-anchor="middle" fill="#555">Steady fall as 4f fills: a 4f electron shields the others poorly, so the effective nuclear charge keeps rising.</text>
+  <text x="287" y="251" font-size="10" text-anchor="middle" fill="#555">Total fall ≈ 21 pm over 14 elements (values in pm, approximate).</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ax" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <marker id="ar" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#1e8449"/>
+    </marker>
+    <marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#c0392b"/>
+    </marker>
+    <marker id="arb" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#1f5fa8"/>
+    </marker>
+    <marker id="arbs" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+      <path d="M10,0 L0,4 L10,8 z" fill="#1f5fa8"/>
+    </marker>
+    <marker id="arrs" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+      <path d="M10,0 L0,4 L10,8 z" fill="#c0392b"/>
+    </marker>
+    <marker id="ars" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+      <path d="M10,0 L0,4 L10,8 z" fill="#1e8449"/>
+    </marker>
+  </defs>
+  <line x1="262" y1="30" x2="262" y2="250" stroke="#cccccc" stroke-width="1"/>
+  <text x="135" y="22" font-size="14" text-anchor="middle" fill="#222" font-weight="bold">(a) Zero order</text>
+  <text x="392" y="22" font-size="14" text-anchor="middle" fill="#222" font-weight="bold">(b) First order</text>
+  <line x1="50" y1="215" x2="240" y2="215" stroke="#222" stroke-width="1.5" marker-end="url(#ax)"/>
+  <line x1="50" y1="215" x2="50" y2="50" stroke="#222" stroke-width="1.5" marker-end="url(#ax)"/>
+  <text x="236" y="233" font-size="12" text-anchor="end" fill="#222">t</text>
+  <text x="42" y="54" font-size="12" text-anchor="end" fill="#222">[R]</text>
+  <polyline points="50.0,70.0 190.0,215.0" fill="none" stroke="#1f5fa8" stroke-width="2.5"/>
+  <text x="44" y="74" font-size="11" text-anchor="end" fill="#222">[R]₀</text>
+  <text x="133.0" y="143.75" font-size="12" text-anchor="start" fill="#c0392b">slope = −k</text>
+  <text x="120.0" y="142.5" font-size="12" text-anchor="middle" fill="#222"></text>
+  <line x1="120.0" y1="142.5" x2="120.0" y2="215" stroke="#999" stroke-dasharray="3,3"/>
+  <line x1="50" y1="142.5" x2="120.0" y2="142.5" stroke="#999" stroke-dasharray="3,3"/>
+  <text x="44" y="146.5" font-size="11" text-anchor="end" fill="#222">[R]₀/2</text>
+  <text x="120.0" y="229" font-size="11" text-anchor="middle" fill="#222">t½</text>
+  <text x="190" y="229" font-size="11" text-anchor="middle" fill="#222">[R]₀/k</text>
+  <text x="150" y="248" font-size="12" text-anchor="middle" fill="#1f5fa8">[R] = [R]₀ − kt (straight line)</text>
+  <line x1="310" y1="215" x2="500" y2="215" stroke="#222" stroke-width="1.5" marker-end="url(#ax)"/>
+  <line x1="310" y1="215" x2="310" y2="50" stroke="#222" stroke-width="1.5" marker-end="url(#ax)"/>
+  <text x="496" y="233" font-size="12" text-anchor="end" fill="#222">t</text>
+  <text x="302" y="54" font-size="12" text-anchor="end" fill="#222">[R]</text>
+  <polyline points="310.0,70.0 310.9,72.0 311.7,74.0 312.6,75.9 313.4,77.8 314.2,79.7 315.1,81.6 315.9,83.4 316.8,85.2 317.6,87.0 318.5,88.8 319.4,90.5 320.2,92.2 321.1,93.9 321.9,95.6 322.8,97.2 323.6,98.8 324.4,100.4 325.3,102.0 326.1,103.6 327.0,105.1 327.9,106.6 328.7,108.1 329.6,109.6 330.4,111.0 331.2,112.5 332.1,113.9 332.9,115.3 333.8,116.6 334.6,118.0 335.5,119.3 336.4,120.7 337.2,122.0 338.1,123.2 338.9,124.5 339.8,125.7 340.6,127.0 341.4,128.2 342.3,129.4 343.1,130.6 344.0,131.7 344.9,132.9 345.7,134.0 346.6,135.1 347.4,136.2 348.2,137.3 349.1,138.4 349.9,139.4 350.8,140.5 351.6,141.5 352.5,142.5 353.4,143.5 354.2,144.5 355.1,145.5 355.9,146.4 356.8,147.4 357.6,148.3 358.4,149.2 359.3,150.1 360.1,151.0 361.0,151.9 361.9,152.8 362.7,153.6 363.6,154.5 364.4,155.3 365.2,156.1 366.1,156.9 366.9,157.7 367.8,158.5 368.6,159.3 369.5,160.1 370.4,160.8 371.2,161.6 372.1,162.3 372.9,163.0 373.8,163.7 374.6,164.4 375.4,165.1 376.3,165.8 377.1,166.5 378.0,167.2 378.9,167.8 379.7,168.5 380.6,169.1 381.4,169.7 382.2,170.4 383.1,171.0 383.9,171.6 384.8,172.2 385.6,172.8 386.5,173.4 387.4,173.9 388.2,174.5 389.1,175.1 389.9,175.6 390.8,176.1 391.6,176.7 392.4,177.2 393.3,177.7 394.1,178.2 395.0,178.8 395.9,179.2 396.7,179.7 397.6,180.2 398.4,180.7 399.2,181.2 400.1,181.6 400.9,182.1 401.8,182.6 402.6,183.0 403.5,183.4 404.4,183.9 405.2,184.3 406.1,184.7 406.9,185.1 407.8,185.6 408.6,186.0 409.4,186.4 410.3,186.8 411.1,187.1 412.0,187.5 412.9,187.9 413.7,188.3 414.6,188.6 415.4,189.0 416.2,189.4 417.1,189.7 417.9,190.1 418.8,190.4 419.6,190.8 420.5,191.1 421.4,191.4 422.2,191.7 423.1,192.1 423.9,192.4 424.8,192.7 425.6,193.0 426.4,193.3 427.3,193.6 428.1,193.9 429.0,194.2 429.9,194.5 430.7,194.7 431.6,195.0 432.4,195.3 433.2,195.6 434.1,195.8 434.9,196.1 435.8,196.4 436.6,196.6 437.5,196.9 438.4,197.1 439.2,197.4 440.1,197.6 440.9,197.9 441.8,198.1 442.6,198.3 443.5,198.6 444.3,198.8 445.1,199.0 446.0,199.2 446.9,199.4 447.7,199.7 448.5,199.9 449.4,200.1 450.2,200.3 451.1,200.5 451.9,200.7 452.8,200.9 453.6,201.1 454.5,201.3 455.4,201.5 456.2,201.6 457.1,201.8 457.9,202.0 458.8,202.2 459.6,202.4 460.4,202.5 461.3,202.7 462.1,202.9 463.0,203.0 463.9,203.2 464.7,203.4 465.6,203.5 466.4,203.7 467.2,203.8 468.1,204.0 469.0,204.1 469.8,204.3 470.6,204.4 471.5,204.6 472.4,204.7 473.2,204.9 474.0,205.0 474.9,205.2 475.8,205.3 476.6,205.4 477.4,205.6 478.3,205.7 479.1,205.8 480.0,205.9" fill="none" stroke="#1f5fa8" stroke-width="2.5"/>
+  <text x="304" y="74" font-size="11" text-anchor="end" fill="#222">[R]₀</text>
+  <line x1="352.5" y1="142.5" x2="352.5" y2="215" stroke="#999" stroke-dasharray="3,3"/>
+  <line x1="310" y1="142.5" x2="352.5" y2="142.5" stroke="#999" stroke-dasharray="3,3"/>
+  <circle cx="352.5" cy="142.5" r="3.5" fill="#c0392b"/>
+  <line x1="395.0" y1="178.8" x2="395.0" y2="215" stroke="#999" stroke-dasharray="3,3"/>
+  <line x1="310" y1="178.8" x2="395.0" y2="178.8" stroke="#999" stroke-dasharray="3,3"/>
+  <circle cx="395.0" cy="178.8" r="3.5" fill="#c0392b"/>
+  <line x1="437.5" y1="196.9" x2="437.5" y2="215" stroke="#999" stroke-dasharray="3,3"/>
+  <line x1="310" y1="196.9" x2="437.5" y2="196.9" stroke="#999" stroke-dasharray="3,3"/>
+  <circle cx="437.5" cy="196.9" r="3.5" fill="#c0392b"/>
+  <text x="304" y="146.5" font-size="11" text-anchor="end" fill="#222">[R]₀/2</text>
+  <text x="304" y="182.75" font-size="11" text-anchor="end" fill="#222">[R]₀/4</text>
+  <text x="304" y="202.875" font-size="11" text-anchor="end" fill="#222">[R]₀/8</text>
+  <text x="352.5" y="229" font-size="11" text-anchor="middle" fill="#222">t½</text>
+  <text x="395.0" y="229" font-size="11" text-anchor="middle" fill="#222">2t½</text>
+  <text x="437.5" y="229" font-size="11" text-anchor="middle" fill="#222">3t½</text>
+  <text x="420" y="95" font-size="11" text-anchor="start" fill="#c0392b">equal half-lives:</text>
+  <text x="420" y="109" font-size="11" text-anchor="start" fill="#c0392b">t½ = 0.693/k</text>
+  <text x="400" y="248" font-size="12" text-anchor="middle" fill="#1f5fa8">[R] = [R]₀ e⁻ᵏᵗ (exponential decay)</text>
+</svg>

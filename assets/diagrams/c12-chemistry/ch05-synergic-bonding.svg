@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ag" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#1e8449"/>
+    </marker>
+    <marker id="ar" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#c0392b"/>
+    </marker>
+  </defs>
+  <line x1="260" y1="30" x2="260" y2="228" stroke="#cccccc" stroke-width="1"/>
+  <!-- (a) sigma donation -->
+  <text x="130" y="22" font-size="14" text-anchor="middle" font-weight="bold" fill="#222">(a) σ bond: M ← :C≡O</text>
+  <!-- empty metal hybrid orbital (lobe pointing right) -->
+  <ellipse cx="78" cy="120" rx="34" ry="18" fill="none" stroke="#1f5fa8" stroke-width="2" stroke-dasharray="5,3"/>
+  <circle cx="44" cy="120" r="5" fill="#222"/>
+  <text x="44" y="150" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">M</text>
+  <text x="74" y="84" font-size="11" text-anchor="middle" fill="#1f5fa8">vacant metal</text>
+  <text x="74" y="97" font-size="11" text-anchor="middle" fill="#1f5fa8">orbital</text>
+  <!-- filled lone pair lobe on C pointing left -->
+  <ellipse cx="146" cy="120" rx="30" ry="16" fill="#d5e8d4" stroke="#1e8449" stroke-width="2"/>
+  <circle cx="140" cy="120" r="2.5" fill="#222"/><circle cx="150" cy="120" r="2.5" fill="#222"/>
+  <text x="188" y="125" font-size="15" font-weight="bold" fill="#222">C</text>
+  <line x1="202" y1="116" x2="222" y2="116" stroke="#222" stroke-width="1.5"/>
+  <line x1="202" y1="120" x2="222" y2="120" stroke="#222" stroke-width="1.5"/>
+  <line x1="202" y1="124" x2="222" y2="124" stroke="#222" stroke-width="1.5"/>
+  <text x="226" y="125" font-size="15" font-weight="bold" fill="#222">O</text>
+  <line x1="150" y1="160" x2="92" y2="160" stroke="#1e8449" stroke-width="2.5" marker-end="url(#ag)"/>
+  <text x="130" y="180" font-size="12" text-anchor="middle" fill="#1e8449">lone pair on C donated to metal</text>
+  <text x="130" y="196" font-size="12" text-anchor="middle" fill="#1e8449">(CO acts as a Lewis base)</text>
+  <!-- (b) pi back donation -->
+  <text x="390" y="22" font-size="14" text-anchor="middle" font-weight="bold" fill="#222">(b) π bond: M → CO (back-donation)</text>
+  <!-- metal d orbital: 4 lobes, filled ones shaded -->
+  <g stroke="#1f5fa8" stroke-width="2">
+    <ellipse cx="312" cy="98" rx="11" ry="20" transform="rotate(45 312 98)" fill="#d6e4f5"/>
+    <ellipse cx="312" cy="142" rx="11" ry="20" transform="rotate(-45 312 142)" fill="#ffffff"/>
+    <ellipse cx="268" cy="142" rx="11" ry="20" transform="rotate(45 268 142)" fill="#d6e4f5"/>
+    <ellipse cx="268" cy="98" rx="11" ry="20" transform="rotate(-45 268 98)" fill="#ffffff"/>
+  </g>
+  <circle cx="290" cy="120" r="5" fill="#222"/>
+  <text x="290" y="182" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">M</text>
+  <text x="290" y="64" font-size="11" text-anchor="middle" fill="#1f5fa8">filled d orbital (dπ)</text>
+  <!-- CO pi* : lobes above/below C and O, opposite phase on C and O -->
+  <line x1="384" y1="120" x2="448" y2="120" stroke="#222" stroke-width="2"/>
+  <circle cx="384" cy="120" r="4" fill="#222"/><circle cx="448" cy="120" r="4" fill="#222"/>
+  <g stroke="#c0392b" stroke-width="2">
+    <ellipse cx="384" cy="98" rx="10" ry="18" fill="#f5d5d0"/>
+    <ellipse cx="384" cy="142" rx="10" ry="18" fill="#ffffff"/>
+    <ellipse cx="448" cy="102" rx="8" ry="14" fill="#ffffff"/>
+    <ellipse cx="448" cy="138" rx="8" ry="14" fill="#f5d5d0"/>
+  </g>
+  <text x="384" y="180" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">C</text>
+  <text x="448" y="180" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">O</text>
+  <text x="416" y="66" font-size="11" text-anchor="middle" fill="#c0392b">vacant π* orbital of CO</text>
+  <line x1="330" y1="202" x2="410" y2="202" stroke="#c0392b" stroke-width="2.5" marker-end="url(#ar)"/>
+  <text x="370" y="218" font-size="12" text-anchor="middle" fill="#c0392b">metal d electrons pushed into π* of CO</text>
+  <text x="260" y="240" font-size="11" text-anchor="middle" fill="#222">Synergic effect: σ donation makes M electron-rich, which strengthens π back-donation;</text>
+  <text x="260" y="254" font-size="11" text-anchor="middle" fill="#222">back-donation removes that charge from M, which strengthens σ donation. M–C bond becomes stronger.</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <polygon points="70.0,68.0 90.8,80.0 90.8,104.0 70.0,116.0 49.2,104.0 49.2,80.0" fill="none" stroke="#222" stroke-width="2"/>
+  <line x1="72.4" y1="74.7" x2="83.8" y2="81.2" stroke="#222" stroke-width="2"/>
+  <line x1="83.8" y1="102.8" x2="72.4" y2="109.3" stroke="#222" stroke-width="2"/>
+  <line x1="53.8" y1="98.6" x2="53.8" y2="85.4" stroke="#222" stroke-width="2"/>
+  <line x1="70" y1="68" x2="70" y2="52" stroke="#222" stroke-width="2"/>
+  <text x="70" y="49" font-size="13" text-anchor="middle" fill="#222">NH₂</text>
+  <circle cx="66" cy="33" r="1.8" fill="#1f5fa8"/><circle cx="74" cy="33" r="1.8" fill="#1f5fa8"/>
+  <text x="70" y="136" font-size="13" text-anchor="middle" font-weight="bold" fill="#222">I</text>
+  <polygon points="210.0,68.0 230.8,80.0 230.8,104.0 210.0,116.0 189.2,104.0 189.2,80.0" fill="none" stroke="#222" stroke-width="2"/>
+  <line x1="226.2" y1="85.4" x2="226.2" y2="98.6" stroke="#222" stroke-width="2"/>
+  <line x1="207.6" y1="109.3" x2="196.2" y2="102.8" stroke="#222" stroke-width="2"/>
+  <line x1="196.2" y1="81.2" x2="207.6" y2="74.7" stroke="#222" stroke-width="2"/>
+  <line x1="210" y1="68" x2="210" y2="52" stroke="#222" stroke-width="2"/>
+  <text x="210" y="49" font-size="13" text-anchor="middle" fill="#222">NH₂</text>
+  <circle cx="206" cy="33" r="1.8" fill="#1f5fa8"/><circle cx="214" cy="33" r="1.8" fill="#1f5fa8"/>
+  <text x="210" y="136" font-size="13" text-anchor="middle" font-weight="bold" fill="#222">II</text>
+  <polygon points="350.0,68.0 370.8,80.0 370.8,104.0 350.0,116.0 329.2,104.0 329.2,80.0" fill="none" stroke="#222" stroke-width="2"/>
+  <line x1="363.8" y1="102.8" x2="352.4" y2="109.3" stroke="#222" stroke-width="2"/>
+  <line x1="333.8" y1="98.6" x2="333.8" y2="85.4" stroke="#222" stroke-width="2"/>
+  <line x1="347" y1="68" x2="347" y2="52" stroke="#222" stroke-width="2"/>
+  <line x1="353" y1="68" x2="353" y2="52" stroke="#222" stroke-width="2"/>
+  <text x="350" y="49" font-size="13" text-anchor="middle" fill="#222"><tspan fill="#c0392b" font-weight="bold">⁺</tspan>NH₂</text>
+  <text x="380.1" y="79.6" font-size="16" text-anchor="middle" font-weight="bold" fill="#1f5fa8">−</text>
+  <text x="350" y="136" font-size="13" text-anchor="middle" font-weight="bold" fill="#222">III (ortho −)</text>
+  <polygon points="140.0,172.0 160.8,184.0 160.8,208.0 140.0,220.0 119.2,208.0 119.2,184.0" fill="none" stroke="#222" stroke-width="2"/>
+  <line x1="156.2" y1="189.4" x2="156.2" y2="202.6" stroke="#222" stroke-width="2"/>
+  <line x1="123.8" y1="202.6" x2="123.8" y2="189.4" stroke="#222" stroke-width="2"/>
+  <line x1="137" y1="172" x2="137" y2="156" stroke="#222" stroke-width="2"/>
+  <line x1="143" y1="172" x2="143" y2="156" stroke="#222" stroke-width="2"/>
+  <text x="140" y="153" font-size="13" text-anchor="middle" fill="#222"><tspan fill="#c0392b" font-weight="bold">⁺</tspan>NH₂</text>
+  <text x="154.0" y="228.0" font-size="16" text-anchor="middle" font-weight="bold" fill="#1f5fa8">−</text>
+  <text x="140" y="240" font-size="13" text-anchor="middle" font-weight="bold" fill="#222">IV (para −)</text>
+  <polygon points="280.0,172.0 300.8,184.0 300.8,208.0 280.0,220.0 259.2,208.0 259.2,184.0" fill="none" stroke="#222" stroke-width="2"/>
+  <line x1="296.2" y1="189.4" x2="296.2" y2="202.6" stroke="#222" stroke-width="2"/>
+  <line x1="277.6" y1="213.3" x2="266.2" y2="206.8" stroke="#222" stroke-width="2"/>
+  <line x1="277" y1="172" x2="277" y2="156" stroke="#222" stroke-width="2"/>
+  <line x1="283" y1="172" x2="283" y2="156" stroke="#222" stroke-width="2"/>
+  <text x="280" y="153" font-size="13" text-anchor="middle" fill="#222"><tspan fill="#c0392b" font-weight="bold">⁺</tspan>NH₂</text>
+  <text x="249.9" y="183.6" font-size="16" text-anchor="middle" font-weight="bold" fill="#1f5fa8">−</text>
+  <text x="280" y="240" font-size="13" text-anchor="middle" font-weight="bold" fill="#222">V (ortho −)</text>
+  <text x="140" y="97" font-size="18" text-anchor="middle" fill="#1e8449">↔</text>
+  <text x="280" y="97" font-size="18" text-anchor="middle" fill="#1e8449">↔</text>
+  <text x="430" y="97" font-size="18" text-anchor="middle" fill="#1e8449">↔</text>
+  <text x="70" y="201" font-size="18" text-anchor="middle" fill="#1e8449">↔</text>
+  <text x="210" y="201" font-size="18" text-anchor="middle" fill="#1e8449">↔</text>
+  <rect x="340" y="150" width="172" height="96" rx="6" fill="#fdf2e9" stroke="#c0392b" stroke-width="1.2"/>
+  <text x="348" y="168" font-size="11" fill="#222">Aniline: 5 structures</text>
+  <text x="348" y="182" font-size="11" fill="#222">Anilinium ion C₆H₅NH₃⁺: only</text>
+  <text x="348" y="196" font-size="11" fill="#222">2 (Kekulé) structures, no lone</text>
+  <text x="348" y="210" font-size="11" fill="#222">pair to delocalise.</text>
+  <text x="348" y="224" font-size="11" fill="#222">So aniline is a weaker base</text>
+  <text x="348" y="238" font-size="11" fill="#222">than NH₃; ring is o/p activated.</text>
+  <text x="470" y="40" font-size="11" text-anchor="middle" fill="#555">dots = N lone pair</text>
+</svg>
