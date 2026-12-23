@@ -61,9 +61,21 @@
  },
  {
   "kind": "news",
-  "text": "JEE Main 2027 Session 1 exams on 20–24 and 28 January 2027 · watch for the city slip and admit card on the NTA site",
+  "text": "JEE Main 2027 Session 1 exams on 20–24 and 28 January · exam city slip expected on 30 December on the NTA site",
   "url": "https://www.nta.ac.in/",
   "until": "2027-01-20"
+ },
+ {
+  "kind": "news",
+  "text": "AILET 2027 results are out (17 Dec) · download your scorecard and follow admission updates on the NLU Delhi website",
+  "url": "https://nationallawuniversitydelhi.in/",
+  "until": "2027-01-10"
+ },
+ {
+  "kind": "news",
+  "text": "UGC NET December 2026 exams ended on 21 Dec · the provisional answer key and objection window will come on the NTA site",
+  "url": "https://ugcnet.nta.nic.in/",
+  "until": "2027-01-10"
  },
  {
   "kind": "soon",

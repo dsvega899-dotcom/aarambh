@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-24",
+  "title": "Mixed GS: Modern History, Geography, Environment, Polity, Biology",
+  "questions": [
+    {"q": "The first session of the Indian National Congress (December 1885) was held in which city?",
+     "options": ["Calcutta", "Bombay", "Madras", "Poona"],
+     "answer": 1, "subject": "modern-history",
+     "explain": "The first session met in Bombay in December 1885 with 72 delegates, presided over by W. C. Bonnerjee. It was first planned for Poona but moved because of a cholera outbreak there."},
+    {"q": "Which is the longest river of peninsular India?",
+     "options": ["Krishna", "Narmada", "Godavari", "Kaveri"],
+     "answer": 2, "subject": "geography",
+     "explain": "The Godavari (about 1,465 km) rises at Trimbakeshwar in Nashik, Maharashtra and flows into the Bay of Bengal. Because of its size it is called the 'Dakshin Ganga'."},
+    {"q": "The Ramsar Convention on wetlands (1971) is named after a city in which country?",
+     "options": ["Iran", "Brazil", "Switzerland", "Kenya"],
+     "answer": 0, "subject": "environment-ecology",
+     "explain": "It was signed at Ramsar, Iran, on 2 February 1971; 2 February is World Wetlands Day. India joined the Convention in 1982."},
+    {"q": "Which Article of the Constitution lays down the procedure for the impeachment of the President of India?",
+     "options": ["Article 52", "Article 61", "Article 72", "Article 123"],
+     "answer": 1, "subject": "polity",
+     "explain": "Article 61: the President can be impeached for 'violation of the Constitution'. Article 52 creates the office, Article 72 is the pardoning power and Article 123 the power to make ordinances."},
+    {"q": "Which part of the human heart is its natural pacemaker?",
+     "options": ["AV node", "SA node", "Bundle of His", "Purkinje fibres"],
+     "answer": 1, "subject": "mbbs-cvs-physiology",
+     "explain": "The sinoatrial (SA) node in the wall of the right atrium fires fastest, so it sets the heart rate. The impulse then passes to the AV node, the bundle of His and the Purkinje fibres."}
+  ]
+}
