@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#fff"/>
+<text x="260" y="18" text-anchor="middle" font-size="13" font-weight="bold">Ellis's Rational Emotive Therapy: the ABC analysis</text>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#495057"/></marker></defs>
+<rect x="10" y="40" width="150" height="80" rx="8" fill="#d0ebff" stroke="#1864ab"/>
+<text x="85" y="58" text-anchor="middle" font-weight="bold">A  Antecedent event</text>
+<text x="85" y="76" text-anchor="middle" font-size="9">e.g. a friend does not</text><text x="85" y="88" text-anchor="middle" font-size="9">reply to my message</text><text x="85" y="100" text-anchor="middle" font-size="9">for a whole day</text>
+<rect x="185" y="40" width="150" height="80" rx="8" fill="#ffe3e3" stroke="#c92a2a"/>
+<text x="260" y="58" text-anchor="middle" font-weight="bold">B  Belief (irrational)</text>
+<text x="260" y="76" text-anchor="middle" font-size="9">"Everyone MUST like me</text><text x="260" y="88" text-anchor="middle" font-size="9">all the time; she SHOULD</text><text x="260" y="100" text-anchor="middle" font-size="9">reply at once"</text>
+<rect x="360" y="40" width="150" height="80" rx="8" fill="#fff3bf" stroke="#e67700"/>
+<text x="435" y="58" text-anchor="middle" font-weight="bold">C  Consequence</text>
+<text x="435" y="76" text-anchor="middle" font-size="9">hurt, anger, anxiety;</text><text x="435" y="88" text-anchor="middle" font-size="9">avoids the friend;</text><text x="435" y="100" text-anchor="middle" font-size="9">negative emotions, behaviour</text>
+<line x1="160" y1="80" x2="183" y2="80" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="335" y1="80" x2="358" y2="80" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="260" y="138" text-anchor="middle" font-size="9" fill="#495057">The belief (B), not the event (A), produces the distress (C).</text>
+<line x1="260" y1="148" x2="260" y2="168" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="60" y="170" width="400" height="74" rx="8" fill="#d3f9d8" stroke="#2b8a3e"/>
+<text x="260" y="188" text-anchor="middle" font-weight="bold">Therapy: non-directive questioning disputes the irrational belief</text>
+<text x="260" y="205" text-anchor="middle" font-size="9">"Is there any proof she is angry? Must everyone like you all the time?"</text>
+<text x="260" y="221" text-anchor="middle" font-size="9">Rational belief: "She may be busy; even if she is upset, we can talk it over."</text>
+<text x="260" y="237" text-anchor="middle" font-size="9">New consequence: calmer feelings and adaptive behaviour</text>
+</svg>
