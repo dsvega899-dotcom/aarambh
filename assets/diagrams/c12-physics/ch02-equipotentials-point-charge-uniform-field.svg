@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker></defs>
+<circle cx="130" cy="132" r="30" fill="none" stroke="#2c6fbb" stroke-width="1.6" stroke-dasharray="5,4"/>
+<circle cx="130" cy="132" r="45" fill="none" stroke="#2c6fbb" stroke-width="1.6" stroke-dasharray="5,4"/>
+<circle cx="130" cy="132" r="90" fill="none" stroke="#2c6fbb" stroke-width="1.6" stroke-dasharray="5,4"/>
+<line x1="141.1" y1="136.6" x2="233.5" y2="174.9" stroke="#c0392b" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="134.6" y1="143.1" x2="172.9" y2="235.5" stroke="#c0392b" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="125.4" y1="143.1" x2="87.1" y2="235.5" stroke="#c0392b" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="118.9" y1="136.6" x2="26.5" y2="174.9" stroke="#c0392b" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="118.9" y1="127.4" x2="26.5" y2="89.1" stroke="#c0392b" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="125.4" y1="120.9" x2="87.1" y2="28.5" stroke="#c0392b" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="134.6" y1="120.9" x2="172.9" y2="28.5" stroke="#c0392b" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="141.1" y1="127.4" x2="233.5" y2="89.1" stroke="#c0392b" stroke-width="1.5" marker-end="url(#ar)"/>
+<circle cx="130" cy="132" r="10" fill="#c0392b"/><text x="130" y="137" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold">+</text>
+<text x="162" y="128" font-size="11" fill="#2c6fbb">V₁</text>
+<text x="177" y="128" font-size="11" fill="#2c6fbb">V₂</text>
+<text x="222" y="128" font-size="11" fill="#2c6fbb">V₃</text>
+<text x="130" y="16" font-size="13" text-anchor="middle" font-weight="bold" fill="#222">(a) Point charge +q</text>
+<text x="130" y="254" font-size="10.5" text-anchor="middle" fill="#444">Spheres, V₁ &gt; V₂ &gt; V₃, equal steps of V</text>
+<line x1="262" y1="25" x2="262" y2="240" stroke="#bbbbbb" stroke-width="1"/>
+<line x1="285" y1="60" x2="500" y2="60" stroke="#c0392b" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="285" y1="100" x2="500" y2="100" stroke="#c0392b" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="285" y1="140" x2="500" y2="140" stroke="#c0392b" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="285" y1="180" x2="500" y2="180" stroke="#c0392b" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="285" y1="220" x2="500" y2="220" stroke="#c0392b" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="320" y1="40" x2="320" y2="232" stroke="#2c6fbb" stroke-width="1.6" stroke-dasharray="5,4"/>
+<text x="320" y="36" font-size="11" fill="#2c6fbb" text-anchor="middle">V₁</text>
+<line x1="380" y1="40" x2="380" y2="232" stroke="#2c6fbb" stroke-width="1.6" stroke-dasharray="5,4"/>
+<text x="380" y="36" font-size="11" fill="#2c6fbb" text-anchor="middle">V₂</text>
+<line x1="440" y1="40" x2="440" y2="232" stroke="#2c6fbb" stroke-width="1.6" stroke-dasharray="5,4"/>
+<text x="440" y="36" font-size="11" fill="#2c6fbb" text-anchor="middle">V₃</text>
+<text x="505" y="128" font-size="14" fill="#c0392b" font-weight="bold" text-anchor="end">E</text>
+<text x="390" y="16" font-size="13" text-anchor="middle" font-weight="bold" fill="#222">(b) Uniform field E</text>
+<text x="390" y="254" font-size="10.5" text-anchor="middle" fill="#444">Planes normal to E, V₁ &gt; V₂ &gt; V₃</text>
+</svg>

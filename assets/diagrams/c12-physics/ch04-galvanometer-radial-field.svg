@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" width="520" height="260" font-family="Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+<marker id="arb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1565c0"/></marker>
+<marker id="arg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker>
+</defs>
+<path d="M20,59.9 L99.9,59.9 A92,92 0 0 0 99.9,190.1 L20,190.1 Z" fill="#ef9a9a" stroke="#b71c1c" stroke-width="1.5"/>
+<path d="M310,190.1 L230.1,190.1 A92,92 0 0 0 230.1,59.9 L310,59.9 Z" fill="#90caf9" stroke="#0d47a1" stroke-width="1.5"/>
+<text x="38" y="131" font-size="22" font-weight="bold" fill="#b71c1c">N</text><text x="282" y="131" font-size="22" font-weight="bold" fill="#0d47a1">S</text>
+<circle cx="165" cy="125" r="42" fill="#e0e0e0" stroke="#555" stroke-width="1.5"/><text x="141" y="143" font-size="11" fill="#333">soft-iron</text><text x="151" y="155" font-size="11" fill="#333">core</text>
+<path d="M93.0,72.7 L128.6,98.5" stroke="#555" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M201.4,151.5 L237.0,177.3" stroke="#555" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M81.4,94.6 L122.7,109.6" stroke="#555" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M207.3,140.4 L248.6,155.4" stroke="#555" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M81.4,155.4 L122.7,140.4" stroke="#555" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M207.3,109.6 L248.6,94.6" stroke="#555" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M93.0,177.3 L128.6,151.5" stroke="#555" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M201.4,98.5 L237.0,72.7" stroke="#555" stroke-width="1.2" marker-end="url(#ar)"/>
+<line x1="98.0" y1="125" x2="232.0" y2="125" stroke="#ff8f00" stroke-width="2" stroke-dasharray="5 3"/>
+<circle cx="98.0" cy="125" r="9" fill="#fff3e0" stroke="#ff8f00" stroke-width="2"/><circle cx="98.0" cy="125" r="2.5" fill="#e65100"/>
+<circle cx="232.0" cy="125" r="9" fill="#fff3e0" stroke="#ff8f00" stroke-width="2"/><path d="M227.0,120 L237.0,130 M227.0,130 L237.0,120" stroke="#e65100" stroke-width="2"/>
+<path d="M98.0,114 L98.0,80" stroke="#c62828" stroke-width="2.5" marker-end="url(#arr)"/><rect x="73.0" y="91" width="13" height="16" fill="#ffffff"/><text x="75.0" y="104" font-size="13" font-weight="bold" fill="#c62828">F</text>
+<path d="M232.0,136 L232.0,170" stroke="#c62828" stroke-width="2.5" marker-end="url(#arr)"/><rect x="242.0" y="145" width="13" height="16" fill="#ffffff"/><text x="244.0" y="158" font-size="13" font-weight="bold" fill="#c62828">F</text>
+<text x="20" y="250" font-size="12" fill="#333">Top view: coil sides (orange) sit in the radial field</text>
+<text x="332" y="60" font-size="11.5" fill="#333">Coil side: current out (•)</text>
+<text x="332" y="82" font-size="11.5" fill="#333">Other side: current in (×)</text>
+<text x="332" y="104" font-size="11.5" fill="#333">Radial B: plane of coil always</text>
+<text x="332" y="126" font-size="11.5" fill="#333">along B, so torque = NIAB</text>
+<text x="332" y="148" font-size="11.5" fill="#333">Spring: τ = kφ</text>
+<text x="332" y="170" font-size="11.5" fill="#333">Balance: kφ = NIAB</text>
+<text x="332" y="192" font-size="11.5" fill="#333">so φ = (NAB/k) I</text>
+</svg>

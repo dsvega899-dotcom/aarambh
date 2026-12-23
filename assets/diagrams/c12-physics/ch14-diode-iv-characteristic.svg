@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ak" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#333"/></marker></defs>
+<line x1="30" y1="140" x2="505" y2="140" stroke="#333" stroke-width="1.3" marker-end="url(#ak)"/>
+<line x1="330" y1="250" x2="330" y2="12" stroke="#333" stroke-width="1.3" marker-end="url(#ak)"/>
+<text x="512" y="134" font-size="12" text-anchor="end" fill="#333">V</text>
+<text x="336" y="20" font-size="11" fill="#333">I (mA)</text>
+<text x="336" y="252" font-size="11" fill="#333">I (μA)</text>
+<text x="326" y="154" font-size="10" text-anchor="end" fill="#333">O</text>
+<path d="M330.0,140.0 L331.0,140.0 L332.0,140.0 L333.0,140.0 L334.0,140.0 L335.0,140.0 L336.0,140.0 L337.0,140.0 L338.0,140.0 L339.0,140.0 L340.0,140.0 L341.0,140.0 L342.0,140.0 L343.0,140.0 L344.0,140.0 L345.0,140.0 L346.0,140.0 L347.0,140.0 L348.0,140.0 L349.0,140.0 L350.0,140.0 L351.0,140.0 L352.0,140.0 L353.0,140.0 L354.0,140.0 L355.0,140.0 L356.0,140.0 L357.0,140.0 L358.0,140.0 L359.0,140.0 L360.0,140.0 L361.0,140.0 L362.0,140.0 L363.0,140.0 L364.0,140.0 L365.0,140.0 L366.0,140.0 L367.0,140.0 L368.0,140.0 L369.0,140.0 L370.0,140.0 L371.0,140.0 L372.0,140.0 L373.0,140.0 L374.0,140.0 L375.0,140.0 L376.0,140.0 L377.0,140.0 L378.0,140.0 L379.0,140.0 L380.0,140.0 L381.0,140.0 L382.0,140.0 L383.0,140.0 L384.0,140.0 L385.0,140.0 L386.0,140.0 L387.0,140.0 L388.0,140.0 L389.0,140.0 L390.0,140.0 L391.0,140.0 L392.0,140.0 L393.0,140.0 L394.0,140.0 L395.0,140.0 L396.0,140.0 L397.0,139.9 L398.0,139.9 L399.0,139.9 L400.0,139.9 L401.0,139.9 L402.0,139.9 L403.0,139.9 L404.0,139.9 L405.0,139.9 L406.0,139.9 L407.0,139.9 L408.0,139.9 L409.0,139.9 L410.0,139.9 L411.0,139.8 L412.0,139.8 L413.0,139.8 L414.0,139.8 L415.0,139.8 L416.0,139.8 L417.0,139.7 L418.0,139.7 L419.0,139.7 L420.0,139.7 L421.0,139.6 L422.0,139.6 L423.0,139.6 L424.0,139.5 L425.0,139.5 L426.0,139.4 L427.0,139.4 L428.0,139.3 L429.0,139.3 L430.0,139.2 L431.0,139.1 L432.0,139.1 L433.0,139.0 L434.0,138.9 L435.0,138.8 L436.0,138.7 L437.0,138.6 L438.0,138.5 L439.0,138.3 L440.0,138.2 L441.0,138.0 L442.0,137.8 L443.0,137.7 L444.0,137.4 L445.0,137.2 L446.0,137.0 L447.0,136.7 L448.0,136.4 L449.0,136.1 L450.0,135.8 L451.0,135.4 L452.0,135.0 L453.0,134.6 L454.0,134.1 L455.0,133.6 L456.0,133.1 L457.0,132.5 L458.0,131.8 L459.0,131.1 L460.0,130.3 L461.0,129.5 L462.0,128.6 L463.0,127.6 L464.0,126.5 L465.0,125.3 L466.0,124.0 L467.0,122.6 L468.0,121.1 L469.0,119.5 L470.0,117.7 L471.0,115.8 L472.0,113.7 L473.0,111.4 L474.0,108.9 L475.0,106.2 L476.0,103.3 L477.0,100.1 L478.0,96.6 L479.0,92.8 L480.0,88.7 L481.0,84.3 L482.0,79.4 L483.0,74.2 L484.0,68.4 L485.0,62.2 L486.0,55.4 L487.0,48.1 L488.0,40.1 L489.0,31.4 L490.0,22.0" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+<line x1="470.0" y1="136" x2="470.0" y2="144" stroke="#333"/>
+<text x="470.0" y="156" font-size="10" text-anchor="middle" fill="#333">0.7</text>
+<line x1="464.0" y1="160" x2="464.0" y2="160" stroke="none"/>
+<text x="460.0" y="184" font-size="10" text-anchor="middle" fill="#333">cut-in (threshold)</text>
+<text x="460.0" y="196" font-size="10" text-anchor="middle" fill="#333">voltage ≈ 0.7 V (Si)</text>
+<line x1="460.0" y1="173" x2="468.0" y2="160" stroke="#555" stroke-width="0.8"/>
+<text x="342" y="40" font-size="11" text-anchor="start" fill="#c0392b">Forward bias:</text>
+<text x="342" y="54" font-size="11" text-anchor="start" fill="#c0392b">current rises sharply</text>
+<text x="342" y="68" font-size="11" text-anchor="start" fill="#c0392b">beyond cut-in (mA)</text>
+<path d="M330,140 L310,147 L95,149 C88,150 84,170 80,245" fill="none" stroke="#1f4e85" stroke-width="2.4"/>
+<line x1="95" y1="136" x2="95" y2="144" stroke="#333"/>
+<text x="95" y="132" font-size="11" text-anchor="middle" fill="#333">−V<tspan font-size="8" dy="3">br</tspan></text>
+<text x="70" y="210" font-size="10" text-anchor="end" fill="#1f4e85">breakdown</text>
+<text x="215" y="170" font-size="11" text-anchor="middle" fill="#1f4e85">Reverse bias: tiny, nearly constant</text>
+<text x="215" y="184" font-size="11" text-anchor="middle" fill="#1f4e85">reverse saturation current (μA)</text>
+<text x="190" y="40" font-size="10" text-anchor="middle" fill="#555">Note: different scales on the two sides —</text>
+<text x="190" y="53" font-size="10" text-anchor="middle" fill="#555">forward: mA and fractions of a volt;</text><text x="190" y="66" font-size="10" text-anchor="middle" fill="#555">reverse: μA and tens of volts</text>
+</svg>

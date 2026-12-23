@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ar" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#1e8449"/>
+    </marker>
+  </defs>
+  <line x1="262" y1="30" x2="262" y2="250" stroke="#cccccc" stroke-width="1"/>
+  <!-- (a) series -->
+  <text x="130" y="24" font-size="14" text-anchor="middle" font-weight="bold" fill="#222">(a) Two cells in series</text>
+  <g stroke="#222" stroke-width="2" fill="none">
+    <line x1="30" y1="110" x2="80" y2="110"/>
+    <line x1="90" y1="110" x2="170" y2="110"/>
+    <line x1="180" y1="110" x2="232" y2="110"/>
+    <line x1="80" y1="94" x2="80" y2="126"/>
+    <line x1="170" y1="94" x2="170" y2="126"/>
+  </g>
+  <g stroke="#222" stroke-width="5">
+    <line x1="90" y1="102" x2="90" y2="118"/>
+    <line x1="180" y1="102" x2="180" y2="118"/>
+  </g>
+  <g fill="#222">
+    <circle cx="30" cy="110" r="4"/><circle cx="130" cy="110" r="4"/><circle cx="232" cy="110" r="4"/>
+  </g>
+  <g font-size="13" fill="#222">
+    <text x="26" y="98" text-anchor="middle" font-weight="bold">A</text>
+    <text x="130" y="98" text-anchor="middle" font-weight="bold">B</text>
+    <text x="236" y="98" text-anchor="middle" font-weight="bold">C</text>
+    <text x="72" y="90" fill="#c0392b">+</text><text x="94" y="96" fill="#1f5fa8">−</text>
+    <text x="162" y="90" fill="#c0392b">+</text><text x="184" y="96" fill="#1f5fa8">−</text>
+    <text x="85" y="146" text-anchor="middle">ε₁, r₁</text>
+    <text x="175" y="146" text-anchor="middle">ε₂, r₂</text>
+  </g>
+  <line x1="215" y1="66" x2="50" y2="66" stroke="#1e8449" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="132" y="60" font-size="12" text-anchor="middle" fill="#1e8449">current I (same through both cells)</text>
+  <g font-size="13" fill="#222">
+    <text x="130" y="186" text-anchor="middle">ε_eq = ε₁ + ε₂</text>
+    <text x="130" y="206" text-anchor="middle">r_eq = r₁ + r₂</text>
+    <text x="130" y="232" text-anchor="middle" font-size="11" fill="#555">(+ of one joined to − of the next)</text>
+  </g>
+  <!-- (b) parallel -->
+  <text x="392" y="24" font-size="14" text-anchor="middle" font-weight="bold" fill="#222">(b) Two cells in parallel</text>
+  <g stroke="#222" stroke-width="2" fill="none">
+    <line x1="280" y1="115" x2="305" y2="115"/>
+    <line x1="480" y1="115" x2="505" y2="115"/>
+    <polyline points="305,115 305,70 385,70"/>
+    <polyline points="395,70 480,70 480,115"/>
+    <polyline points="305,115 305,160 385,160"/>
+    <polyline points="395,160 480,160 480,115"/>
+    <line x1="385" y1="54" x2="385" y2="86"/>
+    <line x1="385" y1="144" x2="385" y2="176"/>
+  </g>
+  <g stroke="#222" stroke-width="5">
+    <line x1="395" y1="62" x2="395" y2="78"/>
+    <line x1="395" y1="152" x2="395" y2="168"/>
+  </g>
+  <g fill="#222"><circle cx="305" cy="115" r="4"/><circle cx="480" cy="115" r="4"/></g>
+  <g font-size="13" fill="#222">
+    <text x="318" y="119" font-weight="bold">B₁</text>
+    <text x="458" y="119" font-weight="bold">B₂</text>
+    <text x="377" y="50" fill="#c0392b">+</text><text x="399" y="58" fill="#1f5fa8">−</text>
+    <text x="377" y="140" fill="#c0392b">+</text><text x="399" y="148" fill="#1f5fa8">−</text>
+    <text x="440" y="62" text-anchor="middle">ε₁, r₁</text>
+    <text x="440" y="186" text-anchor="middle">ε₂, r₂</text>
+  </g>
+  <line x1="365" y1="60" x2="330" y2="60" stroke="#1e8449" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="345" y="88" font-size="12" text-anchor="middle" fill="#1e8449">I₁</text>
+  <line x1="365" y1="150" x2="330" y2="150" stroke="#1e8449" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="345" y="178" font-size="12" text-anchor="middle" fill="#1e8449">I₂</text>
+  <line x1="300" y1="105" x2="272" y2="105" stroke="#1e8449" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="286" y="98" font-size="12" text-anchor="middle" fill="#1e8449">I</text>
+  <text x="392" y="119" font-size="11" text-anchor="middle" fill="#1e8449">I = I₁ + I₂</text>
+  <g font-size="13" fill="#222">
+    <text x="392" y="210" text-anchor="middle">ε_eq = (ε₁r₂ + ε₂r₁)/(r₁ + r₂)</text>
+    <text x="392" y="232" text-anchor="middle">r_eq = r₁r₂/(r₁ + r₂)</text>
+  </g>
+</svg>

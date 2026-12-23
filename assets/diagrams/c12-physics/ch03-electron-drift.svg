@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#c0392b"/>
+    </marker>
+    <marker id="ab" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#1f5fa8"/>
+    </marker>
+    <marker id="ag" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#1e8449"/>
+    </marker>
+  </defs>
+  <text x="260" y="22" font-size="15" text-anchor="middle" font-weight="bold" fill="#222">Drift of a free electron in a conductor</text>
+  <!-- conductor -->
+  <rect x="40" y="45" width="440" height="150" fill="#f3f3f3" stroke="#555" stroke-width="2"/>
+  <text x="26" y="125" font-size="22" text-anchor="middle" fill="#c0392b" font-weight="bold">+</text>
+  <text x="494" y="125" font-size="22" text-anchor="middle" fill="#1f5fa8" font-weight="bold">−</text>
+  <!-- ions -->
+  <g fill="#bbbbbb">
+    <circle cx="90" cy="75" r="5"/><circle cx="170" cy="75" r="5"/><circle cx="250" cy="75" r="5"/><circle cx="330" cy="75" r="5"/><circle cx="410" cy="75" r="5"/>
+    <circle cx="130" cy="120" r="5"/><circle cx="210" cy="120" r="5"/><circle cx="290" cy="120" r="5"/><circle cx="370" cy="120" r="5"/><circle cx="450" cy="120" r="5"/>
+    <circle cx="90" cy="165" r="5"/><circle cx="170" cy="165" r="5"/><circle cx="250" cy="165" r="5"/><circle cx="330" cy="165" r="5"/><circle cx="410" cy="165" r="5"/>
+  </g>
+  <!-- zigzag path from P (right) to P' (left) -->
+  <polyline points="400,140 432,92 352,98 378,158 300,150 318,90 246,104 262,170 188,142 206,88 140,100 152,146" fill="none" stroke="#1f5fa8" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="400" cy="140" r="6" fill="#1f5fa8"/>
+  <text x="408" y="158" font-size="13" fill="#1f5fa8">P (start)</text>
+  <circle cx="152" cy="146" r="6" fill="#1f5fa8"/>
+  <text x="104" y="160" font-size="13" fill="#1f5fa8">P′ (end)</text>
+  <!-- net displacement -->
+  <line x1="396" y1="178" x2="158" y2="178" stroke="#1f5fa8" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#ab)"/>
+  <text x="277" y="192" font-size="12" text-anchor="middle" fill="#1f5fa8">net displacement of electron (drift)</text>
+  <!-- field -->
+  <line x1="150" y1="222" x2="370" y2="222" stroke="#c0392b" stroke-width="2.5" marker-end="url(#ah)"/>
+  <text x="260" y="242" font-size="13" text-anchor="middle" fill="#c0392b">Electric field E (from + end to − end)</text>
+  <!-- current -->
+  <line x1="40" y1="34" x2="130" y2="34" stroke="#1e8449" stroke-width="2.5" marker-end="url(#ag)"/>
+  <text x="138" y="38" font-size="12" fill="#1e8449">conventional current I (along E)</text>
+  <text x="380" y="38" font-size="11" fill="#666">grey dots: fixed positive ions</text>
+</svg>
