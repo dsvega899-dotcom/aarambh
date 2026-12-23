@@ -1,6 +1,12 @@
 [
  {
   "kind": "new",
+  "text": "New: Class 12 Chemistry complete · 10 chapters, every NCERT example and exercise solved, 52 diagrams, video solutions + board practice paper",
+  "url": "subjects/c12-chemistry/",
+  "until": "2026-12-29"
+ },
+ {
+  "kind": "new",
   "text": "New: Class 12 Physics complete · 14 chapters, every NCERT example and exercise solved, 53 diagrams, video solutions + board practice paper",
   "url": "subjects/c12-physics/",
   "until": "2026-12-28"
@@ -28,12 +34,6 @@
   "text": "New: Class 10 Mathematics complete · 14 chapters, every NCERT exercise solved, video solutions + board practice paper",
   "url": "subjects/c10-maths/",
   "until": "2026-12-28"
- },
- {
-  "kind": "new",
-  "text": "New: Class 10 Social Science complete · 22 chapters with video solutions + board practice paper",
-  "url": "subjects/c10-social-science/",
-  "until": "2026-12-27"
  },
  {
   "kind": "news",
