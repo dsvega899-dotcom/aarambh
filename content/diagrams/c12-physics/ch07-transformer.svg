@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker>
+<pattern id="lam" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#d7d7d7"/><line x1="0" y1="0" x2="0" y2="6" stroke="#b0b0b0" stroke-width="1"/></pattern>
+</defs>
+<text x="260" y="20" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">Transformer: two coils on one laminated soft-iron core (step-up, Nₛ &gt; Nₚ)</text>
+<path d="M95,45 H395 V215 H95 Z M135,85 V175 H355 V85 Z" fill="url(#lam)" fill-rule="evenodd" stroke="#555" stroke-width="1.5"/>
+<path d="M115,140 V65 H375 V195 H115 V150" fill="none" stroke="#2e7d32" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#fa)"/>
+<line x1="245" y1="65" x2="265" y2="65" stroke="#2e7d32" stroke-width="1.6" marker-end="url(#fa)"/>
+<text x="245" y="105" text-anchor="middle" font-size="12" fill="#2e7d32">common flux φ in core (dashed)</text>
+<path d="M95,85 C85,88 85,94 95,95 L135,88" fill="none" stroke="#c62828" stroke-width="2.2"/><path d="M95,107 C85,110 85,116 95,117 L135,110" fill="none" stroke="#c62828" stroke-width="2.2"/><path d="M95,129 C85,132 85,138 95,139 L135,132" fill="none" stroke="#c62828" stroke-width="2.2"/><path d="M95,151 C85,154 85,160 95,161 L135,154" fill="none" stroke="#c62828" stroke-width="2.2"/><path d="M95,173 C85,176 85,182 95,183 L135,176" fill="none" stroke="#c62828" stroke-width="2.2"/>
+<path d="M355,75 C345,78 345,84 355,85 L395,78" fill="none" stroke="#1565c0" stroke-width="2.2"/><path d="M355,86 C345,89 345,95 355,96 L395,89" fill="none" stroke="#1565c0" stroke-width="2.2"/><path d="M355,97 C345,100 345,106 355,107 L395,100" fill="none" stroke="#1565c0" stroke-width="2.2"/><path d="M355,108 C345,111 345,117 355,118 L395,111" fill="none" stroke="#1565c0" stroke-width="2.2"/><path d="M355,119 C345,122 345,128 355,129 L395,122" fill="none" stroke="#1565c0" stroke-width="2.2"/><path d="M355,130 C345,133 345,139 355,140 L395,133" fill="none" stroke="#1565c0" stroke-width="2.2"/><path d="M355,141 C345,144 345,150 355,151 L395,144" fill="none" stroke="#1565c0" stroke-width="2.2"/><path d="M355,152 C345,155 345,161 355,162 L395,155" fill="none" stroke="#1565c0" stroke-width="2.2"/><path d="M355,163 C345,166 345,172 355,173 L395,166" fill="none" stroke="#1565c0" stroke-width="2.2"/><path d="M355,174 C345,177 345,183 355,184 L395,177" fill="none" stroke="#1565c0" stroke-width="2.2"/><path d="M355,185 C345,188 345,194 355,195 L395,188" fill="none" stroke="#1565c0" stroke-width="2.2"/>
+<line x1="95" y1="85" x2="40" y2="85" stroke="#c62828" stroke-width="2"/>
+<line x1="95" y1="161" x2="40" y2="161" stroke="#c62828" stroke-width="2"/>
+<circle cx="40" cy="123" r="16" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<path d="M30,123 C34,113 38,113 40,123 C42,133 46,133 50,123" fill="none" stroke="#222" stroke-width="1.5"/>
+<line x1="40" y1="85" x2="40" y2="107" stroke="#c62828" stroke-width="2"/>
+<line x1="40" y1="139" x2="40" y2="161" stroke="#c62828" stroke-width="2"/>
+<text x="20" y="190" font-size="12" fill="#c62828">AC input vₚ</text>
+<text x="100" y="236" font-size="12" fill="#c62828">Primary, Nₚ turns</text>
+<line x1="395" y1="75" x2="470" y2="75" stroke="#1565c0" stroke-width="2"/>
+<line x1="395" y1="196" x2="470" y2="196" stroke="#1565c0" stroke-width="2"/>
+<rect x="462" y="115" width="16" height="40" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<line x1="470" y1="75" x2="470" y2="115" stroke="#1565c0" stroke-width="2"/>
+<line x1="470" y1="155" x2="470" y2="196" stroke="#1565c0" stroke-width="2"/>
+<text x="484" y="139" font-size="12" fill="#222">load</text>
+<text x="420" y="225" font-size="12" fill="#1565c0">output vₛ</text>
+<text x="300" y="236" font-size="12" fill="#1565c0">Secondary, Nₛ turns</text>
+<text x="245" y="135" text-anchor="middle" font-size="12" fill="#222">vₛ/vₚ = Nₛ/Nₚ</text>
+<text x="245" y="155" text-anchor="middle" font-size="12" fill="#222">iₛ/iₚ = Nₚ/Nₛ</text>
+</svg>
