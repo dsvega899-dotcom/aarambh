@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" width="520" height="260" font-family="Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="40" y1="170" x2="500" y2="170" stroke="#999" stroke-width="1" stroke-dasharray="5,4"/>
+<line x1="170" y1="215" x2="170" y2="25" stroke="#999" stroke-width="1" stroke-dasharray="5,4"/>
+<circle cx="130" cy="170" r="11" fill="#1565c0"/>
+<line x1="124" y1="170" x2="136" y2="170" stroke="#fff" stroke-width="2.5"/>
+<circle cx="210" cy="170" r="11" fill="#c62828"/>
+<line x1="204" y1="170" x2="216" y2="170" stroke="#fff" stroke-width="2.5"/>
+<line x1="210" y1="164" x2="210" y2="176" stroke="#fff" stroke-width="2.5"/>
+<text x="130" y="200" font-size="12" text-anchor="middle" fill="#1565c0" font-weight="bold" stroke="#ffffff" stroke-width="3" paint-order="stroke">−q (A)</text>
+<text x="210" y="200" font-size="12" text-anchor="middle" fill="#c62828" font-weight="bold" stroke="#ffffff" stroke-width="3" paint-order="stroke">+q (B)</text>
+<text x="180" y="162" font-size="12" text-anchor="start" fill="#222" font-weight="normal" stroke="#ffffff" stroke-width="3" paint-order="stroke">O</text>
+<line x1="140.0" y1="232.0" x2="195.5" y2="232.0" stroke="#6a1b9a" stroke-width="2"/>
+<polygon points="200.0,232.0 189.2,236.1 189.2,227.9" fill="#6a1b9a"/>
+<text x="225" y="236" font-size="12" text-anchor="start" fill="#6a1b9a" font-weight="normal" stroke="#ffffff" stroke-width="3" paint-order="stroke">p (from −q to +q)</text>
+<line x1="130" y1="222" x2="210" y2="222" stroke="#555" stroke-width="1"/><text x="170" y="218" font-size="11" text-anchor="middle" fill="#222" font-weight="normal" stroke="#ffffff" stroke-width="3" paint-order="stroke">2a</text>
+<circle cx="440" cy="170" r="3.5" fill="#000"/>
+<text x="440" y="190" font-size="13" text-anchor="middle" fill="#222" font-weight="bold" stroke="#ffffff" stroke-width="3" paint-order="stroke">P</text>
+<line x1="440.0" y1="170.0" x2="495.0" y2="170.0" stroke="#2e7d32" stroke-width="2.2"/>
+<polygon points="500.0,170.0 488.0,174.5 488.0,165.5" fill="#2e7d32"/>
+<text x="470" y="158" font-size="13" text-anchor="middle" fill="#2e7d32" font-weight="bold" stroke="#ffffff" stroke-width="3" paint-order="stroke">E</text>
+<text x="325" y="195" font-size="13" text-anchor="middle" fill="#222" font-weight="normal" stroke="#ffffff" stroke-width="3" paint-order="stroke">r</text>
+<text x="395" y="110" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" stroke="#ffffff" stroke-width="3" paint-order="stroke">Axial point: E = 2p/(4πε₀r³),</text>
+<text x="395" y="126" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" stroke="#ffffff" stroke-width="3" paint-order="stroke">along p (for r ≫ a)</text>
+<circle cx="170" cy="78" r="3.5" fill="#000"/>
+<text x="180" y="72" font-size="13" text-anchor="start" fill="#222" font-weight="bold" stroke="#ffffff" stroke-width="3" paint-order="stroke">Q</text>
+<line x1="170.0" y1="78.0" x2="154.8" y2="43.2" stroke="#c62828" stroke-width="1.6"/>
+<polygon points="153.3,39.5 160.4,46.9 153.8,49.7" fill="#c62828"/>
+<text x="159.2535033205931" y="47.48305763736413" font-size="11" text-anchor="start" fill="#c62828" font-weight="normal" stroke="#ffffff" stroke-width="3" paint-order="stroke">E₊q</text>
+<line x1="170.0" y1="78.0" x2="154.8" y2="112.8" stroke="#1565c0" stroke-width="1.6"/>
+<polygon points="153.3,116.5 153.8,106.3 160.4,109.1" fill="#1565c0"/>
+<text x="147.2535033205931" y="122.51694236263586" font-size="11" text-anchor="end" fill="#1565c0" font-weight="normal" stroke="#ffffff" stroke-width="3" paint-order="stroke">E₋q</text>
+<line x1="170.0" y1="78.0" x2="141.5" y2="78.0" stroke="#2e7d32" stroke-width="2.2"/>
+<polygon points="136.5,78.0 148.5,73.5 148.5,82.5" fill="#2e7d32"/>
+<text x="130.5070066411862" y="82" font-size="13" text-anchor="end" fill="#2e7d32" font-weight="bold" stroke="#ffffff" stroke-width="3" paint-order="stroke">E</text>
+<line x1="170" y1="78" x2="130" y2="170" stroke="#bbb" stroke-width="1"/><line x1="170" y1="78" x2="210" y2="170" stroke="#bbb" stroke-width="1"/>
+<text x="176" y="135" font-size="13" text-anchor="start" fill="#222" font-weight="normal" stroke="#ffffff" stroke-width="3" paint-order="stroke">r</text>
+<text x="205" y="36" font-size="12" text-anchor="start" fill="#222" font-weight="normal" stroke="#ffffff" stroke-width="3" paint-order="stroke">Equatorial point: E = p/(4πε₀r³),</text>
+<text x="205" y="52" font-size="12" text-anchor="start" fill="#222" font-weight="normal" stroke="#ffffff" stroke-width="3" paint-order="stroke">opposite to p (for r ≫ a)</text>
+</svg>
