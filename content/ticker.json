@@ -1,6 +1,12 @@
 [
  {
   "kind": "new",
+  "text": "New: Class 12 Psychology complete · 7 chapters, every NCERT question solved, 14 diagrams, video solutions + board practice paper",
+  "url": "subjects/c12-psychology/",
+  "until": "2026-12-28"
+ },
+ {
+  "kind": "new",
   "text": "New: Class 12 Economics complete · 14 chapters (Macroeconomics + Indian Economic Development), every NCERT exercise solved, video solutions + board practice paper",
   "url": "subjects/c12-economics/",
   "until": "2026-12-28"
@@ -27,12 +33,6 @@
   "kind": "new",
   "text": "New: Class 12 Sociology complete · 11 chapters with video solutions + board practice paper",
   "url": "subjects/c12-sociology/",
-  "until": "2026-12-27"
- },
- {
-  "kind": "new",
-  "text": "New: Class 12 Geography complete · 17 chapters with video solutions + board practice paper",
-  "url": "subjects/c12-geography/",
   "until": "2026-12-27"
  },
  {
