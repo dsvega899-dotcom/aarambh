@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#fff"/>
+<text x="260" y="18" text-anchor="middle" font-size="13" font-weight="bold">Tuckman’s five stages of group formation</text>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#495057"/></marker></defs>
+<rect x="8" y="60" width="92" height="110" rx="8" fill="#d0ebff" stroke="#1864ab"/>
+<circle cx="54" cy="60" r="13" fill="#fff" stroke="#1864ab" stroke-width="2"/><text x="54" y="64" text-anchor="middle" font-weight="bold">1</text>
+<text x="54" y="94" text-anchor="middle" font-weight="bold" font-size="11" fill="#1864ab">Forming</text>
+<text x="54" y="118" text-anchor="middle" font-size="8.5">uncertainty about the</text>
+<text x="54" y="131" text-anchor="middle" font-size="8.5">goal and the way; mix of</text>
+<text x="54" y="144" text-anchor="middle" font-size="8.5">excitement and worry</text>
+<line x1="100" y1="115" x2="110" y2="115" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="111" y="60" width="92" height="110" rx="8" fill="#ffe3e3" stroke="#c92a2a"/>
+<circle cx="157" cy="60" r="13" fill="#fff" stroke="#c92a2a" stroke-width="2"/><text x="157" y="64" text-anchor="middle" font-weight="bold">2</text>
+<text x="157" y="94" text-anchor="middle" font-weight="bold" font-size="11" fill="#c92a2a">Storming</text>
+<text x="157" y="118" text-anchor="middle" font-size="8.5">conflict: how to reach</text>
+<text x="157" y="131" text-anchor="middle" font-size="8.5">the goal, who leads,</text>
+<text x="157" y="144" text-anchor="middle" font-size="8.5">who does which task</text>
+<line x1="203" y1="115" x2="213" y2="115" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="214" y="60" width="92" height="110" rx="8" fill="#fff3bf" stroke="#e67700"/>
+<circle cx="260" cy="60" r="13" fill="#fff" stroke="#e67700" stroke-width="2"/><text x="260" y="64" text-anchor="middle" font-weight="bold">3</text>
+<text x="260" y="94" text-anchor="middle" font-weight="bold" font-size="11" fill="#e67700">Norming</text>
+<text x="260" y="118" text-anchor="middle" font-size="8.5">norms of behaviour</text>
+<text x="260" y="131" text-anchor="middle" font-size="8.5">develop; positive</text>
+<text x="260" y="144" text-anchor="middle" font-size="8.5">group identity</text>
+<line x1="306" y1="115" x2="316" y2="115" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="317" y="60" width="92" height="110" rx="8" fill="#d3f9d8" stroke="#2b8a3e"/>
+<circle cx="363" cy="60" r="13" fill="#fff" stroke="#2b8a3e" stroke-width="2"/><text x="363" y="64" text-anchor="middle" font-weight="bold">4</text>
+<text x="363" y="94" text-anchor="middle" font-weight="bold" font-size="11" fill="#2b8a3e">Performing</text>
+<text x="363" y="118" text-anchor="middle" font-size="8.5">structure accepted;</text>
+<text x="363" y="131" text-anchor="middle" font-size="8.5">group works towards</text>
+<text x="363" y="144" text-anchor="middle" font-size="8.5">its goal</text>
+<line x1="409" y1="115" x2="419" y2="115" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="420" y="60" width="92" height="110" rx="8" fill="#e5dbff" stroke="#7048e8"/>
+<circle cx="466" cy="60" r="13" fill="#fff" stroke="#7048e8" stroke-width="2"/><text x="466" y="64" text-anchor="middle" font-weight="bold">5</text>
+<text x="466" y="94" text-anchor="middle" font-weight="bold" font-size="11" fill="#7048e8">Adjourning</text>
+<text x="466" y="118" text-anchor="middle" font-size="8.5">goal achieved;</text>
+<text x="466" y="131" text-anchor="middle" font-size="8.5">group may be</text>
+<text x="466" y="144" text-anchor="middle" font-size="8.5">disbanded</text>
+<text x="260" y="200" text-anchor="middle" font-size="9.5">Example: a class committee plans the school open house — forms, argues over roles,</text>
+<text x="260" y="214" text-anchor="middle" font-size="9.5">agrees on rules, runs the event, then disbands.</text>
+<text x="260" y="240" text-anchor="middle" font-size="9" fill="#495057">Groups do not always pass through these stages in a fixed order: they may move back and forth or skip a stage.</text>
+</svg>

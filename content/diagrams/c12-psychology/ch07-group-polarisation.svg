@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#fff"/>
+<text x="260" y="18" text-anchor="middle" font-size="13" font-weight="bold">Group polarisation: discussion makes the initial view more extreme</text>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#495057"/></marker></defs>
+<line x1="40" y1="70" x2="480" y2="70" stroke="#495057" stroke-width="2"/>
+<text x="40" y="58" font-size="9">strongly against</text><text x="480" y="58" text-anchor="end" font-size="9">strongly in favour</text>
+<line x1="260" y1="64" x2="260" y2="76" stroke="#495057"/><text x="260" y="90" text-anchor="middle" font-size="9">neutral</text>
+<circle cx="340" cy="70" r="9" fill="#d0ebff" stroke="#1864ab" stroke-width="2"/>
+<text x="340" y="108" text-anchor="middle" font-size="9" fill="#1864ab" font-weight="bold">before discussion:</text><text x="340" y="120" text-anchor="middle" font-size="9" fill="#1864ab">members mildly in favour</text>
+<circle cx="450" cy="70" r="9" fill="#ffe3e3" stroke="#c92a2a" stroke-width="2"/>
+<text x="452" y="108" text-anchor="middle" font-size="9" fill="#c92a2a" font-weight="bold">after discussion:</text><text x="452" y="120" text-anchor="middle" font-size="9" fill="#c92a2a">strongly in favour</text>
+<line x1="352" y1="70" x2="438" y2="70" stroke="#c92a2a" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="260" y="148" text-anchor="middle" font-weight="bold">Why it happens</text>
+<rect x="10" y="158" width="160" height="80" rx="8" fill="#f1f3f5" stroke="#868e96"/>
+<text x="90" y="176" text-anchor="middle" font-weight="bold">1 New arguments</text>
+<text x="90" y="194" text-anchor="middle" font-size="9">like-minded people offer</text><text x="90" y="206" text-anchor="middle" font-size="9">new arguments supporting</text><text x="90" y="218" text-anchor="middle" font-size="9">your view</text>
+<rect x="180" y="158" width="160" height="80" rx="8" fill="#f1f3f5" stroke="#868e96"/>
+<text x="260" y="176" text-anchor="middle" font-weight="bold">2 Bandwagon effect</text>
+<text x="260" y="194" text-anchor="middle" font-size="9">others share your view,</text><text x="260" y="206" text-anchor="middle" font-size="9">so it feels publicly</text><text x="260" y="218" text-anchor="middle" font-size="9">validated</text>
+<rect x="350" y="158" width="160" height="80" rx="8" fill="#f1f3f5" stroke="#868e96"/>
+<text x="430" y="176" text-anchor="middle" font-weight="bold">3 Ingroup identity</text>
+<text x="430" y="194" text-anchor="middle" font-size="9">you see like-minded people</text><text x="430" y="206" text-anchor="middle" font-size="9">as your ingroup, conform,</text><text x="430" y="218" text-anchor="middle" font-size="9">and your view strengthens</text>
+</svg>
