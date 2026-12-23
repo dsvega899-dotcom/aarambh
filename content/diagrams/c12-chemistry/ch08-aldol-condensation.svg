@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ar" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#1e8449"/>
+    </marker>
+  </defs>
+  <text x="260" y="20" font-size="14" text-anchor="middle" font-weight="bold" fill="#222">Aldol condensation of ethanal (dilute NaOH)</text>
+
+  <!-- step boxes -->
+  <g stroke="#1f5fa8" stroke-width="1.5" fill="#eef4fb">
+    <rect x="10" y="32" width="500" height="40" rx="6"/>
+    <rect x="10" y="86" width="500" height="40" rx="6"/>
+    <rect x="10" y="140" width="500" height="40" rx="6"/>
+    <rect x="10" y="194" width="500" height="54" rx="6" fill="#fdf2e9" stroke="#c0392b"/>
+  </g>
+  <g font-size="11" fill="#1f5fa8" font-weight="bold">
+    <text x="20" y="48">Step 1</text>
+    <text x="20" y="102">Step 2</text>
+    <text x="20" y="156">Step 3</text>
+  </g>
+  <text x="20" y="210" font-size="11" fill="#c0392b" font-weight="bold">Step 4</text>
+  <g font-size="10" fill="#555">
+    <text x="20" y="64">α-H removed</text>
+    <text x="20" y="118">C–C bond forms</text>
+    <text x="20" y="172">protonation</text>
+    <text x="20" y="226">heat, −H₂O</text>
+  </g>
+
+  <g font-size="13" fill="#222">
+    <text x="300" y="57" text-anchor="middle">H–CH₂–CHO + OH⁻ ⇌ ⁻CH₂–CHO (enolate) + H₂O</text>
+    <text x="300" y="111" text-anchor="middle">⁻CH₂–CHO + CH₃–CHO → CH₃–CH(O⁻)–CH₂–CHO</text>
+    <text x="300" y="165" text-anchor="middle">CH₃–CH(O⁻)–CH₂–CHO + H₂O → CH₃–CH(OH)–CH₂–CHO + OH⁻</text>
+    <text x="300" y="217" text-anchor="middle">CH₃–CH(OH)–CH₂–CHO → CH₃–CH=CH–CHO + H₂O</text>
+  </g>
+  <g font-size="11" fill="#c0392b">
+    <text x="232" y="238" text-anchor="middle">3-hydroxybutanal (aldol, –OH on β-C)</text>
+    <text x="400" y="238" text-anchor="middle">but-2-enal (α,β-unsaturated)</text>
+  </g>
+  <g font-size="10" fill="#1e8449">
+    <text x="300" y="134" text-anchor="middle">enolate = nucleophile; second CH₃CHO = electrophile</text>
+  </g>
+</svg>
