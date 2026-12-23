@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ar" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#1e8449"/>
+    </marker>
+    <marker id="ak" markerWidth="6" markerHeight="5" refX="5.4" refY="2.5" orient="auto">
+      <path d="M0,0 L6,2.5 L0,5 z" fill="#222"/>
+    </marker>
+    <marker id="arr" markerWidth="7" markerHeight="6" refX="6.3" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 z" fill="#c0392b"/>
+    </marker>
+  </defs>
+  <text x="260.0" y="22.0" font-size="14" text-anchor="middle" fill="#222" font-weight="bold">Cumene process for phenol</text>
+  <rect x="20" y="45" width="190" height="56" rx="6" fill="#f4f8fc" stroke="#1f5fa8" stroke-width="1.5"/>
+  <text x="115.0" y="70.0" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">Benzene + propene</text>
+  <text x="115.0" y="88.0" font-size="12" text-anchor="middle" fill="#333">C₆H₆ + CH₃CH=CH₂</text>
+  <rect x="310" y="45" width="190" height="56" rx="6" fill="#f4f8fc" stroke="#1f5fa8" stroke-width="1.5"/>
+  <text x="405.0" y="70.0" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">Cumene</text>
+  <text x="405.0" y="88.0" font-size="12" text-anchor="middle" fill="#333">C₆H₅CH(CH₃)₂ (isopropylbenzene)</text>
+  <rect x="310" y="165" width="190" height="56" rx="6" fill="#f4f8fc" stroke="#1f5fa8" stroke-width="1.5"/>
+  <text x="405.0" y="190.0" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">Cumene hydroperoxide</text>
+  <text x="405.0" y="208.0" font-size="12" text-anchor="middle" fill="#333">C₆H₅C(CH₃)₂–O–O–H</text>
+  <rect x="20" y="165" width="190" height="56" rx="6" fill="#eef8f1" stroke="#1e8449" stroke-width="1.5"/>
+  <text x="115.0" y="190.0" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">Phenol + acetone</text>
+  <text x="115.0" y="208.0" font-size="12" text-anchor="middle" fill="#333">C₆H₅OH + CH₃COCH₃</text>
+  <line x1="212.0" y1="73.0" x2="306.0" y2="73.0" stroke="#1e8449" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="259.0" y="64.0" font-size="11" text-anchor="middle" fill="#1e8449">H₃PO₄ or</text>
+  <text x="259.0" y="90.0" font-size="11" text-anchor="middle" fill="#1e8449">AlCl₃/HCl</text>
+  <line x1="405.0" y1="103.0" x2="405.0" y2="161.0" stroke="#1e8449" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="414.0" y="128.0" font-size="11" text-anchor="start" fill="#1e8449">O₂ (air)</text>
+  <text x="414.0" y="143.0" font-size="11" text-anchor="start" fill="#1e8449">oxidation</text>
+  <line x1="308.0" y1="193.0" x2="214.0" y2="193.0" stroke="#1e8449" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="261.0" y="184.0" font-size="11" text-anchor="middle" fill="#1e8449">dil. H⁺, H₂O</text>
+  <text x="261.0" y="210.0" font-size="11" text-anchor="middle" fill="#1e8449">(cleavage)</text>
+  <text x="260.0" y="246.0" font-size="12" text-anchor="middle" fill="#555">Main industrial route to phenol; acetone is a valuable by-product</text>
+</svg>
