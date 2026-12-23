@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ar" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#1e8449"/>
+    </marker>
+  </defs>
+  <rect x="130" y="8" width="260" height="40" rx="6" fill="#eef4fb" stroke="#1f5fa8" stroke-width="1.4"/>
+  <text x="260.0" y="25.5" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">Amine + C₆H₅SO₂Cl (Hinsberg's reagent)</text>
+  <text x="260.0" y="40.5" font-size="12" text-anchor="middle" fill="#222">shaken with aqueous KOH</text>
+  <line x1="200" y1="48" x2="90" y2="70" stroke="#1e8449" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="260" y1="48" x2="260" y2="70" stroke="#1e8449" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="320" y1="48" x2="430" y2="70" stroke="#1e8449" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="10" y="72" width="160" height="26" rx="6" fill="#ffffff" stroke="#222" stroke-width="1.4"/>
+  <text x="90.0" y="90.0" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">Primary (1°) RNH₂</text>
+  <rect x="180" y="72" width="160" height="26" rx="6" fill="#ffffff" stroke="#222" stroke-width="1.4"/>
+  <text x="260.0" y="90.0" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">Secondary (2°) R₂NH</text>
+  <rect x="350" y="72" width="160" height="26" rx="6" fill="#ffffff" stroke="#222" stroke-width="1.4"/>
+  <text x="430.0" y="90.0" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">Tertiary (3°) R₃N</text>
+  <line x1="90" y1="98" x2="90" y2="116" stroke="#1e8449" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="260" y1="98" x2="260" y2="116" stroke="#1e8449" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="430" y1="98" x2="430" y2="116" stroke="#1e8449" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="10" y="118" width="160" height="48" rx="6" fill="#eef4fb" stroke="#1f5fa8" stroke-width="1.4"/>
+  <text x="90.0" y="133.0" font-size="10" text-anchor="middle" fill="#222">C₆H₅SO₂NHR</text>
+  <text x="90.0" y="146.0" font-size="10" text-anchor="middle" fill="#222">N-alkylbenzenesulphonamide</text>
+  <text x="90.0" y="159.0" font-size="10" text-anchor="middle" fill="#222">(N–H acidic, due to –SO₂–)</text>
+  <rect x="180" y="118" width="160" height="48" rx="6" fill="#eef4fb" stroke="#1f5fa8" stroke-width="1.4"/>
+  <text x="260.0" y="133.0" font-size="10" text-anchor="middle" fill="#222">C₆H₅SO₂NR₂</text>
+  <text x="260.0" y="146.0" font-size="10" text-anchor="middle" fill="#222">N,N-dialkylbenzenesulphonamide</text>
+  <text x="260.0" y="159.0" font-size="10" text-anchor="middle" fill="#222">(no H on N, not acidic)</text>
+  <rect x="350" y="118" width="160" height="48" rx="6" fill="#eef4fb" stroke="#1f5fa8" stroke-width="1.4"/>
+  <text x="430.0" y="139.5" font-size="11" text-anchor="middle" fill="#222">No reaction</text>
+  <text x="430.0" y="153.5" font-size="11" text-anchor="middle" fill="#222">(no H on N)</text>
+  <line x1="90" y1="166" x2="90" y2="184" stroke="#1e8449" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="260" y1="166" x2="260" y2="184" stroke="#1e8449" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="430" y1="166" x2="430" y2="184" stroke="#1e8449" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="10" y="186" width="160" height="62" rx="6" fill="#e9f7ef" stroke="#1e8449" stroke-width="1.4"/>
+  <text x="90.0" y="200.5" font-size="11" text-anchor="middle" fill="#222">Dissolves in KOH</text>
+  <text x="90.0" y="214.5" font-size="11" text-anchor="middle" fill="#222">(forms K⁺ salt): clear solution;</text>
+  <text x="90.0" y="228.5" font-size="11" text-anchor="middle" fill="#222">precipitate on adding</text>
+  <text x="90.0" y="242.5" font-size="11" text-anchor="middle" fill="#222">dilute HCl</text>
+  <rect x="180" y="186" width="160" height="62" rx="6" fill="#fdf2e9" stroke="#c0392b" stroke-width="1.4"/>
+  <text x="260.0" y="207.5" font-size="11" text-anchor="middle" fill="#222">Insoluble in KOH:</text>
+  <text x="260.0" y="221.5" font-size="11" text-anchor="middle" fill="#222">solid / oily layer</text>
+  <text x="260.0" y="235.5" font-size="11" text-anchor="middle" fill="#222">remains</text>
+  <rect x="350" y="186" width="160" height="62" rx="6" fill="#f4f4f4" stroke="#555555" stroke-width="1.4"/>
+  <text x="430.0" y="207.5" font-size="11" text-anchor="middle" fill="#222">Amine unchanged;</text>
+  <text x="430.0" y="221.5" font-size="11" text-anchor="middle" fill="#222">insoluble in KOH but</text>
+  <text x="430.0" y="235.5" font-size="11" text-anchor="middle" fill="#222">dissolves in dilute HCl</text>
+</svg>
