@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="260" y="20" font-size="14" text-anchor="middle" font-weight="bold" fill="#222">Depression of freezing point by a non-volatile solute</text>
+  <g stroke="#222" stroke-width="2" fill="none">
+    <line x1="60" y1="220" x2="480" y2="220"/>
+    <line x1="60" y1="220" x2="60" y2="30"/>
+  </g>
+  <path d="M140,170 C250,140 350,100 460,50" stroke="#1f5fa8" stroke-width="2.5" fill="none"/>
+  <path d="M140,190 C250,162 350,124 460,76" stroke="#c0392b" stroke-width="2.5" fill="none"/>
+  <path d="M150,215 C220,190 260,140 300,60" stroke="#6c3483" stroke-width="2.5" fill="none"/>
+  <g stroke="#555" stroke-width="1.2" stroke-dasharray="3,3">
+    <line x1="230.5" y1="164" x2="230.5" y2="220"/>
+    <line x1="256.5" y1="133.5" x2="256.5" y2="220"/>
+  </g>
+  <g fill="#222"><circle cx="230.5" cy="164" r="3.5"/><circle cx="256.5" cy="133.5" r="3.5"/></g>
+  <g font-size="12" fill="#222">
+    <text x="228" y="236" text-anchor="middle">T_f</text>
+    <text x="260" y="236" text-anchor="middle">T_f°</text>
+    <text x="270" y="252" text-anchor="middle">Temperature / K</text>
+    <text x="30" y="125" text-anchor="middle" transform="rotate(-90 30 125)">Vapour pressure</text>
+  </g>
+  <line x1="232" y1="205" x2="255" y2="205" stroke="#1e8449" stroke-width="2"/>
+  <text x="262" y="209" font-size="12" fill="#1e8449">ΔT_f = T_f° − T_f</text>
+  <text x="292" y="50" font-size="12" fill="#6c3483" text-anchor="end">frozen solvent (solid)</text>
+  <text x="400" y="68" font-size="12" fill="#1f5fa8" text-anchor="end">liquid solvent</text>
+  <text x="400" y="120" font-size="12" fill="#c0392b">solution</text>
+  <text x="300" y="160" font-size="11" fill="#555">Freezing point: temperature at which</text>
+  <text x="300" y="174" font-size="11" fill="#555">vapour pressure of the liquid phase</text>
+  <text x="300" y="188" font-size="11" fill="#555">equals that of the solid phase</text>
+</svg>

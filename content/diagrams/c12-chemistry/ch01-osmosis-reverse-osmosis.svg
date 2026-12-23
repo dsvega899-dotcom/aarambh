@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ar" markerWidth="6" markerHeight="5" refX="5" refY="2.5" orient="auto">
+      <path d="M0,0 L6,2.5 L0,5 z" fill="#1e8449"/>
+    </marker>
+    <marker id="ak" markerWidth="6" markerHeight="5" refX="5" refY="2.5" orient="auto">
+      <path d="M0,0 L6,2.5 L0,5 z" fill="#c0392b"/>
+    </marker>
+  </defs>
+  <line x1="262" y1="30" x2="262" y2="250" stroke="#cccccc" stroke-width="1"/>
+  <text x="130" y="22" font-size="13" text-anchor="middle" font-weight="bold" fill="#222">(a) Osmosis</text>
+  <text x="392" y="22" font-size="13" text-anchor="middle" font-weight="bold" fill="#222">(b) Reverse osmosis</text>
+  <!-- (a) -->
+  <rect x="30" y="140" width="100" height="70" fill="#d6eaf8"/>
+  <rect x="130" y="105" width="100" height="105" fill="#f5cba7"/>
+  <polyline points="30,50 30,210 230,210 230,50" stroke="#222" stroke-width="2" fill="none"/>
+  <line x1="130" y1="60" x2="130" y2="210" stroke="#6c3483" stroke-width="3" stroke-dasharray="6,4"/>
+  <line x1="95" y1="185" x2="168" y2="185" stroke="#1e8449" stroke-width="2.5" marker-end="url(#ar)"/>
+  <g font-size="11" fill="#222">
+    <text x="80" y="160" text-anchor="middle">pure solvent</text>
+    <text x="180" y="130" text-anchor="middle">solution</text>
+    <text x="130" y="54" text-anchor="middle" fill="#6c3483">SPM</text>
+    <text x="185" y="203" text-anchor="middle" fill="#1e8449">solvent flow</text>
+  </g>
+  <line x1="240" y1="140" x2="240" y2="105" stroke="#222" stroke-width="1.2"/>
+  <line x1="236" y1="140" x2="244" y2="140" stroke="#222" stroke-width="1.2"/>
+  <line x1="236" y1="105" x2="244" y2="105" stroke="#222" stroke-width="1.2"/>
+  <text x="246" y="127" font-size="11" fill="#222">h</text>
+  <text x="130" y="232" font-size="11" text-anchor="middle" fill="#555">Solvent moves from low to high solute concentration;</text>
+  <text x="130" y="246" font-size="11" text-anchor="middle" fill="#555">extra pressure π on the solution would stop it</text>
+  <!-- (b) -->
+  <rect x="290" y="120" width="100" height="90" fill="#d6eaf8"/>
+  <rect x="390" y="120" width="100" height="90" fill="#f5cba7"/>
+  <polyline points="290,50 290,210 490,210 490,50" stroke="#222" stroke-width="2" fill="none"/>
+  <rect x="392" y="106" width="96" height="12" fill="#7f8c8d" stroke="#222" stroke-width="1.5"/>
+  <line x1="440" y1="106" x2="440" y2="70" stroke="#222" stroke-width="3"/>
+  <line x1="460" y1="46" x2="460" y2="98" stroke="#c0392b" stroke-width="2.5" marker-end="url(#ak)"/>
+  <text x="455" y="62" font-size="11" fill="#c0392b" text-anchor="end">p &gt; π</text>
+  <line x1="390" y1="60" x2="390" y2="210" stroke="#6c3483" stroke-width="3" stroke-dasharray="6,4"/>
+  <line x1="430" y1="185" x2="352" y2="185" stroke="#1e8449" stroke-width="2.5" marker-end="url(#ar)"/>
+  <g font-size="11" fill="#222">
+    <text x="340" y="140" text-anchor="middle">fresh water</text>
+    <text x="440" y="140" text-anchor="middle">sea water</text>
+    <text x="440" y="154" text-anchor="middle">(salt solution)</text>
+    <text x="390" y="54" text-anchor="middle" fill="#6c3483">SPM</text>
+    <text x="335" y="203" text-anchor="middle" fill="#1e8449">water out</text>
+    <text x="434" y="88" text-anchor="end">piston</text>
+  </g>
+  <text x="392" y="232" font-size="11" text-anchor="middle" fill="#555">Pressure larger than π on the solution side drives</text>
+  <text x="392" y="246" font-size="11" text-anchor="middle" fill="#555">pure water out through the membrane (desalination)</text>
+</svg>
