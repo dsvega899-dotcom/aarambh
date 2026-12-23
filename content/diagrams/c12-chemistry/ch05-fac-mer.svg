@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <line x1="260" y1="30" x2="260" y2="225" stroke="#cccccc" stroke-width="1"/>
+  <text x="130" y="22" font-size="14" text-anchor="middle" font-weight="bold" fill="#222">(a) fac-[Co(NH₃)₃(NO₂)₃]</text>
+  <text x="390" y="22" font-size="14" text-anchor="middle" font-weight="bold" fill="#222">(b) mer-[Co(NH₃)₃(NO₂)₃]</text>
+  <line x1="130" y1="47" x2="80" y2="147" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="130" y1="47" x2="202" y2="147" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="130" y1="47" x2="180" y2="103" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="130" y1="47" x2="58" y2="103" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="130" y1="203" x2="80" y2="147" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="130" y1="203" x2="202" y2="147" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="130" y1="203" x2="180" y2="103" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="130" y1="203" x2="58" y2="103" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="80" y1="147" x2="202" y2="147" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="202" y1="147" x2="180" y2="103" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="180" y1="103" x2="58" y2="103" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="58" y1="103" x2="80" y2="147" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="130.0" y1="113.0" x2="130.0" y2="61.0" stroke="#222" stroke-width="2"/>
+  <line x1="130.0" y1="137.0" x2="130.0" y2="189.0" stroke="#222" stroke-width="2"/>
+  <line x1="119.0" y1="129.8" x2="92.8" y2="141.4" stroke="#222" stroke-width="2"/>
+  <line x1="141.5" y1="128.5" x2="188.6" y2="142.9" stroke="#222" stroke-width="2"/>
+  <line x1="141.0" y1="120.2" x2="167.2" y2="108.6" stroke="#222" stroke-width="2"/>
+  <line x1="118.5" y1="121.5" x2="71.4" y2="107.1" stroke="#222" stroke-width="2"/>
+  <text x="130" y="130" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">Co</text>
+  <text x="130" y="52" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0392b">NO₂</text>
+  <text x="130" y="208" font-size="13" font-weight="bold" text-anchor="middle" fill="#1f5fa8">NH₃</text>
+  <text x="80" y="152" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0392b">NO₂</text>
+  <text x="202" y="152" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0392b">NO₂</text>
+  <text x="180" y="108" font-size="13" font-weight="bold" text-anchor="middle" fill="#1f5fa8">NH₃</text>
+  <text x="58" y="108" font-size="13" font-weight="bold" text-anchor="middle" fill="#1f5fa8">NH₃</text>
+  <line x1="390" y1="47" x2="340" y2="147" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="390" y1="47" x2="462" y2="147" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="390" y1="47" x2="440" y2="103" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="390" y1="47" x2="318" y2="103" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="390" y1="203" x2="340" y2="147" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="390" y1="203" x2="462" y2="147" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="390" y1="203" x2="440" y2="103" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="390" y1="203" x2="318" y2="103" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="340" y1="147" x2="462" y2="147" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="462" y1="147" x2="440" y2="103" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="440" y1="103" x2="318" y2="103" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="318" y1="103" x2="340" y2="147" stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="390.0" y1="113.0" x2="390.0" y2="61.0" stroke="#222" stroke-width="2"/>
+  <line x1="390.0" y1="137.0" x2="390.0" y2="189.0" stroke="#222" stroke-width="2"/>
+  <line x1="379.0" y1="129.8" x2="352.8" y2="141.4" stroke="#222" stroke-width="2"/>
+  <line x1="401.5" y1="128.5" x2="448.6" y2="142.9" stroke="#222" stroke-width="2"/>
+  <line x1="401.0" y1="120.2" x2="427.2" y2="108.6" stroke="#222" stroke-width="2"/>
+  <line x1="378.5" y1="121.5" x2="331.4" y2="107.1" stroke="#222" stroke-width="2"/>
+  <text x="390" y="130" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">Co</text>
+  <text x="390" y="52" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0392b">NO₂</text>
+  <text x="390" y="208" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0392b">NO₂</text>
+  <text x="340" y="152" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0392b">NO₂</text>
+  <text x="462" y="152" font-size="13" font-weight="bold" text-anchor="middle" fill="#1f5fa8">NH₃</text>
+  <text x="440" y="108" font-size="13" font-weight="bold" text-anchor="middle" fill="#1f5fa8">NH₃</text>
+  <text x="318" y="108" font-size="13" font-weight="bold" text-anchor="middle" fill="#1f5fa8">NH₃</text>
+  <g font-size="12" text-anchor="middle" fill="#555">
+    <text x="130" y="232">three NO₂ on one face (all cis)</text>
+    <text x="390" y="232">three NO₂ along a meridian (two trans)</text>
+    <text x="260" y="252">Octahedral MA₃B₃: facial (fac) and meridional (mer) geometrical isomers</text>
+  </g>
+</svg>
