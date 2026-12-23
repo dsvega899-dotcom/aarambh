@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 310" font-family="Arial, sans-serif" font-size="11">
+<rect width="520" height="310" fill="#fff"/>
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#2b8a3e"/></marker></defs>
+<text x="260" y="16" text-anchor="middle" font-size="13" font-weight="bold">Flexible exchange rate: a rise in demand for dollars</text>
+<line x1="70" y1="270" x2="70" y2="40" stroke="#333"/>
+<line x1="70" y1="270" x2="470" y2="270" stroke="#333"/>
+<text x="24" y="155" transform="rotate(-90 24 155)" text-anchor="middle">Exchange rate (Rs per $)</text>
+<text x="270" y="303" text-anchor="middle">Quantity of foreign exchange (dollars)</text>
+<line x1="100" y1="250" x2="400" y2="50" stroke="#2b8a3e" stroke-width="2.5"/>
+<text x="404" y="52" fill="#2b8a3e" font-weight="bold">S</text>
+<line x1="100" y1="90" x2="340" y2="250" stroke="#1864ab" stroke-width="2.5"/>
+<text x="344" y="256" fill="#1864ab" font-weight="bold">D</text>
+<line x1="220" y1="90" x2="460" y2="250" stroke="#c92a2a" stroke-width="2.5"/>
+<text x="462" y="246" fill="#c92a2a" font-weight="bold">D′</text>
+<line x1="138" y1="110" x2="244" y2="110" stroke="#495057" stroke-width="1.2" marker-end="url(#ah)"/>
+<g stroke="#495057" stroke-dasharray="4 3">
+<line x1="70" y1="170" x2="220" y2="170"/><line x1="220" y1="170" x2="220" y2="270"/>
+<line x1="70" y1="130" x2="280" y2="130"/><line x1="280" y1="130" x2="280" y2="270"/>
+</g>
+<circle cx="220" cy="170" r="4" fill="#1864ab"/><circle cx="280" cy="130" r="4" fill="#c92a2a"/>
+<text x="210" y="164" text-anchor="end" font-weight="bold">E</text>
+<text x="290" y="126" font-weight="bold">E′</text>
+<text x="64" y="174" text-anchor="end">50</text><text x="64" y="134" text-anchor="end">70</text>
+<text x="220" y="283" text-anchor="middle">q₁</text><text x="280" y="283" text-anchor="middle">q₂</text>
+<rect x="408" y="72" width="106" height="104" rx="6" fill="#f8f9fa" stroke="#adb5bd"/>
+<g font-size="10">
+<text x="414" y="88" font-weight="bold">Demand for $ rises</text>
+<text x="414" y="102">(more travel or</text>
+<text x="414" y="116">imports): D → D′</text>
+<text x="414" y="132">Rs 50 → Rs 70 per $</text>
+<text x="414" y="150" font-weight="bold" fill="#c92a2a">Rupee depreciates,</text>
+<text x="414" y="164" font-weight="bold" fill="#c92a2a">dollar appreciates</text>
+</g>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 320" font-family="Arial, sans-serif" font-size="11">
+<rect width="520" height="320" fill="#fff"/>
+<text x="260" y="16" text-anchor="middle" font-size="13" font-weight="bold">Structure of the balance of payments</text>
+<g stroke="#495057" stroke-width="1.2" fill="none">
+<line x1="260" y1="50" x2="260" y2="60"/><line x1="130" y1="60" x2="390" y2="60"/>
+<line x1="130" y1="60" x2="130" y2="72"/><line x1="390" y1="60" x2="390" y2="72"/>
+<line x1="130" y1="96" x2="130" y2="104"/><line x1="68" y1="104" x2="192" y2="104"/>
+<line x1="68" y1="104" x2="68" y2="112"/><line x1="192" y1="104" x2="192" y2="112"/>
+<line x1="390" y1="96" x2="390" y2="112"/>
+</g>
+<rect x="170" y="26" width="180" height="24" rx="6" fill="#f1f3f5" stroke="#495057"/>
+<text x="260" y="42" text-anchor="middle" font-weight="bold">Balance of payments (BoP)</text>
+<rect x="40" y="72" width="180" height="24" rx="6" fill="#e7f5ff" stroke="#1c7ed6"/>
+<text x="130" y="88" text-anchor="middle" font-weight="bold" fill="#1864ab">Current account</text>
+<rect x="300" y="72" width="180" height="24" rx="6" fill="#fff4e6" stroke="#e8590c"/>
+<text x="390" y="88" text-anchor="middle" font-weight="bold" fill="#d9480f">Capital account</text>
+<g fill="#fff" stroke="#adb5bd">
+<rect x="8" y="112" width="120" height="112" rx="5"/>
+<rect x="134" y="112" width="120" height="112" rx="5"/>
+<rect x="290" y="112" width="200" height="112" rx="5"/>
+</g>
+<g font-size="10">
+<text x="14" y="128" font-weight="bold">Visible trade</text>
+<text x="14" y="143">exports and imports</text>
+<text x="14" y="157">of goods</text>
+<text x="14" y="177" font-weight="bold">Balance of trade</text>
+<text x="14" y="192">= exports of goods</text>
+<text x="14" y="206">− imports of goods</text>
+<text x="140" y="128" font-weight="bold">Invisibles</text>
+<text x="140" y="143">non-factor services</text>
+<text x="140" y="157">(shipping, banking,</text>
+<text x="140" y="171">tourism, software)</text>
+<text x="140" y="185">factor income (wages,</text>
+<text x="140" y="199">interest, profits)</text>
+<text x="140" y="213">transfers (gifts, remit.)</text>
+<text x="296" y="128" font-weight="bold">Trade in assets (inflow = credit)</text>
+<text x="296" y="144">• foreign direct investment (FDI)</text>
+<text x="296" y="158">• portfolio / FII investment</text>
+<text x="296" y="172">• external commercial borrowings</text>
+<text x="296" y="186">• external assistance, short-term debt</text>
+<text x="296" y="200">• banking capital (incl. NRI deposits)</text>
+<text x="296" y="214">• purchase of foreign assets = debit</text>
+</g>
+<rect x="8" y="236" width="246" height="76" rx="6" fill="#e7f5ff" stroke="#1c7ed6"/>
+<g font-size="10">
+<text x="16" y="252" font-weight="bold">Current account balance</text>
+<text x="16" y="267">= balance of trade + net invisibles</text>
+<text x="16" y="282">surplus: receipts &gt; payments (country lends)</text>
+<text x="16" y="297">deficit: receipts &lt; payments (country borrows)</text>
+</g>
+<rect x="266" y="236" width="246" height="76" rx="6" fill="#f8f9fa" stroke="#495057"/>
+<g font-size="10">
+<text x="274" y="252" font-weight="bold">Overall balance</text>
+<text x="274" y="267">= CA + KA + errors and omissions</text>
+<text x="274" y="282">deficit: reserves fall; surplus: reserves rise</text>
+<text x="274" y="297">(official reserve transactions settle it)</text>
+</g>
+</svg>
