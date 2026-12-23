@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="a2" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333"/>
+    </marker>
+  </defs>
+  <text x="14" y="18" font-size="12" fill="#333">Young's double-slit arrangement (not to scale: D is much larger than d)</text>
+  <!-- source and first pinhole -->
+  <circle cx="50" cy="130" r="5" fill="#f39c12"/>
+  <text x="38" y="155" font-size="12" font-weight="bold">S</text>
+  <path d="M 80 105 A 36 36 0 0 1 80 155" fill="none" stroke="#f39c12" stroke-width="1.2"/>
+  <path d="M 105 90 A 62 62 0 0 1 105 170" fill="none" stroke="#f39c12" stroke-width="1.2"/>
+  <path d="M 130 78 A 86 86 0 0 1 130 182" fill="none" stroke="#f39c12" stroke-width="1.2"/>
+  <!-- double slit barrier -->
+  <line x1="170" y1="40" x2="170" y2="106" stroke="#333" stroke-width="4"/>
+  <line x1="170" y1="114" x2="170" y2="146" stroke="#333" stroke-width="4"/>
+  <line x1="170" y1="154" x2="170" y2="220" stroke="#333" stroke-width="4"/>
+  <text x="178" y="106" font-size="12" font-weight="bold">S₁</text>
+  <text x="178" y="166" font-size="12" font-weight="bold">S₂</text>
+  <line x1="150" y1="110" x2="150" y2="150" stroke="#333" stroke-width="1" marker-start="url(#a2)" marker-end="url(#a2)"/>
+  <text x="138" y="134" font-size="12" font-style="italic">d</text>
+  <!-- screen -->
+  <line x1="470" y1="25" x2="470" y2="235" stroke="#333" stroke-width="3"/>
+  <text x="400" y="250" font-size="12">screen GG′</text>
+  <text x="474" y="250" font-size="11" fill="#9a7a10">fringes</text>
+  <rect x="482" y="40" width="22" height="12" fill="#f5c542"/>
+  <rect x="482" y="68" width="22" height="12" fill="#f5c542"/>
+  <rect x="482" y="96" width="22" height="12" fill="#f5c542"/>
+  <rect x="482" y="124" width="22" height="12" fill="#f5c542"/>
+  <rect x="482" y="152" width="22" height="12" fill="#f5c542"/>
+  <rect x="482" y="180" width="22" height="12" fill="#f5c542"/>
+  <rect x="482" y="208" width="22" height="12" fill="#f5c542"/>
+  <!-- centre line -->
+  <line x1="170" y1="130" x2="470" y2="130" stroke="#777" stroke-dasharray="4,3"/>
+  <circle cx="470" cy="130" r="2.5" fill="#000"/>
+  <text x="452" y="146" font-size="12" font-weight="bold">O</text>
+  <!-- point P -->
+  <line x1="170" y1="110" x2="470" y2="60" stroke="#c0392b" stroke-width="1.6"/>
+  <line x1="170" y1="150" x2="470" y2="60" stroke="#1f5fa8" stroke-width="1.6"/>
+  <circle cx="470" cy="60" r="3" fill="#000"/>
+  <text x="452" y="54" font-size="12" font-weight="bold">P</text>
+  <line x1="460" y1="62" x2="460" y2="128" stroke="#333" stroke-width="1" marker-start="url(#a2)" marker-end="url(#a2)"/>
+  <text x="446" y="100" font-size="12" font-style="italic">x</text>
+  <line x1="170" y1="212" x2="470" y2="212" stroke="#333" stroke-width="1" marker-start="url(#a2)" marker-end="url(#a2)"/>
+  <rect x="300" y="203" width="30" height="16" fill="#ffffff"/>
+  <text x="309" y="216" font-size="12" font-style="italic">D</text>
+  <text x="250" y="74" font-size="11" fill="#c0392b">S₁P</text>
+  <text x="262" y="148" font-size="11" fill="#1f5fa8">S₂P</text>
+  <text x="200" y="182" font-size="12" fill="#333">path difference S₂P − S₁P ≈ xd/D</text>
+  <text x="200" y="198" font-size="12" fill="#333">bright: x = nλD/d ;  fringe width β = λD/d</text>
+</svg>

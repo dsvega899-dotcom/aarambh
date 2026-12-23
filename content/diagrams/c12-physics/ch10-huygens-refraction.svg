@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/>
+    </marker>
+  </defs>
+  <rect x="0" y="140" width="520" height="120" fill="#eaf4fb"/>
+  <line x1="20" y1="140" x2="500" y2="140" stroke="#333" stroke-width="2"/>
+  <text x="400" y="128" font-size="12" fill="#333">Medium 1 (speed v₁)</text>
+  <text x="370" y="160" font-size="12" fill="#333">Medium 2 (speed v₂ &lt; v₁)</text>
+  <!-- normal at A -->
+  <line x1="150" y1="60" x2="150" y2="252" stroke="#777" stroke-width="1" stroke-dasharray="4,3"/>
+  <!-- incident rays -->
+  <line x1="81.1" y1="82.1" x2="150" y2="140" stroke="#c0392b" stroke-width="1.8" marker-end="url(#ar)"/>
+  <line x1="182" y1="24.1" x2="320" y2="140" stroke="#c0392b" stroke-width="1.8" marker-end="url(#ar)"/>
+  <!-- incident wavefront AB -->
+  <line x1="150" y1="140" x2="220.3" y2="56.3" stroke="#1f5fa8" stroke-width="2.5"/>
+  <text x="230" y="44" font-size="11" fill="#1f5fa8">incident wavefront AB</text>
+  <!-- secondary wavelet from A -->
+  <path d="M 63.2 140 A 86.8 86.8 0 0 0 236.8 140" fill="none" stroke="#1f5fa8" stroke-width="1" stroke-dasharray="5,4"/>
+  <!-- refracted wavefront CE -->
+  <line x1="320" y1="140" x2="194.3" y2="214.6" stroke="#1f5fa8" stroke-width="2.5"/>
+  <text x="382" y="200" font-size="11" fill="#1f5fa8">refracted wavefront CE</text>
+  <text x="382" y="212" font-size="11" fill="#1f5fa8">(tangent to the wavelet)</text>
+  <!-- refracted rays -->
+  <line x1="150" y1="140" x2="211.3" y2="243.2" stroke="#c0392b" stroke-width="1.8" marker-end="url(#ar)"/>
+  <line x1="320" y1="140" x2="376.2" y2="234.6" stroke="#c0392b" stroke-width="1.8" marker-end="url(#ar)"/>
+  <!-- angles -->
+  <path d="M 150 112 A 28 28 0 0 0 128.6 122" fill="none" stroke="#333" stroke-width="1"/>
+  <text x="131" y="108" font-size="13" font-style="italic" fill="#333">i</text>
+  <path d="M 150 168 A 28 28 0 0 0 164.3 164.1" fill="none" stroke="#333" stroke-width="1"/>
+  <text x="153" y="181" font-size="13" font-style="italic" fill="#333">r</text>
+  <!-- points -->
+  <circle cx="150" cy="140" r="2.5" fill="#000"/>
+  <circle cx="220.3" cy="56.3" r="2.5" fill="#000"/>
+  <circle cx="320" cy="140" r="2.5" fill="#000"/>
+  <circle cx="194.3" cy="214.6" r="2.5" fill="#000"/>
+  <text x="136" y="154" font-size="13" font-weight="bold">A</text>
+  <text x="208" y="50" font-size="13" font-weight="bold">B</text>
+  <text x="324" y="134" font-size="13" font-weight="bold">C</text>
+  <text x="180" y="226" font-size="13" font-weight="bold">E</text>
+  <text x="276" y="96" font-size="12" fill="#333">BC = v₁τ</text>
+  <text x="60" y="200" font-size="12" fill="#333">AE = v₂τ</text>
+  <line x1="108" y1="197" x2="174" y2="187" stroke="#999" stroke-width="0.8"/>
+  <text x="20" y="20" font-size="12" fill="#333">Huygens construction: refraction into a denser medium</text>
+</svg>
