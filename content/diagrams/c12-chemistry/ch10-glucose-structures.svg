@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <line x1="172" y1="30" x2="172" y2="250" stroke="#cccccc" stroke-width="1"/>
+  <text x="86" y="20" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">Open chain (Fischer)</text>
+  <text x="86" y="36" font-size="12" text-anchor="middle" fill="#1f5fa8">D-(+)-glucose</text>
+  <text x="86" y="62" font-size="13" text-anchor="middle" fill="#222">¹CHO</text>
+  <line x1="86" y1="66" x2="86" y2="190" stroke="#222" stroke-width="2"/>
+  <text x="86" y="205" font-size="13" text-anchor="middle" fill="#222">⁶CH₂OH</text>
+  <line x1="56" y1="78" x2="116" y2="78" stroke="#222" stroke-width="2"/>
+  <text x="52" y="82" font-size="12" text-anchor="end" fill="#222">H</text>
+  <text x="120" y="82" font-size="12" text-anchor="start" fill="#c0392b">OH</text>
+  <text x="93" y="74" font-size="9" text-anchor="start" fill="#555">2</text>
+  <line x1="56" y1="108" x2="116" y2="108" stroke="#222" stroke-width="2"/>
+  <text x="52" y="112" font-size="12" text-anchor="end" fill="#c0392b">HO</text>
+  <text x="120" y="112" font-size="12" text-anchor="start" fill="#222">H</text>
+  <text x="93" y="104" font-size="9" text-anchor="start" fill="#555">3</text>
+  <line x1="56" y1="138" x2="116" y2="138" stroke="#222" stroke-width="2"/>
+  <text x="52" y="142" font-size="12" text-anchor="end" fill="#222">H</text>
+  <text x="120" y="142" font-size="12" text-anchor="start" fill="#c0392b">OH</text>
+  <text x="93" y="134" font-size="9" text-anchor="start" fill="#555">4</text>
+  <line x1="56" y1="168" x2="116" y2="168" stroke="#222" stroke-width="2"/>
+  <text x="52" y="172" font-size="12" text-anchor="end" fill="#222">H</text>
+  <text x="120" y="172" font-size="12" text-anchor="start" fill="#c0392b">OH</text>
+  <text x="93" y="164" font-size="9" text-anchor="start" fill="#555">5</text>
+  <text x="86" y="228" font-size="11" text-anchor="middle" fill="#555">OH on C-5 on the right → D</text>
+  <text x="86" y="244" font-size="11" text-anchor="middle" fill="#555">C-5 OH adds to C-1 → ring</text>
+  <text x="258" y="20" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">α-D-glucopyranose</text>
+  <line x1="226" y1="95" x2="290" y2="95" stroke="#222" stroke-width="2"/>
+  <line x1="290" y1="95" x2="320" y2="125" stroke="#222" stroke-width="2"/>
+  <line x1="196" y1="125" x2="226" y2="95" stroke="#222" stroke-width="2"/>
+  <line x1="320" y1="125" x2="288" y2="155" stroke="#222" stroke-width="4"/>
+  <line x1="288" y1="155" x2="228" y2="155" stroke="#222" stroke-width="4"/>
+  <line x1="228" y1="155" x2="196" y2="125" stroke="#222" stroke-width="4"/>
+  <circle cx="290" cy="95" r="8" fill="#ffffff"/>
+  <text x="290" y="100" font-size="13" text-anchor="middle" fill="#c0392b" font-weight="bold">O</text>
+  <line x1="226" y1="95" x2="226" y2="73" stroke="#222" stroke-width="1.5"/>
+  <line x1="226" y1="95" x2="226" y2="95" stroke="#222" stroke-width="1.5"/>
+  <text x="226" y="69" font-size="11" text-anchor="middle" fill="#1f5fa8">⁶CH₂OH</text>
+  <text x="226" y="107" font-size="11" text-anchor="middle" fill="#222"></text>
+  <line x1="226" y1="95" x2="226" y2="105" stroke="#222" stroke-width="1.5"/>
+  <text x="230" y="115" font-size="11" text-anchor="start" fill="#222">H</text>
+  <line x1="196" y1="125" x2="196" y2="103" stroke="#222" stroke-width="1.5"/>
+  <line x1="196" y1="125" x2="196" y2="147" stroke="#222" stroke-width="1.5"/>
+  <text x="196" y="99" font-size="11" text-anchor="middle" fill="#222">H</text>
+  <text x="196" y="159" font-size="11" text-anchor="middle" fill="#222">HO</text>
+  <line x1="228" y1="155" x2="228" y2="143" stroke="#222" stroke-width="1.5"/>
+  <line x1="228" y1="155" x2="228" y2="177" stroke="#222" stroke-width="1.5"/>
+  <text x="228" y="139" font-size="11" text-anchor="middle" fill="#222">OH</text>
+  <text x="228" y="189" font-size="11" text-anchor="middle" fill="#222">H</text>
+  <line x1="288" y1="155" x2="288" y2="143" stroke="#222" stroke-width="1.5"/>
+  <line x1="288" y1="155" x2="288" y2="177" stroke="#222" stroke-width="1.5"/>
+  <text x="288" y="139" font-size="11" text-anchor="middle" fill="#222">H</text>
+  <text x="288" y="189" font-size="11" text-anchor="middle" fill="#222">OH</text>
+  <line x1="320" y1="125" x2="320" y2="103" stroke="#222" stroke-width="1.5"/>
+  <line x1="320" y1="125" x2="320" y2="147" stroke="#222" stroke-width="1.5"/>
+  <text x="320" y="99" font-size="11" text-anchor="middle" fill="#222">H</text>
+  <text x="320" y="159" font-size="11" text-anchor="middle" fill="#c0392b">OH</text>
+  <text x="302.6" y="129.0" font-size="9" text-anchor="middle" fill="#555">1</text>
+  <text x="279.6" y="150.6" font-size="9" text-anchor="middle" fill="#555">2</text>
+  <text x="236.4" y="150.6" font-size="9" text-anchor="middle" fill="#555">3</text>
+  <text x="213.4" y="129.0" font-size="9" text-anchor="middle" fill="#555">4</text>
+  <text x="245.0" y="109.4" font-size="9" text-anchor="middle" fill="#555">5</text>
+  <text x="258" y="222" font-size="12" text-anchor="middle" fill="#c0392b">C-1 OH down</text>
+  <text x="258" y="238" font-size="11" text-anchor="middle" fill="#555">(opposite side to CH₂OH)</text>
+  <line x1="345" y1="30" x2="345" y2="250" stroke="#cccccc" stroke-width="1"/>
+  <text x="432" y="20" font-size="13" text-anchor="middle" fill="#222" font-weight="bold">β-D-glucopyranose</text>
+  <line x1="400" y1="95" x2="464" y2="95" stroke="#222" stroke-width="2"/>
+  <line x1="464" y1="95" x2="494" y2="125" stroke="#222" stroke-width="2"/>
+  <line x1="370" y1="125" x2="400" y2="95" stroke="#222" stroke-width="2"/>
+  <line x1="494" y1="125" x2="462" y2="155" stroke="#222" stroke-width="4"/>
+  <line x1="462" y1="155" x2="402" y2="155" stroke="#222" stroke-width="4"/>
+  <line x1="402" y1="155" x2="370" y2="125" stroke="#222" stroke-width="4"/>
+  <circle cx="464" cy="95" r="8" fill="#ffffff"/>
+  <text x="464" y="100" font-size="13" text-anchor="middle" fill="#c0392b" font-weight="bold">O</text>
+  <line x1="400" y1="95" x2="400" y2="73" stroke="#222" stroke-width="1.5"/>
+  <line x1="400" y1="95" x2="400" y2="95" stroke="#222" stroke-width="1.5"/>
+  <text x="400" y="69" font-size="11" text-anchor="middle" fill="#1f5fa8">⁶CH₂OH</text>
+  <text x="400" y="107" font-size="11" text-anchor="middle" fill="#222"></text>
+  <line x1="400" y1="95" x2="400" y2="105" stroke="#222" stroke-width="1.5"/>
+  <text x="404" y="115" font-size="11" text-anchor="start" fill="#222">H</text>
+  <line x1="370" y1="125" x2="370" y2="103" stroke="#222" stroke-width="1.5"/>
+  <line x1="370" y1="125" x2="370" y2="147" stroke="#222" stroke-width="1.5"/>
+  <text x="370" y="99" font-size="11" text-anchor="middle" fill="#222">H</text>
+  <text x="370" y="159" font-size="11" text-anchor="middle" fill="#222">HO</text>
+  <line x1="402" y1="155" x2="402" y2="143" stroke="#222" stroke-width="1.5"/>
+  <line x1="402" y1="155" x2="402" y2="177" stroke="#222" stroke-width="1.5"/>
+  <text x="402" y="139" font-size="11" text-anchor="middle" fill="#222">OH</text>
+  <text x="402" y="189" font-size="11" text-anchor="middle" fill="#222">H</text>
+  <line x1="462" y1="155" x2="462" y2="143" stroke="#222" stroke-width="1.5"/>
+  <line x1="462" y1="155" x2="462" y2="177" stroke="#222" stroke-width="1.5"/>
+  <text x="462" y="139" font-size="11" text-anchor="middle" fill="#222">H</text>
+  <text x="462" y="189" font-size="11" text-anchor="middle" fill="#222">OH</text>
+  <line x1="494" y1="125" x2="494" y2="103" stroke="#222" stroke-width="1.5"/>
+  <line x1="494" y1="125" x2="494" y2="147" stroke="#222" stroke-width="1.5"/>
+  <text x="494" y="99" font-size="11" text-anchor="middle" fill="#c0392b">OH</text>
+  <text x="494" y="159" font-size="11" text-anchor="middle" fill="#222">H</text>
+  <text x="476.6" y="129.0" font-size="9" text-anchor="middle" fill="#555">1</text>
+  <text x="453.6" y="150.6" font-size="9" text-anchor="middle" fill="#555">2</text>
+  <text x="410.4" y="150.6" font-size="9" text-anchor="middle" fill="#555">3</text>
+  <text x="387.4" y="129.0" font-size="9" text-anchor="middle" fill="#555">4</text>
+  <text x="419.0" y="109.4" font-size="9" text-anchor="middle" fill="#555">5</text>
+  <text x="432" y="222" font-size="12" text-anchor="middle" fill="#c0392b">C-1 OH up</text>
+  <text x="432" y="238" font-size="11" text-anchor="middle" fill="#555">(same side as CH₂OH)</text>
+</svg>
