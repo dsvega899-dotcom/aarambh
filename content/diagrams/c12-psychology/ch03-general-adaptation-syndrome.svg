@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#fff"/>
+<text x="260" y="18" text-anchor="middle" font-size="13" font-weight="bold">Selye's General Adaptation Syndrome (GAS)</text>
+<line x1="60" y1="40" x2="60" y2="210" stroke="#333"/><line x1="60" y1="210" x2="500" y2="210" stroke="#333"/>
+<text x="22" y="125" transform="rotate(-90 22 125)" text-anchor="middle">Resistance to stress</text>
+<text x="280" y="240" text-anchor="middle">Time under continued stress →</text>
+<line x1="60" y1="140" x2="500" y2="140" stroke="#868e96" stroke-dasharray="5 3"/>
+<text x="180" y="153" font-size="9" fill="#495057">normal level of resistance</text>
+<line x1="170" y1="40" x2="170" y2="210" stroke="#ced4da"/><line x1="350" y1="40" x2="350" y2="210" stroke="#ced4da"/>
+<path d="M60,140 C90,140 100,175 120,178 C140,180 150,120 170,90 C200,62 320,62 350,75 C390,95 420,170 470,200" fill="none" stroke="#c92a2a" stroke-width="2.5"/>
+<text x="115" y="52" text-anchor="middle" font-weight="bold" fill="#1864ab">1 Alarm reaction</text>
+<text x="115" y="196" text-anchor="middle" font-size="9">shock, then fight-or-flight;</text>
+<text x="115" y="206" text-anchor="middle" font-size="9">adrenal-pituitary-cortex activated</text>
+<text x="260" y="52" text-anchor="middle" font-weight="bold" fill="#2b8a3e">2 Resistance</text>
+<text x="260" y="110" text-anchor="middle" font-size="9">body copes with prolonged stress;</text>
+<text x="260" y="122" text-anchor="middle" font-size="9">resources used cautiously</text>
+<text x="425" y="52" text-anchor="middle" font-weight="bold" fill="#e67700">3 Exhaustion</text>
+<text x="395" y="190" text-anchor="middle" font-size="9">resources drained;</text>
+<text x="395" y="202" text-anchor="middle" font-size="9">stress-related diseases likely</text>
+</svg>
