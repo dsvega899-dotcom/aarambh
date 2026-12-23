@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="340" fill="#fff"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#495057"/></marker></defs>
+<text x="260" y="18" text-anchor="middle" font-size="13" font-weight="bold">From GDP to personal disposable income (NCERT Figure 2.3 idea)</text>
+<g text-anchor="middle" font-weight="bold" font-size="10.5">
+<rect x="20" y="34" width="190" height="30" rx="5" fill="#e7f5ff" stroke="#1864ab"/><text x="115" y="53">GDP at market prices</text>
+<rect x="20" y="86" width="190" height="30" rx="5" fill="#e7f5ff" stroke="#1864ab"/><text x="115" y="105">GNP at market prices</text>
+<rect x="20" y="138" width="190" height="30" rx="5" fill="#e7f5ff" stroke="#1864ab"/><text x="115" y="157">NNP at market prices</text>
+<rect x="20" y="190" width="190" height="30" rx="5" fill="#fff9db" stroke="#e67700"/><text x="115" y="209">NNPfc = National Income (NI)</text>
+<rect x="20" y="242" width="190" height="30" rx="5" fill="#ebfbee" stroke="#2b8a3e"/><text x="115" y="261">Personal Income (PI)</text>
+<rect x="20" y="294" width="190" height="30" rx="5" fill="#ebfbee" stroke="#2b8a3e"/><text x="115" y="313">Personal Disposable Income</text>
+</g>
+<g stroke="#495057" stroke-width="1.5">
+<line x1="115" y1="65" x2="115" y2="84" marker-end="url(#a)"/>
+<line x1="115" y1="117" x2="115" y2="136" marker-end="url(#a)"/>
+<line x1="115" y1="169" x2="115" y2="188" marker-end="url(#a)"/>
+<line x1="115" y1="221" x2="115" y2="240" marker-end="url(#a)"/>
+<line x1="115" y1="273" x2="115" y2="292" marker-end="url(#a)"/>
+</g>
+<g font-size="9.5">
+<text x="125" y="79">+ NFIA (net factor income from abroad)</text>
+<text x="125" y="131">− Depreciation</text>
+<text x="125" y="183">− Net indirect taxes (indirect taxes − subsidies)</text>
+<text x="125" y="230">− Undistributed profits − Corporate tax</text>
+<text x="125" y="240">− Net interest paid by households + Transfers</text>
+<text x="125" y="287">− Personal tax payments − Non-tax payments</text>
+</g>
+<rect x="315" y="34" width="190" height="130" rx="6" fill="#f8f9fa" stroke="#adb5bd"/>
+<text x="410" y="52" text-anchor="middle" font-weight="bold">Other routes to National Income</text>
+<text x="325" y="72">GDPmp − Depreciation = NDPmp</text>
+<text x="325" y="89">NDPmp − NIT = NDPfc</text>
+<text x="325" y="106">NDPfc + NFIA = NNPfc (NI)</text>
+<text x="325" y="128">Gross − Depreciation = Net</text>
+<text x="325" y="143">Domestic + NFIA = National</text>
+<text x="325" y="158">Market price − NIT = Factor cost</text>
+</svg>
