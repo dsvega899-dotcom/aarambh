@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 280" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="280" fill="#fff"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#495057"/></marker></defs>
+<text x="260" y="18" text-anchor="middle" font-size="13" font-weight="bold">From net profit to each partner's share</text>
+<g text-anchor="middle">
+<rect x="20" y="40" width="150" height="84" rx="6" fill="#f8f9fa" stroke="#495057"/>
+<text x="95" y="58" font-weight="bold">Profit and Loss A/c</text>
+<text x="95" y="74">Charges deducted here:</text>
+<text x="95" y="87">interest on partner's loan,</text>
+<text x="95" y="100">rent paid to a partner,</text>
+<text x="95" y="113">manager's commission</text>
+<rect x="190" y="40" width="160" height="200" rx="6" fill="#e7f5ff" stroke="#1864ab"/>
+<text x="270" y="58" font-weight="bold" fill="#1864ab">P&amp;L Appropriation A/c</text>
+<text x="270" y="80" font-weight="bold">Credit side</text>
+<text x="270" y="94">Net profit (from P&amp;L A/c)</text>
+<text x="270" y="108">+ Interest on drawings</text>
+<text x="270" y="132" font-weight="bold">Debit side</text>
+<text x="270" y="146">Interest on capital</text>
+<text x="270" y="160">Salary to partners</text>
+<text x="270" y="174">Commission to partners</text>
+<text x="270" y="188">Transfer to reserve</text>
+<text x="270" y="210" font-weight="bold" fill="#2b8a3e">Balance = divisible profit</text>
+<text x="270" y="224">shared in profit sharing ratio</text>
+<rect x="375" y="70" width="130" height="50" rx="6" fill="#ebfbee" stroke="#2b8a3e"/>
+<text x="440" y="90" font-weight="bold" fill="#2b8a3e">Partners' Capital /</text>
+<text x="440" y="104" font-weight="bold" fill="#2b8a3e">Current A/cs</text>
+<rect x="375" y="150" width="130" height="90" rx="6" fill="#fff5f5" stroke="#c92a2a"/>
+<text x="440" y="168" font-weight="bold" fill="#c92a2a">Loss year</text>
+<text x="440" y="184">No interest on capital,</text>
+<text x="440" y="197">salary or commission;</text>
+<text x="440" y="210">interest on drawings is</text>
+<text x="440" y="223">still credited</text>
+</g>
+<line x1="170" y1="75" x2="188" y2="75" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="350" y1="95" x2="373" y2="95" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="20" y="262" font-size="9" fill="#495057">Charges are allowed even if they create a loss; appropriations are allowed only out of profit.</text>
+</svg>
