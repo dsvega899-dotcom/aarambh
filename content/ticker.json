@@ -13,25 +13,13 @@
  },
  {
   "kind": "new",
-  "text": "New: Class 12 Biology complete · 13 chapters, every NCERT exercise solved, 51 diagrams, video solutions + board practice paper",
-  "url": "subjects/c12-biology/",
+  "text": "New: Class 12 Biology and Mathematics complete · every NCERT exercise solved, 130 diagrams, video solutions + board practice papers",
+  "url": "school/",
   "until": "2027-01-03"
- },
- {
-  "kind": "new",
-  "text": "New: Class 12 Mathematics complete · 13 chapters, every NCERT example and exercise solved, 79 diagrams, video solutions + board practice paper",
-  "url": "subjects/c12-maths/",
-  "until": "2027-01-03"
- },
- {
-  "kind": "new",
-  "text": "New: Class 12 Chemistry complete · 10 chapters, every NCERT example and exercise solved, 52 diagrams, video solutions + board practice paper",
-  "url": "subjects/c12-chemistry/",
-  "until": "2026-12-29"
  },
  {
   "kind": "news",
-  "text": "CLAT 2027: UG counselling is on hold while the Delhi High Court hears result challenges · next hearing 7 January · result grievances close 24 December",
+  "text": "CLAT 2027: UG counselling is on hold by Delhi High Court order · next hearing on 7 January · follow updates on the Consortium site",
   "url": "https://consortiumofnlus.ac.in/",
   "until": "2027-01-07"
  },
@@ -55,21 +43,15 @@
  },
  {
   "kind": "news",
-  "text": "JEE Main 2027 Session 1 exams on 20–24 and 28 January · exam city slip expected on 30 December on the NTA site",
-  "url": "https://www.nta.ac.in/",
+  "text": "JEE Main 2027 Session 1 on 20–24 and 28 January · exam city slip due on 30 December on the NTA JEE Main site",
+  "url": "https://jeemain.nta.nic.in/",
   "until": "2027-01-20"
  },
  {
   "kind": "news",
-  "text": "AILET 2027 results are out (17 Dec) · download your scorecard and follow admission updates on the NLU Delhi website",
-  "url": "https://nationallawuniversitydelhi.in/",
-  "until": "2027-01-10"
- },
- {
-  "kind": "news",
-  "text": "UGC NET December 2026 exams ended on 21 Dec · the provisional answer key and objection window will come on the NTA site",
-  "url": "https://ugcnet.nta.nic.in/",
-  "until": "2027-01-10"
+  "text": "CBSE Class 9 and 11 registration is open · schools register students by 1 February 2027 (fee ₹320) · check your details with your school",
+  "url": "https://www.cbse.gov.in/",
+  "until": "2027-01-28"
  },
  {
   "kind": "soon",
@@ -85,26 +67,8 @@
  },
  {
   "kind": "soon",
-  "text": "Class 12 complete chapter-wise notes · all streams by mid-January 2027",
-  "url": "school/",
+  "text": "Coming: Class 12 by mid-Jan · Class 10 by end-Jan · Class 9 and 11 by mid-Feb · UPSC by mid-March · Law and MBBS by end-April",
+  "url": "departments/",
   "until": "2027-01-31"
- },
- {
-  "kind": "soon",
-  "text": "Class 10 complete chapter-wise notes · by end of January 2027, before the boards",
-  "url": "school/",
-  "until": "2027-02-15"
- },
- {
-  "kind": "soon",
-  "text": "Class 9 and Class 11 complete notes · by mid-February 2027 · UPSC by mid-March",
-  "url": "departments/",
-  "until": "2027-03-31"
- },
- {
-  "kind": "soon",
-  "text": "Law and MBBS complete notes · by end of April 2027 · Hindi version after that",
-  "url": "departments/",
-  "until": "2027-04-30"
  }
 ]
