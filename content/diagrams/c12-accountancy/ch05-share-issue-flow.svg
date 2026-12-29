@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 290" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="290" fill="#fff"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#495057"/></marker></defs>
+<text x="260" y="18" text-anchor="middle" font-size="13" font-weight="bold">From application to reissue</text>
+<g text-anchor="middle">
+<rect x="10" y="34" width="92" height="46" rx="6" fill="#e7f5ff" stroke="#1864ab"/><text x="56" y="53" font-weight="bold">Application</text><text x="56" y="67">Bank Dr</text>
+<rect x="114" y="34" width="92" height="46" rx="6" fill="#e7f5ff" stroke="#1864ab"/><text x="160" y="53" font-weight="bold">Allotment</text><text x="160" y="67">(+ premium)</text>
+<rect x="218" y="34" width="92" height="46" rx="6" fill="#e7f5ff" stroke="#1864ab"/><text x="264" y="53" font-weight="bold">Calls</text><text x="264" y="67">first, final</text>
+<rect x="322" y="34" width="92" height="46" rx="6" fill="#fff5f5" stroke="#c92a2a"/><text x="368" y="53" font-weight="bold" fill="#c92a2a">Forfeiture</text><text x="368" y="67">if calls unpaid</text>
+<rect x="426" y="34" width="84" height="46" rx="6" fill="#ebfbee" stroke="#2b8a3e"/><text x="468" y="53" font-weight="bold" fill="#2b8a3e">Reissue</text><text x="468" y="67">at par / discount</text>
+</g>
+<line x1="102" y1="57" x2="112" y2="57" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="206" y1="57" x2="216" y2="57" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="310" y1="57" x2="320" y2="57" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="414" y1="57" x2="424" y2="57" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="10" y="96" width="245" height="184" rx="6" fill="#fff" stroke="#adb5bd"/>
+<text x="20" y="114" font-weight="bold">Where balances appear (Schedule III)</text>
+<text x="20" y="132">Share capital (note): called up − calls in arrears</text>
+<text x="20" y="147">   + forfeited shares (Share Forfeiture balance)</text>
+<text x="20" y="165">Reserves and surplus: securities premium,</text>
+<text x="20" y="180">   capital reserve</text>
+<text x="20" y="198">Other current liabilities: calls in advance</text>
+<text x="20" y="216">Table F interest: arrears up to 10% (received),</text>
+<text x="20" y="231">   advance up to 12% (paid)</text>
+<text x="20" y="252">Over-subscription: reject, pro-rata, or both;</text>
+<text x="20" y="267">   excess applied to the same applicant's dues</text>
+<rect x="265" y="96" width="245" height="184" rx="6" fill="#fff" stroke="#adb5bd"/>
+<text x="275" y="114" font-weight="bold">Forfeiture and reissue entries</text>
+<text x="275" y="132">Share Capital Dr (called-up value)</text>
+<text x="275" y="147">Securities Premium Dr (if premium unpaid)</text>
+<text x="275" y="162">   To unpaid Allotment / Calls</text>
+<text x="275" y="177">   To Share Forfeiture (amount paid)</text>
+<text x="275" y="198">Bank Dr + Share Forfeiture Dr (discount)</text>
+<text x="275" y="213">   To Share Capital</text>
+<text x="275" y="231">Share Forfeiture Dr  To Capital Reserve</text>
+<text x="275" y="246">   (forfeited on reissued shares − discount)</text>
+<text x="275" y="267" fill="#c92a2a">Discount on reissue cannot exceed forfeiture</text>
+</svg>
