@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 390" font-family="Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333333"/></marker></defs>
+<text x="260" y="20" font-size="14" font-weight="bold" text-anchor="middle" fill="#222222">Spermatogenesis and oogenesis compared</text>
+<text x="110" y="46" font-size="12" font-weight="bold" text-anchor="middle" fill="#1f4e8c">Spermatogenesis (testis)</text>
+<text x="400" y="46" font-size="12" font-weight="bold" text-anchor="middle" fill="#8c1f4e">Oogenesis (ovary)</text>
+<g font-size="10" text-anchor="middle" fill="#222222">
+<rect x="25" y="60" width="170" height="36" rx="5" fill="#e8f0fb" stroke="#1f4e8c"/>
+<text x="110" y="82">Spermatogonium (2n = 46)</text>
+<rect x="305" y="60" width="190" height="36" rx="5" fill="#fbe8f0" stroke="#8c1f4e"/>
+<text x="400" y="76">Oogonium (2n = 46)</text>
+<text x="400" y="90" font-size="9.5">formed only in fetal life</text>
+<rect x="25" y="122" width="170" height="36" rx="5" fill="#e8f0fb" stroke="#1f4e8c"/>
+<text x="110" y="144">Primary spermatocyte (2n)</text>
+<rect x="305" y="122" width="190" height="36" rx="5" fill="#fbe8f0" stroke="#8c1f4e"/>
+<text x="400" y="138">Primary oocyte (2n)</text>
+<text x="400" y="152" font-size="9.5">arrested in prophase I</text>
+<rect x="25" y="184" width="170" height="36" rx="5" fill="#e8f0fb" stroke="#1f4e8c"/>
+<text x="110" y="199">2 secondary spermatocytes</text>
+<text x="110" y="213" font-size="9.5">(n = 23 each, equal cells)</text>
+<rect x="305" y="184" width="190" height="36" rx="5" fill="#fbe8f0" stroke="#8c1f4e"/>
+<text x="400" y="199">Secondary oocyte (n)</text>
+<text x="400" y="213" font-size="9.5">+ 1st polar body (unequal division)</text>
+<rect x="25" y="246" width="170" height="36" rx="5" fill="#e8f0fb" stroke="#1f4e8c"/>
+<text x="110" y="268">4 spermatids (n = 23 each)</text>
+<rect x="305" y="246" width="190" height="36" rx="5" fill="#fbe8f0" stroke="#8c1f4e"/>
+<text x="400" y="262">Ovum (ootid, n) + 2nd polar body</text>
+<text x="400" y="276" font-size="9.5">completed only when a sperm enters</text>
+<rect x="25" y="308" width="170" height="36" rx="5" fill="#e8f0fb" stroke="#1f4e8c"/>
+<text x="110" y="323">4 spermatozoa (sperms)</text>
+<text x="110" y="337" font-size="9.5">released by spermiation</text>
+</g>
+<g stroke="#333333" stroke-width="1.4" marker-end="url(#a)">
+<line x1="110" y1="96" x2="110" y2="121"/><line x1="400" y1="96" x2="400" y2="121"/>
+<line x1="110" y1="158" x2="110" y2="183"/><line x1="400" y1="158" x2="400" y2="183"/>
+<line x1="110" y1="220" x2="110" y2="245"/><line x1="400" y1="220" x2="400" y2="245"/>
+<line x1="110" y1="282" x2="110" y2="307"/>
+</g>
+<g font-size="10" text-anchor="middle" fill="#444444" font-style="italic">
+<text x="250" y="105">mitosis, growth</text>
+<text x="250" y="166">Meiosis I</text>
+<text x="250" y="178" font-size="9">(reduction division)</text>
+<text x="250" y="236">Meiosis II</text>
+<text x="250" y="298">spermiogenesis</text>
+</g>
+<text x="392" y="236" font-size="9.5" text-anchor="end" fill="#8c1f4e">ovulated; sperm entry</text>
+<text x="400" y="330" font-size="10" text-anchor="middle" fill="#8c1f4e">1 ovum per primary oocyte</text>
+<text x="260" y="372" font-size="10" text-anchor="middle" fill="#222222">One primary spermatocyte gives 4 sperms; one primary oocyte gives 1 ovum and polar bodies.</text>
+</svg>

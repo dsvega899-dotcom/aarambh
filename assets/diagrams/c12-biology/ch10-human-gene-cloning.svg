@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 330" font-family="Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#333333"/></marker></defs>
+<text x="260" y="20" font-size="13" font-weight="bold" text-anchor="middle" fill="#222222">Cloning and expressing a human gene (growth hormone) in E. coli</text>
+<g font-size="11" text-anchor="middle" fill="#222222">
+<rect x="20" y="36" width="140" height="66" rx="6" fill="#e8f1fb" stroke="#3a6ea5"/>
+<text x="90" y="56">1. Isolate GH mRNA;</text><text x="90" y="72">make cDNA with</text><text x="90" y="88">reverse transcriptase</text>
+<rect x="190" y="36" width="140" height="66" rx="6" fill="#e8f1fb" stroke="#3a6ea5"/>
+<text x="260" y="56">2. Cut plasmid (ori,</text><text x="260" y="72">ampR) and the cDNA with</text><text x="260" y="88">same restriction enzyme</text>
+<rect x="360" y="36" width="140" height="66" rx="6" fill="#e8f1fb" stroke="#3a6ea5"/>
+<text x="430" y="56">3. Join with DNA</text><text x="430" y="72">ligase: recombinant</text><text x="430" y="88">plasmid (rDNA)</text>
+<rect x="360" y="142" width="140" height="66" rx="6" fill="#eaf6ea" stroke="#3c8a3c"/>
+<text x="430" y="162">4. Transform E. coli</text><text x="430" y="178">(CaCl₂-treated cells,</text><text x="430" y="194">heat shock)</text>
+<rect x="190" y="142" width="140" height="66" rx="6" fill="#eaf6ea" stroke="#3c8a3c"/>
+<text x="260" y="162">5. Select transformants</text><text x="260" y="178">on ampicillin medium</text><text x="260" y="194">(only they grow)</text>
+<rect x="20" y="142" width="140" height="66" rx="6" fill="#fff4e0" stroke="#c07a00"/>
+<text x="90" y="162">6. Grow clone in a</text><text x="90" y="178">bioreactor; gene is</text><text x="90" y="194">expressed (protein made)</text>
+<rect x="20" y="248" width="140" height="66" rx="6" fill="#fdeaea" stroke="#b03a3a"/>
+<text x="90" y="268">7. Downstream</text><text x="90" y="284">processing: purify and</text><text x="90" y="300">test the hormone</text>
+<text x="340" y="266" fill="#444444">cDNA is used because E. coli</text>
+<text x="340" y="282" fill="#444444">cannot remove introns from</text>
+<text x="340" y="298" fill="#444444">a human (eukaryotic) gene.</text>
+</g>
+<g stroke="#333333" stroke-width="1.6" fill="none" marker-end="url(#ah)">
+<line x1="160" y1="69" x2="188" y2="69"/>
+<line x1="330" y1="69" x2="358" y2="69"/>
+<line x1="430" y1="102" x2="430" y2="140"/>
+<line x1="360" y1="175" x2="332" y2="175"/>
+<line x1="190" y1="175" x2="162" y2="175"/>
+<line x1="90" y1="208" x2="90" y2="246"/>
+</g>
+</svg>

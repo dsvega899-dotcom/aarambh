@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#333333"/></marker></defs>
+<rect x="160" y="8" width="200" height="30" rx="6" fill="#37474f"/>
+<text x="260" y="28" font-size="13" font-weight="bold" text-anchor="middle" fill="#ffffff">Microbes in farming</text>
+<line x1="220" y1="38" x2="140" y2="56" stroke="#333333" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="300" y1="38" x2="380" y2="56" stroke="#333333" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="10" y="58" width="245" height="36" rx="6" fill="#c62828"/>
+<text x="132" y="74" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">Biocontrol agents (8.5)</text>
+<text x="132" y="88" font-size="10" text-anchor="middle" fill="#ffffff">control pests and plant diseases</text>
+<rect x="265" y="58" width="245" height="36" rx="6" fill="#2e7d32"/>
+<text x="387" y="74" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">Biofertilisers (8.6)</text>
+<text x="387" y="88" font-size="10" text-anchor="middle" fill="#ffffff">enrich nutrient quality of soil</text>
+<rect x="10" y="102" width="245" height="44" rx="5" fill="#ffebee" stroke="#c62828"/>
+<text x="18" y="119" font-size="11" font-weight="bold" font-style="italic" fill="#b71c1c">Bacillus thuringiensis (Bt)</text>
+<text x="18" y="137" font-size="10" fill="#333333">bacterium; toxin kills caterpillars; Bt-cotton</text>
+<rect x="10" y="152" width="245" height="44" rx="5" fill="#ffebee" stroke="#c62828"/>
+<text x="18" y="169" font-size="11" font-weight="bold" font-style="italic" fill="#b71c1c">Trichoderma</text>
+<text x="18" y="187" font-size="10" fill="#333333">free-living fungus; checks plant pathogens</text>
+<rect x="10" y="202" width="245" height="44" rx="5" fill="#ffebee" stroke="#c62828"/>
+<text x="18" y="219" font-size="11" font-weight="bold" fill="#b71c1c">Baculoviruses (<tspan font-style="italic">Nucleopolyhedrovirus</tspan>)</text>
+<text x="18" y="237" font-size="10" fill="#333333">species-specific, narrow-spectrum; suit IPM</text>
+<rect x="10" y="252" width="245" height="40" rx="5" fill="#fafafa" stroke="#9e9e9e"/>
+<text x="18" y="268" font-size="10" fill="#333333">Not microbes: ladybird eats aphids;</text>
+<text x="18" y="283" font-size="10" fill="#333333">dragonfly eats mosquitoes</text>
+<rect x="265" y="102" width="245" height="44" rx="5" fill="#e8f5e9" stroke="#2e7d32"/>
+<text x="273" y="119" font-size="11" font-weight="bold" font-style="italic" fill="#1b5e20">Rhizobium</text>
+<text x="273" y="137" font-size="10" fill="#333333">symbiotic, root nodules of legumes; fixes N₂</text>
+<rect x="265" y="152" width="245" height="44" rx="5" fill="#e8f5e9" stroke="#2e7d32"/>
+<text x="273" y="169" font-size="11" font-weight="bold" font-style="italic" fill="#1b5e20">Azotobacter, Azospirillum</text>
+<text x="273" y="187" font-size="10" fill="#333333">free-living soil bacteria; fix N₂</text>
+<rect x="265" y="202" width="245" height="44" rx="5" fill="#e8f5e9" stroke="#2e7d32"/>
+<text x="273" y="219" font-size="11" font-weight="bold" fill="#1b5e20"><tspan font-style="italic">Glomus</tspan> (mycorrhiza)</text>
+<text x="273" y="237" font-size="10" fill="#333333">fungus absorbs phosphorus, passes it to plant</text>
+<rect x="265" y="252" width="245" height="40" rx="5" fill="#e8f5e9" stroke="#2e7d32"/>
+<text x="273" y="268" font-size="11" font-weight="bold" fill="#1b5e20">Cyanobacteria</text>
+<text x="273" y="283" font-size="10" fill="#333333"><tspan font-style="italic">Anabaena, Nostoc, Oscillatoria</tspan>: N₂, paddy</text>
+</svg>

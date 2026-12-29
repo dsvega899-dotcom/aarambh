@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333333"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e08a00"/></marker></defs>
+<text x="260.0" y="20.0" font-size="13" text-anchor="middle" fill="#222222" font-weight="bold">pBR322: E. coli cloning vector (schematic, 4361 bp)</text>
+<circle cx="165" cy="155" r="92" fill="none" stroke="#555555" stroke-width="3"/>
+<path d="M176.4,63.7 A92,92 0 0 1 253.7,179.3" fill="none" stroke="#2e8b57" stroke-width="11"/>
+<path d="M73.0,152.1 A92,92 0 0 1 137.8,67.1" fill="none" stroke="#1f6fbf" stroke-width="11"/>
+<path d="M199.3,240.4 A92,92 0 0 1 174.9,246.5" fill="none" stroke="#9a6bbf" stroke-width="9"/>
+<path d="M130.2,240.2 A92,92 0 0 1 110.6,229.2" fill="none" stroke="#cc7a00" stroke-width="9"/>
+<text x="216.5" y="124.5" font-size="12" text-anchor="middle" fill="#2e8b57" font-weight="bold">tetᴿ</text>
+<text x="115.5" y="121.6" font-size="12" text-anchor="middle" fill="#1f6fbf" font-weight="bold">ampᴿ</text>
+<text x="181.1" y="223.0" font-size="12" text-anchor="middle" fill="#9a6bbf" font-weight="bold">rop</text>
+<text x="132.7" y="216.6" font-size="12" text-anchor="middle" fill="#cc7a00" font-weight="bold">ori</text>
+<line x1="164.8" y1="69.0" x2="164.7" y2="55.0" stroke="#cc2222" stroke-width="2"/>
+<line x1="164.7" y1="55.0" x2="90.0" y2="36.0" stroke="#cc2222" stroke-width="0.8"/>
+<text x="87.0" y="40.0" font-size="11" text-anchor="end" fill="#cc2222" font-weight="normal">EcoR I</text>
+<line x1="167.8" y1="69.0" x2="168.3" y2="55.1" stroke="#cc2222" stroke-width="2"/>
+<line x1="168.3" y1="55.1" x2="202.0" y2="30.0" stroke="#cc2222" stroke-width="0.8"/>
+<text x="205.0" y="34.0" font-size="11" text-anchor="start" fill="#cc2222" font-weight="normal">Cla I</text>
+<line x1="168.6" y1="69.1" x2="169.2" y2="55.1" stroke="#cc2222" stroke-width="2"/>
+<line x1="169.2" y1="55.1" x2="226.0" y2="46.0" stroke="#cc2222" stroke-width="0.8"/>
+<text x="229.0" y="50.0" font-size="11" text-anchor="start" fill="#cc2222" font-weight="normal">Hind III</text>
+<line x1="209.2" y1="81.2" x2="216.4" y2="69.2" stroke="#cc2222" stroke-width="2"/>
+<line x1="216.4" y1="69.2" x2="274.0" y2="88.0" stroke="#cc2222" stroke-width="0.8"/>
+<text x="277.0" y="92.0" font-size="11" text-anchor="start" fill="#cc2222" font-weight="normal">BamH I</text>
+<line x1="234.3" y1="104.1" x2="245.6" y2="95.9" stroke="#cc2222" stroke-width="2"/>
+<line x1="245.6" y1="95.9" x2="280.0" y2="156.0" stroke="#cc2222" stroke-width="0.8"/>
+<text x="283.0" y="160.0" font-size="11" text-anchor="start" fill="#cc2222" font-weight="normal">Sal I</text>
+<line x1="179.4" y1="239.8" x2="181.7" y2="253.6" stroke="#cc2222" stroke-width="2"/>
+<line x1="181.7" y1="253.6" x2="208.0" y2="272.0" stroke="#cc2222" stroke-width="0.8"/>
+<text x="211.0" y="276.0" font-size="11" text-anchor="start" fill="#cc2222" font-weight="normal">Pvu II</text>
+<line x1="88.9" y1="114.9" x2="76.5" y2="108.4" stroke="#cc2222" stroke-width="2"/>
+<line x1="76.5" y1="108.4" x2="46.0" y2="116.0" stroke="#cc2222" stroke-width="0.8"/>
+<text x="43.0" y="120.0" font-size="11" text-anchor="end" fill="#cc2222" font-weight="normal">Pst I</text>
+<text x="318.0" y="72.0" font-size="11" text-anchor="start" fill="#222222" font-weight="bold">Key</text>
+<text x="318.0" y="88.0" font-size="11" text-anchor="start" fill="#222222" font-weight="normal">ori: origin of replication</text>
+<text x="318.0" y="104.0" font-size="11" text-anchor="start" fill="#222222" font-weight="normal">rop: codes proteins for plasmid</text>
+<text x="318.0" y="120.0" font-size="11" text-anchor="start" fill="#222222" font-weight="normal">     replication</text>
+<text x="318.0" y="136.0" font-size="11" text-anchor="start" fill="#222222" font-weight="normal">ampᴿ, tetᴿ: ampicillin and</text>
+<text x="318.0" y="152.0" font-size="11" text-anchor="start" fill="#222222" font-weight="normal">     tetracycline resistance genes</text>
+<text x="318.0" y="168.0" font-size="11" text-anchor="start" fill="#222222" font-weight="normal">red ticks: restriction sites</text>
+<text x="318.0" y="200.0" font-size="11" text-anchor="start" fill="#222222" font-weight="bold">Foreign DNA put into BamH I site</text>
+<text x="318.0" y="216.0" font-size="11" text-anchor="start" fill="#222222" font-weight="normal">→ tetᴿ inactivated (insertional</text>
+<text x="318.0" y="232.0" font-size="11" text-anchor="start" fill="#222222" font-weight="normal">   inactivation): recombinant grows</text>
+<text x="318.0" y="248.0" font-size="11" text-anchor="start" fill="#222222" font-weight="normal">   on ampicillin, not on tetracycline;</text>
+<text x="318.0" y="264.0" font-size="11" text-anchor="start" fill="#222222" font-weight="normal">   non-recombinant grows on both.</text>
+</svg>

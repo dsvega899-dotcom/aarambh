@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#333"/></marker></defs>
+<text x="260" y="22" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">Monohybrid cross: tall (TT) x dwarf (tt) in pea</text>
+<text x="20" y="60" font-size="13" fill="#222" font-weight="bold">P</text>
+<rect x="42" y="44" width="80" height="26" rx="4" fill="#e3f2e1" stroke="#4a7c45"/>
+<text x="82" y="62" font-size="12" text-anchor="middle">TT (tall)</text>
+<text x="136" y="62" font-size="14" text-anchor="middle">x</text>
+<rect x="150" y="44" width="80" height="26" rx="4" fill="#fdeed9" stroke="#b07a2a"/>
+<text x="190" y="62" font-size="12" text-anchor="middle">tt (dwarf)</text>
+<text x="20" y="100" font-size="11" fill="#444">Gametes</text>
+<text x="82" y="100" font-size="12" text-anchor="middle">T</text>
+<text x="190" y="100" font-size="12" text-anchor="middle">t</text>
+<line x1="136" y1="106" x2="136" y2="124" stroke="#333" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="20" y="144" font-size="13" font-weight="bold">F1</text>
+<rect x="86" y="128" width="100" height="26" rx="4" fill="#e3f2e1" stroke="#4a7c45"/>
+<text x="136" y="146" font-size="12" text-anchor="middle">Tt (all tall)</text>
+<text x="136" y="174" font-size="11" text-anchor="middle" fill="#444">selfed: Tt x Tt</text>
+<text x="136" y="190" font-size="11" text-anchor="middle" fill="#444">gametes T and t, 1/2 each</text>
+<line x1="200" y1="141" x2="282" y2="141" stroke="#333" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="400" y="52" font-size="12" text-anchor="middle" fill="#222">F2: eggs on top, pollen at left</text>
+<text x="350" y="78" font-size="13" text-anchor="middle" font-weight="bold">T</text>
+<text x="440" y="78" font-size="13" text-anchor="middle" font-weight="bold">t</text>
+<text x="294" y="118" font-size="13" text-anchor="middle" font-weight="bold">T</text>
+<text x="294" y="178" font-size="13" text-anchor="middle" font-weight="bold">t</text>
+<rect x="305" y="86" width="90" height="60" fill="#e3f2e1" stroke="#333"/>
+<rect x="395" y="86" width="90" height="60" fill="#e3f2e1" stroke="#333"/>
+<rect x="305" y="146" width="90" height="60" fill="#e3f2e1" stroke="#333"/>
+<rect x="395" y="146" width="90" height="60" fill="#fdeed9" stroke="#333"/>
+<text x="350" y="114" font-size="14" text-anchor="middle" font-weight="bold">TT</text>
+<text x="350" y="132" font-size="11" text-anchor="middle">tall</text>
+<text x="440" y="114" font-size="14" text-anchor="middle" font-weight="bold">Tt</text>
+<text x="440" y="132" font-size="11" text-anchor="middle">tall</text>
+<text x="350" y="174" font-size="14" text-anchor="middle" font-weight="bold">Tt</text>
+<text x="350" y="192" font-size="11" text-anchor="middle">tall</text>
+<text x="440" y="174" font-size="14" text-anchor="middle" font-weight="bold">tt</text>
+<text x="440" y="192" font-size="11" text-anchor="middle">dwarf</text>
+<text x="260" y="238" font-size="13" text-anchor="middle" fill="#222">Phenotypic ratio  3 tall : 1 dwarf</text>
+<text x="260" y="258" font-size="13" text-anchor="middle" fill="#222">Genotypic ratio  1 TT : 2 Tt : 1 tt</text>
+<text x="260" y="282" font-size="11" text-anchor="middle" fill="#555">Same result as (1/2 T + 1/2 t)² = 1/4 TT + 1/2 Tt + 1/4 tt</text>
+</svg>

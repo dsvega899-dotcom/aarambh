@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333333"/></marker></defs>
+<text x="260" y="22" font-size="13" font-weight="bold" text-anchor="middle" fill="#222222">From ovulation to pregnancy: sequence of events</text>
+<g text-anchor="middle" fill="#222222">
+<rect x="13" y="40" width="112" height="62" rx="6" fill="#fbe8f0" stroke="#8c1f4e"/>
+<text x="69" y="58" font-size="11" font-weight="bold">Ovulation</text>
+<text x="69" y="74" font-size="9.5">secondary oocyte</text><text x="69" y="88" font-size="9.5">released from ovary</text>
+<rect x="140" y="40" width="112" height="62" rx="6" fill="#fbe8f0" stroke="#8c1f4e"/>
+<text x="196" y="58" font-size="11" font-weight="bold">Fertilisation</text>
+<text x="196" y="74" font-size="9.5">zygote (2n = 46)</text><text x="196" y="88" font-size="9.5">in ampulla of oviduct</text>
+<rect x="267" y="40" width="112" height="62" rx="6" fill="#fbe8f0" stroke="#8c1f4e"/>
+<text x="323" y="58" font-size="11" font-weight="bold">Cleavage</text>
+<text x="323" y="74" font-size="9.5">2 → 4 → 8 → 16 cells</text><text x="323" y="88" font-size="9.5">in isthmus (mitosis)</text>
+<rect x="394" y="40" width="112" height="62" rx="6" fill="#fbe8f0" stroke="#8c1f4e"/>
+<text x="450" y="58" font-size="11" font-weight="bold">Morula</text>
+<text x="450" y="74" font-size="9.5">8–16 blastomeres</text><text x="450" y="88" font-size="9.5">moving to uterus</text>
+<rect x="394" y="140" width="112" height="62" rx="6" fill="#ece6f8" stroke="#6b46c1"/>
+<text x="450" y="158" font-size="11" font-weight="bold">Blastocyst</text>
+<text x="450" y="174" font-size="9.5">outer trophoblast</text><text x="450" y="188" font-size="9.5">+ inner cell mass</text>
+<rect x="267" y="140" width="112" height="62" rx="6" fill="#ece6f8" stroke="#6b46c1"/>
+<text x="323" y="158" font-size="11" font-weight="bold">Implantation</text>
+<text x="323" y="174" font-size="9.5">embedded in</text><text x="323" y="188" font-size="9.5">endometrium</text>
+<rect x="140" y="140" width="112" height="62" rx="6" fill="#ece6f8" stroke="#6b46c1"/>
+<text x="196" y="158" font-size="11" font-weight="bold">Placenta</text>
+<text x="196" y="174" font-size="9.5">chorionic villi +</text><text x="196" y="188" font-size="9.5">uterine tissue</text>
+<rect x="13" y="140" width="112" height="62" rx="6" fill="#ece6f8" stroke="#6b46c1"/>
+<text x="69" y="158" font-size="11" font-weight="bold">Pregnancy</text>
+<text x="69" y="174" font-size="9.5">hCG, hPL, relaxin</text><text x="69" y="188" font-size="9.5">about 9 months</text>
+</g>
+<g stroke="#333333" stroke-width="1.4" marker-end="url(#a)">
+<line x1="125" y1="71" x2="139" y2="71"/>
+<line x1="252" y1="71" x2="266" y2="71"/>
+<line x1="379" y1="71" x2="393" y2="71"/>
+<line x1="450" y1="102" x2="450" y2="139"/>
+<line x1="394" y1="171" x2="380" y2="171"/>
+<line x1="267" y1="171" x2="253" y2="171"/>
+<line x1="140" y1="171" x2="126" y2="171"/>
+</g>
+<rect x="13" y="220" width="493" height="66" rx="5" fill="#f7f7f7" stroke="#999999"/>
+<g font-size="9.5" fill="#222222">
+<text x="22" y="238">Sperm entry completes meiosis II of the oocyte: haploid ovum (ootid) + second polar body.</text>
+<text x="22" y="253">Contact with the zona pellucida changes the membrane and blocks entry of more sperms.</text>
+<text x="22" y="268">Trophoblast → chorionic villi → part of placenta; inner cell mass → embryo</text>
+<text x="22" y="281">(ectoderm, mesoderm, endoderm; contains stem cells).</text>
+</g>
+</svg>

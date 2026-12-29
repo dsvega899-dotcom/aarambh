@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 320" font-family="Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g stroke="#555555" stroke-width="1.4" fill="none">
+<line x1="260" y1="40" x2="130" y2="70"/>
+<line x1="260" y1="40" x2="390" y2="70"/>
+<line x1="130" y1="110" x2="130" y2="140"/>
+<line x1="390" y1="110" x2="390" y2="222"/>
+<line x1="390" y1="125" x2="327" y2="140"/>
+<line x1="390" y1="125" x2="452" y2="140"/>
+<line x1="390" y1="222" x2="327" y2="235"/>
+<line x1="390" y1="222" x2="452" y2="235"/>
+</g>
+<rect x="200" y="10" width="120" height="30" rx="6" fill="#eeeeee" stroke="#333333"/>
+<text x="260" y="30" font-size="13" font-weight="bold" text-anchor="middle" fill="#222222">IMMUNITY</text>
+<rect x="15" y="70" width="230" height="40" rx="6" fill="#fdf0e6" stroke="#8a3b12"/>
+<text x="130" y="86" font-size="12" font-weight="bold" text-anchor="middle" fill="#8a3b12">Innate immunity</text>
+<text x="130" y="102" font-size="10" text-anchor="middle" fill="#333333">non-specific, present at birth</text>
+<rect x="270" y="70" width="240" height="40" rx="6" fill="#e8f0f8" stroke="#1f4e79"/>
+<text x="390" y="86" font-size="12" font-weight="bold" text-anchor="middle" fill="#1f4e79">Acquired immunity</text>
+<text x="390" y="102" font-size="10" text-anchor="middle" fill="#333333">pathogen-specific, has memory</text>
+<rect x="15" y="140" width="230" height="165" rx="6" fill="#fffaf5" stroke="#8a3b12"/>
+<g font-size="10" fill="#222222">
+<text x="25" y="158" font-weight="bold">Four barriers</text>
+<text x="25" y="176">1. Physical: skin; mucus of respiratory,</text>
+<text x="37" y="190">digestive and urogenital tracts</text>
+<text x="25" y="208">2. Physiological: stomach acid,</text>
+<text x="37" y="222">saliva, tears</text>
+<text x="25" y="240">3. Cellular: PMNL (neutrophils),</text>
+<text x="37" y="254">monocytes, NK cells, macrophages</text>
+<text x="25" y="272">4. Cytokine: interferons from</text>
+<text x="37" y="286">virus-infected cells</text>
+</g>
+<rect x="270" y="140" width="115" height="62" rx="6" fill="#f5f9fd" stroke="#1f4e79"/>
+<rect x="395" y="140" width="115" height="62" rx="6" fill="#f5f9fd" stroke="#1f4e79"/>
+<rect x="270" y="235" width="115" height="70" rx="6" fill="#f5f9fd" stroke="#1f4e79"/>
+<rect x="395" y="235" width="115" height="70" rx="6" fill="#f5f9fd" stroke="#1f4e79"/>
+<g font-size="10" fill="#222222" text-anchor="middle">
+<text x="327" y="157" font-weight="bold">Humoral</text>
+<text x="327" y="173">B cells make</text>
+<text x="327" y="187">antibodies in blood</text>
+<text x="452" y="157" font-weight="bold">Cell-mediated (CMI)</text>
+<text x="452" y="173">T cells; causes</text>
+<text x="452" y="187">graft rejection</text>
+<text x="327" y="252" font-weight="bold">Active</text>
+<text x="327" y="268">body makes its own</text>
+<text x="327" y="282">antibodies; slow;</text>
+<text x="327" y="296">infection or vaccine</text>
+<text x="452" y="252" font-weight="bold">Passive</text>
+<text x="452" y="268">ready-made antibodies;</text>
+<text x="452" y="282">quick; colostrum,</text>
+<text x="452" y="296">placenta, antitoxin</text>
+</g>
+<text x="272" y="218" font-size="9.5" fill="#555555">by antibody source</text>
+<text x="272" y="124" font-size="9.5" fill="#555555">by mechanism</text>
+</svg>
