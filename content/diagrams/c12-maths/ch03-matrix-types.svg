@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="260" fill="#fff"/>
+<text x="260" y="20" font-weight="bold" text-anchor="middle" fill="#212529">How the special square matrices fit inside each other</text>
+<rect x="10" y="30" width="330" height="206" rx="10" fill="#f1f3f5" stroke="#868e96"/>
+<text x="20" y="48" font-size="12" fill="#212529" font-weight="bold">Square (m = n)</text>
+<text x="330" y="48" font-size="12" fill="#1c7ed6" text-anchor="end">[1 4; 0 2]</text>
+<rect x="30" y="58" width="290" height="170" rx="10" fill="#e7f5ff" stroke="#868e96"/>
+<text x="40" y="76" font-size="12" fill="#212529" font-weight="bold">Diagonal: off-diagonal entries 0</text>
+<text x="310" y="76" font-size="12" fill="#1c7ed6" text-anchor="end">[3 0; 0 −5]</text>
+<rect x="50" y="94" width="250" height="126" rx="10" fill="#d3f9d8" stroke="#868e96"/>
+<text x="60" y="112" font-size="12" fill="#212529" font-weight="bold">Scalar: diagonal, all equal</text>
+<text x="290" y="112" font-size="12" fill="#1c7ed6" text-anchor="end">[4 0; 0 4]</text>
+<rect x="70" y="130" width="210" height="82" rx="10" fill="#fff3bf" stroke="#868e96"/>
+<text x="80" y="148" font-size="12" fill="#212529" font-weight="bold">Identity I: scalar with 1s</text>
+<text x="270" y="148" font-size="12" fill="#1c7ed6" text-anchor="end">[1 0; 0 1]</text>
+<text x="175" y="190" font-size="13" text-anchor="middle" fill="#495057">I₂, I₃, …</text>
+<rect x="352" y="40" width="160" height="58" rx="10" fill="#fff5f5" stroke="#e03131"/>
+<text x="432" y="62" font-size="12" text-anchor="middle" font-weight="bold" fill="#212529">Row matrix (1 × n)</text>
+<text x="432" y="84" font-size="12" text-anchor="middle" fill="#e03131">[2  −1  5]</text>
+<rect x="352" y="110" width="160" height="58" rx="10" fill="#fff5f5" stroke="#e03131"/>
+<text x="432" y="132" font-size="12" text-anchor="middle" font-weight="bold" fill="#212529">Column matrix (m × 1)</text>
+<text x="432" y="154" font-size="12" text-anchor="middle" fill="#e03131">[3; 0; 7]</text>
+<rect x="352" y="180" width="160" height="58" rx="10" fill="#fff5f5" stroke="#e03131"/>
+<text x="432" y="202" font-size="12" text-anchor="middle" font-weight="bold" fill="#212529">Zero matrix O (any order)</text>
+<text x="432" y="224" font-size="12" text-anchor="middle" fill="#e03131">[0 0 0; 0 0 0]</text>
+<text x="260" y="254" font-size="11" text-anchor="middle" fill="#868e96">[a b; c d] means rows (a b) and (c d).</text>
+</svg>
