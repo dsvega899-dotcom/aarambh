@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#333333"/></marker></defs>
+<text x="260" y="20" font-size="13" font-weight="bold" text-anchor="middle" fill="#222222">Bt toxin: from inactive protoxin to death of the insect</text>
+<g font-size="11" text-anchor="middle" fill="#222222">
+<rect x="20" y="36" width="140" height="66" rx="6" fill="#e8f1fb" stroke="#3a6ea5"/>
+<text x="90" y="56">Bacillus thuringiensis</text><text x="90" y="72">forms protein crystals</text><text x="90" y="88">of inactive protoxin</text>
+<rect x="190" y="36" width="140" height="66" rx="6" fill="#e8f1fb" stroke="#3a6ea5"/>
+<text x="260" y="56">Insect larva eats the</text><text x="260" y="72">Bt plant (cry gene</text><text x="260" y="88">product = protoxin)</text>
+<rect x="360" y="36" width="140" height="66" rx="6" fill="#fff4e0" stroke="#c07a00"/>
+<text x="430" y="56">Alkaline pH of the</text><text x="430" y="72">insect gut dissolves</text><text x="430" y="88">the crystals</text>
+<rect x="360" y="142" width="140" height="66" rx="6" fill="#fff4e0" stroke="#c07a00"/>
+<text x="430" y="170">Protoxin becomes</text><text x="430" y="186">the ACTIVE toxin</text>
+<rect x="190" y="142" width="140" height="66" rx="6" fill="#fdeaea" stroke="#b03a3a"/>
+<text x="260" y="162">Toxin binds midgut</text><text x="260" y="178">epithelial cells and</text><text x="260" y="194">makes pores in them</text>
+<rect x="20" y="142" width="140" height="66" rx="6" fill="#fdeaea" stroke="#b03a3a"/>
+<text x="90" y="170">Cells swell and lyse;</text><text x="90" y="186">the insect dies</text>
+</g>
+<g stroke="#333333" stroke-width="1.6" fill="none" marker-end="url(#ah)">
+<line x1="160" y1="69" x2="188" y2="69"/>
+<line x1="330" y1="69" x2="358" y2="69"/>
+<line x1="430" y1="102" x2="430" y2="140"/>
+<line x1="360" y1="175" x2="332" y2="175"/>
+<line x1="190" y1="175" x2="162" y2="175"/>
+</g>
+<text x="260" y="238" font-size="11" text-anchor="middle" fill="#444444">Inside the bacterium the protein stays an inactive protoxin, so Bacillus itself is not killed.</text>
+</svg>
