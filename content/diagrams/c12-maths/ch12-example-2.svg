@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="260" fill="#fff"/>
+<line x1="91.0" y1="24" x2="91.0" y2="222" stroke="#eef0f2" stroke-width="1"/>
+<line x1="136.0" y1="24" x2="136.0" y2="222" stroke="#eef0f2" stroke-width="1"/>
+<line x1="181.0" y1="24" x2="181.0" y2="222" stroke="#eef0f2" stroke-width="1"/>
+<line x1="226.0" y1="24" x2="226.0" y2="222" stroke="#eef0f2" stroke-width="1"/>
+<line x1="271.0" y1="24" x2="271.0" y2="222" stroke="#eef0f2" stroke-width="1"/>
+<line x1="316.0" y1="24" x2="316.0" y2="222" stroke="#eef0f2" stroke-width="1"/>
+<line x1="46" y1="172.5" x2="316" y2="172.5" stroke="#eef0f2" stroke-width="1"/>
+<line x1="46" y1="123.0" x2="316" y2="123.0" stroke="#eef0f2" stroke-width="1"/>
+<line x1="46" y1="73.5" x2="316" y2="73.5" stroke="#eef0f2" stroke-width="1"/>
+<line x1="46" y1="24.0" x2="316" y2="24.0" stroke="#eef0f2" stroke-width="1"/>
+<polygon points="46.0,73.5 46.0,98.2 136.0,147.8" fill="#a5d8ff" fill-opacity="0.55" stroke="none"/>
+<line x1="46.0" y1="73.5" x2="46.0" y2="98.2" stroke="#1864ab" stroke-width="2.2"/>
+<line x1="46.0" y1="98.2" x2="136.0" y2="147.8" stroke="#1864ab" stroke-width="2.2"/>
+<line x1="136.0" y1="147.8" x2="46.0" y2="73.5" stroke="#1864ab" stroke-width="2.2"/>
+<line x1="46" y1="222" x2="324" y2="222" stroke="#495057" stroke-width="1.5"/>
+<line x1="46" y1="222" x2="46" y2="16" stroke="#495057" stroke-width="1.5"/>
+<text x="326" y="226" fill="#495057">x</text><text x="50" y="16" fill="#495057">y</text>
+<text x="91.0" y="236" font-size="10" text-anchor="middle" fill="#868e96">2</text>
+<text x="136.0" y="236" font-size="10" text-anchor="middle" fill="#868e96">4</text>
+<text x="181.0" y="236" font-size="10" text-anchor="middle" fill="#868e96">6</text>
+<text x="226.0" y="236" font-size="10" text-anchor="middle" fill="#868e96">8</text>
+<text x="271.0" y="236" font-size="10" text-anchor="middle" fill="#868e96">10</text>
+<text x="316.0" y="236" font-size="10" text-anchor="middle" fill="#868e96">12</text>
+<text x="42" y="175.5" font-size="10" text-anchor="end" fill="#868e96">2</text>
+<text x="42" y="126.0" font-size="10" text-anchor="end" fill="#868e96">4</text>
+<text x="42" y="76.5" font-size="10" text-anchor="end" fill="#868e96">6</text>
+<text x="42" y="27.0" font-size="10" text-anchor="end" fill="#868e96">8</text>
+<text x="42" y="236" font-size="10" text-anchor="end" fill="#868e96">O</text>
+<line x1="46.0" y1="98.2" x2="271.0" y2="222.0" stroke="#1c7ed6" stroke-width="1.6"/>
+<text x="217.0" y="178.7" font-size="11" text-anchor="start" fill="#1c7ed6">x + 2y = 10</text>
+<line x1="46.0" y1="73.5" x2="226.0" y2="222.0" stroke="#2f9e44" stroke-width="1.6"/>
+<text x="187.8" y="213.3" font-size="11" text-anchor="end" fill="#2f9e44">3x + 4y = 24</text>
+<circle cx="46.0" cy="98.2" r="3.6" fill="#343a40"/>
+<text x="40.0" y="102.2" font-size="11" text-anchor="end" fill="#343a40">A(0, 5)</text>
+<circle cx="136.0" cy="147.8" r="3.6" fill="#e03131"/>
+<text x="142.0" y="141.8" font-size="11" text-anchor="start" fill="#e03131" font-weight="bold">B(4, 3)</text>
+<circle cx="46.0" cy="73.5" r="3.6" fill="#343a40"/>
+<text x="52.0" y="68.5" font-size="11" text-anchor="start" fill="#343a40">C(0, 6)</text>
+<text x="336" y="30" font-weight="bold" fill="#212529">Example 2</text>
+<text x="336" y="50" font-size="12" fill="#343a40">Min Z = 200x + 500y</text>
+<text x="336" y="66" font-size="12" fill="#343a40">x + 2y ≥ 10, 3x + 4y ≤ 24</text>
+<text x="336" y="82" font-size="12" fill="#343a40">x, y ≥ 0</text>
+<text x="336" y="98" font-size="12" fill="#343a40"></text>
+<text x="336" y="114" font-size="12" fill="#343a40">Corner point → Z</text>
+<text x="336" y="130" font-size="12" fill="#343a40">A(0, 5) → 2500</text>
+<text x="336" y="146" font-size="12" fill="#c92a2a" font-weight="bold">B(4, 3) → 2300 (min)</text>
+<text x="336" y="162" font-size="12" fill="#343a40">C(0, 6) → 3000</text>
+<text x="336" y="178" font-size="12" fill="#343a40"></text>
+<text x="336" y="194" font-size="12" fill="#343a40">Bounded region ABC</text>
+<text x="336" y="210" font-size="12" fill="#343a40">(the small triangle)</text>
+</svg>

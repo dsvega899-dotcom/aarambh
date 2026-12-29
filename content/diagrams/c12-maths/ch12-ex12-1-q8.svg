@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="260" fill="#fff"/>
+<line x1="100.0" y1="24" x2="100.0" y2="222" stroke="#eef0f2" stroke-width="1"/>
+<line x1="154.0" y1="24" x2="154.0" y2="222" stroke="#eef0f2" stroke-width="1"/>
+<line x1="208.0" y1="24" x2="208.0" y2="222" stroke="#eef0f2" stroke-width="1"/>
+<line x1="262.0" y1="24" x2="262.0" y2="222" stroke="#eef0f2" stroke-width="1"/>
+<line x1="316.0" y1="24" x2="316.0" y2="222" stroke="#eef0f2" stroke-width="1"/>
+<line x1="46" y1="184.3" x2="316" y2="184.3" stroke="#eef0f2" stroke-width="1"/>
+<line x1="46" y1="146.6" x2="316" y2="146.6" stroke="#eef0f2" stroke-width="1"/>
+<line x1="46" y1="108.9" x2="316" y2="108.9" stroke="#eef0f2" stroke-width="1"/>
+<line x1="46" y1="71.1" x2="316" y2="71.1" stroke="#eef0f2" stroke-width="1"/>
+<line x1="46" y1="33.4" x2="316" y2="33.4" stroke="#eef0f2" stroke-width="1"/>
+<polygon points="46.0,33.4 46.0,174.9 100.0,184.3 181.0,127.7" fill="#a5d8ff" fill-opacity="0.55" stroke="none"/>
+<line x1="46.0" y1="33.4" x2="46.0" y2="174.9" stroke="#1864ab" stroke-width="2.2"/>
+<line x1="46.0" y1="174.9" x2="100.0" y2="184.3" stroke="#1864ab" stroke-width="2.2"/>
+<line x1="100.0" y1="184.3" x2="181.0" y2="127.7" stroke="#1864ab" stroke-width="2.2"/>
+<line x1="181.0" y1="127.7" x2="46.0" y2="33.4" stroke="#1864ab" stroke-width="2.2"/>
+<line x1="46" y1="222" x2="324" y2="222" stroke="#495057" stroke-width="1.5"/>
+<line x1="46" y1="222" x2="46" y2="16" stroke="#495057" stroke-width="1.5"/>
+<text x="326" y="226" fill="#495057">x</text><text x="50" y="16" fill="#495057">y</text>
+<text x="100.0" y="236" font-size="10" text-anchor="middle" fill="#868e96">20</text>
+<text x="154.0" y="236" font-size="10" text-anchor="middle" fill="#868e96">40</text>
+<text x="208.0" y="236" font-size="10" text-anchor="middle" fill="#868e96">60</text>
+<text x="262.0" y="236" font-size="10" text-anchor="middle" fill="#868e96">80</text>
+<text x="316.0" y="236" font-size="10" text-anchor="middle" fill="#868e96">100</text>
+<text x="42" y="187.3" font-size="10" text-anchor="end" fill="#868e96">40</text>
+<text x="42" y="149.6" font-size="10" text-anchor="end" fill="#868e96">80</text>
+<text x="42" y="111.9" font-size="10" text-anchor="end" fill="#868e96">120</text>
+<text x="42" y="74.1" font-size="10" text-anchor="end" fill="#868e96">160</text>
+<text x="42" y="36.4" font-size="10" text-anchor="end" fill="#868e96">200</text>
+<text x="42" y="236" font-size="10" text-anchor="end" fill="#868e96">O</text>
+<line x1="46.0" y1="174.9" x2="316.0" y2="222.0" stroke="#1c7ed6" stroke-width="1.6"/>
+<text x="213.4" y="199.4" font-size="11" text-anchor="start" fill="#1c7ed6">x + 2y = 100</text>
+<line x1="46.0" y1="222.0" x2="316.0" y2="33.4" stroke="#2f9e44" stroke-width="1.6"/>
+<text x="224.2" y="80.6" font-size="11" text-anchor="end" fill="#2f9e44">2x − y = 0</text>
+<line x1="46.0" y1="33.4" x2="316.0" y2="222.0" stroke="#e8590c" stroke-width="1.6"/>
+<text x="251.2" y="163.5" font-size="11" text-anchor="start" fill="#e8590c">2x + y = 200</text>
+<circle cx="46.0" cy="174.9" r="3.6" fill="#e03131"/>
+<text x="52.0" y="169.9" font-size="11" text-anchor="start" fill="#e03131" font-weight="bold">A(0, 50)</text>
+<circle cx="100.0" cy="184.3" r="3.6" fill="#e03131"/>
+<text x="108.0" y="206.3" font-size="11" text-anchor="start" fill="#e03131" font-weight="bold">B(20, 40)</text>
+<circle cx="181.0" cy="127.7" r="3.6" fill="#343a40"/>
+<text x="188.0" y="131.7" font-size="11" text-anchor="start" fill="#343a40">C(50, 100)</text>
+<circle cx="46.0" cy="33.4" r="3.6" fill="#e03131"/>
+<text x="52.0" y="30.4" font-size="11" text-anchor="start" fill="#e03131" font-weight="bold">D(0, 200)</text>
+<text x="336" y="30" font-weight="bold" fill="#212529">Exercise 12.1, Q8</text>
+<text x="336" y="50" font-size="12" fill="#343a40">Min and max Z = x + 2y</text>
+<text x="336" y="66" font-size="12" fill="#343a40">x + 2y ≥ 100, 2x − y ≤ 0</text>
+<text x="336" y="82" font-size="12" fill="#343a40">2x + y ≤ 200, x, y ≥ 0</text>
+<text x="336" y="98" font-size="12" fill="#343a40"></text>
+<text x="336" y="114" font-size="12" fill="#343a40">Corner point → Z</text>
+<text x="336" y="130" font-size="12" fill="#c92a2a" font-weight="bold">A(0, 50) → 100 (min)</text>
+<text x="336" y="146" font-size="12" fill="#c92a2a" font-weight="bold">B(20, 40) → 100 (min)</text>
+<text x="336" y="162" font-size="12" fill="#343a40">C(50, 100) → 250</text>
+<text x="336" y="178" font-size="12" fill="#c92a2a" font-weight="bold">D(0, 200) → 400 (max)</text>
+<text x="336" y="194" font-size="12" fill="#343a40"></text>
+<text x="336" y="210" font-size="12" fill="#343a40">Min 100 at every point</text>
+<text x="336" y="226" font-size="12" fill="#343a40">of the segment AB</text>
+</svg>
