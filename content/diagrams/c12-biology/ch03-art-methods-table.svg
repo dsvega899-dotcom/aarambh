@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 286" font-family="Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="260" y="20" font-size="13" text-anchor="middle" font-weight="bold" fill="#212121">Assisted reproductive technologies (ART) at a glance</text>
+<rect x="10" y="32" width="500" height="28" fill="#37474f"/>
+<text x="16" y="50" font-size="11" font-weight="bold" fill="#ffffff">Method</text>
+<text x="84" y="50" font-size="11" font-weight="bold" fill="#ffffff">What is transferred</text>
+<text x="256" y="50" font-size="11" font-weight="bold" fill="#ffffff">Placed into</text>
+<text x="391" y="50" font-size="11" font-weight="bold" fill="#ffffff">Fertilisation</text>
+<rect x="10" y="60" width="500" height="33" fill="#f5f5f5" stroke="#cfd8dc"/>
+<text x="16" y="81" font-size="10.5" fill="#212121" font-weight="bold">IVF–ET</text>
+<text x="84" y="81" font-size="10.5" fill="#212121">zygote / early embryo</text>
+<text x="256" y="81" font-size="10.5" fill="#212121">tube or uterus</text>
+<text x="391" y="81" font-size="10.5" fill="#212121">in laboratory</text>
+<rect x="10" y="93" width="500" height="33" fill="#ffffff" stroke="#cfd8dc"/>
+<text x="16" y="114" font-size="10.5" fill="#212121" font-weight="bold">ZIFT</text>
+<text x="84" y="114" font-size="10.5" fill="#212121">zygote / embryo ≤ 8 blastomeres</text>
+<text x="256" y="114" font-size="10.5" fill="#212121">fallopian tube</text>
+<text x="391" y="114" font-size="10.5" fill="#212121">in laboratory</text>
+<rect x="10" y="126" width="500" height="33" fill="#f5f5f5" stroke="#cfd8dc"/>
+<text x="16" y="147" font-size="10.5" fill="#212121" font-weight="bold">IUT</text>
+<text x="84" y="147" font-size="10.5" fill="#212121">embryo with &gt; 8 blastomeres</text>
+<text x="256" y="147" font-size="10.5" fill="#212121">uterus</text>
+<text x="391" y="147" font-size="10.5" fill="#212121">in laboratory</text>
+<rect x="10" y="159" width="500" height="33" fill="#f3e5f5" stroke="#cfd8dc"/>
+<text x="16" y="180" font-size="10.5" fill="#212121" font-weight="bold">GIFT</text>
+<text x="84" y="180" font-size="10.5" fill="#212121">ovum from a donor</text>
+<text x="256" y="180" font-size="10.5" fill="#212121">fallopian tube</text>
+<text x="391" y="180" font-size="10.5" fill="#212121">inside the female</text>
+<rect x="10" y="192" width="500" height="33" fill="#f5f5f5" stroke="#cfd8dc"/>
+<text x="16" y="213" font-size="10.5" fill="#212121" font-weight="bold">ICSI</text>
+<text x="84" y="213" font-size="10.5" fill="#212121">sperm injected into ovum</text>
+<text x="256" y="213" font-size="10.5" fill="#212121">tube or uterus (embryo)</text>
+<text x="391" y="213" font-size="10.5" fill="#212121">in laboratory</text>
+<rect x="10" y="225" width="500" height="33" fill="#f3e5f5" stroke="#cfd8dc"/>
+<text x="16" y="246" font-size="10.5" fill="#212121" font-weight="bold">AI / IUI</text>
+<text x="84" y="246" font-size="10.5" fill="#212121">semen (husband or donor)</text>
+<text x="256" y="246" font-size="10.5" fill="#212121">vagina / uterus (IUI)</text>
+<text x="391" y="246" font-size="10.5" fill="#212121">inside the female</text>
+<line x1="78" y1="32" x2="78" y2="258" stroke="#b0bec5"/>
+<line x1="250" y1="32" x2="250" y2="258" stroke="#b0bec5"/>
+<line x1="385" y1="32" x2="385" y2="258" stroke="#b0bec5"/>
+<text x="10" y="274" font-size="10" fill="#455a64">Shaded purple rows: fertilisation takes place inside the female body.</text>
+</svg>
