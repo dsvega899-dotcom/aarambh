@@ -881,7 +881,7 @@ Answer: Therefore the can contains 43.74 litres of milk after three operations, 
 9. (5 marks) A merchant mixes tea costing ₹360/kg with tea costing ₹480/kg. (a) He sells the mixture at ₹462/kg and gains 10%. Find the ratio of the mixture and the amount of each tea in 50 kg of it. (b) If instead he mixes them in the ratio 2 : 3, at what price per kg must he sell the mixture to gain 10%?
 10. (Case-based) A school library labels its new books with ISBN-13 numbers. The rule is: multiply the 13 digits alternately by 1 and 3 starting with 1, and the sum must be divisible by 10.
 (i) Find the check digit c of 978-93-86451-27-c.
-(ii) A label reads 978-93-86451-x7-9, with x smudged. Find x.
+(ii) A label reads 978-93-8645x-27-9, with x smudged. Find x.
 (iii) Explain why a single wrongly typed digit is always detected.
 
 ### Answers

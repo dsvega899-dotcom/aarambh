@@ -382,8 +382,8 @@ Total paid = 26,991.78 × 240 = ₹64,78,027.20; total interest = **₹34,78,027
 **Example 26 (outstanding balance).** In Example 25, how much of the loan is still due just after the 60th EMI (5 years)?
 
 *Solution.* Remaining EMIs = 240 − 60 = 180. (1.0075)⁻¹⁸⁰ = 0.260549.
-Balance = 26,991.78 × (1 − 0.260549)/0.0075 = 26,991.78 × 98.593408 = **₹26,61,211.60**.
-So after paying 60 × 26,991.78 = ₹16,19,506.80, only ₹3,38,788.40 of principal has been repaid: in the early years most of each EMI is interest.
+Balance = 26,991.78 × (1 − 0.260549)/0.0075 = 26,991.78 × 98.593409 = **₹26,61,211.61**.
+So after paying 60 × 26,991.78 = ₹16,19,506.80, only ₹3,38,788.39 of principal has been repaid: in the early years most of each EMI is interest.
 
 **Example 27 (car loan with amortisation schedule).** Neha takes a car loan of ₹5,00,000 at 12% p.a. for 5 years. Find the EMI and prepare the amortisation schedule for the first four months.
 
@@ -718,7 +718,7 @@ EMI = 2,00,000 × 0.01 × 1.269735/0.269735 = **₹9,414.69**.
 **18.** A salaried person can pay at most ₹20,000 a month for 15 years. What is the maximum home loan she can take at 9.6% p.a.?
 
 *Solution.* i = 0.096/12 = 0.008, n = 180; (1.008)⁻¹⁸⁰ = 0.238289.
-P = 20,000 × (1 − 0.238289)/0.008 = 20,000 × 95.213861 = **₹19,04,277.19**.
+P = 20,000 × (1 − 0.238289)/0.008 = 20,000 × 95.213860 = **₹19,04,277.20**.
 
 **19.** An investor bought 200 shares at ₹250 each, received a dividend of ₹6 per share and sold them after one year at ₹280 each. Find the nominal rate of return. If inflation was 5%, find the real rate of return.
 

@@ -282,6 +282,7 @@ Both definitions need a square matrix, because A′ must have the same order as 
 **Proof.** Let A = [aᵢⱼ] be skew-symmetric. Then aᵢⱼ = −aⱼᵢ for all i, j. Put j = i (a diagonal position): aᵢᵢ = −aᵢᵢ, so 2aᵢᵢ = 0, and hence aᵢᵢ = 0 for every i. ∎
 
 Consequences:
+
 - A matrix with any non-zero diagonal element can never be skew-symmetric.
 - The only matrix that is **both** symmetric and skew-symmetric is the zero matrix: A′ = A and A′ = −A give A = −A, so 2A = O and A = O.
 - A diagonal matrix is always symmetric.

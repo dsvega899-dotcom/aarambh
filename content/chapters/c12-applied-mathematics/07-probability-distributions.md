@@ -523,7 +523,7 @@ We write **X ~ N(μ, σ²)**. The two numbers **μ (mean) and σ (standard devia
 4. The **highest point** is at x = μ, where the height is 1/(σ√(2π)). The height falls off on both sides.
 5. The curve is **asymptotic to the x-axis**: it comes closer and closer to the axis as x moves away from μ in either direction but never touches it. In theory X can take any real value.
 6. The **total area** under the curve is **1** (100%). By symmetry, the area on each side of μ is **0.5**.
-7. The curve changes from bending downward to bending upward (points of inflection) at **x = μ − σ and x = μ + σ**.
+7. The curve changes its direction of bending (points of inflection) at **x = μ − σ and x = μ + σ**: it bends downward between these points and upward outside them.
 8. It is completely determined by the two parameters μ and σ.
 9. **Empirical (area) rule:** a fixed share of the area lies within a given number of standard deviations of the mean, whatever μ and σ are:
 

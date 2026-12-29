@@ -118,7 +118,7 @@ For a 2×2 matrix, the minor of each element is just the single element diagonal
 ### 3.2.2 Two key results
 
 1. **Expansion by cofactors.** The sum of products of the elements of any row (or column) with **their own** cofactors equals |A|:
-   |A| = a₁₁A₁₁ + a₁₂A₁₂ + a₁₃A₁₃ = a₁₁A₁₁ + a₂₁A₂₁ + a₃₁A₃₁ (and so on for any row or column).
+   That is, |A| = a₁₁A₁₁ + a₁₂A₁₂ + a₁₃A₁₃ = a₁₁A₁₁ + a₂₁A₂₁ + a₃₁A₃₁ (and so on for any row or column).
 2. **Alien cofactors.** The sum of products of the elements of one row (or column) with the cofactors of a **different** row (or column) is **zero**:
    a₁₁A₂₁ + a₁₂A₂₂ + a₁₃A₂₃ = 0.
    Reason: this sum is the expansion of a determinant whose row 2 has been replaced by a copy of row 1. A determinant with two equal rows is 0 (Section 3.4).
@@ -337,10 +337,12 @@ So every diagonal entry is |A| and every off-diagonal entry is 0:
 **A⁻¹ = (1/|A|) adj A.**
 
 Proof:
+
 - If |A| ≠ 0, divide the result of 3.5.4 by |A|: A·(adj A/|A|) = (adj A/|A|)·A = I. So adj A/|A| is the inverse.
 - Conversely, if A⁻¹ exists, then AA⁻¹ = I, so |A||A⁻¹| = |I| = 1. Hence |A| ≠ 0. ∎
 
 Two useful consequences:
+
 - **|A⁻¹| = 1/|A|** (from |A||A⁻¹| = 1).
 - **|adj A| = |A|ⁿ⁻¹** for an n×n matrix (take determinants in A(adj A) = |A|I: |A||adj A| = |A|ⁿ). For 3×3, |adj A| = |A|².
 

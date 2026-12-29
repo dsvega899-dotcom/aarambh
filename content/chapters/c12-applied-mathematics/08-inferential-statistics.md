@@ -172,7 +172,7 @@ Once a sample is drawn, we compute its summary measures and use them to estimate
 
 **Solution.** (a) ⁶C₂ = (6 × 5)/(2 × 1) = 15. (b) 6² = 36.
 
-**Example 8.8 (sample proportion and estimate of total).** In a village of 800 farm families, a random sample of 40 families shows that 14 use drip irrigation, and their average wheat yield is 2.4 tonnes per family. Estimate (a) the proportion of families using drip irrigation, (b) the total wheat output of the village.
+**Example 8.8 (sample proportion and estimate of total).** In a village of 800 farm families, a random sample of 40 families shows that 14 use drip irrigation, and the average wheat yield of the 40 sampled families is 2.4 tonnes per family. Estimate (a) the proportion of families using drip irrigation, (b) the total wheat output of the village.
 
 **Solution.** (a) Sample proportion p = 14/40 = 0.35, that is 35%. Estimated number of families using drip irrigation = 0.35 × 800 = 280.
 (b) Estimated total = N × x̄ = 800 × 2.4 = 1,920 tonnes.
