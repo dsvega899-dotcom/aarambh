@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="260" fill="#fff"/>
+<rect x="10" y="10" width="500" height="240" fill="#f3f3f3" stroke="#555" stroke-width="1.5" rx="6"/>
+<text x="20" y="32" font-weight="bold" font-size="13">Square matrices (m = n)</text>
+<rect x="25" y="50" width="375" height="190" fill="#e3f0ff" stroke="#555" stroke-width="1.5" rx="6"/>
+<text x="35" y="72" font-weight="bold" font-size="13">Diagonal: off-diagonal elements 0</text>
+<rect x="40" y="90" width="250" height="140" fill="#e6f7e6" stroke="#555" stroke-width="1.5" rx="6"/>
+<text x="50" y="112" font-weight="bold" font-size="13">Scalar: diagonal elements equal</text>
+<rect x="55" y="130" width="125" height="90" fill="#fff1cc" stroke="#555" stroke-width="1.5" rx="6"/>
+<text x="65" y="152" font-weight="bold" font-size="13">Identity I</text>
+<text x="455" y="145.0" text-anchor="middle" font-size="13">[1 2; 3 4]</text>
+<text x="345" y="160.0" text-anchor="middle" font-size="13">[2 0; 0 −5]</text>
+<text x="235" y="175.0" text-anchor="middle" font-size="13">[3 0; 0 3]</text>
+<text x="117" y="190" text-anchor="middle" font-size="13">[1 0; 0 1]</text>
+</svg>

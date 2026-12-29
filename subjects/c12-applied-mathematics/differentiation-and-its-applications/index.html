@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-palette="saffron">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://docs.google.com; frame-src 'none'; worker-src 'self'; manifest-src 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Differentiation and its Applications · Class 12 Applied Mathematics · Aarambh</title>
+<meta name="description" content="Second order derivatives (explicit, parametric, implicit), rate of change, marginal cost and marginal revenue, increasing and decreasing functions, and maxima a">
+<link rel="canonical" href="https://dsvega899-dotcom.github.io/aarambh/subjects/c12-applied-mathematics/differentiation-and-its-applications/">
+<meta property="og:site_name" content="Aarambh">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Differentiation and its Applications · Class 12 Applied Mathematics">
+<meta property="og:description" content="Second order derivatives (explicit, parametric, implicit), rate of change, marginal cost and marginal revenue, increasing and decreasing functions, and maxima a">
+<meta property="og:url" content="https://dsvega899-dotcom.github.io/aarambh/subjects/c12-applied-mathematics/differentiation-and-its-applications/">
+<meta property="og:image" content="https://dsvega899-dotcom.github.io/aarambh/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aarambh: free UPSC and college notes">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://dsvega899-dotcom.github.io/aarambh/assets/og.png">
+<meta name="theme-color" content="#060a14">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../../assets/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Aarambh">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="../../../assets/site.css?v=da087dc71c">
+<script src="../../../assets/boot.js?v=da087dc71c"></script>
+</head>
+<body class="is-entry is-chapter" data-root="../../../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <a class="mark" href="../../../" title="Go to the Aarambh home page" aria-label="Aarambh home"><span class="mark-glyph" aria-hidden="true">आ</span><span class="mark-name">Aarambh</span></a>
+  <nav class="topnav" aria-label="Main">
+    <button type="button" class="lvl-chip" data-open-level aria-label="Change what you are studying"><span data-lvl-label>📚 Choose level</span> ▾</button>
+    <a href="../../../departments/" data-nav="departments">Departments</a>
+    <a href="../../../boards/" data-nav="boards">🎯 Boards</a>
+    <a href="../../../pyq/" data-nav="pyq">PYQs</a>
+    <a href="../../../my-study/" data-nav="mystudy">📌 My study</a>
+    <a href="../../../search/?kind=question" data-nav="questions">Questions</a>
+    <a href="../../../quiz/" data-nav="quiz">Quiz</a>
+    <a href="../../../search/" data-nav="search">Search</a>
+    <a href="../../../feedback/" data-nav="feedback">Feedback</a>
+    <a href="../../../notices/" data-nav="notices" class="bell" aria-label="Notifications"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="bell-n" data-bell hidden></span></a>
+    <button class="install-btn" type="button" data-install hidden>Install app</button>
+  </nav>
+</header>
+<div class="ticker" data-ticker role="region" aria-label="Today's news and updates"><span class="tk-badge"><i></i>TODAY</span><div class="tk-view"><div class="tk-track" data-tk-track><a class="tk-item tk-soon" data-until="2026-12-31" href="../../../subjects/c12-applied-mathematics/"><span class="tk-ico">🔜</span>Writing now: Class 12 Applied Mathematics · 11 chapters live · new chapters every few hours</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2026-12-31" href="../../../subjects/c12-chemistry/"><span class="tk-ico">🆕</span>Complete: Class 12 Chemistry · all 10 chapters live</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2026-12-31" href="../../../subjects/c12-maths/"><span class="tk-ico">🆕</span>Complete: Class 12 Mathematics · all 13 chapters live</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2026-12-31" href="../../../subjects/c12-biology/"><span class="tk-ico">🆕</span>Complete: Class 12 Biology · all 13 chapters live</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-03" href="../../../subjects/c12-business-studies/"><span class="tk-ico">🆕</span>New: Class 12 Business Studies complete · 12 chapters, every NCERT exercise solved, 32 diagrams, video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-03" href="../../../subjects/c12-accountancy/"><span class="tk-ico">🆕</span>New: Class 12 Accountancy complete · 10 chapters, every NCERT exercise solved, video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-03" href="../../../school/"><span class="tk-ico">🆕</span>New: Class 12 Biology and Mathematics complete · every NCERT exercise solved, 130 diagrams, video solutions + board practice papers</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-07" href="https://consortiumofnlus.ac.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CLAT 2027: UG counselling is on hold by Delhi High Court order · next hearing on 7 January · follow updates on the Consortium site</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-14" href="https://upsc.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>UPSC Civil Services 2027 notification on 13 January 2027 · Prelims on 23 May 2027</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-21" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE boards from 16 Feb 2027 · Class 10: Maths 17 Feb, Science 22 Feb, Social Science 8 Mar · Class 12: Physics 16 Feb, Chemistry 27 Feb, Maths 9 Mar</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-10" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE Class 10 and 12 practical exams start 1 January 2027 in regular schools · check your date with your school</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-20" href="https://jeemain.nta.nic.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>JEE Main 2027 Session 1 on 20–24 and 28 January · exam city slip due on 30 December on the NTA JEE Main site</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-28" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE Class 9 and 11 registration is open · schools register students by 1 February 2027 (fee ₹320) · check your details with your school</a><span class="tk-sep">◆</span><span class="tk-item tk-soon" data-until="2027-03-31"><span class="tk-ico">🔜</span>हिंदी संस्करण जल्द आ रहा है · Hindi version coming soon for School and UPSC</span><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-03-31" href="../../../departments/"><span class="tk-ico">🔜</span>New subjects with full chapters come every few hours on weekdays</a><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-01-31" href="../../../departments/"><span class="tk-ico">🔜</span>Coming: Class 12 by mid-Jan · Class 10 by end-Jan · Class 9 and 11 by mid-Feb · UPSC by mid-March · Law and MBBS by end-April</a><span class="tk-sep">◆</span></div></div><button type="button" class="tk-x" data-tk-x aria-label="Hide the news strip for today">✕</button></div>
+<main id="main">
+<article class="entry entry--note chapter" style="--c:#364fc7">
+  <div class="wrap entry-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a><span>/</span><a href="../../../subjects/c12-applied-mathematics/">Class 12 Applied Mathematics</a><span>/</span><span>Chapter 4</span></nav>
+    <p class="eyebrow"><span class="kind">Chapter 4 of 11</span> · Class 12 · CBSE</p>
+    <h1>Differentiation and its Applications</h1>
+    <p class="entry-meta"><span class="rt">54 min read</span> · Notes, diagrams and practice questions</p>
+    <div class="entry-actions">
+      <button class="btn" type="button" data-print>⬇ Download this chapter (PDF)</button>
+      <a class="btn btn--quiet" href="../../../subjects/c12-applied-mathematics/all/">⬇ Whole subject (PDF)</a>
+      <button class="btn btn--quiet" type="button" data-save data-key="c12-applied-mathematics/differentiation-and-its-applications" data-title="Differentiation and its Applications" data-sub="Class 12 Applied Mathematics">☆ Save</button>
+      <button class="btn btn--quiet" type="button" data-share>Copy link</button>
+      <a class="btn btn--quiet btn--wa" href="https://wa.me/?text=Differentiation%20and%20its%20Applications%20%28Class%2012%20Applied%20Mathematics%29%3A%20free%20notes%20on%20Aarambh%20https%3A%2F%2Fdsvega899-dotcom.github.io%2Faarambh%2Fsubjects%2Fc12-applied-mathematics%2Fdifferentiation-and-its-applications%2F" target="_blank" rel="noopener noreferrer">🟢 Share on WhatsApp</a>
+      <a class="btn btn--quiet btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Applied%20Mathematics%20%2F%20Chapter%204%20Differentiation%20and%20its%20Applications.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a>
+    </div>
+  </div>
+  <div class="wrap entry-grid">
+    <nav class="toc" aria-label="In this chapter"><p>In this chapter</p><ol><li class="toc-2"><a href="#chapter-coverage">Chapter coverage</a></li><li class="toc-2"><a href="#4-1-recap-of-differentiation-class-xi">4.1 Recap of differentiation (Class XI)</a></li><li class="toc-2"><a href="#4-2-higher-order-derivatives">4.2 Higher order derivatives</a></li><li class="toc-2"><a href="#4-3-application-of-derivatives-rate-of-change-of-quantities">4.3 Application of derivatives: rate of change of quantities</a></li><li class="toc-2"><a href="#4-4-marginal-cost-and-marginal-revenue">4.4 Marginal cost and marginal revenue</a></li><li class="toc-2"><a href="#4-5-increasing-and-decreasing-functions">4.5 Increasing and decreasing functions</a></li><li class="toc-2"><a href="#4-6-maxima-and-minima">4.6 Maxima and minima</a></li><li class="toc-2"><a href="#summary">Summary</a></li><li class="toc-2"><a href="#key-formulas">Key formulas</a></li><li class="toc-2"><a href="#common-mistakes">Common mistakes</a></li><li class="toc-2"><a href="#exercise-solutions">Exercise solutions</a></li><li class="toc-2"><a href="#think-deeper-short-and-long-answers">Think deeper: short and long answers</a></li><li class="toc-2"><a href="#practice-questions">Practice questions</a></li></ol></nav>
+    <div class="sheet"><div class="prose">
+<h2 id="chapter-coverage">Chapter coverage</h2>
+<p>Every topic of the CBSE 2026-27 syllabus for this unit (Applied Mathematics, code 241), in syllabus order:</p>
+<ul><li>✅ 4.1 Recap of differentiation · derivative as a rate, standard derivatives (xⁿ, eˣ, aˣ, log x), sum, product, quotient and chain rules, implicit, parametric and logarithmic differentiation (Class XI background for 3.1)</li><li>✅ 4.2 Higher order derivatives · dependent and independent variables, second derivative of explicit functions, of parametric functions, of implicit functions, logarithmic differentiation, proving relations such as y″ − 5y′ + 6y = 0 (CBSE syllabus 3.1)</li><li>✅ 4.3 Application of derivatives: rate of change · dy/dx as a rate, rates with respect to time, related rates for circle, square, rectangle, cube, sphere and cylinder, rate of change of cost (CBSE syllabus 3.2)</li><li>✅ 4.4 Marginal cost and marginal revenue · total, fixed, variable and average cost, marginal cost, revenue R = p·x, average revenue, marginal revenue, profit and marginal profit, interpretation as the approximate cost/revenue of the next unit, MC–AC relation (CBSE syllabus 3.3)</li><li>✅ 4.5 Increasing and decreasing functions · definitions, strictly increasing/decreasing, sign of f′(x) test, intervals of increase and decrease, when profit, revenue or average cost rises or falls (CBSE syllabus 3.4)</li><li>✅ 4.6 Maxima and minima · critical points, local maxima and minima, first derivative test, second derivative test, absolute maximum and minimum on a closed interval, optimisation of cost, revenue and profit, MR = MC with slope of MC &gt; slope of MR (CBSE syllabus 3.5)</li><li>✅ Worked exercises with full solutions</li></ul>
+<blockquote><p><strong>CBSE 2026-27:</strong> Unit III Calculus carries 15 marks for the whole unit (this chapter together with Integration and Differential Equations). Derivatives are needed only up to the second order. Trigonometric functions are not part of this course, so every function here is built from powers, exponentials and logarithms. Optimisation problems are limited to cost, revenue and profit (maximum profit, maximum revenue, minimum average cost). Throughout, log x means the natural logarithm logₑ x.</p></blockquote>
+<h2 id="4-1-recap-of-differentiation-class-xi">4.1 Recap of differentiation (Class XI)</h2>
+<h3 id="4-1-1-what-a-derivative-means">4.1.1 What a derivative means</h3>
+<p>If y = f(x), the <strong>derivative</strong> of f at x is</p>
+<p>f′(x) = lim (h → 0) [f(x + h) − f(x)] ÷ h, provided the limit exists.</p>
+<p>It is written in several ways: <strong>dy/dx, f′(x), y′, y₁</strong> or <strong>Dy</strong>. Geometrically f′(x) is the <strong>slope of the tangent</strong> to the curve y = f(x) at the point (x, f(x)). Physically and economically it is the <strong>instantaneous rate of change</strong> of y with respect to x: how fast y changes per unit change in x at that moment.</p>
+<h3 id="4-1-2-standard-derivatives">4.1.2 Standard derivatives</h3>
+<div class="table"><table><thead><tr><th>Function y</th><th>Derivative dy/dx</th><th>Remark</th></tr></thead><tbody><tr><td>k (constant)</td><td>0</td><td>a constant does not change</td></tr><tr><td>xⁿ</td><td>n xⁿ⁻¹</td><td>any real n (power rule)</td></tr><tr><td>x</td><td>1</td><td>n = 1</td></tr><tr><td>√x</td><td>1 ÷ (2√x)</td><td>n = 1/2</td></tr><tr><td>1/x</td><td>−1/x²</td><td>n = −1</td></tr><tr><td>eˣ</td><td>eˣ</td><td>the only function equal to its own derivative (apart from constant multiples)</td></tr><tr><td>eᵏˣ</td><td>k eᵏˣ</td><td>chain rule</td></tr><tr><td>aˣ (a &gt; 0)</td><td>aˣ log a</td><td></td></tr><tr><td>log x (x &gt; 0)</td><td>1/x</td><td>natural log</td></tr><tr><td>logₐ x</td><td>1 ÷ (x log a)</td><td>change of base</td></tr></tbody></table></div>
+<p>(For completeness only: d/dx(sin x) = cos x and d/dx(cos x) = −sin x. Trigonometric functions are not used in this course.)</p>
+<h3 id="4-1-3-rules-of-differentiation">4.1.3 Rules of differentiation</h3>
+<p>Let u and v be differentiable functions of x and k a constant.</p>
+<div class="table"><table><thead><tr><th>Rule</th><th>Statement</th></tr></thead><tbody><tr><td>Constant multiple</td><td>d/dx(k u) = k du/dx</td></tr><tr><td>Sum / difference</td><td>d/dx(u ± v) = du/dx ± dv/dx</td></tr><tr><td>Product rule</td><td>d/dx(u v) = u dv/dx + v du/dx</td></tr><tr><td>Quotient rule</td><td>d/dx(u/v) = [v du/dx − u dv/dx] ÷ v², v ≠ 0</td></tr><tr><td>Chain rule</td><td>if y = f(u) and u = g(x), then dy/dx = (dy/du) × (du/dx)</td></tr></tbody></table></div>
+<p>Three special methods follow from these rules.</p>
+<ul><li><strong>Implicit differentiation.</strong> When x and y are linked by an equation such as x² + xy + y² = 7 that is not solved for y, differentiate every term with respect to x, treating y as a function of x (so d/dx(y²) = 2y dy/dx), and then solve for dy/dx.</li><li><strong>Parametric differentiation.</strong> If x = f(t) and y = g(t), then dy/dx = (dy/dt) ÷ (dx/dt), provided dx/dt ≠ 0.</li><li><strong>Logarithmic differentiation.</strong> For y = [f(x)]^g(x), or for long products and quotients, take log of both sides first, then differentiate: (1/y) dy/dx = derivative of log y.</li></ul>
+<h3 id="4-1-4-worked-examples-recap">4.1.4 Worked examples (recap)</h3>
+<p><strong>Example 1.</strong> Differentiate (i) y = x³eˣ (ii) y = (2x + 1)/(x − 3).</p>
+<p>(i) Product rule with u = x³, v = eˣ: dy/dx = x³·eˣ + eˣ·3x² = x²eˣ(x + 3).</p>
+<p>(ii) Quotient rule: dy/dx = [(x − 3)·2 − (2x + 1)·1] ÷ (x − 3)² = (2x − 6 − 2x − 1)/(x − 3)² = <strong>−7/(x − 3)²</strong>.</p>
+<p><strong>Example 2.</strong> Differentiate (i) (x² + 1)⁵ (ii) log(x² + 5) (iii) e^(3x²) (iv) 5ˣ.</p>
+<p>(i) Chain rule: 5(x² + 1)⁴ × 2x = 10x(x² + 1)⁴.</p>
+<p>(ii) [1/(x² + 5)] × 2x = 2x/(x² + 5).</p>
+<p>(iii) e^(3x²) × 6x = 6x e^(3x²).</p>
+<p>(iv) 5ˣ log 5.</p>
+<p><strong>Example 3 (logarithmic differentiation).</strong> Find dy/dx if (i) y = xˣ (ii) y = (x + 1)²(x + 2)³ ÷ (x + 3)⁴.</p>
+<p>(i) log y = x log x. Differentiating, (1/y) dy/dx = x·(1/x) + log x·1 = 1 + log x. So dy/dx = <strong>xˣ(1 + log x)</strong>.</p>
+<p>(ii) log y = 2 log(x + 1) + 3 log(x + 2) − 4 log(x + 3). Differentiating,</p>
+<p>(1/y) dy/dx = 2/(x + 1) + 3/(x + 2) − 4/(x + 3), so dy/dx = y[2/(x + 1) + 3/(x + 2) − 4/(x + 3)].</p>
+<p><strong>Example 4 (implicit).</strong> Find dy/dx if x² + xy + y² = 7.</p>
+<p>Differentiate term by term: 2x + (x dy/dx + y) + 2y dy/dx = 0. Collect: dy/dx (x + 2y) = −(2x + y). So <strong>dy/dx = −(2x + y)/(x + 2y)</strong>.</p>
+<p><strong>Example 5 (parametric).</strong> Find dy/dx if x = at², y = 2at.</p>
+<p>dx/dt = 2at, dy/dt = 2a. So dy/dx = 2a ÷ 2at = <strong>1/t</strong>.</p>
+<h2 id="4-2-higher-order-derivatives">4.2 Higher order derivatives</h2>
+<h3 id="4-2-1-dependent-and-independent-variables">4.2.1 Dependent and independent variables</h3>
+<p>In y = f(x), x is the <strong>independent variable</strong> (we choose its value freely) and y is the <strong>dependent variable</strong> (its value depends on x). In C = C(x), the output x is independent and the cost C is dependent. In parametric form x = f(t), y = g(t), the parameter t is the independent variable and both x and y depend on it; y is then regarded as a function of x through t. Always be clear which variable you are differentiating <strong>with respect to</strong>.</p>
+<h3 id="4-2-2-second-order-derivative">4.2.2 Second order derivative</h3>
+<p>The derivative dy/dx is itself a function of x. Differentiating it once more gives the <strong>second order derivative</strong>:</p>
+<p>d²y/dx² = d/dx (dy/dx).</p>
+<p>Notations: <strong>d²y/dx², f″(x), y″, y₂, D²y</strong>. (Read d²y/dx² as &quot;d two y by d x squared&quot;.) The process can be continued to third and higher orders, but this course needs only the second derivative.</p>
+<p><strong>Meaning.</strong> If dy/dx is the rate of change of y, then d²y/dx² is the rate of change of that rate. For a cost function, C′(x) is the marginal cost and C″(x) tells whether the marginal cost is rising or falling. In 4.6 the sign of f″ is used to decide between a maximum and a minimum.</p>
+<h3 id="4-2-3-second-derivative-of-explicit-functions">4.2.3 Second derivative of explicit functions</h3>
+<p>When y is given directly as a formula in x, differentiate twice using the rules of 4.1.</p>
+<p><strong>Example 6.</strong> Find d²y/dx² if y = 3x⁴ − 2x³ + 5x − 7.</p>
+<p>dy/dx = 12x³ − 6x² + 5. d²y/dx² = 36x² − 12x = <strong>12x(3x − 1)</strong>.</p>
+<p><strong>Example 7.</strong> Find d²y/dx² if (i) y = x² log x (ii) y = x eˣ.</p>
+<p>(i) dy/dx = x²·(1/x) + log x·2x = x + 2x log x.</p>
+<p>d²y/dx² = 1 + 2[x·(1/x) + log x·1] = 1 + 2 + 2 log x = <strong>3 + 2 log x</strong>.</p>
+<p>(ii) dy/dx = x eˣ + eˣ = (x + 1)eˣ. d²y/dx² = (x + 1)eˣ + eˣ = <strong>(x + 2)eˣ</strong>.</p>
+<p><strong>Example 8.</strong> Find d²y/dx² if y = (log x)/x.</p>
+<p>dy/dx = [x·(1/x) − log x·1] ÷ x² = (1 − log x)/x².</p>
+<p>d²y/dx² = [x²·(−1/x) − (1 − log x)·2x] ÷ x⁴ = [−x − 2x + 2x log x] ÷ x⁴ = <strong>(2 log x − 3)/x³</strong>.</p>
+<h3 id="4-2-4-proving-relations-between-y-y-and-y">4.2.4 Proving relations between y, y′ and y″</h3>
+<p>A common board question gives y and asks you to show that some combination of y, dy/dx and d²y/dx² equals zero. Method: find y′ and y″, substitute, simplify. Sometimes it is easier to rearrange before differentiating (see Example 11).</p>
+<p><strong>Example 9.</strong> If y = a + b log x, prove that x d²y/dx² + dy/dx = 0.</p>
+<p>dy/dx = b/x and d²y/dx² = −b/x².</p>
+<p>LHS = x(−b/x²) + b/x = −b/x + b/x = 0 = RHS. Proved.</p>
+<p><strong>Example 10.</strong> If y = 3e²ˣ + 2e³ˣ, prove that d²y/dx² − 5 dy/dx + 6y = 0.</p>
+<p>dy/dx = 6e²ˣ + 6e³ˣ and d²y/dx² = 12e²ˣ + 18e³ˣ.</p>
+<p>LHS = (12e²ˣ + 18e³ˣ) − 5(6e²ˣ + 6e³ˣ) + 6(3e²ˣ + 2e³ˣ)</p>
+<p>= e²ˣ(12 − 30 + 18) + e³ˣ(18 − 30 + 12) = 0. Proved.</p>
+<p><strong>Example 11.</strong> If y = (x + √(x² + 1))ᵐ, prove that (1 + x²) d²y/dx² + x dy/dx − m²y = 0.</p>
+<p>dy/dx = m(x + √(x² + 1))ᵐ⁻¹ × [1 + x/√(x² + 1)]</p>
+<p>= m(x + √(x² + 1))ᵐ⁻¹ × (√(x² + 1) + x)/√(x² + 1) = m y/√(x² + 1).</p>
+<p>So √(1 + x²) dy/dx = m y. Squaring: (1 + x²)(dy/dx)² = m²y².</p>
+<p>Differentiate with respect to x: 2x(dy/dx)² + (1 + x²)·2(dy/dx)(d²y/dx²) = 2m²y dy/dx.</p>
+<p>Divide by 2 dy/dx: x dy/dx + (1 + x²) d²y/dx² = m²y, i.e. (1 + x²)y″ + xy′ − m²y = 0. Proved.</p>
+<p>Tip: squaring before the second differentiation removes the square root and saves a lot of work.</p>
+<h3 id="4-2-5-second-derivative-of-parametric-functions">4.2.5 Second derivative of parametric functions</h3>
+<p>If x = f(t) and y = g(t), the first derivative dy/dx = (dy/dt) ÷ (dx/dt) comes out as a function of <strong>t</strong>. To differentiate it again with respect to <strong>x</strong>, use the chain rule:</p>
+<p><strong>d²y/dx² = d/dx (dy/dx) = [d/dt (dy/dx)] × (dt/dx) = [d/dt (dy/dx)] ÷ (dx/dt).</strong></p>
+<p>Warning: d²y/dx² is <strong>not</strong> (d²y/dt²) ÷ (d²x/dt²).</p>
+<p>Steps: (1) find dx/dt and dy/dt; (2) dy/dx = (dy/dt)/(dx/dt), simplified in t; (3) differentiate this with respect to t; (4) divide by dx/dt.</p>
+<p><strong>Example 12.</strong> Find d²y/dx² if x = at², y = 2at.</p>
+<p>From Example 5, dy/dx = 1/t. Then d/dt(1/t) = −1/t², and dx/dt = 2at.</p>
+<p>d²y/dx² = (−1/t²) ÷ (2at) = <strong>−1/(2at³)</strong>.</p>
+<p><strong>Example 13.</strong> If x = t² + 1 and y = t³ − t, find d²y/dx² and its value at t = 1.</p>
+<p>dx/dt = 2t, dy/dt = 3t² − 1, so dy/dx = (3t² − 1)/(2t).</p>
+<p>d/dt(dy/dx) = [2t·6t − (3t² − 1)·2] ÷ (4t²) = (12t² − 6t² + 2)/(4t²) = (6t² + 2)/(4t²) = (3t² + 1)/(2t²).</p>
+<p>d²y/dx² = (3t² + 1)/(2t²) ÷ 2t = <strong>(3t² + 1)/(4t³)</strong>. At t = 1: (3 + 1)/4 = <strong>1</strong>.</p>
+<p><strong>Example 14.</strong> If x = log t and y = t², find d²y/dx².</p>
+<p>dx/dt = 1/t, dy/dt = 2t, so dy/dx = 2t ÷ (1/t) = 2t². d/dt(2t²) = 4t. d²y/dx² = 4t ÷ (1/t) = <strong>4t²</strong>.</p>
+<p>Check: x = log t gives t = eˣ, so y = e²ˣ and y″ = 4e²ˣ = 4t². The answers agree.</p>
+<h3 id="4-2-6-second-derivative-of-implicit-functions">4.2.6 Second derivative of implicit functions</h3>
+<p>Differentiate the relation once to get dy/dx in terms of x and y. Differentiate that expression again with respect to x (y is still a function of x, so quotient and chain rules bring in dy/dx), then <strong>substitute the value of dy/dx</strong> and simplify, using the original equation where possible.</p>
+<p><strong>Example 15.</strong> If x² + y² = 25, show that d²y/dx² = −25/y³.</p>
+<p>2x + 2y y′ = 0 gives y′ = −x/y.</p>
+<p>y″ = −[y·1 − x·y′] ÷ y² = −[y − x(−x/y)] ÷ y² = −(y² + x²)/y³ = <strong>−25/y³</strong>, using x² + y² = 25.</p>
+<p><strong>Example 16.</strong> If xy = c², prove that x d²y/dx² + 2 dy/dx = 0.</p>
+<p>Differentiate: x y′ + y = 0, so y′ = −y/x.</p>
+<p>Differentiate x y′ + y = 0 again: x y″ + y′ + y′ = 0, i.e. <strong>x y″ + 2y′ = 0</strong>. Proved. (Also y″ = −2y′/x = 2y/x².)</p>
+<p><strong>Example 17.</strong> If x² + xy + y² = 7, find d²y/dx².</p>
+<p>From Example 4, y′ = −(2x + y)/(x + 2y).</p>
+<p>y″ = −[(x + 2y)(2 + y′) − (2x + y)(1 + 2y′)] ÷ (x + 2y)².</p>
+<p>Numerator inside the bracket = 2x + xy′ + 4y + 2yy′ − 2x − 4xy′ − y − 2yy′ = 3y − 3xy′ = 3(y − xy′).</p>
+<p>Put y′: y − xy′ = y + x(2x + y)/(x + 2y) = [y(x + 2y) + x(2x + y)]/(x + 2y) = 2(x² + xy + y²)/(x + 2y) = 14/(x + 2y).</p>
+<p>So y″ = −3 × 14/(x + 2y) ÷ (x + 2y)² = <strong>−42/(x + 2y)³</strong>.</p>
+<p><strong>Example 18.</strong> If eʸ(x + 1) = 1, show that d²y/dx² = (dy/dx)².</p>
+<p>Take log: y + log(x + 1) = 0, so y = −log(x + 1). Then y′ = −1/(x + 1) and y″ = 1/(x + 1)² = (−1/(x + 1))² = (y′)². Proved.</p>
+<h3 id="4-2-7-logarithmic-differentiation-and-the-second-derivative">4.2.7 Logarithmic differentiation and the second derivative</h3>
+<p><strong>Example 19.</strong> Find d²y/dx² for y = xˣ.</p>
+<p>From Example 3, y′ = xˣ(1 + log x) = y(1 + log x).</p>
+<p>y″ = y′(1 + log x) + y(1/x) = y(1 + log x)² + y/x = <strong>xˣ[(1 + log x)² + 1/x]</strong>.</p>
+<h2 id="4-3-application-of-derivatives-rate-of-change-of-quantities">4.3 Application of derivatives: rate of change of quantities</h2>
+<h3 id="4-3-1-the-derivative-as-a-rate">4.3.1 The derivative as a rate</h3>
+<p>If y = f(x), then <strong>dy/dx is the rate of change of y with respect to x</strong>, and its value at x = x₀, written (dy/dx) at x = x₀ or f′(x₀), is the rate at that particular point.</p>
+<ul><li>If dy/dx &gt; 0, y increases as x increases; if dy/dx &lt; 0, y decreases.</li><li>When both quantities change with <strong>time t</strong>, dx/dt and dy/dt are their rates of change in time. They are connected by the chain rule:</li></ul>
+<p><strong>dy/dt = (dy/dx) × (dx/dt)</strong> and <strong>dy/dx = (dy/dt) ÷ (dx/dt)</strong> (dx/dt ≠ 0).</p>
+<p>Problems where one rate is given and another is asked are called <strong>related rates</strong> problems.</p>
+<h3 id="4-3-2-formulas-you-will-need">4.3.2 Formulas you will need</h3>
+<div class="table"><table><thead><tr><th>Figure</th><th>Area / surface area</th><th>Volume / perimeter</th></tr></thead><tbody><tr><td>Circle, radius r</td><td>A = πr²</td><td>circumference C = 2πr</td></tr><tr><td>Square, side x</td><td>A = x²</td><td>perimeter P = 4x</td></tr><tr><td>Rectangle, sides x, y</td><td>A = xy</td><td>P = 2(x + y)</td></tr><tr><td>Cube, edge x</td><td>total surface S = 6x²</td><td>V = x³</td></tr><tr><td>Sphere, radius r</td><td>S = 4πr²</td><td>V = (4/3)πr³</td></tr><tr><td>Cylinder, radius r, height h</td><td>curved surface 2πrh</td><td>V = πr²h</td></tr><tr><td>Cone, radius r, height h</td><td></td><td>V = (1/3)πr²h</td></tr></tbody></table></div>
+<h3 id="4-3-3-method-for-related-rates">4.3.3 Method for related rates</h3>
+<ol><li>Name the variables and write what is given (e.g. dr/dt = 0.4 cm/s) and what is asked (e.g. dA/dt when r = 10).</li><li>Write the formula linking the quantities.</li><li>Differentiate with respect to t (chain rule).</li><li>Substitute the values <strong>only after differentiating</strong>.</li><li>State the answer with units; a negative rate means the quantity is decreasing.</li></ol>
+<h3 id="4-3-4-worked-examples">4.3.4 Worked examples</h3>
+<p><strong>Example 20.</strong> Find the rate of change of the area of a circle with respect to its radius when r = 6 cm.</p>
+<p>A = πr², dA/dr = 2πr. At r = 6: dA/dr = <strong>12π cm² per cm</strong>.</p>
+<p><strong>Example 21.</strong> The radius of a circular oil spill is increasing at 0.4 cm/s. How fast is its area increasing when the radius is 10 cm?</p>
+<p>dA/dt = 2πr dr/dt = 2π × 10 × 0.4 = <strong>8π cm²/s</strong> (about 25.13 cm²/s).</p>
+<p><strong>Example 22.</strong> A stone dropped into a pond makes circular ripples whose radius grows at 5 cm/s. At what rate is the enclosed area increasing when the radius is 8 cm?</p>
+<p>dA/dt = 2πr dr/dt = 2π × 8 × 5 = <strong>80π cm²/s</strong>.</p>
+<p><strong>Example 23.</strong> A spherical balloon is inflated so that its volume increases at 900 cm³/s. How fast is the radius increasing when the radius is 15 cm?</p>
+<p>V = (4/3)πr³, so dV/dt = 4πr² dr/dt.</p>
+<p>900 = 4π(15)² dr/dt = 900π dr/dt, so <strong>dr/dt = 1/π cm/s</strong> (about 0.318 cm/s).</p>
+<p><strong>Example 24.</strong> The edge of a cube increases at 3 cm/s. How fast are the volume and the surface area increasing when the edge is 10 cm?</p>
+<p>V = x³: dV/dt = 3x² dx/dt = 3 × 100 × 3 = <strong>900 cm³/s</strong>.</p>
+<p>S = 6x²: dS/dt = 12x dx/dt = 12 × 10 × 3 = <strong>360 cm²/s</strong>.</p>
+<p><strong>Example 25.</strong> The length x of a rectangle decreases at 5 cm/min and the width y increases at 4 cm/min. When x = 10 cm and y = 6 cm, find the rates of change of (i) the perimeter (ii) the area.</p>
+<p>dx/dt = −5, dy/dt = 4 (decrease is negative).</p>
+<p>(i) P = 2(x + y): dP/dt = 2(−5 + 4) = <strong>−2 cm/min</strong>, so the perimeter decreases at 2 cm/min.</p>
+<p>(ii) A = xy: dA/dt = x dy/dt + y dx/dt = 10 × 4 + 6 × (−5) = <strong>10 cm²/min</strong>, so the area increases.</p>
+<p><strong>Example 26.</strong> Water is poured into a cylindrical tank of radius 2 m at 3 m³/min. How fast does the water level rise?</p>
+<p>V = πr²h with r = 2 fixed: V = 4πh, dV/dt = 4π dh/dt. So dh/dt = 3/(4π) ≈ <strong>0.239 m/min</strong>. (The rate is constant because the radius is fixed.)</p>
+<p><strong>Example 27.</strong> Find the rate of change of the volume of a sphere with respect to its surface area when r = 6 cm.</p>
+<p>dV/dS = (dV/dr) ÷ (dS/dr) = 4πr² ÷ 8πr = r/2. At r = 6: <strong>3 cm³ per cm²</strong>.</p>
+<p><strong>Example 28 (rate of change of cost).</strong> The daily cost of producing x units is C(x) = 0.01x³ − 0.5x² + 20x + 800 (₹). Production is rising at 4 units per day. How fast is cost rising when x = 10?</p>
+<p>dC/dx = 0.03x² − x + 20; at x = 10 it is 3 − 10 + 20 = 13.</p>
+<p>dC/dt = (dC/dx)(dx/dt) = 13 × 4 = <strong>₹52 per day</strong>.</p>
+<h2 id="4-4-marginal-cost-and-marginal-revenue">4.4 Marginal cost and marginal revenue</h2>
+<h3 id="4-4-1-cost-functions">4.4.1 Cost functions</h3>
+<p>Let x be the number of units produced.</p>
+<ul><li><strong>Total cost</strong> C(x) = fixed cost + variable cost. <strong>Fixed cost</strong> (rent, salaries, machinery) does not depend on x; it equals C(0). <strong>Variable cost</strong> V(x) (raw material, power, wages per piece) depends on x, and V(0) = 0.</li><li><strong>Average cost</strong> AC = C(x)/x: cost per unit. Average variable cost AVC = V(x)/x, average fixed cost AFC = F/x.</li><li><strong>Marginal cost</strong> MC = dC/dx = C′(x): the instantaneous rate of change of total cost with respect to output.</li></ul>
+<p><strong>Why MC is the approximate cost of the next unit.</strong> The exact extra cost of producing the (x + 1)th unit is ΔC = C(x + 1) − C(x). By the definition of the derivative, [C(x + h) − C(x)]/h ≈ C′(x) for small h; taking h = 1 (one unit is small compared with the scale of output),</p>
+<p><strong>C(x + 1) − C(x) ≈ C′(x)</strong>.</p>
+<p>So MC at x is the approximate cost of producing one more unit (the (x + 1)th unit). Note that the fixed cost disappears on differentiating, so MC depends only on variable cost.</p>
+<h3 id="4-4-2-revenue-functions">4.4.2 Revenue functions</h3>
+<p>If x units are sold at a price of ₹p per unit, the <strong>total revenue</strong> is</p>
+<p><strong>R(x) = p·x.</strong></p>
+<p>Often the price itself depends on the quantity demanded through a <strong>demand function</strong> p = f(x): to sell more, the firm must lower the price. Then R(x) = x·f(x).</p>
+<ul><li><strong>Average revenue</strong> AR = R(x)/x = p, the price per unit.</li><li><strong>Marginal revenue</strong> MR = dR/dx = R′(x): the instantaneous rate of change of revenue with output. As before, <strong>MR(x) ≈ R(x + 1) − R(x)</strong>, the approximate revenue from selling one more unit.</li><li>If the price p is a constant (perfect competition), R = px and MR = p = AR.</li></ul>
+<h3 id="4-4-3-profit">4.4.3 Profit</h3>
+<p><strong>Profit</strong> P(x) = R(x) − C(x). <strong>Marginal profit</strong> MP = dP/dx = MR − MC.</p>
+<p>If MR &gt; MC, the next unit adds more to revenue than to cost, so profit rises with output; if MR &lt; MC, profit falls. This idea leads to the profit-maximising rule MR = MC in 4.6.</p>
+<h3 id="4-4-4-relation-between-ac-and-mc">4.4.4 Relation between AC and MC</h3>
+<p>AC = C(x)/x. By the quotient rule,</p>
+<p>d(AC)/dx = [x C′(x) − C(x)] ÷ x² = (1/x)[C′(x) − C(x)/x] = <strong>(MC − AC)/x</strong>.</p>
+<p>Since x &gt; 0:</p>
+<ul><li>if MC &lt; AC, AC is falling;</li><li>if MC &gt; AC, AC is rising;</li><li>at the lowest point of the AC curve, d(AC)/dx = 0, so <strong>MC = AC</strong>. The MC curve cuts the AC curve at the minimum point of AC.</li></ul>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-applied-mathematics/ch04-ac-mc.svg" alt="The average cost curve AC = 3x + 7 + 48/x falls while it lies above the marginal cost line MC = 6x + 7 and rises after they cross; they meet at x = 4 where AC is least, AC = MC = 31" loading="lazy"><figcaption>The average cost curve AC = 3x + 7 + 48/x falls while it lies above the marginal cost line MC = 6x + 7 and rises after they cross; they meet at x = 4 where AC is least, AC = MC = 31</figcaption></figure>
+<h3 id="4-4-5-worked-examples">4.4.5 Worked examples</h3>
+<p><strong>Example 29.</strong> The total cost of producing x units is C(x) = 0.02x³ − 1.5x² + 50x + 2000 (₹). Find (i) the fixed cost (ii) the average cost and marginal cost at x = 20 (iii) the actual cost of the 21st unit, and compare.</p>
+<p>(i) Fixed cost = C(0) = <strong>₹2000</strong>.</p>
+<p>(ii) C(20) = 0.02(8000) − 1.5(400) + 50(20) + 2000 = 160 − 600 + 1000 + 2000 = 2560. AC = 2560/20 = <strong>₹128</strong>.</p>
+<p>MC = C′(x) = 0.06x² − 3x + 50; MC(20) = 24 − 60 + 50 = <strong>₹14</strong>.</p>
+<p>(iii) C(21) = 0.02(9261) − 1.5(441) + 1050 + 2000 = 185.22 − 661.5 + 1050 + 2000 = 2573.72.</p>
+<p>Cost of 21st unit = 2573.72 − 2560 = <strong>₹13.72</strong>, very close to MC(20) = ₹14. Note also that AC (₹128) is far higher than MC, because AC includes a share of the fixed cost.</p>
+<p><strong>Example 30.</strong> The demand function for a product is p = 100 − 2x. Find the total revenue, average revenue and marginal revenue when x = 10, and interpret MR.</p>
+<p>R(x) = px = 100x − 2x². R(10) = 1000 − 200 = <strong>₹800</strong>.</p>
+<p>AR = R/x = 100 − 2x; AR(10) = <strong>₹80</strong> (= price).</p>
+<p>MR = R′(x) = 100 − 4x; MR(10) = <strong>₹60</strong>. Selling the 11th unit adds about ₹60 to revenue (exact: R(11) − R(10) = 858 − 800 = ₹58).</p>
+<p><strong>Example 31.</strong> A firm sells its product at a fixed price of ₹25 per unit and its cost is C(x) = 600 + 5x + 0.02x². Find MR, MC and marginal profit at x = 300, and say whether the firm should increase output.</p>
+<p>R = 25x, MR = 25. MC = 5 + 0.04x; MC(300) = 5 + 12 = 17.</p>
+<p>MP = MR − MC = 25 − 17 = <strong>₹8 &gt; 0</strong>: the next unit adds about ₹8 to profit, so increasing output is profitable at this level.</p>
+<p><strong>Example 32.</strong> The total revenue from selling x units is R(x) = 3x² + 36x + 5. Find MR when x = 5 and interpret.</p>
+<p>MR = 6x + 36; MR(5) = 30 + 36 = <strong>₹66</strong>: the revenue from selling the 6th unit is approximately ₹66.</p>
+<p><strong>Example 33.</strong> Show that for C(x) = 3x² + 7x + 48, MC and AC are equal when AC is least.</p>
+<p>AC = 3x + 7 + 48/x, MC = 6x + 7. d(AC)/dx = 3 − 48/x² = 0 gives x² = 16, x = 4. d²(AC)/dx² = 96/x³ &gt; 0, so this is a minimum.</p>
+<p>AC(4) = 12 + 7 + 12 = 31 and MC(4) = 24 + 7 = 31. Equal, as the result of 4.4.4 predicts.</p>
+<div class="table"><table><thead><tr><th>x</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr></thead><tbody><tr><td>AC</td><td>58</td><td>37</td><td>32</td><td>31</td><td>31.6</td><td>33</td></tr><tr><td>MC</td><td>13</td><td>19</td><td>25</td><td>31</td><td>37</td><td>43</td></tr></tbody></table></div>
+<p>While MC &lt; AC (x &lt; 4) the AC column falls; once MC &gt; AC it rises.</p>
+<h2 id="4-5-increasing-and-decreasing-functions">4.5 Increasing and decreasing functions</h2>
+<h3 id="4-5-1-definitions">4.5.1 Definitions</h3>
+<p>Let f be defined on an interval I, and let x₁, x₂ be any two points of I with x₁ &lt; x₂.</p>
+<div class="table"><table><thead><tr><th>Term</th><th>Condition</th></tr></thead><tbody><tr><td>f is <strong>increasing</strong> on I</td><td>f(x₁) ≤ f(x₂)</td></tr><tr><td>f is <strong>strictly increasing</strong> on I</td><td>f(x₁) &lt; f(x₂)</td></tr><tr><td>f is <strong>decreasing</strong> on I</td><td>f(x₁) ≥ f(x₂)</td></tr><tr><td>f is <strong>strictly decreasing</strong> on I</td><td>f(x₁) &gt; f(x₂)</td></tr><tr><td>f is <strong>constant</strong> on I</td><td>f(x₁) = f(x₂) for all x₁, x₂</td></tr></tbody></table></div>
+<p>In words: a strictly increasing function rises as you move to the right; a strictly decreasing one falls. A function may increase on one interval and decrease on another, as in the diagram of 4.6.</p>
+<h3 id="4-5-2-the-derivative-test">4.5.2 The derivative test</h3>
+<p><strong>Theorem.</strong> Let f be continuous on [a, b] and differentiable on (a, b).</p>
+<ul><li>If f′(x) &gt; 0 for every x in (a, b), f is strictly increasing on [a, b].</li><li>If f′(x) &lt; 0 for every x in (a, b), f is strictly decreasing on [a, b].</li><li>If f′(x) = 0 for every x in (a, b), f is constant on [a, b].</li></ul>
+<p><strong>Reason.</strong> f′(x) is the slope of the tangent. A positive slope everywhere means the curve climbs as x increases; a negative slope means it descends. (Formally the theorem follows from the mean value theorem: f(x₂) − f(x₁) = f′(c)(x₂ − x₁) for some c between them, and the sign of the right side is the sign of f′(c).)</p>
+<p><strong>Note.</strong> The converse is not exactly true. f(x) = x³ is strictly increasing on R, yet f′(0) = 0. A function remains strictly increasing if f′(x) &gt; 0 except at isolated points where f′(x) = 0.</p>
+<h3 id="4-5-3-method-to-find-intervals-of-increase-and-decrease">4.5.3 Method to find intervals of increase and decrease</h3>
+<ol><li>Find f′(x) and factorise it.</li><li>Solve f′(x) = 0 (also note points where f′ does not exist). These points divide the domain into intervals.</li><li>Test the sign of f′(x) in each interval (pick a test value or use the signs of the factors).</li><li>f′ &gt; 0: increasing; f′ &lt; 0: decreasing. End points where f′ = 0 may be included in both closed intervals.</li></ol>
+<h3 id="4-5-4-worked-examples">4.5.4 Worked examples</h3>
+<p><strong>Example 34.</strong> Show that f(x) = 3x + 5 is strictly increasing on R, and that f(x) = e⁻ˣ is strictly decreasing on R.</p>
+<p>f′(x) = 3 &gt; 0 for all x, so 3x + 5 is strictly increasing. For e⁻ˣ, f′(x) = −e⁻ˣ &lt; 0 for all x (eˣ is always positive), so it is strictly decreasing. Similarly eˣ (derivative eˣ &gt; 0) is strictly increasing on R, and log x (derivative 1/x &gt; 0 for x &gt; 0) is strictly increasing on (0, ∞).</p>
+<p><strong>Example 35.</strong> Find the intervals in which f(x) = x² − 6x + 5 is increasing or decreasing.</p>
+<p>f′(x) = 2x − 6 = 0 at x = 3. For x &lt; 3, f′ &lt; 0; for x &gt; 3, f′ &gt; 0.</p>
+<p>f is strictly decreasing on <strong>(−∞, 3]</strong> and strictly increasing on <strong>[3, ∞)</strong>.</p>
+<p><strong>Example 36.</strong> Find the intervals in which f(x) = 2x³ − 9x² + 12x + 1 is strictly increasing or strictly decreasing.</p>
+<p>f′(x) = 6x² − 18x + 12 = 6(x − 1)(x − 2) = 0 at x = 1, 2.</p>
+<div class="table"><table><thead><tr><th>Interval</th><th>Sign of (x − 1)</th><th>Sign of (x − 2)</th><th>f′(x)</th><th>f is</th></tr></thead><tbody><tr><td>(−∞, 1)</td><td>−</td><td>−</td><td>+</td><td>strictly increasing</td></tr><tr><td>(1, 2)</td><td>+</td><td>−</td><td>−</td><td>strictly decreasing</td></tr><tr><td>(2, ∞)</td><td>+</td><td>+</td><td>+</td><td>strictly increasing</td></tr></tbody></table></div>
+<p>So f is strictly increasing on <strong>(−∞, 1] and [2, ∞)</strong>, strictly decreasing on <strong>[1, 2]</strong>.</p>
+<p><strong>Example 37.</strong> Show that f(x) = x³ − 3x² + 3x − 1 is increasing on R.</p>
+<p>f′(x) = 3x² − 6x + 3 = 3(x − 1)² ≥ 0 for every x, and it is zero only at x = 1. Hence f is (strictly) increasing on R. (Indeed f(x) = (x − 1)³.)</p>
+<p><strong>Example 38.</strong> Find the intervals of increase and decrease of f(x) = x⁴ − 2x².</p>
+<p>f′(x) = 4x³ − 4x = 4x(x − 1)(x + 1) = 0 at x = −1, 0, 1.</p>
+<div class="table"><table><thead><tr><th>Interval</th><th>(−∞, −1)</th><th>(−1, 0)</th><th>(0, 1)</th><th>(1, ∞)</th></tr></thead><tbody><tr><td>f′(x)</td><td>−</td><td>+</td><td>−</td><td>+</td></tr><tr><td>f</td><td>decreasing</td><td>increasing</td><td>decreasing</td><td>increasing</td></tr></tbody></table></div>
+<p>Strictly increasing on <strong>[−1, 0] and [1, ∞)</strong>; strictly decreasing on <strong>(−∞, −1] and [0, 1]</strong>.</p>
+<p><strong>Example 39.</strong> Find where f(x) = (log x)/x, x &gt; 0, is increasing and decreasing.</p>
+<p>f′(x) = (1 − log x)/x². Since x² &gt; 0, the sign is that of 1 − log x, which is positive for x &lt; e and negative for x &gt; e.</p>
+<p>Strictly increasing on <strong>(0, e]</strong>, strictly decreasing on <strong>[e, ∞)</strong>.</p>
+<p><strong>Example 40.</strong> Find the least value of k for which f(x) = x² + kx + 1 is increasing on [1, 2].</p>
+<p>f′(x) = 2x + k. We need 2x + k ≥ 0 for all x in [1, 2]. The smallest value of 2x + k on [1, 2] is at x = 1, namely 2 + k. So 2 + k ≥ 0, k ≥ −2. Least value <strong>k = −2</strong>.</p>
+<p><strong>Example 41 (profit).</strong> The profit of a firm is P(x) = −x² + 120x − 1500 (₹ thousand), x in hundreds of units. For what output is profit increasing?</p>
+<p>P′(x) = 120 − 2x &gt; 0 when x &lt; 60. Profit increases for <strong>0 ≤ x &lt; 60</strong> and decreases for x &gt; 60.</p>
+<p><strong>Example 42 (average cost).</strong> Show that when C(x) = 400 + 5x, the average cost falls continuously as output rises.</p>
+<p>AC = 400/x + 5, d(AC)/dx = −400/x² &lt; 0 for all x &gt; 0. So AC is strictly decreasing: spreading the fixed cost of ₹400 over more units lowers the cost per unit.</p>
+<p><strong>Example 43 (revenue).</strong> The demand function is p = 50 − 0.5x. Find the range of output for which total revenue is increasing.</p>
+<p>R = 50x − 0.5x², MR = 50 − x &gt; 0 when x &lt; 50. Revenue increases for <strong>0 ≤ x &lt; 50</strong> (and price must stay positive, x &lt; 100).</p>
+<h2 id="4-6-maxima-and-minima">4.6 Maxima and minima</h2>
+<h3 id="4-6-1-definitions">4.6.1 Definitions</h3>
+<p>Let f be defined on a set D (its domain) and c a point of D.</p>
+<ul><li>f has an <strong>absolute (global) maximum</strong> at c if f(c) ≥ f(x) for all x in D; f(c) is the <strong>maximum value</strong>. Similarly <strong>absolute minimum</strong> if f(c) ≤ f(x) for all x in D.</li><li>f has a <strong>local (relative) maximum</strong> at c if there is an open interval (c − h, c + h) around c on which f(c) ≥ f(x). f(c) is the <strong>local maximum value</strong> and c is the <strong>point of local maximum</strong>.</li><li>f has a <strong>local minimum</strong> at c if f(c) ≤ f(x) on some open interval around c.</li><li>Local maxima and minima together are called <strong>local extrema</strong>; the points are <strong>extreme points</strong>.</li></ul>
+<p>A local maximum is only the highest point in its neighbourhood: a function may have a local maximum value smaller than a local minimum value elsewhere, and its absolute maximum may occur at an end point of an interval.</p>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-applied-mathematics/ch04-local-max-min.svg" alt="Graph of y = x³ − 6x² + 9x + 1 rising to a local maximum at (1, 5), falling to a local minimum at (3, 1), then rising again; the tangents at both turning points are horizontal" loading="lazy"><figcaption>Graph of y = x³ − 6x² + 9x + 1 rising to a local maximum at (1, 5), falling to a local minimum at (3, 1), then rising again; the tangents at both turning points are horizontal</figcaption></figure>
+<h3 id="4-6-2-critical-points">4.6.2 Critical points</h3>
+<p><strong>Theorem.</strong> If f has a local extremum at c and f is differentiable at c, then f′(c) = 0.</p>
+<p>Reason: just to the left of a local maximum the curve is rising (slopes ≥ 0) and just to the right it is falling (slopes ≤ 0); the tangent at the top must be horizontal. Similarly for a minimum.</p>
+<p>A point c in the domain of f where <strong>f′(c) = 0 or f′(c) does not exist</strong> is called a <strong>critical point</strong>. Points where f′(c) = 0 are also called <strong>stationary points</strong>. Local extrema can occur only at critical points, but <strong>not every critical point is an extremum</strong>: for f(x) = x³, f′(0) = 0, yet x³ &lt; 0 to the left of 0 and &gt; 0 to the right. Such a point, where the curve flattens but keeps going the same way, is a <strong>point of inflection</strong>.</p>
+<h3 id="4-6-3-first-derivative-test">4.6.3 First derivative test</h3>
+<p>Let f be continuous at a critical point c. Look at the sign of f′(x) as x increases through c:</p>
+<div class="table"><table><thead><tr><th>Sign of f′(x) left of c → right of c</th><th>Conclusion at c</th></tr></thead><tbody><tr><td>+ → −</td><td>local maximum</td></tr><tr><td>− → +</td><td>local minimum</td></tr><tr><td>no change of sign</td><td>neither (point of inflection)</td></tr></tbody></table></div>
+<p>This test works even when f′(c) does not exist and when f″(c) = 0.</p>
+<h3 id="4-6-4-second-derivative-test">4.6.4 Second derivative test</h3>
+<p>Let f′(c) = 0 and let f″(c) exist.</p>
+<ul><li>If <strong>f″(c) &lt; 0</strong>, c is a point of <strong>local maximum</strong> (the slope is decreasing through zero: + to −).</li><li>If <strong>f″(c) &gt; 0</strong>, c is a point of <strong>local minimum</strong> (slope increasing: − to +).</li><li>If <strong>f″(c) = 0</strong>, the test <strong>fails</strong>; use the first derivative test.</li></ul>
+<h3 id="4-6-5-worked-examples-on-local-extrema">4.6.5 Worked examples on local extrema</h3>
+<p><strong>Example 44 (first derivative test).</strong> Find the local maximum and minimum values of f(x) = x³ − 6x² + 9x + 1.</p>
+<p>f′(x) = 3x² − 12x + 9 = 3(x − 1)(x − 3) = 0 at x = 1, 3.</p>
+<p>At x = 1: f′ changes from + (x &lt; 1) to − (1 &lt; x &lt; 3): <strong>local maximum</strong>, f(1) = 1 − 6 + 9 + 1 = <strong>5</strong>.</p>
+<p>At x = 3: f′ changes from − to + : <strong>local minimum</strong>, f(3) = 27 − 54 + 27 + 1 = <strong>1</strong>.</p>
+<p>This is the curve in the diagram above.</p>
+<p><strong>Example 45 (second derivative test).</strong> Find the local extrema of f(x) = 2x³ − 3x² − 12x + 5.</p>
+<p>f′(x) = 6x² − 6x − 12 = 6(x − 2)(x + 1) = 0 at x = 2, −1. f″(x) = 12x − 6.</p>
+<p>x = −1: f″(−1) = −18 &lt; 0, local maximum, f(−1) = −2 − 3 + 12 + 5 = <strong>12</strong>.</p>
+<p>x = 2: f″(2) = 18 &gt; 0, local minimum, f(2) = 16 − 12 − 24 + 5 = <strong>−15</strong>.</p>
+<p><strong>Example 46 (when the second derivative test fails).</strong> Examine f(x) = x⁴ and g(x) = x³ at x = 0.</p>
+<p>f′(x) = 4x³, f″(x) = 12x²: both zero at 0, so the second test fails. First test: f′ &lt; 0 for x &lt; 0 and &gt; 0 for x &gt; 0, so x = 0 is a <strong>local minimum</strong> (value 0).</p>
+<p>g′(x) = 3x² ≥ 0 on both sides of 0: no change of sign, so x = 0 is <strong>neither</strong>; it is a point of inflection.</p>
+<p><strong>Example 47.</strong> Find the local extrema of f(x) = x⁴ − 2x².</p>
+<p>f′(x) = 4x(x − 1)(x + 1), f″(x) = 12x² − 4.</p>
+<p>x = 0: f″(0) = −4 &lt; 0, local maximum value f(0) = 0.</p>
+<p>x = ±1: f″(±1) = 8 &gt; 0, local minimum value f(±1) = 1 − 2 = −1.</p>
+<h3 id="4-6-6-absolute-maximum-and-minimum-on-a-closed-interval">4.6.6 Absolute maximum and minimum on a closed interval</h3>
+<p>A function that is <strong>continuous on a closed interval [a, b]</strong> always has an absolute maximum and an absolute minimum there. They occur either at a critical point inside (a, b) or at an end point a or b.</p>
+<p><strong>Method.</strong></p>
+<ol><li>Find all critical points of f in (a, b).</li><li>Evaluate f at these points and at a and b.</li><li>The largest of these values is the absolute maximum; the smallest is the absolute minimum.</li></ol>
+<p>(No first or second derivative test is needed: a direct comparison of values decides.)</p>
+<p><strong>Example 48.</strong> Find the absolute maximum and minimum of f(x) = 2x³ − 15x² + 36x + 1 on [1, 5].</p>
+<p>f′(x) = 6x² − 30x + 36 = 6(x − 2)(x − 3); critical points x = 2, 3 (both inside).</p>
+<div class="table"><table><thead><tr><th>x</th><th>1</th><th>2</th><th>3</th><th>5</th></tr></thead><tbody><tr><td>f(x)</td><td>24</td><td>29</td><td>28</td><td>56</td></tr></tbody></table></div>
+<p>Absolute maximum <strong>56 at x = 5</strong>; absolute minimum <strong>24 at x = 1</strong>. Notice the local maximum 29 at x = 2 is not the absolute maximum.</p>
+<p><strong>Example 49.</strong> Find the absolute extreme values of f(x) = x³ − 3x on [0, 3].</p>
+<p>f′(x) = 3x² − 3 = 0 at x = ±1; only x = 1 is in (0, 3). f(0) = 0, f(1) = −2, f(3) = 27 − 9 = 18.</p>
+<p>Absolute maximum <strong>18 at x = 3</strong>; absolute minimum <strong>−2 at x = 1</strong>.</p>
+<h3 id="4-6-7-optimisation-of-cost-revenue-and-profit">4.6.7 Optimisation of cost, revenue and profit</h3>
+<p><strong>General steps.</strong></p>
+<ol><li>Identify the variable (usually output x) and write the function to be optimised: R(x), AC(x) or P(x). If a demand function is given, express price in terms of x first.</li><li>Find the first derivative and set it equal to zero.</li><li>Use the second derivative (or first derivative test) to confirm maximum or minimum.</li><li>Check that the answer makes sense (x ≥ 0, price ≥ 0) and answer the question asked (output, price, maximum value).</li></ol>
+<p><strong>Maximum revenue.</strong> R′(x) = MR = 0 and R″(x) &lt; 0 (MR is falling).</p>
+<p><strong>Minimum average cost.</strong> d(AC)/dx = 0 and d²(AC)/dx² &gt; 0. By 4.4.4, this is where <strong>MC = AC</strong>.</p>
+<p><strong>Maximum profit.</strong> P(x) = R(x) − C(x).</p>
+<ul><li>First-order condition: P′(x) = 0 ⇔ R′(x) = C′(x) ⇔ <strong>MR = MC</strong>.</li><li>Second-order condition: P″(x) &lt; 0 ⇔ R″(x) &lt; C″(x) ⇔ d(MR)/dx &lt; d(MC)/dx, i.e. <strong>slope of MC &gt; slope of MR</strong>: at the profit-maximising output the MC curve cuts the MR curve from below.</li></ul>
+<p>If MR = MC at two outputs, only the one where MC is rising faster than MR gives maximum profit; the other gives minimum profit (or maximum loss).</p>
+<p><strong>Example 50 (maximum revenue).</strong> The demand function is p = 100 − 2x. Find the output and price that maximise revenue, and the maximum revenue.</p>
+<p>R = 100x − 2x², R′ = 100 − 4x = 0 at x = 25; R″ = −4 &lt; 0, so maximum.</p>
+<p>Output <strong>25 units</strong>, price p = 100 − 50 = <strong>₹50</strong>, maximum revenue R(25) = 2500 − 1250 = <strong>₹1250</strong>.</p>
+<p><strong>Example 51 (minimum average cost).</strong> The cost of producing x units is C(x) = 2x³ − 24x² + 100x. Find the output at which average cost is least, and verify that MC = AC there.</p>
+<p>AC = 2x² − 24x + 100. d(AC)/dx = 4x − 24 = 0 at x = 6; d²(AC)/dx² = 4 &gt; 0, so minimum.</p>
+<p>Minimum AC = 72 − 144 + 100 = <strong>₹28</strong> at <strong>x = 6</strong>.</p>
+<p>MC = 6x² − 48x + 100; MC(6) = 216 − 288 + 100 = 28 = AC. Verified.</p>
+<p><strong>Example 52 (maximum profit, demand function).</strong> The cost function is C(x) = 0.1x² + 20x + 500 and the demand function is p = 60 − 0.1x. Find the profit-maximising output, price and profit, and verify MR = MC.</p>
+<p>R = 60x − 0.1x², P = R − C = 40x − 0.2x² − 500.</p>
+<p>P′ = 40 − 0.4x = 0 at x = 100; P″ = −0.4 &lt; 0, maximum.</p>
+<p>Output <strong>100 units</strong>, price 60 − 10 = <strong>₹50</strong>, maximum profit 4000 − 2000 − 500 = <strong>₹1500</strong>.</p>
+<p>Check: MR = 60 − 0.2x = 40 at x = 100; MC = 0.2x + 20 = 40. Slope of MC = 0.2 &gt; slope of MR = −0.2. Both conditions hold.</p>
+<p><strong>Example 53 (two outputs with MR = MC).</strong> A firm makes x machines a week and sells each at a fixed price of 39 (₹ thousand). Its weekly cost is C(x) = x³ − 12x² + 60x + 20 (₹ thousand). Find the profit-maximising output.</p>
+<p>MR = 39. MC = 3x² − 24x + 60.</p>
+<p>MR = MC: 3x² − 24x + 60 = 39 ⇒ 3x² − 24x + 21 = 0 ⇒ x² − 8x + 7 = 0 ⇒ x = 1 or 7.</p>
+<p>Slope of MR = 0; slope of MC = 6x − 24.</p>
+<p>At x = 1: slope of MC = −18 &lt; 0, so MC is not cutting MR from below: profit is <strong>minimum</strong> here.</p>
+<p>At x = 7: slope of MC = 18 &gt; 0: profit is <strong>maximum</strong>.</p>
+<p>(Equivalently P = −x³ + 12x² − 21x − 20, P″ = −6x + 24, P″(1) = 18 &gt; 0, P″(7) = −18 &lt; 0.)</p>
+<p>Maximum profit P(7) = 39(7) − (343 − 588 + 420 + 20) = 273 − 195 = <strong>78</strong>, i.e. ₹78 thousand a week, at an output of 7 machines.</p>
+<p><strong>Example 54 (profit function given).</strong> The profit from selling x units is P(x) = 72 + 42x − x². Find the output for maximum profit.</p>
+<p>P′ = 42 − 2x = 0 at x = 21; P″ = −2 &lt; 0. Maximum profit P(21) = 72 + 882 − 441 = <strong>₹513</strong> at <strong>21 units</strong>.</p>
+<h2 id="summary">Summary</h2>
+<ul><li>dy/dx is the slope of the tangent and the rate of change of y with respect to x. Standard results: d(xⁿ)/dx = nxⁿ⁻¹, d(eˣ)/dx = eˣ, d(aˣ)/dx = aˣ log a, d(log x)/dx = 1/x; with sum, product, quotient and chain rules.</li><li>The second derivative d²y/dx² = d/dx(dy/dx), also written f″(x), y″ or y₂. In this course derivatives go up to second order only.</li><li>Parametric: dy/dx = (dy/dt)/(dx/dt) and d²y/dx² = [d/dt(dy/dx)] ÷ (dx/dt), not (d²y/dt²)/(d²x/dt²).</li><li>Implicit: differentiate twice treating y as a function of x, substitute y′ and simplify using the given equation.</li><li>Related rates: differentiate the formula with respect to t by the chain rule; substitute values only after differentiating; a negative rate means decreasing.</li><li>Total cost = fixed + variable; AC = C/x; MC = dC/dx ≈ cost of the next unit. R = px; AR = p; MR = dR/dx ≈ revenue from the next unit. P = R − C; MP = MR − MC.</li><li>d(AC)/dx = (MC − AC)/x: AC falls when MC &lt; AC, rises when MC &gt; AC, and is least where MC = AC.</li><li>f′ &gt; 0 on an interval means strictly increasing; f′ &lt; 0 means strictly decreasing; f′ = 0 means constant.</li><li>Critical points: f′(c) = 0 or f′(c) undefined. First derivative test: + to − gives a maximum, − to + a minimum. Second derivative test: f″(c) &lt; 0 maximum, f″(c) &gt; 0 minimum, f″(c) = 0 inconclusive.</li><li>Absolute extrema on [a, b]: compare f at the critical points and the end points.</li><li>Maximum revenue at MR = 0; minimum AC at MC = AC; maximum profit at MR = MC with slope of MC &gt; slope of MR.</li></ul>
+<h2 id="key-formulas">Key formulas</h2>
+<div class="table"><table><thead><tr><th>Quantity</th><th>Formula</th></tr></thead><tbody><tr><td>Power rule</td><td>d/dx(xⁿ) = nxⁿ⁻¹</td></tr><tr><td>Exponential and log</td><td>d/dx(eˣ) = eˣ, d/dx(aˣ) = aˣ log a, d/dx(log x) = 1/x</td></tr><tr><td>Product rule</td><td>(uv)′ = uv′ + vu′</td></tr><tr><td>Quotient rule</td><td>(u/v)′ = (vu′ − uv′)/v²</td></tr><tr><td>Chain rule</td><td>dy/dx = (dy/du)(du/dx)</td></tr><tr><td>Second derivative</td><td>d²y/dx² = d/dx(dy/dx)</td></tr><tr><td>Parametric first derivative</td><td>dy/dx = (dy/dt) ÷ (dx/dt)</td></tr><tr><td>Parametric second derivative</td><td>d²y/dx² = [d/dt(dy/dx)] ÷ (dx/dt)</td></tr><tr><td>Related rates</td><td>dy/dt = (dy/dx)(dx/dt)</td></tr><tr><td>Circle / sphere rates</td><td>dA/dt = 2πr dr/dt; dV/dt = 4πr² dr/dt; dS/dt = 8πr dr/dt</td></tr><tr><td>Cube rates</td><td>dV/dt = 3x² dx/dt; dS/dt = 12x dx/dt</td></tr><tr><td>Average cost</td><td>AC = C(x)/x</td></tr><tr><td>Marginal cost</td><td>MC = C′(x) ≈ C(x + 1) − C(x)</td></tr><tr><td>Revenue</td><td>R(x) = p·x</td></tr><tr><td>Average revenue</td><td>AR = R/x = p</td></tr><tr><td>Marginal revenue</td><td>MR = R′(x) ≈ R(x + 1) − R(x)</td></tr><tr><td>Profit, marginal profit</td><td>P = R − C; P′ = MR − MC</td></tr><tr><td>Slope of AC</td><td>d(AC)/dx = (MC − AC)/x</td></tr><tr><td>Increasing / decreasing</td><td>f′(x) &gt; 0 / f′(x) &lt; 0 on the interval</td></tr><tr><td>Second derivative test</td><td>f′(c) = 0: f″(c) &lt; 0 max, f″(c) &gt; 0 min</td></tr><tr><td>Maximum profit</td><td>MR = MC and d(MC)/dx &gt; d(MR)/dx</td></tr><tr><td>Maximum revenue</td><td>MR = 0 and dMR/dx &lt; 0</td></tr><tr><td>Minimum average cost</td><td>d(AC)/dx = 0, i.e. MC = AC</td></tr></tbody></table></div>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul><li>Writing d²y/dx² = (d²y/dt²) ÷ (d²x/dt²) in parametric problems. Correct: differentiate dy/dx with respect to t, then divide by dx/dt.</li><li>Forgetting dy/dx when differentiating y-terms implicitly: d/dx(y²) is 2y dy/dx, not 2y.</li><li>Writing (d²y/dx²) as (dy/dx)². They are different: (dy/dx)² is the square of the first derivative.</li><li>Substituting the given values (r = 10, x = 20) before differentiating in rate problems, which turns a variable into a constant and gives zero.</li><li>Ignoring the sign of a decreasing quantity: if the length decreases at 5 cm/min, dx/dt = −5.</li><li>Confusing average cost with marginal cost. AC includes a share of the fixed cost; MC does not depend on fixed cost at all.</li><li>Saying MC(x) is the exact cost of the xth unit. MC at x approximates the cost of the (x + 1)th unit, and it is only approximate.</li><li>Taking MR = MC alone as enough for maximum profit. Also check slope of MC &gt; slope of MR (or P″ &lt; 0); the other root may give minimum profit.</li><li>In absolute-extremum questions on [a, b], forgetting to evaluate the function at the end points, or including critical points that lie outside the interval.</li><li>Concluding &quot;maximum&quot; or &quot;minimum&quot; when f″(c) = 0. The second derivative test fails there; use the sign of f′.</li><li>Writing revenue as R = p when p depends on x. Revenue is p × x; the price p is the average revenue.</li></ul>
+<h2 id="exercise-solutions">Exercise solutions</h2>
+<p><strong>1.</strong> Find d²y/dx² if y = x³ log x.</p>
+<p>dy/dx = x³(1/x) + 3x² log x = x² + 3x² log x.</p>
+<p>d²y/dx² = 2x + 3[x²(1/x) + 2x log x] = 2x + 3x + 6x log x = <strong>5x + 6x log x = x(5 + 6 log x)</strong>.</p>
+<p><strong>2.</strong> Find the second derivative of y = x²eˣ.</p>
+<p>y′ = x²eˣ + 2xeˣ = eˣ(x² + 2x).</p>
+<p>y″ = eˣ(x² + 2x) + eˣ(2x + 2) = <strong>eˣ(x² + 4x + 2)</strong>.</p>
+<p><strong>3.</strong> If y = Aeᵐˣ + Beⁿˣ, show that d²y/dx² − (m + n) dy/dx + mny = 0.</p>
+<p>y′ = mAeᵐˣ + nBeⁿˣ, y″ = m²Aeᵐˣ + n²Beⁿˣ.</p>
+<p>LHS = Aeᵐˣ[m² − (m + n)m + mn] + Beⁿˣ[n² − (m + n)n + mn] = Aeᵐˣ(0) + Beⁿˣ(0) = 0. Proved.</p>
+<p><strong>4.</strong> If y = log(x + √(x² + 1)), prove that (1 + x²) d²y/dx² + x dy/dx = 0.</p>
+<p>y′ = [1/(x + √(x² + 1))] × [1 + x/√(x² + 1)] = [1/(x + √(x² + 1))] × (√(x² + 1) + x)/√(x² + 1) = 1/√(x² + 1).</p>
+<p>So √(1 + x²) y′ = 1. Differentiate: √(1 + x²) y″ + [x/√(1 + x²)] y′ = 0. Multiply by √(1 + x²): (1 + x²)y″ + xy′ = 0. Proved.</p>
+<p><strong>5.</strong> If x = t + 1/t and y = t − 1/t, find d²y/dx².</p>
+<p>dx/dt = 1 − 1/t² = (t² − 1)/t², dy/dt = 1 + 1/t² = (t² + 1)/t².</p>
+<p>dy/dx = (t² + 1)/(t² − 1).</p>
+<p>d/dt(dy/dx) = [2t(t² − 1) − (t² + 1)(2t)] ÷ (t² − 1)² = −4t/(t² − 1)².</p>
+<p>d²y/dx² = −4t/(t² − 1)² ÷ (t² − 1)/t² = <strong>−4t³/(t² − 1)³</strong>.</p>
+<p>(Check: x² − y² = 4; implicitly y′ = x/y and y″ = (y² − x²)/y³ = −4/y³; since y = (t² − 1)/t this is −4t³/(t² − 1)³.)</p>
+<p><strong>6.</strong> If x = 3t² and y = 6t, find d²y/dx² at t = 1.</p>
+<p>dy/dx = 6/(6t) = 1/t. d/dt(1/t) = −1/t²; dx/dt = 6t. d²y/dx² = −1/(6t³). At t = 1: <strong>−1/6</strong>.</p>
+<p><strong>7.</strong> If x²/a² + y²/b² = 1, find d²y/dx².</p>
+<p>2x/a² + 2y y′/b² = 0 ⇒ y′ = −b²x/(a²y).</p>
+<p>y″ = −(b²/a²) × [y − x y′]/y² = −(b²/a²) × [y + b²x²/(a²y)]/y² = −(b²/a²) × (a²y² + b²x²)/(a²y³).</p>
+<p>Since b²x² + a²y² = a²b²: y″ = −(b²/a²) × a²b²/(a²y³) = <strong>−b⁴/(a²y³)</strong>.</p>
+<p><strong>8.</strong> If y² = 4ax, find d²y/dx².</p>
+<p>2yy′ = 4a ⇒ y′ = 2a/y. y″ = −2a y′/y² = −2a(2a/y)/y² = <strong>−4a²/y³</strong>.</p>
+<p><strong>9.</strong> Find d²y/dx² if y = (log x)² (logarithmic function).</p>
+<p>y′ = 2 log x × (1/x) = (2 log x)/x.</p>
+<p>y″ = [x(2/x) − 2 log x] ÷ x² = <strong>(2 − 2 log x)/x²</strong>.</p>
+<p><strong>10.</strong> The radius of an air bubble is increasing at 0.5 cm/s. At what rate is its volume increasing when the radius is 1 cm?</p>
+<p>dV/dt = 4πr² dr/dt = 4π(1)(0.5) = <strong>2π cm³/s</strong>.</p>
+<p><strong>11.</strong> The volume of a cube is increasing at 9 cm³/s. How fast is its surface area increasing when the edge is 10 cm?</p>
+<p>dV/dt = 3x² dx/dt ⇒ 9 = 300 dx/dt ⇒ dx/dt = 0.03 cm/s.</p>
+<p>dS/dt = 12x dx/dt = 12 × 10 × 0.03 = <strong>3.6 cm²/s</strong>.</p>
+<p><strong>12.</strong> Find the rate of change of the area of a circle with respect to its circumference when r = 7 cm.</p>
+<p>dA/dC = (dA/dr) ÷ (dC/dr) = 2πr ÷ 2π = r. At r = 7: <strong>7 cm² per cm</strong>.</p>
+<p><strong>13.</strong> The total cost of producing x items is C(x) = 0.01x³ − 0.3x² + 15x + 1000 (₹). Find the fixed cost, the average cost and marginal cost when 20 items are produced, and the actual cost of the 21st item.</p>
+<p>Fixed cost = C(0) = ₹1000.</p>
+<p>C(20) = 80 − 120 + 300 + 1000 = 1260; AC = 1260/20 = <strong>₹63</strong>.</p>
+<p>MC = 0.03x² − 0.6x + 15; MC(20) = 12 − 12 + 15 = <strong>₹15</strong>.</p>
+<p>C(21) = 0.01(9261) − 0.3(441) + 315 + 1000 = 92.61 − 132.3 + 315 + 1000 = 1275.31; cost of 21st item = 1275.31 − 1260 = <strong>₹15.31</strong>, close to MC(20).</p>
+<p><strong>14.</strong> The demand for a product is p = 50 − 0.5x. Find AR and MR when x = 20, and the actual revenue from the 21st unit.</p>
+<p>R = 50x − 0.5x². AR = p = 50 − 0.5(20) = <strong>₹40</strong>. MR = 50 − x = <strong>₹30</strong>.</p>
+<p>R(20) = 1000 − 200 = 800; R(21) = 1050 − 220.5 = 829.5; actual extra revenue = <strong>₹29.5</strong>, close to MR(20).</p>
+<p><strong>15.</strong> A firm&#x27;s cost is C(x) = 500 + 10x + 0.05x² and it sells each unit at ₹30. Find the marginal profit at x = 150 and x = 250. Over what range of output is profit increasing?</p>
+<p>P = 30x − 500 − 10x − 0.05x² = 20x − 0.05x² − 500; MP = 20 − 0.1x.</p>
+<p>MP(150) = <strong>₹5</strong> (profit rising); MP(250) = <strong>−₹5</strong> (profit falling).</p>
+<p>P′ &gt; 0 when x &lt; 200, so profit increases for <strong>0 ≤ x &lt; 200</strong> and decreases after that.</p>
+<p><strong>16.</strong> Find the intervals in which f(x) = 2x³ − 3x² − 36x + 7 is strictly increasing or decreasing.</p>
+<p>f′(x) = 6x² − 6x − 36 = 6(x − 3)(x + 2) = 0 at x = −2, 3.</p>
+<p>f′ &gt; 0 on (−∞, −2), f′ &lt; 0 on (−2, 3), f′ &gt; 0 on (3, ∞).</p>
+<p>Strictly increasing on <strong>(−∞, −2] and [3, ∞)</strong>; strictly decreasing on <strong>[−2, 3]</strong>.</p>
+<p><strong>17.</strong> Show that f(x) = x³ − 6x² + 12x − 18 is increasing on R.</p>
+<p>f′(x) = 3x² − 12x + 12 = 3(x − 2)² ≥ 0 for all x, equal to zero only at x = 2. Hence f is increasing (in fact strictly increasing) on R.</p>
+<p><strong>18.</strong> Find the intervals of increase and decrease of f(x) = x²e⁻ˣ.</p>
+<p>f′(x) = 2xe⁻ˣ − x²e⁻ˣ = x(2 − x)e⁻ˣ. Since e⁻ˣ &gt; 0, the sign is that of x(2 − x): negative for x &lt; 0, positive for 0 &lt; x &lt; 2, negative for x &gt; 2.</p>
+<p>Strictly increasing on <strong>[0, 2]</strong>; strictly decreasing on <strong>(−∞, 0] and [2, ∞)</strong>.</p>
+<p><strong>19.</strong> Find the local maximum and local minimum values of f(x) = x³ − 3x² − 9x + 4 using the second derivative test.</p>
+<p>f′(x) = 3x² − 6x − 9 = 3(x − 3)(x + 1) = 0 at x = 3, −1. f″(x) = 6x − 6.</p>
+<p>f″(−1) = −12 &lt; 0: local maximum value f(−1) = −1 − 3 + 9 + 4 = <strong>9</strong>.</p>
+<p>f″(3) = 12 &gt; 0: local minimum value f(3) = 27 − 27 − 27 + 4 = <strong>−23</strong>.</p>
+<p><strong>20.</strong> Find the absolute maximum and minimum values of f(x) = x³ − 12x + 5 on [−3, 3].</p>
+<p>f′(x) = 3x² − 12 = 0 at x = ±2 (both in the interval).</p>
+<p>f(−3) = −27 + 36 + 5 = 14; f(−2) = −8 + 24 + 5 = 21; f(2) = 8 − 24 + 5 = −11; f(3) = 27 − 36 + 5 = −4.</p>
+<p>Absolute maximum <strong>21 at x = −2</strong>; absolute minimum <strong>−11 at x = 2</strong>.</p>
+<p><strong>21.</strong> The demand function is p = 30 − x/20. Find the output and price for maximum revenue.</p>
+<p>R = 30x − x²/20; MR = 30 − x/10 = 0 at x = 300; R″ = −1/10 &lt; 0.</p>
+<p>Output <strong>300 units</strong>, price 30 − 15 = <strong>₹15</strong>, maximum revenue 9000 − 4500 = <strong>₹4500</strong>.</p>
+<p><strong>22.</strong> The total cost of x units is C(x) = 0.5x² + 10x + 200. Find the output at which average cost is minimum and show that MC = AC there.</p>
+<p>AC = 0.5x + 10 + 200/x. d(AC)/dx = 0.5 − 200/x² = 0 ⇒ x² = 400 ⇒ x = 20. d²(AC)/dx² = 400/x³ &gt; 0: minimum.</p>
+<p>AC(20) = 10 + 10 + 10 = <strong>₹30</strong>. MC = x + 10 = 30 at x = 20. So MC = AC = 30.</p>
+<p><strong>23.</strong> A monopolist faces demand p = 200 − 2x and has cost C(x) = x² + 20x + 1000. Find the profit-maximising output, price and maximum profit. Verify MR = MC and the slope condition.</p>
+<p>R = 200x − 2x², P = 200x − 2x² − x² − 20x − 1000 = 180x − 3x² − 1000.</p>
+<p>P′ = 180 − 6x = 0 ⇒ x = 30; P″ = −6 &lt; 0.</p>
+<p>Output <strong>30 units</strong>, price 200 − 60 = <strong>₹140</strong>, profit 5400 − 2700 − 1000 = <strong>₹1700</strong>.</p>
+<p>MR = 200 − 4x = 80; MC = 2x + 20 = 80 at x = 30. Slope of MC = 2 &gt; slope of MR = −4. Verified.</p>
+<p><strong>24.</strong> Show that profit is maximum at the output where MR = MC and the slope of MC exceeds the slope of MR.</p>
+<p>P(x) = R(x) − C(x). For a maximum we need P′(x) = 0 and P″(x) &lt; 0.</p>
+<p>P′(x) = R′(x) − C′(x) = 0 ⇔ R′(x) = C′(x) ⇔ MR = MC.</p>
+<p>P″(x) = R″(x) − C″(x) &lt; 0 ⇔ R″(x) &lt; C″(x) ⇔ d(MR)/dx &lt; d(MC)/dx, i.e. slope of MC &gt; slope of MR.</p>
+<p>Hence profit is maximum where MR = MC and MC cuts MR from below.</p>
+<h2 id="think-deeper-short-and-long-answers">Think deeper: short and long answers</h2>
+<h3 id="short-answer-questions-3-marks-each">Short answer questions (3 marks each)</h3>
+<p><strong>Q1.</strong> The total cost of producing x units is C(x) = 0.02x³ − 1.5x² + 50x + 2000 (₹). Find MC at x = 20 and explain why it is a good estimate of the cost of producing the 21st unit. How close is it?</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">Differentiate the cost: MC = C′(x) = 0.06x² − 3x + 50.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">Substitute x = 20: MC = 24 − 60 + 50 = ₹14.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">Reason: C′(x) is the limit of [C(x + h) − C(x)]/h; with h = 1 unit, C(21) − C(20) ≈ C′(20).</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">Exact cost: C(21) − C(20) = 2573.72 − 2560 = ₹13.72, so the error is only ₹0.28.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>Marginal cost is MC = C′(x) = 0.06x² − 3x + 50, so MC(20) = 24 − 60 + 50 = ₹14. The derivative is the limit of the extra cost per unit, [C(x + h) − C(x)]/h, as h becomes small. One unit is small compared with an output of 20, so C(21) − C(20) ≈ C′(20). The exact cost of the 21st unit is C(21) − C(20) = 2573.72 − 2560 = ₹13.72, which differs from ₹14 by only ₹0.28. Hence MC at x = 20 is a good estimate of the cost of producing one more unit.</p></div></div>
+<p><strong>Q2.</strong> For the cost function C(x) = 2x² + 5x + 200, find the output at which average cost is least and show that marginal cost equals average cost at that output. Explain why this always happens.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">AC = C/x = 2x + 5 + 200/x; d(AC)/dx = 2 − 200/x² = 0 gives x = 10.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">Second derivative 400/x³ &gt; 0, so x = 10 gives minimum AC = 20 + 5 + 20 = ₹45.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">MC = 4x + 5 = 45 at x = 10, so MC = AC.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">General reason: d(AC)/dx = (MC − AC)/x, which is zero exactly when MC = AC.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>Average cost is AC = 2x + 5 + 200/x, so d(AC)/dx = 2 − 200/x², which is zero when x² = 100, x = 10. Since d²(AC)/dx² = 400/x³ &gt; 0, AC is least at x = 10, with minimum AC = 20 + 5 + 20 = ₹45. Marginal cost MC = 4x + 5 is also 45 at x = 10. This is always true because d(AC)/dx = [xC′(x) − C(x)]/x² = (MC − AC)/x. At the lowest point of the AC curve this slope is zero, so MC must equal AC there.</p></div></div>
+<h3 id="long-answer-question-5-marks">Long answer question (5 marks)</h3>
+<p><strong>Q3.</strong> A firm faces the demand function p = 100 − 3x and has total cost C(x) = x³ − 21x² + 160x + 50, where x is the number of units produced and all money amounts are in ₹ thousand. Find the output at which MR = MC, decide which of these outputs maximises profit, and find the maximum profit and the corresponding price.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">Revenue R = px = 100x − 3x², so MR = 100 − 6x; MC = 3x² − 42x + 160.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">MR = MC gives 3x² − 36x + 60 = 0, i.e. x² − 12x + 20 = 0, so x = 2 or x = 10.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">Slope of MR = −6; slope of MC = 6x − 42, which is −30 at x = 2 and 18 at x = 10.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">Only at x = 10 is slope of MC greater than slope of MR, so profit is maximum there (P″(10) = −24 &lt; 0).</span></li><li class="sv-step"><span class="sv-n">5</span><span class="sv-t">P(10) = R(10) − C(10) = 700 − 550 = 150; price p = 100 − 30 = 70.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>Total revenue is R(x) = px = x(100 − 3x) = 100x − 3x², so marginal revenue is MR = 100 − 6x. Marginal cost is MC = C′(x) = 3x² − 42x + 160. Profit is P(x) = R(x) − C(x) = −x³ + 18x² − 60x − 50, and for maximum profit we need MR = MC together with slope of MC greater than slope of MR (equivalently P″ &lt; 0).</p><p>Setting MR = MC: 100 − 6x = 3x² − 42x + 160, so 3x² − 36x + 60 = 0, i.e. x² − 12x + 20 = 0, giving x = 2 or x = 10. The slope of MR is −6 at every output and the slope of MC is 6x − 42. At x = 2 the slope of MC is −30, which is less than −6, so MC cuts MR from above and profit is minimum there (P″(2) = −6(2) + 36 = 24 &gt; 0). At x = 10 the slope of MC is 18, which is greater than −6, and P″(10) = −60 + 36 = −24 &lt; 0, so profit is maximum.</p><p>At x = 10, R(10) = 1000 − 300 = 700 and C(10) = 1000 − 2100 + 1600 + 50 = 550, so the maximum profit is 700 − 550 = 150, that is ₹1,50,000. The output is 10 units and the price is p = 100 − 30 = 70, that is ₹70 thousand per unit. The example shows that MR = MC is only a necessary condition: of the two outputs where it holds, x = 2 gives a local minimum of profit (in fact a loss, P(2) = −106), and only the second-order condition picks out the true maximum.</p></div></div>
+<h2 id="practice-questions">Practice questions</h2>
+<ol><li>(1 mark) If y = e⁵ˣ, find d²y/dx².</li><li>(1 mark) The cost function is C(x) = 200 + 15x + x². Find the marginal cost when x = 10.</li><li>(2 marks) If x = 3t² and y = 6t³, find d²y/dx².</li><li>(2 marks) Find the intervals in which f(x) = x³ − 27x + 4 is strictly increasing or strictly decreasing.</li><li>(3 marks) If y = Ae²ˣ + Be⁻ˣ, show that d²y/dx² − dy/dx − 2y = 0.</li><li>(3 marks) The radius of a spherical balloon increases at 2 cm/s. Find the rate at which its surface area increases when the radius is 5 cm.</li><li>(3 marks) If √x + √y = √a, find d²y/dx².</li><li>(3 marks) Find the local maximum and local minimum values of f(x) = x³ − 12x² + 36x + 5.</li><li>(5 marks) The demand function is p = 120 − x and the cost function is C(x) = x²/2 + 30x + 500. Find the output that maximises profit, the price and the maximum profit, and verify MR = MC with the slope condition.</li><li>(Case-based, 4 marks) A bakery&#x27;s daily cost of making x cakes is C(x) = 0.02x² + 4x + 200 (₹).</li></ol>
+<ul><li>(i) Find the marginal cost at x = 100 and interpret it. (1)</li><li>(ii) Find the output at which average cost is least, and the least average cost. (2)</li><li>(iii) If each cake sells for ₹12, find the output that maximises profit and the maximum profit. (1)</li></ul>
+<h3 id="answers">Answers</h3>
+<ol><li>y′ = 5e⁵ˣ, <strong>y″ = 25e⁵ˣ</strong>.</li><li>MC = 15 + 2x; at x = 10, <strong>MC = ₹35</strong>.</li><li>dy/dx = 18t² ÷ 6t = 3t. d/dt(3t) = 3; dx/dt = 6t. <strong>d²y/dx² = 3/(6t) = 1/(2t)</strong>.</li><li>f′(x) = 3x² − 27 = 3(x − 3)(x + 3). f′ &gt; 0 for x &lt; −3 and x &gt; 3, f′ &lt; 0 for −3 &lt; x &lt; 3. Strictly increasing on <strong>(−∞, −3] and [3, ∞)</strong>, strictly decreasing on <strong>[−3, 3]</strong>.</li><li>y′ = 2Ae²ˣ − Be⁻ˣ, y″ = 4Ae²ˣ + Be⁻ˣ. y″ − y′ − 2y = Ae²ˣ(4 − 2 − 2) + Be⁻ˣ(1 + 1 − 2) = 0. Proved.</li><li>S = 4πr², dS/dt = 8πr dr/dt = 8π × 5 × 2 = <strong>80π cm²/s</strong> (about 251.3 cm²/s).</li><li>1/(2√x) + y′/(2√y) = 0 ⇒ y′ = −√y/√x. Then y″ = −[√x × y′/(2√y) − √y/(2√x)] ÷ x = −[−1/2 − √y/(2√x)] ÷ x = (√x + √y)/(2x√x) = <strong>√a/(2x√x)</strong>.</li><li>f′(x) = 3x² − 24x + 36 = 3(x − 2)(x − 6); f″(x) = 6x − 24. f″(2) = −12 &lt; 0: local maximum f(2) = 8 − 48 + 72 + 5 = <strong>37</strong>. f″(6) = 12 &gt; 0: local minimum f(6) = 216 − 432 + 216 + 5 = <strong>5</strong>.</li><li>R = 120x − x²; P = 120x − x² − x²/2 − 30x − 500 = 90x − 1.5x² − 500. P′ = 90 − 3x = 0 ⇒ x = 30; P″ = −3 &lt; 0. Output <strong>30 units</strong>, price 120 − 30 = <strong>₹90</strong>, maximum profit 2700 − 1350 − 500 = <strong>₹850</strong>. MR = 120 − 2x = 60 and MC = x + 30 = 60 at x = 30; slope of MC = 1 &gt; slope of MR = −2.</li><li>Bakery case:</li></ol>
+<ul><li>(i) MC = 0.04x + 4; MC(100) = <strong>₹8</strong>: making the 101st cake costs about ₹8.</li><li>(ii) AC = 0.02x + 4 + 200/x; d(AC)/dx = 0.02 − 200/x² = 0 ⇒ x² = 10000 ⇒ x = 100 (second derivative 400/x³ &gt; 0). Least AC = 2 + 4 + 2 = <strong>₹8 at 100 cakes</strong> (equal to MC(100), as expected).</li><li>(iii) MR = 12 = MC = 0.04x + 4 ⇒ x = 200; slope of MC = 0.04 &gt; slope of MR = 0, so maximum. Profit = 2400 − (800 + 800 + 200) = <strong>₹600 at 200 cakes</strong>.</li></ul>
+    </div></div>
+  </div>
+  <div class="wrap"><aside class="safe" role="note" aria-label="Important: please read"><p class="safe-h">🛡️ Please read before you study</p><ul><li><span aria-hidden="true">📘</span> For study only. These notes are prepared with the help of AI and checked, but they can still contain mistakes. Confirm important facts with your textbook, official sources and teachers. Always check the current CBSE syllabus for your session and follow your NCERT textbook and teachers.</li><li><span aria-hidden="true">🏛️</span> Aarambh is an independent, free library. It is not connected with or approved by CBSE, NCERT, UPSC, NTA, NMC, BCI, any university or any exam board.</li></ul><p class="safe-f">Found an error? <a class="lnk btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Applied%20Mathematics%20%2F%20Chapter%204%20Differentiation%20and%20its%20Applications.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a> · Read the full <a href="../../../terms/">Terms of use and disclaimer</a>.</p></aside></div>
+  <div class="wrap ch-end">
+    <button class="btn ch-done" type="button" data-done data-key="c12-applied-mathematics/differentiation-and-its-applications" data-subj="c12-applied-mathematics" data-title="Differentiation and its Applications" data-sub="Class 12 Applied Mathematics">✓ Mark this chapter as done</button>
+    <p class="ch-report">Spotted an error in this chapter? <a class="lnk btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Applied%20Mathematics%20%2F%20Chapter%204%20Differentiation%20and%20its%20Applications.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a> and it will be checked and fixed.</p>
+  </div>
+  <div class="wrap"><nav class="pn" aria-label="Chapters"><a class="pn-prev" href="../../../subjects/c12-applied-mathematics/determinants-inverse-and-simultaneous-equations/"><span>Chapter 3</span>Determinants, Inverse of a Matrix and Simultaneous Equations</a><a class="pn-next" href="../../../subjects/c12-applied-mathematics/integration-and-its-applications/"><span>Chapter 5</span>Integration and its Applications</a></nav></div>
+</article>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p class="foot-name">Aarambh</p>
+    <p>Notes for school, UPSC, law, MBBS and personality development. Free to read, download and share for study.</p>
+    <p class="foot-links"><a href="../../../about/">About</a><a href="../../../privacy/">Privacy policy</a><a href="../../../terms/">Terms and disclaimer</a><a href="../../../feedback/">Feedback</a></p>
+    <p class="foot-small">Aarambh is an independent study resource. It is not affiliated with the Union Public Service Commission (UPSC), any government body, or any university.</p>
+    <p class="foot-small">Notes are prepared for exam revision. Check figures, dates and sections against your standard textbooks and the current syllabus before relying on them. MBBS notes are for exam study, not medical advice.</p>
+  </div>
+</footer>
+<script src="../../../assets/site.js?v=da087dc71c" defer></script>
+<script src="../../../assets/quiz.js?v=da087dc71c" defer></script>
+<script src="../../../assets/anim.js?v=da087dc71c" defer></script>
+<script src="../../../assets/level.js?v=da087dc71c" defer></script>
+<script src="../../../assets/solve.js?v=da087dc71c" defer></script>
+<script src="../../../assets/progress.js?v=da087dc71c" defer></script>
+<script src="../../../assets/ticker.js?v=da087dc71c" defer></script>
+<script src="../../../assets/mindmap.js?v=da087dc71c" defer></script>
+<script src="../../../assets/scenes.js?v=da087dc71c" defer></script>
+
+</body>
+</html>

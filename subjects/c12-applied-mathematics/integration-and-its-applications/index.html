@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-palette="saffron">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://docs.google.com; frame-src 'none'; worker-src 'self'; manifest-src 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Integration and its Applications · Class 12 Applied Mathematics · Aarambh</title>
+<meta name="description" content="Anti-derivatives, standard integrals, substitution, partial fractions, integration by parts, definite integrals and their properties, area under simple curves, ">
+<link rel="canonical" href="https://dsvega899-dotcom.github.io/aarambh/subjects/c12-applied-mathematics/integration-and-its-applications/">
+<meta property="og:site_name" content="Aarambh">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Integration and its Applications · Class 12 Applied Mathematics">
+<meta property="og:description" content="Anti-derivatives, standard integrals, substitution, partial fractions, integration by parts, definite integrals and their properties, area under simple curves, ">
+<meta property="og:url" content="https://dsvega899-dotcom.github.io/aarambh/subjects/c12-applied-mathematics/integration-and-its-applications/">
+<meta property="og:image" content="https://dsvega899-dotcom.github.io/aarambh/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aarambh: free UPSC and college notes">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://dsvega899-dotcom.github.io/aarambh/assets/og.png">
+<meta name="theme-color" content="#060a14">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../../assets/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Aarambh">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="../../../assets/site.css?v=da087dc71c">
+<script src="../../../assets/boot.js?v=da087dc71c"></script>
+</head>
+<body class="is-entry is-chapter" data-root="../../../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <a class="mark" href="../../../" title="Go to the Aarambh home page" aria-label="Aarambh home"><span class="mark-glyph" aria-hidden="true">आ</span><span class="mark-name">Aarambh</span></a>
+  <nav class="topnav" aria-label="Main">
+    <button type="button" class="lvl-chip" data-open-level aria-label="Change what you are studying"><span data-lvl-label>📚 Choose level</span> ▾</button>
+    <a href="../../../departments/" data-nav="departments">Departments</a>
+    <a href="../../../boards/" data-nav="boards">🎯 Boards</a>
+    <a href="../../../pyq/" data-nav="pyq">PYQs</a>
+    <a href="../../../my-study/" data-nav="mystudy">📌 My study</a>
+    <a href="../../../search/?kind=question" data-nav="questions">Questions</a>
+    <a href="../../../quiz/" data-nav="quiz">Quiz</a>
+    <a href="../../../search/" data-nav="search">Search</a>
+    <a href="../../../feedback/" data-nav="feedback">Feedback</a>
+    <a href="../../../notices/" data-nav="notices" class="bell" aria-label="Notifications"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="bell-n" data-bell hidden></span></a>
+    <button class="install-btn" type="button" data-install hidden>Install app</button>
+  </nav>
+</header>
+<div class="ticker" data-ticker role="region" aria-label="Today's news and updates"><span class="tk-badge"><i></i>TODAY</span><div class="tk-view"><div class="tk-track" data-tk-track><a class="tk-item tk-soon" data-until="2026-12-31" href="../../../subjects/c12-applied-mathematics/"><span class="tk-ico">🔜</span>Writing now: Class 12 Applied Mathematics · 11 chapters live · new chapters every few hours</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2026-12-31" href="../../../subjects/c12-chemistry/"><span class="tk-ico">🆕</span>Complete: Class 12 Chemistry · all 10 chapters live</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2026-12-31" href="../../../subjects/c12-maths/"><span class="tk-ico">🆕</span>Complete: Class 12 Mathematics · all 13 chapters live</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2026-12-31" href="../../../subjects/c12-biology/"><span class="tk-ico">🆕</span>Complete: Class 12 Biology · all 13 chapters live</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-03" href="../../../subjects/c12-business-studies/"><span class="tk-ico">🆕</span>New: Class 12 Business Studies complete · 12 chapters, every NCERT exercise solved, 32 diagrams, video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-03" href="../../../subjects/c12-accountancy/"><span class="tk-ico">🆕</span>New: Class 12 Accountancy complete · 10 chapters, every NCERT exercise solved, video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-03" href="../../../school/"><span class="tk-ico">🆕</span>New: Class 12 Biology and Mathematics complete · every NCERT exercise solved, 130 diagrams, video solutions + board practice papers</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-07" href="https://consortiumofnlus.ac.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CLAT 2027: UG counselling is on hold by Delhi High Court order · next hearing on 7 January · follow updates on the Consortium site</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-14" href="https://upsc.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>UPSC Civil Services 2027 notification on 13 January 2027 · Prelims on 23 May 2027</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-21" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE boards from 16 Feb 2027 · Class 10: Maths 17 Feb, Science 22 Feb, Social Science 8 Mar · Class 12: Physics 16 Feb, Chemistry 27 Feb, Maths 9 Mar</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-10" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE Class 10 and 12 practical exams start 1 January 2027 in regular schools · check your date with your school</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-20" href="https://jeemain.nta.nic.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>JEE Main 2027 Session 1 on 20–24 and 28 January · exam city slip due on 30 December on the NTA JEE Main site</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-28" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE Class 9 and 11 registration is open · schools register students by 1 February 2027 (fee ₹320) · check your details with your school</a><span class="tk-sep">◆</span><span class="tk-item tk-soon" data-until="2027-03-31"><span class="tk-ico">🔜</span>हिंदी संस्करण जल्द आ रहा है · Hindi version coming soon for School and UPSC</span><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-03-31" href="../../../departments/"><span class="tk-ico">🔜</span>New subjects with full chapters come every few hours on weekdays</a><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-01-31" href="../../../departments/"><span class="tk-ico">🔜</span>Coming: Class 12 by mid-Jan · Class 10 by end-Jan · Class 9 and 11 by mid-Feb · UPSC by mid-March · Law and MBBS by end-April</a><span class="tk-sep">◆</span></div></div><button type="button" class="tk-x" data-tk-x aria-label="Hide the news strip for today">✕</button></div>
+<main id="main">
+<article class="entry entry--note chapter" style="--c:#364fc7">
+  <div class="wrap entry-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a><span>/</span><a href="../../../subjects/c12-applied-mathematics/">Class 12 Applied Mathematics</a><span>/</span><span>Chapter 5</span></nav>
+    <p class="eyebrow"><span class="kind">Chapter 5 of 11</span> · Class 12 · CBSE</p>
+    <h1>Integration and its Applications</h1>
+    <p class="entry-meta"><span class="rt">62 min read</span> · Notes, diagrams and practice questions</p>
+    <div class="entry-actions">
+      <button class="btn" type="button" data-print>⬇ Download this chapter (PDF)</button>
+      <a class="btn btn--quiet" href="../../../subjects/c12-applied-mathematics/all/">⬇ Whole subject (PDF)</a>
+      <button class="btn btn--quiet" type="button" data-save data-key="c12-applied-mathematics/integration-and-its-applications" data-title="Integration and its Applications" data-sub="Class 12 Applied Mathematics">☆ Save</button>
+      <button class="btn btn--quiet" type="button" data-share>Copy link</button>
+      <a class="btn btn--quiet btn--wa" href="https://wa.me/?text=Integration%20and%20its%20Applications%20%28Class%2012%20Applied%20Mathematics%29%3A%20free%20notes%20on%20Aarambh%20https%3A%2F%2Fdsvega899-dotcom.github.io%2Faarambh%2Fsubjects%2Fc12-applied-mathematics%2Fintegration-and-its-applications%2F" target="_blank" rel="noopener noreferrer">🟢 Share on WhatsApp</a>
+      <a class="btn btn--quiet btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Applied%20Mathematics%20%2F%20Chapter%205%20Integration%20and%20its%20Applications.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a>
+    </div>
+  </div>
+  <div class="wrap entry-grid">
+    <nav class="toc" aria-label="In this chapter"><p>In this chapter</p><ol><li class="toc-2"><a href="#chapter-coverage">Chapter coverage</a></li><li class="toc-2"><a href="#5-1-integration-as-the-reverse-process-of-differentiation">5.1 Integration as the reverse process of differentiation</a></li><li class="toc-2"><a href="#5-2-standard-formulas-and-properties-of-indefinite-integrals">5.2 Standard formulas and properties of indefinite integrals</a></li><li class="toc-2"><a href="#5-3-indefinite-integral-as-a-family-of-curves">5.3 Indefinite integral as a family of curves</a></li><li class="toc-2"><a href="#5-4-integration-by-substitution">5.4 Integration by substitution</a></li><li class="toc-2"><a href="#5-5-integration-by-partial-fractions">5.5 Integration by partial fractions</a></li><li class="toc-2"><a href="#5-6-integration-by-parts">5.6 Integration by parts</a></li><li class="toc-2"><a href="#5-7-definite-integral-as-area-under-a-curve">5.7 Definite integral as area under a curve</a></li><li class="toc-2"><a href="#5-8-properties-of-definite-integrals">5.8 Properties of definite integrals</a></li><li class="toc-2"><a href="#5-9-area-under-simple-curves">5.9 Area under simple curves</a></li><li class="toc-2"><a href="#5-10-cost-and-revenue-from-marginal-functions">5.10 Cost and revenue from marginal functions</a></li><li class="toc-2"><a href="#5-11-consumer-surplus-and-producer-surplus">5.11 Consumer surplus and producer surplus</a></li><li class="toc-2"><a href="#summary">Summary</a></li><li class="toc-2"><a href="#key-formulas">Key formulas</a></li><li class="toc-2"><a href="#common-mistakes">Common mistakes</a></li><li class="toc-2"><a href="#exercise-solutions">Exercise solutions</a></li><li class="toc-2"><a href="#think-deeper-short-and-long-answers">Think deeper: short and long answers</a></li><li class="toc-2"><a href="#practice-questions">Practice questions</a></li></ol></nav>
+    <div class="sheet"><div class="prose">
+<h2 id="chapter-coverage">Chapter coverage</h2>
+<p>Every topic of the CBSE 2026-27 syllabus for this unit (Applied Mathematics, code 241), in syllabus order:</p>
+<ul><li>✅ 5.1 Integration as the reverse process of differentiation · anti-derivative, notation ∫f(x) dx, integrand, constant of integration (CBSE syllabus 3.6)</li><li>✅ 5.2 Standard formulas and properties of indefinite integrals · xⁿ, 1/x, eˣ, aˣ, (ax + b)ⁿ, e^(ax+b), 1/(x² − a²), 1/(a² − x²), 1/√(x² ± a²), sum, difference and constant-multiple rules (CBSE syllabus 3.6)</li><li>✅ 5.3 Indefinite integral as a family of curves · geometric meaning, finding the particular curve through a point (CBSE syllabus 3.7)</li><li>✅ 5.4 Integration by substitution · f(ax + b), f′(x)/f(x), [f(x)]ⁿ f′(x), e^f(x) f′(x), completing the square (CBSE syllabus 3.7)</li><li>✅ 5.5 Integration by partial fractions · proper and improper fractions, distinct linear factors, repeated linear factor, quadratic factor (CBSE syllabus 3.7)</li><li>✅ 5.6 Integration by parts · formula, ILATE order, ∫eˣ[f(x) + f′(x)] dx (CBSE syllabus 3.7)</li><li>✅ 5.7 Definite integral as area under a curve · Fundamental Theorem of Calculus, evaluation, substitution in definite integrals (CBSE syllabus 3.8)</li><li>✅ 5.8 Properties of definite integrals · P0 to P6 with proofs and uses (CBSE syllabus 3.8)</li><li>✅ 5.9 Area under simple curves · lines and parabolas, regions below the x-axis (CBSE syllabus 3.8)</li><li>✅ 5.10 Cost and revenue from marginal functions · total cost, fixed cost, average cost, total revenue, demand function, profit (CBSE syllabus 3.9)</li><li>✅ 5.11 Consumer surplus and producer surplus · equilibrium price and quantity, regions on the graph, worked market examples (CBSE syllabus 3.9)</li><li>✅ Worked exercises with full solutions</li></ul>
+<blockquote><p><strong>CBSE 2026-27:</strong> Unit III Calculus carries 15 marks, shared between Chapter 4, this chapter and Chapter 6. Only <strong>non-trigonometric</strong> integrals are asked: algebraic, exponential and logarithmic functions. Areas are only of simple curves (straight lines and parabolas) bounded by the curve, the x-axis and ordinates. The applications asked are consumer surplus and producer surplus (and the cost and revenue functions they use). Throughout this chapter <strong>log x means the natural logarithm</strong> (base e), as in all CBSE calculus.</p></blockquote>
+<h2 id="5-1-integration-as-the-reverse-process-of-differentiation">5.1 Integration as the reverse process of differentiation</h2>
+<h3 id="5-1-1-the-idea-of-an-anti-derivative">5.1.1 The idea of an anti-derivative</h3>
+<p>In Chapter 4 you started with a function and found its derivative. Integration asks the opposite question: <strong>if the derivative is known, what was the function?</strong></p>
+<p>For example, the derivative of x³ is 3x². So if someone tells you &quot;the derivative of a function is 3x²&quot;, one possible function is x³. We say x³ is an <strong>anti-derivative</strong> (or <strong>primitive</strong>) of 3x².</p>
+<p><strong>Definition.</strong> A function F(x) is called an anti-derivative of f(x) on an interval if F′(x) = f(x) for every x in that interval.</p>
+<p>A business example shows why this matters. A firm usually knows its marginal cost (the extra cost of one more unit) from its records. To find the total cost function, it has to undo differentiation, because marginal cost is the derivative of total cost. This is exactly integration.</p>
+<h3 id="5-1-2-why-there-is-a-constant-of-integration">5.1.2 Why there is a constant of integration</h3>
+<p>The derivatives of x³, x³ + 5, x³ − 7 and x³ + 100 are all 3x², because the derivative of a constant is zero. So 3x² has infinitely many anti-derivatives, and they differ only by a constant.</p>
+<p>This is a general fact. If F′(x) = f(x) and G′(x) = f(x) on an interval, then (G − F)′(x) = 0, so G − F is a constant. Hence <strong>all anti-derivatives of f(x) are given by F(x) + C</strong>, where F is any one anti-derivative and C is an arbitrary real constant.</p>
+<h3 id="5-1-3-notation-and-vocabulary">5.1.3 Notation and vocabulary</h3>
+<p>The whole family of anti-derivatives is written</p>
+<p><strong>∫ f(x) dx = F(x) + C</strong></p>
+<p>and read &quot;the integral of f(x) with respect to x&quot;. It is called the <strong>indefinite integral</strong>, because C is not fixed.</p>
+<div class="table"><table><thead><tr><th>Symbol or word</th><th>Meaning</th></tr></thead><tbody><tr><td>∫</td><td>integral sign (an elongated S, for &quot;sum&quot;)</td></tr><tr><td>f(x)</td><td>the <strong>integrand</strong>, the function being integrated</td></tr><tr><td>dx</td><td>shows that x is the <strong>variable of integration</strong></td></tr><tr><td>F(x)</td><td>one anti-derivative of f(x)</td></tr><tr><td>C</td><td>the <strong>constant of integration</strong>, any real number</td></tr><tr><td>integrate</td><td>find the indefinite integral</td></tr></tbody></table></div>
+<p>So ∫3x² dx = x³ + C. The check is always: <strong>differentiate your answer; you must get the integrand back.</strong></p>
+<h3 id="5-1-4-differentiation-and-integration-compared">5.1.4 Differentiation and integration compared</h3>
+<div class="table"><table><thead><tr><th>Differentiation</th><th>Integration</th></tr></thead><tbody><tr><td>Starts with a function, gives its rate of change</td><td>Starts with a rate of change, gives back the function</td></tr><tr><td>Answer is unique</td><td>Answer is a family, F(x) + C</td></tr><tr><td>d/dx (sum) = sum of derivatives</td><td>∫(sum) = sum of integrals</td></tr><tr><td>Geometrically: slope of the tangent</td><td>Geometrically: family of curves (5.3) or area (5.7)</td></tr><tr><td>Economics: total cost → marginal cost</td><td>Economics: marginal cost → total cost</td></tr></tbody></table></div>
+<p>Both are linear operations, and each undoes the other (up to the constant).</p>
+<h2 id="5-2-standard-formulas-and-properties-of-indefinite-integrals">5.2 Standard formulas and properties of indefinite integrals</h2>
+<h3 id="5-2-1-formulas-obtained-by-reversing-derivatives">5.2.1 Formulas obtained by reversing derivatives</h3>
+<p>Every standard integral comes from a derivative you already know. Read the table from right to left.</p>
+<div class="table"><table><thead><tr><th>Derivative you know</th><th>Standard integral</th></tr></thead><tbody><tr><td>d/dx [xⁿ⁺¹/(n + 1)] = xⁿ, n ≠ −1</td><td>∫xⁿ dx = xⁿ⁺¹/(n + 1) + C, n ≠ −1</td></tr><tr><td>d/dx (x) = 1</td><td>∫1 dx = x + C</td></tr><tr><td>d/dx (log│x│) = 1/x</td><td>∫(1/x) dx = log│x│ + C, x ≠ 0</td></tr><tr><td>d/dx (eˣ) = eˣ</td><td>∫eˣ dx = eˣ + C</td></tr><tr><td>d/dx (aˣ/log a) = aˣ</td><td>∫aˣ dx = aˣ/log a + C, a &gt; 0, a ≠ 1</td></tr><tr><td>d/dx [(ax + b)ⁿ⁺¹/(a(n + 1))] = (ax + b)ⁿ</td><td>∫(ax + b)ⁿ dx = (ax + b)ⁿ⁺¹/(a(n + 1)) + C, n ≠ −1</td></tr><tr><td>d/dx [(1/a) log│ax + b│] = 1/(ax + b)</td><td>∫dx/(ax + b) = (1/a) log│ax + b│ + C</td></tr><tr><td>d/dx [e^(ax+b)/a] = e^(ax+b)</td><td>∫e^(ax+b) dx = (1/a) e^(ax+b) + C</td></tr></tbody></table></div>
+<p><strong>Why 1/x needs the modulus.</strong> For x &gt; 0, d/dx (log x) = 1/x. For x &lt; 0, log(−x) is defined and d/dx log(−x) = (1/(−x)) × (−1) = 1/x. Both cases are covered by log|x|.</p>
+<p><strong>Why n = −1 is excluded.</strong> The power rule would give x⁰/0, which is meaningless. The case n = −1 is exactly ∫(1/x) dx = log|x| + C.</p>
+<p><strong>Power rule in words:</strong> raise the power by one and divide by the new power. It works for every rational power: ∫√x dx = ∫x^(1/2) dx = (2/3)x^(3/2) + C, and ∫(1/x²) dx = ∫x⁻² dx = x⁻¹/(−1) + C = −1/x + C.</p>
+<h3 id="5-2-2-special-algebraic-integrals">5.2.2 Special algebraic integrals</h3>
+<p>These six results appear very often. The first two are proved in 5.5 by partial fractions; the next two can be checked by differentiation, as shown below.</p>
+<div class="table"><table><thead><tr><th>Integrand</th><th>Integral</th></tr></thead><tbody><tr><td>1/(x² − a²)</td><td>(1/2a) log│(x − a)/(x + a)│ + C</td></tr><tr><td>1/(a² − x²)</td><td>(1/2a) log│(a + x)/(a − x)│ + C</td></tr><tr><td>1/√(x² + a²)</td><td>log│x + √(x² + a²)│ + C</td></tr><tr><td>1/√(x² − a²)</td><td>log│x + √(x² − a²)│ + C</td></tr><tr><td>1/(x² + a²)</td><td>(1/a) tan⁻¹(x/a) + C (reference only)</td></tr><tr><td>1/√(a² − x²)</td><td>sin⁻¹(x/a) + C (reference only)</td></tr></tbody></table></div>
+<p>The last two have algebraic integrands but inverse trigonometric answers. They are listed so that you recognise them; because this course keeps to non-trigonometric integrals, the worked examples in this chapter use the log-type results.</p>
+<p><strong>Check of the third result.</strong> Let y = log|x + √(x² + a²)|. Then</p>
+<p>dy/dx = [1 + x/√(x² + a²)] ÷ [x + √(x² + a²)] = [(√(x² + a²) + x)/√(x² + a²)] ÷ [x + √(x² + a²)] = 1/√(x² + a²). ✔</p>
+<p>The fourth is checked in the same way with −a² in place of a².</p>
+<h3 id="5-2-3-properties-of-indefinite-integrals">5.2.3 Properties of indefinite integrals</h3>
+<ol><li><strong>Integration and differentiation undo each other.</strong> d/dx [∫f(x) dx] = f(x), and ∫f′(x) dx = f(x) + C.</li><li><strong>Equal derivatives give the same family.</strong> If two indefinite integrals have the same derivative, they are the same family of curves; any two members differ by a constant.</li><li><strong>Sum and difference rule.</strong> ∫[f(x) ± g(x)] dx = ∫f(x) dx ± ∫g(x) dx.</li><li><strong>Constant multiple rule.</strong> ∫k f(x) dx = k ∫f(x) dx, for any constant k.</li><li><strong>Combined (linearity).</strong> ∫[k₁f₁(x) + k₂f₂(x) + … + kₙfₙ(x)] dx = k₁∫f₁ dx + k₂∫f₂ dx + … + kₙ∫fₙ dx.</li></ol>
+<p>Reason for property 3: d/dx [∫f dx ± ∫g dx] = f ± g, so the right side is an anti-derivative of f ± g. Property 4 is proved the same way. Only one constant C is written at the end, because the sum of several arbitrary constants is again an arbitrary constant.</p>
+<p><strong>Warning.</strong> There is no product rule or quotient rule for integration: ∫f(x)g(x) dx is not ∫f dx × ∫g dx. Products need substitution (5.4) or parts (5.6), and quotients need simplification, substitution or partial fractions.</p>
+<h3 id="5-2-4-worked-examples">5.2.4 Worked examples</h3>
+<p><strong>Example 1.</strong> Find ∫(3x² − 4x + 5) dx.</p>
+<p>Solution: Integrate term by term.</p>
+<p>∫3x² dx − ∫4x dx + ∫5 dx = 3(x³/3) − 4(x²/2) + 5x + C = <strong>x³ − 2x² + 5x + C</strong>.</p>
+<p>Check: d/dx (x³ − 2x² + 5x) = 3x² − 4x + 5. ✔</p>
+<p><strong>Example 2.</strong> Find ∫(√x + 1/√x) dx.</p>
+<p>Solution: Write as powers: ∫(x^(1/2) + x^(−1/2)) dx = x^(3/2)/(3/2) + x^(1/2)/(1/2) + C = <strong>(2/3)x^(3/2) + 2√x + C</strong>.</p>
+<p><strong>Example 3.</strong> Find ∫(x³ + 5x² − 4)/x² dx.</p>
+<p>Solution: Divide each term by x²: (x³ + 5x² − 4)/x² = x + 5 − 4x⁻².</p>
+<p>∫(x + 5 − 4x⁻²) dx = x²/2 + 5x − 4(x⁻¹/(−1)) + C = <strong>x²/2 + 5x + 4/x + C</strong>.</p>
+<p><strong>Example 4.</strong> Find ∫(2eˣ + 3/x − 5ˣ) dx.</p>
+<p>Solution: = 2eˣ + 3 log|x| − 5ˣ/log 5 + C.</p>
+<p><strong>Example 5.</strong> Find (a) ∫(2x + 3)⁵ dx, (b) ∫e^(3x−2) dx, (c) ∫dx/(4x + 1).</p>
+<p>Solution:</p>
+<p>(a) Here a = 2, n = 5: (2x + 3)⁶/(2 × 6) + C = <strong>(2x + 3)⁶/12 + C</strong>.</p>
+<p>(b) Here a = 3: <strong>(1/3) e^(3x−2) + C</strong>.</p>
+<p>(c) Here a = 4: <strong>(1/4) log|4x + 1| + C</strong>.</p>
+<p><strong>Example 6.</strong> Find (a) ∫dx/(x² − 16), (b) ∫dx/(9 − x²), (c) ∫dx/√(x² + 25), (d) ∫dx/√(4x² − 9).</p>
+<p>Solution:</p>
+<p>(a) a = 4: (1/8) log|(x − 4)/(x + 4)| + C.</p>
+<p>(b) a = 3: (1/6) log|(3 + x)/(3 − x)| + C.</p>
+<p>(c) a = 5: log|x + √(x² + 25)| + C.</p>
+<p>(d) First take 2 out of the root: √(4x² − 9) = 2√(x² − 9/4). So the integral is (1/2)∫dx/√(x² − (3/2)²) = (1/2) log|x + √(x² − 9/4)| + C. Since x + √(x² − 9/4) = (2x + √(4x² − 9))/2, the factor 1/2 inside the log only changes the constant, so the answer can also be written <strong>(1/2) log|2x + √(4x² − 9)| + C</strong>.</p>
+<p><strong>Example 7.</strong> Find ∫(x + 1)²/x dx.</p>
+<p>Solution: Expand first: (x² + 2x + 1)/x = x + 2 + 1/x.</p>
+<p>∫(x + 2 + 1/x) dx = <strong>x²/2 + 2x + log|x| + C</strong>.</p>
+<p><strong>Example 8.</strong> Find ∫(eˣ + e⁻ˣ)² dx.</p>
+<p>Solution: (eˣ + e⁻ˣ)² = e²ˣ + 2 + e⁻²ˣ (because eˣ × e⁻ˣ = 1).</p>
+<p>∫(e²ˣ + 2 + e⁻²ˣ) dx = <strong>e²ˣ/2 + 2x − e⁻²ˣ/2 + C</strong>.</p>
+<h2 id="5-3-indefinite-integral-as-a-family-of-curves">5.3 Indefinite integral as a family of curves</h2>
+<h3 id="5-3-1-geometric-meaning">5.3.1 Geometric meaning</h3>
+<p>Since ∫2x dx = x² + C, the indefinite integral of 2x is not one curve but the family of parabolas y = x² + C. Choosing C = 0, 2, −2 gives three members of this family.</p>
+<p>Two features describe every such family y = F(x) + C:</p>
+<ul><li><strong>Each member is a vertical shift of every other.</strong> Changing C slides the graph up or down without changing its shape.</li><li><strong>At any fixed x, all members have the same slope.</strong> The slope is dy/dx = f(x), which does not depend on C. So the tangents to all members at the same x are <strong>parallel</strong>.</li></ul>
+<p>In words, ∫f(x) dx is the collection of all curves whose slope at every point x is f(x).</p>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-applied-mathematics/ch05-family-of-curves.svg" alt="The family y = x² + C for C = −2, 0 and 2. The tangents at x = 1 are all parallel with slope 2, and the blue curve (C = 2) is the one member that passes through (1, 3)." loading="lazy"><figcaption>The family y = x² + C for C = −2, 0 and 2. The tangents at x = 1 are all parallel with slope 2, and the blue curve (C = 2) is the one member that passes through (1, 3).</figcaption></figure>
+<h3 id="5-3-2-finding-the-particular-curve">5.3.2 Finding the particular curve</h3>
+<p>To pick one member of the family, we need one extra piece of information, called an <strong>initial condition</strong>: a point (x₁, y₁) the curve passes through, or the value of the function at one x. Method:</p>
+<ol><li>Integrate to get y = F(x) + C.</li><li>Substitute x = x₁, y = y₁ and solve for C.</li><li>Write the particular curve with the value of C.</li></ol>
+<h3 id="5-3-3-worked-examples">5.3.3 Worked examples</h3>
+<p><strong>Example 9.</strong> Find the curve whose slope at every point (x, y) is 2x and which passes through (1, 3).</p>
+<p>Solution: dy/dx = 2x, so y = x² + C. At (1, 3): 3 = 1 + C, so C = 2. The curve is <strong>y = x² + 2</strong>, the blue curve in the diagram.</p>
+<p><strong>Example 10.</strong> The slope of the tangent to a curve at (x, y) is 3x² − 4. The curve passes through (2, 1). Find its equation.</p>
+<p>Solution: y = ∫(3x² − 4) dx = x³ − 4x + C.</p>
+<p>At (2, 1): 1 = 8 − 8 + C, so C = 1.</p>
+<p>Required curve: <strong>y = x³ − 4x + 1</strong>.</p>
+<p><strong>Example 11.</strong> If f′(x) = eˣ + 2x and f(0) = 3, find f(x).</p>
+<p>Solution: f(x) = eˣ + x² + C. Put x = 0: 3 = e⁰ + 0 + C = 1 + C, so C = 2.</p>
+<p><strong>f(x) = eˣ + x² + 2</strong>.</p>
+<p><strong>Example 12.</strong> If f′(x) = 1/x + 4 for x &gt; 0 and f(1) = 6, find f(x).</p>
+<p>Solution: f(x) = log x + 4x + C. At x = 1: 6 = 0 + 4 + C, so C = 2. <strong>f(x) = log x + 4x + 2</strong>.</p>
+<p><strong>Example 13.</strong> f″(x) = 6x, f′(1) = 4 and f(0) = 2. Find f(x).</p>
+<p>Solution: Integrate twice, fixing a constant each time.</p>
+<p>f′(x) = 3x² + C₁. Using f′(1) = 4: 3 + C₁ = 4, so C₁ = 1.</p>
+<p>f(x) = ∫(3x² + 1) dx = x³ + x + C₂. Using f(0) = 2: C₂ = 2.</p>
+<p><strong>f(x) = x³ + x + 2</strong>.</p>
+<h2 id="5-4-integration-by-substitution">5.4 Integration by substitution</h2>
+<h3 id="5-4-1-the-method">5.4.1 The method</h3>
+<p>Many integrands are &quot;a function of some inner expression, multiplied by the derivative of that inner expression&quot;. A change of variable turns them into standard forms.</p>
+<p>If we put x = g(t) (or equivalently t = some expression in x), then dx = g′(t) dt and</p>
+<p><strong>∫f(x) dx = ∫f(g(t)) g′(t) dt.</strong></p>
+<p>This is the chain rule read backwards. Steps:</p>
+<ol><li>Choose t = the inner expression (often the one whose derivative is also present).</li><li>Find dt/dx and write dx (or the matching part of the integrand) in terms of dt.</li><li>Rewrite the whole integral in t only. No x should remain.</li><li>Integrate in t, then substitute back to get the answer in x.</li></ol>
+<h3 id="5-4-2-standard-results-that-come-from-substitution">5.4.2 Standard results that come from substitution</h3>
+<div class="table"><table><thead><tr><th>Form</th><th>Substitution</th><th>Result</th></tr></thead><tbody><tr><td>∫f(ax + b) dx</td><td>t = ax + b, dx = dt/a</td><td>(1/a) F(ax + b) + C</td></tr><tr><td>∫f′(x)/f(x) dx</td><td>t = f(x)</td><td>log│f(x)│ + C</td></tr><tr><td>∫[f(x)]ⁿ f′(x) dx, n ≠ −1</td><td>t = f(x)</td><td>[f(x)]ⁿ⁺¹/(n + 1) + C</td></tr><tr><td>∫e^f(x) f′(x) dx</td><td>t = f(x)</td><td>e^f(x) + C</td></tr><tr><td>∫f′(x)/√f(x) dx</td><td>t = f(x)</td><td>2√f(x) + C</td></tr></tbody></table></div>
+<p><strong>Proof of the second result.</strong> Put t = f(x), so dt = f′(x) dx. Then ∫f′(x)/f(x) dx = ∫dt/t = log|t| + C = log|f(x)| + C. The rule to remember: <strong>if the numerator is the derivative of the denominator, the integral is log of the denominator.</strong></p>
+<p><strong>Completing the square.</strong> An integrand like 1/(x² + bx + c) or 1/√(x² + bx + c) is turned into a special form of 5.2.2 by writing x² + bx + c = (x + b/2)² + (c − b²/4) and putting t = x + b/2.</p>
+<h3 id="5-4-3-worked-examples">5.4.3 Worked examples</h3>
+<p><strong>Example 14.</strong> Find ∫2x(x² + 1)⁴ dx.</p>
+<p>Solution: Put t = x² + 1, dt = 2x dx.</p>
+<p>∫t⁴ dt = t⁵/5 + C = <strong>(x² + 1)⁵/5 + C</strong>.</p>
+<p><strong>Example 15.</strong> Find ∫x²/(x³ + 5) dx.</p>
+<p>Solution: Put t = x³ + 5, dt = 3x² dx, so x² dx = dt/3.</p>
+<p>(1/3)∫dt/t = (1/3) log|t| + C = <strong>(1/3) log|x³ + 5| + C</strong>.</p>
+<p><strong>Example 16.</strong> Find ∫x e^(x²) dx.</p>
+<p>Solution: Put t = x², dt = 2x dx, so x dx = dt/2.</p>
+<p>(1/2)∫eᵗ dt = <strong>(1/2) e^(x²) + C</strong>.</p>
+<p><strong>Example 17.</strong> Find ∫(log x)²/x dx.</p>
+<p>Solution: Put t = log x, dt = (1/x) dx.</p>
+<p>∫t² dt = t³/3 + C = <strong>(log x)³/3 + C</strong>.</p>
+<p><strong>Example 18.</strong> Find ∫eˣ/(eˣ + 3) dx.</p>
+<p>Solution: The numerator eˣ is the derivative of the denominator eˣ + 3, which is always positive. So the integral is <strong>log(eˣ + 3) + C</strong>.</p>
+<p><strong>Example 19.</strong> Find ∫x√(x + 2) dx.</p>
+<p>Solution: Put t = x + 2, so x = t − 2 and dx = dt.</p>
+<p>∫(t − 2)√t dt = ∫(t^(3/2) − 2t^(1/2)) dt = (2/5)t^(5/2) − 2(2/3)t^(3/2) + C</p>
+<p>= <strong>(2/5)(x + 2)^(5/2) − (4/3)(x + 2)^(3/2) + C</strong>.</p>
+<p><strong>Example 20.</strong> Find ∫dx/(x log x), x &gt; 1.</p>
+<p>Solution: Put t = log x, dt = dx/x. ∫dt/t = log|t| + C = <strong>log|log x| + C</strong>.</p>
+<p><strong>Example 21.</strong> Find ∫(2x + 3)/(x² + 3x + 7) dx.</p>
+<p>Solution: d/dx (x² + 3x + 7) = 2x + 3, which is the numerator. The quadratic has discriminant 9 − 28 &lt; 0, so it is always positive. Answer: <strong>log(x² + 3x + 7) + C</strong>.</p>
+<p><strong>Example 22.</strong> Find ∫e^(√x)/√x dx.</p>
+<p>Solution: Put t = √x, dt = dx/(2√x), so dx/√x = 2 dt.</p>
+<p>2∫eᵗ dt = <strong>2e^(√x) + C</strong>.</p>
+<p><strong>Example 23.</strong> Find ∫dx/(x² + 6x + 5).</p>
+<p>Solution: Complete the square: x² + 6x + 5 = (x + 3)² − 9 + 5 = (x + 3)² − 2².</p>
+<p>Put t = x + 3: ∫dt/(t² − 2²) = (1/4) log|(t − 2)/(t + 2)| + C = <strong>(1/4) log|(x + 1)/(x + 5)| + C</strong>.</p>
+<p><strong>Example 24.</strong> Find ∫dx/√(x² + 4x + 13).</p>
+<p>Solution: x² + 4x + 13 = (x + 2)² + 9 = (x + 2)² + 3².</p>
+<p>Put t = x + 2: ∫dt/√(t² + 3²) = log|t + √(t² + 9)| + C = <strong>log|x + 2 + √(x² + 4x + 13)| + C</strong>.</p>
+<h2 id="5-5-integration-by-partial-fractions">5.5 Integration by partial fractions</h2>
+<h3 id="5-5-1-proper-and-improper-rational-functions">5.5.1 Proper and improper rational functions</h3>
+<p>A <strong>rational function</strong> is P(x)/Q(x), where P and Q are polynomials and Q(x) ≠ 0.</p>
+<ul><li>It is <strong>proper</strong> if degree of P &lt; degree of Q, for example (x + 3)/(x² + x − 2).</li><li>It is <strong>improper</strong> if degree of P ≥ degree of Q, for example x²/(x² − 3x + 2).</li></ul>
+<p>An improper fraction is first divided out (long division) to give <strong>polynomial + proper fraction</strong>. The proper fraction is then split into <strong>partial fractions</strong>, simple fractions whose integrals are logs or powers.</p>
+<h3 id="5-5-2-forms-of-partial-fractions">5.5.2 Forms of partial fractions</h3>
+<p>Factorise the denominator, then use this table. A, B, C are constants to be found.</p>
+<div class="table"><table><thead><tr><th>Factor in the denominator</th><th>Partial fractions to write</th></tr></thead><tbody><tr><td>distinct linear: (x − a)(x − b)</td><td>A/(x − a) + B/(x − b)</td></tr><tr><td>three distinct linear: (x − a)(x − b)(x − c)</td><td>A/(x − a) + B/(x − b) + C/(x − c)</td></tr><tr><td>repeated linear: (x − a)²(x − b)</td><td>A/(x − a) + B/(x − a)² + C/(x − b)</td></tr><tr><td>irreducible quadratic: (x − a)(x² + bx + c)</td><td>A/(x − a) + (Bx + C)/(x² + bx + c)</td></tr></tbody></table></div>
+<p><strong>Finding the constants.</strong> Multiply both sides by the full denominator to get an identity between polynomials. Then either</p>
+<ul><li>put convenient values of x (the roots of each linear factor make terms vanish), or</li><li>compare coefficients of equal powers of x on both sides.</li></ul>
+<p>Each linear partial fraction integrates to a log: ∫A/(x − a) dx = A log|x − a|. A squared term integrates by the power rule: ∫B/(x − a)² dx = −B/(x − a).</p>
+<h3 id="5-5-3-proof-of-the-result-for-1-x-a">5.5.3 Proof of the result for 1/(x² − a²)</h3>
+<p>1/(x² − a²) = 1/((x − a)(x + a)) = A/(x − a) + B/(x + a).</p>
+<p>So 1 = A(x + a) + B(x − a). Put x = a: A = 1/(2a). Put x = −a: B = −1/(2a).</p>
+<p>∫dx/(x² − a²) = (1/2a)[log|x − a| − log|x + a|] + C = <strong>(1/2a) log|(x − a)/(x + a)| + C</strong>.</p>
+<p>In the same way, 1/(a² − x²) = (1/2a)[1/(a − x) + 1/(a + x)], and since ∫dx/(a − x) = −log|a − x|, we get <strong>∫dx/(a² − x²) = (1/2a) log|(a + x)/(a − x)| + C</strong>.</p>
+<h3 id="5-5-4-worked-examples">5.5.4 Worked examples</h3>
+<p><strong>Example 25 (distinct linear factors).</strong> Find ∫(x + 3)/((x − 1)(x + 2)) dx.</p>
+<p>Solution: Let (x + 3)/((x − 1)(x + 2)) = A/(x − 1) + B/(x + 2).</p>
+<p>Then x + 3 = A(x + 2) + B(x − 1).</p>
+<p>Put x = 1: 4 = 3A, so A = 4/3. Put x = −2: 1 = −3B, so B = −1/3.</p>
+<p>∫ = (4/3) log|x − 1| − (1/3) log|x + 2| + C.</p>
+<p><strong>Example 26 (three distinct linear factors).</strong> Find ∫dx/(x(x + 1)(x + 2)).</p>
+<p>Solution: 1 = A(x + 1)(x + 2) + Bx(x + 2) + Cx(x + 1).</p>
+<p>x = 0: 1 = 2A, A = 1/2. x = −1: 1 = −B, B = −1. x = −2: 1 = 2C, C = 1/2.</p>
+<p>∫ = <strong>(1/2) log|x| − log|x + 1| + (1/2) log|x + 2| + C</strong>.</p>
+<p><strong>Example 27 (repeated linear factor).</strong> Find ∫(3x + 5)/(x³ − x² − x + 1) dx.</p>
+<p>Solution: Factorise: x³ − x² − x + 1 = x²(x − 1) − (x − 1) = (x − 1)(x² − 1) = (x − 1)²(x + 1).</p>
+<p>Let (3x + 5)/((x − 1)²(x + 1)) = A/(x − 1) + B/(x − 1)² + C/(x + 1).</p>
+<p>3x + 5 = A(x − 1)(x + 1) + B(x + 1) + C(x − 1)².</p>
+<p>x = 1: 8 = 2B, B = 4. x = −1: 2 = 4C, C = 1/2.</p>
+<p>Compare x² coefficients: 0 = A + C, so A = −1/2.</p>
+<p>∫ = −(1/2) log|x − 1| − 4/(x − 1) + (1/2) log|x + 1| + C = <strong>(1/2) log|(x + 1)/(x − 1)| − 4/(x − 1) + C</strong>.</p>
+<p><strong>Example 28 (improper fraction).</strong> Find ∫x²/((x − 1)(x − 2)) dx.</p>
+<p>Solution: Numerator and denominator both have degree 2, so divide. (x − 1)(x − 2) = x² − 3x + 2, and</p>
+<p>x²/(x² − 3x + 2) = 1 + (3x − 2)/((x − 1)(x − 2)).</p>
+<p>Now (3x − 2) = A(x − 2) + B(x − 1). x = 1: 1 = −A, A = −1. x = 2: 4 = B.</p>
+<p>∫ = <strong>x − log|x − 1| + 4 log|x − 2| + C</strong>.</p>
+<p><strong>Example 29 (substitution, then partial fractions).</strong> Find ∫eˣ/((eˣ + 1)(eˣ + 2)) dx.</p>
+<p>Solution: Put t = eˣ, dt = eˣ dx: ∫dt/((t + 1)(t + 2)).</p>
+<p>1/((t + 1)(t + 2)) = 1/(t + 1) − 1/(t + 2) (check: put t = −1 and t = −2).</p>
+<p>∫ = log(t + 1) − log(t + 2) + C = <strong>log[(eˣ + 1)/(eˣ + 2)] + C</strong>.</p>
+<p><strong>Example 30 (quadratic factors handled by substitution).</strong> Find ∫2x/((x² + 1)(x² + 3)) dx.</p>
+<p>Solution: The factors x² + 1 and x² + 3 cannot be split into real linear factors. But the numerator is 2x dx, so put t = x², dt = 2x dx:</p>
+<p>∫dt/((t + 1)(t + 3)) and 1/((t + 1)(t + 3)) = (1/2)[1/(t + 1) − 1/(t + 3)].</p>
+<p>∫ = (1/2)[log(t + 1) − log(t + 3)] + C = <strong>(1/2) log[(x² + 1)/(x² + 3)] + C</strong>.</p>
+<h2 id="5-6-integration-by-parts">5.6 Integration by parts</h2>
+<h3 id="5-6-1-the-formula-and-where-it-comes-from">5.6.1 The formula and where it comes from</h3>
+<p>For two functions u and v of x, the product rule says d/dx (uv) = u (dv/dx) + v (du/dx). Integrate both sides:</p>
+<p>uv = ∫u (dv/dx) dx + ∫v (du/dx) dx. Rearranging, and writing v = ∫g dx for the &quot;second&quot; function g:</p>
+<p><strong>∫u·g dx = u ∫g dx − ∫[ (du/dx) × (∫g dx) ] dx</strong></p>
+<p>In words: <strong>integral of a product = first × integral of second − integral of (derivative of first × integral of second).</strong></p>
+<p>Notes:</p>
+<ul><li>The constant of integration is added only at the end. Adding it while finding ∫g dx does not change the final answer.</li><li>Integrate by parts again if the new integral is still a product.</li></ul>
+<h3 id="5-6-2-choosing-the-first-function-ilate">5.6.2 Choosing the first function: ILATE</h3>
+<p>Choose as <strong>first function</strong> (the one you differentiate) the one that comes earlier in this list:</p>
+<div class="table"><table><thead><tr><th>Letter</th><th>Type</th><th>Example</th></tr></thead><tbody><tr><td>I</td><td>Inverse functions</td><td>(not in this syllabus)</td></tr><tr><td>L</td><td>Logarithmic</td><td>log x</td></tr><tr><td>A</td><td>Algebraic</td><td>x, x², √x</td></tr><tr><td>T</td><td>Trigonometric</td><td>(not in this syllabus)</td></tr><tr><td>E</td><td>Exponential</td><td>eˣ, e²ˣ, 2ˣ</td></tr></tbody></table></div>
+<p>So for x eˣ take x first; for x log x take log x first. For ∫log x dx alone, write it as ∫(log x) × 1 dx and take log x first.</p>
+<h3 id="5-6-3-the-special-form-e-f-x-f-x-dx">5.6.3 The special form ∫eˣ[f(x) + f′(x)] dx</h3>
+<p><strong>Result: ∫eˣ[f(x) + f′(x)] dx = eˣ f(x) + C.</strong></p>
+<p>Proof: Split as ∫eˣ f(x) dx + ∫eˣ f′(x) dx. In the first integral, take f(x) as the first function:</p>
+<p>∫eˣ f(x) dx = f(x) eˣ − ∫f′(x) eˣ dx.</p>
+<p>Adding ∫eˣ f′(x) dx, the two integrals cancel, leaving eˣ f(x) + C.</p>
+<p>A quicker check: d/dx [eˣ f(x)] = eˣ f(x) + eˣ f′(x). ✔</p>
+<p>To use it, rewrite the bracket as &quot;some function + its derivative&quot;.</p>
+<h3 id="5-6-4-worked-examples">5.6.4 Worked examples</h3>
+<p><strong>Example 31.</strong> Find ∫x eˣ dx.</p>
+<p>Solution: First x (A), second eˣ (E).</p>
+<p>= x eˣ − ∫1 × eˣ dx = x eˣ − eˣ + C = <strong>(x − 1)eˣ + C</strong>.</p>
+<p><strong>Example 32.</strong> Find ∫x log x dx, x &gt; 0.</p>
+<p>Solution: First log x (L), second x (A).</p>
+<p>= log x × (x²/2) − ∫(1/x)(x²/2) dx = (x²/2) log x − ∫(x/2) dx = <strong>(x²/2) log x − x²/4 + C</strong>.</p>
+<p><strong>Example 33.</strong> Find ∫log x dx.</p>
+<p>Solution: ∫(log x) × 1 dx = log x × x − ∫(1/x) × x dx = <strong>x log x − x + C</strong>.</p>
+<p><strong>Example 34 (parts twice).</strong> Find ∫x² e²ˣ dx.</p>
+<p>Solution: First x², second e²ˣ (∫e²ˣ dx = e²ˣ/2).</p>
+<p>= x²(e²ˣ/2) − ∫2x(e²ˣ/2) dx = (x²/2)e²ˣ − ∫x e²ˣ dx.</p>
+<p>Again by parts: ∫x e²ˣ dx = x(e²ˣ/2) − ∫(e²ˣ/2) dx = (x/2)e²ˣ − e²ˣ/4.</p>
+<p>So ∫x² e²ˣ dx = (x²/2)e²ˣ − (x/2)e²ˣ + e²ˣ/4 + C = <strong>e²ˣ(x²/2 − x/2 + 1/4) + C</strong>.</p>
+<p><strong>Example 35.</strong> Find ∫(log x)² dx.</p>
+<p>Solution: ∫(log x)² × 1 dx = x(log x)² − ∫2(log x)(1/x) × x dx = x(log x)² − 2∫log x dx.</p>
+<p>Using Example 33: = <strong>x(log x)² − 2x log x + 2x + C</strong>.</p>
+<p><strong>Example 36 (the eˣ form).</strong> Find ∫eˣ(1/x − 1/x²) dx.</p>
+<p>Solution: Take f(x) = 1/x, then f′(x) = −1/x². The bracket is f + f′. Answer: <strong>eˣ/x + C</strong>.</p>
+<p><strong>Example 37.</strong> Find ∫x eˣ/(1 + x)² dx.</p>
+<p>Solution: Rewrite the algebraic part: x/(1 + x)² = (1 + x − 1)/(1 + x)² = 1/(1 + x) − 1/(1 + x)².</p>
+<p>With f(x) = 1/(1 + x), f′(x) = −1/(1 + x)². So the integral is <strong>eˣ/(1 + x) + C</strong>.</p>
+<p><strong>Example 38.</strong> Find ∫eˣ(log x + 1/x) dx.</p>
+<p>Solution: f(x) = log x, f′(x) = 1/x. Answer: <strong>eˣ log x + C</strong>.</p>
+<h2 id="5-7-definite-integral-as-area-under-a-curve">5.7 Definite integral as area under a curve</h2>
+<h3 id="5-7-1-the-idea">5.7.1 The idea</h3>
+<p>Let f(x) ≥ 0 be continuous on [a, b]. Consider the region bounded by the curve y = f(x), the x-axis and the ordinates (vertical lines) x = a and x = b. To find its area:</p>
+<ul><li>Divide [a, b] into n equal strips of width h = (b − a)/n.</li><li>Approximate each strip by a rectangle whose height is the value of f in that strip.</li><li>Add the areas of the rectangles. This sum is close to the area.</li><li>As n increases without limit (h → 0), the sum approaches the exact area.</li></ul>
+<p>This limiting value is called the <strong>definite integral of f from a to b</strong>, written <strong>∫ₐᵇ f(x) dx</strong>. Here a is the <strong>lower limit</strong> and b the <strong>upper limit</strong>. The definite integral is a <strong>number</strong>, not a family of functions.</p>
+<h3 id="5-7-2-fundamental-theorem-of-calculus">5.7.2 Fundamental Theorem of Calculus</h3>
+<p><strong>First form (area function).</strong> Define A(x) = ∫ₐˣ f(t) dt, the area from a up to a variable point x. Then A′(x) = f(x). Reason: increasing x by a small h adds a thin strip of area about f(x) × h, so [A(x + h) − A(x)]/h → f(x). So the area function is an anti-derivative of f.</p>
+<p><strong>Second form (evaluation).</strong> If F is any anti-derivative of f on [a, b], then</p>
+<p><strong>∫ₐᵇ f(x) dx = [F(x)]ₐᵇ = F(b) − F(a).</strong></p>
+<p>Reason: A(x) and F(x) are both anti-derivatives of f, so A(x) = F(x) + C. Since A(a) = 0, C = −F(a). Putting x = b gives A(b) = F(b) − F(a).</p>
+<p><strong>The constant of integration does not matter</strong> in a definite integral: [F(x) + C]ₐᵇ = (F(b) + C) − (F(a) + C) = F(b) − F(a). So it is never written.</p>
+<h3 id="5-7-3-steps-to-evaluate-f-x-dx">5.7.3 Steps to evaluate ∫ₐᵇ f(x) dx</h3>
+<ol><li>Find an anti-derivative F(x) (without C).</li><li>Write [F(x)]ₐᵇ.</li><li>Compute F(b) − F(a), upper limit first.</li></ol>
+<p><strong>Substitution in a definite integral.</strong> When you put t = g(x), change the limits too: the new lower limit is g(a) and the new upper limit is g(b). Then there is no need to return to x.</p>
+<h3 id="5-7-4-worked-examples">5.7.4 Worked examples</h3>
+<p><strong>Example 39.</strong> Evaluate ∫₁² (3x² + 2x) dx.</p>
+<p>Solution: [x³ + x²]₁² = (8 + 4) − (1 + 1) = <strong>10</strong>.</p>
+<p><strong>Example 40.</strong> Evaluate ∫₀¹ e²ˣ dx.</p>
+<p>Solution: [e²ˣ/2]₀¹ = e²/2 − 1/2 = <strong>(e² − 1)/2</strong> ≈ 3.19.</p>
+<p><strong>Example 41.</strong> Evaluate ∫₁ᵉ log x dx.</p>
+<p>Solution: [x log x − x]₁ᵉ = (e × 1 − e) − (1 × 0 − 1) = 0 + 1 = <strong>1</strong>.</p>
+<p><strong>Example 42.</strong> Evaluate ∫₀¹ x eˣ dx.</p>
+<p>Solution: [(x − 1)eˣ]₀¹ = (0 × e) − (−1 × 1) = <strong>1</strong>.</p>
+<p><strong>Example 43 (substitution, limits changed).</strong> Evaluate ∫₀³ x√(x² + 16) dx.</p>
+<p>Solution: Put t = x² + 16, dt = 2x dx. When x = 0, t = 16; when x = 3, t = 25.</p>
+<p>∫ = (1/2)∫₁₆²⁵ t^(1/2) dt = (1/2)(2/3)[t^(3/2)]₁₆²⁵ = (1/3)(125 − 64) = <strong>61/3</strong>.</p>
+<p><strong>Example 44.</strong> Evaluate ∫₀¹ x/(x² + 1) dx.</p>
+<p>Solution: Put t = x² + 1, dt = 2x dx; x = 0 → t = 1, x = 1 → t = 2.</p>
+<p>(1/2)∫₁² dt/t = (1/2)[log t]₁² = <strong>(1/2) log 2</strong> ≈ 0.347.</p>
+<p><strong>Example 45.</strong> Evaluate ∫₁ᵉ (log x)/x dx.</p>
+<p>Solution: Put t = log x, dt = dx/x; x = 1 → t = 0, x = e → t = 1.</p>
+<p>∫₀¹ t dt = [t²/2]₀¹ = <strong>1/2</strong>.</p>
+<p><strong>Example 46.</strong> Evaluate ∫₂³ dx/(x² − 1).</p>
+<p>Solution: Using the special form with a = 1:</p>
+<p>(1/2)[log|(x − 1)/(x + 1)|]₂³ = (1/2)[log(2/4) − log(1/3)] = (1/2) log[(1/2) × 3] = <strong>(1/2) log(3/2)</strong> ≈ 0.203.</p>
+<p><strong>Example 47.</strong> Evaluate ∫₁² dx/(x(x + 1)).</p>
+<p>Solution: 1/(x(x + 1)) = 1/x − 1/(x + 1).</p>
+<p>[log x − log(x + 1)]₁² = [log(x/(x + 1))]₁² = log(2/3) − log(1/2) = <strong>log(4/3)</strong> ≈ 0.288.</p>
+<h2 id="5-8-properties-of-definite-integrals">5.8 Properties of definite integrals</h2>
+<p>These properties often turn a hard integral into an easy one. Learn each with its use.</p>
+<div class="table"><table><thead><tr><th>Property</th><th>Statement</th><th>Typical use</th></tr></thead><tbody><tr><td>P0</td><td>∫ₐᵇ f(x) dx = ∫ₐᵇ f(t) dt</td><td>the letter used for the variable does not matter</td></tr><tr><td>P1</td><td>∫ₐᵇ f(x) dx = −∫ᵦᵃ f(x) dx; in particular ∫ₐᵃ f(x) dx = 0</td><td>swapping limits changes the sign</td></tr><tr><td>P2</td><td>∫ₐᵇ f(x) dx = ∫ₐᶜ f(x) dx + ∫ᶜᵇ f(x) dx</td><td>modulus functions, functions defined in pieces</td></tr><tr><td>P3</td><td>∫ₐᵇ f(x) dx = ∫ₐᵇ f(a + b − x) dx</td><td>&quot;add the integral to itself&quot; problems</td></tr><tr><td>P4</td><td>∫₀ᵃ f(x) dx = ∫₀ᵃ f(a − x) dx</td><td>special case of P3 with lower limit 0</td></tr><tr><td>P5</td><td>∫₀²ᵃ f(x) dx = 2∫₀ᵃ f(x) dx if f(2a − x) = f(x), and 0 if f(2a − x) = −f(x)</td><td>symmetry about x = a</td></tr><tr><td>P6</td><td>∫₋ₐᵃ f(x) dx = 2∫₀ᵃ f(x) dx if f is even; = 0 if f is odd</td><td>symmetric limits −a to a</td></tr></tbody></table></div>
+<p>Also, from the linearity of integration: ∫ₐᵇ [f(x) ± g(x)] dx = ∫ₐᵇ f(x) dx ± ∫ₐᵇ g(x) dx and ∫ₐᵇ k f(x) dx = k∫ₐᵇ f(x) dx.</p>
+<p>Recall: f is <strong>even</strong> if f(−x) = f(x) (for example x², x⁴, |x|), and <strong>odd</strong> if f(−x) = −f(x) (for example x, x³, x⁵).</p>
+<h3 id="5-8-1-proofs">5.8.1 Proofs</h3>
+<ul><li><strong>P1:</strong> ∫ₐᵇ f dx = F(b) − F(a) = −[F(a) − F(b)] = −∫ᵦᵃ f dx. Putting b = a gives F(a) − F(a) = 0.</li><li><strong>P2:</strong> RHS = [F(c) − F(a)] + [F(b) − F(c)] = F(b) − F(a) = LHS. (c may be any point, even outside [a, b].)</li><li><strong>P3:</strong> Put x = a + b − t, dx = −dt. When x = a, t = b; when x = b, t = a. So ∫ₐᵇ f(x) dx = −∫ᵦᵃ f(a + b − t) dt = ∫ₐᵇ f(a + b − t) dt, which equals ∫ₐᵇ f(a + b − x) dx by P0.</li><li><strong>P4:</strong> P3 with a = 0 and b = a.</li><li><strong>P5:</strong> By P2, ∫₀²ᵃ f = ∫₀ᵃ f + ∫ₐ²ᵃ f. In the second, put x = 2a − t: it becomes ∫₀ᵃ f(2a − t) dt. So ∫₀²ᵃ f(x) dx = ∫₀ᵃ [f(x) + f(2a − x)] dx, which gives both cases.</li><li><strong>P6:</strong> By P2, ∫₋ₐᵃ f = ∫₋ₐ⁰ f + ∫₀ᵃ f. In the first, put x = −t: ∫₋ₐ⁰ f(x) dx = ∫₀ᵃ f(−t) dt. So ∫₋ₐᵃ f(x) dx = ∫₀ᵃ [f(x) + f(−x)] dx. If f is even this is 2∫₀ᵃ f; if f is odd the bracket is 0.</li></ul>
+<h3 id="5-8-2-worked-examples">5.8.2 Worked examples</h3>
+<p><strong>Example 48 (P2 with modulus).</strong> Evaluate ∫₋₂³ |x − 1| dx.</p>
+<p>Solution: x − 1 &lt; 0 for x &lt; 1 and ≥ 0 for x ≥ 1. Split at x = 1:</p>
+<p>∫₋₂¹ (1 − x) dx + ∫₁³ (x − 1) dx = [x − x²/2]₋₂¹ + [x²/2 − x]₁³</p>
+<p>= (1/2 − (−4)) + (3/2 − (−1/2)) = 9/2 + 2 = <strong>13/2</strong>.</p>
+<p>Check: the graph of |x − 1| forms two triangles, areas (1/2)(3)(3) = 4.5 and (1/2)(2)(2) = 2. ✔</p>
+<p><strong>Example 49 (P4).</strong> Evaluate ∫₀¹ x(1 − x)⁹ dx.</p>
+<p>Solution: Expanding (1 − x)⁹ is long. By P4, replace x by 1 − x:</p>
+<p>∫₀¹ (1 − x)x⁹ dx = ∫₀¹ (x⁹ − x¹⁰) dx = 1/10 − 1/11 = <strong>1/110</strong>.</p>
+<p><strong>Example 50 (P4, adding the integral to itself).</strong> Evaluate I = ∫₀³ √x/(√x + √(3 − x)) dx.</p>
+<p>Solution: By P4, I = ∫₀³ √(3 − x)/(√(3 − x) + √x) dx.</p>
+<p>Add the two forms: 2I = ∫₀³ (√x + √(3 − x))/(√x + √(3 − x)) dx = ∫₀³ 1 dx = 3.</p>
+<p>So <strong>I = 3/2</strong>.</p>
+<p><strong>Example 51 (P3).</strong> Evaluate I = ∫₂⁸ √(10 − x)/(√x + √(10 − x)) dx.</p>
+<p>Solution: Here a + b = 10. By P3, replacing x by 10 − x: I = ∫₂⁸ √x/(√(10 − x) + √x) dx.</p>
+<p>Adding: 2I = ∫₂⁸ 1 dx = 6, so <strong>I = 3</strong>.</p>
+<p><strong>Example 52 (P6).</strong> Evaluate (a) ∫₋₁¹ (x³ + x⁵ − 3x) dx, (b) ∫₋₂² (x² + x³) dx.</p>
+<p>Solution:</p>
+<p>(a) x³ + x⁵ − 3x is odd (each term is odd), so the integral is <strong>0</strong>.</p>
+<p>(b) Split: x² is even, x³ is odd. ∫₋₂² x² dx = 2∫₀² x² dx = 2(8/3) = 16/3, and ∫₋₂² x³ dx = 0. Total <strong>16/3</strong>.</p>
+<p><strong>Example 53 (P4 with a root).</strong> Evaluate ∫₀² x√(2 − x) dx.</p>
+<p>Solution: By P4: ∫₀² (2 − x)√x dx = ∫₀² (2x^(1/2) − x^(3/2)) dx = [(4/3)x^(3/2) − (2/5)x^(5/2)]₀²</p>
+<p>= (4/3)(2√2) − (2/5)(4√2) = 8√2/3 − 8√2/5 = <strong>16√2/15</strong> ≈ 1.508.</p>
+<h2 id="5-9-area-under-simple-curves">5.9 Area under simple curves</h2>
+<h3 id="5-9-1-the-rules">5.9.1 The rules</h3>
+<p><strong>Rule 1.</strong> If f(x) ≥ 0 on [a, b], the area bounded by y = f(x), the x-axis and the ordinates x = a, x = b is</p>
+<p><strong>A = ∫ₐᵇ f(x) dx = ∫ₐᵇ y dx.</strong></p>
+<p><strong>Rule 2.</strong> If f(x) ≤ 0 on [a, b] (curve below the x-axis), the integral comes out negative. Area is always positive, so</p>
+<p><strong>A = |∫ₐᵇ f(x) dx|.</strong></p>
+<p><strong>Rule 3.</strong> If the curve crosses the x-axis at c between a and b, split the interval at c, find each part separately, and <strong>add the absolute values</strong>:</p>
+<p>A = |∫ₐᶜ f(x) dx| + |∫ᶜᵇ f(x) dx|.</p>
+<p>The definite integral gives the <strong>net (signed) area</strong>: parts above the axis count positive, parts below count negative. The geometric area adds both as positive amounts.</p>
+<p><strong>Method for any area question.</strong></p>
+<ol><li>Sketch the curve; find where it meets the x-axis (solve f(x) = 0).</li><li>Shade the region; note which parts lie above and below the axis.</li><li>Set up one integral for each part, evaluate, take absolute values, and add.</li><li>Write the answer in square units.</li></ol>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-applied-mathematics/ch05-area-above-below-axis.svg" alt="The curve y = x² − 1 from x = 0 to x = 2. The red part lies below the x-axis, so its integral is −2/3 but its area is 2/3; the blue part above has area 4/3. The total area is 2 square units, while the net integral is only 2/3." loading="lazy"><figcaption>The curve y = x² − 1 from x = 0 to x = 2. The red part lies below the x-axis, so its integral is −2/3 but its area is 2/3; the blue part above has area 4/3. The total area is 2 square units, while the net integral is only 2/3.</figcaption></figure>
+<h3 id="5-9-2-worked-examples">5.9.2 Worked examples</h3>
+<p><strong>Example 54 (straight line).</strong> Find the area bounded by y = 2x + 1, the x-axis and the lines x = 1 and x = 3.</p>
+<p>Solution: On [1, 3], 2x + 1 &gt; 0. A = ∫₁³ (2x + 1) dx = [x² + x]₁³ = 12 − 2 = <strong>10 square units</strong>.</p>
+<p>Check by geometry: the region is a trapezium with parallel sides 3 and 7 and width 2, area (1/2)(3 + 7)(2) = 10. ✔</p>
+<p><strong>Example 55 (parabola).</strong> Find the area bounded by y = x², the x-axis and the ordinates x = 0, x = 3.</p>
+<p>Solution: A = ∫₀³ x² dx = [x³/3]₀³ = <strong>9 square units</strong>.</p>
+<p><strong>Example 56 (parabola cut by the x-axis).</strong> Find the area enclosed between y = 4 − x² and the x-axis.</p>
+<p>Solution: 4 − x² = 0 gives x = ±2, and the curve is above the axis between them. The curve is symmetric (even function), so</p>
+<p>A = 2∫₀² (4 − x²) dx = 2[4x − x³/3]₀² = 2(8 − 8/3) = <strong>32/3 square units</strong>.</p>
+<p><strong>Example 57 (region below the axis).</strong> Find the area bounded by y = x² − 4x and the x-axis.</p>
+<p>Solution: x² − 4x = x(x − 4) = 0 at x = 0 and x = 4. For 0 &lt; x &lt; 4 the curve is below the axis (try x = 2: y = −4).</p>
+<p>∫₀⁴ (x² − 4x) dx = [x³/3 − 2x²]₀⁴ = 64/3 − 32 = −32/3. Area = |−32/3| = <strong>32/3 square units</strong>.</p>
+<p><strong>Example 58 (curve crossing the axis).</strong> Find the area bounded by y = x² − 1, the x-axis and the lines x = 0 and x = 2.</p>
+<p>Solution: x² − 1 = 0 at x = 1 (in the interval). Below the axis on [0, 1], above on [1, 2].</p>
+<p>∫₀¹ (x² − 1) dx = [x³/3 − x]₀¹ = 1/3 − 1 = −2/3, area 2/3.</p>
+<p>∫₁² (x² − 1) dx = [x³/3 − x]₁² = (8/3 − 2) − (1/3 − 1) = 2/3 + 2/3 = 4/3.</p>
+<p>Total area = 2/3 + 4/3 = <strong>2 square units</strong>. (The single integral ∫₀² (x² − 1) dx = 2/3 would be wrong as an area.)</p>
+<p><strong>Example 59 (sideways parabola).</strong> Find the area of the region in the first quadrant bounded by the parabola y² = 9x, the x-axis and the line x = 4.</p>
+<p>Solution: In the first quadrant y ≥ 0, so y = 3√x.</p>
+<p>A = ∫₀⁴ 3√x dx = 3 × (2/3)[x^(3/2)]₀⁴ = 2 × 8 = <strong>16 square units</strong>.</p>
+<p>(The parabola is symmetric about the x-axis, so the whole region enclosed by y² = 9x and x = 4 has area 32 square units.)</p>
+<h2 id="5-10-cost-and-revenue-from-marginal-functions">5.10 Cost and revenue from marginal functions</h2>
+<h3 id="5-10-1-total-cost-from-marginal-cost">5.10.1 Total cost from marginal cost</h3>
+<p>Let C(x) be the <strong>total cost</strong> of producing x units. The <strong>marginal cost</strong> is MC = dC/dx. Integrating reverses this:</p>
+<p><strong>C(x) = ∫MC dx + k</strong></p>
+<ul><li>The constant k is fixed by one known value of C. The most common is the <strong>fixed cost</strong> F (overhead cost when nothing is produced): <strong>C(0) = F</strong>.</li><li>If the anti-derivative is a polynomial with no constant term, then k equals the fixed cost directly. If it is not (for example with e^(ax)), k ≠ F; you must solve C(0) = F.</li><li><strong>Variable cost</strong> = C(x) − F. <strong>Average cost</strong> AC = C(x)/x.</li><li><strong>Extra cost of raising output from a to b units</strong> = C(b) − C(a) = <strong>∫ₐᵇ MC dx</strong>. The fixed cost cancels, so it is not needed.</li></ul>
+<h3 id="5-10-2-total-revenue-and-the-demand-function-from-marginal-revenue">5.10.2 Total revenue and the demand function from marginal revenue</h3>
+<p>Let R(x) be the <strong>total revenue</strong> from selling x units at price p per unit, so R(x) = p × x. The <strong>marginal revenue</strong> is MR = dR/dx. Then</p>
+<p><strong>R(x) = ∫MR dx + k, with k found from R(0) = 0</strong> (no sales, no revenue).</p>
+<p>Since R = p x, the <strong>demand function</strong> (price as a function of quantity) is <strong>p = R(x)/x</strong>.</p>
+<h3 id="5-10-3-profit">5.10.3 Profit</h3>
+<p>Profit P(x) = R(x) − C(x), and marginal profit = MR − MC. Profit is greatest where MR = MC (with the second-derivative test from Chapter 4). The change in profit from a to b units is ∫ₐᵇ (MR − MC) dx.</p>
+<h3 id="5-10-4-worked-examples">5.10.4 Worked examples</h3>
+<p><strong>Example 60.</strong> The marginal cost of producing x units is MC = 3x² − 10x + 15 (₹). The fixed cost is ₹400. Find the total cost and average cost functions, and the cost of producing 10 units.</p>
+<p>Solution:</p>
+<p>C(x) = ∫(3x² − 10x + 15) dx = x³ − 5x² + 15x + k.</p>
+<p>C(0) = 400 gives k = 400. So <strong>C(x) = x³ − 5x² + 15x + 400</strong>.</p>
+<p>AC = C(x)/x = <strong>x² − 5x + 15 + 400/x</strong>.</p>
+<p>C(10) = 1000 − 500 + 150 + 400 = <strong>₹1,050</strong> (average cost ₹105 per unit).</p>
+<p><strong>Example 61 (exponential marginal cost).</strong> MC = 10e^(0.2x) and the fixed cost is ₹100. Find C(x), and the increase in cost when output rises from 5 to 10 units.</p>
+<p>Solution: ∫10e^(0.2x) dx = 10 × e^(0.2x)/0.2 = 50e^(0.2x). So C(x) = 50e^(0.2x) + k.</p>
+<p>C(0) = 50 + k = 100, so k = 50 (not 100!). <strong>C(x) = 50e^(0.2x) + 50</strong>.</p>
+<p>Increase = ∫₅¹⁰ 10e^(0.2x) dx = [50e^(0.2x)]₅¹⁰ = 50(e² − e) = 50(7.3891 − 2.7183) ≈ <strong>₹233.54</strong>.</p>
+<p><strong>Example 62.</strong> MC = 6x + 4. Find the extra cost of increasing output from 4 to 6 units.</p>
+<p>Solution: ∫₄⁶ (6x + 4) dx = [3x² + 4x]₄⁶ = (108 + 24) − (48 + 16) = <strong>₹68</strong>.</p>
+<p><strong>Example 63 (cost given at a level other than zero).</strong> MC = 2x + 5, and the total cost of 10 units is ₹300. Find C(x) and the fixed cost.</p>
+<p>Solution: C(x) = x² + 5x + k. C(10) = 100 + 50 + k = 300, so k = 150.</p>
+<p><strong>C(x) = x² + 5x + 150</strong>, fixed cost = C(0) = <strong>₹150</strong>.</p>
+<p><strong>Example 64.</strong> MR = 20 − 4x. Find the total revenue and demand functions.</p>
+<p>Solution: R(x) = 20x − 2x² + k. R(0) = 0 gives k = 0.</p>
+<p><strong>R(x) = 20x − 2x²</strong>, and demand <strong>p = R/x = 20 − 2x</strong>.</p>
+<p><strong>Example 65.</strong> MR = 16 − x². Find R(x) and the demand function.</p>
+<p>Solution: R(x) = 16x − x³/3 (k = 0 since R(0) = 0). Demand: <strong>p = 16 − x²/3</strong>.</p>
+<p><strong>Example 66 (constant is not zero).</strong> MR = 6/(x + 2)². Find R(x) and the demand function.</p>
+<p>Solution: ∫6(x + 2)⁻² dx = −6/(x + 2) + k. R(0) = 0 gives −3 + k = 0, so k = 3.</p>
+<p>R(x) = 3 − 6/(x + 2) = (3x + 6 − 6)/(x + 2) = <strong>3x/(x + 2)</strong>. Demand: <strong>p = 3/(x + 2)</strong>.</p>
+<p><strong>Example 67 (profit).</strong> MR = 100 − 6x, MC = 4x + 10 and the fixed cost is ₹50. Find the profit function and the maximum profit.</p>
+<p>Solution: R(x) = 100x − 3x² (R(0) = 0). C(x) = 2x² + 10x + 50.</p>
+<p>P(x) = R − C = 90x − 5x² − 50.</p>
+<p>P′(x) = 90 − 10x = 0 gives x = 9 (same as MR = MC: 100 − 54 = 46 = 36 + 10). P″(x) = −10 &lt; 0, so it is a maximum.</p>
+<p>Maximum profit P(9) = 810 − 405 − 50 = <strong>₹355</strong>.</p>
+<h2 id="5-11-consumer-surplus-and-producer-surplus">5.11 Consumer surplus and producer surplus</h2>
+<h3 id="5-11-1-demand-supply-and-market-equilibrium">5.11.1 Demand, supply and market equilibrium</h3>
+<ul><li>The <strong>demand function</strong> p = D(x) gives the price at which consumers will buy x units. It is <strong>decreasing</strong>: lower prices, more buyers.</li><li>The <strong>supply function</strong> p = S(x) gives the price at which producers will supply x units. It is <strong>increasing</strong>: higher prices, more supply.</li><li>The market is in <strong>equilibrium</strong> where demand equals supply: <strong>D(x) = S(x)</strong>. The solution x₀ is the <strong>equilibrium quantity</strong> and p₀ = D(x₀) = S(x₀) is the <strong>equilibrium price</strong>. Only positive solutions are economically meaningful.</li></ul>
+<h3 id="5-11-2-consumer-surplus">5.11.2 Consumer surplus</h3>
+<p>Many consumers would have been willing to pay <strong>more</strong> than the market price. The buyer of an early unit would have paid D(x) for it, which is higher than p₀.</p>
+<ul><li>Total amount consumers are <strong>willing</strong> to pay for x₀ units = ∫₀^x₀ D(x) dx (area under the demand curve).</li><li>Amount they <strong>actually</strong> pay = p₀ × x₀ (area of the rectangle of height p₀ and width x₀).</li></ul>
+<p><strong>Consumer surplus: CS = ∫₀^x₀ D(x) dx − p₀x₀</strong></p>
+<p>On the graph, CS is the area <strong>below the demand curve and above the line p = p₀</strong>, from x = 0 to x = x₀. It measures the benefit consumers gain from the market price being lower than what they would pay.</p>
+<h3 id="5-11-3-producer-surplus">5.11.3 Producer surplus</h3>
+<p>Producers would have been willing to supply early units at the lower price S(x), but every unit is sold at p₀.</p>
+<ul><li>Amount producers <strong>actually receive</strong> = p₀x₀.</li><li>Minimum amount they would <strong>accept</strong> = ∫₀^x₀ S(x) dx (area under the supply curve).</li></ul>
+<p><strong>Producer surplus: PS = p₀x₀ − ∫₀^x₀ S(x) dx</strong></p>
+<p>On the graph, PS is the area <strong>above the supply curve and below the line p = p₀</strong>, from x = 0 to x = x₀.</p>
+<p><strong>Total surplus</strong> (gain to society from trade) = CS + PS = ∫₀^x₀ [D(x) − S(x)] dx, the area between the demand and supply curves up to x₀.</p>
+<p><strong>If the demand law is given as x in terms of p</strong>, first rewrite it as p = D(x) before using the formula.</p>
+<h3 id="5-11-4-worked-examples">5.11.4 Worked examples</h3>
+<p><strong>Example 68 (linear market, drawn below).</strong> Demand p = 40 − 2x and supply p = 10 + x. Find the equilibrium, the consumer surplus and the producer surplus.</p>
+<p>Solution:</p>
+<p>Equilibrium: 40 − 2x = 10 + x gives 3x = 30, <strong>x₀ = 10</strong>, and p₀ = 40 − 20 = <strong>20</strong>. So p₀x₀ = 200.</p>
+<p>CS = ∫₀¹⁰ (40 − 2x) dx − 200 = [40x − x²]₀¹⁰ − 200 = (400 − 100) − 200 = <strong>100</strong>.</p>
+<p>PS = 200 − ∫₀¹⁰ (10 + x) dx = 200 − [10x + x²/2]₀¹⁰ = 200 − (100 + 50) = <strong>50</strong>.</p>
+<p>Check by geometry: CS is a triangle with base 10 and height 40 − 20 = 20, area 100 ✔; PS is a triangle with base 10 and height 20 − 10 = 10, area 50 ✔. Total surplus = ∫₀¹⁰ (30 − 3x) dx = 300 − 150 = 150 = 100 + 50 ✔.</p>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-applied-mathematics/ch05-consumer-producer-surplus.svg" alt="Consumer and producer surplus for demand p = 40 − 2x and supply p = 10 + x. They meet at E(10, 20). The blue triangle above p₀ = 20 and below the demand line is CS = 100; the yellow triangle below p₀ and above the supply line is PS = 50." loading="lazy"><figcaption>Consumer and producer surplus for demand p = 40 − 2x and supply p = 10 + x. They meet at E(10, 20). The blue triangle above p₀ = 20 and below the demand line is CS = 100; the yellow triangle below p₀ and above the supply line is PS = 50.</figcaption></figure>
+<p><strong>Example 69 (quadratic demand and supply).</strong> Demand p = 28 − x² and supply p = x² + 2x + 4. Find the equilibrium, CS and PS.</p>
+<p>Solution:</p>
+<p>Equilibrium: 28 − x² = x² + 2x + 4 → 2x² + 2x − 24 = 0 → x² + x − 12 = 0 → (x + 4)(x − 3) = 0.</p>
+<p>Rejecting x = −4: <strong>x₀ = 3</strong>, p₀ = 28 − 9 = <strong>19</strong>, p₀x₀ = 57.</p>
+<p>CS = ∫₀³ (28 − x²) dx − 57 = [28x − x³/3]₀³ − 57 = (84 − 9) − 57 = <strong>18</strong>.</p>
+<p>PS = 57 − ∫₀³ (x² + 2x + 4) dx = 57 − [x³/3 + x² + 4x]₀³ = 57 − (9 + 9 + 12) = <strong>27</strong>.</p>
+<p><strong>Example 70 (demand with a log integral).</strong> The demand function is p = 20/(x + 1). Find the consumer surplus when the quantity sold is 3 units.</p>
+<p>Solution: x₀ = 3, p₀ = 20/4 = 5, p₀x₀ = 15.</p>
+<p>∫₀³ 20/(x + 1) dx = 20[log(x + 1)]₀³ = 20 log 4 ≈ 20 × 1.3863 = 27.73.</p>
+<p>CS = 20 log 4 − 15 ≈ <strong>12.73</strong>.</p>
+<p><strong>Example 71 (exponential demand).</strong> The demand function is p = 50e^(−x/10). Find CS when 10 units are sold.</p>
+<p>Solution: p₀ = 50e⁻¹ ≈ 18.394, so p₀x₀ ≈ 183.94.</p>
+<p>∫₀¹⁰ 50e^(−x/10) dx = [−500e^(−x/10)]₀¹⁰ = 500(1 − e⁻¹) ≈ 316.06.</p>
+<p>CS = 500(1 − e⁻¹) − 500e⁻¹ = 500 − 1000e⁻¹ ≈ <strong>132.12</strong>.</p>
+<p><strong>Example 72 (producer surplus only).</strong> The supply function is p = 3 + x². Find the producer surplus when the market price is ₹19.</p>
+<p>Solution: 3 + x² = 19 gives x₀ = 4 (positive root). p₀x₀ = 76.</p>
+<p>∫₀⁴ (3 + x²) dx = [3x + x³/3]₀⁴ = 12 + 64/3 = 100/3.</p>
+<p>PS = 76 − 100/3 = <strong>128/3 ≈ 42.67</strong>.</p>
+<h2 id="summary">Summary</h2>
+<ul><li>Integration reverses differentiation. F is an anti-derivative of f if F′ = f; all anti-derivatives are F(x) + C.</li><li>∫f(x) dx (indefinite integral) is a family of curves, each a vertical shift of the others, all with the same slope f(x) at each x. An initial condition fixes C and gives one particular curve.</li><li>Standard results come from reversing known derivatives: power rule (n ≠ −1), ∫dx/x = log|x|, ∫eˣ dx = eˣ, ∫aˣ dx = aˣ/log a, and the forms with ax + b.</li><li>Integration is linear: integrate term by term and take constants outside. There is no product rule.</li><li>Substitution changes the variable to reach a standard form; f′/f integrates to log|f|.</li><li>Partial fractions split a proper rational function; divide first if it is improper. Distinct linear, repeated linear and quadratic factors each have their own form.</li><li>Integration by parts: ∫u g dx = u∫g dx − ∫(u′ ∫g dx) dx, with u chosen by ILATE. ∫eˣ[f + f′] dx = eˣ f + C.</li><li>The definite integral ∫ₐᵇ f dx is the limit of sums of rectangle areas; by the Fundamental Theorem it equals F(b) − F(a). No constant is needed. With substitution, change the limits.</li><li>Properties P0 to P6 (sign change, splitting, a + b − x, even and odd functions) simplify many definite integrals.</li><li>Area under y = f(x) from a to b is ∫ₐᵇ y dx when the curve is above the axis; parts below the axis are taken with a positive sign.</li><li>C(x) = ∫MC dx + k with C(0) = fixed cost; R(x) = ∫MR dx with R(0) = 0; demand p = R/x.</li><li>At equilibrium D(x₀) = S(x₀) = p₀. CS = ∫₀^x₀ D dx − p₀x₀ (above p₀, under demand); PS = p₀x₀ − ∫₀^x₀ S dx (below p₀, above supply).</li></ul>
+<h2 id="key-formulas">Key formulas</h2>
+<div class="table"><table><thead><tr><th>Topic</th><th>Formula</th></tr></thead><tbody><tr><td>Power rule</td><td>∫xⁿ dx = xⁿ⁺¹/(n + 1) + C, n ≠ −1</td></tr><tr><td>Reciprocal</td><td>∫(1/x) dx = log│x│ + C</td></tr><tr><td>Exponentials</td><td>∫eˣ dx = eˣ + C; ∫aˣ dx = aˣ/log a + C</td></tr><tr><td>Linear inner function</td><td>∫(ax + b)ⁿ dx = (ax + b)ⁿ⁺¹/(a(n + 1)) + C; ∫e^(ax+b) dx = e^(ax+b)/a + C; ∫dx/(ax + b) = (1/a) log│ax + b│ + C</td></tr><tr><td>Special forms</td><td>∫dx/(x² − a²) = (1/2a) log│(x − a)/(x + a)│ + C; ∫dx/(a² − x²) = (1/2a) log│(a + x)/(a − x)│ + C</td></tr><tr><td>Root forms</td><td>∫dx/√(x² ± a²) = log│x + √(x² ± a²)│ + C</td></tr><tr><td>Log rule</td><td>∫f′(x)/f(x) dx = log│f(x)│ + C</td></tr><tr><td>Power of a function</td><td>∫[f(x)]ⁿ f′(x) dx = [f(x)]ⁿ⁺¹/(n + 1) + C</td></tr><tr><td>By parts</td><td>∫u g dx = u∫g dx − ∫[u′ ∫g dx] dx (ILATE)</td></tr><tr><td>eˣ form</td><td>∫eˣ[f(x) + f′(x)] dx = eˣ f(x) + C</td></tr><tr><td>Fundamental Theorem</td><td>∫ₐᵇ f(x) dx = F(b) − F(a)</td></tr><tr><td>Properties</td><td>∫ₐᵇ f = −∫ᵦᵃ f; ∫ₐᵇ f = ∫ₐᶜ f + ∫ᶜᵇ f; ∫ₐᵇ f(x) dx = ∫ₐᵇ f(a + b − x) dx; ∫₀ᵃ f(x) dx = ∫₀ᵃ f(a − x) dx</td></tr><tr><td>Even / odd</td><td>∫₋ₐᵃ f = 2∫₀ᵃ f (even), 0 (odd)</td></tr><tr><td>Area</td><td>A = ∫ₐᵇ y dx (curve above axis); A = │∫ₐᵇ y dx│ (below)</td></tr><tr><td>Total cost</td><td>C(x) = ∫MC dx + k, C(0) = fixed cost; AC = C/x</td></tr><tr><td>Total revenue</td><td>R(x) = ∫MR dx + k, R(0) = 0; demand p = R/x</td></tr><tr><td>Equilibrium</td><td>D(x₀) = S(x₀) = p₀</td></tr><tr><td>Consumer surplus</td><td>CS = ∫₀^x₀ D(x) dx − p₀x₀</td></tr><tr><td>Producer surplus</td><td>PS = p₀x₀ − ∫₀^x₀ S(x) dx</td></tr></tbody></table></div>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul><li><strong>Forgetting + C</strong> in an indefinite integral. It is part of the answer, and examiners deduct for it.</li><li><strong>Using the power rule for n = −1.</strong> ∫x⁻¹ dx = log|x| + C, not x⁰/0.</li><li><strong>Dropping the modulus</strong> in log|x| when x can be negative.</li><li><strong>Forgetting to divide by a</strong> in ∫(ax + b)ⁿ dx or ∫e^(ax+b) dx. Differentiate your answer to check.</li><li><strong>Integrating a product as the product of integrals.</strong> ∫x eˣ dx is not (x²/2)eˣ; it needs parts.</li><li><strong>Leaving x in the integral</strong> after a substitution, or forgetting to replace dx by dt.</li><li><strong>Not changing the limits</strong> after substituting in a definite integral, or changing them and then also substituting back.</li><li><strong>Splitting an improper fraction into partial fractions directly.</strong> Divide first when degree of numerator ≥ degree of denominator.</li><li><strong>Missing the 1/(x − a)² term</strong> for a repeated factor (x − a)².</li><li><strong>Wrong choice in parts</strong>, for example taking eˣ as the first function in ∫x eˣ dx, which makes the integral harder.</li><li><strong>Subtracting in the wrong order</strong>: always F(upper) − F(lower).</li><li><strong>Taking the integral as the area when the curve goes below the axis.</strong> Split at the crossing points and add absolute values.</li><li><strong>Assuming k = fixed cost</strong> when the anti-derivative of MC has its own constant term (for example 50e^(0.2x) has value 50 at x = 0).</li><li><strong>Forgetting R(0) = 0</strong> when finding total revenue, so the demand function comes out wrong.</li><li><strong>Swapping CS and PS formulas.</strong> CS uses demand and subtracts p₀x₀ at the end; PS uses supply and starts with p₀x₀.</li><li><strong>Keeping a negative root</strong> of the equilibrium equation. Quantity cannot be negative.</li></ul>
+<h2 id="exercise-solutions">Exercise solutions</h2>
+<p><strong>1.</strong> Find ∫(x³ + 2x − 5)/√x dx.</p>
+<p>Solution: Divide each term by x^(1/2): x^(5/2) + 2x^(1/2) − 5x^(−1/2).</p>
+<p>∫ = x^(7/2)/(7/2) + 2x^(3/2)/(3/2) − 5x^(1/2)/(1/2) + C = <strong>(2/7)x^(7/2) + (4/3)x^(3/2) − 10√x + C</strong>.</p>
+<p><strong>2.</strong> Find ∫[3ˣ + e^(2x+1) + (3x − 2)⁴] dx.</p>
+<p>Solution: ∫3ˣ dx = 3ˣ/log 3; ∫e^(2x+1) dx = e^(2x+1)/2; ∫(3x − 2)⁴ dx = (3x − 2)⁵/(3 × 5).</p>
+<p>Answer: <strong>3ˣ/log 3 + (1/2)e^(2x+1) + (1/15)(3x − 2)⁵ + C</strong>.</p>
+<p><strong>3.</strong> Find f(x) if f′(x) = 4x³ − 6/x² and f(1) = 5.</p>
+<p>Solution: f(x) = ∫(4x³ − 6x⁻²) dx = x⁴ − 6x⁻¹/(−1) + C = x⁴ + 6/x + C.</p>
+<p>f(1) = 1 + 6 + C = 5, so C = −2. <strong>f(x) = x⁴ + 6/x − 2</strong>.</p>
+<p><strong>4.</strong> The slope of the tangent at any point (x, y) of a curve is 3√x. The curve passes through (4, 20). Find its equation.</p>
+<p>Solution: y = ∫3x^(1/2) dx = 3 × (2/3)x^(3/2) + C = 2x^(3/2) + C.</p>
+<p>At (4, 20): 20 = 2 × 8 + C, so C = 4. Curve: <strong>y = 2x^(3/2) + 4</strong>.</p>
+<p><strong>5.</strong> Find ∫x²/(1 + x³)³ dx.</p>
+<p>Solution: Put t = 1 + x³, dt = 3x² dx, so x² dx = dt/3.</p>
+<p>(1/3)∫t⁻³ dt = (1/3)(t⁻²/(−2)) + C = <strong>−1/(6(1 + x³)²) + C</strong>.</p>
+<p><strong>6.</strong> Find ∫dx/(x² − 4x + 3).</p>
+<p>Solution: x² − 4x + 3 = (x − 2)² − 1. Put t = x − 2:</p>
+<p>∫dt/(t² − 1²) = (1/2) log|(t − 1)/(t + 1)| + C = <strong>(1/2) log|(x − 3)/(x − 1)| + C</strong>.</p>
+<p><strong>7.</strong> Find ∫dx/√(x² − 6x + 5).</p>
+<p>Solution: x² − 6x + 5 = (x − 3)² − 4 = (x − 3)² − 2². Put t = x − 3:</p>
+<p>∫dt/√(t² − 2²) = log|t + √(t² − 4)| + C = <strong>log|x − 3 + √(x² − 6x + 5)| + C</strong>.</p>
+<p><strong>8.</strong> Find ∫(2x + 1)/((x + 1)(x − 2)) dx.</p>
+<p>Solution: 2x + 1 = A(x − 2) + B(x + 1).</p>
+<p>x = −1: −1 = −3A, A = 1/3. x = 2: 5 = 3B, B = 5/3.</p>
+<p>∫ = <strong>(1/3) log|x + 1| + (5/3) log|x − 2| + C</strong>.</p>
+<p><strong>9.</strong> Find ∫(x² + 1)/(x² − 5x + 6) dx.</p>
+<p>Solution: Improper, so divide: (x² + 1)/(x² − 5x + 6) = 1 + (5x − 5)/((x − 2)(x − 3)).</p>
+<p>5x − 5 = A(x − 3) + B(x − 2). x = 2: 5 = −A, A = −5. x = 3: 10 = B.</p>
+<p>∫ = <strong>x − 5 log|x − 2| + 10 log|x − 3| + C</strong>.</p>
+<p><strong>10.</strong> Find ∫x/((x − 1)²(x + 2)) dx.</p>
+<p>Solution: x = A(x − 1)(x + 2) + B(x + 2) + C(x − 1)².</p>
+<p>x = 1: 1 = 3B, B = 1/3. x = −2: −2 = 9C, C = −2/9. Coefficient of x²: 0 = A + C, A = 2/9.</p>
+<p>∫ = (2/9) log|x − 1| − (1/3)(1/(x − 1)) − (2/9) log|x + 2| + C</p>
+<p>= <strong>(2/9) log|(x − 1)/(x + 2)| − 1/(3(x − 1)) + C</strong>.</p>
+<p><strong>11.</strong> Find ∫x³ log x dx.</p>
+<p>Solution: First log x, second x³ (∫x³ dx = x⁴/4).</p>
+<p>= (x⁴/4) log x − ∫(1/x)(x⁴/4) dx = (x⁴/4) log x − ∫(x³/4) dx = <strong>(x⁴/4) log x − x⁴/16 + C</strong>.</p>
+<p><strong>12.</strong> Find ∫x² eˣ dx.</p>
+<p>Solution: = x² eˣ − ∫2x eˣ dx = x² eˣ − 2[(x − 1)eˣ] + C (using ∫x eˣ dx = (x − 1)eˣ)</p>
+<p>= <strong>eˣ(x² − 2x + 2) + C</strong>.</p>
+<p><strong>13.</strong> Find ∫eˣ (x − 1)/(x + 1)³ dx.</p>
+<p>Solution: (x − 1)/(x + 1)³ = (x + 1 − 2)/(x + 1)³ = 1/(x + 1)² − 2/(x + 1)³.</p>
+<p>With f(x) = 1/(x + 1)², f′(x) = −2/(x + 1)³. So the bracket is f + f′, and the integral is <strong>eˣ/(x + 1)² + C</strong>.</p>
+<p><strong>14.</strong> Evaluate ∫₁⁴ (√x + 1/√x) dx.</p>
+<p>Solution: [(2/3)x^(3/2) + 2√x]₁⁴ = (16/3 + 4) − (2/3 + 2) = 14/3 + 2 = <strong>20/3</strong>.</p>
+<p><strong>15.</strong> Evaluate ∫₀¹ x² e^(x³) dx.</p>
+<p>Solution: Put t = x³, dt = 3x² dx; x = 0 → t = 0, x = 1 → t = 1.</p>
+<p>(1/3)∫₀¹ eᵗ dt = (1/3)(e − 1) = <strong>(e − 1)/3</strong> ≈ 0.573.</p>
+<p><strong>16.</strong> Evaluate ∫₀¹ dx/((x + 1)(x + 2)).</p>
+<p>Solution: 1/((x + 1)(x + 2)) = 1/(x + 1) − 1/(x + 2).</p>
+<p>[log((x + 1)/(x + 2))]₀¹ = log(2/3) − log(1/2) = <strong>log(4/3)</strong> ≈ 0.288.</p>
+<p><strong>17.</strong> Evaluate ∫₋₁² |x³ − x| dx.</p>
+<p>Solution: x³ − x = x(x − 1)(x + 1). Sign: ≥ 0 on [−1, 0], ≤ 0 on [0, 1], ≥ 0 on [1, 2].</p>
+<p>∫₋₁⁰ (x³ − x) dx = [x⁴/4 − x²/2]₋₁⁰ = 0 − (1/4 − 1/2) = 1/4.</p>
+<p>∫₀¹ (x − x³) dx = 1/2 − 1/4 = 1/4.</p>
+<p>∫₁² (x³ − x) dx = (4 − 2) − (1/4 − 1/2) = 9/4.</p>
+<p>Total = 1/4 + 1/4 + 9/4 = <strong>11/4</strong>.</p>
+<p><strong>18.</strong> Evaluate I = ∫₀⁵ ⁴√(x + 4)/(⁴√(x + 4) + ⁴√(9 − x)) dx.</p>
+<p>Solution: By P4, replace x by 5 − x: x + 4 becomes 9 − x and 9 − x becomes x + 4.</p>
+<p>I = ∫₀⁵ ⁴√(9 − x)/(⁴√(9 − x) + ⁴√(x + 4)) dx.</p>
+<p>Adding: 2I = ∫₀⁵ 1 dx = 5, so <strong>I = 5/2</strong>.</p>
+<p><strong>19.</strong> Find the area bounded by y = x² + 2, the x-axis and the lines x = 1 and x = 2.</p>
+<p>Solution: The curve is above the x-axis.</p>
+<p>A = ∫₁² (x² + 2) dx = [x³/3 + 2x]₁² = (8/3 + 4) − (1/3 + 2) = 7/3 + 2 = <strong>13/3 square units</strong>.</p>
+<p><strong>20.</strong> The marginal cost of a product is MC = 50 + x/50 and the fixed cost is ₹300. Find (a) the total cost function, (b) the total and average cost of 100 units, (c) the extra cost of increasing output from 100 to 200 units.</p>
+<p>Solution:</p>
+<p>(a) C(x) = 50x + x²/100 + k, C(0) = 300 → <strong>C(x) = 50x + x²/100 + 300</strong>.</p>
+<p>(b) C(100) = 5000 + 100 + 300 = <strong>₹5,400</strong>; average cost = 5400/100 = <strong>₹54</strong>.</p>
+<p>(c) ∫₁₀₀²⁰⁰ (50 + x/50) dx = [50x + x²/100]₁₀₀²⁰⁰ = (10000 + 400) − (5000 + 100) = <strong>₹5,300</strong>.</p>
+<p><strong>21.</strong> The marginal revenue is MR = 25 − 2x − x². Find the total revenue and the demand function.</p>
+<p>Solution: R(x) = 25x − x² − x³/3 + k; R(0) = 0 → k = 0.</p>
+<p><strong>R(x) = 25x − x² − x³/3</strong>; demand <strong>p = R/x = 25 − x − x²/3</strong>.</p>
+<p><strong>22.</strong> The demand function is p = 18 − 2x − x². Find the consumer surplus when x₀ = 2.</p>
+<p>Solution: p₀ = 18 − 4 − 4 = 10, p₀x₀ = 20.</p>
+<p>∫₀² (18 − 2x − x²) dx = [18x − x² − x³/3]₀² = 36 − 4 − 8/3 = 88/3.</p>
+<p>CS = 88/3 − 20 = <strong>28/3 ≈ 9.33</strong>.</p>
+<p><strong>23.</strong> The supply function is p = (x + 2)². Find the producer surplus when the price is 25.</p>
+<p>Solution: (x + 2)² = 25 → x + 2 = 5 (positive) → x₀ = 3. p₀x₀ = 75.</p>
+<p>∫₀³ (x + 2)² dx = [(x + 2)³/3]₀³ = (125 − 8)/3 = 39.</p>
+<p>PS = 75 − 39 = <strong>36</strong>.</p>
+<p><strong>24. (Case-based)</strong> In a local market for cotton bags, demand is p = 56 − x² and supply is p = x²/3 + 8 (x in hundreds of bags, p in ₹). (a) Find the equilibrium. (b) Find CS. (c) Find PS.</p>
+<p>Solution:</p>
+<p>(a) 56 − x² = x²/3 + 8 → (4/3)x² = 48 → x² = 36 → <strong>x₀ = 6</strong>, p₀ = 56 − 36 = <strong>₹20</strong>. p₀x₀ = 120.</p>
+<p>(b) CS = ∫₀⁶ (56 − x²) dx − 120 = [56x − x³/3]₀⁶ − 120 = (336 − 72) − 120 = <strong>144</strong>.</p>
+<p>(c) PS = 120 − ∫₀⁶ (x²/3 + 8) dx = 120 − [x³/9 + 8x]₀⁶ = 120 − (24 + 48) = <strong>48</strong>.</p>
+<p>Consumers gain three times as much surplus as producers in this market.</p>
+<h2 id="think-deeper-short-and-long-answers">Think deeper: short and long answers</h2>
+<h3 id="short-answer-questions-3-marks-each">Short answer questions (3 marks each)</h3>
+<p><strong>Q1.</strong> A firm&#x27;s marginal cost is MC = 6x + 8 (₹ per unit) and its fixed cost is ₹500. Find the total cost of producing 10 units, and explain why integration of MC alone cannot tell the firm its fixed cost.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">Integrate the marginal cost: C(x) = ∫(6x + 8) dx = 3x² + 8x + k.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">Integration only recovers C up to a constant, because the derivative of any constant is zero; the fixed cost is lost in MC.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">Use the extra information C(0) = 500, so k = 500 and C(x) = 3x² + 8x + 500.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">C(10) = 300 + 80 + 500 = ₹880.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>Since MC = dC/dx, we have C(x) = ∫(6x + 8) dx = 3x² + 8x + k. The fixed cost does not change with output, so its derivative is zero and it disappears from the marginal cost; integrating MC can only return it as an unknown constant k. It must be supplied separately as C(0) = 500, which gives k = 500. Hence C(x) = 3x² + 8x + 500, and the cost of 10 units is C(10) = 300 + 80 + 500 = ₹880.</p></div></div>
+<p><strong>Q2.</strong> Evaluate ∫₀³ (x² − 2x) dx and also find the area bounded by y = x² − 2x, the x-axis and the lines x = 0 and x = 3. Explain why the two answers differ.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">∫₀³ (x² − 2x) dx = [x³/3 − x²]₀³ = 9 − 9 = 0.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">The curve meets the x-axis at x = 0 and x = 2; it is below the axis on (0, 2) and above it on (2, 3).</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">∫₀² (2x − x²) dx = 4 − 8/3 = 4/3, and ∫₂³ (x² − 2x) dx = 0 − (−4/3) = 4/3.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">Area = 4/3 + 4/3 = 8/3 square units.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>The definite integral is [x³/3 − x²]₀³ = 9 − 9 = 0. However, y = x(x − 2) is negative for 0 &lt; x &lt; 2 and positive for 2 &lt; x &lt; 3. The part below the axis contributes −4/3 to the integral and the part above contributes +4/3, so they cancel. The integral measures signed area. For the geometric area each part is taken as positive: 4/3 + 4/3 = 8/3 square units. So an area must be found by splitting at x = 2.</p></div></div>
+<h3 id="long-answer-question-5-marks">Long answer question (5 marks)</h3>
+<p><strong>Q3.</strong> For a commodity, the demand function is p = 60 − 2x − x² and the supply function is p = 3x + 24, where x is in thousands of units and p in ₹. Find the equilibrium price and quantity, the consumer surplus and the producer surplus. Interpret the results and state the total surplus.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">Equilibrium: 60 − 2x − x² = 3x + 24, so x² + 5x − 36 = 0, (x + 9)(x − 4) = 0, x₀ = 4.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">p₀ = 3(4) + 24 = 36, so p₀x₀ = 144.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">∫₀⁴ (60 − 2x − x²) dx = 240 − 16 − 64/3 = 608/3; CS = 608/3 − 144 = 176/3 ≈ 58.67.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">∫₀⁴ (3x + 24) dx = 24 + 96 = 120; PS = 144 − 120 = 24.</span></li><li class="sv-step"><span class="sv-n">5</span><span class="sv-t">Total surplus = 176/3 + 24 = 248/3 ≈ 82.67.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>At equilibrium, quantity demanded equals quantity supplied, so 60 − 2x − x² = 3x + 24. This gives x² + 5x − 36 = 0, that is (x + 9)(x − 4) = 0. A negative quantity is meaningless, so the equilibrium quantity is x₀ = 4 thousand units and the equilibrium price is p₀ = 3(4) + 24 = ₹36. Consumers therefore spend p₀x₀ = 144.</p><p>Consumer surplus is CS = ∫₀⁴ (60 − 2x − x²) dx − p₀x₀ = [60x − x² − x³/3]₀⁴ − 144 = (240 − 16 − 64/3) − 144 = 608/3 − 144 = 176/3 ≈ 58.67. Producer surplus is PS = p₀x₀ − ∫₀⁴ (3x + 24) dx = 144 − [3x²/2 + 24x]₀⁴ = 144 − (24 + 96) = 24. On a graph, CS is the region under the demand curve and above the line p = 36, and PS is the region under p = 36 and above the supply line, both from x = 0 to x = 4.</p><p>Consumers would have been willing to pay about 58.67 (in ₹ thousand, since x is in thousands) more than they actually paid, while producers receive 24 more than the minimum they would have accepted. The total surplus is 176/3 + 24 = 248/3 ≈ 82.67, which also equals ∫₀⁴ [(60 − 2x − x²) − (3x + 24)] dx, the area between the two curves up to the equilibrium. Here consumers gain more than twice as much as producers from trading at the equilibrium price.</p></div></div>
+<h2 id="practice-questions">Practice questions</h2>
+<ol><li>(1 mark) Find ∫(1/x + eˣ) dx.</li><li>(1 mark) Without integrating, write the value of ∫₋₃³ x⁵ dx and give the reason.</li><li>(2 marks) Find ∫(4x + 3)/(2x² + 3x + 1) dx.</li><li>(2 marks) The marginal revenue is MR = 12 − 6x. Find the total revenue function and the demand function.</li><li>(3 marks) Find ∫dx/(x² − 7x + 10).</li><li>(3 marks) Find ∫(log x)/x² dx.</li><li>(3 marks) Find the area bounded by y = x² + 1, the x-axis and the ordinates x = 0 and x = 3.</li><li>(3 marks) Find the equation of the curve through (0, 1) whose slope at any point is 2e²ˣ + 1.</li><li>(5 marks) Evaluate ∫₀¹ x² eˣ dx.</li><li>(Case-based, 1 + 1 + 2 marks) A shop sells handmade notebooks. Demand is p = 48 − x² and supply is p = x² + 2x + 8 (x in hundreds, p in ₹). (a) Find the equilibrium quantity and price. (b) Find the consumer surplus. (c) Find the producer surplus.</li></ol>
+<h3 id="answers">Answers</h3>
+<ol><li><strong>log|x| + eˣ + C</strong>.</li><li><strong>0</strong>, because x⁵ is an odd function ((−x)⁵ = −x⁵), and by P6 ∫₋ₐᵃ f(x) dx = 0 for odd f.</li><li>The derivative of 2x² + 3x + 1 is 4x + 3, the numerator. So the integral is <strong>log|2x² + 3x + 1| + C</strong>.</li><li>R(x) = 12x − 3x² + k, R(0) = 0 → k = 0. <strong>R(x) = 12x − 3x²</strong>, demand <strong>p = R/x = 12 − 3x</strong>.</li><li>x² − 7x + 10 = (x − 2)(x − 5). 1 = A(x − 5) + B(x − 2): x = 2 gives A = −1/3; x = 5 gives B = 1/3. ∫ = (1/3) log|x − 5| − (1/3) log|x − 2| + C = <strong>(1/3) log|(x − 5)/(x − 2)| + C</strong>.</li><li>First log x, second x⁻² (∫x⁻² dx = −1/x). = log x × (−1/x) − ∫(1/x)(−1/x) dx = −(log x)/x + ∫x⁻² dx = −(log x)/x − 1/x + C = <strong>−(1 + log x)/x + C</strong>.</li><li>The curve is above the axis. A = ∫₀³ (x² + 1) dx = [x³/3 + x]₀³ = 9 + 3 = <strong>12 square units</strong>.</li><li>y = ∫(2e²ˣ + 1) dx = e²ˣ + x + C. At (0, 1): 1 = 1 + 0 + C, so C = 0. Curve: <strong>y = e²ˣ + x</strong>.</li><li>By parts twice: ∫x² eˣ dx = x² eˣ − 2∫x eˣ dx = x² eˣ − 2(x − 1)eˣ = eˣ(x² − 2x + 2). [eˣ(x² − 2x + 2)]₀¹ = e(1 − 2 + 2) − 1 × (0 − 0 + 2) = <strong>e − 2</strong> ≈ 0.718.</li><li>(a) 48 − x² = x² + 2x + 8 → 2x² + 2x − 40 = 0 → x² + x − 20 = 0 → (x + 5)(x − 4) = 0 → <strong>x₀ = 4</strong> (400 notebooks), <strong>p₀ = 48 − 16 = ₹32</strong>; p₀x₀ = 128. (b) CS = ∫₀⁴ (48 − x²) dx − 128 = [48x − x³/3]₀⁴ − 128 = 192 − 64/3 − 128 = <strong>128/3 ≈ 42.67</strong>. (c) ∫₀⁴ (x² + 2x + 8) dx = 64/3 + 16 + 32 = 208/3. PS = 128 − 208/3 = <strong>176/3 ≈ 58.67</strong>.</li></ol>
+    </div></div>
+  </div>
+  <div class="wrap"><aside class="safe" role="note" aria-label="Important: please read"><p class="safe-h">🛡️ Please read before you study</p><ul><li><span aria-hidden="true">📘</span> For study only. These notes are prepared with the help of AI and checked, but they can still contain mistakes. Confirm important facts with your textbook, official sources and teachers. Always check the current CBSE syllabus for your session and follow your NCERT textbook and teachers.</li><li><span aria-hidden="true">🏛️</span> Aarambh is an independent, free library. It is not connected with or approved by CBSE, NCERT, UPSC, NTA, NMC, BCI, any university or any exam board.</li></ul><p class="safe-f">Found an error? <a class="lnk btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Applied%20Mathematics%20%2F%20Chapter%205%20Integration%20and%20its%20Applications.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a> · Read the full <a href="../../../terms/">Terms of use and disclaimer</a>.</p></aside></div>
+  <div class="wrap ch-end">
+    <button class="btn ch-done" type="button" data-done data-key="c12-applied-mathematics/integration-and-its-applications" data-subj="c12-applied-mathematics" data-title="Integration and its Applications" data-sub="Class 12 Applied Mathematics">✓ Mark this chapter as done</button>
+    <p class="ch-report">Spotted an error in this chapter? <a class="lnk btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Applied%20Mathematics%20%2F%20Chapter%205%20Integration%20and%20its%20Applications.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a> and it will be checked and fixed.</p>
+  </div>
+  <div class="wrap"><nav class="pn" aria-label="Chapters"><a class="pn-prev" href="../../../subjects/c12-applied-mathematics/differentiation-and-its-applications/"><span>Chapter 4</span>Differentiation and its Applications</a><a class="pn-next" href="../../../subjects/c12-applied-mathematics/differential-equations-and-modelling/"><span>Chapter 6</span>Differential Equations and Modelling</a></nav></div>
+</article>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p class="foot-name">Aarambh</p>
+    <p>Notes for school, UPSC, law, MBBS and personality development. Free to read, download and share for study.</p>
+    <p class="foot-links"><a href="../../../about/">About</a><a href="../../../privacy/">Privacy policy</a><a href="../../../terms/">Terms and disclaimer</a><a href="../../../feedback/">Feedback</a></p>
+    <p class="foot-small">Aarambh is an independent study resource. It is not affiliated with the Union Public Service Commission (UPSC), any government body, or any university.</p>
+    <p class="foot-small">Notes are prepared for exam revision. Check figures, dates and sections against your standard textbooks and the current syllabus before relying on them. MBBS notes are for exam study, not medical advice.</p>
+  </div>
+</footer>
+<script src="../../../assets/site.js?v=da087dc71c" defer></script>
+<script src="../../../assets/quiz.js?v=da087dc71c" defer></script>
+<script src="../../../assets/anim.js?v=da087dc71c" defer></script>
+<script src="../../../assets/level.js?v=da087dc71c" defer></script>
+<script src="../../../assets/solve.js?v=da087dc71c" defer></script>
+<script src="../../../assets/progress.js?v=da087dc71c" defer></script>
+<script src="../../../assets/ticker.js?v=da087dc71c" defer></script>
+<script src="../../../assets/mindmap.js?v=da087dc71c" defer></script>
+<script src="../../../assets/scenes.js?v=da087dc71c" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="260" fill="#fff"/>
+<text x="280" y="18" text-anchor="middle" font-weight="bold">Straight-line depreciation: book value falls by ₹30,000 a year</text>
+<line x1="70" y1="220" x2="495" y2="220" stroke="#333"/>
+<line x1="70" y1="220" x2="70" y2="28" stroke="#333"/>
+<line x1="70.0" y1="220" x2="70.0" y2="225" stroke="#333"/><text x="70.0" y="240" text-anchor="middle" font-size="12">0</text>
+<line x1="122.5" y1="220" x2="122.5" y2="225" stroke="#333"/><text x="122.5" y="240" text-anchor="middle" font-size="12">1</text>
+<line x1="175.0" y1="220" x2="175.0" y2="225" stroke="#333"/><text x="175.0" y="240" text-anchor="middle" font-size="12">2</text>
+<line x1="227.5" y1="220" x2="227.5" y2="225" stroke="#333"/><text x="227.5" y="240" text-anchor="middle" font-size="12">3</text>
+<line x1="280.0" y1="220" x2="280.0" y2="225" stroke="#333"/><text x="280.0" y="240" text-anchor="middle" font-size="12">4</text>
+<line x1="332.5" y1="220" x2="332.5" y2="225" stroke="#333"/><text x="332.5" y="240" text-anchor="middle" font-size="12">5</text>
+<line x1="385.0" y1="220" x2="385.0" y2="225" stroke="#333"/><text x="385.0" y="240" text-anchor="middle" font-size="12">6</text>
+<line x1="437.5" y1="220" x2="437.5" y2="225" stroke="#333"/><text x="437.5" y="240" text-anchor="middle" font-size="12">7</text>
+<line x1="490.0" y1="220" x2="490.0" y2="225" stroke="#333"/><text x="490.0" y="240" text-anchor="middle" font-size="12">8</text>
+<line x1="65" y1="220.0" x2="70" y2="220.0" stroke="#333"/><text x="60" y="224.0" text-anchor="end" font-size="12">0</text>
+<line x1="65" y1="186.1" x2="70" y2="186.1" stroke="#333"/><text x="60" y="190.1" text-anchor="end" font-size="12">50k</text>
+<line x1="65" y1="152.1" x2="70" y2="152.1" stroke="#333"/><text x="60" y="156.1" text-anchor="end" font-size="12">100k</text>
+<line x1="65" y1="118.2" x2="70" y2="118.2" stroke="#333"/><text x="60" y="122.2" text-anchor="end" font-size="12">150k</text>
+<line x1="65" y1="84.3" x2="70" y2="84.3" stroke="#333"/><text x="60" y="88.3" text-anchor="end" font-size="12">200k</text>
+<line x1="65" y1="50.4" x2="70" y2="50.4" stroke="#333"/><text x="60" y="54.4" text-anchor="end" font-size="12">250k</text>
+<line x1="70" y1="206.4" x2="495" y2="206.4" stroke="#c62828" stroke-dasharray="5,4"/>
+<text x="300" y="200.4" fill="#c62828" font-size="12">Scrap value ₹20,000</text>
+<polyline points="70.0,43.6 122.5,63.9 175.0,84.3 227.5,104.6 280.0,125.0 332.5,145.4 385.0,165.7 437.5,186.1 490.0,206.4" fill="none" stroke="#1565c0" stroke-width="2.5"/>
+<circle cx="70.0" cy="43.6" r="3.5" fill="#1565c0"/>
+<circle cx="122.5" cy="63.9" r="3.5" fill="#1565c0"/>
+<circle cx="175.0" cy="84.3" r="3.5" fill="#1565c0"/>
+<circle cx="227.5" cy="104.6" r="3.5" fill="#1565c0"/>
+<circle cx="280.0" cy="125.0" r="3.5" fill="#1565c0"/>
+<circle cx="332.5" cy="145.4" r="3.5" fill="#1565c0"/>
+<circle cx="385.0" cy="165.7" r="3.5" fill="#1565c0"/>
+<circle cx="437.5" cy="186.1" r="3.5" fill="#1565c0"/>
+<circle cx="490.0" cy="206.4" r="3.5" fill="#1565c0"/>
+<text x="78.0" y="37.6" font-size="12" fill="#1565c0">Cost ₹2,60,000</text>
+<text x="282" y="256" text-anchor="middle" font-size="12">Years</text>
+<text x="16" y="124" font-size="12" transform="rotate(-90 16 124)" text-anchor="middle">Book value (₹)</text>
+</svg>

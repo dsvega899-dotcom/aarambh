@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-palette="saffron">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://docs.google.com; frame-src 'none'; worker-src 'self'; manifest-src 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Determinants, Inverse of a Matrix and Simultaneous Equations · Class 12 Applied Mathematics · Aarambh</title>
+<meta name="description" content="Determinants of order 1, 2 and 3, minors and cofactors, properties, adjoint and inverse of a matrix, and solving linear equations by the matrix method and Crame">
+<link rel="canonical" href="https://dsvega899-dotcom.github.io/aarambh/subjects/c12-applied-mathematics/determinants-inverse-and-simultaneous-equations/">
+<meta property="og:site_name" content="Aarambh">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Determinants, Inverse of a Matrix and Simultaneous Equations · Class 12 Applied Mathematics">
+<meta property="og:description" content="Determinants of order 1, 2 and 3, minors and cofactors, properties, adjoint and inverse of a matrix, and solving linear equations by the matrix method and Crame">
+<meta property="og:url" content="https://dsvega899-dotcom.github.io/aarambh/subjects/c12-applied-mathematics/determinants-inverse-and-simultaneous-equations/">
+<meta property="og:image" content="https://dsvega899-dotcom.github.io/aarambh/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aarambh: free UPSC and college notes">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://dsvega899-dotcom.github.io/aarambh/assets/og.png">
+<meta name="theme-color" content="#060a14">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../../assets/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Aarambh">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="../../../assets/site.css?v=da087dc71c">
+<script src="../../../assets/boot.js?v=da087dc71c"></script>
+</head>
+<body class="is-entry is-chapter" data-root="../../../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <a class="mark" href="../../../" title="Go to the Aarambh home page" aria-label="Aarambh home"><span class="mark-glyph" aria-hidden="true">आ</span><span class="mark-name">Aarambh</span></a>
+  <nav class="topnav" aria-label="Main">
+    <button type="button" class="lvl-chip" data-open-level aria-label="Change what you are studying"><span data-lvl-label>📚 Choose level</span> ▾</button>
+    <a href="../../../departments/" data-nav="departments">Departments</a>
+    <a href="../../../boards/" data-nav="boards">🎯 Boards</a>
+    <a href="../../../pyq/" data-nav="pyq">PYQs</a>
+    <a href="../../../my-study/" data-nav="mystudy">📌 My study</a>
+    <a href="../../../search/?kind=question" data-nav="questions">Questions</a>
+    <a href="../../../quiz/" data-nav="quiz">Quiz</a>
+    <a href="../../../search/" data-nav="search">Search</a>
+    <a href="../../../feedback/" data-nav="feedback">Feedback</a>
+    <a href="../../../notices/" data-nav="notices" class="bell" aria-label="Notifications"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="bell-n" data-bell hidden></span></a>
+    <button class="install-btn" type="button" data-install hidden>Install app</button>
+  </nav>
+</header>
+<div class="ticker" data-ticker role="region" aria-label="Today's news and updates"><span class="tk-badge"><i></i>TODAY</span><div class="tk-view"><div class="tk-track" data-tk-track><a class="tk-item tk-soon" data-until="2026-12-31" href="../../../subjects/c12-applied-mathematics/"><span class="tk-ico">🔜</span>Writing now: Class 12 Applied Mathematics · 11 chapters live · new chapters every few hours</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2026-12-31" href="../../../subjects/c12-chemistry/"><span class="tk-ico">🆕</span>Complete: Class 12 Chemistry · all 10 chapters live</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2026-12-31" href="../../../subjects/c12-maths/"><span class="tk-ico">🆕</span>Complete: Class 12 Mathematics · all 13 chapters live</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2026-12-31" href="../../../subjects/c12-biology/"><span class="tk-ico">🆕</span>Complete: Class 12 Biology · all 13 chapters live</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-03" href="../../../subjects/c12-business-studies/"><span class="tk-ico">🆕</span>New: Class 12 Business Studies complete · 12 chapters, every NCERT exercise solved, 32 diagrams, video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-03" href="../../../subjects/c12-accountancy/"><span class="tk-ico">🆕</span>New: Class 12 Accountancy complete · 10 chapters, every NCERT exercise solved, video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-03" href="../../../school/"><span class="tk-ico">🆕</span>New: Class 12 Biology and Mathematics complete · every NCERT exercise solved, 130 diagrams, video solutions + board practice papers</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-07" href="https://consortiumofnlus.ac.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CLAT 2027: UG counselling is on hold by Delhi High Court order · next hearing on 7 January · follow updates on the Consortium site</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-14" href="https://upsc.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>UPSC Civil Services 2027 notification on 13 January 2027 · Prelims on 23 May 2027</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-21" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE boards from 16 Feb 2027 · Class 10: Maths 17 Feb, Science 22 Feb, Social Science 8 Mar · Class 12: Physics 16 Feb, Chemistry 27 Feb, Maths 9 Mar</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-10" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE Class 10 and 12 practical exams start 1 January 2027 in regular schools · check your date with your school</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-20" href="https://jeemain.nta.nic.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>JEE Main 2027 Session 1 on 20–24 and 28 January · exam city slip due on 30 December on the NTA JEE Main site</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-28" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE Class 9 and 11 registration is open · schools register students by 1 February 2027 (fee ₹320) · check your details with your school</a><span class="tk-sep">◆</span><span class="tk-item tk-soon" data-until="2027-03-31"><span class="tk-ico">🔜</span>हिंदी संस्करण जल्द आ रहा है · Hindi version coming soon for School and UPSC</span><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-03-31" href="../../../departments/"><span class="tk-ico">🔜</span>New subjects with full chapters come every few hours on weekdays</a><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-01-31" href="../../../departments/"><span class="tk-ico">🔜</span>Coming: Class 12 by mid-Jan · Class 10 by end-Jan · Class 9 and 11 by mid-Feb · UPSC by mid-March · Law and MBBS by end-April</a><span class="tk-sep">◆</span></div></div><button type="button" class="tk-x" data-tk-x aria-label="Hide the news strip for today">✕</button></div>
+<main id="main">
+<article class="entry entry--note chapter" style="--c:#364fc7">
+  <div class="wrap entry-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a><span>/</span><a href="../../../subjects/c12-applied-mathematics/">Class 12 Applied Mathematics</a><span>/</span><span>Chapter 3</span></nav>
+    <p class="eyebrow"><span class="kind">Chapter 3 of 11</span> · Class 12 · CBSE</p>
+    <h1>Determinants, Inverse of a Matrix and Simultaneous Equations</h1>
+    <p class="entry-meta"><span class="rt">60 min read</span> · Notes, diagrams and practice questions</p>
+    <div class="entry-actions">
+      <button class="btn" type="button" data-print>⬇ Download this chapter (PDF)</button>
+      <a class="btn btn--quiet" href="../../../subjects/c12-applied-mathematics/all/">⬇ Whole subject (PDF)</a>
+      <button class="btn btn--quiet" type="button" data-save data-key="c12-applied-mathematics/determinants-inverse-and-simultaneous-equations" data-title="Determinants, Inverse of a Matrix and Simultaneous Equations" data-sub="Class 12 Applied Mathematics">☆ Save</button>
+      <button class="btn btn--quiet" type="button" data-share>Copy link</button>
+      <a class="btn btn--quiet btn--wa" href="https://wa.me/?text=Determinants%2C%20Inverse%20of%20a%20Matrix%20and%20Simultaneous%20Equations%20%28Class%2012%20Applied%20Mathematics%29%3A%20free%20notes%20on%20Aarambh%20https%3A%2F%2Fdsvega899-dotcom.github.io%2Faarambh%2Fsubjects%2Fc12-applied-mathematics%2Fdeterminants-inverse-and-simultaneous-equations%2F" target="_blank" rel="noopener noreferrer">🟢 Share on WhatsApp</a>
+      <a class="btn btn--quiet btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Applied%20Mathematics%20%2F%20Chapter%203%20Determinants%2C%20Inverse%20of%20a%20Matrix%20and%20Simultaneous%20Equations.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a>
+    </div>
+  </div>
+  <div class="wrap entry-grid">
+    <nav class="toc" aria-label="In this chapter"><p>In this chapter</p><ol><li class="toc-2"><a href="#chapter-coverage">Chapter coverage</a></li><li class="toc-2"><a href="#3-1-determinant-of-a-square-matrix">3.1 Determinant of a square matrix</a></li><li class="toc-2"><a href="#3-2-minors-and-cofactors">3.2 Minors and cofactors</a></li><li class="toc-2"><a href="#3-3-singular-and-non-singular-matrices">3.3 Singular and non-singular matrices</a></li><li class="toc-2"><a href="#3-4-properties-of-determinants">3.4 Properties of determinants</a></li><li class="toc-2"><a href="#3-5-inverse-of-a-matrix">3.5 Inverse of a matrix</a></li><li class="toc-2"><a href="#3-6-solving-simultaneous-linear-equations-the-matrix-method">3.6 Solving simultaneous linear equations: the matrix method</a></li><li class="toc-2"><a href="#3-7-cramer-s-rule">3.7 Cramer&#x27;s rule</a></li><li class="toc-2"><a href="#3-8-real-life-problems">3.8 Real-life problems</a></li><li class="toc-2"><a href="#summary">Summary</a></li><li class="toc-2"><a href="#key-formulas">Key formulas</a></li><li class="toc-2"><a href="#common-mistakes">Common mistakes</a></li><li class="toc-2"><a href="#exercise-solutions">Exercise solutions</a></li><li class="toc-2"><a href="#think-deeper-short-and-long-answers">Think deeper: short and long answers</a></li><li class="toc-2"><a href="#practice-questions">Practice questions</a></li></ol></nav>
+    <div class="sheet"><div class="prose">
+<h2 id="chapter-coverage">Chapter coverage</h2>
+<p>Every topic of the CBSE 2026-27 syllabus for this unit (Applied Mathematics, code 241), in syllabus order:</p>
+<ul><li>✅ 3.1 Determinant of a square matrix · order 1, 2 and 3, expansion along any row or column (CBSE syllabus 2.4)</li><li>✅ 3.2 Minors and cofactors · expansion by cofactors, the &quot;alien cofactor&quot; result (CBSE syllabus 2.4)</li><li>✅ 3.3 Singular and non-singular matrices (CBSE syllabus 2.4)</li><li>✅ 3.4 Properties of determinants · |A′| = |A|, |kA| = kⁿ|A|, |AB| = |A||B|, simple properties used for evaluation (CBSE syllabus 2.4)</li><li>✅ 3.5 Inverse of a matrix · definition, uniqueness, adjoint, A(adj A) = (adj A)A = |A|I, A⁻¹ = adj A/|A|, properties (AB)⁻¹, (A⁻¹)⁻¹, (A′)⁻¹, inverse of 2×2 and 3×3 matrices (CBSE syllabus 2.5)</li><li>✅ 3.6 Solving simultaneous linear equations by the matrix method · X = A⁻¹B, consistency and inconsistency (CBSE syllabus 2.6)</li><li>✅ 3.7 Cramer&#x27;s rule · D, D₁, D₂, D₃ and the cases D ≠ 0, D = 0 (CBSE syllabus 2.6)</li><li>✅ 3.8 Real-life problems · investment, prices, awards, production and sales (CBSE syllabus 2.6)</li><li>✅ Worked exercises with full solutions</li></ul>
+<blockquote><p><strong>CBSE 2026-27:</strong> Unit II Algebra carries 10 marks in all (this chapter together with Chapter 2, Matrices). Determinants are needed only up to order 3. Systems of equations are non-homogeneous (constants not all zero) and have at most three variables. Questions are usually: evaluate a determinant, find a cofactor or adjoint, find an inverse, solve a system by matrix method or Cramer&#x27;s rule, or set up and solve a word problem.</p></blockquote>
+<h2 id="3-1-determinant-of-a-square-matrix">3.1 Determinant of a square matrix</h2>
+<h3 id="3-1-1-what-is-a-determinant">3.1.1 What is a determinant?</h3>
+<p>To every <strong>square matrix</strong> A we attach a single number called its <strong>determinant</strong>, written <strong>|A|</strong>, <strong>det A</strong> or <strong>Δ</strong>. Only square matrices have determinants; a 2×3 matrix has none.</p>
+<p>The determinant tells us at once whether a system of equations has a unique solution and whether a matrix has an inverse. That is why it matters in business problems: if the determinant of the coefficient matrix is zero, the data do not fix the unknowns (prices, amounts, quantities) uniquely.</p>
+<p>Notation: the matrix is written with square brackets, the determinant with vertical bars. In this chapter a matrix is written row by row, rows separated by semicolons:</p>
+<ul><li>matrix A = [2 3; 1 4] (row 1 is 2, 3; row 2 is 1, 4)</li><li>its determinant |A| = |2 3; 1 4|</li></ul>
+<p>Note: |A| is a number, not a matrix, and the bars do <strong>not</strong> mean &quot;absolute value&quot;. A determinant can be negative.</p>
+<h3 id="3-1-2-determinant-of-order-1">3.1.2 Determinant of order 1</h3>
+<p>If A = [a] (a 1×1 matrix), then |A| = a.</p>
+<p><strong>Example 1.</strong> |5| = 5 and |−3| = −3 (not 3; the bars are not modulus here).</p>
+<h3 id="3-1-3-determinant-of-order-2">3.1.3 Determinant of order 2</h3>
+<p>If A = [a₁₁ a₁₂; a₂₁ a₂₂], then</p>
+<p><strong>|A| = a₁₁a₂₂ − a₁₂a₂₁</strong></p>
+<p>that is, (product of the leading diagonal) minus (product of the other diagonal).</p>
+<p><strong>Example 2.</strong> Evaluate |3 −2; 4 5|.</p>
+<p>Solution: = 3 × 5 − (−2) × 4 = 15 + 8 = <strong>23</strong>.</p>
+<p><strong>Example 3.</strong> Evaluate |x x+1; x−1 x|.</p>
+<p>Solution: = x·x − (x + 1)(x − 1) = x² − (x² − 1) = <strong>1</strong>. (The answer does not depend on x.)</p>
+<p><strong>Example 4.</strong> Find x if |x 2; 3 x| = |4 2; 3 1|.</p>
+<p>Solution: LHS = x² − 6. RHS = 4 − 6 = −2.</p>
+<p>So x² − 6 = −2, x² = 4, <strong>x = ±2</strong>.</p>
+<h3 id="3-1-4-determinant-of-order-3-expansion-along-a-row-or-column">3.1.4 Determinant of order 3: expansion along a row or column</h3>
+<p>For A = [a₁₁ a₁₂ a₁₃; a₂₁ a₂₂ a₂₃; a₃₁ a₃₂ a₃₃], expanding along <strong>row 1</strong>:</p>
+<p>|A| = a₁₁ |a₂₂ a₂₃; a₃₂ a₃₃| − a₁₂ |a₂₁ a₂₃; a₃₁ a₃₃| + a₁₃ |a₂₁ a₂₂; a₃₁ a₃₂|</p>
+<p>Each element of the row is multiplied by the 2×2 determinant left after deleting its row and column, with signs <strong>+, −, +</strong>.</p>
+<p>The same determinant can be expanded along <strong>any row or any column</strong>; the answer is always the same. The sign attached to the element in row i, column j is (−1)ⁱ⁺ʲ, which gives the <strong>sign chart</strong>:</p>
+<div class="table"><table><thead><tr><th></th><th>C₁</th><th>C₂</th><th>C₃</th></tr></thead><tbody><tr><td>R₁</td><td>+</td><td>−</td><td>+</td></tr><tr><td>R₂</td><td>−</td><td>+</td><td>−</td></tr><tr><td>R₃</td><td>+</td><td>−</td><td>+</td></tr></tbody></table></div>
+<p><strong>Tip:</strong> expand along the row or column with the most zeros, since a zero element contributes nothing.</p>
+<p><strong>Example 5.</strong> Evaluate Δ = |2 3 −1; 1 0 4; 3 −2 5| along R₁.</p>
+<p>Solution:</p>
+<p>Δ = 2 |0 4; −2 5| − 3 |1 4; 3 5| + (−1) |1 0; 3 −2|</p>
+<p>= 2(0 + 8) − 3(5 − 12) − 1(−2 − 0)</p>
+<p>= 16 + 21 + 2 = <strong>39</strong>.</p>
+<p><strong>Example 6.</strong> Evaluate the same determinant along C₂ and confirm.</p>
+<p>Solution: C₂ has elements 3, 0, −2 with signs −, +, −.</p>
+<p>Δ = −3 |1 4; 3 5| + 0 − (−2) |2 −1; 1 4|</p>
+<p>= −3(5 − 12) + 2(8 + 1) = 21 + 18 = <strong>39</strong>. Same answer, with less work because of the zero.</p>
+<p><strong>Example 7.</strong> Find x if |1 2 x; 2 1 3; 0 1 2| = 1.</p>
+<p>Solution: Expand along R₁:</p>
+<p>1(1·2 − 3·1) − 2(2·2 − 3·0) + x(2·1 − 1·0) = −1 − 8 + 2x = 2x − 9.</p>
+<p>So 2x − 9 = 1, giving <strong>x = 5</strong>.</p>
+<h2 id="3-2-minors-and-cofactors">3.2 Minors and cofactors</h2>
+<h3 id="3-2-1-definitions">3.2.1 Definitions</h3>
+<ul><li>The <strong>minor</strong> Mᵢⱼ of the element aᵢⱼ is the determinant left after deleting row i and column j.</li><li>The <strong>cofactor</strong> Aᵢⱼ of aᵢⱼ is <strong>Aᵢⱼ = (−1)ⁱ⁺ʲ Mᵢⱼ</strong>. So the cofactor equals the minor when i + j is even and is the negative of the minor when i + j is odd (use the sign chart).</li></ul>
+<p>For a 2×2 matrix, the minor of each element is just the single element diagonally opposite.</p>
+<h3 id="3-2-2-two-key-results">3.2.2 Two key results</h3>
+<ol><li><strong>Expansion by cofactors.</strong> The sum of products of the elements of any row (or column) with <strong>their own</strong> cofactors equals |A|:</li></ol>
+<p>|A| = a₁₁A₁₁ + a₁₂A₁₂ + a₁₃A₁₃ = a₁₁A₁₁ + a₂₁A₂₁ + a₃₁A₃₁ (and so on for any row or column).</p>
+<ol><li><strong>Alien cofactors.</strong> The sum of products of the elements of one row (or column) with the cofactors of a <strong>different</strong> row (or column) is <strong>zero</strong>: a₁₁A₂₁ + a₁₂A₂₂ + a₁₃A₂₃ = 0. Reason: this sum is the expansion of a determinant whose row 2 has been replaced by a copy of row 1. A determinant with two equal rows is 0 (Section 3.4).</li></ol>
+<p>These two results are exactly what make the adjoint method for the inverse work (Section 3.5).</p>
+<p><strong>Example 8.</strong> Find the minors and cofactors of A = [4 −3; 2 7] and verify |A| = a₁₁A₁₁ + a₁₂A₁₂.</p>
+<p>Solution:</p>
+<p>M₁₁ = 7, M₁₂ = 2, M₂₁ = −3, M₂₂ = 4.</p>
+<p>A₁₁ = +7, A₁₂ = −2, A₂₁ = −(−3) = 3, A₂₂ = +4.</p>
+<p>a₁₁A₁₁ + a₁₂A₁₂ = 4(7) + (−3)(−2) = 28 + 6 = 34. Directly, |A| = 28 − (−6) = 34. ✔</p>
+<p><strong>Example 9.</strong> (In the table, det[…] means the determinant |…|.) For A = [1 2 3; 0 4 5; 1 0 6], find all minors and cofactors. Hence find |A| along R₁ and along C₁, and check the alien-cofactor result for R₁ with the cofactors of R₂.</p>
+<p>Solution:</p>
+<div class="table"><table><thead><tr><th>Element</th><th>Minor (det of what is left)</th><th>Cofactor</th></tr></thead><tbody><tr><td>a₁₁ = 1</td><td>M₁₁ = det[4 5; 0 6] = 24</td><td>A₁₁ = 24</td></tr><tr><td>a₁₂ = 2</td><td>M₁₂ = det[0 5; 1 6] = −5</td><td>A₁₂ = 5</td></tr><tr><td>a₁₃ = 3</td><td>M₁₃ = det[0 4; 1 0] = −4</td><td>A₁₃ = −4</td></tr><tr><td>a₂₁ = 0</td><td>M₂₁ = det[2 3; 0 6] = 12</td><td>A₂₁ = −12</td></tr><tr><td>a₂₂ = 4</td><td>M₂₂ = det[1 3; 1 6] = 3</td><td>A₂₂ = 3</td></tr><tr><td>a₂₃ = 5</td><td>M₂₃ = det[1 2; 1 0] = −2</td><td>A₂₃ = 2</td></tr><tr><td>a₃₁ = 1</td><td>M₃₁ = det[2 3; 4 5] = −2</td><td>A₃₁ = −2</td></tr><tr><td>a₃₂ = 0</td><td>M₃₂ = det[1 3; 0 5] = 5</td><td>A₃₂ = −5</td></tr><tr><td>a₃₃ = 6</td><td>M₃₃ = det[1 2; 0 4] = 4</td><td>A₃₃ = 4</td></tr></tbody></table></div>
+<p>Along R₁: |A| = 1(24) + 2(5) + 3(−4) = 24 + 10 − 12 = <strong>22</strong>.</p>
+<p>Along C₁: |A| = 1(24) + 0(−12) + 1(−2) = <strong>22</strong>. ✔</p>
+<p>Alien cofactors: a₁₁A₂₁ + a₁₂A₂₂ + a₁₃A₂₃ = 1(−12) + 2(3) + 3(2) = −12 + 6 + 6 = <strong>0</strong>. ✔</p>
+<p><strong>Example 10.</strong> Using cofactors, find |A| for A = [2 3 −1; 1 0 4; 3 −2 5] along R₂.</p>
+<p>Solution: A₂₁ = −|3 −1; −2 5| = −(15 − 2) = −13; A₂₂ = +|2 −1; 3 5| = 10 + 3 = 13; A₂₃ = −|2 3; 3 −2| = −(−4 − 9) = 13.</p>
+<p>|A| = 1(−13) + 0(13) + 4(13) = −13 + 52 = <strong>39</strong> (matches Example 5).</p>
+<h2 id="3-3-singular-and-non-singular-matrices">3.3 Singular and non-singular matrices</h2>
+<p>A square matrix A is called</p>
+<ul><li><strong>singular</strong> if |A| = 0,</li><li><strong>non-singular</strong> if |A| ≠ 0.</li></ul>
+<p>This classification is the heart of the chapter: only non-singular matrices have inverses, and only a system with a non-singular coefficient matrix has a unique solution.</p>
+<p><strong>Example 11.</strong> Is A = [2 4; 3 6] singular?</p>
+<p>Solution: |A| = 12 − 12 = 0. So A is <strong>singular</strong>. (Notice row 2 is 1.5 times row 1.)</p>
+<p><strong>Example 12.</strong> Find k if [k 3; 4 6] is singular.</p>
+<p>Solution: 6k − 12 = 0, so <strong>k = 2</strong>.</p>
+<p><strong>Example 13.</strong> For what value of x is A = [1 2 3; 4 5 6; 7 8 x] singular?</p>
+<p>Solution: Expand along R₁:</p>
+<p>|A| = 1(5x − 48) − 2(4x − 42) + 3(32 − 35) = 5x − 48 − 8x + 84 − 9 = 27 − 3x.</p>
+<p>Singular means 27 − 3x = 0, so <strong>x = 9</strong>. For every other x, A is non-singular.</p>
+<h2 id="3-4-properties-of-determinants">3.4 Properties of determinants</h2>
+<p>These properties let us evaluate determinants quickly, often without full expansion. They hold for determinants of any order; we state them for rows, and each holds equally for columns (because of Property 1). Notation for operations: Rᵢ ↔ Rⱼ (interchange), Rᵢ → kRᵢ (multiply), Rᵢ → Rᵢ + kRⱼ (add a multiple of another row); similarly with C for columns.</p>
+<h3 id="3-4-1-the-three-syllabus-results">3.4.1 The three syllabus results</h3>
+<p><strong>Property 1: |A′| = |A|.</strong> A matrix and its transpose have the same determinant.</p>
+<p>For 2×2: |a b; c d| = ad − bc and |a c; b d| = ad − cb, which are equal. In general, expanding |A| along row 1 gives the same terms as expanding |A′| along column 1.</p>
+<p><strong>Property 2: |kA| = kⁿ|A| for an n×n matrix A.</strong></p>
+<p>Reason: kA multiplies <strong>every</strong> element by k, so each of the n rows is multiplied by k. Multiplying one row by k multiplies the determinant by k (Property 6 below), so n rows give kⁿ.</p>
+<p>For 2×2: |kA| = k²|A|; for 3×3: |kA| = k³|A|. A common mistake is to write k|A|.</p>
+<p><strong>Property 3: |AB| = |A||B|</strong> for square matrices A, B of the same order.</p>
+<p>Consequences: |A²| = |A|², |Aⁿ| = |A|ⁿ, and |AB| = |BA| even though AB ≠ BA in general.</p>
+<p><strong>Example 14.</strong> Verify |AB| = |A||B| for A = [1 2; 3 −1], B = [2 0; 1 3].</p>
+<p>Solution: |A| = −1 − 6 = −7, |B| = 6 − 0 = 6, so |A||B| = −42.</p>
+<p>AB = [1·2 + 2·1, 1·0 + 2·3; 3·2 + (−1)·1, 3·0 + (−1)·3] = [4 6; 5 −3].</p>
+<p>|AB| = −12 − 30 = −42. ✔</p>
+<p><strong>Example 15.</strong> A is a 3×3 matrix with |A| = 4. Find |2A|, |−A|, |3A′| and |A²|.</p>
+<p>Solution (n = 3):</p>
+<p>|2A| = 2³ × 4 = <strong>32</strong>; |−A| = (−1)³ × 4 = <strong>−4</strong>; |3A′| = 3³|A′| = 27 × 4 = <strong>108</strong>; |A²| = |A|² = <strong>16</strong>.</p>
+<h3 id="3-4-2-simple-properties-used-for-evaluation">3.4.2 Simple properties used for evaluation</h3>
+<p><strong>Property 4 (interchange).</strong> Interchanging two rows (or columns) changes the sign of the determinant.</p>
+<p>Example: |1 2; 3 4| = −2, while |3 4; 1 2| = 6 − 4 = 2.</p>
+<p><strong>Property 5 (identical or proportional rows).</strong> If two rows (or columns) are identical, the determinant is 0. More generally, if one row is a multiple of another, the determinant is 0.</p>
+<p>Reason: swapping the two identical rows leaves the determinant unchanged but Property 4 says it changes sign, so Δ = −Δ, giving Δ = 0.</p>
+<p><strong>Property 6 (common factor).</strong> If every element of one row (or column) is multiplied by k, the determinant is multiplied by k. Equivalently, a common factor of a row can be taken outside.</p>
+<p>Example: |6 9; 2 5| = 3|2 3; 2 5| = 3(10 − 6) = 12. Check: 30 − 18 = 12. ✔</p>
+<p><strong>Property 7 (zero row).</strong> If every element of a row (or column) is 0, the determinant is 0.</p>
+<p><strong>Property 8 (splitting a row).</strong> If each element of a row is a sum of two terms, the determinant splits into a sum of two determinants:</p>
+<p>|a+p b+q; c d| = |a b; c d| + |p q; c d|.</p>
+<p><strong>Property 9 (row operation Rᵢ → Rᵢ + kRⱼ).</strong> Adding a multiple of one row to another row does <strong>not</strong> change the determinant. (By Property 8 it adds k times a determinant with two equal rows, which is 0.) This is the most useful property for creating zeros.</p>
+<p><strong>Property 10 (triangular matrices).</strong> The determinant of a diagonal or triangular matrix is the product of its diagonal elements.</p>
+<p>Example: |2 5 7; 0 3 −1; 0 0 4| = 2 × 3 × 4 = 24 (expand along C₁ repeatedly).</p>
+<p><strong>Example 16.</strong> Evaluate |102 18 36; 1 3 4; 17 3 6|.</p>
+<p>Solution: Row 1 = 6 × Row 3 (6 × 17 = 102, 6 × 3 = 18, 6 × 6 = 36). Proportional rows, so Δ = <strong>0</strong>.</p>
+<p><strong>Example 17.</strong> Evaluate |21 22 23; 24 25 26; 27 28 29|.</p>
+<p>Solution: C₂ → C₂ − C₁ and C₃ → C₃ − C₁:</p>
+<p>Δ = |21 1 2; 24 1 2; 27 1 2|. Now C₃ = 2C₂, so Δ = <strong>0</strong>.</p>
+<p><strong>Example 18.</strong> Evaluate |1 2 3; 2 5 7; 3 7 11| using row operations.</p>
+<p>Solution: R₂ → R₂ − 2R₁ and R₃ → R₃ − 3R₁ (determinant unchanged):</p>
+<p>Δ = |1 2 3; 0 1 1; 0 1 2|. Expand along C₁: Δ = 1 × (1·2 − 1·1) = <strong>1</strong>.</p>
+<p><strong>Example 19.</strong> Show that |1 a b+c; 1 b c+a; 1 c a+b| = 0.</p>
+<p>Solution: C₃ → C₃ + C₂. The new third column is a+b+c in every row:</p>
+<p>Δ = |1 a a+b+c; 1 b a+b+c; 1 c a+b+c| = (a+b+c) |1 a 1; 1 b 1; 1 c 1| (common factor from C₃).</p>
+<p>Now C₁ and C₃ are identical, so Δ = 0. ∎</p>
+<p><strong>Example 20.</strong> Prove that |1 1 1; a b c; a² b² c²| = (a − b)(b − c)(c − a).</p>
+<p>Solution: C₂ → C₂ − C₁, C₃ → C₃ − C₁:</p>
+<p>Δ = |1 0 0; a b−a c−a; a² b²−a² c²−a²|.</p>
+<p>Take (b − a) from C₂ and (c − a) from C₃ (since b² − a² = (b − a)(b + a)):</p>
+<p>Δ = (b − a)(c − a) |1 0 0; a 1 1; a² b+a c+a|.</p>
+<p>Expand along R₁: Δ = (b − a)(c − a)[(c + a) − (b + a)] = (b − a)(c − a)(c − b).</p>
+<p>Since (b − a)(c − b) = (a − b)(b − c), Δ = (a − b)(b − c)(c − a). ∎</p>
+<h2 id="3-5-inverse-of-a-matrix">3.5 Inverse of a matrix</h2>
+<h3 id="3-5-1-definition">3.5.1 Definition</h3>
+<p>Let A be a square matrix of order n. If there is a square matrix B of the same order such that</p>
+<p><strong>AB = BA = I</strong> (I is the identity matrix of order n),</p>
+<p>then B is called the <strong>inverse</strong> of A, written <strong>A⁻¹</strong>, and A is said to be <strong>invertible</strong>. A and B are inverses of each other.</p>
+<p>Only square matrices can have inverses, and even then only non-singular ones (proved below). Note that A⁻¹ does <strong>not</strong> mean 1/A; division by a matrix is not defined.</p>
+<h3 id="3-5-2-uniqueness-of-the-inverse">3.5.2 Uniqueness of the inverse</h3>
+<p><strong>Theorem.</strong> A square matrix has at most one inverse.</p>
+<p>Proof: Suppose B and C are both inverses of A, so AB = BA = I and AC = CA = I. Then</p>
+<p>B = BI = B(AC) = (BA)C = IC = C.</p>
+<p>So B = C; the inverse, when it exists, is unique. ∎</p>
+<h3 id="3-5-3-adjoint-of-a-matrix">3.5.3 Adjoint of a matrix</h3>
+<p>The <strong>adjoint</strong> of a square matrix A, written <strong>adj A</strong>, is the <strong>transpose of the matrix of cofactors</strong> of A.</p>
+<p>If A = [a₁₁ a₁₂ a₁₃; a₂₁ a₂₂ a₂₃; a₃₁ a₃₂ a₃₃], then</p>
+<p>adj A = [A₁₁ A₂₁ A₃₁; A₁₂ A₂₂ A₃₂; A₁₃ A₂₃ A₃₃]</p>
+<p>(the cofactors of row 1 go down column 1, and so on).</p>
+<p><strong>Shortcut for 2×2:</strong> if A = [a b; c d], then adj A = [d −b; −c a]: <strong>swap the diagonal elements and change the signs of the off-diagonal elements.</strong></p>
+<h3 id="3-5-4-the-fundamental-theorem-a-adj-a-adj-a-a-a-i">3.5.4 The fundamental theorem: A(adj A) = (adj A)A = |A| I</h3>
+<p>Look at the (1, 1) entry of A(adj A): it is row 1 of A times column 1 of adj A, that is a₁₁A₁₁ + a₁₂A₁₂ + a₁₃A₁₃ = |A| (elements times their own cofactors).</p>
+<p>The (1, 2) entry is row 1 of A times column 2 of adj A, that is a₁₁A₂₁ + a₁₂A₂₂ + a₁₃A₂₃ = 0 (alien cofactors).</p>
+<p>So every diagonal entry is |A| and every off-diagonal entry is 0:</p>
+<p><strong>A(adj A) = (adj A)A = |A| I = [|A| 0 0; 0 |A| 0; 0 0 |A|].</strong></p>
+<h3 id="3-5-5-formula-for-the-inverse-and-when-it-exists">3.5.5 Formula for the inverse, and when it exists</h3>
+<p><strong>Theorem.</strong> A square matrix A is invertible <strong>if and only if</strong> A is non-singular (|A| ≠ 0), and then</p>
+<p><strong>A⁻¹ = (1/|A|) adj A.</strong></p>
+<p>Proof:</p>
+<ul><li>If |A| ≠ 0, divide the result of 3.5.4 by |A|: A·(adj A/|A|) = (adj A/|A|)·A = I. So adj A/|A| is the inverse.</li><li>Conversely, if A⁻¹ exists, then AA⁻¹ = I, so |A||A⁻¹| = |I| = 1. Hence |A| ≠ 0. ∎</li></ul>
+<p>Two useful consequences:</p>
+<ul><li><strong>|A⁻¹| = 1/|A|</strong> (from |A||A⁻¹| = 1).</li><li><strong>|adj A| = |A|ⁿ⁻¹</strong> for an n×n matrix (take determinants in A(adj A) = |A|I: |A||adj A| = |A|ⁿ). For 3×3, |adj A| = |A|².</li></ul>
+<h3 id="3-5-6-properties-of-the-inverse">3.5.6 Properties of the inverse</h3>
+<p>For invertible matrices A and B of the same order:</p>
+<ol><li><strong>(AB)⁻¹ = B⁻¹A⁻¹</strong> (reversal law; note the order reverses). Proof: (AB)(B⁻¹A⁻¹) = A(BB⁻¹)A⁻¹ = AIA⁻¹ = AA⁻¹ = I, and similarly (B⁻¹A⁻¹)(AB) = B⁻¹(A⁻¹A)B = B⁻¹B = I. By uniqueness, (AB)⁻¹ = B⁻¹A⁻¹.</li><li><strong>(A⁻¹)⁻¹ = A.</strong> Proof: AA⁻¹ = A⁻¹A = I says that A is the matrix which, multiplied with A⁻¹ on either side, gives I. So A is the inverse of A⁻¹.</li><li><strong>(A′)⁻¹ = (A⁻¹)′</strong> (inverse of the transpose is the transpose of the inverse). Proof: Take the transpose of AA⁻¹ = I using (XY)′ = Y′X′: (A⁻¹)′A′ = I′ = I. Similarly, from A⁻¹A = I, A′(A⁻¹)′ = I. So (A⁻¹)′ is the inverse of A′.</li></ol>
+<h3 id="3-5-7-steps-to-find-the-inverse">3.5.7 Steps to find the inverse</h3>
+<ol><li>Find |A|. If |A| = 0, stop: A⁻¹ does not exist.</li><li>Find all cofactors Aᵢⱼ.</li><li>Write adj A (transpose of the cofactor matrix).</li><li>A⁻¹ = (1/|A|) adj A.</li><li>(Check) Verify AA⁻¹ = I, at least for one row.</li></ol>
+<p><strong>Example 21.</strong> Find the inverse of A = [3 2; 7 5] and verify.</p>
+<p>Solution: |A| = 15 − 14 = 1 ≠ 0. adj A = [5 −2; −7 3]. So A⁻¹ = [5 −2; −7 3].</p>
+<p>Check: AA⁻¹ = [15 − 14, −6 + 6; 35 − 35, −14 + 15] = [1 0; 0 1] = I. ✔</p>
+<p><strong>Example 22.</strong> Find the inverse of A = [2 −3; 4 1].</p>
+<p>Solution: |A| = 2 + 12 = 14. adj A = [1 3; −4 2].</p>
+<p>A⁻¹ = (1/14)[1 3; −4 2].</p>
+<p>Check A·adj A: row 1 of A is (2, −3); with column 1 of adj A (1, −4): 2 + 12 = 14; with column 2 (3, 2): 6 − 6 = 0. Row 2 (4, 1): with (1, −4): 4 − 4 = 0; with (3, 2): 12 + 2 = 14. So A·adj A = 14I, and A⁻¹ is correct. ✔</p>
+<p><strong>Example 23.</strong> For what value of k does [k 6; 2 3] have no inverse?</p>
+<p>Solution: No inverse when singular: 3k − 12 = 0, so <strong>k = 4</strong>.</p>
+<p><strong>Example 24.</strong> Find the inverse of A = [1 2 3; 0 1 4; 5 6 0].</p>
+<p>Solution:</p>
+<p>Step 1: |A| = 1(0 − 24) − 2(0 − 20) + 3(0 − 5) = −24 + 40 − 15 = 1 ≠ 0. So A⁻¹ exists.</p>
+<p>Step 2: Cofactors:</p>
+<p>A₁₁ = +|1 4; 6 0| = −24; A₁₂ = −|0 4; 5 0| = 20; A₁₃ = +|0 1; 5 6| = −5;</p>
+<p>A₂₁ = −|2 3; 6 0| = 18; A₂₂ = +|1 3; 5 0| = −15; A₂₃ = −|1 2; 5 6| = 4;</p>
+<p>A₃₁ = +|2 3; 1 4| = 5; A₃₂ = −|1 3; 0 4| = −4; A₃₃ = +|1 2; 0 1| = 1.</p>
+<p>Step 3: adj A = [−24 18 5; 20 −15 −4; −5 4 1].</p>
+<p>Step 4: A⁻¹ = (1/1) adj A = <strong>[−24 18 5; 20 −15 −4; −5 4 1]</strong>.</p>
+<p>Check row 1 of A, (1, 2, 3), with the columns of A⁻¹: −24 + 40 − 15 = 1; 18 − 30 + 12 = 0; 5 − 8 + 3 = 0. ✔ (Rows 2 and 3 check the same way.)</p>
+<p><strong>Example 25.</strong> For A = [2 −1 1; −1 2 −1; 1 −1 2], verify A(adj A) = |A| I and find A⁻¹.</p>
+<p>Solution: |A| = 2(4 − 1) − (−1)(−2 + 1) + 1(1 − 2) = 6 − 1 − 1 = 4.</p>
+<p>Cofactors: A₁₁ = 3, A₁₂ = −(−2 + 1) = 1, A₁₃ = 1 − 2 = −1; A₂₁ = −(−2 + 1) = 1, A₂₂ = 4 − 1 = 3, A₂₃ = −(−2 + 1) = 1; A₃₁ = 1 − 2 = −1, A₃₂ = −(−2 + 1) = 1, A₃₃ = 4 − 1 = 3.</p>
+<p>adj A = [3 1 −1; 1 3 1; −1 1 3].</p>
+<p>A(adj A): row 1 (2, −1, 1) gives 6 − 1 − 1 = 4, 2 − 3 + 1 = 0, −2 − 1 + 3 = 0; row 2 (−1, 2, −1) gives −3 + 2 + 1 = 0, −1 + 6 − 1 = 4, 1 + 2 − 3 = 0; row 3 (1, −1, 2) gives 3 − 1 − 2 = 0, 1 − 3 + 2 = 0, −1 − 1 + 6 = 4.</p>
+<p>So A(adj A) = [4 0 0; 0 4 0; 0 0 4] = 4I = |A|I. ✔ (adj A)A gives the same.</p>
+<p>A⁻¹ = (1/4)[3 1 −1; 1 3 1; −1 1 3].</p>
+<p><strong>Example 26.</strong> Verify (AB)⁻¹ = B⁻¹A⁻¹ for A = [2 1; 5 3] and B = [4 5; 3 4].</p>
+<p>Solution: AB = [8 + 3, 10 + 4; 20 + 9, 25 + 12] = [11 14; 29 37]. |AB| = 407 − 406 = 1, so (AB)⁻¹ = [37 −14; −29 11].</p>
+<p>|A| = 6 − 5 = 1, A⁻¹ = [3 −1; −5 2]. |B| = 16 − 15 = 1, B⁻¹ = [4 −5; −3 4].</p>
+<p>B⁻¹A⁻¹ = [4·3 + (−5)(−5), 4(−1) + (−5)(2); (−3)(3) + 4(−5), (−3)(−1) + 4(2)] = [37 −14; −29 11]. ✔</p>
+<p><strong>Example 27.</strong> Show that A = [3 1; −1 2] satisfies A² − 5A + 7I = O. Hence find A⁻¹.</p>
+<p>Solution: A² = [9 − 1, 3 + 2; −3 − 2, −1 + 4] = [8 5; −5 3]; 5A = [15 5; −5 10].</p>
+<p>A² − 5A + 7I = [8 − 15 + 7, 5 − 5; −5 + 5, 3 − 10 + 7] = [0 0; 0 0] = O. ✔</p>
+<p>|A| = 6 + 1 = 7 ≠ 0, so A⁻¹ exists. Multiply A² − 5A + 7I = O by A⁻¹: A − 5I + 7A⁻¹ = O, so</p>
+<p>A⁻¹ = (1/7)(5I − A) = (1/7)[2 −1; 1 3].</p>
+<p><strong>Example 28.</strong> A is a 3×3 matrix with |A| = 5. Find |adj A| and |A⁻¹|.</p>
+<p>Solution: |adj A| = |A|³⁻¹ = 5² = <strong>25</strong>; |A⁻¹| = <strong>1/5</strong>.</p>
+<h2 id="3-6-solving-simultaneous-linear-equations-the-matrix-method">3.6 Solving simultaneous linear equations: the matrix method</h2>
+<h3 id="3-6-1-writing-a-system-in-matrix-form">3.6.1 Writing a system in matrix form</h3>
+<p>The system</p>
+<p>a₁x + b₁y + c₁z = d₁</p>
+<p>a₂x + b₂y + c₂z = d₂</p>
+<p>a₃x + b₃y + c₃z = d₃</p>
+<p>is written as <strong>AX = B</strong>, where</p>
+<ul><li>A = [a₁ b₁ c₁; a₂ b₂ c₂; a₃ b₃ c₃] is the <strong>coefficient matrix</strong>,</li><li>X = [x; y; z] is the column of <strong>unknowns</strong>,</li><li>B = [d₁; d₂; d₃] is the column of <strong>constants</strong>.</li></ul>
+<p>The system is <strong>non-homogeneous</strong> when B ≠ O (at least one constant is non-zero); the syllabus deals only with such systems.</p>
+<p>A system is <strong>consistent</strong> if it has at least one solution and <strong>inconsistent</strong> if it has none.</p>
+<h3 id="3-6-2-the-matrix-inverse-method">3.6.2 The matrix (inverse) method</h3>
+<p>If |A| ≠ 0, then A⁻¹ exists. Pre-multiply AX = B by A⁻¹:</p>
+<p>A⁻¹(AX) = A⁻¹B ⇒ (A⁻¹A)X = A⁻¹B ⇒ IX = A⁻¹B ⇒ <strong>X = A⁻¹B</strong>.</p>
+<p>Because A⁻¹ is unique, the solution is <strong>unique</strong>. Note: B is multiplied on the <strong>right</strong> of A⁻¹ (BA⁻¹ is not even defined, as B is a column).</p>
+<h3 id="3-6-3-consistency-test">3.6.3 Consistency test</h3>
+<p>(det A is the same as |A|.)</p>
+<div class="table"><table><thead><tr><th>Case</th><th>Conclusion</th></tr></thead><tbody><tr><td>det A ≠ 0</td><td>consistent, <strong>unique</strong> solution X = A⁻¹B</td></tr><tr><td>det A = 0 and (adj A)B ≠ O</td><td><strong>inconsistent</strong> (no solution)</td></tr><tr><td>det A = 0 and (adj A)B = O</td><td>consistent with <strong>infinitely many</strong> solutions, or inconsistent; decide by solving (in textbook problems this case usually gives infinitely many)</td></tr></tbody></table></div>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-applied-mathematics/ch03-consistency-flowchart.svg" alt="Flowchart: decide whether a system AX = B has a unique solution, no solution or infinitely many, using |A| and (adj A)B" loading="lazy"><figcaption>Flowchart: decide whether a system AX = B has a unique solution, no solution or infinitely many, using |A| and (adj A)B</figcaption></figure>
+<p>Why (adj A)B? If AX = B has a solution, then (adj A)AX = (adj A)B, that is |A|X = (adj A)B. When |A| = 0 the left side is O, so a solution can exist only if (adj A)B = O.</p>
+<p>For two equations in two unknowns the cases have a clear picture: two lines that cross (unique), are parallel (none) or coincide (infinitely many).</p>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-applied-mathematics/ch03-two-equations-three-cases.svg" alt="Three graphs: lines x + y = 3 and x − y = 1 cross at (2, 1); lines x + 2y = 3 and 2x + 4y = 7 are parallel; lines x + 2y = 3 and 2x + 4y = 6 coincide" loading="lazy"><figcaption>Three graphs: lines x + y = 3 and x − y = 1 cross at (2, 1); lines x + 2y = 3 and 2x + 4y = 7 are parallel; lines x + 2y = 3 and 2x + 4y = 6 coincide</figcaption></figure>
+<p><strong>Example 29.</strong> Solve 3x − 2y = 4, 5x + 3y = 13 by the matrix method.</p>
+<p>Solution: A = [3 −2; 5 3], X = [x; y], B = [4; 13].</p>
+<p>|A| = 9 + 10 = 19 ≠ 0, so there is a unique solution. adj A = [3 2; −5 3].</p>
+<p>X = A⁻¹B = (1/19)[3 2; −5 3][4; 13] = (1/19)[12 + 26; −20 + 39] = (1/19)[38; 19] = [2; 1].</p>
+<p><strong>x = 2, y = 1.</strong> Check: 6 − 2 = 4 ✔, 10 + 3 = 13 ✔.</p>
+<p><strong>Example 30.</strong> Solve x + 2y + 3z = 5, y + 4z = 7, 5x + 6y = −1.</p>
+<p>Solution: A = [1 2 3; 0 1 4; 5 6 0] (write 0 for missing terms), B = [5; 7; −1]. From Example 24, |A| = 1 and A⁻¹ = [−24 18 5; 20 −15 −4; −5 4 1].</p>
+<p>X = A⁻¹B = [−24(5) + 18(7) + 5(−1); 20(5) − 15(7) − 4(−1); −5(5) + 4(7) + 1(−1)] = [−120 + 126 − 5; 100 − 105 + 4; −25 + 28 − 1] = [1; −1; 2].</p>
+<p><strong>x = 1, y = −1, z = 2.</strong> Check in equation 3: 5 − 6 = −1 ✔.</p>
+<p><strong>Example 31.</strong> Solve 2x − y + z = 3, −x + 2y − z = 0, x − y + 2z = 5.</p>
+<p>Solution: A is the matrix of Example 25: |A| = 4, adj A = [3 1 −1; 1 3 1; −1 1 3]. B = [3; 0; 5].</p>
+<p>X = (1/4)[9 + 0 − 5; 3 + 0 + 5; −3 + 0 + 15] = (1/4)[4; 8; 12] = [1; 2; 3].</p>
+<p><strong>x = 1, y = 2, z = 3.</strong></p>
+<p><strong>Example 32.</strong> Show that x + 2y = 3, 2x + 4y = 7 is inconsistent.</p>
+<p>Solution: A = [1 2; 2 4], |A| = 4 − 4 = 0. adj A = [4 −2; −2 1], B = [3; 7].</p>
+<p>(adj A)B = [12 − 14; −6 + 7] = [−2; 1] ≠ O. Hence the system is <strong>inconsistent</strong> (no solution). (Doubling the first equation gives 2x + 4y = 6, which contradicts 2x + 4y = 7.)</p>
+<p><strong>Example 33.</strong> Show that x + 2y = 3, 2x + 4y = 6 has infinitely many solutions and find them.</p>
+<p>Solution: |A| = 0 as before; (adj A)B = [4(3) − 2(6); −2(3) + 1(6)] = [0; 0] = O. The second equation is just twice the first, so the system is consistent with <strong>infinitely many</strong> solutions: y = k, x = 3 − 2k, for any real k.</p>
+<p><strong>Example 34.</strong> Examine the consistency of x + y + z = 1, x + 2y + 3z = 2, 2x + 3y + 4z = 4.</p>
+<p>Solution: A = [1 1 1; 1 2 3; 2 3 4]. |A| = 1(8 − 9) − 1(4 − 6) + 1(3 − 4) = −1 + 2 − 1 = 0.</p>
+<p>Cofactors: A₁₁ = −1, A₁₂ = 2, A₁₃ = −1; A₂₁ = −1, A₂₂ = 2, A₂₃ = −1; A₃₁ = 1, A₃₂ = −2, A₃₃ = 1.</p>
+<p>adj A = [−1 −1 1; 2 2 −2; −1 −1 1].</p>
+<p>(adj A)B = [−1 − 2 + 4; 2 + 4 − 8; −1 − 2 + 4] = [1; −2; 1] ≠ O. <strong>Inconsistent.</strong></p>
+<p>(Indeed, adding the first two equations gives 2x + 3y + 4z = 3, which contradicts the third.)</p>
+<p><strong>Example 35.</strong> With the same left sides but third equation 2x + 3y + 4z = 3, solve the system.</p>
+<p>Solution: (adj A)B = [−1 − 2 + 3; 2 + 4 − 6; −1 − 2 + 3] = [0; 0; 0] = O. The third equation is the sum of the first two, so only two independent equations remain.</p>
+<p>Let z = k. Subtracting equation 1 from equation 2: y + 2z = 1, so y = 1 − 2k. Then x = 1 − y − z = 1 − (1 − 2k) − k = k.</p>
+<p>Solution: <strong>x = k, y = 1 − 2k, z = k</strong> (infinitely many). Check in equation 3: 2k + 3 − 6k + 4k = 3 ✔.</p>
+<h2 id="3-7-cramer-s-rule">3.7 Cramer&#x27;s rule</h2>
+<h3 id="3-7-1-two-variables">3.7.1 Two variables</h3>
+<p>For a₁x + b₁y = c₁ and a₂x + b₂y = c₂, define</p>
+<ul><li>D = |a₁ b₁; a₂ b₂| (coefficients),</li><li>D₁ = |c₁ b₁; c₂ b₂| (replace the x-column by the constants),</li><li>D₂ = |a₁ c₁; a₂ c₂| (replace the y-column by the constants).</li></ul>
+<p>If D ≠ 0: <strong>x = D₁/D, y = D₂/D.</strong></p>
+<p>Why: multiply the first equation by b₂ and the second by b₁ and subtract: (a₁b₂ − a₂b₁)x = c₁b₂ − c₂b₁, that is D·x = D₁. Similarly D·y = D₂.</p>
+<h3 id="3-7-2-three-variables">3.7.2 Three variables</h3>
+<p>For a₁x + b₁y + c₁z = d₁, a₂x + b₂y + c₂z = d₂, a₃x + b₃y + c₃z = d₃:</p>
+<ul><li>D = |a₁ b₁ c₁; a₂ b₂ c₂; a₃ b₃ c₃|</li><li>D₁ = |d₁ b₁ c₁; d₂ b₂ c₂; d₃ b₃ c₃| (column of x replaced by constants)</li><li>D₂ = |a₁ d₁ c₁; a₂ d₂ c₂; a₃ d₃ c₃| (column of y replaced)</li><li>D₃ = |a₁ b₁ d₁; a₂ b₂ d₂; a₃ b₃ d₃| (column of z replaced)</li></ul>
+<p>If D ≠ 0: <strong>x = D₁/D, y = D₂/D, z = D₃/D.</strong></p>
+<p>Why: xD = |a₁x b₁ c₁; a₂x b₂ c₂; a₃x b₃ c₃| (factor x into C₁). Apply C₁ → C₁ + yC₂ + zC₃ (no change in value): the first column becomes a₁x + b₁y + c₁z = d₁, and so on. So xD = D₁. Similarly yD = D₂ and zD = D₃.</p>
+<h3 id="3-7-3-cases">3.7.3 Cases</h3>
+<div class="table"><table><thead><tr><th>Condition</th><th>Conclusion</th></tr></thead><tbody><tr><td>D ≠ 0</td><td>unique solution x = D₁/D, y = D₂/D, z = D₃/D</td></tr><tr><td>D = 0 and at least one of D₁, D₂, D₃ ≠ 0</td><td>inconsistent, no solution</td></tr><tr><td>D = 0 and D₁ = D₂ = D₃ = 0</td><td>infinitely many solutions or no solution; check further (for two equations in two unknowns, with the coefficients of an equation not both zero, this means the lines coincide: infinitely many)</td></tr></tbody></table></div>
+<p>Reason for the middle row: D·x = D₁. If D = 0 but D₁ ≠ 0, this says 0 = D₁, which is impossible.</p>
+<p><strong>Example 36.</strong> Solve 2x + 3y = 8, 4x − y = 2 by Cramer&#x27;s rule.</p>
+<p>Solution: D = |2 3; 4 −1| = −2 − 12 = −14 ≠ 0.</p>
+<p>D₁ = |8 3; 2 −1| = −8 − 6 = −14; D₂ = |2 8; 4 2| = 4 − 32 = −28.</p>
+<p>x = −14/−14 = <strong>1</strong>, y = −28/−14 = <strong>2</strong>.</p>
+<p><strong>Example 37.</strong> Solve x + y + z = 6, x − y + z = 2, 2x + y − z = 1 by Cramer&#x27;s rule.</p>
+<p>Solution:</p>
+<p>D = |1 1 1; 1 −1 1; 2 1 −1| = 1(1 − 1) − 1(−1 − 2) + 1(1 + 2) = 0 + 3 + 3 = 6.</p>
+<p>D₁ = |6 1 1; 2 −1 1; 1 1 −1| = 6(1 − 1) − 1(−2 − 1) + 1(2 + 1) = 0 + 3 + 3 = 6.</p>
+<p>D₂ = |1 6 1; 1 2 1; 2 1 −1| = 1(−2 − 1) − 6(−1 − 2) + 1(1 − 4) = −3 + 18 − 3 = 12.</p>
+<p>D₃ = |1 1 6; 1 −1 2; 2 1 1| = 1(−1 − 2) − 1(1 − 4) + 6(1 + 2) = −3 + 3 + 18 = 18.</p>
+<p>x = 6/6 = <strong>1</strong>, y = 12/6 = <strong>2</strong>, z = 18/6 = <strong>3</strong>.</p>
+<p><strong>Example 38.</strong> Solve x + 2y − z = −1, 3x − y + 2z = 7, 2x + y + z = 4.</p>
+<p>Solution:</p>
+<p>D = 1(−1 − 2) − 2(3 − 4) + (−1)(3 + 2) = −3 + 2 − 5 = −6.</p>
+<p>D₁ = |−1 2 −1; 7 −1 2; 4 1 1| = −1(−1 − 2) − 2(7 − 8) − 1(7 + 4) = 3 + 2 − 11 = −6.</p>
+<p>D₂ = |1 −1 −1; 3 7 2; 2 4 1| = 1(7 − 8) + 1(3 − 4) − 1(12 − 14) = −1 − 1 + 2 = 0.</p>
+<p>D₃ = |1 2 −1; 3 −1 7; 2 1 4| = 1(−4 − 7) − 2(12 − 14) − 1(3 + 2) = −11 + 4 − 5 = −12.</p>
+<p>x = −6/−6 = <strong>1</strong>, y = 0/−6 = <strong>0</strong>, z = −12/−6 = <strong>2</strong>. (A zero numerator simply gives a zero value; only D = 0 is a problem.)</p>
+<p><strong>Example 39.</strong> Use Cramer&#x27;s rule to examine x + y = 2, 2x + 2y = 5.</p>
+<p>Solution: D = 2 − 2 = 0. D₁ = |2 1; 5 2| = 4 − 5 = −1 ≠ 0. Hence the system is <strong>inconsistent</strong> (the lines are parallel).</p>
+<p><strong>Matrix method or Cramer&#x27;s rule?</strong> Both need |A| ≠ 0 for a unique solution. Cramer&#x27;s rule needs four 3×3 determinants; the matrix method needs one determinant and nine cofactors but then gives A⁻¹, which can be reused for a new set of constants B (useful when, say, the same prices are tested against several sets of bills). Use whichever the question asks for.</p>
+<h2 id="3-8-real-life-problems">3.8 Real-life problems</h2>
+<h3 id="3-8-1-how-to-formulate">3.8.1 How to formulate</h3>
+<ol><li>Read the problem and <strong>name the unknowns</strong> with units (for example, x = amount in ₹ invested at 6%).</li><li>Turn each condition into a <strong>linear equation</strong>. Clear decimals and percentages by multiplying through.</li><li>Write AX = B and check |A| ≠ 0.</li><li>Solve by the method asked (matrix method or Cramer&#x27;s rule).</li><li><strong>Interpret</strong> the answer in words, and check it against the original conditions.</li></ol>
+<p><strong>Example 40 (investment, two variables).</strong> A trust invests ₹50,000 in two bonds paying 6% and 8% simple interest per year. The total annual interest is ₹3,600. Using Cramer&#x27;s rule, find the amount in each bond.</p>
+<p>Solution: Let x = amount at 6%, y = amount at 8% (in ₹).</p>
+<p>x + y = 50000; 0.06x + 0.08y = 3600, that is 6x + 8y = 360000.</p>
+<p>D = |1 1; 6 8| = 8 − 6 = 2.</p>
+<p>D₁ = |50000 1; 360000 8| = 400000 − 360000 = 40000; D₂ = |1 50000; 6 360000| = 360000 − 300000 = 60000.</p>
+<p>x = 40000/2 = 20000, y = 60000/2 = 30000.</p>
+<p><strong>₹20,000 at 6% and ₹30,000 at 8%.</strong> Check: 1200 + 2400 = 3600 ✔.</p>
+<p><strong>Example 41 (investment, three variables).</strong> Mr Rao invests ₹1,00,000 in three schemes giving 5%, 6% and 8% per year. His total annual income is ₹6,600, and the amount in the 8% scheme equals the sum of the other two. Find each amount by the matrix method.</p>
+<p>Solution: Let x, y, z be the amounts at 5%, 6%, 8%.</p>
+<p>x + y + z = 100000</p>
+<p>5x + 6y + 8z = 660000 (from 0.05x + 0.06y + 0.08z = 6600, × 100)</p>
+<p>−x − y + z = 0 (from z = x + y)</p>
+<p>A = [1 1 1; 5 6 8; −1 −1 1], B = [100000; 660000; 0].</p>
+<p>|A| = 1(6 + 8) − 1(5 + 8) + 1(−5 + 6) = 14 − 13 + 1 = 2 ≠ 0.</p>
+<p>Cofactors: A₁₁ = 14, A₁₂ = −13, A₁₃ = 1; A₂₁ = −2, A₂₂ = 2, A₂₃ = 0; A₃₁ = 2, A₃₂ = −3, A₃₃ = 1.</p>
+<p>adj A = [14 −2 2; −13 2 −3; 1 0 1].</p>
+<p>X = (1/2)[14(100000) − 2(660000) + 0; −13(100000) + 2(660000) − 0; 100000 + 0 + 0] = (1/2)[80000; 20000; 100000] = [40000; 10000; 50000].</p>
+<p><strong>₹40,000 at 5%, ₹10,000 at 6%, ₹50,000 at 8%.</strong> Check: 2000 + 600 + 4000 = 6600 ✔, and 50000 = 40000 + 10000 ✔.</p>
+<p><strong>Example 42 (prices).</strong> Three customers buy onions, wheat and rice from a shop (all quantities in kg):</p>
+<div class="table"><table><thead><tr><th>Customer</th><th>Onions</th><th>Wheat</th><th>Rice</th><th>Bill (₹)</th></tr></thead><tbody><tr><td>P</td><td>2</td><td>4</td><td>1</td><td>260</td></tr><tr><td>Q</td><td>3</td><td>1</td><td>2</td><td>270</td></tr><tr><td>R</td><td>1</td><td>2</td><td>3</td><td>280</td></tr></tbody></table></div>
+<p>Find the price per kg of each item by Cramer&#x27;s rule.</p>
+<p>Solution: Let x, y, z be the prices (₹/kg) of onions, wheat, rice.</p>
+<p>2x + 4y + z = 260, 3x + y + 2z = 270, x + 2y + 3z = 280.</p>
+<p>D = |2 4 1; 3 1 2; 1 2 3| = 2(3 − 4) − 4(9 − 2) + 1(6 − 1) = −2 − 28 + 5 = −25.</p>
+<p>D₁ = |260 4 1; 270 1 2; 280 2 3| = 260(3 − 4) − 4(810 − 560) + 1(540 − 280) = −260 − 1000 + 260 = −1000.</p>
+<p>D₂ = |2 260 1; 3 270 2; 1 280 3| = 2(810 − 560) − 260(9 − 2) + 1(840 − 270) = 500 − 1820 + 570 = −750.</p>
+<p>D₃ = |2 4 260; 3 1 270; 1 2 280| = 2(280 − 540) − 4(840 − 270) + 260(6 − 1) = −520 − 2280 + 1300 = −1500.</p>
+<p>x = −1000/−25 = 40, y = −750/−25 = 30, z = −1500/−25 = 60.</p>
+<p><strong>Onions ₹40/kg, wheat ₹30/kg, rice ₹60/kg.</strong> Check P: 80 + 120 + 60 = 260 ✔.</p>
+<p><strong>Example 43 (awards).</strong> A school gives cash awards for Discipline (₹x), Sincerity (₹y) and Helpfulness (₹z). One award of each type costs ₹1,200 in all. Three Discipline, two Sincerity and one Helpfulness awards cost ₹2,600. One Discipline award plus two Helpfulness awards cost ₹1,100. Find each award by the matrix method.</p>
+<p>Solution: x + y + z = 1200, 3x + 2y + z = 2600, x + 2z = 1100.</p>
+<p>A = [1 1 1; 3 2 1; 1 0 2], B = [1200; 2600; 1100].</p>
+<p>|A| = 1(4 − 0) − 1(6 − 1) + 1(0 − 2) = 4 − 5 − 2 = −3 ≠ 0.</p>
+<p>Cofactors: A₁₁ = 4, A₁₂ = −5, A₁₃ = −2; A₂₁ = −2, A₂₂ = 1, A₂₃ = 1; A₃₁ = −1, A₃₂ = 2, A₃₃ = −1.</p>
+<p>adj A = [4 −2 −1; −5 1 2; −2 1 −1].</p>
+<p>(adj A)B = [4800 − 5200 − 1100; −6000 + 2600 + 2200; −2400 + 2600 − 1100] = [−1500; −1200; −900].</p>
+<p>X = (1/−3)(adj A)B = [500; 400; 300].</p>
+<p><strong>Discipline ₹500, Sincerity ₹400, Helpfulness ₹300.</strong> Such awards recognise values beyond marks, and the matrix method lets the school plan the budget for any combination.</p>
+<p><strong>Example 44 (sales and selling prices).</strong> A firm sells products P, Q, R in three markets. Annual sales (units) and revenue are:</p>
+<div class="table"><table><thead><tr><th>Market</th><th>P</th><th>Q</th><th>R</th><th>Revenue (₹)</th></tr></thead><tbody><tr><td>I</td><td>1,000</td><td>2,000</td><td>3,000</td><td>85,000</td></tr><tr><td>II</td><td>2,000</td><td>3,000</td><td>1,000</td><td>1,05,000</td></tr><tr><td>III</td><td>3,000</td><td>1,000</td><td>2,000</td><td>1,10,000</td></tr></tbody></table></div>
+<p>Find the selling price per unit of each product using Cramer&#x27;s rule.</p>
+<p>Solution: Let the prices be ₹x, ₹y, ₹z. Dividing each equation by 1000:</p>
+<p>x + 2y + 3z = 85, 2x + 3y + z = 105, 3x + y + 2z = 110.</p>
+<p>D = 1(6 − 1) − 2(4 − 3) + 3(2 − 9) = 5 − 2 − 21 = −18.</p>
+<p>D₁ = |85 2 3; 105 3 1; 110 1 2| = 85(6 − 1) − 2(210 − 110) + 3(105 − 330) = 425 − 200 − 675 = −450.</p>
+<p>D₂ = |1 85 3; 2 105 1; 3 110 2| = 1(210 − 110) − 85(4 − 3) + 3(220 − 315) = 100 − 85 − 285 = −270.</p>
+<p>D₃ = |1 2 85; 2 3 105; 3 1 110| = 1(330 − 105) − 2(220 − 315) + 85(2 − 9) = 225 + 190 − 595 = −180.</p>
+<p>x = 25, y = 15, z = 10. <strong>P ₹25, Q ₹15, R ₹10 per unit.</strong> Check market I: 25000 + 30000 + 30000 = 85000 ✔.</p>
+<h2 id="summary">Summary</h2>
+<ul><li>A <strong>determinant</strong> is a number attached to a square matrix. Order 1: |a| = a. Order 2: ad − bc. Order 3: expand along any row or column using the sign chart (+ − +; − + −; + − +).</li><li><strong>Minor</strong> Mᵢⱼ: determinant left after deleting row i and column j. <strong>Cofactor</strong> Aᵢⱼ = (−1)ⁱ⁺ʲMᵢⱼ.</li><li>Elements of a row times <strong>their own</strong> cofactors give |A|; times cofactors of <strong>another</strong> row give 0.</li><li><strong>Singular</strong>: |A| = 0; <strong>non-singular</strong>: |A| ≠ 0.</li><li><strong>|A′| = |A|, |kA| = kⁿ|A|, |AB| = |A||B|.</strong> Interchanging rows changes the sign; identical or proportional rows give 0; a common factor of a row can be taken out; Rᵢ → Rᵢ + kRⱼ leaves the value unchanged; a triangular determinant is the product of its diagonal.</li><li><strong>Inverse</strong>: AB = BA = I. It is unique, and exists <strong>if and only if |A| ≠ 0</strong>.</li><li><strong>adj A</strong> = transpose of the cofactor matrix; <strong>A(adj A) = (adj A)A = |A|I</strong>; <strong>A⁻¹ = adj A/|A|</strong>. For 2×2, adj [a b; c d] = [d −b; −c a].</li><li><strong>(AB)⁻¹ = B⁻¹A⁻¹, (A⁻¹)⁻¹ = A, (A′)⁻¹ = (A⁻¹)′, |A⁻¹| = 1/|A|, |adj A| = |A|ⁿ⁻¹.</strong></li><li>System AX = B: if |A| ≠ 0, the unique solution is <strong>X = A⁻¹B</strong>. If |A| = 0: (adj A)B ≠ O means no solution; (adj A)B = O means infinitely many or none.</li><li><strong>Cramer&#x27;s rule</strong>: x = D₁/D, y = D₂/D, z = D₃/D when D ≠ 0. If D = 0 and some Dᵢ ≠ 0, there is no solution.</li><li>Word problems: define unknowns, form equations, solve, interpret and check.</li></ul>
+<h2 id="key-formulas">Key formulas</h2>
+<p>(In this table det A means the same as |A|.)</p>
+<div class="table"><table><thead><tr><th>Item</th><th>Formula / result</th></tr></thead><tbody><tr><td>Order 2 determinant</td><td>det[a b; c d] = ad − bc</td></tr><tr><td>Order 3 (along R₁)</td><td>a₁₁(a₂₂a₃₃ − a₂₃a₃₂) − a₁₂(a₂₁a₃₃ − a₂₃a₃₁) + a₁₃(a₂₁a₃₂ − a₂₂a₃₁)</td></tr><tr><td>Cofactor</td><td>Aᵢⱼ = (−1)ⁱ⁺ʲ Mᵢⱼ</td></tr><tr><td>Expansion</td><td>det A = Σ (elements of a row × own cofactors)</td></tr><tr><td>Alien cofactors</td><td>Σ (elements of a row × cofactors of another row) = 0</td></tr><tr><td>Transpose</td><td>det A′ = det A</td></tr><tr><td>Scalar multiple</td><td>det(kA) = kⁿ det A (A of order n)</td></tr><tr><td>Product</td><td>det(AB) = det A × det B; det(Aⁿ) = (det A)ⁿ</td></tr><tr><td>Singular / non-singular</td><td>det A = 0 / det A ≠ 0</td></tr><tr><td>Adjoint</td><td>adj A = (matrix of cofactors)′; for 2×2: [d −b; −c a]</td></tr><tr><td>Fundamental result</td><td>A(adj A) = (adj A)A = (det A) I</td></tr><tr><td>Inverse</td><td>A⁻¹ = (1/det A) adj A, exists iff det A ≠ 0</td></tr><tr><td>Inverse properties</td><td>(AB)⁻¹ = B⁻¹A⁻¹; (A⁻¹)⁻¹ = A; (A′)⁻¹ = (A⁻¹)′</td></tr><tr><td>Determinants of inverse, adjoint</td><td>det(A⁻¹) = 1/det A; det(adj A) = (det A)ⁿ⁻¹</td></tr><tr><td>Matrix method</td><td>AX = B ⇒ X = A⁻¹B (det A ≠ 0)</td></tr><tr><td>Consistency (det A = 0)</td><td>(adj A)B ≠ O: no solution; (adj A)B = O: infinitely many or none</td></tr><tr><td>Cramer&#x27;s rule</td><td>x = D₁/D, y = D₂/D, z = D₃/D (D ≠ 0)</td></tr></tbody></table></div>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul><li>Writing |kA| = k|A|. For a 3×3 matrix, |2A| = 8|A|, not 2|A|.</li><li>Forgetting the sign chart: the middle term of a row-1 expansion is <strong>subtracted</strong>, and cofactors in positions with i + j odd get a minus sign.</li><li>Forgetting to <strong>transpose</strong> the cofactor matrix when writing adj A.</li><li>For 2×2 adjoint, changing the signs of the diagonal elements instead of the off-diagonal ones.</li><li>Writing X = BA⁻¹ instead of X = A⁻¹B. B must be on the right.</li><li>Writing (AB)⁻¹ = A⁻¹B⁻¹; the order reverses.</li><li>Concluding &quot;no solution&quot; as soon as |A| = 0. You must also compute (adj A)B (or D₁, D₂, D₃).</li><li>Missing terms: in y + 4z = 7, the coefficient of x is 0, and it must be entered as 0 in A.</li><li>Mixing units in word problems (for example, percentages not cleared, or thousands in one equation and units in another).</li><li>Reading |A| as the absolute value. A determinant can be negative.</li></ul>
+<h2 id="exercise-solutions">Exercise solutions</h2>
+<p><strong>Exercise 1.</strong> Evaluate (i) |−7 4; 3 −2| (ii) |x²−x+1 x−1; x+1 x+1|.</p>
+<p>Solution: (i) (−7)(−2) − 4 × 3 = 14 − 12 = <strong>2</strong>.</p>
+<p>(ii) (x² − x + 1)(x + 1) − (x − 1)(x + 1) = (x³ + 1) − (x² − 1) = <strong>x³ − x² + 2</strong>.</p>
+<p><strong>Exercise 2.</strong> Find x if |3 x; x 1| = |3 2; 4 1|.</p>
+<p>Solution: 3 − x² = 3 − 8 = −5, so x² = 8 and <strong>x = ±2√2</strong>.</p>
+<p><strong>Exercise 3.</strong> Evaluate Δ = |3 −1 −2; 0 0 −1; 3 −5 0| by choosing a suitable row.</p>
+<p>Solution: R₂ has two zeros. Only a₂₃ = −1 contributes; position (2, 3) has sign −.</p>
+<p>Δ = (−1) × (−1) × |3 −1; 3 −5| = 1 × (−15 + 3) = <strong>−12</strong>.</p>
+<p><strong>Exercise 4.</strong> For A = [1 0 4; 3 5 −1; 0 1 2], write all minors and cofactors. Find |A| using R₂ and check using C₃.</p>
+<p>Solution:</p>
+<p>Minors: M₁₁ = 11, M₁₂ = 6, M₁₃ = 3; M₂₁ = −4, M₂₂ = 2, M₂₃ = 1; M₃₁ = −20, M₃₂ = −13, M₃₃ = 5.</p>
+<p>(For example, M₁₁ = |5 −1; 1 2| = 10 + 1 = 11; M₃₂ = |1 4; 3 −1| = −1 − 12 = −13.)</p>
+<p>Cofactors: A₁₁ = 11, A₁₂ = −6, A₁₃ = 3; A₂₁ = 4, A₂₂ = 2, A₂₃ = −1; A₃₁ = −20, A₃₂ = 13, A₃₃ = 5.</p>
+<p>Along R₂: 3(4) + 5(2) + (−1)(−1) = 12 + 10 + 1 = <strong>23</strong>.</p>
+<p>Along C₃: 4(3) + (−1)(−1) + 2(5) = 12 + 1 + 10 = <strong>23</strong>. ✔</p>
+<p><strong>Exercise 5.</strong> A is a square matrix of order 3 with |A| = −2. Find |3A|, |A′|, |AA′|, |adj A| and |A⁻¹|.</p>
+<p>Solution: |3A| = 27 × (−2) = <strong>−54</strong>; |A′| = <strong>−2</strong>; |AA′| = |A||A′| = <strong>4</strong>; |adj A| = |A|² = <strong>4</strong>; |A⁻¹| = <strong>−1/2</strong>.</p>
+<p><strong>Exercise 6.</strong> Without expanding, show |1 bc a(b+c); 1 ca b(c+a); 1 ab c(a+b)| = 0.</p>
+<p>Solution: C₃ → C₃ + C₂. Row 1 becomes ab + ac + bc; row 2, bc + ab + ca; row 3, ca + cb + ab. Every entry of C₃ is now (ab + bc + ca), so</p>
+<p>Δ = (ab + bc + ca)|1 bc 1; 1 ca 1; 1 ab 1|. C₁ and C₃ are identical, so <strong>Δ = 0</strong>.</p>
+<p><strong>Exercise 7.</strong> Show |a−b b−c c−a; b−c c−a a−b; c−a a−b b−c| = 0.</p>
+<p>Solution: R₁ → R₁ + R₂ + R₃. Each entry of the new R₁ is (a − b) + (b − c) + (c − a) = 0. A determinant with a zero row is 0. ∎</p>
+<p><strong>Exercise 8.</strong> Verify |AB| = |A||B| for A = [2 −1; 3 4], B = [1 2; 0 3].</p>
+<p>Solution: |A| = 8 + 3 = 11, |B| = 3 − 0 = 3, |A||B| = 33.</p>
+<p>AB = [2 − 0, 4 − 3; 3 + 0, 6 + 12] = [2 1; 3 18]; |AB| = 36 − 3 = 33. ✔</p>
+<p><strong>Exercise 9.</strong> Find p if A = [1 p 2; 2 1 −1; 3 2 1] is singular.</p>
+<p>Solution: |A| = 1(1 + 2) − p(2 + 3) + 2(4 − 3) = 3 − 5p + 2 = 5 − 5p. Singular ⇒ 5 − 5p = 0 ⇒ <strong>p = 1</strong>.</p>
+<p><strong>Exercise 10.</strong> Find adj A and A⁻¹ for A = [−1 5; −3 2], and verify A(adj A) = |A|I.</p>
+<p>Solution: |A| = −2 + 15 = 13. adj A = [2 −5; 3 −1], A⁻¹ = (1/13)[2 −5; 3 −1].</p>
+<p>A(adj A) = [−2 + 15, 5 − 5; −6 + 6, 15 − 2] = [13 0; 0 13] = 13I. ✔</p>
+<p><strong>Exercise 11.</strong> Find the inverse of A = [3 0 −1; 2 3 0; 0 4 1].</p>
+<p>Solution: |A| = 3(3 − 0) − 0 + (−1)(8 − 0) = 9 − 8 = 1.</p>
+<p>Cofactors: A₁₁ = 3, A₁₂ = −2, A₁₃ = 8; A₂₁ = −|0 −1; 4 1| = −4, A₂₂ = |3 −1; 0 1| = 3, A₂₃ = −|3 0; 0 4| = −12; A₃₁ = |0 −1; 3 0| = 3, A₃₂ = −|3 −1; 2 0| = −2, A₃₃ = |3 0; 2 3| = 9.</p>
+<p>adj A = [3 −4 3; −2 3 −2; 8 −12 9]. <strong>A⁻¹ = [3 −4 3; −2 3 −2; 8 −12 9].</strong></p>
+<p>Check row 1 of A (3, 0, −1): 9 − 8 = 1; −12 + 12 = 0; 9 − 9 = 0. ✔</p>
+<p><strong>Exercise 12.</strong> Using Exercise 11, solve 3x − z = 3, 2x + 3y = 1, 4y + z = −1.</p>
+<p>Solution: AX = B with B = [3; 1; −1].</p>
+<p>X = A⁻¹B = [9 − 4 − 3; −6 + 3 + 2; 24 − 12 − 9] = [2; −1; 3]. <strong>x = 2, y = −1, z = 3.</strong></p>
+<p><strong>Exercise 13.</strong> Verify A(adj A) = (adj A)A = |A|I for A = [1 −1 2; 3 0 −2; 1 0 3].</p>
+<p>Solution: Expand along C₂ (two zeros): |A| = (−1) × (−1)¹⁺² × |3 −2; 1 3| = (−1)(−1)(11) = 11.</p>
+<p>Cofactors: A₁₁ = 0, A₁₂ = −11, A₁₃ = 0; A₂₁ = 3, A₂₂ = 1, A₂₃ = −1; A₃₁ = 2, A₃₂ = 8, A₃₃ = 3.</p>
+<p>adj A = [0 3 2; −11 1 8; 0 −1 3].</p>
+<p>A(adj A): row 1 (1, −1, 2) → (0 + 11 + 0, 3 − 1 − 2, 2 − 8 + 6) = (11, 0, 0); row 2 (3, 0, −2) → (0, 9 + 2, 6 − 6) = (0, 11, 0); row 3 (1, 0, 3) → (0, 3 − 3, 2 + 9) = (0, 0, 11).</p>
+<p>(adj A)A: row 1 (0, 3, 2) → (9 + 2, 0, −6 + 6) = (11, 0, 0); row 2 (−11, 1, 8) → (−11 + 3 + 8, 11, −22 − 2 + 24) = (0, 11, 0); row 3 (0, −1, 3) → (−3 + 3, 0, 2 + 9) = (0, 0, 11).</p>
+<p>Both equal 11I = |A|I. ✔</p>
+<p><strong>Exercise 14.</strong> Verify (AB)⁻¹ = B⁻¹A⁻¹ for A = [2 3; 1 −4], B = [1 −2; −1 3].</p>
+<p>Solution: AB = [2 − 3, −4 + 9; 1 + 4, −2 − 12] = [−1 5; 5 −14]. |AB| = 14 − 25 = −11.</p>
+<p>(AB)⁻¹ = (1/−11)[−14 −5; −5 −1] = (1/11)[14 5; 5 1].</p>
+<p>|A| = −8 − 3 = −11, A⁻¹ = (1/−11)[−4 −3; −1 2] = (1/11)[4 3; 1 −2]. |B| = 3 − 2 = 1, B⁻¹ = [3 2; 1 1].</p>
+<p>B⁻¹A⁻¹ = (1/11)[12 + 2, 9 − 4; 4 + 1, 3 − 2] = (1/11)[14 5; 5 1]. ✔</p>
+<p><strong>Exercise 15.</strong> Verify (A′)⁻¹ = (A⁻¹)′ for A = [2 5; 1 3].</p>
+<p>Solution: |A| = 6 − 5 = 1, A⁻¹ = [3 −5; −1 2], so (A⁻¹)′ = [3 −1; −5 2].</p>
+<p>A′ = [2 1; 5 3], |A′| = 1, (A′)⁻¹ = [3 −1; −5 2]. Equal. ✔</p>
+<p><strong>Exercise 16.</strong> Show that A = [2 3; 1 2] satisfies A² − 4A + I = O, and hence find A⁻¹.</p>
+<p>Solution: A² = [4 + 3, 6 + 6; 2 + 2, 3 + 4] = [7 12; 4 7]; 4A = [8 12; 4 8].</p>
+<p>A² − 4A + I = [7 − 8 + 1, 0; 0, 7 − 8 + 1] = O. ✔</p>
+<p>Multiplying by A⁻¹: A − 4I + A⁻¹ = O, so A⁻¹ = 4I − A = <strong>[2 −3; −1 2]</strong>. (Check: |A| = 1 and adj A = [2 −3; −1 2].)</p>
+<p><strong>Exercise 17.</strong> Solve 5x + 2y = 3, 3x + 2y = 5 by the matrix method.</p>
+<p>Solution: |A| = 10 − 6 = 4; adj A = [2 −2; −3 5].</p>
+<p>X = (1/4)[2(3) − 2(5); −3(3) + 5(5)] = (1/4)[−4; 16] = [−1; 4]. <strong>x = −1, y = 4.</strong></p>
+<p><strong>Exercise 18.</strong> Find AB for A = [2 −1 1; −1 2 −1; 1 −1 2] and B = [3 1 −1; 1 3 1; −1 1 3]. Use it to solve 2x − y + z = −1, −x + 2y − z = 4, x − y + 2z = −3.</p>
+<p>Solution: B is adj A (Example 25), so AB = |A|I = 4I = [4 0 0; 0 4 0; 0 0 4]. (Row 1: 6 − 1 − 1 = 4, 2 − 3 + 1 = 0, −2 − 1 + 3 = 0, and so on.)</p>
+<p>Hence A(B/4) = I, so A⁻¹ = (1/4)B.</p>
+<p>X = (1/4)B[−1; 4; −3] = (1/4)[−3 + 4 + 3; −1 + 12 − 3; 1 + 4 − 9] = (1/4)[4; 8; −4] = [1; 2; −1].</p>
+<p><strong>x = 1, y = 2, z = −1.</strong></p>
+<p><strong>Exercise 19.</strong> Examine the consistency of x + y + z = 3, 2x − y + z = 2, 3x + 2z = 6.</p>
+<p>Solution: A = [1 1 1; 2 −1 1; 3 0 2]. |A| = 1(−2 − 0) − 1(4 − 3) + 1(0 + 3) = −2 − 1 + 3 = 0.</p>
+<p>Cofactors: A₁₁ = −2, A₁₂ = −1, A₁₃ = 3; A₂₁ = −2, A₂₂ = −1, A₂₃ = 3; A₃₁ = 2, A₃₂ = 1, A₃₃ = −3.</p>
+<p>adj A = [−2 −2 2; −1 −1 1; 3 3 −3].</p>
+<p>(adj A)B = [−6 − 4 + 12; −3 − 2 + 6; 9 + 6 − 18] = [2; 1; −3] ≠ O. <strong>Inconsistent.</strong> (Adding the first two equations gives 3x + 2z = 5, which contradicts 3x + 2z = 6.)</p>
+<p><strong>Exercise 20.</strong> Solve 4x − 3y = 6, 3x + 2y = 13 by Cramer&#x27;s rule.</p>
+<p>Solution: D = 8 + 9 = 17; D₁ = |6 −3; 13 2| = 12 + 39 = 51; D₂ = |4 6; 3 13| = 52 − 18 = 34.</p>
+<p>x = 51/17 = <strong>3</strong>, y = 34/17 = <strong>2</strong>.</p>
+<p><strong>Exercise 21.</strong> Solve 2x − y + 3z = 2, x + y + z = 3, x − y + z = 1 by Cramer&#x27;s rule.</p>
+<p>Solution:</p>
+<p>D = 2(1 + 1) + 1(1 − 1) + 3(−1 − 1) = 4 + 0 − 6 = −2.</p>
+<p>D₁ = |2 −1 3; 3 1 1; 1 −1 1| = 2(1 + 1) + 1(3 − 1) + 3(−3 − 1) = 4 + 2 − 12 = −6.</p>
+<p>D₂ = |2 2 3; 1 3 1; 1 1 1| = 2(3 − 1) − 2(1 − 1) + 3(1 − 3) = 4 − 0 − 6 = −2.</p>
+<p>D₃ = |2 −1 2; 1 1 3; 1 −1 1| = 2(1 + 3) + 1(1 − 3) + 2(−1 − 1) = 8 − 2 − 4 = 2.</p>
+<p>x = 3, y = 1, z = −1. <strong>Check:</strong> 6 − 1 − 3 = 2 ✔.</p>
+<p><strong>Exercise 22.</strong> Using Cramer&#x27;s rule, show that 2x − y = 5, 4x − 2y = 7 has no solution.</p>
+<p>Solution: D = −4 + 4 = 0. D₁ = |5 −1; 7 −2| = −10 + 7 = −3 ≠ 0. Since D = 0 and D₁ ≠ 0, the system is <strong>inconsistent</strong>.</p>
+<p><strong>Exercise 23.</strong> The sum of three numbers is 9. The first number plus twice the second, minus the third, is 4. Three times the first, minus the second, plus the third, is 7. Find the numbers by the matrix method.</p>
+<p>Solution: x + y + z = 9, x + 2y − z = 4, 3x − y + z = 7.</p>
+<p>A = [1 1 1; 1 2 −1; 3 −1 1]; |A| = 1(2 − 1) − 1(1 + 3) + 1(−1 − 6) = 1 − 4 − 7 = −10.</p>
+<p>Cofactors: A₁₁ = 1, A₁₂ = −4, A₁₃ = −7; A₂₁ = −2, A₂₂ = −2, A₂₃ = 4; A₃₁ = −3, A₃₂ = 2, A₃₃ = 1.</p>
+<p>adj A = [1 −2 −3; −4 −2 2; −7 4 1].</p>
+<p>(adj A)B = [9 − 8 − 21; −36 − 8 + 14; −63 + 16 + 7] = [−20; −30; −40]; X = (1/−10)[−20; −30; −40] = [2; 3; 4].</p>
+<p><strong>The numbers are 2, 3 and 4.</strong></p>
+<p><strong>Exercise 24.</strong> A workshop makes chairs, tables and cupboards. The hours needed per item are:</p>
+<div class="table"><table><thead><tr><th>Department</th><th>Chair</th><th>Table</th><th>Cupboard</th><th>Hours available</th></tr></thead><tbody><tr><td>Cutting</td><td>1</td><td>2</td><td>3</td><td>55</td></tr><tr><td>Assembly</td><td>2</td><td>1</td><td>2</td><td>60</td></tr><tr><td>Polishing</td><td>1</td><td>1</td><td>4</td><td>50</td></tr></tbody></table></div>
+<p>If all hours are fully used, find the number of each item made, using Cramer&#x27;s rule.</p>
+<p>Solution: x + 2y + 3z = 55, 2x + y + 2z = 60, x + y + 4z = 50.</p>
+<p>D = 1(4 − 2) − 2(8 − 2) + 3(2 − 1) = 2 − 12 + 3 = −7.</p>
+<p>D₁ = |55 2 3; 60 1 2; 50 1 4| = 55(4 − 2) − 2(240 − 100) + 3(60 − 50) = 110 − 280 + 30 = −140.</p>
+<p>D₂ = |1 55 3; 2 60 2; 1 50 4| = 1(240 − 100) − 55(8 − 2) + 3(100 − 60) = 140 − 330 + 120 = −70.</p>
+<p>D₃ = |1 2 55; 2 1 60; 1 1 50| = 1(50 − 60) − 2(100 − 60) + 55(2 − 1) = −10 − 80 + 55 = −35.</p>
+<p>x = 20, y = 10, z = 5. <strong>20 chairs, 10 tables and 5 cupboards.</strong></p>
+<h2 id="think-deeper-short-and-long-answers">Think deeper: short and long answers</h2>
+<h3 id="short-answer-questions-3-marks-each">Short answer questions (3 marks each)</h3>
+<p><strong>Q1.</strong> A stationer tells you: &quot;2 pens and 3 notebooks cost ₹110, and 4 pens and 6 notebooks cost ₹220.&quot; Using determinants, explain whether the price of a pen and of a notebook can be found from this information.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">Let pen = ₹x, notebook = ₹y: 2x + 3y = 110 and 4x + 6y = 220.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">D = |2 3; 4 6| = 12 − 12 = 0, so there is no unique solution.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">D₁ = 110×6 − 3×220 = 0 and D₂ = 2×220 − 4×110 = 0.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">Second statement is just double the first; the lines coincide, so there are infinitely many possible price pairs.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>Let the price of a pen be ₹x and of a notebook ₹y. Then 2x + 3y = 110 and 4x + 6y = 220. Here D = |2 3; 4 6| = 12 − 12 = 0, so Cramer&#x27;s rule cannot give a unique answer. Also D₁ = |110 3; 220 6| = 660 − 660 = 0 and D₂ = |2 110; 4 220| = 440 − 440 = 0. The second statement is simply twice the first, so it gives no new information. The system is consistent with infinitely many solutions (for example x = 40, y = 10 or x = 25, y = 20). The prices cannot be found; one more independent fact is needed.</p></div></div>
+<p><strong>Q2.</strong> A and B are square matrices of order 3 with |A| = 3 and |B| = −2. Find |2AB|, |adj A| and |(AB)⁻¹|, giving the property used each time.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">|2AB| = 2³|AB| = 8|A||B| = 8 × 3 × (−2) = −48, using |kM| = kⁿ|M| and |AB| = |A||B|.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">|adj A| = |A|ⁿ⁻¹ = 3² = 9, from A(adj A) = |A|I.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">|AB| = −6 ≠ 0, so AB is invertible and |(AB)⁻¹| = 1/|AB| = −1/6.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>Since the order is n = 3, |2AB| = 2³|AB| = 8|A||B| = 8 × 3 × (−2) = −48, using |kM| = kⁿ|M| and the product rule |AB| = |A||B|. Taking determinants in A(adj A) = |A|I gives |A||adj A| = |A|³, so |adj A| = |A|² = 9. Finally |AB| = 3 × (−2) = −6, which is non-zero, so AB is non-singular and its inverse exists. From (AB)(AB)⁻¹ = I we get |AB||(AB)⁻¹| = 1, so |(AB)⁻¹| = 1/(−6) = −1/6.</p></div></div>
+<h3 id="long-answer-question-5-marks">Long answer question (5 marks)</h3>
+<p><strong>Q3.</strong> A charitable trust invests ₹30,000 in three bonds paying 5%, 7% and 8% simple interest per year. The total annual interest is ₹2,000, and the amount in the 5% bond is ₹2,000 more than the amount in the 7% bond. Using the matrix method, find the amount invested in each bond.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">Let x, y, z be amounts at 5%, 7%, 8%: x + y + z = 30000, 5x + 7y + 8z = 200000, x − y = 2000.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">A = [1 1 1; 1 −1 0; 5 7 8], |A| = −8 − 8 + 12 = −4 ≠ 0, so a unique solution exists.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">Cofactors give adj A = [−8 −1 1; −8 3 1; 12 −2 −2].</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">(adj A)B = [−42000; −34000; −44000].</span></li><li class="sv-step"><span class="sv-n">5</span><span class="sv-t">X = (1/−4)(adj A)B = [10500; 8500; 11000].</span></li><li class="sv-step"><span class="sv-n">6</span><span class="sv-t">Check interest: 525 + 595 + 880 = 2000.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>Let ₹x, ₹y and ₹z be invested at 5%, 7% and 8%. Then x + y + z = 30000. The interest condition 0.05x + 0.07y + 0.08z = 2000, multiplied by 100, gives 5x + 7y + 8z = 200000. The third condition gives x − y = 2000. Reordering the rows, AX = B with A = [1 1 1; 1 −1 0; 5 7 8], X = [x; y; z] and B = [30000; 2000; 200000].</p><p>|A| = 1(−8 − 0) − 1(8 − 0) + 1(7 + 5) = −8 − 8 + 12 = −4 ≠ 0, so A⁻¹ exists and the solution is unique. The cofactors are A₁₁ = −8, A₁₂ = −8, A₁₃ = 12; A₂₁ = −1, A₂₂ = 3, A₂₃ = −2; A₃₁ = 1, A₃₂ = 1, A₃₃ = −2. So adj A = [−8 −1 1; −8 3 1; 12 −2 −2]. Then (adj A)B = [−240000 − 2000 + 200000; −240000 + 6000 + 200000; 360000 − 4000 − 400000] = [−42000; −34000; −44000], and X = A⁻¹B = (1/−4)(adj A)B = [10500; 8500; 11000].</p><p>The trust invests ₹10,500 at 5%, ₹8,500 at 7% and ₹11,000 at 8%. Check: the total is 10500 + 8500 + 11000 = 30000; the interest is 525 + 595 + 880 = ₹2,000; and 10500 − 8500 = 2000. All three conditions hold. Because |A| ≠ 0, this is the only way to meet the trust&#x27;s conditions.</p></div></div>
+<h2 id="practice-questions">Practice questions</h2>
+<ol><li>(1 mark) A is a 2×2 matrix with |A| = 5. Find |3A|.</li><li>(1 mark) Find the values of k for which [k 8; 2 k] is singular.</li><li>(2 marks) For A = [2 −3 5; 6 0 4; 1 5 −7], find the minor M₁₂, the cofactor A₁₂ and the cofactor A₃₂.</li><li>(2 marks) Without expanding, show that |32 4 7; 42 6 9; 13 5 2| = 0.</li><li>(2 marks) A is a 3×3 matrix with |A| = −4. Find |adj A| and |2A⁻¹|.</li><li>(3 marks) Find the inverse of A = [4 −1; 3 2] and verify AA⁻¹ = I.</li><li>(3 marks) Solve 2x + 5y = 1, 3x + 2y = 7 by Cramer&#x27;s rule.</li><li>(3 marks) Show that x + y + z = 3, 2x − y + z = 2, 3x + 2z = 5 has infinitely many solutions, and find them.</li><li>(5 marks) Find A⁻¹ for A = [1 1 −1; 2 1 1; 1 −1 2]. Hence solve x + y − z = 0, 2x + y + z = 7, x − y + 2z = 5.</li><li>(Case-based, 4 marks) A cinema sells Gold (₹x), Silver (₹y) and Regular (₹z) tickets. On Friday it sold 20 Gold, 30 Silver and 40 Regular tickets and collected ₹18,000; on Saturday 30, 20 and 50 tickets for ₹20,500; on Sunday 40, 30 and 20 tickets for ₹21,000. Dividing each equation by 10 gives 2x + 3y + 4z = 1800, 3x + 2y + 5z = 2050, 4x + 3y + 2z = 2100. (a) Write the system as AX = B. (1 mark) (b) Find |A| and state what it tells you. (1 mark) (c) Find x by Cramer&#x27;s rule, and then find y and z. (2 marks)</li></ol>
+<h3 id="answers">Answers</h3>
+<ol><li>|3A| = 3²|A| = 9 × 5 = <strong>45</strong>.</li><li>k² − 16 = 0, so <strong>k = ±4</strong>.</li><li>M₁₂ = |6 4; 1 −7| = −42 − 4 = <strong>−46</strong>; A₁₂ = (−1)³(−46) = <strong>46</strong>; A₃₂ = −|2 5; 6 4| = −(8 − 30) = <strong>22</strong>.</li><li>C₁ → C₁ − 4C₃: the new C₁ is (32 − 28, 42 − 36, 13 − 8) = (4, 6, 5), which equals C₂. Two identical columns, so the determinant is 0.</li><li>|adj A| = |A|² = <strong>16</strong>; |2A⁻¹| = 2³ × (1/|A|) = 8 × (−1/4) = <strong>−2</strong>.</li><li>|A| = 8 + 3 = 11; adj A = [2 1; −3 4]; <strong>A⁻¹ = (1/11)[2 1; −3 4]</strong>. Check: [4 −1; 3 2][2 1; −3 4] = [8 + 3, 4 − 4; 6 − 6, 3 + 8] = 11I, so AA⁻¹ = I.</li><li>D = 4 − 15 = −11; D₁ = |1 5; 7 2| = 2 − 35 = −33; D₂ = |2 1; 3 7| = 14 − 3 = 11. <strong>x = 3, y = −1.</strong></li><li>|A| = 0 and adj A = [−2 −2 2; −1 −1 1; 3 3 −3] (Exercise 19). With B = [3; 2; 5]: (adj A)B = [−6 − 4 + 10; −3 − 2 + 5; 9 + 6 − 15] = O. Adding the first two equations gives 3x + 2z = 5, the third equation, so it is not independent. Let z = k. Then 3x = 5 − 2k, so x = (5 − 2k)/3, and y = 3 − x − z = (4 − k)/3. <strong>Solution: x = (5 − 2k)/3, y = (4 − k)/3, z = k</strong>, for any real k (for example k = 1 gives x = y = z = 1).</li><li>|A| = 1(2 + 1) − 1(4 − 1) + (−1)(−2 − 1) = 3 − 3 + 3 = 3. Cofactors: A₁₁ = 3, A₁₂ = −3, A₁₃ = −3; A₂₁ = −1, A₂₂ = 3, A₂₃ = 2; A₃₁ = 2, A₃₂ = −3, A₃₃ = −1. <strong>A⁻¹ = (1/3)[3 −1 2; −3 3 −3; −3 2 −1].</strong> With B = [0; 7; 5]: X = (1/3)[0 − 7 + 10; 0 + 21 − 15; 0 + 14 − 5] = (1/3)[3; 6; 9] = [1; 2; 3]. <strong>x = 1, y = 2, z = 3.</strong></li><li>(a) A = [2 3 4; 3 2 5; 4 3 2], X = [x; y; z], B = [1800; 2050; 2100]. (b) |A| = 2(4 − 15) − 3(6 − 20) + 4(9 − 8) = −22 + 42 + 4 = <strong>24</strong> ≠ 0, so the ticket prices are uniquely determined. (c) D₁ = |1800 3 4; 2050 2 5; 2100 3 2| = 1800(4 − 15) − 3(4100 − 10500) + 4(6150 − 4200) = −19800 + 19200 + 7800 = 7200, so <strong>x = 7200/24 = 300</strong>. Substituting: 3y + 4z = 1200 and 2y + 5z = 1150. Doubling the first and tripling the second: 6y + 8z = 2400 and 6y + 15z = 3450, so 7z = 1050, <strong>z = 150</strong>, and y = (1200 − 600)/3 = <strong>200</strong>. Gold ₹300, Silver ₹200, Regular ₹150.</li></ol>
+    </div></div>
+  </div>
+  <div class="wrap"><aside class="safe" role="note" aria-label="Important: please read"><p class="safe-h">🛡️ Please read before you study</p><ul><li><span aria-hidden="true">📘</span> For study only. These notes are prepared with the help of AI and checked, but they can still contain mistakes. Confirm important facts with your textbook, official sources and teachers. Always check the current CBSE syllabus for your session and follow your NCERT textbook and teachers.</li><li><span aria-hidden="true">🏛️</span> Aarambh is an independent, free library. It is not connected with or approved by CBSE, NCERT, UPSC, NTA, NMC, BCI, any university or any exam board.</li></ul><p class="safe-f">Found an error? <a class="lnk btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Applied%20Mathematics%20%2F%20Chapter%203%20Determinants%2C%20Inverse%20of%20a%20Matrix%20and%20Simultaneous%20Equations.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a> · Read the full <a href="../../../terms/">Terms of use and disclaimer</a>.</p></aside></div>
+  <div class="wrap ch-end">
+    <button class="btn ch-done" type="button" data-done data-key="c12-applied-mathematics/determinants-inverse-and-simultaneous-equations" data-subj="c12-applied-mathematics" data-title="Determinants, Inverse of a Matrix and Simultaneous Equations" data-sub="Class 12 Applied Mathematics">✓ Mark this chapter as done</button>
+    <p class="ch-report">Spotted an error in this chapter? <a class="lnk btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Applied%20Mathematics%20%2F%20Chapter%203%20Determinants%2C%20Inverse%20of%20a%20Matrix%20and%20Simultaneous%20Equations.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a> and it will be checked and fixed.</p>
+  </div>
+  <div class="wrap"><nav class="pn" aria-label="Chapters"><a class="pn-prev" href="../../../subjects/c12-applied-mathematics/matrices/"><span>Chapter 2</span>Matrices</a><a class="pn-next" href="../../../subjects/c12-applied-mathematics/differentiation-and-its-applications/"><span>Chapter 4</span>Differentiation and its Applications</a></nav></div>
+</article>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p class="foot-name">Aarambh</p>
+    <p>Notes for school, UPSC, law, MBBS and personality development. Free to read, download and share for study.</p>
+    <p class="foot-links"><a href="../../../about/">About</a><a href="../../../privacy/">Privacy policy</a><a href="../../../terms/">Terms and disclaimer</a><a href="../../../feedback/">Feedback</a></p>
+    <p class="foot-small">Aarambh is an independent study resource. It is not affiliated with the Union Public Service Commission (UPSC), any government body, or any university.</p>
+    <p class="foot-small">Notes are prepared for exam revision. Check figures, dates and sections against your standard textbooks and the current syllabus before relying on them. MBBS notes are for exam study, not medical advice.</p>
+  </div>
+</footer>
+<script src="../../../assets/site.js?v=da087dc71c" defer></script>
+<script src="../../../assets/quiz.js?v=da087dc71c" defer></script>
+<script src="../../../assets/anim.js?v=da087dc71c" defer></script>
+<script src="../../../assets/level.js?v=da087dc71c" defer></script>
+<script src="../../../assets/solve.js?v=da087dc71c" defer></script>
+<script src="../../../assets/progress.js?v=da087dc71c" defer></script>
+<script src="../../../assets/ticker.js?v=da087dc71c" defer></script>
+<script src="../../../assets/mindmap.js?v=da087dc71c" defer></script>
+<script src="../../../assets/scenes.js?v=da087dc71c" defer></script>
+
+</body>
+</html>
