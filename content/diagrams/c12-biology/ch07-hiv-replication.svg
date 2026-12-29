@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 290" font-family="Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#333333"/></marker></defs>
+<text x="260" y="22" font-size="13" font-weight="bold" text-anchor="middle" fill="#222222">How HIV (a retrovirus) multiplies and causes AIDS</text>
+<g font-size="10.5" fill="#222222">
+<rect x="15" y="40" width="150" height="72" rx="6" fill="#e8f0f8" stroke="#1f4e79"/>
+<text x="24" y="60">1. HIV enters a</text>
+<text x="24" y="76">macrophage (envelope</text>
+<text x="24" y="92">around RNA genome)</text>
+<rect x="185" y="40" width="150" height="72" rx="6" fill="#e8f0f8" stroke="#1f4e79"/>
+<text x="194" y="60">2. Reverse transcriptase</text>
+<text x="194" y="76">copies viral RNA</text>
+<text x="194" y="92">into viral DNA</text>
+<rect x="355" y="40" width="150" height="72" rx="6" fill="#e8f0f8" stroke="#1f4e79"/>
+<text x="364" y="60">3. Viral DNA is</text>
+<text x="364" y="76">incorporated into the</text>
+<text x="364" y="92">host cell's DNA</text>
+<rect x="355" y="170" width="150" height="72" rx="6" fill="#fdf0e6" stroke="#8a3b12"/>
+<text x="364" y="190">4. Infected cell makes</text>
+<text x="364" y="206">new viruses; macrophage</text>
+<text x="364" y="222">acts as "HIV factory"</text>
+<rect x="185" y="170" width="150" height="72" rx="6" fill="#fdf0e6" stroke="#8a3b12"/>
+<text x="194" y="190">5. HIV enters helper</text>
+<text x="194" y="206">T cells (TH); progeny</text>
+<text x="194" y="222">attack more TH cells</text>
+<rect x="15" y="170" width="150" height="72" rx="6" fill="#fbe3e3" stroke="#a12a2a"/>
+<text x="24" y="190">6. TH count falls:</text>
+<text x="24" y="206">immunodeficiency and</text>
+<text x="24" y="222">opportunistic infections</text>
+</g>
+<g stroke="#333333" stroke-width="1.6" fill="none" marker-end="url(#a)">
+<line x1="165" y1="76" x2="183" y2="76"/>
+<line x1="335" y1="76" x2="353" y2="76"/>
+<line x1="430" y1="112" x2="430" y2="168"/>
+<line x1="355" y1="206" x2="337" y2="206"/>
+<line x1="185" y1="206" x2="167" y2="206"/>
+</g>
+<text x="260" y="266" font-size="10.5" text-anchor="middle" fill="#333333">Opportunistic infections: bacteria (Mycobacterium), viruses, fungi, parasites (Toxoplasma).</text>
+<text x="260" y="282" font-size="10.5" text-anchor="middle" fill="#333333">Time-lag from infection to AIDS: usually 5 to 10 years. Diagnostic test: ELISA.</text>
+</svg>
