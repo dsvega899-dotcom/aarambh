@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="260" fill="#fff"/>
+<line x1="150.0" y1="170.0" x2="67.3" y2="226.0" stroke="#495057" stroke-width="1.4"/>
+<polygon points="60.7,230.5 65.5,223.3 69.1,228.6" fill="#495057"/>
+<text x="52.7" y="242.5" font-size="13" text-anchor="middle" fill="#495057" font-weight="bold">X</text>
+<line x1="150.0" y1="170.0" x2="340.0" y2="170.0" stroke="#495057" stroke-width="1.4"/>
+<polygon points="348.0,170.0 340.0,173.2 340.0,166.8" fill="#495057"/>
+<text x="358.0" y="174.0" font-size="13" text-anchor="middle" fill="#495057" font-weight="bold">Y</text>
+<line x1="150.0" y1="170.0" x2="150.0" y2="26.8" stroke="#495057" stroke-width="1.4"/>
+<polygon points="150.0,18.8 153.2,26.8 146.8,26.8" fill="#495057"/>
+<text x="160.0" y="22.8" font-size="13" text-anchor="middle" fill="#495057" font-weight="bold">Z</text>
+<line x1="101.2" y1="205.9" x2="247.6" y2="98.3" stroke="#adb5bd" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="150.0" y1="170.0" x2="239.6" y2="104.2" stroke="#e03131" stroke-width="2.6"/>
+<polygon points="247.6,98.3 241.9,107.4 237.2,101.0" fill="#e03131"/>
+<circle cx="247.6" cy="98.3" r="3.5" fill="#e03131"/>
+<text x="255.6" y="92.3" font-size="13" text-anchor="start" fill="#e03131" font-weight="bold">P(x, y, z)</text>
+<polyline fill="none" stroke="#1c7ed6" stroke-width="2" points="107.6,198.7 110.3,196.8 113.0,194.8 115.9,192.8 118.8,190.7 121.8,188.6 124.9,186.4 128.0,184.2 131.2,182.0 134.4,179.7 137.6,177.5 140.9,175.2 144.2,172.8 147.5,170.5 150.8,168.2 154.1,165.9 157.4,163.6 160.7,161.3 163.9,159.0 167.2,156.8 170.4,154.5 173.5,152.4 176.6,150.2 179.6,148.1 182.6,146.1"/>
+<text x="134.2" y="186.8" font-size="15" text-anchor="middle" fill="#1c7ed6" font-weight="bold">α</text>
+<polyline fill="none" stroke="#2f9e44" stroke-width="2" points="232.8,170.0 231.8,168.7 230.7,167.4 229.5,166.0 228.2,164.7 226.9,163.4 225.5,162.1 224.0,160.8 222.4,159.5 220.8,158.2 219.1,157.0 217.4,155.7 215.6,154.5 213.7,153.2 211.8,152.0 209.8,150.8 207.7,149.6 205.6,148.5 203.4,147.4 201.2,146.2 198.9,145.1 196.6,144.1 194.3,143.0 191.9,142.0 189.5,141.0"/>
+<text x="223.6" y="168.5" font-size="15" text-anchor="middle" fill="#2f9e44" font-weight="bold">β</text>
+<polyline fill="none" stroke="#e8590c" stroke-width="2" points="150.0,112.4 151.4,113.0 152.7,113.6 154.1,114.4 155.4,115.2 156.8,116.2 158.1,117.3 159.4,118.4 160.7,119.7 162.0,121.0 163.3,122.4 164.5,123.9 165.7,125.5 166.9,127.2 168.0,128.9 169.2,130.7 170.2,132.6 171.3,134.6 172.3,136.6 173.3,138.7 174.2,140.8 175.1,143.0 175.9,145.2 176.7,147.5 177.4,149.8"/>
+<text x="173.7" y="123.5" font-size="15" text-anchor="middle" fill="#e8590c" font-weight="bold">γ</text>
+<circle cx="150.0" cy="170.0" r="3.5" fill="#212529"/>
+<text x="140.0" y="164.0" font-size="14" text-anchor="middle" fill="#212529" font-weight="bold">O</text>
+<text x="194.6" y="123.0" font-size="14" text-anchor="middle" fill="#e03131" font-weight="bold" font-style="italic">r</text>
+<text x="415.0" y="40.0" font-size="12" text-anchor="middle" fill="#e03131" font-weight="bold">l = cos α, m = cos β, n = cos γ</text>
+<text x="415.0" y="66.0" font-size="12" text-anchor="middle" fill="#495057">x = l r,  y = m r,  z = n r</text>
+<text x="415.0" y="90.0" font-size="13" text-anchor="middle" fill="#495057" font-weight="bold">l² + m² + n² = 1</text>
+<text x="415.0" y="120.0" font-size="11" text-anchor="middle" fill="#495057">Reversing the line gives</text>
+<text x="415.0" y="135.0" font-size="11" text-anchor="middle" fill="#495057">−l, −m, −n</text>
+</svg>

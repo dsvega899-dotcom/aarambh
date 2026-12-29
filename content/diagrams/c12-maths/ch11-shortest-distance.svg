@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="260" fill="#fff"/>
+<line x1="320.1" y1="144.7" x2="225.7" y2="229.1" stroke="#1c7ed6" stroke-width="2.2"/>
+<line x1="173.8" y1="84.6" x2="372.8" y2="69.7" stroke="#2f9e44" stroke-width="2.2"/>
+<text x="225.7" y="245.1" font-size="15" text-anchor="middle" fill="#1c7ed6" font-weight="bold">l₁</text>
+<text x="384.8" y="73.7" font-size="15" text-anchor="middle" fill="#2f9e44" font-weight="bold">l₂</text>
+<line x1="275.0" y1="185.0" x2="275.0" y2="77.0" stroke="#e03131" stroke-width="2.6"/>
+<text x="283.0" y="131.0" font-size="14" text-anchor="start" fill="#e03131" font-weight="bold">d = PQ</text>
+<circle cx="275.0" cy="185.0" r="3.5" fill="#e03131"/>
+<circle cx="275.0" cy="77.0" r="3.5" fill="#e03131"/>
+<text x="263.0" y="191.0" font-size="14" text-anchor="middle" fill="#212529" font-weight="bold">P</text>
+<text x="263.0" y="73.0" font-size="14" text-anchor="middle" fill="#212529" font-weight="bold">Q</text>
+<circle cx="60.0" cy="235.0" r="3.5" fill="#212529"/>
+<text x="50.0" y="239.0" font-size="14" text-anchor="middle" fill="#212529" font-weight="bold">O</text>
+<line x1="60.0" y1="235.0" x2="236.9" y2="211.5" stroke="#1c7ed6" stroke-width="1.6" stroke-dasharray="5,4"/>
+<polygon points="246.8,210.2 237.4,215.5 236.4,207.6" fill="#1c7ed6"/>
+<line x1="60.0" y1="235.0" x2="194.0" y2="89.9" stroke="#2f9e44" stroke-width="1.6" stroke-dasharray="5,4"/>
+<polygon points="200.8,82.5 197.0,92.6 191.1,87.2" fill="#2f9e44"/>
+<circle cx="246.8" cy="210.2" r="3.5" fill="#212529"/>
+<circle cx="200.8" cy="82.5" r="3.5" fill="#212529"/>
+<text x="232.8" y="226.2" font-size="14" text-anchor="middle" fill="#212529" font-weight="bold">S</text>
+<text x="186.8" y="78.5" font-size="14" text-anchor="middle" fill="#212529" font-weight="bold">T</text>
+<line x1="246.8" y1="210.2" x2="200.8" y2="82.5" stroke="#7048e8" stroke-width="1.6" stroke-dasharray="3,3"/>
+<text x="189.8" y="150.4" font-size="12" text-anchor="middle" fill="#7048e8" font-weight="bold">a⃗₂ − a⃗₁</text>
+<text x="169.4" y="232.6" font-size="14" text-anchor="middle" fill="#1c7ed6" font-weight="bold">a⃗₁</text>
+<text x="114.4" y="160.8" font-size="14" text-anchor="middle" fill="#2f9e44" font-weight="bold">a⃗₂</text>
+<line x1="311.7" y1="168.2" x2="303.5" y2="175.5" stroke="#1c7ed6" stroke-width="2"/>
+<polygon points="297.6,180.8 301.4,173.1 305.7,177.9" fill="#1c7ed6"/>
+<text x="305.6" y="194.8" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="bold">b⃗₁</text>
+<line x1="308.7" y1="62.5" x2="341.2" y2="60.1" stroke="#2f9e44" stroke-width="2"/>
+<polygon points="349.2,59.5 341.4,63.2 341.0,56.9" fill="#2f9e44"/>
+<text x="345.2" y="51.5" font-size="13" text-anchor="middle" fill="#2f9e44" font-weight="bold">b⃗₂</text>
+<text x="430.0" y="190.0" font-size="13" text-anchor="middle" fill="#e03131" font-weight="bold">PQ ⊥ l₁ and PQ ⊥ l₂</text>
+<text x="430.0" y="212.0" font-size="12" text-anchor="middle" fill="#495057">d = |(b⃗₁ × b⃗₂) · (a⃗₂ − a⃗₁)|</text>
+<text x="430.0" y="230.0" font-size="12" text-anchor="middle" fill="#495057">÷ |b⃗₁ × b⃗₂|</text>
+</svg>

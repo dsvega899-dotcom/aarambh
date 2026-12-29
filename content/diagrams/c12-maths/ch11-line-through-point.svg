@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="260" fill="#fff"/>
+<line x1="61.7" y1="198.1" x2="476.6" y2="23.8" stroke="#495057" stroke-width="1.5"/>
+<text x="472.6" y="15.8" font-size="13" text-anchor="end" fill="#495057" font-style="italic">line l</text>
+<line x1="60.0" y1="220.0" x2="191.3" y2="145.0" stroke="#1c7ed6" stroke-width="2.2"/>
+<polygon points="200.0,140.0 193.3,148.4 189.3,141.5" fill="#1c7ed6"/>
+<line x1="60.0" y1="220.0" x2="375.4" y2="66.9" stroke="#e03131" stroke-width="2.2"/>
+<polygon points="384.4,62.6 377.1,70.5 373.7,63.3" fill="#e03131"/>
+<line x1="200.0" y1="140.0" x2="375.2" y2="66.4" stroke="#e8590c" stroke-width="2.6"/>
+<polygon points="384.4,62.6 376.7,70.1 373.6,62.7" fill="#e8590c"/>
+<line x1="300.0" y1="150.0" x2="355.3" y2="126.8" stroke="#2f9e44" stroke-width="2.4"/>
+<polygon points="364.5,122.9 356.9,130.5 353.8,123.1" fill="#2f9e44"/>
+<text x="345.0" y="150.0" font-size="13" text-anchor="start" fill="#2f9e44" font-weight="bold">b⃗ (direction of l)</text>
+<circle cx="60.0" cy="220.0" r="3.5" fill="#212529"/>
+<text x="50.0" y="234.0" font-size="14" text-anchor="middle" fill="#212529" font-weight="bold">O</text>
+<circle cx="200.0" cy="140.0" r="3.5" fill="#212529"/>
+<text x="196.0" y="128.0" font-size="14" text-anchor="middle" fill="#212529" font-weight="bold">A</text>
+<circle cx="384.4" cy="62.6" r="3.5" fill="#212529"/>
+<text x="388.4" y="50.6" font-size="14" text-anchor="middle" fill="#212529" font-weight="bold">P</text>
+<text x="118.0" y="174.0" font-size="16" text-anchor="middle" fill="#1c7ed6" font-weight="bold">a⃗</text>
+<text x="232.2" y="159.3" font-size="16" text-anchor="middle" fill="#e03131" font-weight="bold">r⃗</text>
+<text x="292.2" y="89.3" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="bold">AP⃗ = λ b⃗</text>
+<text x="400.0" y="200.0" font-size="16" text-anchor="middle" fill="#e03131" font-weight="bold">r⃗ = a⃗ + λ b⃗</text>
+<text x="400.0" y="222.0" font-size="12" text-anchor="middle" fill="#495057">λ is any real number</text>
+</svg>
