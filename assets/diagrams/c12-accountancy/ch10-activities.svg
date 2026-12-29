@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 280" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="280" fill="#fff"/>
+<text x="260" y="18" text-anchor="middle" font-size="13" font-weight="bold">Cash flow statement (AS 3): three activities</text>
+<rect x="8" y="30" width="162" height="200" rx="6" fill="#e7f5ff" stroke="#1864ab"/>
+<text x="89" y="47" text-anchor="middle" font-weight="bold" fill="#1864ab">A. Operating</text>
+<text x="16" y="64" font-weight="bold">Indirect method:</text>
+<text x="16" y="79">profit before tax</text>
+<text x="16" y="93">+ depreciation, write-offs,</text>
+<text x="16" y="107">   losses, interest paid</text>
+<text x="16" y="121">− gains, interest and</text>
+<text x="16" y="135">   dividend received</text>
+<text x="16" y="149">± working capital changes</text>
+<text x="16" y="163">   (CA up → minus;</text>
+<text x="16" y="177">   CL up → plus)</text>
+<text x="16" y="191">− income tax paid</text>
+<rect x="179" y="30" width="162" height="200" rx="6" fill="#fff4e6" stroke="#e67700"/>
+<text x="260" y="47" text-anchor="middle" font-weight="bold" fill="#e67700">B. Investing</text>
+<text x="187" y="66" fill="#c92a2a">Out: buy fixed assets,</text>
+<text x="187" y="80" fill="#c92a2a">   intangibles, goodwill</text>
+<text x="187" y="94" fill="#c92a2a">Out: buy long-term</text>
+<text x="187" y="108" fill="#c92a2a">   investments; loans given</text>
+<text x="187" y="128" fill="#2b8a3e">In: sale of fixed assets</text>
+<text x="187" y="142" fill="#2b8a3e">   and investments</text>
+<text x="187" y="156" fill="#2b8a3e">In: interest and dividend</text>
+<text x="187" y="170" fill="#2b8a3e">   received; rent from</text>
+<text x="187" y="184" fill="#2b8a3e">   investment property</text>
+<rect x="350" y="30" width="162" height="200" rx="6" fill="#ebfbee" stroke="#2b8a3e"/>
+<text x="431" y="47" text-anchor="middle" font-weight="bold" fill="#2b8a3e">C. Financing</text>
+<text x="358" y="66" fill="#2b8a3e">In: issue of shares</text>
+<text x="358" y="80" fill="#2b8a3e">   (with premium)</text>
+<text x="358" y="94" fill="#2b8a3e">In: debentures, loans,</text>
+<text x="358" y="108" fill="#2b8a3e">   bank overdraft (CBSE)</text>
+<text x="358" y="128" fill="#c92a2a">Out: repay loans, redeem</text>
+<text x="358" y="142" fill="#c92a2a">   debentures / preference</text>
+<text x="358" y="156" fill="#c92a2a">Out: interest paid</text>
+<text x="358" y="170" fill="#c92a2a">Out: dividend paid</text>
+<text x="358" y="184" fill="#c92a2a">   (last year's proposal)</text>
+<rect x="8" y="240" width="504" height="32" rx="6" fill="#f8f9fa" stroke="#495057"/>
+<text x="260" y="260" text-anchor="middle" font-weight="bold">A + B + C = net change; + opening cash and cash equivalents = closing cash (check with balance sheet)</text>
+</svg>
