@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="260" fill="#fff"/>
+<line x1="20.0" y1="190.0" x2="500.0" y2="190.0" stroke="#495057" stroke-width="1.5"/>
+<text x="500.0" y="180.0" font-size="15" text-anchor="end" fill="#495057" font-weight="bold" font-style="italic">l</text>
+<line x1="60.0" y1="190.0" x2="233.4" y2="54.6" stroke="#1c7ed6" stroke-width="2.6"/>
+<polygon points="241.2,48.4 235.8,57.7 230.9,51.4" fill="#1c7ed6"/>
+<line x1="241.2" y1="48.4" x2="241.2" y2="190.0" stroke="#adb5bd" stroke-width="1.5" stroke-dasharray="5,4"/>
+<polygon points="231.2,190.0 231.2,180.0 241.2,180.0 241.2,190.0" fill="none" fill-opacity="1.0" stroke="#495057"/>
+<line x1="60.0" y1="190.0" x2="231.2" y2="190.0" stroke="#e03131" stroke-width="3.2"/>
+<polygon points="241.2,190.0 231.2,194.0 231.2,186.0" fill="#e03131"/>
+<line x1="330.0" y1="215.0" x2="420.0" y2="215.0" stroke="#2f9e44" stroke-width="2.2"/>
+<polygon points="430.0,215.0 420.0,219.0 420.0,211.0" fill="#2f9e44"/>
+<text x="380.0" y="236.0" font-size="12" text-anchor="middle" fill="#2f9e44">p̂ (unit vector along l)</text>
+<polyline fill="none" stroke="#e8590c" stroke-width="1.6" points="100.0,190.0 100.0,188.7 99.9,187.3 99.8,186.0 99.6,184.7 99.5,183.4 99.2,182.1 98.9,180.8 98.6,179.5 98.2,178.2 97.8,177.0 97.4,175.7 96.9,174.5 96.3,173.3 95.8,172.1 95.2,170.9 94.5,169.8 93.8,168.6 93.1,167.5 92.3,166.4 91.5,165.4"/>
+<text x="112.0" y="180.0" font-size="15" text-anchor="middle" fill="#e8590c" font-weight="bold">θ</text>
+<circle cx="60.0" cy="190.0" r="3.5" fill="#212529"/>
+<text x="52.0" y="208.0" font-size="14" text-anchor="middle" fill="#212529" font-weight="bold">A</text>
+<circle cx="241.2" cy="48.4" r="3.5" fill="#212529"/>
+<text x="247.2" y="42.4" font-size="14" text-anchor="middle" fill="#212529" font-weight="bold">B</text>
+<circle cx="241.2" cy="190.0" r="3.5" fill="#212529"/>
+<text x="245.2" y="208.0" font-size="14" text-anchor="middle" fill="#212529" font-weight="bold">C</text>
+<text x="134.6" y="113.2" font-size="16" text-anchor="middle" fill="#1c7ed6" font-weight="bold">a⃗</text>
+<text x="150.6" y="208.0" font-size="12" text-anchor="middle" fill="#e03131" font-weight="bold">AC⃗ = projection vector</text>
+<text x="400.0" y="40.0" font-size="12" text-anchor="middle" fill="#495057">scalar projection of a⃗ on l</text>
+<text x="400.0" y="58.0" font-size="13" text-anchor="middle" fill="#e03131" font-weight="bold">= |a⃗| cos θ = a⃗ · p̂</text>
+<text x="400.0" y="86.0" font-size="13" text-anchor="middle" fill="#e03131" font-weight="bold">on b⃗:  (a⃗ · b⃗)/|b⃗|</text>
+</svg>
