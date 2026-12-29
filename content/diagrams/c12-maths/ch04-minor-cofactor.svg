@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="260" fill="#fff"/>
+<text x="260" y="22" font-weight="bold" text-anchor="middle" fill="#212529">Minor and cofactor of a₁₂ in a 3 × 3 determinant</text>
+<rect x="40" y="54" width="138" height="28" fill="#ffe3e3"/>
+<rect x="86" y="50" width="46" height="102" fill="#ffe3e3"/>
+<text x="63.0" y="72" text-anchor="middle" fill="#adb5bd" font-weight="normal">a₁₁</text>
+<text x="109.0" y="72" text-anchor="middle" fill="#e03131" font-weight="bold">a₁₂</text>
+<text x="155.0" y="72" text-anchor="middle" fill="#adb5bd" font-weight="normal">a₁₃</text>
+<text x="63.0" y="106" text-anchor="middle" fill="#212529" font-weight="normal">a₂₁</text>
+<text x="109.0" y="106" text-anchor="middle" fill="#adb5bd" font-weight="normal">a₂₂</text>
+<text x="155.0" y="106" text-anchor="middle" fill="#212529" font-weight="normal">a₂₃</text>
+<text x="63.0" y="140" text-anchor="middle" fill="#212529" font-weight="normal">a₃₁</text>
+<text x="109.0" y="140" text-anchor="middle" fill="#adb5bd" font-weight="normal">a₃₂</text>
+<text x="155.0" y="140" text-anchor="middle" fill="#212529" font-weight="normal">a₃₃</text>
+<line x1="36" y1="50" x2="36" y2="152" stroke="#212529" stroke-width="1.5"/>
+<line x1="182" y1="50" x2="182" y2="152" stroke="#212529" stroke-width="1.5"/>
+<line x1="40" y1="67.0" x2="178" y2="67.0" stroke="#e03131" stroke-width="1.5"/>
+<line x1="109.0" y1="50" x2="109.0" y2="152" stroke="#e03131" stroke-width="1.5"/>
+<text x="109.0" y="174" font-size="12" text-anchor="middle" fill="#e03131">delete row 1 and column 2</text>
+<text x="109.0" y="200" font-size="13" text-anchor="middle" fill="#212529">M₁₂ = a₂₁a₃₃ − a₂₃a₃₁</text>
+<text x="109.0" y="222" font-size="13" text-anchor="middle" fill="#7048e8" font-weight="bold">A₁₂ = (−1)¹⁺² M₁₂ = −M₁₂</text>
+<text x="399" y="42" font-size="12" text-anchor="middle" fill="#495057">sign (−1)ⁱ⁺ʲ of each place</text>
+<rect x="330" y="56" width="44" height="34" rx="6" fill="#d3f9d8" stroke="#adb5bd"/>
+<text x="352" y="79" font-size="18" text-anchor="middle" fill="#212529" font-weight="bold">+</text>
+<rect x="376" y="56" width="44" height="34" rx="6" fill="#ffe3e3" stroke="#adb5bd"/>
+<text x="398" y="79" font-size="18" text-anchor="middle" fill="#212529" font-weight="bold">−</text>
+<rect x="422" y="56" width="44" height="34" rx="6" fill="#d3f9d8" stroke="#adb5bd"/>
+<text x="444" y="79" font-size="18" text-anchor="middle" fill="#212529" font-weight="bold">+</text>
+<rect x="330" y="92" width="44" height="34" rx="6" fill="#ffe3e3" stroke="#adb5bd"/>
+<text x="352" y="115" font-size="18" text-anchor="middle" fill="#212529" font-weight="bold">−</text>
+<rect x="376" y="92" width="44" height="34" rx="6" fill="#d3f9d8" stroke="#adb5bd"/>
+<text x="398" y="115" font-size="18" text-anchor="middle" fill="#212529" font-weight="bold">+</text>
+<rect x="422" y="92" width="44" height="34" rx="6" fill="#ffe3e3" stroke="#adb5bd"/>
+<text x="444" y="115" font-size="18" text-anchor="middle" fill="#212529" font-weight="bold">−</text>
+<rect x="330" y="128" width="44" height="34" rx="6" fill="#d3f9d8" stroke="#adb5bd"/>
+<text x="352" y="151" font-size="18" text-anchor="middle" fill="#212529" font-weight="bold">+</text>
+<rect x="376" y="128" width="44" height="34" rx="6" fill="#ffe3e3" stroke="#adb5bd"/>
+<text x="398" y="151" font-size="18" text-anchor="middle" fill="#212529" font-weight="bold">−</text>
+<rect x="422" y="128" width="44" height="34" rx="6" fill="#d3f9d8" stroke="#adb5bd"/>
+<text x="444" y="151" font-size="18" text-anchor="middle" fill="#212529" font-weight="bold">+</text>
+<text x="399" y="188" font-size="12" text-anchor="middle" fill="#212529">Δ = a₁₁A₁₁ + a₁₂A₁₂ + a₁₃A₁₃</text>
+<text x="399" y="208" font-size="11" text-anchor="middle" fill="#868e96">(any row or column works)</text>
+<text x="399" y="232" font-size="11" text-anchor="middle" fill="#868e96">row × cofactors of another row = 0</text>
+</svg>
