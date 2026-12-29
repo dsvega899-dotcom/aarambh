@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 270" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="270" fill="#fff"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#495057"/></marker></defs>
+<text x="260" y="18" text-anchor="middle" font-size="13" font-weight="bold">Section 48: how the cash from the assets is used</text>
+<g text-anchor="middle">
+<rect x="20" y="34" width="150" height="40" rx="6" fill="#f8f9fa" stroke="#495057"/>
+<text x="95" y="51" font-weight="bold">Cash from assets</text>
+<text x="95" y="65">+ cash brought by partners</text>
+<rect x="200" y="34" width="300" height="34" rx="6" fill="#fff5f5" stroke="#c92a2a"/>
+<text x="350" y="49" font-weight="bold" fill="#c92a2a">1. Outside liabilities (third parties)</text>
+<text x="350" y="62">creditors, bills payable, bank loan, unrecorded liabilities</text>
+<rect x="200" y="80" width="300" height="34" rx="6" fill="#fff4e6" stroke="#e67700"/>
+<text x="350" y="95" font-weight="bold" fill="#e67700">2. Partners' loans and advances</text>
+<text x="350" y="108">paid rateably, before any capital</text>
+<rect x="200" y="126" width="300" height="34" rx="6" fill="#e7f5ff" stroke="#1864ab"/>
+<text x="350" y="141" font-weight="bold" fill="#1864ab">3. Partners' capitals</text>
+<text x="350" y="154">balance on each capital account, paid rateably</text>
+<rect x="200" y="172" width="300" height="34" rx="6" fill="#ebfbee" stroke="#2b8a3e"/>
+<text x="350" y="187" font-weight="bold" fill="#2b8a3e">4. Surplus, if any</text>
+<text x="350" y="200">divided in the profit sharing ratio</text>
+</g>
+<line x1="170" y1="54" x2="198" y2="51" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="350" y1="68" x2="350" y2="78" stroke="#495057" stroke-width="1.3" marker-end="url(#a)"/>
+<line x1="350" y1="114" x2="350" y2="124" stroke="#495057" stroke-width="1.3" marker-end="url(#a)"/>
+<line x1="350" y1="160" x2="350" y2="170" stroke="#495057" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="20" y="218" width="480" height="44" rx="6" fill="#fff" stroke="#adb5bd"/>
+<text x="30" y="236" font-weight="bold">Losses (incl. capital deficiency):</text>
+<text x="30" y="252">paid first out of profits, then out of capital, and lastly by partners personally in their profit sharing ratio.</text>
+</svg>
