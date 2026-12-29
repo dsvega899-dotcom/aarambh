@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 367" font-family="Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#333333"/></marker></defs>
+<text x="260" y="20" font-size="13" text-anchor="middle" fill="#222222" font-weight="bold">A brief account of evolution: key times in NCERT (not to scale)</text>
+<line x1="150" y1="36" x2="150" y2="340" stroke="#2c6e9b" stroke-width="3"/>
+<path d="M143,338 L157,338 L150,350 z" fill="#2c6e9b"/>
+<circle cx="150" cy="50" r="5" fill="#d35400"/>
+<text x="138" y="54" font-size="10.5" text-anchor="end" fill="#222222" font-weight="bold">about 20 billion yrs</text>
+<text x="164" y="54" font-size="10.5" text-anchor="start" fill="#222222">universe begins with the Big Bang (NCERT value)</text>
+<circle cx="150" cy="77" r="5" fill="#d35400"/>
+<text x="138" y="81" font-size="10.5" text-anchor="end" fill="#222222" font-weight="bold">about 4.5 billion yrs</text>
+<text x="164" y="81" font-size="10.5" text-anchor="start" fill="#222222">earth forms; no atmosphere at first</text>
+<circle cx="150" cy="104" r="5" fill="#d35400"/>
+<text x="138" y="108" font-size="10.5" text-anchor="end" fill="#222222" font-weight="bold">about 4 billion yrs</text>
+<text x="164" y="108" font-size="10.5" text-anchor="start" fill="#222222">life appears (500 million years after earth formed)</text>
+<circle cx="150" cy="131" r="5" fill="#d35400"/>
+<text x="138" y="135" font-size="10.5" text-anchor="end" fill="#222222" font-weight="bold">about 3 billion yrs</text>
+<text x="164" y="135" font-size="10.5" text-anchor="start" fill="#222222">first non-cellular life (RNA, proteins, polysaccharides)</text>
+<circle cx="150" cy="158" r="5" fill="#d35400"/>
+<text x="138" y="162" font-size="10.5" text-anchor="end" fill="#222222" font-weight="bold">about 2000 mya</text>
+<text x="164" y="162" font-size="10.5" text-anchor="start" fill="#222222">first cellular life: single cells in water; O₂ release begins</text>
+<circle cx="150" cy="185" r="5" fill="#d35400"/>
+<text x="138" y="189" font-size="10.5" text-anchor="end" fill="#222222" font-weight="bold">by 500 mya</text>
+<text x="164" y="189" font-size="10.5" text-anchor="start" fill="#222222">invertebrates formed and active</text>
+<circle cx="150" cy="212" r="5" fill="#d35400"/>
+<text x="138" y="216" font-size="10.5" text-anchor="end" fill="#222222" font-weight="bold">about 350 mya</text>
+<text x="164" y="216" font-size="10.5" text-anchor="start" fill="#222222">jawless fish; lobefins with stout fins move onto land</text>
+<circle cx="150" cy="239" r="5" fill="#d35400"/>
+<text x="138" y="243" font-size="10.5" text-anchor="end" fill="#222222" font-weight="bold">about 320 mya</text>
+<text x="164" y="243" font-size="10.5" text-anchor="start" fill="#222222">sea weeds and a few plants (plants were first on land)</text>
+<circle cx="150" cy="266" r="5" fill="#d35400"/>
+<text x="138" y="270" font-size="10.5" text-anchor="end" fill="#222222" font-weight="bold">next ~200 million yrs</text>
+<text x="164" y="270" font-size="10.5" text-anchor="start" fill="#222222">amphibians → reptiles dominate; giant ferns → coal</text>
+<circle cx="150" cy="293" r="5" fill="#d35400"/>
+<text x="138" y="297" font-size="10.5" text-anchor="end" fill="#222222" font-weight="bold">about 200 mya</text>
+<text x="164" y="297" font-size="10.5" text-anchor="start" fill="#222222">some reptiles return to water (e.g. Ichthyosaurs)</text>
+<circle cx="150" cy="320" r="5" fill="#d35400"/>
+<text x="138" y="324" font-size="10.5" text-anchor="end" fill="#222222" font-weight="bold">about 65 mya</text>
+<text x="164" y="324" font-size="10.5" text-anchor="start" fill="#222222">dinosaurs suddenly disappear; mammals take over</text>
+<text x="138" y="350" font-size="10" text-anchor="end" fill="#2c6e9b">towards the present</text>
+</svg>
