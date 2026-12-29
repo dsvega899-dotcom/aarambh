@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#333333"/></marker></defs>
+<text x="260" y="20" font-size="14" font-weight="bold" text-anchor="middle" fill="#222222">Species–area relationship (Humboldt)</text>
+<!-- left panel -->
+<text x="145" y="44" font-size="12" text-anchor="middle" fill="#1f4e79">(a) Ordinary scale: S = C·A^Z</text>
+<line x1="50" y1="240" x2="245" y2="240" stroke="#333333" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="50" y1="240" x2="50" y2="60" stroke="#333333" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M52,236 C62,150 110,105 235,92" fill="none" stroke="#2e7d32" stroke-width="2.5"/>
+<text x="148" y="258" font-size="11" text-anchor="middle" fill="#333333">Area (A)</text>
+<text x="30" y="150" font-size="11" text-anchor="middle" fill="#333333" transform="rotate(-90 30 150)">Species richness (S)</text>
+<text x="150" y="130" font-size="10" fill="#2e7d32">rises, then levels off</text>
+<text x="150" y="143" font-size="10" fill="#2e7d32">(rectangular hyperbola)</text>
+<!-- right panel -->
+<text x="395" y="44" font-size="11" text-anchor="middle" fill="#1f4e79">(b) Log scale: log S = log C + Z log A</text>
+<line x1="300" y1="240" x2="505" y2="240" stroke="#333333" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="300" y1="240" x2="300" y2="60" stroke="#333333" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="300" y1="200" x2="495" y2="165" stroke="#2e7d32" stroke-width="2.5"/>
+<line x1="300" y1="225" x2="455" y2="75" stroke="#c62828" stroke-width="2.5" stroke-dasharray="6,3"/>
+<circle cx="300" cy="200" r="3.5" fill="#2e7d32"/>
+<text x="294" y="204" font-size="10" text-anchor="end" fill="#2e7d32">log C</text>
+<text x="420" y="202" font-size="10" fill="#2e7d32">Z = 0.1–0.2</text>
+<text x="420" y="214" font-size="10" fill="#2e7d32">(most taxa, regions)</text>
+<text x="328" y="85" font-size="10" fill="#c62828">Z = 0.6–1.2</text>
+<text x="328" y="97" font-size="10" fill="#c62828">(whole continents)</text>
+<text x="402" y="258" font-size="11" text-anchor="middle" fill="#333333">log A</text>
+<text x="282" y="140" font-size="11" text-anchor="middle" fill="#333333" transform="rotate(-90 282 140)">log S</text>
+<text x="260" y="284" font-size="10" text-anchor="middle" fill="#444444">S = species richness, A = area, Z = slope (regression coefficient), C = Y-intercept</text>
+</svg>
