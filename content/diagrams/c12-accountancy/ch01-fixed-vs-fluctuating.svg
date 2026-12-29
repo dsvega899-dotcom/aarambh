@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="300" fill="#fff"/>
+<text x="260" y="18" text-anchor="middle" font-size="13" font-weight="bold">Where each item is posted</text>
+<g text-anchor="middle">
+<rect x="15" y="32" width="235" height="22" rx="4" fill="#e7f5ff" stroke="#1864ab"/>
+<text x="132" y="47" font-weight="bold" fill="#1864ab">Fixed capital method (two accounts)</text>
+<rect x="270" y="32" width="235" height="22" rx="4" fill="#fff4e6" stroke="#e67700"/>
+<text x="387" y="47" font-weight="bold" fill="#e67700">Fluctuating capital method (one account)</text>
+</g>
+<rect x="15" y="64" width="235" height="86" rx="4" fill="#fff" stroke="#1864ab"/>
+<text x="132" y="80" text-anchor="middle" font-weight="bold">Capital A/c (balance stays fixed)</text>
+<text x="25" y="98">Cr: opening capital</text>
+<text x="25" y="113">Cr: additional capital introduced</text>
+<text x="25" y="128">Dr: capital permanently withdrawn</text>
+<text x="25" y="143" fill="#2b8a3e">Always a credit balance</text>
+<rect x="15" y="158" width="235" height="132" rx="4" fill="#fff" stroke="#1864ab"/>
+<text x="132" y="174" text-anchor="middle" font-weight="bold">Current A/c (balance changes)</text>
+<text x="25" y="192">Cr: interest on capital</text>
+<text x="25" y="207">Cr: salary, commission</text>
+<text x="25" y="222">Cr: share of profit</text>
+<text x="25" y="237">Dr: drawings, interest on drawings</text>
+<text x="25" y="252">Dr: share of loss</text>
+<text x="25" y="270" fill="#c92a2a">May show a debit balance</text>
+<text x="25" y="283" fill="#c92a2a">(then shown on the assets side)</text>
+<rect x="270" y="64" width="235" height="226" rx="4" fill="#fff" stroke="#e67700"/>
+<text x="387" y="80" text-anchor="middle" font-weight="bold">Capital A/c (all items)</text>
+<text x="280" y="98">Cr: opening capital</text>
+<text x="280" y="113">Cr: additional capital introduced</text>
+<text x="280" y="128">Cr: interest on capital</text>
+<text x="280" y="143">Cr: salary, commission</text>
+<text x="280" y="158">Cr: share of profit</text>
+<text x="280" y="173">Dr: drawings, interest on drawings</text>
+<text x="280" y="188">Dr: share of loss</text>
+<text x="280" y="203">Dr: capital withdrawn</text>
+<text x="280" y="228" fill="#c92a2a">Balance changes every year and</text>
+<text x="280" y="241" fill="#c92a2a">may even become a debit balance</text>
+<text x="280" y="270" font-weight="bold" fill="#2b8a3e">Use this method when the question</text>
+<text x="280" y="283" font-weight="bold" fill="#2b8a3e">does not say which method</text>
+</svg>
