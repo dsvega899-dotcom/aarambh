@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#fff"/>
+<text x="260" y="18" text-anchor="middle" font-size="13" font-weight="bold">Revaluation Account</text>
+<rect x="20" y="30" width="480" height="24" fill="#f1f3f5" stroke="#495057"/>
+<line x1="260" y1="30" x2="260" y2="250" stroke="#495057"/>
+<text x="30" y="46" font-weight="bold">Dr. (losses)</text>
+<text x="490" y="46" text-anchor="end" font-weight="bold">Cr. (gains)</text>
+<rect x="20" y="54" width="480" height="196" fill="none" stroke="#495057"/>
+<g fill="#c92a2a">
+<text x="30" y="74">Decrease in value of an asset</text>
+<text x="30" y="92">Increase in a liability</text>
+<text x="30" y="110">Unrecorded liability brought in</text>
+<text x="30" y="128">Provision for doubtful debts (new or raised)</text>
+</g>
+<g fill="#2b8a3e">
+<text x="270" y="74">Increase in value of an asset</text>
+<text x="270" y="92">Decrease in a liability</text>
+<text x="270" y="110">Unrecorded asset brought in</text>
+<text x="270" y="128">Liability written back (not payable)</text>
+</g>
+<rect x="28" y="150" width="224" height="88" rx="5" fill="#ebfbee" stroke="#2b8a3e"/>
+<text x="140" y="170" text-anchor="middle" font-weight="bold" fill="#2b8a3e">If credit side is bigger: PROFIT</text>
+<text x="140" y="188" text-anchor="middle">Revaluation A/c Dr.</text>
+<text x="140" y="203" text-anchor="middle">To Old Partners' Capital A/cs</text>
+<text x="140" y="224" text-anchor="middle" font-weight="bold">shared in the OLD ratio</text>
+<rect x="268" y="150" width="224" height="88" rx="5" fill="#fff5f5" stroke="#c92a2a"/>
+<text x="380" y="170" text-anchor="middle" font-weight="bold" fill="#c92a2a">If debit side is bigger: LOSS</text>
+<text x="380" y="188" text-anchor="middle">Old Partners' Capital A/cs Dr.</text>
+<text x="380" y="203" text-anchor="middle">To Revaluation A/c</text>
+<text x="380" y="224" text-anchor="middle" font-weight="bold">shared in the OLD ratio</text>
+</svg>
