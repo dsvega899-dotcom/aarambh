@@ -1,6 +1,12 @@
 [
  {
   "kind": "new",
+  "text": "New: Class 12 Accountancy complete · 10 chapters, every NCERT exercise solved, video solutions + board practice paper",
+  "url": "subjects/c12-accountancy/",
+  "until": "2027-01-03"
+ },
+ {
+  "kind": "new",
   "text": "New: Class 12 Biology complete · 13 chapters, every NCERT exercise solved, 51 diagrams, video solutions + board practice paper",
   "url": "subjects/c12-biology/",
   "until": "2027-01-03"
