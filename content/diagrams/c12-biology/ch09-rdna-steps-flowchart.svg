@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 290" font-family="Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333333"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e08a00"/></marker></defs>
+<text x="260.0" y="22.0" font-size="13" text-anchor="middle" fill="#222222" font-weight="bold">Steps of recombinant DNA technology (in order)</text>
+<rect x="7" y="40" width="110" height="96" rx="7" fill="#f4f7fb" stroke="#1f4e9a" stroke-width="1.5"/>
+<text x="62.0" y="58.0" font-size="11" text-anchor="middle" fill="#1f4e9a" font-weight="bold">1. Isolate DNA</text>
+<text x="62.0" y="76.0" font-size="10" text-anchor="middle" fill="#222222" font-weight="normal">enzymes break cells</text>
+<text x="62.0" y="91.0" font-size="10" text-anchor="middle" fill="#222222" font-weight="normal">(lysozyme etc.);</text>
+<text x="62.0" y="106.0" font-size="10" text-anchor="middle" fill="#222222" font-weight="normal">RNase, protease;</text>
+<text x="62.0" y="121.0" font-size="10" text-anchor="middle" fill="#222222" font-weight="normal">chilled ethanol</text>
+<rect x="139" y="40" width="110" height="96" rx="7" fill="#f4f7fb" stroke="#1f4e9a" stroke-width="1.5"/>
+<text x="194.0" y="58.0" font-size="11" text-anchor="middle" fill="#1f4e9a" font-weight="bold">2. Cut DNA</text>
+<text x="194.0" y="76.0" font-size="10" text-anchor="middle" fill="#222222" font-weight="normal">restriction enzyme</text>
+<text x="194.0" y="91.0" font-size="10" text-anchor="middle" fill="#222222" font-weight="normal">cuts source DNA</text>
+<text x="194.0" y="106.0" font-size="10" text-anchor="middle" fill="#222222" font-weight="normal">and vector with</text>
+<text x="194.0" y="121.0" font-size="10" text-anchor="middle" fill="#222222" font-weight="normal">the same enzyme</text>
+<rect x="271" y="40" width="110" height="96" rx="7" fill="#f4f7fb" stroke="#1f4e9a" stroke-width="1.5"/>
+<text x="326.0" y="58.0" font-size="11" text-anchor="middle" fill="#1f4e9a" font-weight="bold">3. Isolate gene</text>
+<text x="326.0" y="76.0" font-size="10" text-anchor="middle" fill="#222222" font-weight="normal">agarose gel</text>
+<text x="326.0" y="91.0" font-size="10" text-anchor="middle" fill="#222222" font-weight="normal">electrophoresis;</text>
+<text x="326.0" y="106.0" font-size="10" text-anchor="middle" fill="#222222" font-weight="normal">cut out band,</text>
+<text x="326.0" y="121.0" font-size="10" text-anchor="middle" fill="#222222" font-weight="normal">elute DNA</text>
+<rect x="403" y="40" width="110" height="96" rx="7" fill="#f4f7fb" stroke="#1f4e9a" stroke-width="1.5"/>
+<text x="458.0" y="58.0" font-size="11" text-anchor="middle" fill="#1f4e9a" font-weight="bold">4. Join (ligate)</text>
+<text x="458.0" y="76.0" font-size="10" text-anchor="middle" fill="#222222" font-weight="normal">gene + cut vector</text>
+<text x="458.0" y="91.0" font-size="10" text-anchor="middle" fill="#222222" font-weight="normal">+ DNA ligase</text>
+<text x="458.0" y="106.0" font-size="10" text-anchor="middle" fill="#222222" font-weight="normal">→ recombinant</text>
+<text x="458.0" y="121.0" font-size="10" text-anchor="middle" fill="#222222" font-weight="normal">DNA</text>
+<rect x="403" y="170" width="110" height="96" rx="7" fill="#f4f7fb" stroke="#1f4e9a" stroke-width="1.5"/>
+<text x="458.0" y="188.0" font-size="11" text-anchor="middle" fill="#1f4e9a" font-weight="bold">5. Into host</text>
+<text x="458.0" y="206.0" font-size="10" text-anchor="middle" fill="#222222" font-weight="normal">competent cells:</text>
+<text x="458.0" y="221.0" font-size="10" text-anchor="middle" fill="#222222" font-weight="normal">Ca²⁺ + heat shock;</text>
+<text x="458.0" y="236.0" font-size="10" text-anchor="middle" fill="#222222" font-weight="normal">or microinjection,</text>
+<text x="458.0" y="251.0" font-size="10" text-anchor="middle" fill="#222222" font-weight="normal">gene gun, vector</text>
+<rect x="271" y="170" width="110" height="96" rx="7" fill="#f4f7fb" stroke="#1f4e9a" stroke-width="1.5"/>
+<text x="326.0" y="188.0" font-size="11" text-anchor="middle" fill="#1f4e9a" font-weight="bold">6. Select, grow</text>
+<text x="326.0" y="206.0" font-size="10" text-anchor="middle" fill="#222222" font-weight="normal">selectable marker</text>
+<text x="326.0" y="221.0" font-size="10" text-anchor="middle" fill="#222222" font-weight="normal">picks out</text>
+<text x="326.0" y="236.0" font-size="10" text-anchor="middle" fill="#222222" font-weight="normal">transformants;</text>
+<text x="326.0" y="251.0" font-size="10" text-anchor="middle" fill="#222222" font-weight="normal">grow in bioreactor</text>
+<rect x="139" y="170" width="110" height="96" rx="7" fill="#f4f7fb" stroke="#1f4e9a" stroke-width="1.5"/>
+<text x="194.0" y="188.0" font-size="11" text-anchor="middle" fill="#1f4e9a" font-weight="bold">7. Product</text>
+<text x="194.0" y="206.0" font-size="10" text-anchor="middle" fill="#222222" font-weight="normal">downstream</text>
+<text x="194.0" y="221.0" font-size="10" text-anchor="middle" fill="#222222" font-weight="normal">processing:</text>
+<text x="194.0" y="236.0" font-size="10" text-anchor="middle" fill="#222222" font-weight="normal">separate, purify,</text>
+<text x="194.0" y="251.0" font-size="10" text-anchor="middle" fill="#222222" font-weight="normal">formulate, test</text>
+<line x1="118" y1="88" x2="137" y2="88" stroke="#333333" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="250" y1="88" x2="269" y2="88" stroke="#333333" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="382" y1="88" x2="401" y2="88" stroke="#333333" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="458" y1="137" x2="458" y2="168" stroke="#333333" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="402" y1="218" x2="383" y2="218" stroke="#333333" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="270" y1="218" x2="251" y2="218" stroke="#333333" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="7" y="170" width="110" height="96" rx="7" fill="#ffffff" stroke="#999999" stroke-dasharray="4,3"/>
+<text x="62.0" y="192.0" font-size="10" text-anchor="middle" fill="#555555" font-weight="normal">First recombinant</text>
+<text x="62.0" y="207.0" font-size="10" text-anchor="middle" fill="#555555" font-weight="normal">DNA: Cohen and</text>
+<text x="62.0" y="222.0" font-size="10" text-anchor="middle" fill="#555555" font-weight="normal">Boyer, 1972</text>
+<text x="62.0" y="237.0" font-size="10" text-anchor="middle" fill="#555555" font-weight="normal">(antibiotic-resistance</text>
+<text x="62.0" y="252.0" font-size="10" text-anchor="middle" fill="#555555" font-weight="normal">gene + plasmid)</text>
+</svg>
