@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="300" fill="#fff"/>
+<text x="260" y="18" text-anchor="middle" font-size="13" font-weight="bold">Accounting ratios: the four groups</text>
+<rect x="10" y="30" width="245" height="120" rx="6" fill="#e7f5ff" stroke="#1864ab"/>
+<text x="132" y="47" text-anchor="middle" font-weight="bold" fill="#1864ab">Liquidity (short-term)</text>
+<text x="20" y="66">Current ratio = CA ÷ CL (about 2:1)</text>
+<text x="20" y="82">Quick ratio = (CA − inventories − prepaid)</text>
+<text x="20" y="96">   ÷ CL (about 1:1)</text>
+<text x="20" y="116" fill="#495057">Above 1: equal rise in CA and CL lowers it;</text>
+<text x="20" y="130" fill="#495057">equal fall raises it</text>
+<rect x="265" y="30" width="245" height="120" rx="6" fill="#fff4e6" stroke="#e67700"/>
+<text x="387" y="47" text-anchor="middle" font-weight="bold" fill="#e67700">Solvency (long-term)</text>
+<text x="275" y="66">Debt-equity = LT debt ÷ shareholders' funds</text>
+<text x="275" y="82">Debt to capital employed = LT debt ÷ CE</text>
+<text x="275" y="98">Proprietary = SH funds ÷ CE (or total assets)</text>
+<text x="275" y="114">Total assets to debt = TA ÷ LT debt</text>
+<text x="275" y="130">Interest coverage = PBIT ÷ interest</text>
+<rect x="10" y="160" width="245" height="132" rx="6" fill="#ebfbee" stroke="#2b8a3e"/>
+<text x="132" y="177" text-anchor="middle" font-weight="bold" fill="#2b8a3e">Activity (turnover)</text>
+<text x="20" y="196">Inventory = cost of revenue ÷ avg inventory</text>
+<text x="20" y="212">Receivables = credit revenue ÷ avg receivables</text>
+<text x="20" y="228">Payables = credit purchases ÷ avg payables</text>
+<text x="20" y="244">Net assets / fixed assets / working capital</text>
+<text x="20" y="258">   = revenue ÷ CE / net FA / WC</text>
+<text x="20" y="278" fill="#495057">Period (days) = 365 ÷ turnover</text>
+<rect x="265" y="160" width="245" height="132" rx="6" fill="#f3f0ff" stroke="#5f3dc4"/>
+<text x="387" y="177" text-anchor="middle" font-weight="bold" fill="#5f3dc4">Profitability</text>
+<text x="275" y="196">Gross profit ratio = GP ÷ revenue × 100</text>
+<text x="275" y="212">Operating ratio = (COGS + op. exp.) ÷ revenue</text>
+<text x="275" y="228">Operating profit ratio = 100 − operating ratio</text>
+<text x="275" y="244">Net profit ratio = NP ÷ revenue × 100</text>
+<text x="275" y="260">ROI = PBIT ÷ capital employed × 100</text>
+<text x="275" y="278" fill="#495057">CE = SH funds + LT debt = NCA + WC</text>
+</svg>
