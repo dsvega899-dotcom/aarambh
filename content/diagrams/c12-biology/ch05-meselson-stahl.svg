@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ah" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333333"/></marker></defs>
+<text x="260" y="22" font-size="14" font-weight="bold" text-anchor="middle" fill="#222222">Meselson and Stahl (1958): DNA bands in a CsCl density gradient</text>
+<line x1="70" y1="98" x2="445" y2="98" stroke="#bbbbbb" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="70" y1="128" x2="445" y2="128" stroke="#bbbbbb" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="70" y1="158" x2="445" y2="158" stroke="#bbbbbb" stroke-width="1" stroke-dasharray="4 4"/>
+<rect x="80" y="45" width="60" height="150" rx="10" fill="#f4f7fb" stroke="#555555" stroke-width="1.5" fill-opacity="0.85"/>
+<rect x="230" y="45" width="60" height="150" rx="10" fill="#f4f7fb" stroke="#555555" stroke-width="1.5" fill-opacity="0.85"/>
+<rect x="380" y="45" width="60" height="150" rx="10" fill="#f4f7fb" stroke="#555555" stroke-width="1.5" fill-opacity="0.85"/>
+<rect x="86" y="155" width="48" height="6" fill="#1e3a8a"/>
+<rect x="236" y="125" width="48" height="6" fill="#7c3aed"/>
+<rect x="386" y="125" width="48" height="6" fill="#7c3aed"/>
+<rect x="386" y="95" width="48" height="6" fill="#16a34a"/>
+<text x="452" y="102" font-size="11" fill="#166534">light</text>
+<text x="452" y="132" font-size="11" fill="#6d28d9">hybrid</text>
+<text x="452" y="162" font-size="11" fill="#1e3a8a">heavy</text>
+<text x="40" y="58" font-size="10" text-anchor="middle" fill="#555555">less dense</text>
+<line x1="40" y1="66" x2="40" y2="176" stroke="#555555" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="40" y="192" font-size="10" text-anchor="middle" fill="#555555">denser</text>
+<text x="110" y="214" font-size="11" font-weight="bold" text-anchor="middle" fill="#222222">Generation 0</text>
+<text x="110" y="229" font-size="10" text-anchor="middle" fill="#333333">grown long in ¹⁵NH₄Cl</text>
+<text x="260" y="214" font-size="11" font-weight="bold" text-anchor="middle" fill="#222222">Gen I (20 min in ¹⁴N)</text>
+<text x="260" y="229" font-size="10" text-anchor="middle" fill="#333333">all DNA hybrid</text>
+<text x="410" y="214" font-size="11" font-weight="bold" text-anchor="middle" fill="#222222">Gen II (40 min)</text>
+<text x="410" y="229" font-size="10" text-anchor="middle" fill="#333333">½ hybrid + ½ light</text>
+<text x="260" y="260" font-size="11" text-anchor="middle" fill="#333333">heavy = ¹⁵N/¹⁵N, hybrid = ¹⁵N/¹⁴N, light = ¹⁴N/¹⁴N (¹⁵N is a heavy, non-radioactive isotope)</text>
+<text x="260" y="282" font-size="11" font-weight="bold" text-anchor="middle" fill="#7c3aed">This pattern is exactly what semiconservative replication predicts</text>
+</svg>
