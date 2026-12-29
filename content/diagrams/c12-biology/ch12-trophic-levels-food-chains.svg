@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 295" font-family="Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="a" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#333333"/></marker>
+</defs>
+<text x="139" y="24" text-anchor="middle" font-size="13" font-weight="bold" fill="#222222">Trophic levels</text>
+<rect x="28" y="40" width="222" height="44" rx="5" fill="#f6dede" stroke="#a04545"/>
+<text x="139" y="57" text-anchor="middle" font-size="11" font-weight="bold" fill="#222222">4th: Tertiary consumer</text>
+<text x="139" y="74" text-anchor="middle" font-size="10" fill="#222222">top carnivore: man, lion</text>
+<rect x="28" y="98" width="222" height="44" rx="5" fill="#f7e6d2" stroke="#a0703d"/>
+<text x="139" y="115" text-anchor="middle" font-size="11" font-weight="bold" fill="#222222">3rd: Secondary consumer</text>
+<text x="139" y="132" text-anchor="middle" font-size="10" fill="#222222">carnivore: bird, fish, wolf</text>
+<rect x="28" y="156" width="222" height="44" rx="5" fill="#f5f0d2" stroke="#9a8a3b"/>
+<text x="139" y="173" text-anchor="middle" font-size="11" font-weight="bold" fill="#222222">2nd: Primary consumer</text>
+<text x="139" y="190" text-anchor="middle" font-size="10" fill="#222222">herbivore: zooplankton, grasshopper, cow</text>
+<rect x="28" y="214" width="222" height="44" rx="5" fill="#dcefdc" stroke="#3b7a3b"/>
+<text x="139" y="231" text-anchor="middle" font-size="11" font-weight="bold" fill="#222222">1st: Primary producer</text>
+<text x="139" y="248" text-anchor="middle" font-size="10" fill="#222222">plants: phytoplankton, grass, trees</text>
+<line x1="14" y1="258" x2="14" y2="44" stroke="#333333" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="139" y="280" text-anchor="middle" font-size="10" fill="#444444">Energy available falls at each higher level</text>
+<text x="390" y="24" text-anchor="middle" font-size="13" font-weight="bold" fill="#222222">Two kinds of food chain</text>
+<text x="270" y="52" font-size="11" font-weight="bold" fill="#2e6b2e">Grazing food chain (GFC)</text>
+<rect x="270" y="60" width="70" height="44" rx="5" fill="#dcefdc" stroke="#3b7a3b"/>
+<text x="305" y="78" text-anchor="middle" font-size="11" font-weight="bold" fill="#222222">Grass</text>
+<text x="305" y="94" text-anchor="middle" font-size="9" fill="#222222">producer</text>
+<rect x="355" y="60" width="70" height="44" rx="5" fill="#f5f0d2" stroke="#9a8a3b"/>
+<text x="390" y="78" text-anchor="middle" font-size="11" font-weight="bold" fill="#222222">Goat</text>
+<text x="390" y="94" text-anchor="middle" font-size="9" fill="#222222">1° consumer</text>
+<rect x="440" y="60" width="70" height="44" rx="5" fill="#f7e6d2" stroke="#a0703d"/>
+<text x="475" y="78" text-anchor="middle" font-size="11" font-weight="bold" fill="#222222">Man</text>
+<text x="475" y="94" text-anchor="middle" font-size="9" fill="#222222">2° consumer</text>
+<line x1="340" y1="82" x2="353" y2="82" stroke="#333333" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="425" y1="82" x2="438" y2="82" stroke="#333333" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="305" y1="104" x2="305" y2="172" stroke="#555555" stroke-width="1.4" stroke-dasharray="4,3" marker-end="url(#a)"/>
+<text x="312" y="132" font-size="9" fill="#444444">dead remains,</text>
+<text x="312" y="144" font-size="9" fill="#444444">faeces of GFC</text>
+<text x="510" y="166" text-anchor="end" font-size="11" font-weight="bold" fill="#6b4a2e">Detritus food chain (DFC)</text>
+<rect x="270" y="175" width="70" height="44" rx="5" fill="#f3e9d8" stroke="#8a6d3b"/>
+<text x="305" y="193" text-anchor="middle" font-size="11" font-weight="bold" fill="#222222">Detritus</text>
+<text x="305" y="209" text-anchor="middle" font-size="9" fill="#222222">dead matter</text>
+<rect x="355" y="175" width="70" height="44" rx="5" fill="#e3ecf7" stroke="#3b5f8a"/>
+<text x="390" y="193" text-anchor="middle" font-size="10" font-weight="bold" fill="#222222">Decomposers</text>
+<text x="390" y="209" text-anchor="middle" font-size="9" fill="#222222">fungi, bacteria</text>
+<rect x="440" y="175" width="70" height="44" rx="5" fill="#ffffff" stroke="#555555"/>
+<text x="475" y="193" text-anchor="middle" font-size="10" font-weight="bold" fill="#222222">Inorganic</text>
+<text x="475" y="209" text-anchor="middle" font-size="9" fill="#222222">nutrients</text>
+<line x1="340" y1="197" x2="353" y2="197" stroke="#333333" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="425" y1="197" x2="438" y2="197" stroke="#333333" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="270" y="242" font-size="10" fill="#444444">Aquatic: GFC is the major energy route.</text>
+<text x="270" y="258" font-size="10" fill="#444444">Land: more energy flows through DFC.</text>
+<text x="270" y="274" font-size="10" fill="#444444">Linked chains (omnivores such as</text>
+<text x="270" y="288" font-size="10" fill="#444444">crows, cockroaches) form a food web.</text>
+</svg>
