@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="260" fill="#fff"/>
+<circle cx="130" cy="130" r="100" fill="none" stroke="#333" stroke-width="2"/>
+<line x1="130.0" y1="30.0" x2="130.0" y2="38.0" stroke="#333"/>
+<text x="130.0" y="53.0" text-anchor="middle" fill="#222" font-weight="normal">12</text>
+<line x1="180.0" y1="43.4" x2="176.0" y2="50.3" stroke="#333"/>
+<text x="171.0" y="64.0" text-anchor="middle" fill="#222" font-weight="normal">1</text>
+<line x1="216.6" y1="80.0" x2="209.7" y2="84.0" stroke="#333"/>
+<text x="201.0" y="94.0" text-anchor="middle" fill="#222" font-weight="normal">2</text>
+<line x1="230.0" y1="130.0" x2="222.0" y2="130.0" stroke="#333"/>
+<text x="212.0" y="135.0" text-anchor="middle" fill="#222" font-weight="normal">3</text>
+<line x1="216.6" y1="180.0" x2="209.7" y2="176.0" stroke="#333"/>
+<text x="201.0" y="176.0" text-anchor="middle" fill="#222" font-weight="normal">4</text>
+<line x1="180.0" y1="216.6" x2="176.0" y2="209.7" stroke="#333"/>
+<text x="171.0" y="206.0" text-anchor="middle" fill="#222" font-weight="normal">5</text>
+<line x1="130.0" y1="230.0" x2="130.0" y2="222.0" stroke="#333"/>
+<text x="130.0" y="217.0" text-anchor="middle" fill="#222" font-weight="normal">6</text>
+<line x1="80.0" y1="216.6" x2="84.0" y2="209.7" stroke="#333"/>
+<text x="89.0" y="206.0" text-anchor="middle" fill="#222" font-weight="normal">7</text>
+<line x1="43.4" y1="180.0" x2="50.3" y2="176.0" stroke="#333"/>
+<text x="59.0" y="176.0" text-anchor="middle" fill="#222" font-weight="normal">8</text>
+<line x1="30.0" y1="130.0" x2="38.0" y2="130.0" stroke="#333"/>
+<text x="48.0" y="135.0" text-anchor="middle" fill="#c0392b" font-weight="bold">9</text>
+<line x1="43.4" y1="80.0" x2="50.3" y2="84.0" stroke="#333"/>
+<text x="59.0" y="94.0" text-anchor="middle" fill="#222" font-weight="normal">10</text>
+<line x1="80.0" y1="43.4" x2="84.0" y2="50.3" stroke="#333"/>
+<text x="89.0" y="64.0" text-anchor="middle" fill="#c0392b" font-weight="bold">11</text>
+<line x1="130" y1="130" x2="70.0" y2="130.0" stroke="#2c7fb8" stroke-width="3"/>
+<line x1="130" y1="130" x2="100.0" y2="78.0" stroke="#c0392b" stroke-width="3"/>
+<circle cx="130" cy="130" r="4" fill="#333"/>
+<text x="255" y="60" fill="#222">Start at 9 o'clock, move 50 hours forward.</text>
+<text x="255" y="88" fill="#222">50 = 4 × 12 + 2: four full turns</text>
+<text x="255" y="116" fill="#222">return the hand to 9; then 2 more steps.</text>
+<text x="255" y="144" fill="#c0392b">(9 + 50) mod 12 = 59 mod 12 = 11</text>
+<text x="255" y="172" fill="#222">So the clock shows 11 o'clock.</text>
+<text x="255" y="200" fill="#222">In clock arithmetic 12 plays the role of 0.</text>
+<text x="130" y="252" text-anchor="middle" font-size="12" fill="#555">blue: start (9), red: finish (11)</text>
+</svg>
