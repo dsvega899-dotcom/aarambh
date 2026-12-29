@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="300" fill="#fff"/>
+<text x="260" y="18" text-anchor="middle" font-size="13" font-weight="bold">Schedule III balance sheet at a glance</text>
+<rect x="10" y="30" width="245" height="262" rx="6" fill="#fff" stroke="#1864ab"/>
+<text x="132" y="47" text-anchor="middle" font-weight="bold" fill="#1864ab">I. Equity and Liabilities</text>
+<rect x="18" y="55" width="229" height="54" rx="4" fill="#e7f5ff" stroke="#1864ab"/>
+<text x="26" y="70" font-weight="bold">1. Shareholders' funds</text>
+<text x="26" y="84">share capital; reserves and surplus</text>
+<text x="26" y="98">(negative surplus if P&amp;L is debit)</text>
+<text x="26" y="124" font-weight="bold">2. Share application money pending allotment</text>
+<rect x="18" y="132" width="229" height="62" rx="4" fill="#fff4e6" stroke="#e67700"/>
+<text x="26" y="147" font-weight="bold">3. Non-current liabilities</text>
+<text x="26" y="161">long-term borrowings (debentures, loans)</text>
+<text x="26" y="175">deferred tax liabilities; other long-term</text>
+<text x="26" y="189">liabilities; long-term provisions</text>
+<rect x="18" y="200" width="229" height="84" rx="4" fill="#fff5f5" stroke="#c92a2a"/>
+<text x="26" y="215" font-weight="bold">4. Current liabilities</text>
+<text x="26" y="229">short-term borrowings (overdraft)</text>
+<text x="26" y="243">trade payables (creditors, bills payable)</text>
+<text x="26" y="257">other current liabilities (interest due,</text>
+<text x="26" y="271">calls in advance, unpaid dividend)</text>
+<text x="26" y="281" font-size="9">short-term provisions (tax)</text>
+<rect x="265" y="30" width="245" height="262" rx="6" fill="#fff" stroke="#2b8a3e"/>
+<text x="387" y="47" text-anchor="middle" font-weight="bold" fill="#2b8a3e">II. Assets</text>
+<rect x="273" y="55" width="229" height="100" rx="4" fill="#ebfbee" stroke="#2b8a3e"/>
+<text x="281" y="70" font-weight="bold">1. Non-current assets</text>
+<text x="281" y="84">property, plant and equipment</text>
+<text x="281" y="98">intangible assets (goodwill, patents)</text>
+<text x="281" y="112">capital WIP; non-current investments</text>
+<text x="281" y="126">long-term loans and advances</text>
+<text x="281" y="140">other non-current assets</text>
+<rect x="273" y="162" width="229" height="122" rx="4" fill="#f8f9fa" stroke="#495057"/>
+<text x="281" y="177" font-weight="bold">2. Current assets</text>
+<text x="281" y="191">current investments</text>
+<text x="281" y="205">inventories (incl. loose tools, stores)</text>
+<text x="281" y="219">trade receivables (less provision)</text>
+<text x="281" y="233">cash and cash equivalents</text>
+<text x="281" y="247">short-term loans and advances</text>
+<text x="281" y="261">other current assets (prepaid, accrued)</text>
+<text x="281" y="277" font-size="9" fill="#c92a2a">Contingent liabilities → notes only</text>
+</svg>
