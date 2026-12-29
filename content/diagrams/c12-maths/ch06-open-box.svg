@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="260" fill="#fff"/>
+<rect x="30" y="40" width="180" height="180" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+<rect x="30" y="40" width="30" height="30" fill="#ffe3e3" stroke="#e03131" stroke-width="1.5"/>
+<rect x="180" y="40" width="30" height="30" fill="#ffe3e3" stroke="#e03131" stroke-width="1.5"/>
+<rect x="30" y="190" width="30" height="30" fill="#ffe3e3" stroke="#e03131" stroke-width="1.5"/>
+<rect x="180" y="190" width="30" height="30" fill="#ffe3e3" stroke="#e03131" stroke-width="1.5"/>
+<line x1="60" y1="70" x2="60" y2="190" stroke="#495057" stroke-dasharray="5,3"/>
+<line x1="180" y1="70" x2="180" y2="190" stroke="#495057" stroke-dasharray="5,3"/>
+<line x1="60" y1="70" x2="180" y2="70" stroke="#495057" stroke-dasharray="5,3"/>
+<line x1="60" y1="190" x2="180" y2="190" stroke="#495057" stroke-dasharray="5,3"/>
+<text x="45.0" y="59.0" font-size="12" text-anchor="middle" fill="#e03131">x</text>
+<text x="195.0" y="59.0" font-size="12" text-anchor="middle" fill="#e03131">x</text>
+<text x="120.0" y="135.0" font-size="13" text-anchor="middle" fill="#1c7ed6">18 − 2x</text>
+<text x="120.0" y="30" font-size="13" text-anchor="middle" fill="#212529">18 cm</text>
+<text x="216" y="135.0" font-size="13" text-anchor="start" fill="#212529">18 cm</text>
+<text x="120.0" y="240" font-size="12" text-anchor="middle" fill="#495057">cut equal squares of side x and fold up</text>
+<line x1="268" y1="130" x2="303" y2="130" stroke="#495057" stroke-width="2"/><polygon points="305,130 297,125 297,135" fill="#495057"/>
+<polygon points="325,120 425,120 457.0,96.0 357.0,96.0" fill="#f1f3f5" stroke="#1c7ed6" stroke-width="1.5"/>
+<polygon points="325,120 425,120 425,170 325,170" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+<polygon points="425,120 457.0,96.0 457.0,146.0 425,170" fill="#d0ebff" stroke="#1c7ed6" stroke-width="2"/>
+<line x1="357.0" y1="96.0" x2="357.0" y2="146.0" stroke="#1c7ed6" stroke-dasharray="4,3"/>
+<line x1="325" y1="170" x2="357.0" y2="146.0" stroke="#1c7ed6" stroke-dasharray="4,3"/>
+<line x1="357.0" y1="146.0" x2="457.0" y2="146.0" stroke="#1c7ed6" stroke-dasharray="4,3"/>
+<text x="375.0" y="188" font-size="12" text-anchor="middle" fill="#212529">18 − 2x</text>
+<text x="317" y="149.0" font-size="13" text-anchor="end" fill="#e03131">x</text>
+<text x="449.0" y="172.0" font-size="12" text-anchor="start" fill="#212529">18 − 2x</text>
+<text x="400" y="225" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="bold">V(x) = x(18 − 2x)², 0 &lt; x &lt; 9</text>
+<text x="400" y="245" font-size="12" text-anchor="middle" fill="#495057">maximum volume when x = 3 cm</text>
+</svg>

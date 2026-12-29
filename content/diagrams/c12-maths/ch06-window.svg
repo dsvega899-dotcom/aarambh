@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="260" fill="#fff"/>
+<path d="M 80.0 130 A 70.0 70.0 0 0 1 220.0 130 Z" fill="#fff3bf" stroke="#e8590c" stroke-width="2"/>
+<rect x="80.0" y="130" width="140" height="100" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
+<line x1="80.0" y1="130" x2="220.0" y2="130" stroke="#495057" stroke-dasharray="4,3"/>
+<line x1="150" y1="130" x2="195.0" y2="76.4" stroke="#e03131" stroke-width="1.5"/>
+<text x="178" y="112" font-size="12" text-anchor="middle" fill="#e03131">x/2</text>
+<text x="150" y="248" font-size="13" text-anchor="middle" fill="#212529">x</text>
+<text x="70.0" y="184.0" font-size="13" text-anchor="end" fill="#212529">y</text>
+<text x="230.0" y="184.0" font-size="13" text-anchor="start" fill="#212529">y</text>
+<text x="255" y="60" font-size="13" text-anchor="start" fill="#495057">Window: rectangle x by y with a semicircle</text>
+<text x="255" y="80" font-size="13" text-anchor="start" fill="#495057">of diameter x on top.</text>
+<text x="255" y="100" font-size="13" text-anchor="start" fill="#495057"></text>
+<text x="255" y="120" font-size="13" text-anchor="start" fill="#1c7ed6">Perimeter: x + 2y + πx/2 = 10</text>
+<text x="255" y="140" font-size="13" text-anchor="start" fill="#1c7ed6">Area (light): A = xy + πx²/8</text>
+<text x="255" y="160" font-size="13" text-anchor="start" fill="#495057"></text>
+<text x="255" y="180" font-size="13" text-anchor="start" fill="#495057">A is largest when</text>
+<text x="255" y="200" font-size="13" text-anchor="start" fill="#495057" font-weight="bold">x = 20/(π + 4) m and y = 10/(π + 4) m.</text>
+</svg>
