@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 290" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="290" fill="#fff"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#495057"/></marker></defs>
+<text x="260" y="18" text-anchor="middle" font-size="13" font-weight="bold">Methods of valuing goodwill</text>
+<g text-anchor="middle">
+<rect x="185" y="30" width="150" height="28" rx="6" fill="#f8f9fa" stroke="#495057"/>
+<text x="260" y="48" font-weight="bold">Goodwill</text>
+<rect x="10" y="90" width="160" height="110" rx="6" fill="#e7f5ff" stroke="#1864ab"/>
+<text x="90" y="108" font-weight="bold" fill="#1864ab">1. Average profits</text>
+<text x="90" y="128">Average profit</text>
+<text x="90" y="141">× years' purchase</text>
+<text x="90" y="163">Simple or weighted</text>
+<text x="90" y="176">average (weights for</text>
+<text x="90" y="189">a rising/falling trend)</text>
+<rect x="180" y="90" width="160" height="110" rx="6" fill="#fff4e6" stroke="#e67700"/>
+<text x="260" y="108" font-weight="bold" fill="#e67700">2. Super profits</text>
+<text x="260" y="128">Normal profit =</text>
+<text x="260" y="141">capital × normal rate</text>
+<text x="260" y="158">Super profit =</text>
+<text x="260" y="171">average − normal</text>
+<text x="260" y="190">Goodwill = super × years</text>
+<rect x="350" y="90" width="160" height="110" rx="6" fill="#ebfbee" stroke="#2b8a3e"/>
+<text x="430" y="108" font-weight="bold" fill="#2b8a3e">3. Capitalisation</text>
+<text x="430" y="128">(a) Average profit × 100</text>
+<text x="430" y="141">÷ normal rate − net assets</text>
+<text x="430" y="163">(b) Super profit × 100</text>
+<text x="430" y="176">÷ normal rate</text>
+<text x="430" y="190">(a) and (b) give the same</text>
+</g>
+<line x1="230" y1="58" x2="100" y2="88" stroke="#495057" stroke-width="1.3" marker-end="url(#a)"/>
+<line x1="260" y1="58" x2="260" y2="88" stroke="#495057" stroke-width="1.3" marker-end="url(#a)"/>
+<line x1="290" y1="58" x2="420" y2="88" stroke="#495057" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="10" y="215" width="500" height="64" rx="6" fill="#fff" stroke="#adb5bd"/>
+<text x="20" y="233" font-weight="bold">Before averaging:</text>
+<text x="20" y="249">add back abnormal losses, deduct abnormal gains, correct errors (e.g. capital spending charged to revenue),</text>
+<text x="20" y="263">deduct a fair remuneration for partners if required. Net assets = assets (excluding goodwill) − outside liabilities.</text>
+</svg>
