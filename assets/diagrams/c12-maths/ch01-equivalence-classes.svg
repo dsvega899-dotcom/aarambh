@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="260" fill="#fff"/>
+<rect x="20" y="40" width="480" height="170" rx="14" fill="#f8f9fa" stroke="#495057"/>
+<text x="260.0" y="28.0" font-size="12" text-anchor="middle" fill="#212529" font-weight="bold">ℤ split into equivalence classes by R = {(a, b) : 3 divides a − b}</text>
+<rect x="35" y="60" width="142" height="130" rx="12" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.5"/>
+<text x="106.0" y="85.0" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="bold">[0] = A₁</text>
+<text x="106.0" y="120.0" font-size="12" text-anchor="middle" fill="#212529">…, −6, −3,</text>
+<text x="106.0" y="140.0" font-size="12" text-anchor="middle" fill="#212529">0, 3, 6, 9, …</text>
+<text x="106.0" y="172.0" font-size="10" text-anchor="middle" fill="#495057">remainder 0</text>
+<rect x="193" y="60" width="142" height="130" rx="12" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<text x="264.0" y="85.0" font-size="13" text-anchor="middle" fill="#2f9e44" font-weight="bold">[1] = A₂</text>
+<text x="264.0" y="120.0" font-size="12" text-anchor="middle" fill="#212529">…, −5, −2,</text>
+<text x="264.0" y="140.0" font-size="12" text-anchor="middle" fill="#212529">1, 4, 7, 10, …</text>
+<text x="264.0" y="172.0" font-size="10" text-anchor="middle" fill="#495057">remainder 1</text>
+<rect x="351" y="60" width="142" height="130" rx="12" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<text x="422.0" y="85.0" font-size="13" text-anchor="middle" fill="#e8590c" font-weight="bold">[2] = A₃</text>
+<text x="422.0" y="120.0" font-size="12" text-anchor="middle" fill="#212529">…, −4, −1,</text>
+<text x="422.0" y="140.0" font-size="12" text-anchor="middle" fill="#212529">2, 5, 8, 11, …</text>
+<text x="422.0" y="172.0" font-size="10" text-anchor="middle" fill="#495057">remainder 2</text>
+<text x="260.0" y="232.0" font-size="10" text-anchor="middle" fill="#868e96">The classes are disjoint, their union is ℤ, and elements inside one class are all related.</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="260" fill="#fff"/>
+<line x1="100.0" y1="24" x2="100.0" y2="222" stroke="#eef0f2" stroke-width="1"/>
+<line x1="154.0" y1="24" x2="154.0" y2="222" stroke="#eef0f2" stroke-width="1"/>
+<line x1="208.0" y1="24" x2="208.0" y2="222" stroke="#eef0f2" stroke-width="1"/>
+<line x1="262.0" y1="24" x2="262.0" y2="222" stroke="#eef0f2" stroke-width="1"/>
+<line x1="316.0" y1="24" x2="316.0" y2="222" stroke="#eef0f2" stroke-width="1"/>
+<line x1="46" y1="182.4" x2="316" y2="182.4" stroke="#eef0f2" stroke-width="1"/>
+<line x1="46" y1="142.8" x2="316" y2="142.8" stroke="#eef0f2" stroke-width="1"/>
+<line x1="46" y1="103.2" x2="316" y2="103.2" stroke="#eef0f2" stroke-width="1"/>
+<line x1="46" y1="63.6" x2="316" y2="63.6" stroke="#eef0f2" stroke-width="1"/>
+<line x1="46" y1="24.0" x2="316" y2="24.0" stroke="#eef0f2" stroke-width="1"/>
+<polygon points="262.0,222.0 316.0,222.0 316.0,24.0 46.0,24.0 46.0,63.6" fill="#a5d8ff" fill-opacity="0.45" stroke="none"/>
+<polygon points="46.0,222.0 181.0,222.0 46.0,162.6" fill="#ffd8a8" fill-opacity="0.45" stroke="none"/>
+<line x1="46" y1="222" x2="324" y2="222" stroke="#495057" stroke-width="1.5"/>
+<line x1="46" y1="222" x2="46" y2="16" stroke="#495057" stroke-width="1.5"/>
+<text x="326" y="226" fill="#495057">x</text><text x="50" y="16" fill="#495057">y</text>
+<text x="100.0" y="236" font-size="10" text-anchor="middle" fill="#868e96">2</text>
+<text x="154.0" y="236" font-size="10" text-anchor="middle" fill="#868e96">4</text>
+<text x="208.0" y="236" font-size="10" text-anchor="middle" fill="#868e96">6</text>
+<text x="262.0" y="236" font-size="10" text-anchor="middle" fill="#868e96">8</text>
+<text x="316.0" y="236" font-size="10" text-anchor="middle" fill="#868e96">10</text>
+<text x="42" y="185.4" font-size="10" text-anchor="end" fill="#868e96">2</text>
+<text x="42" y="145.8" font-size="10" text-anchor="end" fill="#868e96">4</text>
+<text x="42" y="106.2" font-size="10" text-anchor="end" fill="#868e96">6</text>
+<text x="42" y="66.6" font-size="10" text-anchor="end" fill="#868e96">8</text>
+<text x="42" y="27.0" font-size="10" text-anchor="end" fill="#868e96">10</text>
+<text x="42" y="236" font-size="10" text-anchor="end" fill="#868e96">O</text>
+<line x1="46.0" y1="63.6" x2="262.0" y2="222.0" stroke="#1c7ed6" stroke-width="1.6"/>
+<text x="218.8" y="174.5" font-size="11" text-anchor="start" fill="#1c7ed6">x + y = 8</text>
+<line x1="46.0" y1="162.6" x2="181.0" y2="222.0" stroke="#2f9e44" stroke-width="1.6"/>
+<text x="132.4" y="190.3" font-size="11" text-anchor="start" fill="#2f9e44">3x + 5y = 15</text>
+<text x="221.5" y="73.5" font-size="11" text-anchor="middle" fill="#1864ab" font-style="italic">x + y ≥ 8</text>
+<text x="81.1" y="212.1" font-size="11" text-anchor="middle" fill="#d9480f" font-style="italic">3x + 5y ≤ 15</text>
+<text x="336" y="30" font-weight="bold" fill="#212529">Example 5</text>
+<text x="336" y="50" font-size="12" fill="#343a40">Min Z = 3x + 2y</text>
+<text x="336" y="66" font-size="12" fill="#343a40">x + y ≥ 8, 3x + 5y ≤ 15</text>
+<text x="336" y="82" font-size="12" fill="#343a40">x, y ≥ 0</text>
+<text x="336" y="98" font-size="12" fill="#343a40"></text>
+<text x="336" y="114" font-size="12" fill="#343a40">Blue: x + y ≥ 8</text>
+<text x="336" y="130" font-size="12" fill="#343a40">Orange: 3x + 5y ≤ 15</text>
+<text x="336" y="146" font-size="12" fill="#343a40"></text>
+<text x="336" y="162" font-size="12" fill="#343a40">The two half-planes have</text>
+<text x="336" y="178" font-size="12" fill="#343a40">no common point in the</text>
+<text x="336" y="194" font-size="12" fill="#343a40">first quadrant.</text>
+<text x="336" y="210" font-size="12" fill="#c92a2a" font-weight="bold">No feasible region,</text>
+<text x="336" y="226" font-size="12" fill="#c92a2a" font-weight="bold">so no feasible solution.</text>
+</svg>

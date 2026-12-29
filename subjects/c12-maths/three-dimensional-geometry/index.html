@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-palette="saffron">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://docs.google.com; frame-src 'none'; worker-src 'self'; manifest-src 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three Dimensional Geometry · Class 12 Mathematics · Aarambh</title>
+<meta name="description" content="Direction cosines and direction ratios of a line (including a line through two points), the vector and Cartesian equations of a line through a point parallel to">
+<link rel="canonical" href="https://dsvega899-dotcom.github.io/aarambh/subjects/c12-maths/three-dimensional-geometry/">
+<meta property="og:site_name" content="Aarambh">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Three Dimensional Geometry · Class 12 Mathematics">
+<meta property="og:description" content="Direction cosines and direction ratios of a line (including a line through two points), the vector and Cartesian equations of a line through a point parallel to">
+<meta property="og:url" content="https://dsvega899-dotcom.github.io/aarambh/subjects/c12-maths/three-dimensional-geometry/">
+<meta property="og:image" content="https://dsvega899-dotcom.github.io/aarambh/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aarambh: free UPSC and college notes">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://dsvega899-dotcom.github.io/aarambh/assets/og.png">
+<meta name="theme-color" content="#060a14">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../../assets/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Aarambh">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="../../../assets/site.css?v=da087dc71c">
+<script src="../../../assets/boot.js?v=da087dc71c"></script>
+</head>
+<body class="is-entry is-chapter" data-root="../../../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <a class="mark" href="../../../" title="Go to the Aarambh home page" aria-label="Aarambh home"><span class="mark-glyph" aria-hidden="true">आ</span><span class="mark-name">Aarambh</span></a>
+  <nav class="topnav" aria-label="Main">
+    <button type="button" class="lvl-chip" data-open-level aria-label="Change what you are studying"><span data-lvl-label>📚 Choose level</span> ▾</button>
+    <a href="../../../departments/" data-nav="departments">Departments</a>
+    <a href="../../../boards/" data-nav="boards">🎯 Boards</a>
+    <a href="../../../pyq/" data-nav="pyq">PYQs</a>
+    <a href="../../../my-study/" data-nav="mystudy">📌 My study</a>
+    <a href="../../../search/?kind=question" data-nav="questions">Questions</a>
+    <a href="../../../quiz/" data-nav="quiz">Quiz</a>
+    <a href="../../../search/" data-nav="search">Search</a>
+    <a href="../../../feedback/" data-nav="feedback">Feedback</a>
+    <a href="../../../notices/" data-nav="notices" class="bell" aria-label="Notifications"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="bell-n" data-bell hidden></span></a>
+    <button class="install-btn" type="button" data-install hidden>Install app</button>
+  </nav>
+</header>
+<div class="ticker" data-ticker role="region" aria-label="Today's news and updates"><span class="tk-badge"><i></i>TODAY</span><div class="tk-view"><div class="tk-track" data-tk-track><a class="tk-item tk-soon" data-until="2026-12-31" href="../../../subjects/c12-maths/"><span class="tk-ico">🔜</span>Writing now: Class 12 Mathematics · 13 chapters live · new chapters every few hours</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2026-12-29" href="../../../subjects/c12-chemistry/"><span class="tk-ico">🆕</span>New: Class 12 Chemistry complete · 10 chapters, every NCERT example and exercise solved, 52 diagrams, video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-07" href="https://consortiumofnlus.ac.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CLAT 2027: UG counselling is on hold while the Delhi High Court hears result challenges · next hearing 7 January · result grievances close 24 December</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-14" href="https://upsc.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>UPSC Civil Services 2027 notification on 13 January 2027 · Prelims on 23 May 2027</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-21" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE boards from 16 Feb 2027 · Class 10: Maths 17 Feb, Science 22 Feb, Social Science 8 Mar · Class 12: Physics 16 Feb, Chemistry 27 Feb, Maths 9 Mar</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-10" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE Class 10 and 12 practical exams start 1 January 2027 in regular schools · check your date with your school</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-20" href="https://www.nta.ac.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>JEE Main 2027 Session 1 exams on 20–24 and 28 January · exam city slip expected on 30 December on the NTA site</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-10" href="https://nationallawuniversitydelhi.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>AILET 2027 results are out (17 Dec) · download your scorecard and follow admission updates on the NLU Delhi website</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-10" href="https://ugcnet.nta.nic.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>UGC NET December 2026 exams ended on 21 Dec · the provisional answer key and objection window will come on the NTA site</a><span class="tk-sep">◆</span><span class="tk-item tk-soon" data-until="2027-03-31"><span class="tk-ico">🔜</span>हिंदी संस्करण जल्द आ रहा है · Hindi version coming soon for School and UPSC</span><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-03-31" href="../../../departments/"><span class="tk-ico">🔜</span>New subjects with full chapters come every few hours on weekdays</a><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-01-31" href="../../../school/"><span class="tk-ico">🔜</span>Class 12 complete chapter-wise notes · all streams by mid-January 2027</a><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-02-15" href="../../../school/"><span class="tk-ico">🔜</span>Class 10 complete chapter-wise notes · by end of January 2027, before the boards</a><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-03-31" href="../../../departments/"><span class="tk-ico">🔜</span>Class 9 and Class 11 complete notes · by mid-February 2027 · UPSC by mid-March</a><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-04-30" href="../../../departments/"><span class="tk-ico">🔜</span>Law and MBBS complete notes · by end of April 2027 · Hindi version after that</a><span class="tk-sep">◆</span></div></div><button type="button" class="tk-x" data-tk-x aria-label="Hide the news strip for today">✕</button></div>
+<main id="main">
+<article class="entry entry--note chapter" style="--c:#3b5bdb">
+  <div class="wrap entry-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a><span>/</span><a href="../../../subjects/c12-maths/">Class 12 Mathematics</a><span>/</span><span>Chapter 11</span></nav>
+    <p class="eyebrow"><span class="kind">Chapter 11 of 13</span> · Class 12 · CBSE</p>
+    <h1>Three Dimensional Geometry</h1>
+    <p class="entry-meta"><span class="rt">43 min read</span> · Notes, diagrams and practice questions</p>
+    <div class="entry-actions">
+      <button class="btn" type="button" data-print>⬇ Download this chapter (PDF)</button>
+      <a class="btn btn--quiet" href="../../../subjects/c12-maths/all/">⬇ Whole subject (PDF)</a>
+      <button class="btn btn--quiet" type="button" data-save data-key="c12-maths/three-dimensional-geometry" data-title="Three Dimensional Geometry" data-sub="Class 12 Mathematics">☆ Save</button>
+      <button class="btn btn--quiet" type="button" data-share>Copy link</button>
+      <a class="btn btn--quiet btn--wa" href="https://wa.me/?text=Three%20Dimensional%20Geometry%20%28Class%2012%20Mathematics%29%3A%20free%20notes%20on%20Aarambh%20https%3A%2F%2Fdsvega899-dotcom.github.io%2Faarambh%2Fsubjects%2Fc12-maths%2Fthree-dimensional-geometry%2F" target="_blank" rel="noopener noreferrer">🟢 Share on WhatsApp</a>
+      <a class="btn btn--quiet btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Mathematics%20%2F%20Chapter%2011%20Three%20Dimensional%20Geometry.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a>
+    </div>
+  </div>
+  <div class="wrap entry-grid">
+    <nav class="toc" aria-label="In this chapter"><p>In this chapter</p><ol><li class="toc-2"><a href="#chapter-coverage">Chapter coverage</a></li><li class="toc-2"><a href="#11-1-introduction">11.1 Introduction</a></li><li class="toc-2"><a href="#11-2-direction-cosines-and-direction-ratios-of-a-line">11.2 Direction Cosines and Direction Ratios of a Line</a></li><li class="toc-2"><a href="#11-3-equation-of-a-line-in-space">11.3 Equation of a Line in Space</a></li><li class="toc-2"><a href="#11-4-angle-between-two-lines">11.4 Angle between Two Lines</a></li><li class="toc-2"><a href="#11-5-shortest-distance-between-two-lines">11.5 Shortest Distance between Two Lines</a></li><li class="toc-2"><a href="#summary">Summary</a></li><li class="toc-2"><a href="#key-formulas">Key formulas</a></li><li class="toc-2"><a href="#common-mistakes">Common mistakes</a></li><li class="toc-2"><a href="#ncert-exercise-solutions">NCERT exercise solutions</a></li><li class="toc-2"><a href="#think-deeper-short-and-long-answers">Think deeper: short and long answers</a></li><li class="toc-2"><a href="#practice-questions">Practice questions</a></li></ol></nav>
+    <div class="sheet"><div class="prose">
+<h2 id="chapter-coverage">Chapter coverage</h2>
+<p>Every part of the NCERT chapter (Mathematics Part II, Class 12, Chapter 11, current rationalised book), in book order:</p>
+<ul><li>✅ 11.1 Introduction · link with Class XI coordinates and Chapter 10 vectors · what the chapter studies</li><li>✅ 11.2 Direction Cosines and Direction Ratios of a Line · direction angles α, β, γ and direction cosines l, m, n of a directed line · two sets of direction cosines for an undirected line · lines not through the origin · direction ratios (direction numbers) · relation l² + m² + n² = 1 · l, m, n from direction ratios</li><li>✅ 11.2.1 Direction cosines of a line passing through two points · direction ratios x₂ − x₁, y₂ − y₁, z₂ − z₁ · Examples 1–5 · Exercise 11.1</li><li>✅ 11.3 Equation of a Line in Space · 11.3.1 Equation of a line through a given point and parallel to a given vector b⃗ (vector form r⃗ = a⃗ + λb⃗, parametric form, Cartesian form, form with direction cosines) · Example 6</li><li>✅ 11.4 Angle between Two Lines · cos θ in terms of direction ratios and direction cosines · sin θ · conditions for perpendicular and parallel lines · vector form · Examples 7–8</li><li>✅ 11.5 Shortest Distance between Two Lines · skew lines (the room illustration) · line of shortest distance · 11.5.1 Distance between two skew lines (vector and Cartesian forms) · Example 9 · 11.5.2 Distance between parallel lines · Example 10 · Exercise 11.2</li><li>✅ Miscellaneous Exercise on Chapter 11</li><li>✅ Summary</li><li>✅ All NCERT exercise questions solved (Exercise 11.1, Exercise 11.2 and Miscellaneous Exercise on Chapter 11)</li></ul>
+<blockquote><p><strong>CBSE 2026-27:</strong> This chapter is part of <strong>Unit IV Vectors and Three-Dimensional Geometry</strong> (<strong>14 marks</strong> for the whole unit, shared with Chapter 10). The syllabus covers: <strong>direction cosines and direction ratios of a line joining two points</strong>; the <strong>Cartesian equation and vector equation of a line</strong>; <strong>skew lines</strong>; the <strong>shortest distance between two lines</strong>; and the <strong>angle between two lines</strong>. In the 2023 rationalisation NCERT removed all the material on <strong>planes</strong> (equations of a plane in its different forms, coplanarity of two lines, angle between two planes, angle between a line and a plane, distance of a point from a plane) and the separate sub-section on the two-point form of a line; these are not in the current book and are not examined.</p></blockquote>
+<h2 id="11-1-introduction">11.1 Introduction</h2>
+<p>In Class XI you met three-dimensional coordinates: every point of space is described by an ordered triple (x, y, z) measured along three mutually perpendicular axes, and you learnt the distance and section formulas for such points. In Chapter 10 you studied vectors, including direction cosines, dot products and cross products.</p>
+<p>This chapter puts the two together. Vectors make many results in solid geometry short and clean, so we use both the <strong>vector</strong> form and the <strong>Cartesian</strong> (coordinate) form of each result. We study:</p>
+<ul><li>the <strong>direction cosines</strong> and <strong>direction ratios</strong> of a line, including the line joining two points;</li><li>the <strong>equation of a line</strong> in space;</li><li>the <strong>angle between two lines</strong>;</li><li><strong>skew lines</strong> and the <strong>shortest distance</strong> between two lines.</li></ul>
+<h2 id="11-2-direction-cosines-and-direction-ratios-of-a-line">11.2 Direction Cosines and Direction Ratios of a Line</h2>
+<p><strong>Direction cosines of a directed line.</strong> In Chapter 10 a vector OP⃗ made angles with the axes, and their cosines were its direction cosines. The same idea applies to a line.</p>
+<p>Suppose a line L passes through the origin O, and we choose a direction along it. Let it make angles <strong>α, β, γ</strong> with the positive x-, y- and z-axes. These are its <strong>direction angles</strong>, and</p>
+<p><strong>l = cos α, m = cos β, n = cos γ</strong></p>
+<p>are the <strong>direction cosines</strong> of the directed line L.</p>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-maths/ch11-direction-angles.svg" alt="A line through O making angles α, β, γ with the positive x-, y- and z-axes; P(x, y, z) is a point on it at distance r from O, so x = l r, y = m r, z = n r" loading="lazy"><figcaption>A line through O making angles α, β, γ with the positive x-, y- and z-axes; P(x, y, z) is a point on it at distance r from O, so x = l r, y = m r, z = n r</figcaption></figure>
+<p><strong>Reversing the direction.</strong> If we choose the opposite direction along L, the angles become π − α, π − β, π − γ, and the cosines change sign. So the direction cosines become <strong>−l, −m, −n</strong>.</p>
+<p>So a line on which no direction has been chosen has <strong>two sets</strong> of direction cosines, (l, m, n) and (−l, −m, −n). To have a single set, we must fix the direction of the line.</p>
+<p><strong>Lines not through the origin.</strong> If a line does not pass through the origin, draw the line through O parallel to it. Parallel lines (with the same direction chosen) make the same angles with the axes, so they have the same direction cosines. We take the direction cosines of the given line to be those of this parallel line through O.</p>
+<blockquote><p><strong>Remark:</strong> Parallel lines have the same set of direction cosines (or the negatives of it).</p></blockquote>
+<p><strong>Direction ratios.</strong> Any three numbers <strong>a, b, c proportional to the direction cosines</strong> l, m, n are called <strong>direction ratios</strong> of the line. So if a, b, c are direction ratios, then a = λl, b = λm, c = λn for some non-zero λ.</p>
+<blockquote><p><strong>Note:</strong> Some authors call direction ratios <strong>direction numbers</strong>. A line has infinitely many sets of direction ratios (any non-zero multiple of one set is another set), but only two sets of direction cosines (one set once the direction is fixed).</p></blockquote>
+<p><strong>The relation l² + m² + n² = 1.</strong> Let P(x, y, z) be a point on the line through O, with OP = r. Drop a perpendicular PA from P to the x-axis. In the right triangle OAP, OA = x and ∠POA = α, so x = r cos α = l r. In the same way y = m r and z = n r. Then</p>
+<p>x² + y² + z² = r²(l² + m² + n²)</p>
+<p>But x² + y² + z² = OP² = r². Dividing by r²:</p>
+<p><strong>l² + m² + n² = 1</strong></p>
+<p><strong>Direction cosines from direction ratios.</strong> Let a, b, c be direction ratios, so l/a = m/b = n/c = k (say). Then l = ka, m = kb, n = kc, and l² + m² + n² = 1 gives k²(a² + b² + c²) = 1, so k = ±1/√(a² + b² + c²). Therefore</p>
+<p><strong>l = ± a/√(a² + b² + c²), m = ± b/√(a² + b² + c²), n = ± c/√(a² + b² + c²)</strong></p>
+<p>where the <strong>same sign</strong> (+ or −) is taken in all three, according to the direction chosen.</p>
+<h3 id="11-2-1-direction-cosines-of-a-line-passing-through-two-points">11.2.1 Direction cosines of a line passing through two points</h3>
+<p>A line through two given points is unique, so its direction cosines can be found from the points.</p>
+<p>Let P(x₁, y₁, z₁) and Q(x₂, y₂, z₂) be two points, and let the line be directed from P to Q, with direction cosines l, m, n. Draw perpendiculars from P and Q to the xy-plane, and through P draw a line parallel to the x-axis. The angle between PQ and this line is α (the angle of PQ with the x-axis). By looking at the right triangle formed with this parallel line, the horizontal step from P to Q in the x-direction is x₂ − x₁, so</p>
+<p>cos α = (x₂ − x₁)/PQ</p>
+<p>Similarly cos β = (y₂ − y₁)/PQ and cos γ = (z₂ − z₁)/PQ. Hence the direction cosines of the line segment from P to Q are</p>
+<p><strong>(x₂ − x₁)/PQ, (y₂ − y₁)/PQ, (z₂ − z₁)/PQ</strong></p>
+<p>where PQ = √((x₂ − x₁)² + (y₂ − y₁)² + (z₂ − z₁)²).</p>
+<p>In particular, <strong>x₂ − x₁, y₂ − y₁, z₂ − z₁ are direction ratios</strong> of the line joining P and Q. (This is just the vector PQ⃗ = (x₂ − x₁)î + (y₂ − y₁)ĵ + (z₂ − z₁)k̂ of Chapter 10.)</p>
+<blockquote><p><strong>Note:</strong> To test whether three points A, B, C are <strong>collinear</strong>, find direction ratios of AB and of BC. If they are proportional, the lines AB and BC are parallel; since they share the point B, A, B, C lie on one line.</p></blockquote>
+<p><strong>Example 1.</strong> A line makes angles 90°, 60° and 30° with the positive x-, y- and z-axes. Find its direction cosines.</p>
+<p><em>Solution.</em> l = cos 90° = 0, m = cos 60° = 1/2, n = cos 30° = √3/2. The direction cosines are <strong>0, 1/2, √3/2</strong>. (Check: 0 + 1/4 + 3/4 = 1.)</p>
+<p><strong>Example 2.</strong> A line has direction ratios 2, −1, −2. Find its direction cosines.</p>
+<p><em>Solution.</em> √(a² + b² + c²) = √(4 + 1 + 4) = 3. So the direction cosines are <strong>2/3, −1/3, −2/3</strong> (or, for the opposite direction, −2/3, 1/3, 2/3).</p>
+<p><strong>Example 3.</strong> Find the direction cosines of the line through (−2, 4, −5) and (1, 2, 3).</p>
+<p><em>Solution.</em> Direction ratios: 1 − (−2) = 3, 2 − 4 = −2, 3 − (−5) = 8. The distance between the points is √(9 + 4 + 64) = √77. Direction cosines: <strong>3/√77, −2/√77, 8/√77</strong>.</p>
+<p><strong>Example 4.</strong> Find the direction cosines of the x-, y- and z-axes.</p>
+<p><em>Solution.</em> The x-axis makes angles 0°, 90°, 90° with the x-, y-, z-axes, so its direction cosines are cos 0°, cos 90°, cos 90° = <strong>1, 0, 0</strong>. Likewise the y-axis has direction cosines <strong>0, 1, 0</strong> and the z-axis has <strong>0, 0, 1</strong>.</p>
+<p><strong>Example 5.</strong> Show that A(2, 3, −4), B(1, −2, 3) and C(3, 8, −11) are collinear.</p>
+<p><em>Solution.</em> Direction ratios of AB: 1 − 2, −2 − 3, 3 + 4 = −1, −5, 7.</p>
+<p>Direction ratios of BC: 3 − 1, 8 + 2, −11 − 3 = 2, 10, −14.</p>
+<p>Since 2/(−1) = 10/(−5) = −14/7 = −2, the direction ratios of BC are −2 times those of AB, so AB ∥ BC. They share the point B, so <strong>A, B and C are collinear</strong>.</p>
+<h2 id="11-3-equation-of-a-line-in-space">11.3 Equation of a Line in Space</h2>
+<p>A line in space is fixed completely if we know</p>
+<ul><li><strong>one point on it and its direction</strong>, or</li><li><strong>two points on it</strong>.</li></ul>
+<p>The current book develops the first case; the second reduces to it, because the direction of the line through A and B is given by AB⃗.</p>
+<h3 id="11-3-1-equation-of-a-line-through-a-given-point-and-parallel-to-a-given-vector-b">11.3.1 Equation of a line through a given point and parallel to a given vector b⃗</h3>
+<p><strong>Vector form.</strong> Let the line pass through the point A with position vector a⃗ and be parallel to the vector b⃗. Let P be any point on the line, with position vector r⃗.</p>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-maths/ch11-line-through-point.svg" alt="The line through A (position vector a⃗) parallel to b⃗: for any point P on it, AP⃗ = λb⃗, so r⃗ = a⃗ + λb⃗" loading="lazy"><figcaption>The line through A (position vector a⃗) parallel to b⃗: for any point P on it, AP⃗ = λb⃗, so r⃗ = a⃗ + λb⃗</figcaption></figure>
+<p>Since P is on the line, AP⃗ is parallel to b⃗, so AP⃗ = λb⃗ for some real number λ. But AP⃗ = OP⃗ − OA⃗ = r⃗ − a⃗. Hence</p>
+<p><strong>r⃗ = a⃗ + λb⃗</strong></p>
+<p>Every value of λ gives a point on the line, and every point of the line comes from some λ. This is the <strong>vector equation of the line</strong>; λ is called a <strong>parameter</strong>.</p>
+<p><strong>Cartesian form.</strong> Let A be (x₁, y₁, z₁), P be (x, y, z), and let b⃗ = aî + bĵ + ck̂, so a, b, c are direction ratios of the line. Substituting r⃗ = xî + yĵ + zk̂ and a⃗ = x₁î + y₁ĵ + z₁k̂ in r⃗ = a⃗ + λb⃗ and comparing components:</p>
+<p><strong>x = x₁ + λa, y = y₁ + λb, z = z₁ + λc</strong></p>
+<p>These are the <strong>parametric equations</strong> of the line. Eliminating λ (each of the three gives λ):</p>
+<p><strong>(x − x₁)/a = (y − y₁)/b = (z − z₁)/c</strong></p>
+<p>This is the <strong>Cartesian equation</strong> of the line through (x₁, y₁, z₁) with direction ratios a, b, c.</p>
+<p><strong>With direction cosines.</strong> If l, m, n are the direction cosines of the line, the Cartesian equation is</p>
+<p><strong>(x − x₁)/l = (y − y₁)/m = (z − z₁)/n</strong></p>
+<blockquote><p><strong>Remarks:</strong> - In the Cartesian form, the numbers <strong>under</strong> x, y, z are direction ratios of the line, and the numbers <strong>subtracted from</strong> x, y, z give a point on it. Always make the coefficients of x, y and z equal to 1 before reading them (for example (1 − x)/3 must be written (x − 1)/(−3)). - A zero in a denominator means the corresponding numerator is zero: for instance x/1 = y/0 = z/0 means y = 0, z = 0 (the x-axis). - If b⃗ is a <strong>unit</strong> vector, then |λ| equals the distance AP, because |AP⃗| = |λ||b⃗| = |λ|. - To pass from Cartesian form to vector form: a⃗ = x₁î + y₁ĵ + z₁k̂, b⃗ = aî + bĵ + ck̂; and back again by reading off the components.</p></blockquote>
+<p><strong>Example 6.</strong> Find the vector and the Cartesian equations of the line through (5, 2, −4) parallel to 3î + 2ĵ − 8k̂.</p>
+<p><em>Solution.</em> Here a⃗ = 5î + 2ĵ − 4k̂ and b⃗ = 3î + 2ĵ − 8k̂.</p>
+<p>Vector equation: <strong>r⃗ = 5î + 2ĵ − 4k̂ + λ(3î + 2ĵ − 8k̂)</strong>.</p>
+<p>Writing r⃗ = xî + yĵ + zk̂: (x − 5)î + (y − 2)ĵ + (z + 4)k̂ = λ(3î + 2ĵ − 8k̂). Eliminating λ:</p>
+<p>Cartesian equation: <strong>(x − 5)/3 = (y − 2)/2 = (z + 4)/(−8)</strong>.</p>
+<h2 id="11-4-angle-between-two-lines">11.4 Angle between Two Lines</h2>
+<p>Let L₁ and L₂ be two lines with direction ratios a₁, b₁, c₁ and a₂, b₂, c₂. If they pass through the origin, the angle between them is the angle between the vectors OP⃗ and OQ⃗ along them. If they do not pass through the origin, we draw lines through the origin parallel to them and measure the angle between those. Either way, the angle depends only on the <strong>directions</strong>.</p>
+<p>The vectors b⃗₁ = a₁î + b₁ĵ + c₁k̂ and b⃗₂ = a₂î + b₂ĵ + c₂k̂ lie along the lines. By the dot product, the angle θ between the lines satisfies</p>
+<p><strong>cos θ = |a₁a₂ + b₁b₂ + c₁c₂| / (√(a₁² + b₁² + c₁²) √(a₂² + b₂² + c₂²))</strong></p>
+<p>The absolute value gives the <strong>acute</strong> angle between the lines. (Two lines form two pairs of angles, θ and π − θ; we report the acute one.)</p>
+<p>Using sin θ = √(1 − cos²θ) and simplifying with Lagrange&#x27;s identity, one also gets</p>
+<p><strong>sin θ = √((a₁b₂ − a₂b₁)² + (b₁c₂ − b₂c₁)² + (c₁a₂ − c₂a₁)²) / (√(a₁² + b₁² + c₁²) √(a₂² + b₂² + c₂²))</strong></p>
+<p>(the numerator is |b⃗₁ × b⃗₂|, so this is just sin θ = |b⃗₁ × b⃗₂|/(|b⃗₁||b⃗₂|)).</p>
+<p><strong>With direction cosines.</strong> If the lines have direction cosines l₁, m₁, n₁ and l₂, m₂, n₂, the denominators are 1, so</p>
+<p><strong>cos θ = |l₁l₂ + m₁m₂ + n₁n₂|</strong>, and sin θ = √((l₁m₂ − l₂m₁)² + (m₁n₂ − m₂n₁)² + (n₁l₂ − n₂l₁)²).</p>
+<p><strong>Special cases.</strong></p>
+<ul><li><strong>Perpendicular lines</strong> (θ = 90°): <strong>a₁a₂ + b₁b₂ + c₁c₂ = 0</strong> (or l₁l₂ + m₁m₂ + n₁n₂ = 0).</li><li><strong>Parallel lines</strong> (θ = 0): <strong>a₁/a₂ = b₁/b₂ = c₁/c₂</strong> (direction ratios proportional).</li></ul>
+<p><strong>Vector form.</strong> If the lines are r⃗ = a⃗₁ + λb⃗₁ and r⃗ = a⃗₂ + μb⃗₂, the acute angle θ between them is given by</p>
+<p><strong>cos θ = |b⃗₁ · b⃗₂| / (|b⃗₁| |b⃗₂|)</strong></p>
+<p>Only the direction vectors b⃗₁, b⃗₂ matter; the points a⃗₁, a⃗₂ play no part.</p>
+<p><strong>Example 7.</strong> Find the angle between the lines r⃗ = 3î + 2ĵ − 4k̂ + λ(î + 2ĵ + 2k̂) and r⃗ = 5î − 2ĵ + μ(3î + 2ĵ + 6k̂).</p>
+<p><em>Solution.</em> b⃗₁ = î + 2ĵ + 2k̂, b⃗₂ = 3î + 2ĵ + 6k̂. b⃗₁ · b⃗₂ = 3 + 4 + 12 = 19, |b⃗₁| = 3, |b⃗₂| = 7.</p>
+<p>cos θ = 19/21, so <strong>θ = cos⁻¹(19/21)</strong>.</p>
+<p><strong>Example 8.</strong> Find the angle between the lines (x + 3)/3 = (y − 1)/5 = (z + 3)/4 and (x + 1)/1 = (y − 4)/1 = (z − 5)/2.</p>
+<p><em>Solution.</em> Direction ratios: 3, 5, 4 and 1, 1, 2.</p>
+<p>cos θ = |3·1 + 5·1 + 4·2| / (√(9 + 25 + 16) √(1 + 1 + 4)) = 16/(√50 √6) = 16/(5√2 · √6) = 16/(10√3) = 8/(5√3) = 8√3/15.</p>
+<p><strong>θ = cos⁻¹(8√3/15).</strong></p>
+<h2 id="11-5-shortest-distance-between-two-lines">11.5 Shortest Distance between Two Lines</h2>
+<p>In a plane, two different lines either <strong>meet</strong> or are <strong>parallel</strong>. In space there is a third possibility.</p>
+<p><strong>Skew lines.</strong> Two lines in space that are <strong>neither parallel nor intersecting</strong> are called <strong>skew lines</strong>. Skew lines do not lie in one plane (they are <strong>non-coplanar</strong>).</p>
+<p>Look around a room shaped like a cuboid. Take an edge along the ceiling on one side and an edge along the floor on another side, running in a different direction. They are not parallel, and they never meet — one is always above the other.</p>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-maths/ch11-skew-lines-room.svg" alt="A cuboid room: an edge of the ceiling and an edge of the floor running in a different direction are skew lines — not parallel, never meeting and not in one plane" loading="lazy"><figcaption>A cuboid room: an edge of the ceiling and an edge of the floor running in a different direction are skew lines — not parallel, never meeting and not in one plane</figcaption></figure>
+<p><strong>Angle between skew lines.</strong> It is the angle between two intersecting lines drawn through any point (say the origin) parallel to the two skew lines. So the formula of Section 11.4 still applies.</p>
+<p><strong>Shortest distance.</strong> Of all the segments joining a point of one line to a point of the other, the shortest one is the <strong>shortest distance</strong> between the lines. For two skew lines, this shortest segment PQ is <strong>perpendicular to both lines</strong>; the line PQ is called the <strong>line of shortest distance</strong>.</p>
+<ul><li>If two lines <strong>intersect</strong>, the shortest distance between them is <strong>0</strong>.</li><li>If two lines are <strong>parallel</strong>, the shortest distance is the perpendicular distance between them.</li></ul>
+<h3 id="11-5-1-distance-between-two-skew-lines">11.5.1 Distance between two skew lines</h3>
+<p>Let the skew lines be</p>
+<p>l₁: r⃗ = a⃗₁ + λb⃗₁ and l₂: r⃗ = a⃗₂ + μb⃗₂.</p>
+<p>Let S (position vector a⃗₁) be on l₁ and T (position vector a⃗₂) be on l₂, so ST⃗ = a⃗₂ − a⃗₁. Let PQ be the common perpendicular, with P on l₁ and Q on l₂.</p>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-maths/ch11-shortest-distance.svg" alt="Two skew lines l₁ (through S, direction b⃗₁) and l₂ (through T, direction b⃗₂); PQ is perpendicular to both and its length d is the shortest distance; ST⃗ = a⃗₂ − a⃗₁" loading="lazy"><figcaption>Two skew lines l₁ (through S, direction b⃗₁) and l₂ (through T, direction b⃗₂); PQ is perpendicular to both and its length d is the shortest distance; ST⃗ = a⃗₂ − a⃗₁</figcaption></figure>
+<p>PQ⃗ is perpendicular to both b⃗₁ and b⃗₂, so it is parallel to b⃗₁ × b⃗₂. The unit vector along it is</p>
+<p>n̂ = (b⃗₁ × b⃗₂)/|b⃗₁ × b⃗₂|.</p>
+<p>The shortest distance d = PQ is the length of the projection of ST⃗ on this common perpendicular. (Moving from S to T, the only part of the trip that is not along l₁ or l₂ is the part along n̂.) So d = |ST⃗ · n̂|, that is,</p>
+<p><strong>d = |(b⃗₁ × b⃗₂) · (a⃗₂ − a⃗₁)| / |b⃗₁ × b⃗₂|</strong></p>
+<p><strong>Cartesian form.</strong> For the lines</p>
+<p>l₁: (x − x₁)/a₁ = (y − y₁)/b₁ = (z − z₁)/c₁ and l₂: (x − x₂)/a₂ = (y − y₂)/b₂ = (z − z₂)/c₂,</p>
+<p>the shortest distance is</p>
+<pre><code>    | x₂ − x₁   y₂ − y₁   z₂ − z₁ |
+    |   a₁        b₁        c₁    |
+    |   a₂        b₂        c₂    |
+d = ─────────────────────────────────────────────────────────────── (take the absolute value)
+    √((b₁c₂ − b₂c₁)² + (c₁a₂ − c₂a₁)² + (a₁b₂ − a₂b₁)²)</code></pre>
+<p>The determinant in the numerator is exactly (a⃗₂ − a⃗₁) · (b⃗₁ × b⃗₂) written in components, and the denominator is |b⃗₁ × b⃗₂|.</p>
+<blockquote><p><strong>Note:</strong> If this numerator is 0 (and the lines are not parallel), then d = 0 and the lines <strong>intersect</strong>. So the formula also tests whether two lines meet.</p></blockquote>
+<p><strong>Example 9.</strong> Find the shortest distance between l₁: r⃗ = î + ĵ + λ(2î − ĵ + k̂) and l₂: r⃗ = 2î + ĵ − k̂ + μ(3î − 5ĵ + 2k̂).</p>
+<p><em>Solution.</em> a⃗₁ = î + ĵ, b⃗₁ = 2î − ĵ + k̂, a⃗₂ = 2î + ĵ − k̂, b⃗₂ = 3î − 5ĵ + 2k̂.</p>
+<p>a⃗₂ − a⃗₁ = î + 0ĵ − k̂.</p>
+<pre><code>            | î    ĵ   k̂ |
+b⃗₁ × b⃗₂ =  | 2   −1   1 |   = î(−2 + 5) − ĵ(4 − 3) + k̂(−10 + 3) = 3î − ĵ − 7k̂
+            | 3   −5   2 |</code></pre>
+<p>|b⃗₁ × b⃗₂| = √(9 + 1 + 49) = √59, and (b⃗₁ × b⃗₂) · (a⃗₂ − a⃗₁) = 3 + 0 + 7 = 10.</p>
+<p><strong>d = 10/√59 units.</strong></p>
+<h3 id="11-5-2-distance-between-parallel-lines">11.5.2 Distance between parallel lines</h3>
+<p>If l₁ and l₂ are parallel, they have a common direction b⃗:</p>
+<p>l₁: r⃗ = a⃗₁ + λb⃗ and l₂: r⃗ = a⃗₂ + μb⃗.</p>
+<p>Here b⃗₁ × b⃗₂ = 0⃗, so the formula of 11.5.1 cannot be used. Instead, let S (a⃗₁) be on l₁ and T (a⃗₂) on l₂, and let N be the foot of the perpendicular from T to l₁. If θ is the angle between ST⃗ and b⃗, then the distance is d = TN = |ST⃗| sin θ.</p>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-maths/ch11-parallel-lines.svg" alt="Two parallel lines l₁ and l₂ with common direction b⃗; S on l₁ and T on l₂; TN ⊥ l₁ has length d = |ST⃗| sin θ" loading="lazy"><figcaption>Two parallel lines l₁ and l₂ with common direction b⃗; S on l₁ and T on l₂; TN ⊥ l₁ has length d = |ST⃗| sin θ</figcaption></figure>
+<p>Now |b⃗ × ST⃗| = |b⃗||ST⃗| sin θ = |b⃗| d. Therefore</p>
+<p><strong>d = |b⃗ × (a⃗₂ − a⃗₁)| / |b⃗|</strong></p>
+<p><strong>Example 10.</strong> Find the distance between the parallel lines l₁: r⃗ = î + 2ĵ − 4k̂ + λ(2î + 3ĵ + 6k̂) and l₂: r⃗ = 3î + 3ĵ − 5k̂ + μ(2î + 3ĵ + 6k̂).</p>
+<p><em>Solution.</em> b⃗ = 2î + 3ĵ + 6k̂, |b⃗| = 7. a⃗₂ − a⃗₁ = 2î + ĵ − k̂.</p>
+<pre><code>                   | î   ĵ    k̂ |
+b⃗ × (a⃗₂ − a⃗₁) =  | 2   3    6 |   = î(−3 − 6) − ĵ(−2 − 12) + k̂(2 − 6) = −9î + 14ĵ − 4k̂
+                   | 2   1   −1 |</code></pre>
+<p>|b⃗ × (a⃗₂ − a⃗₁)| = √(81 + 196 + 16) = √293.</p>
+<p><strong>d = √293/7 units.</strong></p>
+<h2 id="summary">Summary</h2>
+<ul><li>The <strong>direction cosines</strong> of a line are the cosines of the angles it makes with the positive coordinate axes.</li><li>If l, m, n are the direction cosines of a line, then <strong>l² + m² + n² = 1</strong>.</li><li>The direction cosines of the line joining P(x₁, y₁, z₁) and Q(x₂, y₂, z₂) are (x₂ − x₁)/PQ, (y₂ − y₁)/PQ, (z₂ − z₁)/PQ, where PQ = √((x₂ − x₁)² + (y₂ − y₁)² + (z₂ − z₁)²).</li><li><strong>Direction ratios</strong> are any three numbers proportional to the direction cosines of a line.</li><li>If a, b, c are direction ratios of a line, its direction cosines are ±a/√(a² + b² + c²), ±b/√(a² + b² + c²), ±c/√(a² + b² + c²) (same sign throughout).</li><li><strong>Skew lines</strong> are lines in space that are neither parallel nor intersecting; they lie in different planes.</li><li>The <strong>angle between skew lines</strong> is the angle between two intersecting lines drawn through any point (preferably the origin) parallel to each of them.</li><li>If l₁, m₁, n₁ and l₂, m₂, n₂ are the direction cosines of two lines and θ is the acute angle between them, then cos θ = |l₁l₂ + m₁m₂ + n₁n₂|.</li><li>If a₁, b₁, c₁ and a₂, b₂, c₂ are direction ratios of two lines and θ is the acute angle between them, then cos θ = |a₁a₂ + b₁b₂ + c₁c₂| / (√(a₁² + b₁² + c₁²) √(a₂² + b₂² + c₂²)).</li><li>The vector equation of the line through the point with position vector a⃗ and parallel to b⃗ is r⃗ = a⃗ + λb⃗.</li><li>The equation of the line through (x₁, y₁, z₁) with direction cosines l, m, n is (x − x₁)/l = (y − y₁)/m = (z − z₁)/n (and with direction ratios a, b, c, (x − x₁)/a = (y − y₁)/b = (z − z₁)/c).</li><li>If r⃗ = a⃗₁ + λb⃗₁ and r⃗ = a⃗₂ + μb⃗₂ are two lines, the acute angle θ between them is given by cos θ = |b⃗₁ · b⃗₂|/(|b⃗₁||b⃗₂|).</li><li>The shortest distance between the skew lines r⃗ = a⃗₁ + λb⃗₁ and r⃗ = a⃗₂ + μb⃗₂ is |(b⃗₁ × b⃗₂) · (a⃗₂ − a⃗₁)|/|b⃗₁ × b⃗₂|; in Cartesian form it is the absolute value of the 3 × 3 determinant above divided by √((b₁c₂ − b₂c₁)² + (c₁a₂ − c₂a₁)² + (a₁b₂ − a₂b₁)²).</li><li>The distance between the parallel lines r⃗ = a⃗₁ + λb⃗ and r⃗ = a⃗₂ + μb⃗ is |b⃗ × (a⃗₂ − a⃗₁)|/|b⃗|.</li></ul>
+<h2 id="key-formulas">Key formulas</h2>
+<div class="table"><table><thead><tr><th>Idea</th><th>Formula or rule</th></tr></thead><tbody><tr><td>Direction cosines</td><td>l = cos α, m = cos β, n = cos γ; l² + m² + n² = 1</td></tr><tr><td>From direction ratios a, b, c</td><td>l = ±a/√(a² + b² + c²), and so on (same sign)</td></tr><tr><td>Line through two points</td><td>direction ratios x₂ − x₁, y₂ − y₁, z₂ − z₁</td></tr><tr><td>Collinear points A, B, C</td><td>direction ratios of AB and BC proportional</td></tr><tr><td>Line: vector form</td><td>r⃗ = a⃗ + λb⃗</td></tr><tr><td>Line: Cartesian form</td><td>(x − x₁)/a = (y − y₁)/b = (z − z₁)/c</td></tr><tr><td>Line: parametric form</td><td>x = x₁ + λa, y = y₁ + λb, z = z₁ + λc</td></tr><tr><td>Angle between lines</td><td>cos θ = │a₁a₂ + b₁b₂ + c₁c₂│/(√(a₁² + b₁² + c₁²)√(a₂² + b₂² + c₂²)) = │b⃗₁ · b⃗₂│/(│b⃗₁││b⃗₂│)</td></tr><tr><td>Perpendicular lines</td><td>a₁a₂ + b₁b₂ + c₁c₂ = 0</td></tr><tr><td>Parallel lines</td><td>a₁/a₂ = b₁/b₂ = c₁/c₂</td></tr><tr><td>Shortest distance (skew)</td><td>d = │(b⃗₁ × b⃗₂) · (a⃗₂ − a⃗₁)│/│b⃗₁ × b⃗₂│</td></tr><tr><td>Lines intersect</td><td>(b⃗₁ × b⃗₂) · (a⃗₂ − a⃗₁) = 0 (and not parallel)</td></tr><tr><td>Distance (parallel lines)</td><td>d = │b⃗ × (a⃗₂ − a⃗₁)│/│b⃗│</td></tr></tbody></table></div>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul><li>Reading direction ratios before making the coefficients of x, y, z equal to 1: (1 − x)/3 = (7y − 14)/(2p) must first become (x − 1)/(−3) = (y − 2)/(2p/7).</li><li>Reading the point with the wrong sign: (x + 3)/3 passes through x = −3, not x = 3.</li><li>Using a⃗₁ or a⃗₂ (points) instead of b⃗₁, b⃗₂ (directions) in the angle formula.</li><li>Forgetting the absolute value in the shortest-distance formula and giving a negative distance.</li><li>Using the skew-line formula for parallel lines: there b⃗₁ × b⃗₂ = 0⃗ and the formula breaks down; use |b⃗ × (a⃗₂ − a⃗₁)|/|b⃗|.</li><li>Thinking that direction ratios must satisfy a² + b² + c² = 1; only direction cosines do.</li><li>Mixing signs when converting direction ratios to direction cosines: the same sign must be used for all three.</li></ul>
+<h2 id="ncert-exercise-solutions">NCERT exercise solutions</h2>
+<h3 id="exercise-11-1">Exercise 11.1</h3>
+<p><strong>1.</strong> A line makes angles 90°, 135° and 45° with the x-, y- and z-axes respectively. Find its direction cosines.</p>
+<p><em>Solution.</em> l = cos 90° = 0, m = cos 135° = −1/√2, n = cos 45° = 1/√2.</p>
+<p><strong>Direction cosines: 0, −1/√2, 1/√2.</strong> (Check: 0 + 1/2 + 1/2 = 1.)</p>
+<p><strong>2.</strong> Find the direction cosines of a line that makes equal angles with the coordinate axes.</p>
+<p><em>Solution.</em> Let the angle with each axis be α, so l = m = n = cos α. Then l² + m² + n² = 1 gives 3cos²α = 1, so cos α = ±1/√3.</p>
+<p><strong>Direction cosines: 1/√3, 1/√3, 1/√3 or −1/√3, −1/√3, −1/√3</strong> (that is, ±(1/√3, 1/√3, 1/√3)).</p>
+<p><strong>3.</strong> A line has direction ratios −18, 12, −4. What are its direction cosines?</p>
+<p><em>Solution.</em> √((−18)² + 12² + (−4)²) = √(324 + 144 + 16) = √484 = 22.</p>
+<p>Direction cosines: −18/22, 12/22, −4/22, that is <strong>−9/11, 6/11, −2/11</strong> (or 9/11, −6/11, 2/11 for the opposite direction).</p>
+<p><strong>4.</strong> Show that the points (2, 3, 4), (−1, −2, 1) and (5, 8, 7) are collinear.</p>
+<p><em>Solution.</em> Call them A, B, C.</p>
+<p>Direction ratios of AB: −1 − 2, −2 − 3, 1 − 4 = −3, −5, −3.</p>
+<p>Direction ratios of BC: 5 + 1, 8 + 2, 7 − 1 = 6, 10, 6.</p>
+<p>Since 6/(−3) = 10/(−5) = 6/(−3) = −2, the direction ratios are proportional, so AB ∥ BC. As B is common, <strong>A, B, C are collinear</strong>.</p>
+<p><strong>5.</strong> Find the direction cosines of the sides of the triangle with vertices (3, 5, −4), (−1, 1, 2) and (−5, −5, −2).</p>
+<p><em>Solution.</em> Let A(3, 5, −4), B(−1, 1, 2), C(−5, −5, −2).</p>
+<p><strong>Side AB:</strong> direction ratios −1 − 3, 1 − 5, 2 + 4 = −4, −4, 6. AB = √(16 + 16 + 36) = √68 = 2√17. Direction cosines: −4/(2√17), −4/(2√17), 6/(2√17) = <strong>−2/√17, −2/√17, 3/√17</strong>.</p>
+<p><strong>Side BC:</strong> direction ratios −5 + 1, −5 − 1, −2 − 2 = −4, −6, −4. BC = √(16 + 36 + 16) = √68 = 2√17. Direction cosines: <strong>−2/√17, −3/√17, −2/√17</strong>.</p>
+<p><strong>Side CA:</strong> direction ratios 3 + 5, 5 + 5, −4 + 2 = 8, 10, −2. CA = √(64 + 100 + 4) = √168 = 2√42. Direction cosines: <strong>4/√42, 5/√42, −1/√42</strong>.</p>
+<p>(Each side directed as written; reversing a side changes all three signs.)</p>
+<h3 id="exercise-11-2">Exercise 11.2</h3>
+<p><strong>1.</strong> Show that the three lines with direction cosines (12/13, −3/13, −4/13), (4/13, 12/13, 3/13) and (3/13, −4/13, 12/13) are mutually perpendicular.</p>
+<p><em>Solution.</em> Two lines are perpendicular when l₁l₂ + m₁m₂ + n₁n₂ = 0.</p>
+<p>Lines 1 and 2: (12·4 + (−3)·12 + (−4)·3)/169 = (48 − 36 − 12)/169 = 0.</p>
+<p>Lines 2 and 3: (4·3 + 12·(−4) + 3·12)/169 = (12 − 48 + 36)/169 = 0.</p>
+<p>Lines 1 and 3: (12·3 + (−3)(−4) + (−4)·12)/169 = (36 + 12 − 48)/169 = 0.</p>
+<p>All three sums are 0, so <strong>the lines are mutually perpendicular</strong>.</p>
+<p><strong>2.</strong> Show that the line through (1, −1, 2) and (3, 4, −2) is perpendicular to the line through (0, 3, 2) and (3, 5, 6).</p>
+<p><em>Solution.</em> Direction ratios of the first line: 3 − 1, 4 + 1, −2 − 2 = 2, 5, −4. Of the second: 3 − 0, 5 − 3, 6 − 2 = 3, 2, 4.</p>
+<p>a₁a₂ + b₁b₂ + c₁c₂ = 6 + 10 − 16 = 0, so <strong>the lines are perpendicular</strong>.</p>
+<p><strong>3.</strong> Show that the line through (4, 7, 8) and (2, 3, 4) is parallel to the line through (−1, −2, 1) and (1, 2, 5).</p>
+<p><em>Solution.</em> Direction ratios: 2 − 4, 3 − 7, 4 − 8 = −2, −4, −4; and 1 + 1, 2 + 2, 5 − 1 = 2, 4, 4.</p>
+<p>−2/2 = −4/4 = −4/4 = −1, so the direction ratios are proportional and <strong>the lines are parallel</strong>.</p>
+<p><strong>4.</strong> Find the equation of the line through (1, 2, 3) parallel to the vector 3î + 2ĵ − 2k̂.</p>
+<p><em>Solution.</em> a⃗ = î + 2ĵ + 3k̂, b⃗ = 3î + 2ĵ − 2k̂.</p>
+<p><strong>r⃗ = î + 2ĵ + 3k̂ + λ(3î + 2ĵ − 2k̂)</strong> (Cartesian form: (x − 1)/3 = (y − 2)/2 = (z − 3)/(−2)).</p>
+<p><strong>5.</strong> Find the vector and Cartesian equations of the line through the point with position vector 2î − ĵ + 4k̂ in the direction î + 2ĵ − k̂.</p>
+<p><em>Solution.</em> Vector form: <strong>r⃗ = 2î − ĵ + 4k̂ + λ(î + 2ĵ − k̂)</strong>.</p>
+<p>The point is (2, −1, 4) and the direction ratios are 1, 2, −1, so the Cartesian form is <strong>(x − 2)/1 = (y + 1)/2 = (z − 4)/(−1)</strong>.</p>
+<p><strong>6.</strong> Find the Cartesian equation of the line through (−2, 4, −5) parallel to the line (x + 3)/3 = (y − 4)/5 = (z + 8)/6.</p>
+<p><em>Solution.</em> Parallel lines have the same direction ratios, here 3, 5, 6. The required line is</p>
+<p><strong>(x + 2)/3 = (y − 4)/5 = (z + 5)/6</strong>.</p>
+<p><strong>7.</strong> The Cartesian equation of a line is (x − 5)/3 = (y + 4)/7 = (z − 6)/2. Write its vector form.</p>
+<p><em>Solution.</em> It passes through (5, −4, 6) and has direction ratios 3, 7, 2. So</p>
+<p><strong>r⃗ = 5î − 4ĵ + 6k̂ + λ(3î + 7ĵ + 2k̂)</strong>.</p>
+<p><strong>8.</strong> Find the angle between each pair of lines.</p>
+<p>(i) r⃗ = 2î − 5ĵ + k̂ + λ(3î + 2ĵ + 6k̂) and r⃗ = 7î − 6k̂ + μ(î + 2ĵ + 2k̂)</p>
+<p>(ii) r⃗ = 3î + ĵ − 2k̂ + λ(î − ĵ − 2k̂) and r⃗ = 2î − ĵ − 56k̂ + μ(3î − 5ĵ − 4k̂)</p>
+<p><em>Solution.</em></p>
+<p>(i) b⃗₁ = 3î + 2ĵ + 6k̂, b⃗₂ = î + 2ĵ + 2k̂. b⃗₁ · b⃗₂ = 3 + 4 + 12 = 19, |b⃗₁| = 7, |b⃗₂| = 3.</p>
+<p>cos θ = 19/21, so <strong>θ = cos⁻¹(19/21)</strong>.</p>
+<p>(ii) b⃗₁ = î − ĵ − 2k̂, b⃗₂ = 3î − 5ĵ − 4k̂. b⃗₁ · b⃗₂ = 3 + 5 + 8 = 16, |b⃗₁| = √6, |b⃗₂| = √50 = 5√2.</p>
+<p>cos θ = 16/(√6 × 5√2) = 16/(5√12) = 16/(10√3) = 8/(5√3), so <strong>θ = cos⁻¹(8/(5√3))</strong> (= cos⁻¹(8√3/15)).</p>
+<p><strong>9.</strong> Find the angle between each pair of lines.</p>
+<p>(i) (x − 2)/2 = (y − 1)/5 = (z + 3)/(−3) and (x + 2)/(−1) = (y − 4)/8 = (z − 5)/4</p>
+<p>(ii) x/2 = y/2 = z/1 and (x − 5)/4 = (y − 2)/1 = (z − 3)/8</p>
+<p><em>Solution.</em></p>
+<p>(i) Direction ratios 2, 5, −3 and −1, 8, 4. Sum of products: −2 + 40 − 12 = 26. Magnitudes: √(4 + 25 + 9) = √38 and √(1 + 64 + 16) = 9.</p>
+<p>cos θ = 26/(9√38), so <strong>θ = cos⁻¹(26/(9√38))</strong>.</p>
+<p>(ii) Direction ratios 2, 2, 1 and 4, 1, 8. Sum of products: 8 + 2 + 8 = 18. Magnitudes: 3 and 9.</p>
+<p>cos θ = 18/27 = 2/3, so <strong>θ = cos⁻¹(2/3)</strong>.</p>
+<p><strong>10.</strong> Find p so that the lines (1 − x)/3 = (7y − 14)/(2p) = (z − 3)/2 and (7 − 7x)/(3p) = (y − 5)/1 = (6 − z)/5 are at right angles.</p>
+<p><em>Solution.</em> First write each line in standard form (coefficients of x, y, z equal to 1):</p>
+<p>Line 1: (x − 1)/(−3) = (y − 2)/(2p/7) = (z − 3)/2, direction ratios −3, 2p/7, 2.</p>
+<p>Line 2: (x − 1)/(−3p/7) = (y − 5)/1 = (z − 6)/(−5), direction ratios −3p/7, 1, −5.</p>
+<p>Perpendicular: (−3)(−3p/7) + (2p/7)(1) + (2)(−5) = 0, that is 9p/7 + 2p/7 − 10 = 0, so 11p/7 = 10 and <strong>p = 70/11</strong>.</p>
+<p><strong>11.</strong> Show that the lines (x − 5)/7 = (y + 2)/(−5) = z/1 and x/1 = y/2 = z/3 are perpendicular.</p>
+<p><em>Solution.</em> Direction ratios 7, −5, 1 and 1, 2, 3. Sum of products: 7 − 10 + 3 = 0. So <strong>the lines are perpendicular</strong>.</p>
+<p><strong>12.</strong> Find the shortest distance between r⃗ = (î + 2ĵ + k̂) + λ(î − ĵ + k̂) and r⃗ = 2î − ĵ − k̂ + μ(2î + ĵ + 2k̂).</p>
+<p><em>Solution.</em> a⃗₁ = î + 2ĵ + k̂, b⃗₁ = î − ĵ + k̂, a⃗₂ = 2î − ĵ − k̂, b⃗₂ = 2î + ĵ + 2k̂.</p>
+<p>a⃗₂ − a⃗₁ = î − 3ĵ − 2k̂.</p>
+<pre><code>            | î    ĵ   k̂ |
+b⃗₁ × b⃗₂ =  | 1   −1   1 |   = î(−2 − 1) − ĵ(2 − 2) + k̂(1 + 2) = −3î + 0ĵ + 3k̂
+            | 2    1   2 |</code></pre>
+<p>|b⃗₁ × b⃗₂| = √(9 + 9) = 3√2. (b⃗₁ × b⃗₂) · (a⃗₂ − a⃗₁) = −3 + 0 − 6 = −9.</p>
+<p>d = |−9|/(3√2) = 3/√2 = <strong>3√2/2 units</strong>.</p>
+<p><strong>13.</strong> Find the shortest distance between (x + 1)/7 = (y + 1)/(−6) = (z + 1)/1 and (x − 3)/1 = (y − 5)/(−2) = (z − 7)/1.</p>
+<p><em>Solution.</em> Point (x₁, y₁, z₁) = (−1, −1, −1), direction 7, −6, 1; point (x₂, y₂, z₂) = (3, 5, 7), direction 1, −2, 1.</p>
+<p>x₂ − x₁, y₂ − y₁, z₂ − z₁ = 4, 6, 8.</p>
+<p>Numerator determinant:</p>
+<pre><code>| 4    6   8 |
+| 7   −6   1 |   = 4(−6 + 2) − 6(7 − 1) + 8(−14 + 6) = −16 − 36 − 64 = −116
+| 1   −2   1 |</code></pre>
+<p>Denominator: b₁c₂ − b₂c₁ = −6 + 2 = −4; c₁a₂ − c₂a₁ = 1 − 7 = −6; a₁b₂ − a₂b₁ = −14 + 6 = −8. √(16 + 36 + 64) = √116.</p>
+<p>d = |−116|/√116 = √116 = <strong>2√29 units</strong>.</p>
+<p><strong>14.</strong> Find the shortest distance between r⃗ = î + 2ĵ + 3k̂ + λ(î − 3ĵ + 2k̂) and r⃗ = 4î + 5ĵ + 6k̂ + μ(2î + 3ĵ + k̂).</p>
+<p><em>Solution.</em> a⃗₂ − a⃗₁ = 3î + 3ĵ + 3k̂.</p>
+<pre><code>            | î    ĵ   k̂ |
+b⃗₁ × b⃗₂ =  | 1   −3   2 |   = î(−3 − 6) − ĵ(1 − 4) + k̂(3 + 6) = −9î + 3ĵ + 9k̂
+            | 2    3   1 |</code></pre>
+<p>|b⃗₁ × b⃗₂| = √(81 + 9 + 81) = √171 = 3√19. (b⃗₁ × b⃗₂) · (a⃗₂ − a⃗₁) = −27 + 9 + 27 = 9.</p>
+<p>d = 9/(3√19) = <strong>3/√19 units</strong>.</p>
+<p><strong>15.</strong> Find the shortest distance between r⃗ = (1 − t)î + (t − 2)ĵ + (3 − 2t)k̂ and r⃗ = (s + 1)î + (2s − 1)ĵ − (2s + 1)k̂.</p>
+<p><em>Solution.</em> Separate the constant part and the parameter part:</p>
+<p>Line 1: r⃗ = (î − 2ĵ + 3k̂) + t(−î + ĵ − 2k̂), so a⃗₁ = î − 2ĵ + 3k̂, b⃗₁ = −î + ĵ − 2k̂.</p>
+<p>Line 2: r⃗ = (î − ĵ − k̂) + s(î + 2ĵ − 2k̂), so a⃗₂ = î − ĵ − k̂, b⃗₂ = î + 2ĵ − 2k̂.</p>
+<p>a⃗₂ − a⃗₁ = 0î + ĵ − 4k̂.</p>
+<pre><code>            | î    ĵ    k̂ |
+b⃗₁ × b⃗₂ =  | −1   1   −2 |   = î(−2 + 4) − ĵ(2 + 2) + k̂(−2 − 1) = 2î − 4ĵ − 3k̂
+            |  1   2   −2 |</code></pre>
+<p>|b⃗₁ × b⃗₂| = √(4 + 16 + 9) = √29. (b⃗₁ × b⃗₂) · (a⃗₂ − a⃗₁) = 0 − 4 + 12 = 8.</p>
+<p>d = <strong>8/√29 units</strong>.</p>
+<h3 id="miscellaneous-exercise-on-chapter-11">Miscellaneous Exercise on Chapter 11</h3>
+<p><strong>1.</strong> Find the angle between the lines whose direction ratios are a, b, c and b − c, c − a, a − b.</p>
+<p><em>Solution.</em> Sum of products of direction ratios:</p>
+<p>a(b − c) + b(c − a) + c(a − b) = ab − ac + bc − ab + ca − bc = 0.</p>
+<p>So cos θ = 0 and <strong>θ = 90°</strong>: the lines are perpendicular (for any a, b, c not all zero and not all equal).</p>
+<p><strong>2.</strong> Find the equation of the line through the origin parallel to the x-axis.</p>
+<p><em>Solution.</em> The line through the origin parallel to the x-axis is the x-axis itself. Its direction cosines are 1, 0, 0 and it passes through (0, 0, 0). So its equation is</p>
+<p><strong>x/1 = y/0 = z/0</strong>, that is y = 0 and z = 0. In vector form: <strong>r⃗ = λî</strong>.</p>
+<p><strong>3.</strong> Find k so that the lines (x − 1)/(−3) = (y − 2)/(2k) = (z − 3)/2 and (x − 1)/(3k) = (y − 1)/1 = (z − 6)/(−5) are perpendicular.</p>
+<p><em>Solution.</em> Direction ratios −3, 2k, 2 and 3k, 1, −5. Perpendicular:</p>
+<p>(−3)(3k) + (2k)(1) + (2)(−5) = 0, that is −9k + 2k − 10 = 0, so −7k = 10 and <strong>k = −10/7</strong>.</p>
+<p><strong>4.</strong> Find the shortest distance between r⃗ = 6î + 2ĵ + 2k̂ + λ(î − 2ĵ + 2k̂) and r⃗ = −4î − k̂ + μ(3î − 2ĵ − 2k̂).</p>
+<p><em>Solution.</em> a⃗₁ = 6î + 2ĵ + 2k̂, b⃗₁ = î − 2ĵ + 2k̂, a⃗₂ = −4î − k̂, b⃗₂ = 3î − 2ĵ − 2k̂.</p>
+<p>a⃗₂ − a⃗₁ = −10î − 2ĵ − 3k̂.</p>
+<pre><code>            | î    ĵ    k̂ |
+b⃗₁ × b⃗₂ =  | 1   −2    2 |   = î(4 + 4) − ĵ(−2 − 6) + k̂(−2 + 6) = 8î + 8ĵ + 4k̂
+            | 3   −2   −2 |</code></pre>
+<p>|b⃗₁ × b⃗₂| = √(64 + 64 + 16) = 12. (b⃗₁ × b⃗₂) · (a⃗₂ − a⃗₁) = −80 − 16 − 12 = −108.</p>
+<p>d = |−108|/12 = <strong>9 units</strong>.</p>
+<p><strong>5.</strong> Find the vector equation of the line through (1, 2, −4) that is perpendicular to both (x − 8)/3 = (y + 19)/(−16) = (z − 10)/7 and (x − 15)/3 = (y − 29)/8 = (z − 5)/(−5).</p>
+<p><em>Solution.</em> The given lines have directions b⃗₁ = 3î − 16ĵ + 7k̂ and b⃗₂ = 3î + 8ĵ − 5k̂. A direction perpendicular to both is b⃗₁ × b⃗₂:</p>
+<pre><code>| î     ĵ    k̂ |
+| 3   −16    7 |   = î(80 − 56) − ĵ(−15 − 21) + k̂(24 + 48) = 24î + 36ĵ + 72k̂ = 12(2î + 3ĵ + 6k̂)
+| 3     8   −5 |</code></pre>
+<p>So the required line has direction 2î + 3ĵ + 6k̂ (check: 6 − 48 + 42 = 0 and 6 + 24 − 30 = 0) and passes through (1, 2, −4):</p>
+<p><strong>r⃗ = î + 2ĵ − 4k̂ + λ(2î + 3ĵ + 6k̂)</strong>, or in Cartesian form (x − 1)/2 = (y − 2)/3 = (z + 4)/6.</p>
+<h2 id="think-deeper-short-and-long-answers">Think deeper: short and long answers</h2>
+<h3 id="short-answer-questions-3-marks-each">Short answer questions (3 marks each)</h3>
+<p><strong>Q1.</strong> Find λ so that the lines (1 − x)/3 = (y − 2)/(2λ) = (z − 3)/2 and (x − 1)/(3λ) = (y − 1)/1 = (6 − z)/7 are perpendicular.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">Rewrite both lines with x, y, z having coefficient 1: (x − 1)/(−3) = (y − 2)/(2λ) = (z − 3)/2 and (x − 1)/(3λ) = (y − 1)/1 = (z − 6)/(−7).</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">Read the direction ratios: −3, 2λ, 2 and 3λ, 1, −7.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">Perpendicular lines need a₁a₂ + b₁b₂ + c₁c₂ = 0: (−3)(3λ) + (2λ)(1) + (2)(−7) = 0.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">−9λ + 2λ − 14 = 0 gives −7λ = 14, so λ = −2.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>The equations must first be put in standard form, because the coefficients of x and z are not 1. (1 − x)/3 becomes (x − 1)/(−3) and (6 − z)/7 becomes (z − 6)/(−7). The direction ratios are then −3, 2λ, 2 for the first line and 3λ, 1, −7 for the second. For perpendicular lines the sum of the products of corresponding direction ratios is zero: −9λ + 2λ − 14 = 0, so −7λ = 14 and λ = −2. With λ = −2 the direction ratios are −3, −4, 2 and −6, 1, −7, and 18 − 4 − 14 = 0 confirms it.</p></div></div>
+<p><strong>Q2.</strong> Show that the lines r⃗ = (î + ĵ − k̂) + λ(3î − ĵ) and r⃗ = (4î − k̂) + μ(2î + 3k̂) intersect, and find their point of intersection.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">a⃗₁ = î + ĵ − k̂, b⃗₁ = 3î − ĵ; a⃗₂ = 4î − k̂, b⃗₂ = 2î + 3k̂. The directions are not proportional, so the lines are not parallel.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">b⃗₁ × b⃗₂ = −3î − 9ĵ + 2k̂ and a⃗₂ − a⃗₁ = 3î − ĵ. Their dot product is −9 + 9 + 0 = 0, so the shortest distance is 0.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">Equate the general points: 1 + 3λ = 4 + 2μ, 1 − λ = 0, −1 = −1 + 3μ.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">These give λ = 1 and μ = 0, which satisfy the first equation (4 = 4). The point is (4, 0, −1).</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>The direction vectors 3î − ĵ and 2î + 3k̂ are not multiples of each other, so the lines are not parallel. For non-parallel lines, the shortest distance is |(b⃗₁ × b⃗₂) · (a⃗₂ − a⃗₁)|/|b⃗₁ × b⃗₂|. Here b⃗₁ × b⃗₂ = −3î − 9ĵ + 2k̂ and a⃗₂ − a⃗₁ = 3î − ĵ, and their dot product is −9 + 9 + 0 = 0. So the shortest distance is zero and the lines intersect. Equating the general points (1 + 3λ, 1 − λ, −1) and (4 + 2μ, 0, −1 + 3μ) gives λ = 1 and μ = 0, so the lines meet at (4, 0, −1).</p></div></div>
+<h3 id="long-answer-question-5-marks">Long answer question (5 marks)</h3>
+<p><strong>Q3.</strong> Find the shortest distance between the lines r⃗ = (3î + 8ĵ + 3k̂) + λ(3î − ĵ + k̂) and r⃗ = (−3î − 7ĵ + 6k̂) + μ(−3î + 2ĵ + 4k̂). Also find the angle between them and write both lines in Cartesian form.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">Read off the points and directions; then a⃗₂ − a⃗₁ = (−3 − 3)î + (−7 − 8)ĵ + (6 − 3)k̂ = −6î − 15ĵ + 3k̂.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">b⃗₁ × b⃗₂ from rows î ĵ k̂ / 3 −1 1 / −3 2 4: î(−4 − 2) − ĵ(12 + 3) + k̂(6 − 3) = −6î − 15ĵ + 3k̂, magnitude √270 = 3√30.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">(b⃗₁ × b⃗₂) · (a⃗₂ − a⃗₁) = 36 + 225 + 9 = 270, so d = 270/(3√30) = 90/√30 = 3√30.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">Angle: b⃗₁ · b⃗₂ = −9 − 2 + 4 = −7, |b⃗₁| = √11, |b⃗₂| = √29, so cos θ = 7/√319.</span></li><li class="sv-step"><span class="sv-n">5</span><span class="sv-t">Cartesian forms: (x − 3)/3 = (y − 8)/(−1) = (z − 3)/1 and (x + 3)/(−3) = (y + 7)/2 = (z − 6)/4.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>For the first line the point is a⃗₁ = 3î + 8ĵ + 3k̂ and the direction is b⃗₁ = 3î − ĵ + k̂; for the second, a⃗₂ = −3î − 7ĵ + 6k̂ and b⃗₂ = −3î + 2ĵ + 4k̂. The directions are not proportional, so the lines are not parallel and the skew-line formula applies. We need a⃗₂ − a⃗₁ = −6î − 15ĵ + 3k̂ and b⃗₁ × b⃗₂ = −6î − 15ĵ + 3k̂, whose magnitude is √(36 + 225 + 9) = √270 = 3√30.</p><p>The shortest distance is d = |(b⃗₁ × b⃗₂) · (a⃗₂ − a⃗₁)|/|b⃗₁ × b⃗₂| = |36 + 225 + 9|/(3√30) = 270/(3√30) = 90/√30 = 3√30 units, which is about 16.4 units. It is not zero, so the lines do not meet: they are skew lines. Notice that here a⃗₂ − a⃗₁ is itself parallel to b⃗₁ × b⃗₂, so the two given points are the ends of the common perpendicular.</p><p>The acute angle θ between the lines depends only on their directions: cos θ = |b⃗₁ · b⃗₂|/(|b⃗₁||b⃗₂|) = |−9 − 2 + 4|/(√11 × √29) = 7/√319, so θ = cos⁻¹(7/√319). In Cartesian form, the first line passes through (3, 8, 3) with direction ratios 3, −1, 1, giving (x − 3)/3 = (y − 8)/(−1) = (z − 3)/1. The second passes through (−3, −7, 6) with direction ratios −3, 2, 4, giving (x + 3)/(−3) = (y + 7)/2 = (z − 6)/4.</p></div></div>
+<h2 id="practice-questions">Practice questions</h2>
+<ol><li>(1 mark) Find the direction cosines of a line whose direction ratios are 2, −6, 3.</li><li>(1 mark) Can a line make angles 45°, 60° and 120° with the positive x-, y- and z-axes? Justify.</li><li>(2 marks) Find the vector and Cartesian equations of the line through (1, −2, 3) parallel to 2î + ĵ − 4k̂.</li><li>(2 marks) Find the angle between the lines with direction ratios 1, 1, 2 and √3 − 1, −√3 − 1, 4.</li><li>(2 marks) Find the vector and Cartesian equations of the line through A(2, −1, 3) and B(4, 2, 1).</li><li>(3 marks) Show that the lines r⃗ = î + ĵ + λ(2î − ĵ + k̂) and r⃗ = 2î + ĵ − k̂ + μ(4î − 2ĵ + 2k̂) are parallel, and find the distance between them.</li><li>(3 marks) Find the shortest distance between (x − 1)/2 = (y − 2)/3 = (z − 3)/4 and (x − 2)/3 = (y − 4)/4 = (z − 5)/5.</li><li>(3 marks) Find the foot of the perpendicular from P(5, 9, 3) to the line (x − 1)/2 = (y − 2)/3 = (z − 3)/4, and the perpendicular distance of P from the line.</li><li>(5 marks) For the lines r⃗ = (î − ĵ + 2k̂) + λ(î + 2ĵ − k̂) and r⃗ = (2î + ĵ − k̂) + μ(2î + ĵ + k̂), (a) show that they are not parallel, (b) find the shortest distance between them, (c) find the angle between them, and (d) state whether they intersect.</li><li>(Case-based, 4 marks) Two drones fly along straight paths in a park (units in metres, the ground is the xy-plane). Drone A flies along r⃗ = k̂ + λ(î + ĵ) and drone B along r⃗ = 4ĵ + 3k̂ + μ(î − ĵ). (a) Show that the two paths are perpendicular in direction. (1) (b) Explain why the paths can never meet. (1) (c) Find the shortest distance between the two paths. (2)</li></ol>
+<h3 id="answers">Answers</h3>
+<ol><li>√(4 + 36 + 9) = 7, so the direction cosines are <strong>2/7, −6/7, 3/7</strong>.</li><li>cos²45° + cos²60° + cos²120° = 1/2 + 1/4 + 1/4 = 1, so <strong>yes</strong>; its direction cosines are 1/√2, 1/2, −1/2.</li><li><strong>r⃗ = î − 2ĵ + 3k̂ + λ(2î + ĵ − 4k̂)</strong>; <strong>(x − 1)/2 = (y + 2)/1 = (z − 3)/(−4)</strong>.</li><li>Sum of products: (√3 − 1) + (−√3 − 1) + 8 = 6; magnitudes √6 and √24. cos θ = 6/12 = 1/2, so <strong>θ = 60°</strong>.</li><li>Direction AB⃗ = 2î + 3ĵ − 2k̂. <strong>r⃗ = 2î − ĵ + 3k̂ + λ(2î + 3ĵ − 2k̂)</strong>; <strong>(x − 2)/2 = (y + 1)/3 = (z − 3)/(−2)</strong>.</li><li>4î − 2ĵ + 2k̂ = 2(2î − ĵ + k̂), so the lines are <strong>parallel</strong>. b⃗ = 2î − ĵ + k̂, a⃗₂ − a⃗₁ = î − k̂, b⃗ × (a⃗₂ − a⃗₁) = î + 3ĵ + k̂ with magnitude √11. d = √11/√6 = <strong>√66/6 units</strong>.</li><li>b⃗₁ × b⃗₂ = −î + 2ĵ − k̂ (magnitude √6), a⃗₂ − a⃗₁ = î + 2ĵ + 2k̂, dot product −1 + 4 − 2 = 1. <strong>d = 1/√6 units</strong>.</li><li>A general point of the line is Q(1 + 2t, 2 + 3t, 3 + 4t). PQ⃗ ⊥ line: 2(2t − 4) + 3(3t − 7) + 4(4t) = 0, so 29t = 29 and t = 1. <strong>Foot = (3, 5, 7)</strong>; distance = √(4 + 16 + 16) = <strong>6 units</strong>.</li><li>(a) 1/2, 2/1, −1/1 are not equal, so the directions are not proportional. (b) b⃗₁ × b⃗₂ = 3î − 3ĵ − 3k̂ (magnitude 3√3), a⃗₂ − a⃗₁ = î + 2ĵ − 3k̂, dot product 3 − 6 + 9 = 6; <strong>d = 6/(3√3) = 2/√3 units</strong>. (c) b⃗₁ · b⃗₂ = 2 + 2 − 1 = 3 and both magnitudes are √6, so cos θ = 1/2 and <strong>θ = 60°</strong>. (d) d ≠ 0, so they <strong>do not intersect</strong>: they are skew.</li><li>(a) (î + ĵ) · (î − ĵ) = 1 − 1 = 0, so the directions are <strong>perpendicular</strong>. (b) Every point of path A has z = 1 and every point of path B has z = 3, so they can never share a point; their directions are not parallel, so the paths are <strong>skew</strong>. (c) b⃗₁ × b⃗₂ = −2k̂ (magnitude 2), a⃗₂ − a⃗₁ = 4ĵ + 2k̂, dot product −4. <strong>d = 4/2 = 2 m</strong> (the difference in heights).</li></ol>
+    </div></div>
+  </div>
+  <div class="wrap"><aside class="safe" role="note" aria-label="Important: please read"><p class="safe-h">🛡️ Please read before you study</p><ul><li><span aria-hidden="true">📘</span> For study only. These notes are prepared with the help of AI and checked, but they can still contain mistakes. Confirm important facts with your textbook, official sources and teachers. Always check the current CBSE syllabus for your session and follow your NCERT textbook and teachers.</li><li><span aria-hidden="true">🏛️</span> Aarambh is an independent, free library. It is not connected with or approved by CBSE, NCERT, UPSC, NTA, NMC, BCI, any university or any exam board.</li></ul><p class="safe-f">Found an error? <a class="lnk btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Mathematics%20%2F%20Chapter%2011%20Three%20Dimensional%20Geometry.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a> · Read the full <a href="../../../terms/">Terms of use and disclaimer</a>.</p></aside></div>
+  <div class="wrap ch-end">
+    <button class="btn ch-done" type="button" data-done data-key="c12-maths/three-dimensional-geometry" data-subj="c12-maths" data-title="Three Dimensional Geometry" data-sub="Class 12 Mathematics">✓ Mark this chapter as done</button>
+    <p class="ch-report">Spotted an error in this chapter? <a class="lnk btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Mathematics%20%2F%20Chapter%2011%20Three%20Dimensional%20Geometry.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a> and it will be checked and fixed.</p>
+  </div>
+  <div class="wrap"><nav class="pn" aria-label="Chapters"><a class="pn-prev" href="../../../subjects/c12-maths/vector-algebra/"><span>Chapter 10</span>Vector Algebra</a><a class="pn-next" href="../../../subjects/c12-maths/linear-programming/"><span>Chapter 12</span>Linear Programming</a></nav></div>
+</article>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p class="foot-name">Aarambh</p>
+    <p>Notes for school, UPSC, law, MBBS and personality development. Free to read, download and share for study.</p>
+    <p class="foot-links"><a href="../../../about/">About</a><a href="../../../privacy/">Privacy policy</a><a href="../../../terms/">Terms and disclaimer</a><a href="../../../feedback/">Feedback</a></p>
+    <p class="foot-small">Aarambh is an independent study resource. It is not affiliated with the Union Public Service Commission (UPSC), any government body, or any university.</p>
+    <p class="foot-small">Notes are prepared for exam revision. Check figures, dates and sections against your standard textbooks and the current syllabus before relying on them. MBBS notes are for exam study, not medical advice.</p>
+  </div>
+</footer>
+<script src="../../../assets/site.js?v=da087dc71c" defer></script>
+<script src="../../../assets/quiz.js?v=da087dc71c" defer></script>
+<script src="../../../assets/anim.js?v=da087dc71c" defer></script>
+<script src="../../../assets/level.js?v=da087dc71c" defer></script>
+<script src="../../../assets/solve.js?v=da087dc71c" defer></script>
+<script src="../../../assets/progress.js?v=da087dc71c" defer></script>
+<script src="../../../assets/ticker.js?v=da087dc71c" defer></script>
+<script src="../../../assets/mindmap.js?v=da087dc71c" defer></script>
+<script src="../../../assets/scenes.js?v=da087dc71c" defer></script>
+
+</body>
+</html>

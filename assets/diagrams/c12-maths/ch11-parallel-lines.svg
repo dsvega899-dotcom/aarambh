@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="260" fill="#fff"/>
+<line x1="30.0" y1="190.0" x2="490.0" y2="120.0" stroke="#1c7ed6" stroke-width="2.2"/>
+<line x1="30.0" y1="110.0" x2="490.0" y2="40.0" stroke="#2f9e44" stroke-width="2.2"/>
+<line x1="140.0" y1="173.3" x2="300.0" y2="68.9" stroke="#7048e8" stroke-width="1.8"/>
+<line x1="300.0" y1="68.9" x2="311.9" y2="147.1" stroke="#e03131" stroke-width="2.4" stroke-dasharray="5,4"/>
+<circle cx="140.0" cy="173.3" r="3.5" fill="#212529"/>
+<circle cx="300.0" cy="68.9" r="3.5" fill="#212529"/>
+<circle cx="311.9" cy="147.1" r="3.5" fill="#e03131"/>
+<text x="134.0" y="191.3" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="bold">S (a⃗₁)</text>
+<text x="304.0" y="58.9" font-size="13" text-anchor="middle" fill="#2f9e44" font-weight="bold">T (a⃗₂)</text>
+<text x="321.9" y="163.1" font-size="13" text-anchor="middle" fill="#e03131" font-weight="bold">N</text>
+<text x="313.9" y="108.0" font-size="16" text-anchor="start" fill="#e03131" font-weight="bold">d</text>
+<text x="480.0" y="138.0" font-size="15" text-anchor="middle" fill="#1c7ed6" font-weight="bold">l₁</text>
+<text x="480.0" y="58.0" font-size="15" text-anchor="middle" fill="#2f9e44" font-weight="bold">l₂</text>
+<line x1="330.0" y1="215.0" x2="390.1" y2="205.6" stroke="#e8590c" stroke-width="2.2"/>
+<polygon points="400.0,204.0 390.7,209.5 389.5,201.6" fill="#e8590c"/>
+<text x="420.0" y="222.0" font-size="12" text-anchor="middle" fill="#e8590c">b⃗ (common direction)</text>
+<polyline fill="none" stroke="#e8590c" stroke-width="1.6" points="169.7,168.7 169.6,168.1 169.4,167.5 169.3,166.9 169.2,166.2 169.0,165.6 168.8,165.0 168.7,164.4 168.5,163.8 168.3,163.2 168.0,162.6 167.8,162.0 167.5,161.4 167.3,160.8 167.0,160.2 166.7,159.6 166.4,159.1 166.1,158.5 165.8,158.0 165.5,157.4 165.1,156.9"/>
+<text x="180.0" y="159.3" font-size="14" text-anchor="middle" fill="#e8590c" font-weight="bold">θ</text>
+<text x="150.0" y="250.0" font-size="13" text-anchor="start" fill="#e03131" font-weight="bold">d = |ST⃗| sin θ = |b⃗ × (a⃗₂ − a⃗₁)| / |b⃗|</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="260" fill="#fff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1c7ed6"/></marker></defs>
+<ellipse cx="80" cy="135" rx="26" ry="88" fill="#f1f3f5" stroke="#495057"/>
+<text x="80.0" y="86.0" font-size="13" text-anchor="middle" fill="#212529">2</text>
+<text x="80.0" y="122.0" font-size="13" text-anchor="middle" fill="#212529">3</text>
+<text x="80.0" y="158.0" font-size="13" text-anchor="middle" fill="#212529">4</text>
+<text x="80.0" y="194.0" font-size="13" text-anchor="middle" fill="#212529">5</text>
+<text x="80.0" y="241.0" font-size="13" text-anchor="middle" fill="#212529" font-weight="bold">A</text>
+<ellipse cx="260" cy="135" rx="26" ry="88" fill="#f1f3f5" stroke="#495057"/>
+<text x="260.0" y="86.0" font-size="13" text-anchor="middle" fill="#212529">3</text>
+<text x="260.0" y="122.0" font-size="13" text-anchor="middle" fill="#212529">4</text>
+<text x="260.0" y="158.0" font-size="13" text-anchor="middle" fill="#212529">5</text>
+<text x="260.0" y="194.0" font-size="13" text-anchor="middle" fill="#212529">9</text>
+<text x="260.0" y="241.0" font-size="13" text-anchor="middle" fill="#212529" font-weight="bold">B</text>
+<ellipse cx="440" cy="135" rx="26" ry="68" fill="#f1f3f5" stroke="#495057"/>
+<text x="440.0" y="104.0" font-size="13" text-anchor="middle" fill="#212529">7</text>
+<text x="440.0" y="140.0" font-size="13" text-anchor="middle" fill="#212529">11</text>
+<text x="440.0" y="176.0" font-size="13" text-anchor="middle" fill="#212529">15</text>
+<text x="440.0" y="221.0" font-size="13" text-anchor="middle" fill="#212529" font-weight="bold">C</text>
+<line x1="90" y1="81" x2="246" y2="81" stroke="#1c7ed6" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="90" y1="117" x2="246" y2="117" stroke="#1c7ed6" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="90" y1="153" x2="246" y2="153" stroke="#1c7ed6" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="90" y1="189" x2="246" y2="153" stroke="#1c7ed6" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="272" y1="81" x2="424" y2="99" stroke="#1c7ed6" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="272" y1="117" x2="424" y2="99" stroke="#1c7ed6" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="272" y1="153" x2="424" y2="135" stroke="#1c7ed6" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="272" y1="189" x2="424" y2="135" stroke="#1c7ed6" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="170.0" y="52.0" font-size="14" text-anchor="middle" fill="#1c7ed6" font-weight="bold">f</text>
+<text x="350.0" y="52.0" font-size="14" text-anchor="middle" fill="#1c7ed6" font-weight="bold">g</text>
+<text x="260.0" y="22.0" font-size="13" text-anchor="middle" fill="#212529" font-weight="bold">gof : A → C, (gof)(x) = g(f(x))</text>
+<text x="260.0" y="256.0" font-size="11" text-anchor="middle" fill="#495057">gof(2) = g(3) = 7, gof(3) = g(4) = 7, gof(4) = g(5) = 11, gof(5) = g(5) = 11</text>
+</svg>

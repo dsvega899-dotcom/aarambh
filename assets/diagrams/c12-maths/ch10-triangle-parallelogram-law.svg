@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="260" fill="#fff"/>
+<line x1="40.0" y1="200.0" x2="180.0" y2="200.0" stroke="#1c7ed6" stroke-width="2.2"/>
+<polygon points="190.0,200.0 180.0,204.0 180.0,196.0" fill="#1c7ed6"/>
+<line x1="190.0" y1="200.0" x2="226.8" y2="89.5" stroke="#2f9e44" stroke-width="2.2"/>
+<polygon points="230.0,80.0 230.6,90.8 223.0,88.2" fill="#2f9e44"/>
+<line x1="40.0" y1="200.0" x2="221.5" y2="85.3" stroke="#e03131" stroke-width="2.2"/>
+<polygon points="230.0,80.0 223.7,88.7 219.4,82.0" fill="#e03131"/>
+<circle cx="40.0" cy="200.0" r="3.5" fill="#212529"/>
+<text x="30.0" y="214.0" font-size="14" text-anchor="middle" fill="#212529" font-weight="bold">A</text>
+<circle cx="190.0" cy="200.0" r="3.5" fill="#212529"/>
+<text x="198.0" y="216.0" font-size="14" text-anchor="middle" fill="#212529" font-weight="bold">B</text>
+<circle cx="230.0" cy="80.0" r="3.5" fill="#212529"/>
+<text x="238.0" y="74.0" font-size="14" text-anchor="middle" fill="#212529" font-weight="bold">C</text>
+<text x="115.0" y="220.0" font-size="16" text-anchor="middle" fill="#1c7ed6" font-weight="bold">a⃗</text>
+<text x="228.0" y="150.0" font-size="16" text-anchor="middle" fill="#2f9e44" font-weight="bold">b⃗</text>
+<text x="112.0" y="128.0" font-size="15" text-anchor="middle" fill="#e03131" font-weight="bold">a⃗ + b⃗</text>
+<text x="140.0" y="30.0" font-size="14" text-anchor="middle" fill="#212529" font-weight="bold">Triangle law</text>
+<text x="140.0" y="48.0" font-size="12" text-anchor="middle" fill="#495057">AB⃗ + BC⃗ = AC⃗</text>
+<line x1="300.0" y1="200.0" x2="430.0" y2="200.0" stroke="#1c7ed6" stroke-width="2.2"/>
+<polygon points="440.0,200.0 430.0,204.0 430.0,196.0" fill="#1c7ed6"/>
+<line x1="300.0" y1="200.0" x2="336.6" y2="99.4" stroke="#2f9e44" stroke-width="2.2"/>
+<polygon points="340.0,90.0 340.3,100.8 332.8,98.0" fill="#2f9e44"/>
+<line x1="300.0" y1="200.0" x2="471.5" y2="95.2" stroke="#e03131" stroke-width="2.2"/>
+<polygon points="480.0,90.0 473.6,98.6 469.4,91.8" fill="#e03131"/>
+<line x1="440.0" y1="200.0" x2="480.0" y2="90.0" stroke="#adb5bd" stroke-width="1.5" stroke-dasharray="5,4"/>
+<line x1="340.0" y1="90.0" x2="480.0" y2="90.0" stroke="#adb5bd" stroke-width="1.5" stroke-dasharray="5,4"/>
+<circle cx="300.0" cy="200.0" r="3.5" fill="#212529"/>
+<text x="290.0" y="214.0" font-size="14" text-anchor="middle" fill="#212529" font-weight="bold">O</text>
+<circle cx="440.0" cy="200.0" r="3.5" fill="#212529"/>
+<text x="446.0" y="216.0" font-size="14" text-anchor="middle" fill="#212529" font-weight="bold">A</text>
+<circle cx="340.0" cy="90.0" r="3.5" fill="#212529"/>
+<text x="330.0" y="84.0" font-size="14" text-anchor="middle" fill="#212529" font-weight="bold">C</text>
+<circle cx="480.0" cy="90.0" r="3.5" fill="#212529"/>
+<text x="488.0" y="84.0" font-size="14" text-anchor="middle" fill="#212529" font-weight="bold">B</text>
+<text x="370.0" y="220.0" font-size="16" text-anchor="middle" fill="#1c7ed6" font-weight="bold">a⃗</text>
+<text x="305.0" y="145.0" font-size="16" text-anchor="middle" fill="#2f9e44" font-weight="bold">b⃗</text>
+<text x="420.0" y="135.0" font-size="15" text-anchor="middle" fill="#e03131" font-weight="bold">a⃗ + b⃗</text>
+<text x="400.0" y="30.0" font-size="14" text-anchor="middle" fill="#212529" font-weight="bold">Parallelogram law</text>
+<text x="400.0" y="48.0" font-size="12" text-anchor="middle" fill="#495057">OA⃗ + OC⃗ = OB⃗ (the diagonal)</text>
+<text x="260.0" y="250.0" font-size="11" text-anchor="middle" fill="#495057">Dashed sides are copies of a⃗ and b⃗ moved parallel to themselves.</text>
+</svg>

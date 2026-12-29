@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-palette="saffron">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://docs.google.com; frame-src 'none'; worker-src 'self'; manifest-src 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matrices · Class 12 Mathematics · Aarambh</title>
+<meta name="description" content="What a matrix is, its order and notation, the types of matrices (row, column, square, diagonal, scalar, identity, zero), equality of matrices, addition, scalar ">
+<link rel="canonical" href="https://dsvega899-dotcom.github.io/aarambh/subjects/c12-maths/matrices/">
+<meta property="og:site_name" content="Aarambh">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Matrices · Class 12 Mathematics">
+<meta property="og:description" content="What a matrix is, its order and notation, the types of matrices (row, column, square, diagonal, scalar, identity, zero), equality of matrices, addition, scalar ">
+<meta property="og:url" content="https://dsvega899-dotcom.github.io/aarambh/subjects/c12-maths/matrices/">
+<meta property="og:image" content="https://dsvega899-dotcom.github.io/aarambh/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aarambh: free UPSC and college notes">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://dsvega899-dotcom.github.io/aarambh/assets/og.png">
+<meta name="theme-color" content="#060a14">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../../assets/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Aarambh">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="../../../assets/site.css?v=da087dc71c">
+<script src="../../../assets/boot.js?v=da087dc71c"></script>
+</head>
+<body class="is-entry is-chapter" data-root="../../../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <a class="mark" href="../../../" title="Go to the Aarambh home page" aria-label="Aarambh home"><span class="mark-glyph" aria-hidden="true">आ</span><span class="mark-name">Aarambh</span></a>
+  <nav class="topnav" aria-label="Main">
+    <button type="button" class="lvl-chip" data-open-level aria-label="Change what you are studying"><span data-lvl-label>📚 Choose level</span> ▾</button>
+    <a href="../../../departments/" data-nav="departments">Departments</a>
+    <a href="../../../boards/" data-nav="boards">🎯 Boards</a>
+    <a href="../../../pyq/" data-nav="pyq">PYQs</a>
+    <a href="../../../my-study/" data-nav="mystudy">📌 My study</a>
+    <a href="../../../search/?kind=question" data-nav="questions">Questions</a>
+    <a href="../../../quiz/" data-nav="quiz">Quiz</a>
+    <a href="../../../search/" data-nav="search">Search</a>
+    <a href="../../../feedback/" data-nav="feedback">Feedback</a>
+    <a href="../../../notices/" data-nav="notices" class="bell" aria-label="Notifications"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="bell-n" data-bell hidden></span></a>
+    <button class="install-btn" type="button" data-install hidden>Install app</button>
+  </nav>
+</header>
+<div class="ticker" data-ticker role="region" aria-label="Today's news and updates"><span class="tk-badge"><i></i>TODAY</span><div class="tk-view"><div class="tk-track" data-tk-track><a class="tk-item tk-soon" data-until="2026-12-31" href="../../../subjects/c12-maths/"><span class="tk-ico">🔜</span>Writing now: Class 12 Mathematics · 13 chapters live · new chapters every few hours</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2026-12-29" href="../../../subjects/c12-chemistry/"><span class="tk-ico">🆕</span>New: Class 12 Chemistry complete · 10 chapters, every NCERT example and exercise solved, 52 diagrams, video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-07" href="https://consortiumofnlus.ac.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CLAT 2027: UG counselling is on hold while the Delhi High Court hears result challenges · next hearing 7 January · result grievances close 24 December</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-14" href="https://upsc.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>UPSC Civil Services 2027 notification on 13 January 2027 · Prelims on 23 May 2027</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-21" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE boards from 16 Feb 2027 · Class 10: Maths 17 Feb, Science 22 Feb, Social Science 8 Mar · Class 12: Physics 16 Feb, Chemistry 27 Feb, Maths 9 Mar</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-10" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE Class 10 and 12 practical exams start 1 January 2027 in regular schools · check your date with your school</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-20" href="https://www.nta.ac.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>JEE Main 2027 Session 1 exams on 20–24 and 28 January · exam city slip expected on 30 December on the NTA site</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-10" href="https://nationallawuniversitydelhi.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>AILET 2027 results are out (17 Dec) · download your scorecard and follow admission updates on the NLU Delhi website</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-10" href="https://ugcnet.nta.nic.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>UGC NET December 2026 exams ended on 21 Dec · the provisional answer key and objection window will come on the NTA site</a><span class="tk-sep">◆</span><span class="tk-item tk-soon" data-until="2027-03-31"><span class="tk-ico">🔜</span>हिंदी संस्करण जल्द आ रहा है · Hindi version coming soon for School and UPSC</span><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-03-31" href="../../../departments/"><span class="tk-ico">🔜</span>New subjects with full chapters come every few hours on weekdays</a><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-01-31" href="../../../school/"><span class="tk-ico">🔜</span>Class 12 complete chapter-wise notes · all streams by mid-January 2027</a><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-02-15" href="../../../school/"><span class="tk-ico">🔜</span>Class 10 complete chapter-wise notes · by end of January 2027, before the boards</a><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-03-31" href="../../../departments/"><span class="tk-ico">🔜</span>Class 9 and Class 11 complete notes · by mid-February 2027 · UPSC by mid-March</a><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-04-30" href="../../../departments/"><span class="tk-ico">🔜</span>Law and MBBS complete notes · by end of April 2027 · Hindi version after that</a><span class="tk-sep">◆</span></div></div><button type="button" class="tk-x" data-tk-x aria-label="Hide the news strip for today">✕</button></div>
+<main id="main">
+<article class="entry entry--note chapter" style="--c:#3b5bdb">
+  <div class="wrap entry-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a><span>/</span><a href="../../../subjects/c12-maths/">Class 12 Mathematics</a><span>/</span><span>Chapter 3</span></nav>
+    <p class="eyebrow"><span class="kind">Chapter 3 of 13</span> · Class 12 · CBSE</p>
+    <h1>Matrices</h1>
+    <p class="entry-meta"><span class="rt">91 min read</span> · Notes, diagrams and practice questions</p>
+    <div class="entry-actions">
+      <button class="btn" type="button" data-print>⬇ Download this chapter (PDF)</button>
+      <a class="btn btn--quiet" href="../../../subjects/c12-maths/all/">⬇ Whole subject (PDF)</a>
+      <button class="btn btn--quiet" type="button" data-save data-key="c12-maths/matrices" data-title="Matrices" data-sub="Class 12 Mathematics">☆ Save</button>
+      <button class="btn btn--quiet" type="button" data-share>Copy link</button>
+      <a class="btn btn--quiet btn--wa" href="https://wa.me/?text=Matrices%20%28Class%2012%20Mathematics%29%3A%20free%20notes%20on%20Aarambh%20https%3A%2F%2Fdsvega899-dotcom.github.io%2Faarambh%2Fsubjects%2Fc12-maths%2Fmatrices%2F" target="_blank" rel="noopener noreferrer">🟢 Share on WhatsApp</a>
+      <a class="btn btn--quiet btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Mathematics%20%2F%20Chapter%203%20Matrices.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a>
+    </div>
+  </div>
+  <div class="wrap entry-grid">
+    <nav class="toc" aria-label="In this chapter"><p>In this chapter</p><ol><li class="toc-2"><a href="#chapter-coverage">Chapter coverage</a></li><li class="toc-2"><a href="#3-1-introduction">3.1 Introduction</a></li><li class="toc-2"><a href="#3-2-matrix">3.2 Matrix</a></li><li class="toc-2"><a href="#3-3-types-of-matrices">3.3 Types of Matrices</a></li><li class="toc-2"><a href="#3-4-operations-on-matrices">3.4 Operations on Matrices</a></li><li class="toc-2"><a href="#3-5-transpose-of-a-matrix">3.5 Transpose of a Matrix</a></li><li class="toc-2"><a href="#3-6-symmetric-and-skew-symmetric-matrices">3.6 Symmetric and Skew Symmetric Matrices</a></li><li class="toc-2"><a href="#3-7-invertible-matrices">3.7 Invertible Matrices</a></li><li class="toc-2"><a href="#miscellaneous-examples">Miscellaneous Examples</a></li><li class="toc-2"><a href="#summary">Summary</a></li><li class="toc-2"><a href="#key-formulas">Key formulas</a></li><li class="toc-2"><a href="#common-mistakes">Common mistakes</a></li><li class="toc-2"><a href="#ncert-exercise-solutions">NCERT exercise solutions</a></li><li class="toc-2"><a href="#think-deeper-short-and-long-answers">Think deeper: short and long answers</a></li><li class="toc-2"><a href="#practice-questions">Practice questions</a></li></ol></nav>
+    <div class="sheet"><div class="prose">
+<h2 id="chapter-coverage">Chapter coverage</h2>
+<p>Every part of the NCERT chapter (Mathematics Part I, Class 12, Chapter 3, current rationalised book), in book order:</p>
+<ul><li>✅ 3.1 Introduction · why matrices are useful · uses in business, science, genetics, economics, cryptography and computer graphics</li><li>✅ 3.2 Matrix · Radha, Fatima and Simran&#x27;s notebooks and pens · definition, elements, rows and columns · Example 1 (workers in three factories)</li><li>✅ 3.2.1 Order of a matrix · m × n matrix, general form A = [aᵢⱼ]ₘₓₙ · points and the quadrilateral ABCD as matrices · Examples 2–3</li><li>✅ 3.3 Types of Matrices · (i) column (ii) row (iii) square, diagonal elements (iv) diagonal (v) scalar (vi) identity (vii) zero matrix</li><li>✅ 3.3.1 Equality of matrices · Examples 4–5</li><li>✅ 3.4 Operations on Matrices · 3.4.1 Addition (Fatima&#x27;s factories) · Example 6 · 3.4.2 Multiplication of a matrix by a scalar, negative and difference of matrices · Example 7 · 3.4.3 Properties of matrix addition · 3.4.4 Properties of scalar multiplication · Examples 8–11 · 3.4.5 Multiplication of matrices (Meera and Nadeem) · Example 12 · non-commutativity: Examples 13–14 · zero matrix as a product of non-zero matrices: Example 15 · 3.4.6 Properties of multiplication · Examples 16–19</li><li>✅ 3.5 Transpose of a Matrix · 3.5.1 Properties of transpose · Examples 20–21</li><li>✅ 3.6 Symmetric and Skew Symmetric Matrices · diagonal of a skew symmetric matrix · Theorem 1 and Theorem 2 with proofs · Example 22</li><li>✅ 3.7 Invertible Matrices · definition and notes · Theorem 3 (uniqueness of inverse) and Theorem 4 ((AB)⁻¹ = B⁻¹A⁻¹) with proofs</li><li>✅ Miscellaneous Examples 23–25</li><li>✅ Summary</li><li>✅ All NCERT exercise questions solved (Exercise 3.1, 3.2, 3.3, 3.4 and the Miscellaneous Exercise on Chapter 3)</li></ul>
+<blockquote><p><strong>CBSE 2026-27:</strong> This chapter is part of <strong>Unit II Algebra</strong>, which carries <strong>10 marks</strong> for Chapters 3 and 4 together. The syllabus covers: concept, notation, order, equality and types of matrices, zero and identity matrices, transpose, symmetric and skew symmetric matrices; addition, multiplication and scalar multiplication with their simple properties; <strong>non-commutativity</strong> of multiplication and <strong>non-zero matrices whose product is the zero matrix</strong> (only for square matrices of order 2); invertible matrices and the <strong>proof of uniqueness of the inverse</strong>, if it exists. All matrices have real entries. <strong>Elementary row and column operations</strong> and finding the inverse <strong>by elementary operations</strong> were removed from the book in the 2023 rationalisation and are not examined (the inverse is now found using determinants, in Chapter 4).</p></blockquote>
+<h2 id="3-1-introduction">3.1 Introduction</h2>
+<p>Many pieces of information come naturally as <strong>tables</strong> of numbers: marks of students in several subjects, sales of several items in several shops, costs of several goods in several markets. A <strong>matrix</strong> is simply such a table, written in a compact, standard way so that we can calculate with it.</p>
+<p>Matrices are one of the most powerful tools in mathematics:</p>
+<ul><li>They give a short, tidy way of writing a <strong>system of linear equations</strong>, and they make solving such systems much simpler than the elimination methods of earlier classes (you will see this in Chapter 4).</li><li>They are used for storing and handling data in <strong>business and economics</strong> (sales, costs, budgets), in <strong>physics and engineering</strong>, in <strong>genetics</strong>, in <strong>population studies</strong>, in <strong>cryptography</strong> (coding and decoding secret messages) and in <strong>computer graphics</strong> (stretching, rotating and moving pictures on a screen).</li></ul>
+<p>In this chapter we learn what a matrix is, the different kinds of matrices, and the <strong>algebra of matrices</strong>: how to add, subtract and multiply them, how to take a transpose, and what it means for a matrix to have an inverse.</p>
+<h2 id="3-2-matrix">3.2 Matrix</h2>
+<p>Suppose Radha has 15 notebooks. We can record this as [15], meaning &quot;the number of notebooks Radha has is 15&quot;. If she also has 6 pens, we can write [15  6], with the understanding that the first entry counts notebooks and the second counts pens.</p>
+<p>Now suppose her friends also tell us what they have:</p>
+<div class="table"><table><thead><tr><th></th><th>Notebooks</th><th>Pens</th></tr></thead><tbody><tr><td>Radha</td><td>15</td><td>6</td></tr><tr><td>Fatima</td><td>10</td><td>2</td></tr><tr><td>Simran</td><td>13</td><td>5</td></tr></tbody></table></div>
+<p>Keeping only the numbers, in the same positions, we get</p>
+<pre><code>[ 15   6 ]
+[ 10   2 ]
+[ 13   5 ]</code></pre>
+<p>Here the first <strong>row</strong> is Radha&#x27;s, the second Fatima&#x27;s and the third Simran&#x27;s; the first <strong>column</strong> gives notebooks and the second gives pens. We could equally put the friends in columns and the items in rows:</p>
+<pre><code>           Radha  Fatima  Simran
+Notebooks [ 15     10      13 ]
+Pens      [  6      2       5 ]</code></pre>
+<p>Both arrangements carry the same information. Such arrangements are called <strong>matrices</strong>.</p>
+<p><strong>Definition 1.</strong> A <strong>matrix</strong> is an ordered rectangular array of numbers or functions. The numbers or functions are called the <strong>elements</strong> or <strong>entries</strong> of the matrix.</p>
+<ul><li>Matrices are denoted by <strong>capital letters</strong> A, B, C, …</li><li>The horizontal lines of elements are the <strong>rows</strong>; the vertical lines are the <strong>columns</strong>.</li><li>Entries can be real numbers, or functions. For example</li></ul>
+<pre><code>A = [ 2   5 ]        B = [ 2.5   3   −1/2 ]
+    [ 0  √5 ]            [ 3.5  −1     2  ]
+    [ 3   6 ]            [ √3    5    5/7 ]
+
+C = [ 1 + x      x³        3   ]
+    [ cos x   sin x + 2  tan x ]</code></pre>
+<p>A has 3 rows and 2 columns, B has 3 rows and 3 columns, and C has 2 rows and 3 columns. (In this chapter we work only with <strong>real</strong> entries.)</p>
+<p><strong>Example 1.</strong> The numbers of workers in three factories I, II and III are given below.</p>
+<div class="table"><table><thead><tr><th></th><th>Factory I</th><th>Factory II</th><th>Factory III</th></tr></thead><tbody><tr><td>Men workers</td><td>30</td><td>25</td><td>27</td></tr><tr><td>Women workers</td><td>25</td><td>31</td><td>26</td></tr></tbody></table></div>
+<p>Write this as a 3 × 2 matrix. What does the entry in the third row and second column mean?</p>
+<p><em>Solution.</em> For a 3 × 2 matrix we need 3 rows, so let each row be a factory and each column a type of worker (first column men, second column women):</p>
+<pre><code>A = [ 30  25 ]
+    [ 25  31 ]
+    [ 27  26 ]</code></pre>
+<p>The entry in the third row and second column is <strong>26</strong>: the number of <strong>women workers in factory III</strong>.</p>
+<h3 id="3-2-1-order-of-a-matrix">3.2.1 Order of a matrix</h3>
+<p>A matrix with <strong>m rows and n columns</strong> is called a matrix of <strong>order m × n</strong> (read &quot;m by n&quot;), or simply an <strong>m × n matrix</strong>. It has <strong>mn elements</strong>. In Example 1, A is a 3 × 2 matrix with 3 × 2 = 6 elements.</p>
+<p><strong>General form.</strong> The element in the <strong>i-th row and j-th column</strong> is written <strong>aᵢⱼ</strong> (i is the row number, j is the column number). An m × n matrix looks like</p>
+<pre><code>A = [ a₁₁  a₁₂  a₁₃  …  a₁ⱼ  …  a₁ₙ ]
+    [ a₂₁  a₂₂  a₂₃  …  a₂ⱼ  …  a₂ₙ ]
+    [  ⋮                              ]
+    [ aᵢ₁  aᵢ₂  aᵢ₃  …  aᵢⱼ  …  aᵢₙ ]
+    [  ⋮                              ]
+    [ aₘ₁  aₘ₂  aₘ₃  …  aₘⱼ  …  aₘₙ ]</code></pre>
+<p>and we write it briefly as <strong>A = [aᵢⱼ]ₘₓₙ</strong>, 1 ≤ i ≤ m, 1 ≤ j ≤ n, i, j ∈ ℕ. So the i-th row is aᵢ₁, aᵢ₂, …, aᵢₙ and the j-th column is a₁ⱼ, a₂ⱼ, …, aₘⱼ.</p>
+<p>For example, in</p>
+<pre><code>A = [ 2   5 ]
+    [ 0  √5 ]
+    [ 3   6 ]</code></pre>
+<p>a₁₂ = 5, a₂₂ = √5 and a₃₁ = 3.</p>
+<p><strong>Points and figures as matrices.</strong> A point (x, y) of the plane can be written as a row matrix [x  y] or a column matrix with entries x and y. So a figure with straight sides can be stored as a matrix of its vertices. For the quadrilateral ABCD with A(1, 0), B(3, 2), C(1, 3), D(−1, 2):</p>
+<pre><code>X = [ 1  3  1  −1 ]         Y = [  1  0 ]
+    [ 0  2  3   2 ]             [  3  2 ]
+                                [  1  3 ]
+                                [ −1  2 ]</code></pre>
+<p>X (order 2 × 4) has one <strong>column</strong> per vertex; Y (order 4 × 2) has one <strong>row</strong> per vertex.</p>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-maths/ch03-quadrilateral-matrix.svg" alt="Quadrilateral ABCD with vertices A(1, 0), B(3, 2), C(1, 3), D(−1, 2) on a grid, and the 2 × 4 matrix whose columns are the coordinates of A, B, C and D" loading="lazy"><figcaption>Quadrilateral ABCD with vertices A(1, 0), B(3, 2), C(1, 3), D(−1, 2) on a grid, and the 2 × 4 matrix whose columns are the coordinates of A, B, C and D</figcaption></figure>
+<p>The same idea lets matrices describe changes in a picture (moving, rotating or stretching it), which is how computer graphics works.</p>
+<p><strong>Example 2.</strong> If a matrix has 8 elements, what are its possible orders?</p>
+<p><em>Solution.</em> An m × n matrix has mn elements, so we need all ordered pairs of natural numbers with m × n = 8: (1, 8), (8, 1), (4, 2), (2, 4). The possible orders are <strong>1 × 8, 8 × 1, 4 × 2 and 2 × 4</strong>.</p>
+<p><strong>Example 3.</strong> Construct a 3 × 2 matrix whose elements are aᵢⱼ = ½|i − 3j|.</p>
+<p><em>Solution.</em> A 3 × 2 matrix has i = 1, 2, 3 and j = 1, 2.</p>
+<ul><li>a₁₁ = ½|1 − 3| = 1, a₁₂ = ½|1 − 6| = 5/2</li><li>a₂₁ = ½|2 − 3| = 1/2, a₂₂ = ½|2 − 6| = 2</li><li>a₃₁ = ½|3 − 3| = 0, a₃₂ = ½|3 − 6| = 3/2</li></ul>
+<pre><code>A = [  1   5/2 ]
+    [ 1/2   2  ]
+    [  0   3/2 ]</code></pre>
+<h2 id="3-3-types-of-matrices">3.3 Types of Matrices</h2>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-maths/ch03-matrix-types.svg" alt="Nested boxes: every identity matrix is scalar, every scalar matrix is diagonal, every diagonal matrix is square; row, column and zero matrices shown separately with examples" loading="lazy"><figcaption>Nested boxes: every identity matrix is scalar, every scalar matrix is diagonal, every diagonal matrix is square; row, column and zero matrices shown separately with examples</figcaption></figure>
+<p><strong>(i) Column matrix.</strong> A matrix with <strong>only one column</strong> is a column matrix. A = [aᵢⱼ]ₘₓ₁ is a column matrix of order m × 1. For example,</p>
+<pre><code>A = [  0  ]
+    [ √3  ]
+    [ −1  ]
+    [ 1/2 ]</code></pre>
+<p>is a column matrix of order 4 × 1.</p>
+<p><strong>(ii) Row matrix.</strong> A matrix with <strong>only one row</strong> is a row matrix. B = [bᵢⱼ]₁ₓₙ is a row matrix of order 1 × n. For example, B = [−1/2  √5  2  3] is of order 1 × 4.</p>
+<p><strong>(iii) Square matrix.</strong> A matrix with the <strong>same number of rows and columns</strong> (m = n) is a square matrix; an n × n matrix is called a square matrix <strong>of order n</strong>. For example,</p>
+<pre><code>A = [  3    −1    0 ]
+    [ 3/2  3√2    1 ]
+    [  4     3   −1 ]</code></pre>
+<p>is a square matrix of order 3.</p>
+<p>In a square matrix A = [aᵢⱼ] of order n, the elements a₁₁, a₂₂, …, aₙₙ (those with i = j) are its <strong>diagonal elements</strong>, and they lie along the <strong>principal (leading) diagonal</strong>. In the matrix above, the diagonal elements are 3, 3√2 and −1.</p>
+<p><strong>(iv) Diagonal matrix.</strong> A square matrix B = [bᵢⱼ]ₙₓₙ is a diagonal matrix if <strong>all its non-diagonal elements are zero</strong>, that is, bᵢⱼ = 0 whenever i ≠ j. For example,</p>
+<pre><code>A = [4]       B = [ −1  0 ]       C = [ −1.1  0  0 ]
+                  [  0  2 ]           [   0   2  0 ]
+                                      [   0   0  3 ]</code></pre>
+<p>are diagonal matrices of orders 1, 2 and 3. (A diagonal element itself may be zero.)</p>
+<p><strong>(v) Scalar matrix.</strong> A diagonal matrix whose <strong>diagonal elements are all equal</strong> is a scalar matrix: B = [bᵢⱼ]ₙₓₙ with bᵢⱼ = 0 for i ≠ j and bᵢⱼ = k for i = j, for some constant k. For example,</p>
+<pre><code>A = [3]       B = [ −1   0 ]       C = [ √3   0   0 ]
+                  [  0  −1 ]           [  0  √3   0 ]
+                                       [  0   0  √3 ]</code></pre>
+<p>are scalar matrices of orders 1, 2 and 3.</p>
+<p><strong>(vi) Identity matrix.</strong> A square matrix in which <strong>every diagonal element is 1 and every other element is 0</strong> is an identity matrix. So A = [aᵢⱼ]ₙₓₙ is the identity matrix if aᵢⱼ = 1 when i = j and aᵢⱼ = 0 when i ≠ j. The identity matrix of order n is written <strong>Iₙ</strong>, or simply <strong>I</strong> when the order is clear.</p>
+<pre><code>I₁ = [1]      I₂ = [ 1  0 ]      I₃ = [ 1  0  0 ]
+                   [ 0  1 ]           [ 0  1  0 ]
+                                      [ 0  0  1 ]</code></pre>
+<p>A scalar matrix is an identity matrix exactly when k = 1. Note that <strong>every identity matrix is a scalar matrix, but not every scalar matrix is an identity matrix</strong>.</p>
+<p><strong>(vii) Zero matrix.</strong> A matrix (of any order) in which <strong>all the elements are zero</strong> is a zero matrix or <strong>null matrix</strong>, written <strong>O</strong>. Its order is usually clear from the context. For example, [0], [0 0; 0 0] (2 × 2), [0 0 0; 0 0 0] (2 × 3) and [0 0] (1 × 2) are zero matrices.</p>
+<h3 id="3-3-1-equality-of-matrices">3.3.1 Equality of matrices</h3>
+<p><strong>Definition 2.</strong> Two matrices A = [aᵢⱼ] and B = [bᵢⱼ] are <strong>equal</strong> if</p>
+<p>(i) they are of the <strong>same order</strong>, and</p>
+<p>(ii) each element of A equals the <strong>corresponding</strong> element of B, that is, aᵢⱼ = bᵢⱼ for all i and j.</p>
+<p>We then write A = B. For example, [2 3; 0 1] and [2 3; 0 1] are equal, but [3 2; 0 1] and [2 3; 0 1] are not (the entries are in different places), and a 2 × 2 matrix can never equal a 2 × 3 matrix.</p>
+<p>Equality of matrices is very useful: <strong>one matrix equation gives as many ordinary equations as there are entries</strong>. For instance, if</p>
+<pre><code>[ x  y ]  =  [ −1.5   0 ]
+[ z  a ]     [   2   √6 ]
+[ b  c ]     [   3    2 ]</code></pre>
+<p>then x = −1.5, y = 0, z = 2, a = √6, b = 3 and c = 2.</p>
+<p><strong>Example 4.</strong> If</p>
+<pre><code>[ x + 3     z + 4     2y − 7 ]     [  0     6     3y − 2 ]
+[  −6       a − 1       0    ]  =  [ −6    −3     2c + 2 ]
+[ b − 3      −21        0    ]     [ 2b + 4  −21     0   ]</code></pre>
+<p>find a, b, c, x, y and z.</p>
+<p><em>Solution.</em> The matrices have the same order, so corresponding entries are equal:</p>
+<ul><li>x + 3 = 0 ⇒ <strong>x = −3</strong></li><li>z + 4 = 6 ⇒ <strong>z = 2</strong></li><li>2y − 7 = 3y − 2 ⇒ <strong>y = −5</strong></li><li>a − 1 = −3 ⇒ <strong>a = −2</strong></li><li>0 = 2c + 2 ⇒ <strong>c = −1</strong></li><li>b − 3 = 2b + 4 ⇒ <strong>b = −7</strong></li></ul>
+<p><strong>Example 5.</strong> Find a, b, c and d from</p>
+<pre><code>[ 2a + b    a − 2b ]  =  [  4   −3 ]
+[ 5c − d    4c + 3d ]    [ 11   24 ]</code></pre>
+<p><em>Solution.</em> Equating corresponding entries:</p>
+<p>2a + b = 4, a − 2b = −3, 5c − d = 11, 4c + 3d = 24.</p>
+<p>From the first two: b = 4 − 2a, so a − 8 + 4a = −3, 5a = 5, <strong>a = 1</strong>, and <strong>b = 2</strong>.</p>
+<p>From the last two: d = 5c − 11, so 4c + 15c − 33 = 24, 19c = 57, <strong>c = 3</strong>, and <strong>d = 4</strong>.</p>
+<h2 id="3-4-operations-on-matrices">3.4 Operations on Matrices</h2>
+<h3 id="3-4-1-addition-of-matrices">3.4.1 Addition of matrices</h3>
+<p>Fatima runs two factories, at places A and B. Each makes shoes for boys and for girls, in three price categories 1, 2 and 3. The production in each factory is:</p>
+<pre><code>Factory A:      Boys  Girls           Factory B:      Boys  Girls
+Category 1    [  80    60  ]          Category 1    [  90    50  ]
+Category 2    [  75    65  ]          Category 2    [  70    55  ]
+Category 3    [  90    85  ]          Category 3    [  75    75  ]</code></pre>
+<p>To find the total production in each category for boys and for girls, we simply add the <strong>corresponding</strong> numbers:</p>
+<pre><code>             Boys          Girls
+Category 1 [ 80 + 90      60 + 50 ]   [ 170  110 ]
+Category 2 [ 75 + 70      65 + 55 ] = [ 145  120 ]
+Category 3 [ 90 + 75      85 + 75 ]   [ 165  160 ]</code></pre>
+<p>This is the sum of the two matrices.</p>
+<p><strong>Definition.</strong> If A = [aᵢⱼ] and B = [bᵢⱼ] are two matrices of the <strong>same order m × n</strong>, their <strong>sum</strong> A + B is the m × n matrix C = [cᵢⱼ] with <strong>cᵢⱼ = aᵢⱼ + bᵢⱼ</strong> for all i, j.</p>
+<p>For example, if A = [a₁₁ a₁₂ a₁₃; a₂₁ a₂₂ a₂₃] and B = [b₁₁ b₁₂ b₁₃; b₂₁ b₂₂ b₂₃] are 2 × 3 matrices, then A + B = [a₁₁ + b₁₁  a₁₂ + b₁₂  a₁₃ + b₁₃; a₂₁ + b₂₁  a₂₂ + b₂₂  a₂₃ + b₂₃].</p>
+<blockquote><p><strong>Important:</strong> The sum is defined <strong>only for matrices of the same order</strong>. If A is 2 × 2 and B is 2 × 3, A + B is not defined.</p></blockquote>
+<p><strong>Example 6.</strong> Given</p>
+<pre><code>A = [ √3  1  −1 ]        B = [  2  √5   1  ]
+    [  2  3   0 ]            [ −2   3  1/2 ]</code></pre>
+<p>find A + B.</p>
+<p><em>Solution.</em> Both are 2 × 3, so the sum is defined. Adding corresponding entries:</p>
+<pre><code>A + B = [ √3 + 2   1 + √5   −1 + 1 ]   [ 2 + √3   1 + √5    0  ]
+        [ 2 − 2     3 + 3   0 + 1/2 ] = [   0        6      1/2 ]</code></pre>
+<h3 id="3-4-2-multiplication-of-a-matrix-by-a-scalar">3.4.2 Multiplication of a matrix by a scalar</h3>
+<p>Suppose Fatima <strong>doubles</strong> the production in every category at factory A. The new production matrix is obtained by multiplying every entry by 2:</p>
+<pre><code>2 × [ 80  60 ]   [ 160  120 ]
+    [ 75  65 ] = [ 150  130 ]
+    [ 90  85 ]   [ 180  170 ]</code></pre>
+<p><strong>Definition.</strong> If A = [aᵢⱼ]ₘₓₙ and k is a scalar (a number), then <strong>kA</strong> is the matrix obtained by <strong>multiplying every element of A by k</strong>: kA = [k aᵢⱼ]ₘₓₙ. It has the same order as A.</p>
+<p>For example, if A = [3 1 1.5; √5 7 −3; 2 0 5], then 3A = [9 3 4.5; 3√5 21 −9; 6 0 15].</p>
+<p><strong>Negative of a matrix.</strong> The negative of A is <strong>−A = (−1)A</strong>: every entry changes sign. For example, if A = [3 1; −5 x], then −A = [−3 −1; 5 −x].</p>
+<p><strong>Difference of matrices.</strong> If A = [aᵢⱼ] and B = [bᵢⱼ] have the same order, <strong>A − B = A + (−1)B</strong>, so A − B = [aᵢⱼ − bᵢⱼ]: subtract corresponding entries. For example, if A = [1 2 3; 2 3 1] and B = [3 −1 3; −1 0 2], then A − B = [−2 3 0; 3 3 −1].</p>
+<p><strong>Example 7.</strong> If A = [1 2 3; 2 3 1] and B = [3 −1 3; −1 0 2], find 2A − B.</p>
+<p><em>Solution.</em></p>
+<pre><code>2A − B = [ 2  4  6 ] − [  3  −1  3 ]   [ 2 − 3    4 + 1   6 − 3 ]   [ −1  5  3 ]
+         [ 4  6  2 ]   [ −1   0  2 ] = [ 4 + 1    6 − 0   2 − 2 ] = [  5  6  0 ]</code></pre>
+<h3 id="3-4-3-properties-of-matrix-addition">3.4.3 Properties of matrix addition</h3>
+<p>Let A = [aᵢⱼ], B = [bᵢⱼ] and C = [cᵢⱼ] be matrices of the <strong>same order m × n</strong>. Each property follows from the matching property of real numbers, applied entry by entry.</p>
+<p><strong>(i) Commutative law: A + B = B + A.</strong></p>
+<p>A + B = [aᵢⱼ + bᵢⱼ] = [bᵢⱼ + aᵢⱼ] (addition of numbers is commutative) = B + A.</p>
+<p><strong>(ii) Associative law: (A + B) + C = A + (B + C).</strong></p>
+<p>(A + B) + C = [(aᵢⱼ + bᵢⱼ) + cᵢⱼ] = [aᵢⱼ + (bᵢⱼ + cᵢⱼ)] = A + (B + C).</p>
+<p><strong>(iii) Existence of additive identity.</strong> The zero matrix O of order m × n satisfies <strong>A + O = O + A = A</strong>. So O is the <strong>additive identity</strong> for matrix addition.</p>
+<p><strong>(iv) Existence of additive inverse.</strong> For every A there is the matrix −A = [−aᵢⱼ] with <strong>A + (−A) = (−A) + A = O</strong>. So −A is the <strong>additive inverse</strong> (negative) of A.</p>
+<h3 id="3-4-4-properties-of-scalar-multiplication-of-a-matrix">3.4.4 Properties of scalar multiplication of a matrix</h3>
+<p>If A = [aᵢⱼ] and B = [bᵢⱼ] are matrices of the same order m × n, and k, l are scalars, then:</p>
+<p><strong>(i) k(A + B) = kA + kB.</strong></p>
+<p>k(A + B) = k[aᵢⱼ + bᵢⱼ] = [k(aᵢⱼ + bᵢⱼ)] = [k aᵢⱼ + k bᵢⱼ] = [k aᵢⱼ] + [k bᵢⱼ] = kA + kB.</p>
+<p><strong>(ii) (k + l)A = kA + lA.</strong></p>
+<p>(k + l)A = [(k + l)aᵢⱼ] = [k aᵢⱼ + l aᵢⱼ] = [k aᵢⱼ] + [l aᵢⱼ] = kA + lA.</p>
+<p><strong>Example 8.</strong> If A = [8 0; 4 −2; 3 6] and B = [2 −2; 4 2; −5 1], find the matrix X such that 2A + 3X = 5B.</p>
+<p><em>Solution.</em> Treat the matrix equation like an ordinary equation, using the properties above:</p>
+<p>2A + 3X = 5B</p>
+<p>(2A + 3X) + (−2A) = 5B − 2A, so 3X = 5B − 2A, and <strong>X = (1/3)(5B − 2A)</strong>.</p>
+<pre><code>5B − 2A = [  10  −10 ]   [ 16   0 ]   [  −6  −10 ]
+          [  20   10 ] − [  8  −4 ] = [  12   14 ]
+          [ −25    5 ]   [  6  12 ]   [ −31   −7 ]
+
+X = (1/3) × [  −6  −10 ]   [   −2    −10/3 ]
+            [  12   14 ] = [    4     14/3 ]
+            [ −31   −7 ]   [ −31/3   −7/3  ]</code></pre>
+<p><strong>Example 9.</strong> Find X and Y if</p>
+<pre><code>X + Y = [ 5  2 ]        X − Y = [ 3   6 ]
+        [ 0  9 ]                [ 0  −1 ]</code></pre>
+<p><em>Solution.</em> Adding the two equations: 2X = [8 8; 0 8], so</p>
+<pre><code>X = (1/2)[ 8  8 ]   [ 4  4 ]
+         [ 0  8 ] = [ 0  4 ]</code></pre>
+<p>Subtracting the second equation from the first: 2Y = [5 − 3  2 − 6; 0 − 0  9 + 1] = [2 −4; 0 10], so</p>
+<pre><code>Y = [ 1  −2 ]
+    [ 0   5 ]</code></pre>
+<p>Check: X + Y = [5 2; 0 9] ✔ and X − Y = [3 6; 0 −1] ✔.</p>
+<p><strong>Example 10.</strong> Find x and y from</p>
+<pre><code>2 [ x    5   ]  +  [ 3  −4 ]  =  [  7   6 ]
+  [ 7  y − 3 ]     [ 1   2 ]     [ 15  14 ]</code></pre>
+<p><em>Solution.</em> The left side is [2x + 3  10 − 4; 14 + 1  2y − 6 + 2] = [2x + 3  6; 15  2y − 4]. Equating with the right side:</p>
+<p>2x + 3 = 7 ⇒ <strong>x = 2</strong>, and 2y − 4 = 14 ⇒ <strong>y = 9</strong>.</p>
+<p><strong>Example 11.</strong> Two farmers, Ramkishan and Gurcharan Singh, grow three varieties of rice: Basmati, Permal and Naura. Their sales (in ₹) in September and October are:</p>
+<pre><code>September (A):          Basmati   Permal   Naura
+Ramkishan             [  10,000   20,000   30,000 ]
+Gurcharan Singh       [  50,000   30,000   10,000 ]
+
+October (B):            Basmati   Permal   Naura
+Ramkishan             [   5,000   10,000    6,000 ]
+Gurcharan Singh       [  20,000   10,000   10,000 ]</code></pre>
+<p>(i) Find the combined sales in September and October for each farmer in each variety.</p>
+<p>(ii) Find the decrease in sales from September to October.</p>
+<p>(iii) If both farmers receive a 2% profit on gross sales, find the profit for each farmer and each variety in October.</p>
+<p><em>Solution.</em></p>
+<p>(i) Combined sales = A + B:</p>
+<pre><code>            Basmati   Permal   Naura
+Ramkishan [ 15,000   30,000   36,000 ]
+Gurcharan [ 70,000   40,000   20,000 ]</code></pre>
+<p>(ii) Decrease in sales = A − B:</p>
+<pre><code>            Basmati   Permal   Naura
+Ramkishan [  5,000   10,000   24,000 ]
+Gurcharan [ 30,000   20,000        0 ]</code></pre>
+<p>(iii) 2% of B = (2/100) × B = 0.02 × B:</p>
+<pre><code>            Basmati   Permal   Naura
+Ramkishan [  ₹100     ₹200     ₹120 ]
+Gurcharan [  ₹400     ₹200     ₹200 ]</code></pre>
+<p>So in October Ramkishan earns profits of <strong>₹100, ₹200 and ₹120</strong> on Basmati, Permal and Naura, and Gurcharan Singh earns <strong>₹400, ₹200 and ₹200</strong>.</p>
+<h3 id="3-4-5-multiplication-of-matrices">3.4.5 Multiplication of matrices</h3>
+<p>Meera and Nadeem are friends. Meera wants to buy 2 pens and 5 story books; Nadeem wants 8 pens and 10 story books. In a shop, a pen costs ₹5 and a story book costs ₹50. Their bills are:</p>
+<p>Meera: 2 × 5 + 5 × 50 = ₹260; Nadeem: 8 × 5 + 10 × 50 = ₹540.</p>
+<p>In matrix form:</p>
+<pre><code>Requirements   Prices (₹)     Money needed (₹)
+[ 2   5 ]   ×  [  5 ]    =    [ 2 × 5 + 5 × 50  ]   [ 260 ]
+[ 8  10 ]      [ 50 ]         [ 8 × 5 + 10 × 50 ] = [ 540 ]</code></pre>
+<p>If another shop charges ₹4 per pen and ₹40 per story book, we can put both price lists side by side as columns and do both calculations at once:</p>
+<pre><code>[ 2   5 ] × [  5   4 ]   [ 2 × 5 + 5 × 50    2 × 4 + 5 × 40  ]   [ 260  208 ]
+[ 8  10 ]   [ 50  40 ] = [ 8 × 5 + 10 × 50   8 × 4 + 10 × 40 ] = [ 540  432 ]</code></pre>
+<p>Each entry of the answer is a <strong>row of the first matrix multiplied entry by entry with a column of the second, and the products added</strong>. This is how matrices are multiplied.</p>
+<p><strong>Definition.</strong> Let A = [aᵢⱼ] be an <strong>m × n</strong> matrix and B = [bⱼₖ] be an <strong>n × p</strong> matrix (the number of <strong>columns of A equals the number of rows of B</strong>). Then the <strong>product AB</strong> is the <strong>m × p</strong> matrix C = [cᵢₖ] with</p>
+<p><strong>cᵢₖ = aᵢ₁b₁ₖ + aᵢ₂b₂ₖ + aᵢ₃b₃ₖ + … + aᵢₙbₙₖ = Σⱼ₌₁ⁿ aᵢⱼ bⱼₖ</strong></p>
+<p>that is, the (i, k)-th entry of AB is found from the <strong>i-th row of A</strong> and the <strong>k-th column of B</strong>.</p>
+<ul><li>If the number of columns of A is <strong>not</strong> equal to the number of rows of B, the product AB is <strong>not defined</strong>.</li><li>Order rule: <strong>(m × n)(n × p) = m × p</strong>.</li></ul>
+<p>![Row 1 of A = [6 9; 2 3] and column 2 of B = [2 6 0; 7 9 8] are highlighted; their entry-by-entry products add to 6 × 6 + 9 × 9 = 117, the entry in row 1, column 2 of AB; orders (m × n)(n × p) = m × p](diagrams/c12-maths/ch03-row-by-column.svg)</p>
+<p>For example, if C = [1 −1 2; 0 3 4] (2 × 3) and D = [2 7; −1 1; 5 −4] (3 × 2), then CD is 2 × 2:</p>
+<pre><code>CD = [ 1(2) + (−1)(−1) + 2(5)     1(7) + (−1)(1) + 2(−4) ]   [ 13  −2 ]
+     [ 0(2) + 3(−1) + 4(5)        0(7) + 3(1) + 4(−4)    ] = [ 17 −13 ]</code></pre>
+<p><strong>Example 12.</strong> Find AB if A = [6 9; 2 3] and B = [2 6 0; 7 9 8].</p>
+<p><em>Solution.</em> A is 2 × 2 and B is 2 × 3, so AB is defined and is 2 × 3.</p>
+<pre><code>AB = [ 6(2) + 9(7)   6(6) + 9(9)   6(0) + 9(8) ]   [ 75  117  72 ]
+     [ 2(2) + 3(7)   2(6) + 3(9)   2(0) + 3(8) ] = [ 25   39  24 ]</code></pre>
+<p>Note that BA is <strong>not</strong> defined here, because B has 3 columns and A has 2 rows.</p>
+<p><strong>Remark (non-commutativity).</strong> For numbers, ab = ba. For matrices this fails in general:</p>
+<ul><li>AB may be defined while BA is not (Example 12).</li><li>Even if both AB and BA are defined, they may have <strong>different orders</strong>: if A is m × n and B is n × m, then AB is m × m and BA is n × n (Example 13).</li><li>Even if both are defined and of the same order, they may be <strong>unequal</strong> (Example 14).</li></ul>
+<p>So <strong>matrix multiplication is not commutative</strong>: in general AB ≠ BA. (Some pairs do commute; for example, any two <strong>diagonal matrices of the same order</strong> satisfy AB = BA, and every square matrix commutes with I of its order.)</p>
+<p><strong>Example 13.</strong> If A = [1 −2 3; −4 2 5] and B = [2 3; 4 5; 2 1], find AB and BA. Show that AB ≠ BA.</p>
+<p><em>Solution.</em> A is 2 × 3 and B is 3 × 2, so AB (2 × 2) and BA (3 × 3) are both defined.</p>
+<pre><code>AB = [ 2 − 8 + 6        3 − 10 + 3  ]   [  0  −4 ]
+     [ −8 + 8 + 10     −12 + 10 + 5 ] = [ 10   3 ]
+
+BA = [ 2 − 12     −4 + 6    6 + 15 ]   [ −10   2  21 ]
+     [ 4 − 20     −8 + 10  12 + 25 ] = [ −16   2  37 ]
+     [ 2 − 4      −4 + 2    6 + 5  ]   [  −2  −2  11 ]</code></pre>
+<p>AB is 2 × 2 and BA is 3 × 3; matrices of different orders cannot be equal, so <strong>AB ≠ BA</strong>.</p>
+<p><strong>Example 14.</strong> If A = [1 0; 0 −1] and B = [0 1; 1 0], show that AB ≠ BA.</p>
+<p><em>Solution.</em></p>
+<pre><code>AB = [ 1(0) + 0(1)     1(1) + 0(0)  ]   [  0  1 ]
+     [ 0(0) + (−1)(1)  0(1) + (−1)0 ] = [ −1  0 ]
+
+BA = [ 0(1) + 1(0)   0(0) + 1(−1) ]   [ 0  −1 ]
+     [ 1(1) + 0(0)   1(0) + 0(−1) ] = [ 1   0 ]</code></pre>
+<p>Both are 2 × 2 but their entries differ, so <strong>AB ≠ BA</strong>.</p>
+<p><strong>Zero matrix as the product of two non-zero matrices.</strong> For real numbers, if ab = 0 then a = 0 or b = 0. For matrices this is <strong>not</strong> true: the product of two non-zero matrices can be the zero matrix.</p>
+<p><strong>Example 15.</strong> Find AB if A = [0 −1; 0 2] and B = [3 5; 0 0].</p>
+<p><em>Solution.</em></p>
+<pre><code>AB = [ 0(3) + (−1)(0)   0(5) + (−1)(0) ]   [ 0  0 ]
+     [ 0(3) + 2(0)      0(5) + 2(0)    ] = [ 0  0 ]</code></pre>
+<p>So <strong>AB = O</strong> although <strong>A ≠ O and B ≠ O</strong>. Hence, from AB = O we <strong>cannot</strong> conclude that A = O or B = O.</p>
+<h3 id="3-4-6-properties-of-multiplication-of-matrices">3.4.6 Properties of multiplication of matrices</h3>
+<p>Whenever the products involved are defined:</p>
+<p><strong>1. Associative law:</strong> (AB)C = A(BC).</p>
+<p><strong>2. Distributive laws:</strong> A(B + C) = AB + AC and (A + B)C = AC + BC.</p>
+<p><strong>3. Existence of multiplicative identity:</strong> for every square matrix A of order n, there is the identity matrix I of order n with <strong>IA = AI = A</strong>.</p>
+<p>(Powers of a square matrix are then defined as A² = AA, A³ = A²A = AA², and so on; by the associative law the order of grouping does not matter.)</p>
+<p><strong>Example 16.</strong> If A = [1 1 −1; 2 0 3; 3 −1 2], B = [1 3; 0 2; −1 4] and C = [1 2 3 −4; 2 0 −2 1], find A(BC) and (AB)C and show that (AB)C = A(BC).</p>
+<p><em>Solution.</em> A is 3 × 3, B is 3 × 2 and C is 2 × 4.</p>
+<pre><code>AB = [ 1 + 0 + 1      3 + 2 − 4  ]   [  2   1 ]
+     [ 2 + 0 − 3      6 + 0 + 12 ] = [ −1  18 ]
+     [ 3 + 0 − 2      9 − 2 + 8  ]   [  1  15 ]
+
+(AB)C = [  2   1 ] [ 1  2   3  −4 ]   [  4   4    4  −7 ]
+        [ −1  18 ] [ 2  0  −2   1 ] = [ 35  −2  −39  22 ]
+        [  1  15 ]                    [ 31   2  −27  11 ]</code></pre>
+<p>(For example, the first row: 2 + 2 = 4, 4 + 0 = 4, 6 − 2 = 4, −8 + 1 = −7.)</p>
+<pre><code>BC = [ 1 + 6     2 + 0   3 − 6    −4 + 3  ]   [ 7   2   −3  −1 ]
+     [ 0 + 4     0 + 0   0 − 4     0 + 2  ] = [ 4   0   −4   2 ]
+     [ −1 + 8   −2 + 0  −3 − 8     4 + 4  ]   [ 7  −2  −11   8 ]
+
+A(BC) = [ 1  1  −1 ] [ 7   2   −3  −1 ]   [  4   4    4  −7 ]
+        [ 2  0   3 ] [ 4   0   −4   2 ] = [ 35  −2  −39  22 ]
+        [ 3 −1   2 ] [ 7  −2  −11   8 ]   [ 31   2  −27  11 ]</code></pre>
+<p>(First row: 7 + 4 − 7 = 4, 2 + 0 + 2 = 4, −3 − 4 + 11 = 4, −1 + 2 − 8 = −7.) Hence <strong>(AB)C = A(BC)</strong>.</p>
+<p><strong>Example 17.</strong> If</p>
+<pre><code>A = [  0   6   7 ]     B = [ 0  1  1 ]     C = [  2 ]
+    [ −6   0   8 ]         [ 1  0  2 ]         [ −2 ]
+    [  7  −8   0 ]         [ 1  2  0 ]         [  3 ]</code></pre>
+<p>calculate AC, BC and (A + B)C. Also verify that (A + B)C = AC + BC.</p>
+<p><em>Solution.</em></p>
+<pre><code>A + B = [  0   7   8 ]
+        [ −5   0  10 ]
+        [  8  −6   0 ]
+
+(A + B)C = [ 0 − 14 + 24  ]   [ 10 ]
+           [ −10 + 0 + 30 ] = [ 20 ]
+           [ 16 + 12 + 0  ]   [ 28 ]
+
+AC = [ 0 − 12 + 21 ]   [  9 ]        BC = [ 0 − 2 + 3 ]   [  1 ]
+     [ −12 + 0 + 24 ] = [ 12 ]             [ 2 + 0 + 6 ] = [  8 ]
+     [ 14 + 16 + 0 ]   [ 30 ]             [ 2 − 4 + 0 ]   [ −2 ]
+
+AC + BC = [ 10 ]
+          [ 20 ]
+          [ 28 ]</code></pre>
+<p>So <strong>(A + B)C = AC + BC</strong>.</p>
+<p><strong>Example 18.</strong> If A = [1 2 3; 3 −2 1; 4 2 1], show that A³ − 23A − 40I = O.</p>
+<p><em>Solution.</em></p>
+<pre><code>A² = A·A = [ 1 + 6 + 12     2 − 4 + 6     3 + 2 + 3  ]   [ 19   4   8 ]
+           [ 3 − 6 + 4      6 + 4 + 2     9 − 2 + 1  ] = [  1  12   8 ]
+           [ 4 + 6 + 4      8 − 4 + 2    12 + 2 + 1  ]   [ 14   6  15 ]
+
+A³ = A²·A = [ 19 + 12 + 32    38 − 8 + 16    57 + 4 + 8  ]   [ 63  46  69 ]
+            [ 1 + 36 + 32     2 − 24 + 16    3 + 12 + 8  ] = [ 69  −6  23 ]
+            [ 14 + 18 + 60    28 − 12 + 30   42 + 6 + 15 ]   [ 92  46  63 ]
+
+23A = [ 23   46  69 ]        40I = [ 40   0   0 ]
+      [ 69  −46  23 ]              [  0  40   0 ]
+      [ 92   46  23 ]              [  0   0  40 ]
+
+A³ − 23A − 40I = [ 63 − 23 − 40    46 − 46        69 − 69      ]   [ 0  0  0 ]
+                 [ 69 − 69         −6 + 46 − 40   23 − 23      ] = [ 0  0  0 ]
+                 [ 92 − 92         46 − 46        63 − 23 − 40 ]   [ 0  0  0 ]</code></pre>
+<p>Hence <strong>A³ − 23A − 40I = O</strong>.</p>
+<p><strong>Example 19.</strong> In a legislative assembly election, a political group hired a public relations firm to promote its candidate in three ways: telephone, house calls and letters. The cost per contact (in paise) is: telephone 40, house call 100, letter 50. The numbers of contacts of each type in two cities X and Y are:</p>
+<pre><code>           Telephone   House call   Letter
+City X   [   1000         500        5000  ]
+City Y   [   3000        1000       10000  ]</code></pre>
+<p>Find the total amount spent by the group in the two cities.</p>
+<p><em>Solution.</em> Let B be the 2 × 3 contacts matrix above and A the 3 × 1 cost matrix [40; 100; 50]. Then BA (2 × 1) gives the cost in each city:</p>
+<pre><code>BA = [ 1000 × 40 + 500 × 100 + 5000 × 50   ]   [ 40,000 + 50,000 + 2,50,000   ]   [ 3,40,000 ]
+     [ 3000 × 40 + 1000 × 100 + 10000 × 50 ] = [ 1,20,000 + 1,00,000 + 5,00,000 ] = [ 7,20,000 ]</code></pre>
+<p>These are in paise. So the group spent <strong>₹3,400 in city X and ₹7,200 in city Y</strong>.</p>
+<h2 id="3-5-transpose-of-a-matrix">3.5 Transpose of a Matrix</h2>
+<p><strong>Definition 3.</strong> If A = [aᵢⱼ] is an m × n matrix, the matrix obtained by <strong>interchanging the rows and columns of A</strong> is called the <strong>transpose</strong> of A, written <strong>A′</strong> or <strong>Aᵀ</strong>. If A = [aᵢⱼ]ₘₓₙ then A′ = [aⱼᵢ]ₙₓₘ: the first row of A becomes the first column of A′, and so on.</p>
+<p>For example, if</p>
+<pre><code>A = [  3    5  ]                A′ = [ 3   √3    0  ]
+    [ √3    1  ]   (3 × 2),          [ 5    1  −1/5 ]   (2 × 3)
+    [  0  −1/5 ]</code></pre>
+<h3 id="3-5-1-properties-of-transpose-of-the-matrices">3.5.1 Properties of transpose of the matrices</h3>
+<p>For matrices A and B of suitable orders and any scalar k:</p>
+<p>(i) <strong>(A′)′ = A</strong></p>
+<p>(ii) <strong>(kA)′ = kA′</strong></p>
+<p>(iii) <strong>(A + B)′ = A′ + B′</strong></p>
+<p>(iv) <strong>(AB)′ = B′A′</strong> (note the <strong>reversal of order</strong>)</p>
+<p><strong>Example 20.</strong> If A = [3 √3 2; 4 2 0] and B = [2 −1 2; 1 2 4], verify that (i) (A′)′ = A, (ii) (A + B)′ = A′ + B′, (iii) (kB)′ = kB′, where k is any constant.</p>
+<p><em>Solution.</em></p>
+<p>(i) A′ = [3 4; √3 2; 2 0], and taking the transpose again gives [3 √3 2; 4 2 0] = A. So <strong>(A′)′ = A</strong> ✔.</p>
+<p>(ii) A + B = [5  √3 − 1  4; 5  4  4], so</p>
+<pre><code>(A + B)′ = [   5      5 ]
+           [ √3 − 1   4 ]
+           [   4      4 ]
+
+A′ + B′ = [  3  4 ]   [  2  1 ]   [   5      5 ]
+          [ √3  2 ] + [ −1  2 ] = [ √3 − 1   4 ]
+          [  2  0 ]   [  2  4 ]   [   4      4 ]</code></pre>
+<p>So <strong>(A + B)′ = A′ + B′</strong> ✔.</p>
+<p>(iii) kB = [2k −k 2k; k 2k 4k], so (kB)′ = [2k k; −k 2k; 2k 4k] = k[2 1; −1 2; 2 4] = kB′. So <strong>(kB)′ = kB′</strong> ✔.</p>
+<p><strong>Example 21.</strong> If A = [−2; 4; 5] (a column matrix) and B = [1 3 −6], verify that (AB)′ = B′A′.</p>
+<p><em>Solution.</em></p>
+<pre><code>AB = [ −2 ]                [ −2   −6   12 ]
+     [  4 ] [ 1  3  −6 ] = [  4   12  −24 ]
+     [  5 ]                [  5   15  −30 ]
+
+(AB)′ = [ −2    4    5 ]
+        [ −6   12   15 ]
+        [ 12  −24  −30 ]
+
+B′A′ = [  1 ]                 [ −2    4    5 ]
+       [  3 ] [ −2  4  5 ]  = [ −6   12   15 ]
+       [ −6 ]                 [ 12  −24  −30 ]</code></pre>
+<p>So <strong>(AB)′ = B′A′</strong> ✔.</p>
+<h2 id="3-6-symmetric-and-skew-symmetric-matrices">3.6 Symmetric and Skew Symmetric Matrices</h2>
+<p><strong>Definition 4.</strong> A square matrix A = [aᵢⱼ] is <strong>symmetric</strong> if <strong>A′ = A</strong>, that is, <strong>aᵢⱼ = aⱼᵢ</strong> for all i and j. The entries are mirror images of each other across the principal diagonal.</p>
+<p>For example, A = [√3 2 3; 2 −1.5 −1; 3 −1 1] is symmetric, since A′ = A.</p>
+<p><strong>Definition 5.</strong> A square matrix A = [aᵢⱼ] is <strong>skew symmetric</strong> if <strong>A′ = −A</strong>, that is, <strong>aⱼᵢ = −aᵢⱼ</strong> for all i and j.</p>
+<p>For example, B = [0 e f; −e 0 g; −f −g 0] is skew symmetric, since B′ = [0 −e −f; e 0 −g; f g 0] = −B.</p>
+<p><strong>The diagonal of a skew symmetric matrix is zero.</strong> Putting i = j in aⱼᵢ = −aᵢⱼ gives aᵢᵢ = −aᵢᵢ, so 2aᵢᵢ = 0 and <strong>aᵢᵢ = 0</strong> for every i.</p>
+<p><strong>Theorem 1.</strong> For any square matrix A with real entries, <strong>A + A′ is a symmetric matrix</strong> and <strong>A − A′ is a skew symmetric matrix</strong>.</p>
+<p><em>Proof.</em> Let B = A + A′. Then B′ = (A + A′)′ = A′ + (A′)′ = A′ + A = A + A′ = B. So B is symmetric.</p>
+<p>Let C = A − A′. Then C′ = (A − A′)′ = A′ − (A′)′ = A′ − A = −(A − A′) = −C. So C is skew symmetric.</p>
+<p><strong>Theorem 2.</strong> Any square matrix can be expressed as the <strong>sum of a symmetric and a skew symmetric matrix</strong>.</p>
+<p><em>Proof.</em> Let A be a square matrix. We can write</p>
+<p><strong>A = ½(A + A′) + ½(A − A′)</strong>.</p>
+<p>By Theorem 1, A + A′ is symmetric, so ½(A + A′) is symmetric (since (kB)′ = kB′ = kB). Similarly A − A′ is skew symmetric, so ½(A − A′) is skew symmetric. Hence A = P + Q with <strong>P = ½(A + A′) symmetric</strong> and <strong>Q = ½(A − A′) skew symmetric</strong>.</p>
+<p><strong>Example 22.</strong> Express B = [2 −2 −4; −1 3 4; 1 −2 −3] as the sum of a symmetric and a skew symmetric matrix.</p>
+<p><em>Solution.</em> B′ = [2 −1 1; −2 3 −2; −4 4 −3].</p>
+<pre><code>B + B′ = [  4  −3  −3 ]          P = ½(B + B′) = [   2   −3/2  −3/2 ]
+         [ −3   6   2 ]                          [ −3/2    3     1  ]
+         [ −3   2  −6 ]                          [ −3/2    1    −3  ]</code></pre>
+<p>P′ = P, so P is <strong>symmetric</strong>.</p>
+<pre><code>B − B′ = [ 0  −1  −5 ]           Q = ½(B − B′) = [  0   −1/2  −5/2 ]
+         [ 1   0   6 ]                           [ 1/2    0     3  ]
+         [ 5  −6   0 ]                           [ 5/2   −3     0  ]</code></pre>
+<p>Q′ = −Q, so Q is <strong>skew symmetric</strong>. And</p>
+<pre><code>P + Q = [ 2  −2  −4 ]
+        [ −1  3   4 ] = B
+        [ 1  −2  −3 ]</code></pre>
+<p>So <strong>B = P + Q</strong>, with P symmetric and Q skew symmetric.</p>
+<h2 id="3-7-invertible-matrices">3.7 Invertible Matrices</h2>
+<p><strong>Definition 6.</strong> If A is a <strong>square matrix of order m</strong>, and there is another square matrix B of the same order m such that</p>
+<p><strong>AB = BA = I</strong>,</p>
+<p>then B is called the <strong>inverse</strong> of A and is written <strong>A⁻¹</strong>. In this case A is said to be <strong>invertible</strong>.</p>
+<p>For example, let A = [2 3; 1 2] and B = [2 −3; −1 2]. Then</p>
+<pre><code>AB = [ 4 − 3    −6 + 6 ]   [ 1  0 ]        BA = [ 4 − 3    6 − 6  ]   [ 1  0 ]
+     [ 2 − 2    −3 + 4 ] = [ 0  1 ] = I         [ −2 + 2   −3 + 4 ] = [ 0  1 ] = I</code></pre>
+<p>So B is the inverse of A, and A is the inverse of B.</p>
+<p><strong>Notes.</strong></p>
+<ol><li><strong>Only a square matrix can have an inverse.</strong> (For a rectangular matrix A of order m × n with m ≠ n, AB and BA cannot both be identity matrices of the same order, so we do not talk of its inverse.)</li><li>If B is the inverse of A, then <strong>A is also the inverse of B</strong> (the definition is symmetric in A and B).</li></ol>
+<p><strong>Theorem 3 (Uniqueness of inverse).</strong> The inverse of a square matrix, <strong>if it exists, is unique</strong>.</p>
+<p><em>Proof.</em> Let A = [aᵢⱼ] be a square matrix of order m. Suppose B and C are both inverses of A. We show that B = C.</p>
+<p>Since B is an inverse of A: AB = BA = I.</p>
+<p>Since C is an inverse of A: AC = CA = I.</p>
+<p>Now B = BI = B(AC) = (BA)C = IC = C.</p>
+<p>(We used: I is the multiplicative identity; AC = I; the associative law; BA = I.) Hence <strong>B = C</strong>: a square matrix has <strong>at most one</strong> inverse.</p>
+<p><strong>Theorem 4.</strong> If A and B are invertible matrices of the same order, then <strong>(AB)⁻¹ = B⁻¹A⁻¹</strong>.</p>
+<p><em>Proof.</em> By the definition of the inverse, (AB)(AB)⁻¹ = I. Multiply both sides on the left by A⁻¹:</p>
+<p>A⁻¹(AB)(AB)⁻¹ = A⁻¹I</p>
+<p>(A⁻¹A)B(AB)⁻¹ = A⁻¹ (associative law)</p>
+<p>IB(AB)⁻¹ = A⁻¹, that is, B(AB)⁻¹ = A⁻¹.</p>
+<p>Now multiply on the left by B⁻¹:</p>
+<p>B⁻¹B(AB)⁻¹ = B⁻¹A⁻¹</p>
+<p>I(AB)⁻¹ = B⁻¹A⁻¹</p>
+<p>Hence <strong>(AB)⁻¹ = B⁻¹A⁻¹</strong>: the inverse of a product is the product of the inverses <strong>in reverse order</strong>.</p>
+<p>(Another way: (AB)(B⁻¹A⁻¹) = A(BB⁻¹)A⁻¹ = AIA⁻¹ = AA⁻¹ = I, and similarly (B⁻¹A⁻¹)(AB) = I; by Theorem 3 the inverse is unique, so it must be B⁻¹A⁻¹.)</p>
+<h2 id="miscellaneous-examples">Miscellaneous Examples</h2>
+<p><strong>Example 23.</strong> If A = [cos θ  sin θ; −sin θ  cos θ], prove that Aⁿ = [cos nθ  sin nθ; −sin nθ  cos nθ] for every n ∈ ℕ.</p>
+<p><em>Solution.</em> We use the principle of mathematical induction. Let P(n) be the statement</p>
+<pre><code>Aⁿ = [  cos nθ   sin nθ ]
+     [ −sin nθ   cos nθ ]</code></pre>
+<p><strong>P(1) is true:</strong> A¹ = [cos θ  sin θ; −sin θ  cos θ], which is the formula with n = 1.</p>
+<p><strong>Assume P(k) is true</strong> for some natural number k: Aᵏ = [cos kθ  sin kθ; −sin kθ  cos kθ].</p>
+<p><strong>Show P(k + 1) is true:</strong></p>
+<pre><code>Aᵏ⁺¹ = Aᵏ·A = [  cos kθ   sin kθ ] [  cos θ   sin θ ]
+              [ −sin kθ   cos kθ ] [ −sin θ   cos θ ]
+
+            = [ cos kθ cos θ − sin kθ sin θ      cos kθ sin θ + sin kθ cos θ  ]
+              [ −sin kθ cos θ − cos kθ sin θ    −sin kθ sin θ + cos kθ cos θ ]
+
+            = [  cos (k + 1)θ   sin (k + 1)θ ]
+              [ −sin (k + 1)θ   cos (k + 1)θ ]</code></pre>
+<p>using cos(a + b) = cos a cos b − sin a sin b and sin(a + b) = sin a cos b + cos a sin b. So P(k + 1) is true whenever P(k) is true. By induction, <strong>P(n) is true for all n ∈ ℕ</strong>.</p>
+<p><strong>Example 24.</strong> If A and B are symmetric matrices of the same order, show that AB is symmetric <strong>if and only if</strong> A and B commute, that is, AB = BA.</p>
+<p><em>Solution.</em> Since A and B are symmetric, A′ = A and B′ = B.</p>
+<p><strong>If AB is symmetric, then AB = BA:</strong> AB = (AB)′ = B′A′ = BA.</p>
+<p><strong>If AB = BA, then AB is symmetric:</strong> (AB)′ = B′A′ = BA = AB, so AB is symmetric.</p>
+<p>Hence <strong>AB is symmetric ⇔ AB = BA</strong>.</p>
+<p><strong>Example 25.</strong> Let A = [2 −1; 3 4], B = [5 2; 7 4] and C = [2 5; 3 8]. Find a matrix D such that CD − AB = O.</p>
+<p><em>Solution.</em> A, B, C are 2 × 2, and CD − AB must be defined and equal O (2 × 2), so D must be 2 × 2. Let D = [a b; c d]. Then CD = AB, where</p>
+<pre><code>AB = [ 10 − 7     4 − 4  ]   [  3   0 ]
+     [ 15 + 28    6 + 16 ] = [ 43  22 ]
+
+CD = [ 2a + 5c    2b + 5d ]
+     [ 3a + 8c    3b + 8d ]</code></pre>
+<p>Equating entries:</p>
+<p>2a + 5c = 3 … (1)  3a + 8c = 43 … (2)  2b + 5d = 0 … (3)  3b + 8d = 22 … (4)</p>
+<p>From (1) × 3 − (2) × 2: 15c − 16c = 9 − 86, so −c = −77, <strong>c = 77</strong>; then 2a = 3 − 385 = −382, <strong>a = −191</strong>.</p>
+<p>From (3) × 3 − (4) × 2: 15d − 16d = 0 − 44, so <strong>d = 44</strong>; then 2b = −220, <strong>b = −110</strong>.</p>
+<pre><code>D = [ −191  −110 ]
+    [   77    44 ]</code></pre>
+<p>Check: CD = [2(−191) + 5(77)  2(−110) + 5(44); 3(−191) + 8(77)  3(−110) + 8(44)] = [3 0; 43 22] = AB ✔.</p>
+<h2 id="summary">Summary</h2>
+<ul><li>A <strong>matrix</strong> is an ordered rectangular array of numbers or functions.</li><li>A matrix with <strong>m rows and n columns</strong> is a matrix of <strong>order m × n</strong>; A = [aᵢⱼ]ₘₓ₁ is a <strong>column matrix</strong>, A = [aᵢⱼ]₁ₓₙ is a <strong>row matrix</strong>.</li><li>An m × n matrix is a <strong>square matrix</strong> if m = n.</li><li>A = [aᵢⱼ]ₘₓₘ is a <strong>diagonal matrix</strong> if aᵢⱼ = 0 when i ≠ j.</li><li>A = [aᵢⱼ]ₙₓₙ is a <strong>scalar matrix</strong> if aᵢⱼ = 0 when i ≠ j and aᵢⱼ = k (a constant) when i = j.</li><li>A = [aᵢⱼ]ₙₓₙ is an <strong>identity matrix</strong> if aᵢⱼ = 1 when i = j and aᵢⱼ = 0 when i ≠ j.</li><li>A <strong>zero matrix</strong> has all its elements zero.</li><li>A = [aᵢⱼ] = [bᵢⱼ] = B if (i) A and B are of the same order and (ii) aᵢⱼ = bᵢⱼ for all possible i and j.</li><li>kA = k[aᵢⱼ]ₘₓₙ = [k aᵢⱼ]ₘₓₙ; −A = (−1)A; A − B = A + (−1)B.</li><li>A + B = B + A; (A + B) + C = A + (B + C), where A, B, C are of the same order.</li><li>k(A + B) = kA + kB and (k + l)A = kA + lA, where A, B are of the same order and k, l are constants.</li><li>If A = [aᵢⱼ]ₘₓₙ and B = [bⱼₖ]ₙₓₚ, then AB = C = [cᵢₖ]ₘₓₚ with cᵢₖ = Σⱼ₌₁ⁿ aᵢⱼ bⱼₖ.</li><li>(i) A(BC) = (AB)C, (ii) A(B + C) = AB + AC, (iii) (A + B)C = AC + BC, whenever the products are defined.</li><li>If A = [aᵢⱼ]ₘₓₙ, then A′ or Aᵀ = [aⱼᵢ]ₙₓₘ.</li><li>(i) (A′)′ = A, (ii) (kA)′ = kA′, (iii) (A + B)′ = A′ + B′, (iv) (AB)′ = B′A′.</li><li>A is <strong>symmetric</strong> if A′ = A; A is <strong>skew symmetric</strong> if A′ = −A.</li><li>Any square matrix can be written as the sum of a symmetric and a skew symmetric matrix.</li><li>If A and B are square matrices with AB = BA = I, then B is the inverse of A, written A⁻¹, and A is the inverse of B.</li><li>The inverse of a square matrix, if it exists, is <strong>unique</strong>.</li></ul>
+<h2 id="key-formulas">Key formulas</h2>
+<div class="table"><table><thead><tr><th>Idea</th><th>Formula or rule</th></tr></thead><tbody><tr><td>Order and number of elements</td><td>m × n matrix has mn elements</td></tr><tr><td>Equality</td><td>same order and aᵢⱼ = bᵢⱼ for all i, j</td></tr><tr><td>Sum (same order only)</td><td>A + B = [aᵢⱼ + bᵢⱼ]</td></tr><tr><td>Scalar multiple</td><td>kA = [k aᵢⱼ]</td></tr><tr><td>Difference</td><td>A − B = A + (−1)B = [aᵢⱼ − bᵢⱼ]</td></tr><tr><td>Product (columns of A = rows of B)</td><td>(AB)ᵢₖ = Σⱼ aᵢⱼ bⱼₖ; (m × n)(n × p) = m × p</td></tr><tr><td>Non-commutativity</td><td>in general AB ≠ BA</td></tr><tr><td>Zero product</td><td>AB = O does not force A = O or B = O</td></tr><tr><td>Identity</td><td>AI = IA = A</td></tr><tr><td>Transpose</td><td>(A′)′ = A, (kA)′ = kA′, (A + B)′ = A′ + B′, (AB)′ = B′A′</td></tr><tr><td>Symmetric / skew symmetric</td><td>A′ = A / A′ = −A (skew: diagonal entries 0)</td></tr><tr><td>Decomposition</td><td>A = ½(A + A′) + ½(A − A′)</td></tr><tr><td>Inverse</td><td>AB = BA = I ⇒ B = A⁻¹; unique; (AB)⁻¹ = B⁻¹A⁻¹</td></tr></tbody></table></div>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul><li>Adding or subtracting matrices of <strong>different orders</strong>: the sum is not defined.</li><li>Multiplying matrices <strong>entry by entry</strong>. The product uses <strong>rows of the first × columns of the second</strong>.</li><li>Assuming AB = BA. Order matters: (A + B)² = A² + AB + BA + B², <strong>not</strong> A² + 2AB + B², unless AB = BA.</li><li>Concluding A = O or B = O from AB = O (Example 15 shows this is false).</li><li>Writing (AB)′ = A′B′ or (AB)⁻¹ = A⁻¹B⁻¹. The order <strong>reverses</strong>: (AB)′ = B′A′ and (AB)⁻¹ = B⁻¹A⁻¹.</li><li>Writing aᵢⱼ with i as the column number. <strong>i is the row, j is the column.</strong></li><li>Thinking a skew symmetric matrix can have non-zero diagonal entries; they must all be 0.</li><li>Forgetting that the identity matrix in an expression like A² − 5A + 7I must have the same order as A.</li></ul>
+<h2 id="ncert-exercise-solutions">NCERT exercise solutions</h2>
+<h3 id="exercise-3-1">Exercise 3.1</h3>
+<p><strong>1.</strong> For the matrix</p>
+<pre><code>A = [  2   5    19   −7 ]
+    [ 35  −2   5/2   12 ]
+    [ √3   1   −5    17 ]</code></pre>
+<p>write (i) the order of the matrix, (ii) the number of elements, (iii) the elements a₁₃, a₂₁, a₃₃, a₂₄, a₂₃.</p>
+<p><em>Solution.</em> (i) A has 3 rows and 4 columns: <strong>order 3 × 4</strong>.</p>
+<p>(ii) Number of elements = 3 × 4 = <strong>12</strong>.</p>
+<p>(iii) aᵢⱼ is in row i, column j: <strong>a₁₃ = 19, a₂₁ = 35, a₃₃ = −5, a₂₄ = 12, a₂₃ = 5/2</strong>.</p>
+<p><strong>2.</strong> If a matrix has 24 elements, what are its possible orders? What if it has 13 elements?</p>
+<p><em>Solution.</em> We need m × n = 24 with m, n natural numbers: (1, 24), (24, 1), (2, 12), (12, 2), (3, 8), (8, 3), (4, 6), (6, 4). <strong>Possible orders: 1 × 24, 24 × 1, 2 × 12, 12 × 2, 3 × 8, 8 × 3, 4 × 6, 6 × 4.</strong></p>
+<p>13 is prime, so m × n = 13 only for (1, 13) and (13, 1). <strong>Possible orders: 1 × 13 and 13 × 1.</strong></p>
+<p><strong>3.</strong> If a matrix has 18 elements, what are its possible orders? What if it has 5 elements?</p>
+<p><em>Solution.</em> m × n = 18: <strong>1 × 18, 18 × 1, 2 × 9, 9 × 2, 3 × 6, 6 × 3.</strong></p>
+<p>m × n = 5 (5 is prime): <strong>1 × 5 and 5 × 1.</strong></p>
+<p><strong>4.</strong> Construct a 2 × 2 matrix A = [aᵢⱼ] whose elements are given by (i) aᵢⱼ = (i + j)²/2 (ii) aᵢⱼ = i/j (iii) aᵢⱼ = (i + 2j)²/2.</p>
+<p><em>Solution.</em> Here i, j ∈ {1, 2}.</p>
+<p>(i) a₁₁ = 4/2 = 2, a₁₂ = 9/2, a₂₁ = 9/2, a₂₂ = 16/2 = 8.</p>
+<pre><code>A = [  2   9/2 ]
+    [ 9/2   8  ]</code></pre>
+<p>(ii) a₁₁ = 1, a₁₂ = 1/2, a₂₁ = 2, a₂₂ = 1.</p>
+<pre><code>A = [ 1  1/2 ]
+    [ 2   1  ]</code></pre>
+<p>(iii) a₁₁ = (1 + 2)²/2 = 9/2, a₁₂ = (1 + 4)²/2 = 25/2, a₂₁ = (2 + 2)²/2 = 8, a₂₂ = (2 + 4)²/2 = 18.</p>
+<pre><code>A = [ 9/2  25/2 ]
+    [  8    18  ]</code></pre>
+<p><strong>5.</strong> Construct a 3 × 4 matrix whose elements are given by (i) aᵢⱼ = ½|−3i + j| (ii) aᵢⱼ = 2i − j.</p>
+<p><em>Solution.</em> Here i = 1, 2, 3 and j = 1, 2, 3, 4.</p>
+<p>(i) Row 1 (i = 1): ½|−3 + 1| = 1, ½|−3 + 2| = 1/2, ½|−3 + 3| = 0, ½|−3 + 4| = 1/2. Row 2 (i = 2): ½|−5| = 5/2, ½|−4| = 2, ½|−3| = 3/2, ½|−2| = 1. Row 3 (i = 3): ½|−8| = 4, ½|−7| = 7/2, ½|−6| = 3, ½|−5| = 5/2.</p>
+<pre><code>A = [  1   1/2   0   1/2 ]
+    [ 5/2   2   3/2   1  ]
+    [  4   7/2   3   5/2 ]</code></pre>
+<p>(ii) aᵢⱼ = 2i − j. Row 1: 1, 0, −1, −2. Row 2: 3, 2, 1, 0. Row 3: 5, 4, 3, 2.</p>
+<pre><code>A = [ 1  0  −1  −2 ]
+    [ 3  2   1   0 ]
+    [ 5  4   3   2 ]</code></pre>
+<p><strong>6.</strong> Find x, y and z from the following equations.</p>
+<p>(i)</p>
+<pre><code>[ 4  3 ]   [ y  z ]
+[ x  5 ] = [ 1  5 ]</code></pre>
+<p>(ii)</p>
+<pre><code>[ x + y    2  ]   [ 6  2 ]
+[ 5 + z    xy ] = [ 5  8 ]</code></pre>
+<p>(iii)</p>
+<pre><code>[ x + y + z ]   [ 9 ]
+[   x + z   ] = [ 5 ]
+[   y + z   ]   [ 7 ]</code></pre>
+<p><em>Solution.</em> (i) Equating corresponding entries: 4 = y, 3 = z, x = 1. <strong>x = 1, y = 4, z = 3.</strong></p>
+<p>(ii) x + y = 6, 5 + z = 5, xy = 8. So <strong>z = 0</strong>. x and y are numbers with sum 6 and product 8, that is, roots of t² − 6t + 8 = 0, so t = 2 or 4. <strong>x = 2, y = 4, z = 0, or x = 4, y = 2, z = 0.</strong></p>
+<p>(iii) x + y + z = 9, x + z = 5, y + z = 7. Subtracting the second from the first: y = 4. Then z = 7 − 4 = 3 and x = 5 − 3 = 2. <strong>x = 2, y = 4, z = 3.</strong></p>
+<p><strong>7.</strong> Find a, b, c and d from</p>
+<pre><code>[ a − b     2a + c ]   [ −1   5 ]
+[ 2a − b    3c + d ] = [  0  13 ]</code></pre>
+<p><em>Solution.</em> a − b = −1 … (1), 2a − b = 0 … (2), 2a + c = 5 … (3), 3c + d = 13 … (4).</p>
+<p>(2) − (1): a = 1. Then from (1), b = 2. From (3), c = 5 − 2 = 3. From (4), d = 13 − 9 = 4.</p>
+<p><strong>a = 1, b = 2, c = 3, d = 4.</strong></p>
+<p><strong>8.</strong> A = [aᵢⱼ]ₘₓₙ is a square matrix if (A) m &lt; n (B) m &gt; n (C) m = n (D) none of these.</p>
+<p><em>Solution.</em> A square matrix has as many rows as columns. <strong>Answer: (C) m = n.</strong></p>
+<p><strong>9.</strong> Which of the given values of x and y make the following pair of matrices equal?</p>
+<pre><code>[ 3x + 7     5    ]   [   0     y − 2 ]
+[ y + 1    2 − 3x ] , [   8       4   ]</code></pre>
+<p>(A) x = −1/3, y = 7 (B) not possible to find (C) y = 7, x = −2/3 (D) x = −1/3, y = −2/3</p>
+<p><em>Solution.</em> Equating entries: 3x + 7 = 0 gives x = −7/3; 2 − 3x = 4 gives x = −2/3. These two values of x are different, so no x works (although y − 2 = 5 and y + 1 = 8 both give y = 7). The matrices cannot be made equal. <strong>Answer: (B) not possible to find.</strong></p>
+<p><strong>10.</strong> The number of all possible matrices of order 3 × 3 with each entry 0 or 1 is (A) 27 (B) 18 (C) 81 (D) 512.</p>
+<p><em>Solution.</em> A 3 × 3 matrix has 9 entries, and each can be chosen in 2 ways (0 or 1). Number of matrices = 2⁹ = 512. <strong>Answer: (D) 512.</strong></p>
+<h3 id="exercise-3-2">Exercise 3.2</h3>
+<p><strong>1.</strong> Let</p>
+<pre><code>A = [ 2  4 ]     B = [  1  3 ]     C = [ −2  5 ]
+    [ 3  2 ]         [ −2  5 ]         [  3  4 ]</code></pre>
+<p>Find (i) A + B (ii) A − B (iii) 3A − C (iv) AB (v) BA.</p>
+<p><em>Solution.</em></p>
+<p>(i)</p>
+<pre><code>A + B = [ 2 + 1   4 + 3 ]   [ 3  7 ]
+        [ 3 − 2   2 + 5 ] = [ 1  7 ]</code></pre>
+<p>(ii)</p>
+<pre><code>A − B = [ 2 − 1   4 − 3 ]   [ 1   1 ]
+        [ 3 + 2   2 − 5 ] = [ 5  −3 ]</code></pre>
+<p>(iii)</p>
+<pre><code>3A − C = [ 6  12 ] − [ −2  5 ]   [ 8  7 ]
+         [ 9   6 ]   [  3  4 ] = [ 6  2 ]</code></pre>
+<p>(iv)</p>
+<pre><code>AB = [ 2(1) + 4(−2)   2(3) + 4(5) ]   [ −6  26 ]
+     [ 3(1) + 2(−2)   3(3) + 2(5) ] = [ −1  19 ]</code></pre>
+<p>(v)</p>
+<pre><code>BA = [ 1(2) + 3(3)    1(4) + 3(2)  ]   [ 11  10 ]
+     [ −2(2) + 5(3)   −2(4) + 5(2) ] = [ 11   2 ]</code></pre>
+<p>(Notice AB ≠ BA.)</p>
+<p><strong>2.</strong> Compute the following.</p>
+<p>(i) [a b; −b a] + [a b; b a]</p>
+<p>(ii) [a² + b²  b² + c²; a² + c²  a² + b²] + [2ab  2bc; −2ac  −2ab]</p>
+<p>(iii) [−1 4 −6; 8 5 16; 2 8 5] + [12 7 6; 8 0 5; 3 2 4]</p>
+<p>(iv) [cos²x  sin²x; sin²x  cos²x] + [sin²x  cos²x; cos²x  sin²x]</p>
+<p><em>Solution.</em></p>
+<p>(i)</p>
+<pre><code>[ a + a    b + b ]   [ 2a  2b ]
+[ −b + b   a + a ] = [  0  2a ]</code></pre>
+<p>(ii)</p>
+<pre><code>[ a² + 2ab + b²    b² + 2bc + c² ]   [ (a + b)²   (b + c)² ]
+[ a² − 2ac + c²    a² − 2ab + b² ] = [ (a − c)²   (a − b)² ]</code></pre>
+<p>(iii)</p>
+<pre><code>[ −1 + 12   4 + 7   −6 + 6  ]   [ 11  11   0 ]
+[  8 + 8    5 + 0   16 + 5  ] = [ 16   5  21 ]
+[  2 + 3    8 + 2    5 + 4  ]   [  5  10   9 ]</code></pre>
+<p>(iv) Each entry is sin²x + cos²x = 1:</p>
+<pre><code>[ 1  1 ]
+[ 1  1 ]</code></pre>
+<p><strong>3.</strong> Compute the indicated products.</p>
+<p>(i) [a b; −b a] [a −b; b a]</p>
+<p>(ii) [1; 2; 3] [2 3 4]</p>
+<p>(iii) [1 −2; 2 3] [1 2 3; 2 3 1]</p>
+<p>(iv) [2 3 4; 3 4 5; 4 5 6] [1 −3 5; 0 2 4; 3 0 5]</p>
+<p>(v) [2 1; 3 2; −1 1] [1 0 1; −1 2 1]</p>
+<p>(vi) [3 −1 3; −1 0 2] [2 −3; 1 0; 3 1]</p>
+<p><em>Solution.</em></p>
+<p>(i)</p>
+<pre><code>[ a·a + b·b       −a·b + b·a  ]   [ a² + b²      0     ]
+[ −b·a + a·b      b·b + a·a   ] = [    0      a² + b²  ]</code></pre>
+<p>(ii) (3 × 1)(1 × 3) = 3 × 3:</p>
+<pre><code>[ 1×2  1×3  1×4 ]   [ 2  3   4 ]
+[ 2×2  2×3  2×4 ] = [ 4  6   8 ]
+[ 3×2  3×3  3×4 ]   [ 6  9  12 ]</code></pre>
+<p>(iii) (2 × 2)(2 × 3) = 2 × 3:</p>
+<pre><code>[ 1 − 4    2 − 6    3 − 2 ]   [ −3  −4  1 ]
+[ 2 + 6    4 + 9    6 + 3 ] = [  8  13  9 ]</code></pre>
+<p>(iv) (3 × 3)(3 × 3) = 3 × 3:</p>
+<pre><code>[ 2 + 0 + 12   −6 + 6 + 0    10 + 12 + 20 ]   [ 14   0  42 ]
+[ 3 + 0 + 15   −9 + 8 + 0    15 + 16 + 25 ] = [ 18  −1  56 ]
+[ 4 + 0 + 18  −12 + 10 + 0   20 + 20 + 30 ]   [ 22  −2  70 ]</code></pre>
+<p>(v) (3 × 2)(2 × 3) = 3 × 3:</p>
+<pre><code>[ 2 − 1    0 + 2    2 + 1 ]   [  1  2  3 ]
+[ 3 − 2    0 + 4    3 + 2 ] = [  1  4  5 ]
+[ −1 − 1   0 + 2   −1 + 1 ]   [ −2  2  0 ]</code></pre>
+<p>(vi) (2 × 3)(3 × 2) = 2 × 2:</p>
+<pre><code>[ 6 − 1 + 9     −9 + 0 + 3 ]   [ 14  −6 ]
+[ −2 + 0 + 6     3 + 0 + 2 ] = [  4   5 ]</code></pre>
+<p><strong>4.</strong> If</p>
+<pre><code>A = [ 1   2  −3 ]     B = [ 3  −1  2 ]     C = [ 4   1  2 ]
+    [ 5   0   2 ]         [ 4   2  5 ]         [ 0   3  2 ]
+    [ 1  −1   1 ]         [ 2   0  3 ]         [ 1  −2  3 ]</code></pre>
+<p>find A + B and B − C. Also verify that A + (B − C) = (A + B) − C.</p>
+<p><em>Solution.</em></p>
+<pre><code>A + B = [ 4   1  −1 ]          B − C = [ −1  −2  0 ]
+        [ 9   2   7 ]                  [  4  −1  3 ]
+        [ 3  −1   4 ]                  [  1   2  0 ]
+
+A + (B − C) = [ 1 − 1   2 − 2   −3 + 0 ]   [ 0   0  −3 ]
+              [ 5 + 4   0 − 1    2 + 3 ] = [ 9  −1   5 ]
+              [ 1 + 1  −1 + 2    1 + 0 ]   [ 2   1   1 ]
+
+(A + B) − C = [ 4 − 4   1 − 1   −1 − 2 ]   [ 0   0  −3 ]
+              [ 9 − 0   2 − 3    7 − 2 ] = [ 9  −1   5 ]
+              [ 3 − 1  −1 + 2    4 − 3 ]   [ 2   1   1 ]</code></pre>
+<p><strong>A + B = [4 1 −1; 9 2 7; 3 −1 4], B − C = [−1 −2 0; 4 −1 3; 1 2 0]</strong>, and both sides equal [0 0 −3; 9 −1 5; 2 1 1], so <strong>A + (B − C) = (A + B) − C</strong> ✔.</p>
+<p><strong>5.</strong> If</p>
+<pre><code>A = [ 2/3   1   5/3 ]          B = [ 2/5  3/5   1  ]
+    [ 1/3  2/3  4/3 ]              [ 1/5  2/5  4/5 ]
+    [ 7/3   2   2/3 ]              [ 7/5  6/5  2/5 ]</code></pre>
+<p>find 3A − 5B.</p>
+<p><em>Solution.</em></p>
+<pre><code>3A = [ 2  3  5 ]         5B = [ 2  3  5 ]
+     [ 1  2  4 ]              [ 1  2  4 ]
+     [ 7  6  2 ]              [ 7  6  2 ]</code></pre>
+<p>So <strong>3A − 5B = O</strong>, the 3 × 3 zero matrix.</p>
+<p><strong>6.</strong> Simplify cos θ [cos θ  sin θ; −sin θ  cos θ] + sin θ [sin θ  −cos θ; cos θ  sin θ].</p>
+<p><em>Solution.</em></p>
+<pre><code>[ cos²θ          cos θ sin θ ]   [ sin²θ          −sin θ cos θ ]
+[ −sin θ cos θ   cos²θ       ] + [ sin θ cos θ    sin²θ        ]
+
+  [ cos²θ + sin²θ    0             ]   [ 1  0 ]
+= [ 0                cos²θ + sin²θ ] = [ 0  1 ]</code></pre>
+<p><strong>Answer: the identity matrix I₂.</strong></p>
+<p><strong>7.</strong> Find X and Y if</p>
+<p>(i) X + Y = [7 0; 2 5] and X − Y = [3 0; 0 3]</p>
+<p>(ii) 2X + 3Y = [2 3; 4 0] and 3X + 2Y = [2 −2; −1 5]</p>
+<p><em>Solution.</em> (i) Adding: 2X = [10 0; 2 8], so <strong>X = [5 0; 1 4]</strong>. Subtracting: 2Y = [4 0; 2 2], so <strong>Y = [2 0; 1 1]</strong>.</p>
+<p>(ii) Multiply the first equation by 2 and the second by 3:</p>
+<p>4X + 6Y = [4 6; 8 0] and 9X + 6Y = [6 −6; −3 15].</p>
+<p>Subtracting: 5X = [2 −12; −11 15], so</p>
+<pre><code>X = [  2/5   −12/5 ]
+    [ −11/5    3   ]</code></pre>
+<p>Multiply the first equation by 3 and the second by 2: 6X + 9Y = [6 9; 12 0] and 6X + 4Y = [4 −4; −2 10]. Subtracting: 5Y = [2 13; 14 −10], so</p>
+<pre><code>Y = [  2/5   13/5 ]
+    [ 14/5    −2  ]</code></pre>
+<p>Check: 2X + 3Y = [4/5 + 6/5  −24/5 + 39/5; −22/5 + 42/5  6 − 6] = [2 3; 4 0] ✔.</p>
+<p><strong>8.</strong> Find X if Y = [3 2; 1 4] and 2X + Y = [1 0; −3 2].</p>
+<p><em>Solution.</em> 2X = [1 0; −3 2] − [3 2; 1 4] = [−2 −2; −4 −2], so</p>
+<pre><code>X = [ −1  −1 ]
+    [ −2  −1 ]</code></pre>
+<p><strong>9.</strong> Find x and y if 2[1 3; 0 x] + [y 0; 1 2] = [5 6; 1 8].</p>
+<p><em>Solution.</em> Left side = [2 + y  6; 1  2x + 2]. Equating: 2 + y = 5 and 2x + 2 = 8. <strong>x = 3, y = 3.</strong></p>
+<p><strong>10.</strong> Solve for x, y, z and t if 2[x z; y t] + 3[1 −1; 0 2] = 3[3 5; 4 6].</p>
+<p><em>Solution.</em> Left side = [2x + 3  2z − 3; 2y  2t + 6]; right side = [9 15; 12 18].</p>
+<p>2x + 3 = 9 ⇒ x = 3; 2z − 3 = 15 ⇒ z = 9; 2y = 12 ⇒ y = 6; 2t + 6 = 18 ⇒ t = 6.</p>
+<p><strong>x = 3, y = 6, z = 9, t = 6.</strong></p>
+<p><strong>11.</strong> If x[2; 3] + y[−1; 1] = [10; 5], find x and y.</p>
+<p><em>Solution.</em> [2x − y; 3x + y] = [10; 5], so 2x − y = 10 and 3x + y = 5. Adding: 5x = 15, x = 3; then y = 5 − 9 = −4. <strong>x = 3, y = −4.</strong></p>
+<p><strong>12.</strong> Given 3[x y; z w] = [x 6; −1 2w] + [4  x + y; z + w  3], find x, y, z and w.</p>
+<p><em>Solution.</em> Left: [3x 3y; 3z 3w]. Right: [x + 4  6 + x + y; −1 + z + w  2w + 3].</p>
+<ul><li>3x = x + 4 ⇒ <strong>x = 2</strong></li><li>3y = 6 + x + y ⇒ 2y = 8 ⇒ <strong>y = 4</strong></li><li>3w = 2w + 3 ⇒ <strong>w = 3</strong></li><li>3z = −1 + z + w ⇒ 2z = 2 ⇒ <strong>z = 1</strong></li></ul>
+<p><strong>13.</strong> If F(x) = [cos x  −sin x  0; sin x  cos x  0; 0  0  1], show that F(x)F(y) = F(x + y).</p>
+<p><em>Solution.</em></p>
+<pre><code>F(x)F(y) = [ cos x  −sin x  0 ] [ cos y  −sin y  0 ]
+           [ sin x   cos x  0 ] [ sin y   cos y  0 ]
+           [   0       0    1 ] [   0       0    1 ]
+
+         = [ cos x cos y − sin x sin y    −cos x sin y − sin x cos y   0 ]
+           [ sin x cos y + cos x sin y    −sin x sin y + cos x cos y   0 ]
+           [              0                            0               1 ]
+
+         = [ cos(x + y)   −sin(x + y)   0 ]
+           [ sin(x + y)    cos(x + y)   0 ] = F(x + y)
+           [     0             0        1 ]</code></pre>
+<p>using cos(x + y) = cos x cos y − sin x sin y and sin(x + y) = sin x cos y + cos x sin y. Hence <strong>F(x)F(y) = F(x + y)</strong>.</p>
+<p><strong>14.</strong> Show that</p>
+<p>(i) [5 −1; 6 7][2 1; 3 4] ≠ [2 1; 3 4][5 −1; 6 7]</p>
+<p>(ii) [1 2 3; 0 1 0; 1 1 0][−1 1 0; 0 −1 1; 2 3 4] ≠ [−1 1 0; 0 −1 1; 2 3 4][1 2 3; 0 1 0; 1 1 0]</p>
+<p><em>Solution.</em> (i)</p>
+<pre><code>[ 5 −1 ] [ 2 1 ]   [ 10 − 3   5 − 4  ]   [  7   1 ]
+[ 6  7 ] [ 3 4 ] = [ 12 + 21  6 + 28 ] = [ 33  34 ]
+
+[ 2 1 ] [ 5 −1 ]   [ 10 + 6   −2 + 7  ]   [ 16   5 ]
+[ 3 4 ] [ 6  7 ] = [ 15 + 24  −3 + 28 ] = [ 39  25 ]</code></pre>
+<p>The products differ, so they are <strong>not equal</strong> ✔.</p>
+<p>(ii)</p>
+<pre><code>LHS = [ −1 + 0 + 6    1 − 2 + 9    0 + 2 + 12 ]   [  5   8  14 ]
+      [  0 + 0 + 0    0 − 1 + 0    0 + 1 + 0  ] = [  0  −1   1 ]
+      [ −1 + 0 + 0    1 − 1 + 0    0 + 1 + 0  ]   [ −1   0   1 ]
+
+RHS = [ −1 + 0 + 0   −2 + 1 + 0   −3 + 0 + 0 ]   [ −1  −1  −3 ]
+      [  0 + 0 + 1    0 − 1 + 1    0 + 0 + 0 ] = [  1   0   0 ]
+      [  2 + 0 + 4    4 + 3 + 4    6 + 0 + 0 ]   [  6  11   6 ]</code></pre>
+<p>The products differ, so they are <strong>not equal</strong> ✔.</p>
+<p><strong>15.</strong> Find A² − 5A + 6I if A = [2 0 1; 2 1 3; 1 −1 0].</p>
+<p><em>Solution.</em></p>
+<pre><code>A² = [ 4 + 0 + 1   0 + 0 − 1   2 + 0 + 0 ]   [ 5  −1   2 ]
+     [ 4 + 2 + 3   0 + 1 − 3   2 + 3 + 0 ] = [ 9  −2   5 ]
+     [ 2 − 2 + 0   0 − 1 + 0   1 − 3 + 0 ]   [ 0  −1  −2 ]
+
+5A = [ 10   0   5 ]      6I = [ 6  0  0 ]
+     [ 10   5  15 ]           [ 0  6  0 ]
+     [  5  −5   0 ]           [ 0  0  6 ]
+
+A² − 5A + 6I = [ 5 − 10 + 6   −1 − 0        2 − 5      ]   [  1  −1   −3 ]
+               [ 9 − 10       −2 − 5 + 6    5 − 15     ] = [ −1  −1  −10 ]
+               [ 0 − 5        −1 + 5       −2 − 0 + 6  ]   [ −5   4    4 ]</code></pre>
+<p><strong>16.</strong> If A = [1 0 2; 0 2 1; 2 0 3], prove that A³ − 6A² + 7A + 2I = O.</p>
+<p><em>Solution.</em></p>
+<pre><code>A² = [ 1 + 0 + 4   0 + 0 + 0   2 + 0 + 6 ]   [ 5  0   8 ]
+     [ 0 + 0 + 2   0 + 4 + 0   0 + 2 + 3 ] = [ 2  4   5 ]
+     [ 2 + 0 + 6   0 + 0 + 0   4 + 0 + 9 ]   [ 8  0  13 ]
+
+A³ = A²A = [ 5 + 0 + 16   0   10 + 0 + 24 ]   [ 21  0  34 ]
+           [ 2 + 0 + 10   8    4 + 4 + 15 ] = [ 12  8  23 ]
+           [ 8 + 0 + 26   0   16 + 0 + 39 ]   [ 34  0  55 ]
+
+6A² = [ 30   0  48 ]     7A = [  7   0  14 ]     2I = [ 2  0  0 ]
+      [ 12  24  30 ]          [  0  14   7 ]          [ 0  2  0 ]
+      [ 48   0  78 ]          [ 14   0  21 ]          [ 0  0  2 ]</code></pre>
+<p>A³ − 6A² + 7A + 2I, entry by entry:</p>
+<ul><li>Row 1: 21 − 30 + 7 + 2 = 0; 0 − 0 + 0 + 0 = 0; 34 − 48 + 14 + 0 = 0</li><li>Row 2: 12 − 12 + 0 + 0 = 0; 8 − 24 + 14 + 2 = 0; 23 − 30 + 7 + 0 = 0</li><li>Row 3: 34 − 48 + 14 + 0 = 0; 0 − 0 + 0 + 0 = 0; 55 − 78 + 21 + 2 = 0</li></ul>
+<p>So <strong>A³ − 6A² + 7A + 2I = O</strong> ✔.</p>
+<p><strong>17.</strong> If A = [3 −2; 4 −2] and I = [1 0; 0 1], find k so that A² = kA − 2I.</p>
+<p><em>Solution.</em></p>
+<pre><code>A² = [ 9 − 8     −6 + 4 ]   [ 1  −2 ]
+     [ 12 − 8    −8 + 4 ] = [ 4  −4 ]
+
+kA − 2I = [ 3k − 2     −2k    ]
+          [   4k     −2k − 2  ]</code></pre>
+<p>Equating: 3k − 2 = 1 ⇒ k = 1; −2k = −2 ⇒ k = 1; 4k = 4 ⇒ k = 1; −2k − 2 = −4 ⇒ k = 1. All agree: <strong>k = 1</strong>.</p>
+<p><strong>18.</strong> If A = [0  −tan(α/2); tan(α/2)  0] and I is the identity matrix of order 2, show that I + A = (I − A)[cos α  −sin α; sin α  cos α].</p>
+<p><em>Solution.</em> Write t = tan(α/2). Then I + A = [1 −t; t 1] and I − A = [1 t; −t 1]. Use the half-angle results</p>
+<p>cos α = (1 − t²)/(1 + t²), sin α = 2t/(1 + t²).</p>
+<pre><code>(I − A)[ cos α  −sin α ]   [ cos α + t sin α       −sin α + t cos α ]
+       [ sin α   cos α ] = [ −t cos α + sin α       t sin α + cos α ]</code></pre>
+<ul><li>cos α + t sin α = (1 − t² + 2t²)/(1 + t²) = (1 + t²)/(1 + t²) = <strong>1</strong></li><li>−sin α + t cos α = (−2t + t − t³)/(1 + t²) = −t(1 + t²)/(1 + t²) = <strong>−t</strong></li><li>sin α − t cos α = (2t − t + t³)/(1 + t²) = t(1 + t²)/(1 + t²) = <strong>t</strong></li><li>t sin α + cos α = <strong>1</strong> (same as the first)</li></ul>
+<p>So the product is [1 −t; t 1] = I + A ✔.</p>
+<p><strong>19.</strong> A trust fund has ₹30,000 to be invested in two types of bonds. The first pays 5% interest per year and the second 7% per year. Using matrix multiplication, find how to divide the ₹30,000 between the two bonds if the trust must earn a total annual interest of (a) ₹1800 (b) ₹2000.</p>
+<p><em>Solution.</em> Let ₹x go into the first bond; then ₹(30,000 − x) go into the second. The interest is</p>
+<pre><code>[ x    30000 − x ] [ 0.05 ]  =  [ 0.05x + 0.07(30000 − x) ]  =  [ 2100 − 0.02x ]
+                   [ 0.07 ]</code></pre>
+<p>(a) 2100 − 0.02x = 1800 ⇒ 0.02x = 300 ⇒ x = 15,000. <strong>₹15,000 in the first bond (5%) and ₹15,000 in the second (7%).</strong></p>
+<p>(b) 2100 − 0.02x = 2000 ⇒ 0.02x = 100 ⇒ x = 5,000. <strong>₹5,000 in the first bond (5%) and ₹25,000 in the second (7%).</strong></p>
+<p>(Check (b): 5% of 5000 + 7% of 25000 = 250 + 1750 = ₹2000 ✔.)</p>
+<p><strong>20.</strong> A school bookshop has 10 dozen chemistry books, 8 dozen physics books and 10 dozen economics books, selling at ₹80, ₹60 and ₹40 each respectively. Using matrix algebra, find the total amount received from selling all the books.</p>
+<p><em>Solution.</em> Numbers of books: 10 × 12 = 120, 8 × 12 = 96, 10 × 12 = 120.</p>
+<pre><code>[ 120  96  120 ] [ 80 ]
+                 [ 60 ] = [ 120 × 80 + 96 × 60 + 120 × 40 ] = [ 9600 + 5760 + 4800 ] = [ 20160 ]
+                 [ 40 ]</code></pre>
+<p><strong>The bookshop receives ₹20,160.</strong></p>
+<p><strong>Questions 21 and 22:</strong> X, Y, Z, W and P are matrices of orders 2 × n, 3 × k, 2 × p, n × 3 and p × k respectively.</p>
+<p><strong>21.</strong> The restriction on n, k and p so that PY + WY is defined is (A) k = 3, p = n (B) k arbitrary, p = 2 (C) p arbitrary, k = 3 (D) k = 2, p = 3.</p>
+<p><em>Solution.</em> PY: P is p × k and Y is 3 × k; it needs k = 3, and then PY is p × 3. WY: W is n × 3 and Y is 3 × k, always defined, of order n × k = n × 3. The sum needs equal orders: p × 3 = n × 3, so p = n. <strong>Answer: (A) k = 3, p = n.</strong></p>
+<p><strong>22.</strong> If n = p, then the order of the matrix 7X − 5Z is (A) p × 2 (B) 2 × n (C) n × 3 (D) p × n.</p>
+<p><em>Solution.</em> X is 2 × n and Z is 2 × p = 2 × n, so 7X − 5Z is defined and has order 2 × n. <strong>Answer: (B) 2 × n.</strong></p>
+<h3 id="exercise-3-3">Exercise 3.3</h3>
+<p><strong>1.</strong> Find the transpose of each matrix: (i) the column matrix [5; 1/2; −1] (ii) [1 −1; 2 3] (iii) [−1 5 6; √3 5 6; 2 3 −1].</p>
+<p><em>Solution.</em> Rows become columns.</p>
+<p>(i) <strong>[5  1/2  −1]</strong> (a row matrix).</p>
+<p>(ii)</p>
+<pre><code>[  1  2 ]
+[ −1  3 ]</code></pre>
+<p>(iii)</p>
+<pre><code>[ −1  √3   2 ]
+[  5   5   3 ]
+[  6   6  −1 ]</code></pre>
+<p><strong>2.</strong> If A = [−1 2 3; 5 7 9; −2 1 1] and B = [−4 1 −5; 1 2 0; 1 3 1], verify that (i) (A + B)′ = A′ + B′ (ii) (A − B)′ = A′ − B′.</p>
+<p><em>Solution.</em></p>
+<p>(i)</p>
+<pre><code>A + B = [ −5  3  −2 ]        (A + B)′ = [ −5  6  −1 ]
+        [  6  9   9 ]                   [  3  9   4 ]
+        [ −1  4   2 ]                   [ −2  9   2 ]
+
+A′ + B′ = [ −1  5  −2 ]   [ −4  1  1 ]   [ −5  6  −1 ]
+          [  2  7   1 ] + [  1  2  3 ] = [  3  9   4 ]
+          [  3  9   1 ]   [ −5  0  1 ]   [ −2  9   2 ]</code></pre>
+<p>Equal ✔.</p>
+<p>(ii)</p>
+<pre><code>A − B = [  3   1  8 ]        (A − B)′ = [ 3  4  −3 ]
+        [  4   5  9 ]                   [ 1  5  −2 ]
+        [ −3  −2  0 ]                   [ 8  9   0 ]
+
+A′ − B′ = [ −1  5  −2 ]   [ −4  1  1 ]   [ 3  4  −3 ]
+          [  2  7   1 ] − [  1  2  3 ] = [ 1  5  −2 ]
+          [  3  9   1 ]   [ −5  0  1 ]   [ 8  9   0 ]</code></pre>
+<p>Equal ✔.</p>
+<p><strong>3.</strong> If A′ = [3 4; −1 2; 0 1] and B = [−1 2 1; 1 2 3], verify that (i) (A + B)′ = A′ + B′ (ii) (A − B)′ = A′ − B′.</p>
+<p><em>Solution.</em> A = (A′)′ = [3 −1 0; 4 2 1].</p>
+<p>(i) A + B = [2 1 1; 5 4 4], so (A + B)′ = [2 5; 1 4; 1 4].</p>
+<p>A′ + B′ = [3 4; −1 2; 0 1] + [−1 1; 2 2; 1 3] = [2 5; 1 4; 1 4]. Equal ✔.</p>
+<p>(ii) A − B = [4 −3 −1; 3 0 −2], so (A − B)′ = [4 3; −3 0; −1 −2].</p>
+<p>A′ − B′ = [3 4; −1 2; 0 1] − [−1 1; 2 2; 1 3] = [4 3; −3 0; −1 −2]. Equal ✔.</p>
+<p><strong>4.</strong> If A′ = [−2 3; 1 2] and B = [−1 0; 1 2], find (A + 2B)′.</p>
+<p><em>Solution.</em> A = (A′)′ = [−2 1; 3 2]. A + 2B = [−2 1; 3 2] + [−2 0; 2 4] = [−4 1; 5 6].</p>
+<pre><code>(A + 2B)′ = [ −4  5 ]
+            [  1  6 ]</code></pre>
+<p><strong>5.</strong> For the matrices A and B, verify that (AB)′ = B′A′: (i) A = [1; −4; 3], B = [−1 2 1] (ii) A = [0; 1; 2], B = [1 5 7].</p>
+<p><em>Solution.</em> (i)</p>
+<pre><code>AB = [  1 ]                [ −1   2   1 ]          (AB)′ = [ −1   4  −3 ]
+     [ −4 ] [ −1  2  1 ] = [  4  −8  −4 ]                  [  2  −8   6 ]
+     [  3 ]                [ −3   6   3 ]                  [  1  −4   3 ]
+
+B′A′ = [ −1 ]                [ −1   4  −3 ]
+       [  2 ] [ 1  −4  3 ] = [  2  −8   6 ]
+       [  1 ]                [  1  −4   3 ]</code></pre>
+<p>Equal ✔.</p>
+<p>(ii)</p>
+<pre><code>AB = [ 0 ]               [ 0   0   0 ]          (AB)′ = [ 0  1   2 ]
+     [ 1 ] [ 1  5  7 ] = [ 1   5   7 ]                  [ 0  5  10 ]
+     [ 2 ]               [ 2  10  14 ]                  [ 0  7  14 ]
+
+B′A′ = [ 1 ]               [ 0  1   2 ]
+       [ 5 ] [ 0  1  2 ] = [ 0  5  10 ]
+       [ 7 ]               [ 0  7  14 ]</code></pre>
+<p>Equal ✔.</p>
+<p><strong>6.</strong> (i) If A = [cos α  sin α; −sin α  cos α], verify that A′A = I. (ii) If A = [sin α  cos α; −cos α  sin α], verify that A′A = I.</p>
+<p><em>Solution.</em> (i)</p>
+<pre><code>A′A = [ cos α  −sin α ] [  cos α   sin α ]
+      [ sin α   cos α ] [ −sin α   cos α ]
+
+    = [ cos²α + sin²α               cos α sin α − sin α cos α ]   [ 1  0 ]
+      [ sin α cos α − cos α sin α   sin²α + cos²α             ] = [ 0  1 ] = I ✔</code></pre>
+<p>(ii)</p>
+<pre><code>A′A = [ sin α  −cos α ] [  sin α   cos α ]
+      [ cos α   sin α ] [ −cos α   sin α ]
+
+    = [ sin²α + cos²α               sin α cos α − cos α sin α ]   [ 1  0 ]
+      [ cos α sin α − sin α cos α   cos²α + sin²α             ] = [ 0  1 ] = I ✔</code></pre>
+<p><strong>7.</strong> (i) Show that A = [1 −1 5; −1 2 1; 5 1 3] is symmetric. (ii) Show that A = [0 1 −1; −1 0 1; 1 −1 0] is skew symmetric.</p>
+<p><em>Solution.</em> (i) A′ = [1 −1 5; −1 2 1; 5 1 3] = A (a₁₂ = a₂₁ = −1, a₁₃ = a₃₁ = 5, a₂₃ = a₃₂ = 1). So <strong>A is symmetric</strong>.</p>
+<p>(ii) A′ = [0 −1 1; 1 0 −1; −1 1 0] = −[0 1 −1; −1 0 1; 1 −1 0] = −A. So <strong>A is skew symmetric</strong>.</p>
+<p><strong>8.</strong> For A = [1 5; 6 7], verify that (i) A + A′ is symmetric (ii) A − A′ is skew symmetric.</p>
+<p><em>Solution.</em> A′ = [1 6; 5 7].</p>
+<p>(i) A + A′ = [2 11; 11 14]. Its transpose is [2 11; 11 14], the same matrix, so it is <strong>symmetric</strong> ✔.</p>
+<p>(ii) A − A′ = [0 −1; 1 0]. Its transpose is [0 1; −1 0] = −(A − A′), so it is <strong>skew symmetric</strong> ✔.</p>
+<p><strong>9.</strong> Find ½(A + A′) and ½(A − A′) when A = [0 a b; −a 0 c; −b −c 0].</p>
+<p><em>Solution.</em> A′ = [0 −a −b; a 0 −c; b c 0] = −A.</p>
+<p>So A + A′ = O and <strong>½(A + A′) = O</strong> (the 3 × 3 zero matrix).</p>
+<p>A − A′ = 2A, so <strong>½(A − A′) = A = [0 a b; −a 0 c; −b −c 0]</strong>. (A is itself skew symmetric.)</p>
+<p><strong>10.</strong> Express each matrix as the sum of a symmetric and a skew symmetric matrix: (i) [3 5; 1 −1] (ii) [6 −2 2; −2 3 −1; 2 −1 3] (iii) [3 3 −1; −2 −2 1; −4 −5 2] (iv) [1 5; −1 2].</p>
+<p><em>Solution.</em> Use A = P + Q with P = ½(A + A′) (symmetric) and Q = ½(A − A′) (skew symmetric).</p>
+<p>(i) A′ = [3 1; 5 −1]. A + A′ = [6 6; 6 −2], A − A′ = [0 4; −4 0].</p>
+<pre><code>P = [ 3   3 ]       Q = [  0  2 ]       A = P + Q = [ 3   3 ] + [  0  2 ]
+    [ 3  −1 ]           [ −2  0 ]                   [ 3  −1 ]   [ −2  0 ]</code></pre>
+<p>P′ = P and Q′ = −Q ✔.</p>
+<p>(ii) A′ = A, so A is already symmetric: P = A, Q = O.</p>
+<pre><code>[  6  −2   2 ]   [  6  −2   2 ]   [ 0  0  0 ]
+[ −2   3  −1 ] = [ −2   3  −1 ] + [ 0  0  0 ]
+[  2  −1   3 ]   [  2  −1   3 ]   [ 0  0  0 ]</code></pre>
+<p>(iii) A′ = [3 −2 −4; 3 −2 −5; −1 1 2].</p>
+<pre><code>A + A′ = [  6   1  −5 ]          A − A′ = [ 0   5   3 ]
+         [  1  −4  −4 ]                   [ −5  0   6 ]
+         [ −5  −4   4 ]                   [ −3 −6   0 ]
+
+P = [   3    1/2  −5/2 ]         Q = [   0    5/2   3/2 ]
+    [  1/2   −2    −2  ]             [ −5/2    0     3  ]
+    [ −5/2   −2     2  ]             [ −3/2   −3     0  ]</code></pre>
+<p>P′ = P, Q′ = −Q, and P + Q = [3 3 −1; −2 −2 1; −4 −5 2] = A ✔.</p>
+<p>(iv) A′ = [1 −1; 5 2]. A + A′ = [2 4; 4 4], A − A′ = [0 6; −6 0].</p>
+<pre><code>P = [ 1  2 ]       Q = [  0  3 ]       P + Q = [  1  5 ] = A
+    [ 2  2 ]           [ −3  0 ]               [ −1  2 ]</code></pre>
+<p><strong>11.</strong> If A and B are symmetric matrices of the same order, then AB − BA is a (A) skew symmetric matrix (B) symmetric matrix (C) zero matrix (D) identity matrix.</p>
+<p><em>Solution.</em> (AB − BA)′ = (AB)′ − (BA)′ = B′A′ − A′B′ = BA − AB = −(AB − BA). <strong>Answer: (A) skew symmetric matrix.</strong></p>
+<p><strong>12.</strong> If A = [cos α  −sin α; sin α  cos α] and A + A′ = I, then α equals (A) π/6 (B) π/3 (C) π (D) 3π/2.</p>
+<p><em>Solution.</em> A + A′ = [cos α  −sin α; sin α  cos α] + [cos α  sin α; −sin α  cos α] = [2 cos α  0; 0  2 cos α]. Setting this equal to I: 2 cos α = 1, so cos α = 1/2 and α = π/3 (among the options). <strong>Answer: (B) π/3.</strong></p>
+<h3 id="exercise-3-4">Exercise 3.4</h3>
+<p><strong>1.</strong> Matrices A and B will be inverses of each other only if (A) AB = BA (B) AB = BA = 0 (C) AB = 0, BA = I (D) AB = BA = I.</p>
+<p><em>Solution.</em> By definition, B is the inverse of A (and A of B) exactly when AB = BA = I. <strong>Answer: (D) AB = BA = I.</strong></p>
+<h3 id="miscellaneous-exercise-on-chapter-3">Miscellaneous Exercise on Chapter 3</h3>
+<p><strong>1.</strong> If A and B are symmetric matrices, prove that AB − BA is a skew symmetric matrix.</p>
+<p><em>Solution.</em> A′ = A and B′ = B. Then</p>
+<p>(AB − BA)′ = (AB)′ − (BA)′ = B′A′ − A′B′ = BA − AB = −(AB − BA).</p>
+<p>So <strong>AB − BA is skew symmetric</strong>.</p>
+<p><strong>2.</strong> Show that B′AB is symmetric or skew symmetric according as A is symmetric or skew symmetric.</p>
+<p><em>Solution.</em> Using (XYZ)′ = Z′Y′X′ and (B′)′ = B:</p>
+<p>(B′AB)′ = B′A′(B′)′ = B′A′B.</p>
+<ul><li>If A is symmetric (A′ = A): (B′AB)′ = B′AB, so <strong>B′AB is symmetric</strong>.</li><li>If A is skew symmetric (A′ = −A): (B′AB)′ = B′(−A)B = −B′AB, so <strong>B′AB is skew symmetric</strong>.</li></ul>
+<p><strong>3.</strong> Find the values of x, y and z if A = [0 2y z; x y −z; x −y z] satisfies A′A = I.</p>
+<p><em>Solution.</em></p>
+<pre><code>A′A = [ 0    x    x ] [ 0   2y    z ]
+      [ 2y   y   −y ] [ x    y   −z ]
+      [ z   −z    z ] [ x   −y    z ]
+
+    = [ 0 + x² + x²        0 + xy − xy          0 − xz + xz      ]   [ 2x²    0     0  ]
+      [ 0 + xy − xy        4y² + y² + y²        2yz − yz − yz    ] = [  0    6y²    0  ]
+      [ 0 − xz + xz        2yz − yz − yz        z² + z² + z²     ]   [  0     0   3z² ]</code></pre>
+<p>A′A = I gives 2x² = 1, 6y² = 1, 3z² = 1. So <strong>x = ±1/√2, y = ±1/√6, z = ±1/√3</strong>.</p>
+<p><strong>4.</strong> For what values of x is [1 2 1] [1 2 0; 2 0 1; 1 0 2] [0; 2; x] = O?</p>
+<p><em>Solution.</em></p>
+<p>[1 2 1] [1 2 0; 2 0 1; 1 0 2] = [1 + 4 + 1   2 + 0 + 0   0 + 2 + 2] = [6 2 4].</p>
+<p>[6 2 4] [0; 2; x] = [0 + 4 + 4x] = [4 + 4x].</p>
+<p>Setting 4 + 4x = 0: <strong>x = −1</strong>.</p>
+<p><strong>5.</strong> If A = [3 1; −1 2], show that A² − 5A + 7I = O.</p>
+<p><em>Solution.</em></p>
+<pre><code>A² = [ 9 − 1    3 + 2 ]   [  8  5 ]
+     [ −3 − 2  −1 + 4 ] = [ −5  3 ]
+
+A² − 5A + 7I = [  8  5 ] − [ 15   5 ] + [ 7  0 ]   [ 8 − 15 + 7    5 − 5      ]   [ 0  0 ]
+               [ −5  3 ]   [ −5  10 ]   [ 0  7 ] = [ −5 + 5        3 − 10 + 7 ] = [ 0  0 ]</code></pre>
+<p>So <strong>A² − 5A + 7I = O</strong> ✔.</p>
+<p><strong>6.</strong> Find x if [x −5 −1] [1 0 2; 0 2 1; 2 0 3] [x; 4; 1] = O.</p>
+<p><em>Solution.</em></p>
+<p>[x −5 −1] [1 0 2; 0 2 1; 2 0 3] = [x + 0 − 2   0 − 10 + 0   2x − 5 − 3] = [x − 2  −10  2x − 8].</p>
+<p>[x − 2  −10  2x − 8] [x; 4; 1] = [x² − 2x − 40 + 2x − 8] = [x² − 48].</p>
+<p>x² − 48 = 0 gives <strong>x = ±4√3</strong>.</p>
+<p><strong>7.</strong> A manufacturer produces three products x, y, z which he sells in two markets. Annual sales:</p>
+<div class="table"><table><thead><tr><th>Market</th><th>x</th><th>y</th><th>z</th></tr></thead><tbody><tr><td>I</td><td>10,000</td><td>2,000</td><td>18,000</td></tr><tr><td>II</td><td>6,000</td><td>20,000</td><td>8,000</td></tr></tbody></table></div>
+<p>(a) If the unit sale prices of x, y and z are ₹2.50, ₹1.50 and ₹1.00, find the total revenue in each market using matrix algebra.</p>
+<p>(b) If the unit costs of the three products are ₹2.00, ₹1.00 and 50 paise, find the gross profit.</p>
+<p><em>Solution.</em> (a)</p>
+<pre><code>[ 10000   2000  18000 ] [ 2.50 ]   [ 25000 + 3000 + 18000  ]   [ 46000 ]
+[  6000  20000   8000 ] [ 1.50 ] = [ 15000 + 30000 + 8000  ] = [ 53000 ]
+                        [ 1.00 ]</code></pre>
+<p><strong>Revenue: ₹46,000 in market I and ₹53,000 in market II.</strong></p>
+<p>(b) Cost:</p>
+<pre><code>[ 10000   2000  18000 ] [ 2.00 ]   [ 20000 + 2000 + 9000  ]   [ 31000 ]
+[  6000  20000   8000 ] [ 1.00 ] = [ 12000 + 20000 + 4000 ] = [ 36000 ]
+                        [ 0.50 ]</code></pre>
+<p>Profit = revenue − cost = [46000 − 31000; 53000 − 36000] = [15000; 17000].</p>
+<p><strong>Gross profit: ₹15,000 in market I and ₹17,000 in market II</strong> (₹32,000 in all).</p>
+<p><strong>8.</strong> Find the matrix X such that X [1 2 3; 4 5 6] = [−7 −8 −9; 2 4 6].</p>
+<p><em>Solution.</em> The given matrix is 2 × 3 and the product is 2 × 3, so X must be 2 × 2. Let X = [a b; c d]. Then</p>
+<p>X [1 2 3; 4 5 6] = [a + 4b   2a + 5b   3a + 6b; c + 4d   2c + 5d   3c + 6d].</p>
+<p>First row: a + 4b = −7, 2a + 5b = −8, 3a + 6b = −9. From the first two: 2(−7 − 4b) + 5b = −8 ⇒ −3b = 6 ⇒ b = −2, a = 1. Check the third: 3 − 12 = −9 ✔.</p>
+<p>Second row: c + 4d = 2, 2c + 5d = 4, 3c + 6d = 6. From the first two: 2(2 − 4d) + 5d = 4 ⇒ −3d = 0 ⇒ d = 0, c = 2. Check: 6 + 0 = 6 ✔.</p>
+<pre><code>X = [ 1  −2 ]
+    [ 2   0 ]</code></pre>
+<p><strong>9.</strong> If A = [α β; γ −α] is such that A² = I, then (A) 1 + α² + βγ = 0 (B) 1 − α² + βγ = 0 (C) 1 − α² − βγ = 0 (D) 1 + α² − βγ = 0.</p>
+<p><em>Solution.</em> A² = [α² + βγ   αβ − βα; γα − αγ   γβ + α²] = [α² + βγ  0; 0  α² + βγ]. A² = I gives α² + βγ = 1, that is, 1 − α² − βγ = 0. <strong>Answer: (C).</strong></p>
+<p><strong>10.</strong> If a matrix is both symmetric and skew symmetric, then it is (A) a diagonal matrix (B) a zero matrix (C) a square matrix (D) none of these.</p>
+<p><em>Solution.</em> A′ = A and A′ = −A give A = −A, so 2A = O and A = O. <strong>Answer: (B) a zero matrix.</strong></p>
+<p><strong>11.</strong> If A is a square matrix such that A² = A, then (I + A)³ − 7A equals (A) A (B) I − A (C) I (D) 3A.</p>
+<p><em>Solution.</em> I and A commute, so (I + A)³ = I + 3A + 3A² + A³. With A² = A, also A³ = A²A = AA = A. So (I + A)³ = I + 3A + 3A + A = I + 7A, and (I + A)³ − 7A = <strong>I</strong>. <strong>Answer: (C) I.</strong></p>
+<h2 id="think-deeper-short-and-long-answers">Think deeper: short and long answers</h2>
+<h3 id="short-answer-questions-3-marks-each">Short answer questions (3 marks each)</h3>
+<p><strong>Q1.</strong> If A = [2 −1; −1 2], show that A² − 4A + 3I = O, and use this to find A⁻¹.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">A² = [4 + 1  −2 − 2; −2 − 2  1 + 4] = [5 −4; −4 5].</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">A² − 4A + 3I = [5 − 8 + 3  −4 + 4; −4 + 4  5 − 8 + 3] = [0 0; 0 0] = O.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">Rewrite as 4A − A² = 3I, that is A(4I − A) = 3I, and also (4I − A)A = 3I.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">So A · (1/3)(4I − A) = (1/3)(4I − A) · A = I, giving A⁻¹ = (1/3)(4I − A) = (1/3)[2 1; 1 2].</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>Squaring, A² = [5 −4; −4 5]. Then A² − 4A + 3I = [5 − 8 + 3  −4 + 4; −4 + 4  5 − 8 + 3], which is the zero matrix, so A² − 4A + 3I = O. Rearranging, A(4I − A) = 3I, and since A commutes with I and with itself, also (4I − A)A = 3I. Dividing by 3, the matrix B = (1/3)(4I − A) satisfies AB = BA = I, so by definition it is the inverse of A. Hence A⁻¹ = (1/3)[2 1; 1 2]. Check: [2 −1; −1 2][2 1; 1 2] = [3 0; 0 3] = 3I.</p></div></div>
+<p><strong>Q2.</strong> For A = [1 1; 0 1] and B = [1 0; 1 1], show that (A + B)² ≠ A² + 2AB + B². What is the correct expansion of (A + B)²?</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">A + B = [2 1; 1 2], so (A + B)² = [4 + 1  2 + 2; 2 + 2  1 + 4] = [5 4; 4 5].</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">A² = [1 2; 0 1], B² = [1 0; 2 1], AB = [2 1; 1 1], BA = [1 1; 1 2].</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">A² + 2AB + B² = [1 + 4 + 1  2 + 2 + 0; 0 + 2 + 2  1 + 2 + 1] = [6 4; 4 4] ≠ [5 4; 4 5].</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">Correct: (A + B)² = A² + AB + BA + B² = [5 4; 4 5], which matches.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>Here A + B = [2 1; 1 2] and (A + B)² = [5 4; 4 5]. Also A² = [1 2; 0 1], B² = [1 0; 2 1], AB = [2 1; 1 1] and BA = [1 1; 1 2]. Then A² + 2AB + B² = [6 4; 4 4], which is different from [5 4; 4 5]. The reason is that AB ≠ BA: matrix multiplication is not commutative. Expanding carefully, (A + B)² = (A + B)(A + B) = A² + AB + BA + B², and this gives [1 + 2 + 1 + 1  2 + 1 + 1 + 0; 0 + 1 + 1 + 2  1 + 1 + 2 + 1] = [5 4; 4 5], as it should. The formula A² + 2AB + B² holds only when AB = BA.</p></div></div>
+<h3 id="long-answer-question-5-marks">Long answer question (5 marks)</h3>
+<p><strong>Q3.</strong> Prove that every square matrix can be written in exactly one way as the sum of a symmetric and a skew symmetric matrix. Hence express A = [4 2 −1; 3 5 7; 1 −2 1] in this form.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">Existence: A = ½(A + A′) + ½(A − A′); the first part is symmetric and the second skew symmetric (Theorem 1).</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">Uniqueness: if A = P + Q = R + S with P, R symmetric and Q, S skew, then A′ = P − Q = R − S.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">Adding gives 2P = 2R and subtracting gives 2Q = 2S, so P = R and Q = S.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">For the given A, A′ = [4 3 1; 2 5 −2; −1 7 1]; A + A′ = [8 5 0; 5 10 5; 0 5 2], A − A′ = [0 −1 −2; 1 0 9; 2 −9 0].</span></li><li class="sv-step"><span class="sv-n">5</span><span class="sv-t">P = [4 5/2 0; 5/2 5 5/2; 0 5/2 1], Q = [0 −1/2 −1; 1/2 0 9/2; 1 −9/2 0], and P + Q = A.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>Let A be any square matrix and put P = ½(A + A′) and Q = ½(A − A′). Then P + Q = A. Also P′ = ½(A′ + A) = P, so P is symmetric, and Q′ = ½(A′ − A) = −Q, so Q is skew symmetric. This shows that such a split always exists.</p><p>To show it is unique, suppose A = P + Q = R + S, where P and R are symmetric and Q and S are skew symmetric. Taking transposes, A′ = P′ + Q′ = P − Q, and similarly A′ = R − S. Adding A = P + Q and A′ = P − Q gives P = ½(A + A′); in the same way R = ½(A + A′). So P = R, and then Q = A − P = A − R = S. Hence the split is unique, and the symmetric part is always ½(A + A′) and the skew symmetric part ½(A − A′).</p><p>For A = [4 2 −1; 3 5 7; 1 −2 1], A′ = [4 3 1; 2 5 −2; −1 7 1]. So A + A′ = [8 5 0; 5 10 5; 0 5 2] and A − A′ = [0 −1 −2; 1 0 9; 2 −9 0]. Halving, P = [4 5/2 0; 5/2 5 5/2; 0 5/2 1], which equals its transpose, and Q = [0 −1/2 −1; 1/2 0 9/2; 1 −9/2 0], whose transpose is −Q (its diagonal is zero, as it must be). Adding, P + Q = [4 2 −1; 3 5 7; 1 −2 1] = A, as required.</p></div></div>
+<h2 id="practice-questions">Practice questions</h2>
+<ol><li>(1 mark) How many matrices of order 2 × 2 can be formed if each entry is 0 or 1?</li><li>(1 mark) If [x + y  4; −5  3y] = [6 4; −5 6], find x.</li><li>(1 mark) A = [aᵢⱼ] is a skew symmetric matrix of order 3 with a₁₂ = 5 and a₃₁ = −2. Write a₂₁, a₁₃ and a₂₂.</li><li>(2 marks) For A = [1 2; 3 4] and B = [0 1; 1 0], find AB and BA. Are they equal?</li><li>(2 marks) Give an example of two non-zero 2 × 2 matrices A and B with AB = O.</li><li>(2 marks) If A = [1 −1; 2 3], show that A² − 4A + 5I = O and hence find A⁻¹.</li><li>(3 marks) If A and B are symmetric matrices of the same order, show that AB + BA is symmetric.</li><li>(3 marks) Find X and Y if X + 2Y = [1 0; 2 3] and 2X − Y = [7 5; −1 1].</li><li>(5 marks) If A = [1 2 2; 2 1 2; 2 2 1], show that A² − 4A − 5I = O. Hence find A⁻¹.</li><li>(Case-based, 4 marks) A school cooperative runs two stalls at a fair. Stall I sells 50 pens, 30 notebooks and 10 bags; Stall II sells 40 pens, 50 notebooks and 20 bags. The selling prices are ₹10 per pen, ₹40 per notebook and ₹300 per bag, and the cost prices are ₹6, ₹30 and ₹250. (i) Write the sales as a 2 × 3 matrix S and the selling prices as a column matrix P; what is the order of SP? (ii) Find the revenue of each stall. (iii) Find the profit of each stall.</li></ol>
+<h3 id="answers">Answers</h3>
+<ol><li>Each of the 4 entries has 2 choices: 2⁴ = <strong>16</strong>.</li><li>3y = 6 gives y = 2, and x + y = 6 gives <strong>x = 4</strong>.</li><li>In a skew symmetric matrix aⱼᵢ = −aᵢⱼ and the diagonal is zero: <strong>a₂₁ = −5, a₁₃ = 2, a₂₂ = 0</strong>.</li><li>AB = [1(0) + 2(1)  1(1) + 2(0); 3(0) + 4(1)  3(1) + 4(0)] = [2 1; 4 3]; BA = [3 4; 1 2]. <strong>AB ≠ BA.</strong></li><li>For example A = [1 1; 1 1] and B = [1 −1; −1 1]: AB = [1 − 1  −1 + 1; 1 − 1  −1 + 1] = <strong>[0 0; 0 0]</strong>, though neither A nor B is O. (Example 15 of the book gives another pair.)</li><li>A² = [1 − 2  −1 − 3; 2 + 6  −2 + 9] = [−1 −4; 8 7]. A² − 4A + 5I = [−1 − 4 + 5  −4 + 4; 8 − 8  7 − 12 + 5] = O. Then A(4I − A) = 5I = (4I − A)A, so <strong>A⁻¹ = (1/5)(4I − A) = (1/5)[3 1; −2 1]</strong>. Check: [1 −1; 2 3][3 1; −2 1] = [5 0; 0 5].</li><li>(AB + BA)′ = (AB)′ + (BA)′ = B′A′ + A′B′ = BA + AB = AB + BA. So <strong>AB + BA is symmetric</strong>.</li><li>From the second equation, Y = 2X − [7 5; −1 1]. Substituting: X + 4X − [14 10; −2 2] = [1 0; 2 3], so 5X = [15 10; 0 5] and <strong>X = [3 2; 0 1]</strong>; then <strong>Y = [−1 −1; 1 1]</strong>. Check: X + 2Y = [3 − 2  2 − 2; 0 + 2  1 + 2] = [1 0; 2 3] ✔.</li><li>A² = [1 + 4 + 4  2 + 2 + 4  2 + 4 + 2; …] = [9 8 8; 8 9 8; 8 8 9]. 4A = [4 8 8; 8 4 8; 8 8 4], so A² − 4A = [5 0 0; 0 5 0; 0 0 5] = 5I, that is <strong>A² − 4A − 5I = O</strong>. Then A(A − 4I) = 5I = (A − 4I)A, so <strong>A⁻¹ = (1/5)(A − 4I) = (1/5)[−3 2 2; 2 −3 2; 2 2 −3]</strong>. Check: the first row of A times the first column of (A − 4I) is −3 + 4 + 4 = 5, and times the second column is 2 − 6 + 4 = 0.</li><li>(i) S = [50 30 10; 40 50 20] (2 × 3), P = [10; 40; 300] (3 × 1), so SP has <strong>order 2 × 1</strong>. (ii) SP = [500 + 1200 + 3000; 400 + 2000 + 6000] = [4700; 8400]: <strong>₹4,700 for Stall I and ₹8,400 for Stall II</strong>. (iii) Cost = S[6; 30; 250] = [300 + 900 + 2500; 240 + 1500 + 5000] = [3700; 6740]. <strong>Profit: ₹1,000 for Stall I and ₹1,660 for Stall II.</strong></li></ol>
+    </div></div>
+  </div>
+  <div class="wrap"><aside class="safe" role="note" aria-label="Important: please read"><p class="safe-h">🛡️ Please read before you study</p><ul><li><span aria-hidden="true">📘</span> For study only. These notes are prepared with the help of AI and checked, but they can still contain mistakes. Confirm important facts with your textbook, official sources and teachers. Always check the current CBSE syllabus for your session and follow your NCERT textbook and teachers.</li><li><span aria-hidden="true">🏛️</span> Aarambh is an independent, free library. It is not connected with or approved by CBSE, NCERT, UPSC, NTA, NMC, BCI, any university or any exam board.</li></ul><p class="safe-f">Found an error? <a class="lnk btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Mathematics%20%2F%20Chapter%203%20Matrices.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a> · Read the full <a href="../../../terms/">Terms of use and disclaimer</a>.</p></aside></div>
+  <div class="wrap ch-end">
+    <button class="btn ch-done" type="button" data-done data-key="c12-maths/matrices" data-subj="c12-maths" data-title="Matrices" data-sub="Class 12 Mathematics">✓ Mark this chapter as done</button>
+    <p class="ch-report">Spotted an error in this chapter? <a class="lnk btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Mathematics%20%2F%20Chapter%203%20Matrices.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a> and it will be checked and fixed.</p>
+  </div>
+  <div class="wrap"><nav class="pn" aria-label="Chapters"><a class="pn-prev" href="../../../subjects/c12-maths/inverse-trigonometric-functions/"><span>Chapter 2</span>Inverse Trigonometric Functions</a><a class="pn-next" href="../../../subjects/c12-maths/determinants/"><span>Chapter 4</span>Determinants</a></nav></div>
+</article>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p class="foot-name">Aarambh</p>
+    <p>Notes for school, UPSC, law, MBBS and personality development. Free to read, download and share for study.</p>
+    <p class="foot-links"><a href="../../../about/">About</a><a href="../../../privacy/">Privacy policy</a><a href="../../../terms/">Terms and disclaimer</a><a href="../../../feedback/">Feedback</a></p>
+    <p class="foot-small">Aarambh is an independent study resource. It is not affiliated with the Union Public Service Commission (UPSC), any government body, or any university.</p>
+    <p class="foot-small">Notes are prepared for exam revision. Check figures, dates and sections against your standard textbooks and the current syllabus before relying on them. MBBS notes are for exam study, not medical advice.</p>
+  </div>
+</footer>
+<script src="../../../assets/site.js?v=da087dc71c" defer></script>
+<script src="../../../assets/quiz.js?v=da087dc71c" defer></script>
+<script src="../../../assets/anim.js?v=da087dc71c" defer></script>
+<script src="../../../assets/level.js?v=da087dc71c" defer></script>
+<script src="../../../assets/solve.js?v=da087dc71c" defer></script>
+<script src="../../../assets/progress.js?v=da087dc71c" defer></script>
+<script src="../../../assets/ticker.js?v=da087dc71c" defer></script>
+<script src="../../../assets/mindmap.js?v=da087dc71c" defer></script>
+<script src="../../../assets/scenes.js?v=da087dc71c" defer></script>
+
+</body>
+</html>

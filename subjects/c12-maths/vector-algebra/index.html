@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-palette="saffron">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://docs.google.com; frame-src 'none'; worker-src 'self'; manifest-src 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vector Algebra · Class 12 Mathematics · Aarambh</title>
+<meta name="description" content="Scalars and vectors, magnitude and direction, position vectors, direction cosines and direction ratios, types of vectors (zero, unit, coinitial, collinear, equa">
+<link rel="canonical" href="https://dsvega899-dotcom.github.io/aarambh/subjects/c12-maths/vector-algebra/">
+<meta property="og:site_name" content="Aarambh">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Vector Algebra · Class 12 Mathematics">
+<meta property="og:description" content="Scalars and vectors, magnitude and direction, position vectors, direction cosines and direction ratios, types of vectors (zero, unit, coinitial, collinear, equa">
+<meta property="og:url" content="https://dsvega899-dotcom.github.io/aarambh/subjects/c12-maths/vector-algebra/">
+<meta property="og:image" content="https://dsvega899-dotcom.github.io/aarambh/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aarambh: free UPSC and college notes">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://dsvega899-dotcom.github.io/aarambh/assets/og.png">
+<meta name="theme-color" content="#060a14">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../../assets/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Aarambh">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="../../../assets/site.css?v=da087dc71c">
+<script src="../../../assets/boot.js?v=da087dc71c"></script>
+</head>
+<body class="is-entry is-chapter" data-root="../../../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <a class="mark" href="../../../" title="Go to the Aarambh home page" aria-label="Aarambh home"><span class="mark-glyph" aria-hidden="true">आ</span><span class="mark-name">Aarambh</span></a>
+  <nav class="topnav" aria-label="Main">
+    <button type="button" class="lvl-chip" data-open-level aria-label="Change what you are studying"><span data-lvl-label>📚 Choose level</span> ▾</button>
+    <a href="../../../departments/" data-nav="departments">Departments</a>
+    <a href="../../../boards/" data-nav="boards">🎯 Boards</a>
+    <a href="../../../pyq/" data-nav="pyq">PYQs</a>
+    <a href="../../../my-study/" data-nav="mystudy">📌 My study</a>
+    <a href="../../../search/?kind=question" data-nav="questions">Questions</a>
+    <a href="../../../quiz/" data-nav="quiz">Quiz</a>
+    <a href="../../../search/" data-nav="search">Search</a>
+    <a href="../../../feedback/" data-nav="feedback">Feedback</a>
+    <a href="../../../notices/" data-nav="notices" class="bell" aria-label="Notifications"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="bell-n" data-bell hidden></span></a>
+    <button class="install-btn" type="button" data-install hidden>Install app</button>
+  </nav>
+</header>
+<div class="ticker" data-ticker role="region" aria-label="Today's news and updates"><span class="tk-badge"><i></i>TODAY</span><div class="tk-view"><div class="tk-track" data-tk-track><a class="tk-item tk-soon" data-until="2026-12-31" href="../../../subjects/c12-maths/"><span class="tk-ico">🔜</span>Writing now: Class 12 Mathematics · 13 chapters live · new chapters every few hours</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2026-12-29" href="../../../subjects/c12-chemistry/"><span class="tk-ico">🆕</span>New: Class 12 Chemistry complete · 10 chapters, every NCERT example and exercise solved, 52 diagrams, video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-07" href="https://consortiumofnlus.ac.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CLAT 2027: UG counselling is on hold while the Delhi High Court hears result challenges · next hearing 7 January · result grievances close 24 December</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-14" href="https://upsc.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>UPSC Civil Services 2027 notification on 13 January 2027 · Prelims on 23 May 2027</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-21" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE boards from 16 Feb 2027 · Class 10: Maths 17 Feb, Science 22 Feb, Social Science 8 Mar · Class 12: Physics 16 Feb, Chemistry 27 Feb, Maths 9 Mar</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-10" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE Class 10 and 12 practical exams start 1 January 2027 in regular schools · check your date with your school</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-20" href="https://www.nta.ac.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>JEE Main 2027 Session 1 exams on 20–24 and 28 January · exam city slip expected on 30 December on the NTA site</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-10" href="https://nationallawuniversitydelhi.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>AILET 2027 results are out (17 Dec) · download your scorecard and follow admission updates on the NLU Delhi website</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-10" href="https://ugcnet.nta.nic.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>UGC NET December 2026 exams ended on 21 Dec · the provisional answer key and objection window will come on the NTA site</a><span class="tk-sep">◆</span><span class="tk-item tk-soon" data-until="2027-03-31"><span class="tk-ico">🔜</span>हिंदी संस्करण जल्द आ रहा है · Hindi version coming soon for School and UPSC</span><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-03-31" href="../../../departments/"><span class="tk-ico">🔜</span>New subjects with full chapters come every few hours on weekdays</a><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-01-31" href="../../../school/"><span class="tk-ico">🔜</span>Class 12 complete chapter-wise notes · all streams by mid-January 2027</a><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-02-15" href="../../../school/"><span class="tk-ico">🔜</span>Class 10 complete chapter-wise notes · by end of January 2027, before the boards</a><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-03-31" href="../../../departments/"><span class="tk-ico">🔜</span>Class 9 and Class 11 complete notes · by mid-February 2027 · UPSC by mid-March</a><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-04-30" href="../../../departments/"><span class="tk-ico">🔜</span>Law and MBBS complete notes · by end of April 2027 · Hindi version after that</a><span class="tk-sep">◆</span></div></div><button type="button" class="tk-x" data-tk-x aria-label="Hide the news strip for today">✕</button></div>
+<main id="main">
+<article class="entry entry--note chapter" style="--c:#3b5bdb">
+  <div class="wrap entry-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a><span>/</span><a href="../../../subjects/c12-maths/">Class 12 Mathematics</a><span>/</span><span>Chapter 10</span></nav>
+    <p class="eyebrow"><span class="kind">Chapter 10 of 13</span> · Class 12 · CBSE</p>
+    <h1>Vector Algebra</h1>
+    <p class="entry-meta"><span class="rt">76 min read</span> · Notes, diagrams and practice questions</p>
+    <div class="entry-actions">
+      <button class="btn" type="button" data-print>⬇ Download this chapter (PDF)</button>
+      <a class="btn btn--quiet" href="../../../subjects/c12-maths/all/">⬇ Whole subject (PDF)</a>
+      <button class="btn btn--quiet" type="button" data-save data-key="c12-maths/vector-algebra" data-title="Vector Algebra" data-sub="Class 12 Mathematics">☆ Save</button>
+      <button class="btn btn--quiet" type="button" data-share>Copy link</button>
+      <a class="btn btn--quiet btn--wa" href="https://wa.me/?text=Vector%20Algebra%20%28Class%2012%20Mathematics%29%3A%20free%20notes%20on%20Aarambh%20https%3A%2F%2Fdsvega899-dotcom.github.io%2Faarambh%2Fsubjects%2Fc12-maths%2Fvector-algebra%2F" target="_blank" rel="noopener noreferrer">🟢 Share on WhatsApp</a>
+      <a class="btn btn--quiet btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Mathematics%20%2F%20Chapter%2010%20Vector%20Algebra.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a>
+    </div>
+  </div>
+  <div class="wrap entry-grid">
+    <nav class="toc" aria-label="In this chapter"><p>In this chapter</p><ol><li class="toc-2"><a href="#chapter-coverage">Chapter coverage</a></li><li class="toc-2"><a href="#10-1-introduction">10.1 Introduction</a></li><li class="toc-2"><a href="#10-2-some-basic-concepts">10.2 Some Basic Concepts</a></li><li class="toc-2"><a href="#10-3-types-of-vectors">10.3 Types of Vectors</a></li><li class="toc-2"><a href="#10-4-addition-of-vectors">10.4 Addition of Vectors</a></li><li class="toc-2"><a href="#10-5-multiplication-of-a-vector-by-a-scalar">10.5 Multiplication of a Vector by a Scalar</a></li><li class="toc-2"><a href="#10-6-product-of-two-vectors">10.6 Product of Two Vectors</a></li><li class="toc-2"><a href="#summary">Summary</a></li><li class="toc-2"><a href="#historical-note">Historical Note</a></li><li class="toc-2"><a href="#key-formulas">Key formulas</a></li><li class="toc-2"><a href="#common-mistakes">Common mistakes</a></li><li class="toc-2"><a href="#ncert-exercise-solutions">NCERT exercise solutions</a></li><li class="toc-2"><a href="#think-deeper-short-and-long-answers">Think deeper: short and long answers</a></li><li class="toc-2"><a href="#practice-questions">Practice questions</a></li></ol></nav>
+    <div class="sheet"><div class="prose">
+<h2 id="chapter-coverage">Chapter coverage</h2>
+<p>Every part of the NCERT chapter (Mathematics Part II, Class 12, Chapter 10, current rationalised book), in book order:</p>
+<ul><li>✅ 10.1 Introduction · scalar quantities and vector quantities · why directed quantities need a new kind of algebra</li><li>✅ 10.2 Some Basic Concepts · directed line, directed line segment, initial and terminal points · magnitude · position vector · direction angles, direction cosines l, m, n and direction ratios a, b, c · notes (magnitude is never negative; l² + m² + n² = 1)</li><li>✅ 10.3 Types of Vectors · zero (null) vector · unit vector · coinitial vectors · collinear vectors · equal vectors · negative of a vector · free vectors · Examples 1–3 · Exercise 10.1</li><li>✅ 10.4 Addition of Vectors · triangle law · parallelogram law · AB⃗ + BC⃗ + CA⃗ = 0⃗ · subtraction · Property 1 (commutative) · Property 2 (associative) · additive identity and additive inverse</li><li>✅ 10.5 Multiplication of a Vector by a Scalar · λa⃗, negative, unit vector a⃗/|a⃗| · 10.5.1 Components of a vector (î, ĵ, k̂; scalar and vector components; magnitude; sum, difference, equality, scalar multiple; distributive laws; collinearity test; direction cosines from components) · Examples 4–9 · 10.5.2 Vector joining two points · Example 10 · 10.5.3 Section formula (internal and external division, midpoint) · Examples 11–12 · Exercise 10.2</li><li>✅ 10.6 Product of Two Vectors · 10.6.1 Scalar (or dot) product: definition, Observations 1–7, Property 1 (distributive), Property 2, dot product in components · 10.6.2 Projection of a vector on a line · Examples 13–21 (including the Cauchy–Schwarz and triangle inequalities) · Exercise 10.3 · 10.6.3 Vector (or cross) product: right-handed system, definition, observations, area of triangle and parallelogram, Property 3 (distributive), Property 4, determinant form · Examples 22–25 · Exercise 10.4</li><li>✅ Miscellaneous Examples 26–30</li><li>✅ Summary and Historical Note</li><li>✅ All NCERT exercise questions solved (Exercise 10.1, 10.2, 10.3, 10.4 and Miscellaneous Exercise on Chapter 10)</li></ul>
+<blockquote><p><strong>CBSE 2026-27:</strong> This chapter is part of <strong>Unit IV Vectors and Three-Dimensional Geometry</strong> (<strong>14 marks</strong> for the whole unit, shared with Chapter 11). The syllabus covers: vectors and scalars, magnitude and direction of a vector; direction cosines and direction ratios of a vector; types of vectors (equal, unit, zero, parallel and collinear vectors); position vector of a point, negative of a vector, components of a vector, addition of vectors, multiplication of a vector by a scalar; the position vector of a point dividing a line segment in a given ratio; and the definition, geometrical interpretation, properties and application of the <strong>scalar (dot) product</strong> and the <strong>vector (cross) product</strong>. The scalar triple product is <strong>not</strong> in the syllabus. The whole of the current NCERT chapter is examinable.</p></blockquote>
+<h2 id="10-1-introduction">10.1 Introduction</h2>
+<p>In everyday life we measure many things with a single number: the height of a building (25 m), the mass of a bag (5 kg), a temperature (30 °C), a time interval (10 s). Once the unit is fixed, one real number says everything about such a quantity. These are called <strong>scalars</strong>.</p>
+<p>Other quantities need <strong>a direction as well as a size</strong>. If you are told that a force of 10 newtons acts on a box, you still cannot say what will happen until you know which way it pushes. Likewise a velocity of 20 m/s towards the north is different from 20 m/s towards the east. Quantities of this kind — force, displacement, velocity, acceleration, momentum, weight — are called <strong>vectors</strong>.</p>
+<div class="table"><table><thead><tr><th>Scalar quantity</th><th>Vector quantity</th></tr></thead><tbody><tr><td>has only magnitude (a number with a unit)</td><td>has magnitude <strong>and</strong> direction</td></tr><tr><td>length, mass, time, speed, distance, temperature, work, energy, density, volume</td><td>displacement, velocity, acceleration, force, weight, momentum</td></tr></tbody></table></div>
+<p>Because vectors carry direction, they cannot be added like ordinary numbers: walking 3 km east and then 4 km north does <strong>not</strong> leave you 7 km from where you started (you end up 5 km away). This chapter builds the rules — the <strong>algebra of vectors</strong> — for adding vectors, multiplying them by numbers and multiplying two vectors together. These ideas are used throughout physics and engineering and will be used again in Chapter 11 for lines in space.</p>
+<h2 id="10-2-some-basic-concepts">10.2 Some Basic Concepts</h2>
+<p><strong>Directed line segment.</strong> Take a line l in a plane or in space. Choosing one of the two ways of travelling along it makes it a <strong>directed line</strong>. A piece of a directed line, with a definite starting point A and finishing point B, is a <strong>directed line segment</strong>. It has</p>
+<ul><li>a <strong>length</strong> (how long the segment is), and</li><li>a <strong>direction</strong> (from A towards B).</li></ul>
+<p><strong>Vector.</strong> A directed line segment is called a <strong>vector</strong>. The vector from A to B is written AB⃗ (or in bold type <strong>AB</strong>). It is also named by a single letter, such as a⃗, b⃗, c⃗.</p>
+<ul><li>A is the <strong>initial point</strong> (tail) and B is the <strong>terminal point</strong> (head).</li><li>The length of the segment is the <strong>magnitude</strong> (or length) of the vector, written |AB⃗| or |a⃗| or simply a.</li></ul>
+<blockquote><p><strong>Note:</strong> A length can never be negative, so |a⃗| ≥ 0 always. A statement like |a⃗| &lt; 0 has no meaning.</p></blockquote>
+<p><strong>Position vector.</strong> Fix the origin O(0, 0, 0) of a three-dimensional coordinate system. For any point P(x, y, z), the vector OP⃗ (starting at the origin and ending at P) is called the <strong>position vector of P with respect to O</strong>. Using the distance formula (Class XI),</p>
+<p><strong>|OP⃗| = √(x² + y² + z²)</strong></p>
+<p>In practice, the position vectors of points A, B, C, … are usually written a⃗, b⃗, c⃗, ….</p>
+<p><strong>Direction cosines.</strong> Let r⃗ = OP⃗ be the position vector of P(x, y, z), with |r⃗| = r. Let OP⃗ make angles α, β and γ with the positive directions of the x-, y- and z-axes respectively. These are the <strong>direction angles</strong> of r⃗, and their cosines</p>
+<p><strong>l = cos α, m = cos β, n = cos γ</strong></p>
+<p>are the <strong>direction cosines</strong> of r⃗. Each direction angle lies between 0 and π.</p>
+<p>Drop a perpendicular from P to the x-axis at A. Triangle OAP is right-angled at A, with OA = x and OP = r, so cos α = x/r. In the same way cos β = y/r and cos γ = z/r. Hence</p>
+<p><strong>x = l r, y = m r, z = n r</strong></p>
+<p>So the coordinates of P are its direction cosines multiplied by its distance from O.</p>
+<p><strong>Direction ratios.</strong> The numbers l r, m r, n r — or any three numbers a, b, c <strong>proportional</strong> to l, m, n — are called <strong>direction ratios</strong> of the vector. If a, b, c are direction ratios, then l = a/r, m = b/r, n = c/r for some positive r, and in fact r = √(a² + b² + c²) when we take a, b, c = x, y, z.</p>
+<blockquote><p><strong>Note:</strong> For direction cosines, l² + m² + n² = 1 always (because x² + y² + z² = r²). For direction ratios, a² + b² + c² is in general <strong>not</strong> 1. A vector has only one set of direction cosines, but infinitely many sets of direction ratios (any positive multiple of one set is another set).</p></blockquote>
+<h2 id="10-3-types-of-vectors">10.3 Types of Vectors</h2>
+<p><strong>Zero vector.</strong> A vector whose initial and terminal points coincide, such as AA⃗ or BB⃗, is the <strong>zero vector</strong> (or null vector), written 0⃗. Its magnitude is 0, and it has no definite direction — we may think of it as having any direction we like.</p>
+<p><strong>Unit vector.</strong> A vector of magnitude 1 is a <strong>unit vector</strong>. The unit vector in the direction of a⃗ is written â.</p>
+<p><strong>Coinitial vectors.</strong> Two or more vectors with the <strong>same initial point</strong> are coinitial.</p>
+<p><strong>Collinear vectors.</strong> Two or more vectors are collinear if they are <strong>parallel to the same line</strong>, whatever their magnitudes and whichever way they point along it. (So parallel vectors and collinear vectors are the same idea.)</p>
+<p><strong>Equal vectors.</strong> a⃗ and b⃗ are <strong>equal</strong>, written a⃗ = b⃗, if they have the <strong>same magnitude and the same direction</strong>, whatever their initial points.</p>
+<p><strong>Negative of a vector.</strong> The vector with the same magnitude as a given vector but the <strong>opposite direction</strong> is its negative. For example BA⃗ = −AB⃗.</p>
+<p><strong>Free vectors.</strong> The vectors in this chapter may be moved parallel to themselves without changing their magnitude or direction; such vectors are <strong>free vectors</strong>. This is why two equal vectors can start from different points: the starting point does not matter, only the length and the direction.</p>
+<p><strong>Example 1.</strong> Represent graphically a displacement of 40 km, 30° west of south.</p>
+<p><em>Solution.</em> Draw the four compass directions from a point O. &quot;30° west of south&quot; means: face south, then turn 30° towards the west. Choose a scale, say 1 cm = 10 km, and draw OP of length 4 cm making an angle of 30° with OS (the south direction), on the west side of it. The arrow OP⃗ represents the displacement: |OP⃗| = 40 km, direction 30° west of south.</p>
+<p><strong>Example 2.</strong> Classify each measure as a scalar or a vector.</p>
+<p>(i) 5 seconds (ii) 1000 cm³ (iii) 10 newton (iv) 30 km/hr (v) 10 g/cm³ (vi) 20 m/s towards north</p>
+<p><em>Solution.</em></p>
+<p>(i) 5 s is a time: <strong>scalar</strong>.</p>
+<p>(ii) 1000 cm³ is a volume: <strong>scalar</strong>.</p>
+<p>(iii) 10 N is a force: <strong>vector</strong>.</p>
+<p>(iv) 30 km/hr is a speed (no direction is given): <strong>scalar</strong>.</p>
+<p>(v) 10 g/cm³ is a density: <strong>scalar</strong>.</p>
+<p>(vi) 20 m/s towards the north is a velocity: <strong>vector</strong>.</p>
+<p><strong>Example 3.</strong> In the figure below, which vectors are (i) collinear, (ii) equal, (iii) coinitial?</p>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-maths/ch10-example3-vectors.svg" alt="Four vectors: b⃗, c⃗ and d⃗ start at the same point O; c⃗ and d⃗ lie on one line in opposite directions; a⃗ is drawn elsewhere, parallel to c⃗, with the same length and direction" loading="lazy"><figcaption>Four vectors: b⃗, c⃗ and d⃗ start at the same point O; c⃗ and d⃗ lie on one line in opposite directions; a⃗ is drawn elsewhere, parallel to c⃗, with the same length and direction</figcaption></figure>
+<p><em>Solution.</em></p>
+<p>(i) a⃗, c⃗ and d⃗ are all parallel to one line, so they are <strong>collinear</strong>.</p>
+<p>(ii) a⃗ and c⃗ have the same length and the same direction, so <strong>a⃗ = c⃗</strong> (equal vectors).</p>
+<p>(iii) b⃗, c⃗ and d⃗ all start at O, so they are <strong>coinitial</strong>.</p>
+<h2 id="10-4-addition-of-vectors">10.4 Addition of Vectors</h2>
+<p><strong>Displacement idea.</strong> Suppose a girl walks from A to B and then from B to C. Her net displacement is from A to C. So we define</p>
+<p><strong>AB⃗ + BC⃗ = AC⃗</strong></p>
+<p>This is the <strong>triangle law of vector addition</strong>. In general, to add a⃗ and b⃗: place the tail of b⃗ at the head of a⃗ (moving b⃗ parallel to itself if necessary). The vector from the tail of a⃗ to the head of b⃗ is a⃗ + b⃗. The three vectors form the sides of a triangle.</p>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-maths/ch10-triangle-parallelogram-law.svg" alt="Left: the triangle law, AB⃗ = a⃗ followed by BC⃗ = b⃗ gives AC⃗ = a⃗ + b⃗. Right: the parallelogram law, OA⃗ = a⃗ and OC⃗ = b⃗ from one point give the diagonal OB⃗ = a⃗ + b⃗" loading="lazy"><figcaption>Left: the triangle law, AB⃗ = a⃗ followed by BC⃗ = b⃗ gives AC⃗ = a⃗ + b⃗. Right: the parallelogram law, OA⃗ = a⃗ and OC⃗ = b⃗ from one point give the diagonal OB⃗ = a⃗ + b⃗</figcaption></figure>
+<p><strong>Going round a triangle.</strong> In △ABC, AB⃗ + BC⃗ = AC⃗, and AC⃗ = −CA⃗. So</p>
+<p><strong>AB⃗ + BC⃗ + CA⃗ = AA⃗ = 0⃗</strong></p>
+<p>That is, the sum of the vectors along the three sides of a triangle, taken in order, is the zero vector.</p>
+<p><strong>Subtraction.</strong> a⃗ − b⃗ means a⃗ + (−b⃗). In the triangle law picture, replacing BC⃗ by BC&#x27;⃗ = −BC⃗ (same length, opposite direction) gives AC&#x27;⃗ = AB⃗ + BC&#x27;⃗ = AB⃗ − BC⃗.</p>
+<p><strong>Parallelogram law.</strong> If a⃗ and b⃗ are drawn from the same point O as two adjacent sides OA and OC of a parallelogram OABC, then the diagonal OB⃗ through O represents a⃗ + b⃗. This agrees with the triangle law: in the parallelogram AB⃗ = OC⃗ = b⃗, so OA⃗ + AB⃗ = OB⃗ gives a⃗ + b⃗ = OB⃗. The two laws are therefore equivalent.</p>
+<p><strong>Properties of vector addition</strong></p>
+<p><strong>Property 1 (commutative).</strong> For any vectors a⃗ and b⃗, <strong>a⃗ + b⃗ = b⃗ + a⃗</strong>.</p>
+<p><em>Proof.</em> In the parallelogram ABCD, let AB⃗ = a⃗ and BC⃗ = b⃗. Opposite sides of a parallelogram are equal and parallel, so DC⃗ = a⃗ and AD⃗ = b⃗. In △ABC, AB⃗ + BC⃗ = AC⃗, so a⃗ + b⃗ = AC⃗. In △ADC, AD⃗ + DC⃗ = AC⃗, so b⃗ + a⃗ = AC⃗. Hence a⃗ + b⃗ = b⃗ + a⃗.</p>
+<p><strong>Property 2 (associative).</strong> For any vectors a⃗, b⃗, c⃗, <strong>(a⃗ + b⃗) + c⃗ = a⃗ + (b⃗ + c⃗)</strong>.</p>
+<p><em>Proof.</em> Draw PQ⃗ = a⃗, QR⃗ = b⃗ and RS⃗ = c⃗ head to tail. Then a⃗ + b⃗ = PQ⃗ + QR⃗ = PR⃗ and b⃗ + c⃗ = QR⃗ + RS⃗ = QS⃗. Now (a⃗ + b⃗) + c⃗ = PR⃗ + RS⃗ = PS⃗, and a⃗ + (b⃗ + c⃗) = PQ⃗ + QS⃗ = PS⃗. Both equal PS⃗.</p>
+<blockquote><p><strong>Remark:</strong> Because of the associative law, we can write a⃗ + b⃗ + c⃗ without brackets.</p></blockquote>
+<p><strong>Additive identity and inverse.</strong> For every vector a⃗,</p>
+<ul><li>a⃗ + 0⃗ = 0⃗ + a⃗ = a⃗, so <strong>0⃗ is the additive identity</strong>;</li><li>a⃗ + (−a⃗) = (−a⃗) + a⃗ = 0⃗, so <strong>−a⃗ is the additive inverse</strong> of a⃗.</li></ul>
+<h2 id="10-5-multiplication-of-a-vector-by-a-scalar">10.5 Multiplication of a Vector by a Scalar</h2>
+<p>Let a⃗ be a vector and λ a real number (a scalar). The product <strong>λa⃗</strong> is a vector that is <strong>collinear with a⃗</strong> and has</p>
+<ul><li>magnitude <strong>|λa⃗| = |λ| |a⃗|</strong>;</li><li>the <strong>same direction</strong> as a⃗ if λ &gt; 0, and the <strong>opposite direction</strong> if λ &lt; 0.</li></ul>
+<p>If λ = 0 then λa⃗ = 0⃗. Also, if a⃗ = 0⃗ then λa⃗ = 0⃗ for every λ.</p>
+<p><strong>Geometrical meaning.</strong> Multiplying by λ stretches the vector (if |λ| &gt; 1), shrinks it (if |λ| &lt; 1) and reverses it (if λ &lt; 0). For instance 2a⃗ is twice as long as a⃗ in the same direction, and −½a⃗ is half as long in the opposite direction.</p>
+<p><strong>Negative.</strong> Taking λ = −1 gives (−1)a⃗ = −a⃗, the negative of a⃗, and a⃗ + (−a⃗) = 0⃗.</p>
+<p><strong>Unit vector along a⃗.</strong> If a⃗ ≠ 0⃗ and λ = 1/|a⃗|, then |λa⃗| = (1/|a⃗|)|a⃗| = 1. So</p>
+<p><strong>â = a⃗ / |a⃗|</strong></p>
+<p>is the unit vector in the direction of a⃗. A vector of magnitude k in the direction of a⃗ is k â.</p>
+<h3 id="10-5-1-components-of-a-vector">10.5.1 Components of a vector</h3>
+<p><strong>Unit vectors along the axes.</strong> Let A(1, 0, 0), B(0, 1, 0) and C(0, 0, 1) lie on the x-, y- and z-axes. Then |OA⃗| = |OB⃗| = |OC⃗| = 1, and these unit vectors are named</p>
+<p><strong>î = OA⃗, ĵ = OB⃗, k̂ = OC⃗</strong></p>
+<p><strong>Component form.</strong> Let P(x, y, z) have position vector r⃗ = OP⃗. Drop a perpendicular PQ to the xy-plane, so Q is (x, y, 0). Going from O to Q along the x- and y-directions gives OQ⃗ = xî + yĵ, and QP⃗ = zk̂. So</p>
+<p><strong>r⃗ = OP⃗ = xî + yĵ + zk̂</strong></p>
+<p>This is the <strong>component form</strong> of r⃗.</p>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-maths/ch10-components-3d.svg" alt="A point P(x, y, z) in space: going x units along OX, y units parallel to OY and z units parallel to OZ reaches P, so OP⃗ = xî + yĵ + zk̂" loading="lazy"><figcaption>A point P(x, y, z) in space: going x units along OX, y units parallel to OY and z units parallel to OZ reaches P, so OP⃗ = xî + yĵ + zk̂</figcaption></figure>
+<ul><li>x, y, z are the <strong>scalar components</strong> of r⃗.</li><li>xî, yĵ, zk̂ are the <strong>vector components</strong> of r⃗ along the axes.</li><li>Some books call x, y, z the rectangular components.</li></ul>
+<p><strong>Magnitude.</strong> By Pythagoras&#x27; theorem twice, OQ² = x² + y² and OP² = OQ² + z², so</p>
+<p><strong>|r⃗| = |xî + yĵ + zk̂| = √(x² + y² + z²)</strong></p>
+<p><strong>Operations in components.</strong> Let a⃗ = a₁î + a₂ĵ + a₃k̂ and b⃗ = b₁î + b₂ĵ + b₃k̂. Then:</p>
+<ul><li><strong>Sum:</strong> a⃗ + b⃗ = (a₁ + b₁)î + (a₂ + b₂)ĵ + (a₃ + b₃)k̂</li><li><strong>Difference:</strong> a⃗ − b⃗ = (a₁ − b₁)î + (a₂ − b₂)ĵ + (a₃ − b₃)k̂</li><li><strong>Equality:</strong> a⃗ = b⃗ if and only if a₁ = b₁, a₂ = b₂ and a₃ = b₃</li><li><strong>Scalar multiple:</strong> λa⃗ = (λa₁)î + (λa₂)ĵ + (λa₃)k̂</li></ul>
+<p><strong>Distributive laws.</strong> For vectors a⃗, b⃗ and scalars k, m:</p>
+<p>(i) ka⃗ + ma⃗ = (k + m)a⃗</p>
+<p>(ii) k(ma⃗) = (km)a⃗</p>
+<p>(iii) k(a⃗ + b⃗) = ka⃗ + kb⃗</p>
+<p>Each follows by applying the component rules above.</p>
+<p><strong>Collinearity test.</strong> If b⃗ = λa⃗ for some scalar λ, then b₁î + b₂ĵ + b₃k̂ = λa₁î + λa₂ĵ + λa₃k̂, so b₁ = λa₁, b₂ = λa₂, b₃ = λa₃, that is</p>
+<p><strong>b₁/a₁ = b₂/a₂ = b₃/a₃ = λ</strong></p>
+<blockquote><p><strong>Remark:</strong> Two non-zero vectors a⃗ and b⃗ are <strong>collinear if and only if</strong> b⃗ = λa⃗ for some non-zero scalar λ, that is, if and only if their corresponding components are proportional.</p></blockquote>
+<p><strong>Direction cosines and direction ratios from components.</strong> For a⃗ = a₁î + a₂ĵ + a₃k̂:</p>
+<ul><li>a₁, a₂, a₃ are <strong>direction ratios</strong> of a⃗;</li><li>its <strong>direction cosines</strong> are l = a₁/|a⃗|, m = a₂/|a⃗|, n = a₃/|a⃗|;</li><li>the unit vector along a⃗ is â = lî + mĵ + nk̂, so lî + mĵ + nk̂ is a unit vector whenever l, m, n are direction cosines.</li></ul>
+<p><strong>Example 4.</strong> Find x, y and z so that a⃗ = xî + 2ĵ + zk̂ and b⃗ = 2î + yĵ + k̂ are equal.</p>
+<p><em>Solution.</em> Equal vectors have equal components: <strong>x = 2, y = 2, z = 1</strong>.</p>
+<p><strong>Example 5.</strong> Let a⃗ = î + 2ĵ and b⃗ = 2î + ĵ. Is |a⃗| = |b⃗|? Are a⃗ and b⃗ equal?</p>
+<p><em>Solution.</em> |a⃗| = √(1 + 4) = √5 and |b⃗| = √(4 + 1) = √5, so <strong>|a⃗| = |b⃗|</strong>. But the î-components (1 and 2) differ, so <strong>a⃗ ≠ b⃗</strong>. Equal magnitude does not mean equal vectors.</p>
+<p><strong>Example 6.</strong> Find the unit vector in the direction of a⃗ = 2î + 3ĵ + k̂.</p>
+<p><em>Solution.</em> |a⃗| = √(4 + 9 + 1) = √14. So â = a⃗/|a⃗| = <strong>(2/√14)î + (3/√14)ĵ + (1/√14)k̂</strong>.</p>
+<p><strong>Example 7.</strong> Find a vector of magnitude 7 units in the direction of a⃗ = î − 2ĵ.</p>
+<p><em>Solution.</em> |a⃗| = √(1 + 4) = √5, so â = (1/√5)î − (2/√5)ĵ. The required vector is 7â = <strong>(7/√5)î − (14/√5)ĵ</strong>.</p>
+<p><strong>Example 8.</strong> Find the unit vector in the direction of the sum of a⃗ = 2î + 2ĵ − 5k̂ and b⃗ = 2î + ĵ + 3k̂.</p>
+<p><em>Solution.</em> c⃗ = a⃗ + b⃗ = 4î + 3ĵ − 2k̂, and |c⃗| = √(16 + 9 + 4) = √29. So ĉ = <strong>(1/√29)(4î + 3ĵ − 2k̂)</strong> = (4/√29)î + (3/√29)ĵ − (2/√29)k̂.</p>
+<p><strong>Example 9.</strong> Write the direction ratios of a⃗ = î + ĵ − 2k̂ and hence find its direction cosines.</p>
+<p><em>Solution.</em> The direction ratios are the components: <strong>1, 1, −2</strong>. |a⃗| = √(1 + 1 + 4) = √6, so the direction cosines are <strong>1/√6, 1/√6, −2/√6</strong>.</p>
+<h3 id="10-5-2-vector-joining-two-points">10.5.2 Vector joining two points</h3>
+<p>Let P₁(x₁, y₁, z₁) and P₂(x₂, y₂, z₂) be two points. By the triangle law, OP₁⃗ + P₁P₂⃗ = OP₂⃗, so</p>
+<p>P₁P₂⃗ = OP₂⃗ − OP₁⃗ = (x₂î + y₂ĵ + z₂k̂) − (x₁î + y₁ĵ + z₁k̂)</p>
+<p><strong>P₁P₂⃗ = (x₂ − x₁)î + (y₂ − y₁)ĵ + (z₂ − z₁)k̂</strong></p>
+<p>In words: <strong>vector AB⃗ = (position vector of B) − (position vector of A)</strong>, &quot;head minus tail&quot;. Its magnitude is</p>
+<p>|P₁P₂⃗| = √((x₂ − x₁)² + (y₂ − y₁)² + (z₂ − z₁)²), which is the distance formula.</p>
+<p><strong>Example 10.</strong> Find the vector joining P(2, 3, 0) and Q(−1, −2, −4), directed from P to Q.</p>
+<p><em>Solution.</em> PQ⃗ = (−1 − 2)î + (−2 − 3)ĵ + (−4 − 0)k̂ = <strong>−3î − 5ĵ − 4k̂</strong>.</p>
+<h3 id="10-5-3-section-formula">10.5.3 Section formula</h3>
+<p>Let A and B have position vectors a⃗ = OA⃗ and b⃗ = OB⃗.</p>
+<p><strong>Internal division.</strong> Let R lie on the segment AB with AR : RB = m : n, that is, n·AR⃗ = m·RB⃗ (the two vectors point the same way). Let r⃗ = OR⃗. Then AR⃗ = r⃗ − a⃗ and RB⃗ = b⃗ − r⃗, so</p>
+<p>n(r⃗ − a⃗) = m(b⃗ − r⃗)</p>
+<p>(m + n)r⃗ = mb⃗ + na⃗</p>
+<p><strong>r⃗ = (mb⃗ + na⃗)/(m + n)</strong></p>
+<p><strong>External division.</strong> If R lies on AB produced with AR : RB = m : n (R outside the segment, m ≠ n), then AR⃗ and RB⃗ point opposite ways, so n·AR⃗ = −m·RB⃗. That is, n(r⃗ − a⃗) = −m(b⃗ − r⃗), so (m − n)r⃗ = mb⃗ − na⃗ and</p>
+<p><strong>r⃗ = (mb⃗ − na⃗)/(m − n)</strong></p>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-maths/ch10-section-formula.svg" alt="Section formula. Left: R divides AB internally in the ratio m : n and r⃗ = (mb⃗ + na⃗)/(m + n). Right: R lies on AB produced and divides it externally, r⃗ = (mb⃗ − na⃗)/(m − n)" loading="lazy"><figcaption>Section formula. Left: R divides AB internally in the ratio m : n and r⃗ = (mb⃗ + na⃗)/(m + n). Right: R lies on AB produced and divides it externally, r⃗ = (mb⃗ − na⃗)/(m − n)</figcaption></figure>
+<p><strong>Midpoint.</strong> Taking m = n = 1 in the internal formula, the midpoint of AB has position vector</p>
+<p><strong>r⃗ = (a⃗ + b⃗)/2</strong></p>
+<blockquote><p><strong>Memory aid:</strong> &quot;m goes with b⃗, n goes with a⃗&quot; — each ratio number multiplies the position vector of the <strong>far</strong> end.</p></blockquote>
+<p><strong>Example 11.</strong> P and Q have position vectors OP⃗ = 3a⃗ − 2b⃗ and OQ⃗ = a⃗ + b⃗. Find the position vector of the point R dividing PQ in the ratio 2 : 1 (i) internally (ii) externally.</p>
+<p><em>Solution.</em> Here m = 2, n = 1, the first point is P and the second is Q.</p>
+<p>(i) r⃗ = (2(a⃗ + b⃗) + 1(3a⃗ − 2b⃗))/(2 + 1) = (2a⃗ + 2b⃗ + 3a⃗ − 2b⃗)/3 = <strong>5a⃗/3</strong>.</p>
+<p>(ii) r⃗ = (2(a⃗ + b⃗) − 1(3a⃗ − 2b⃗))/(2 − 1) = 2a⃗ + 2b⃗ − 3a⃗ + 2b⃗ = <strong>4b⃗ − a⃗</strong>.</p>
+<p><strong>Example 12.</strong> Show that A(2î − ĵ + k̂), B(î − 3ĵ − 5k̂) and C(3î − 4ĵ − 4k̂) are the vertices of a right-angled triangle.</p>
+<p><em>Solution.</em></p>
+<p>AB⃗ = (1 − 2)î + (−3 + 1)ĵ + (−5 − 1)k̂ = −î − 2ĵ − 6k̂, so |AB⃗|² = 1 + 4 + 36 = 41.</p>
+<p>BC⃗ = (3 − 1)î + (−4 + 3)ĵ + (−4 + 5)k̂ = 2î − ĵ + k̂, so |BC⃗|² = 4 + 1 + 1 = 6.</p>
+<p>CA⃗ = (2 − 3)î + (−1 + 4)ĵ + (1 + 4)k̂ = −î + 3ĵ + 5k̂, so |CA⃗|² = 1 + 9 + 25 = 35.</p>
+<p>Also AB⃗ + BC⃗ + CA⃗ = 0⃗, so the three points really form a triangle (none of the three vectors is zero and they are not all along one line: AB⃗ is not a multiple of BC⃗). Since <strong>|AB⃗|² = 41 = 6 + 35 = |BC⃗|² + |CA⃗|²</strong>, the triangle is <strong>right-angled at C</strong> (by the converse of Pythagoras&#x27; theorem).</p>
+<h2 id="10-6-product-of-two-vectors">10.6 Product of Two Vectors</h2>
+<p>So far we have added vectors and multiplied them by numbers. There are two useful ways to multiply two vectors: the <strong>scalar (dot) product</strong>, whose answer is a number, and the <strong>vector (cross) product</strong>, whose answer is a vector. (Physics uses both: work = force · displacement is a dot product; torque = r⃗ × F⃗ is a cross product.)</p>
+<h3 id="10-6-1-scalar-or-dot-product-of-two-vectors">10.6.1 Scalar (or dot) product of two vectors</h3>
+<p><strong>Definition.</strong> The scalar product of two non-zero vectors a⃗ and b⃗ is</p>
+<p><strong>a⃗ · b⃗ = |a⃗| |b⃗| cos θ</strong></p>
+<p>where θ (0 ≤ θ ≤ π) is the angle between a⃗ and b⃗ (drawn from a common point). If a⃗ = 0⃗ or b⃗ = 0⃗, θ is not defined and we put a⃗ · b⃗ = 0.</p>
+<p><strong>Observations</strong></p>
+<ol><li>a⃗ · b⃗ is a <strong>real number</strong> (a scalar).</li><li>For non-zero a⃗ and b⃗, <strong>a⃗ · b⃗ = 0 if and only if a⃗ ⊥ b⃗</strong> (because cos θ = 0 exactly when θ = π/2).</li><li>If θ = 0, then a⃗ · b⃗ = |a⃗||b⃗|. In particular <strong>a⃗ · a⃗ = |a⃗|²</strong>, since the angle between a⃗ and itself is 0.</li><li>If θ = π, then a⃗ · b⃗ = −|a⃗||b⃗|. In particular a⃗ · (−a⃗) = −|a⃗|².</li><li>For the axis unit vectors (mutually perpendicular): <strong>î · î = ĵ · ĵ = k̂ · k̂ = 1</strong> and <strong>î · ĵ = ĵ · k̂ = k̂ · î = 0</strong>.</li><li>The angle between two non-zero vectors: <strong>cos θ = (a⃗ · b⃗)/(|a⃗||b⃗|)</strong>, that is θ = cos⁻¹((a⃗ · b⃗)/(|a⃗||b⃗|)).</li><li>The scalar product is <strong>commutative</strong>: a⃗ · b⃗ = b⃗ · a⃗ (both equal |a⃗||b⃗| cos θ).</li></ol>
+<p>Two more properties are needed for calculation (we state them; they can be proved using projections):</p>
+<p><strong>Property 1 (distributive law).</strong> a⃗ · (b⃗ + c⃗) = a⃗ · b⃗ + a⃗ · c⃗.</p>
+<p><strong>Property 2.</strong> For any scalar λ, (λa⃗) · b⃗ = λ(a⃗ · b⃗) = a⃗ · (λb⃗).</p>
+<p><strong>Dot product in components.</strong> Let a⃗ = a₁î + a₂ĵ + a₃k̂ and b⃗ = b₁î + b₂ĵ + b₃k̂. Expanding with Properties 1 and 2,</p>
+<p>a⃗ · b⃗ = a₁b₁(î · î) + a₁b₂(î · ĵ) + a₁b₃(î · k̂) + a₂b₁(ĵ · î) + a₂b₂(ĵ · ĵ) + a₂b₃(ĵ · k̂) + a₃b₁(k̂ · î) + a₃b₂(k̂ · ĵ) + a₃b₃(k̂ · k̂)</p>
+<p>Using Observation 5, every mixed product vanishes and the squares give 1:</p>
+<p><strong>a⃗ · b⃗ = a₁b₁ + a₂b₂ + a₃b₃</strong></p>
+<p>Multiply matching components and add. Combining with Observation 6,</p>
+<p><strong>cos θ = (a₁b₁ + a₂b₂ + a₃b₃) / (√(a₁² + a₂² + a₃²) √(b₁² + b₂² + b₃²))</strong></p>
+<h3 id="10-6-2-projection-of-a-vector-on-a-line">10.6.2 Projection of a vector on a line</h3>
+<p>Let AB⃗ = a⃗ make an angle θ with a directed line l. Drop a perpendicular from B to l, meeting it at C. The vector <strong>AC⃗</strong> is called the <strong>projection vector</strong> of a⃗ on l, and its signed length <strong>|a⃗| cos θ</strong> is the (scalar) <strong>projection</strong> of a⃗ on l.</p>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-maths/ch10-projection.svg" alt="Projection: AB⃗ = a⃗ makes angle θ with the line l; BC is perpendicular to l, AC⃗ is the projection vector and its signed length is |a⃗| cos θ = a⃗ · p̂" loading="lazy"><figcaption>Projection: AB⃗ = a⃗ makes angle θ with the line l; BC is perpendicular to l, AC⃗ is the projection vector and its signed length is |a⃗| cos θ = a⃗ · p̂</figcaption></figure>
+<p><strong>Observations</strong></p>
+<ol><li>If p̂ is the unit vector along l, the projection of a⃗ on l is <strong>a⃗ · p̂</strong> (= |a⃗|·1·cos θ).</li><li>The projection of a⃗ on another vector b⃗ is a⃗ · b̂, that is</li></ol>
+<p><strong>projection of a⃗ on b⃗ = (a⃗ · b⃗)/|b⃗|</strong></p>
+<p>and the projection vector is ((a⃗ · b⃗)/|b⃗|) b̂.</p>
+<ol><li>If θ = 0, the projection vector of AB⃗ is AB⃗ itself; if θ = π, it is BA⃗.</li><li>If θ = π/2 or θ = 3π/2, the projection vector is 0⃗ (a vector perpendicular to l has zero projection on l).</li></ol>
+<p><strong>Direction cosines through dot products.</strong> If a⃗ = a₁î + a₂ĵ + a₃k̂ makes angles α, β, γ with the axes, then</p>
+<p>cos α = (a⃗ · î)/(|a⃗||î|) = a₁/|a⃗|, cos β = a₂/|a⃗|, cos γ = a₃/|a⃗|.</p>
+<p>So a₁ = |a⃗| cos α, a₂ = |a⃗| cos β, a₃ = |a⃗| cos γ: <strong>the scalar components of a vector are its projections on the axes</strong>, and a⃗ = |a⃗|(cos α î + cos β ĵ + cos γ k̂).</p>
+<p><strong>Example 13.</strong> |a⃗| = 1, |b⃗| = 2 and a⃗ · b⃗ = 1. Find the angle between a⃗ and b⃗.</p>
+<p><em>Solution.</em> cos θ = (a⃗ · b⃗)/(|a⃗||b⃗|) = 1/(1 × 2) = 1/2, so <strong>θ = π/3</strong>.</p>
+<p><strong>Example 14.</strong> Find the angle between a⃗ = î + ĵ − k̂ and b⃗ = î − ĵ + k̂.</p>
+<p><em>Solution.</em> a⃗ · b⃗ = 1·1 + 1·(−1) + (−1)·1 = −1. |a⃗| = |b⃗| = √3. So cos θ = −1/3 and <strong>θ = cos⁻¹(−1/3)</strong> (an obtuse angle).</p>
+<p><strong>Example 15.</strong> If a⃗ = 5î − ĵ − 3k̂ and b⃗ = î + 3ĵ − 5k̂, show that a⃗ + b⃗ and a⃗ − b⃗ are perpendicular.</p>
+<p><em>Solution.</em> a⃗ + b⃗ = 6î + 2ĵ − 8k̂ and a⃗ − b⃗ = 4î − 4ĵ + 2k̂.</p>
+<p>(a⃗ + b⃗) · (a⃗ − b⃗) = 24 − 8 − 16 = 0.</p>
+<p>Both vectors are non-zero, so they are <strong>perpendicular</strong>. (Another way: (a⃗ + b⃗)·(a⃗ − b⃗) = |a⃗|² − |b⃗|² = 35 − 35 = 0.)</p>
+<p><strong>Example 16.</strong> Find the projection of a⃗ = 2î + 3ĵ + 2k̂ on b⃗ = î + 2ĵ + k̂.</p>
+<p><em>Solution.</em> a⃗ · b⃗ = 2 + 6 + 2 = 10 and |b⃗| = √6. Projection = 10/√6 = <strong>5√6/3</strong> (= 10/√6).</p>
+<p><strong>Example 17.</strong> Find |a⃗ − b⃗| if |a⃗| = 2, |b⃗| = 3 and a⃗ · b⃗ = 4.</p>
+<p><em>Solution.</em> |a⃗ − b⃗|² = (a⃗ − b⃗) · (a⃗ − b⃗) = a⃗ · a⃗ − 2a⃗ · b⃗ + b⃗ · b⃗ = 4 − 8 + 9 = 5. So <strong>|a⃗ − b⃗| = √5</strong>.</p>
+<p><strong>Example 18.</strong> If a⃗ is a unit vector and (x⃗ − a⃗) · (x⃗ + a⃗) = 8, find |x⃗|.</p>
+<p><em>Solution.</em> (x⃗ − a⃗) · (x⃗ + a⃗) = |x⃗|² + x⃗·a⃗ − a⃗·x⃗ − |a⃗|² = |x⃗|² − 1 = 8. So |x⃗|² = 9 and <strong>|x⃗| = 3</strong> (a magnitude is non-negative).</p>
+<p><strong>Example 19 (Cauchy–Schwarz inequality).</strong> For any two vectors a⃗ and b⃗, prove |a⃗ · b⃗| ≤ |a⃗||b⃗|.</p>
+<p><em>Solution.</em> If a⃗ = 0⃗ or b⃗ = 0⃗, both sides are 0 and the inequality holds as an equality. Otherwise |a⃗ · b⃗| = |a⃗||b⃗||cos θ|, and |cos θ| ≤ 1, so <strong>|a⃗ · b⃗| ≤ |a⃗||b⃗|</strong>.</p>
+<p><strong>Example 20 (triangle inequality).</strong> For any two vectors a⃗ and b⃗, prove |a⃗ + b⃗| ≤ |a⃗| + |b⃗|.</p>
+<p><em>Solution.</em> If either vector is 0⃗ the result is clear. Otherwise</p>
+<p>|a⃗ + b⃗|² = (a⃗ + b⃗) · (a⃗ + b⃗) = |a⃗|² + 2a⃗ · b⃗ + |b⃗|²</p>
+<p>≤ |a⃗|² + 2|a⃗ · b⃗| + |b⃗|² (since x ≤ |x| for every real x)</p>
+<p>≤ |a⃗|² + 2|a⃗||b⃗| + |b⃗|² (by Example 19)</p>
+<p>= (|a⃗| + |b⃗|)².</p>
+<p>Taking non-negative square roots, <strong>|a⃗ + b⃗| ≤ |a⃗| + |b⃗|</strong>. Geometrically: one side of a triangle is never longer than the sum of the other two.</p>
+<blockquote><p><strong>Remark:</strong> If equality holds, |AC⃗| = |AB⃗| + |BC⃗|, and A, B, C cannot form a triangle: they are <strong>collinear</strong> (B lies on the segment AC). This gives a test for collinearity.</p></blockquote>
+<p><strong>Example 21.</strong> Show that A(−2î + 3ĵ + 5k̂), B(î + 2ĵ + 3k̂) and C(7î − k̂) are collinear.</p>
+<p><em>Solution.</em></p>
+<p>AB⃗ = 3î − ĵ − 2k̂, |AB⃗| = √(9 + 1 + 4) = √14.</p>
+<p>BC⃗ = 6î − 2ĵ − 4k̂, |BC⃗| = √(36 + 4 + 16) = √56 = 2√14.</p>
+<p>AC⃗ = 9î − 3ĵ − 6k̂, |AC⃗| = √(81 + 9 + 36) = √126 = 3√14.</p>
+<p>Since |AC⃗| = 3√14 = √14 + 2√14 = |AB⃗| + |BC⃗|, the points are <strong>collinear</strong>. (Also BC⃗ = 2AB⃗.)</p>
+<blockquote><p><strong>Note:</strong> In Example 21, AB⃗ + BC⃗ + CA⃗ = 0⃗ even though there is no triangle. So the condition &quot;sum of the three vectors is 0⃗&quot; alone does <strong>not</strong> prove that A, B, C form a triangle; you must also check that they are not collinear.</p></blockquote>
+<h3 id="10-6-3-vector-or-cross-product-of-two-vectors">10.6.3 Vector (or cross) product of two vectors</h3>
+<p><strong>Right-handed system.</strong> In Class XI you met three-dimensional coordinates. The axes OX, OY, OZ are arranged as a <strong>right-handed system</strong>: if the fingers of your right hand curl from the positive x-axis towards the positive y-axis, your thumb points along the positive z-axis. Likewise, a⃗, b⃗ and a third vector n̂ form a right-handed system when curling the fingers of the right hand from a⃗ to b⃗ (through the smaller angle) makes the thumb point along n̂.</p>
+<p><strong>Definition.</strong> The vector product of two non-zero vectors a⃗ and b⃗ is</p>
+<p><strong>a⃗ × b⃗ = |a⃗| |b⃗| sin θ n̂</strong></p>
+<p>where θ (0 ≤ θ ≤ π) is the angle between a⃗ and b⃗, and n̂ is the unit vector <strong>perpendicular to both a⃗ and b⃗</strong> such that a⃗, b⃗, n̂ form a right-handed system. If a⃗ = 0⃗ or b⃗ = 0⃗, θ is not defined and we put a⃗ × b⃗ = 0⃗.</p>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-maths/ch10-cross-product.svg" alt="Left: a⃗ and b⃗ lie in a plane; a⃗ × b⃗ is perpendicular to that plane, pointing the way the right thumb points when the fingers curl from a⃗ to b⃗; b⃗ × a⃗ points the opposite way. Right: the parallelogram with sides a⃗ and b⃗ has height |b⃗| sin θ and area |a⃗ × b⃗|" loading="lazy"><figcaption>Left: a⃗ and b⃗ lie in a plane; a⃗ × b⃗ is perpendicular to that plane, pointing the way the right thumb points when the fingers curl from a⃗ to b⃗; b⃗ × a⃗ points the opposite way. Right: the parallelogram with sides a⃗ and b⃗ has height |b⃗| sin θ and area |a⃗ × b⃗|</figcaption></figure>
+<p><strong>Observations</strong></p>
+<ol><li>a⃗ × b⃗ is a <strong>vector</strong>, perpendicular to the plane containing a⃗ and b⃗.</li><li>For non-zero a⃗ and b⃗, <strong>a⃗ × b⃗ = 0⃗ if and only if a⃗ and b⃗ are parallel (collinear)</strong>, because sin θ = 0 exactly when θ = 0 or π. In particular <strong>a⃗ × a⃗ = 0⃗</strong> and a⃗ × (−a⃗) = 0⃗.</li><li>If θ = π/2, then |a⃗ × b⃗| = |a⃗||b⃗|.</li><li>For the axis unit vectors: <strong>î × î = ĵ × ĵ = k̂ × k̂ = 0⃗</strong>, and <strong>î × ĵ = k̂, ĵ × k̂ = î, k̂ × î = ĵ</strong> (go round the cycle î → ĵ → k̂ → î).</li><li>The angle between two non-zero vectors satisfies <strong>sin θ = |a⃗ × b⃗| / (|a⃗||b⃗|)</strong>.</li><li>The vector product is <strong>not commutative</strong>: <strong>a⃗ × b⃗ = −(b⃗ × a⃗)</strong>. Turning from b⃗ to a⃗ reverses the curl of the fingers, so the thumb (n̂) reverses while the size |a⃗||b⃗| sin θ stays the same. Hence ĵ × î = −k̂, k̂ × ĵ = −î, î × k̂ = −ĵ.</li><li><strong>Area of a triangle.</strong> If a⃗ and b⃗ are two adjacent sides of a triangle, its area is ½ × base × height = ½|b⃗| × |a⃗| sin θ, so <strong>area of triangle = ½|a⃗ × b⃗|</strong>.</li><li><strong>Area of a parallelogram.</strong> If a⃗ and b⃗ are adjacent sides, the area is base × height = |a⃗| × |b⃗| sin θ, so <strong>area of parallelogram = |a⃗ × b⃗|</strong>.</li></ol>
+<p>(Observation 8 gives the geometric meaning of |a⃗ × b⃗|: it is the area of the parallelogram built on a⃗ and b⃗.)</p>
+<p><strong>Two properties of the vector product</strong></p>
+<p><strong>Property 3 (distributive over addition).</strong> a⃗ × (b⃗ + c⃗) = a⃗ × b⃗ + a⃗ × c⃗.</p>
+<p><strong>Property 4.</strong> For any scalar λ, λ(a⃗ × b⃗) = (λa⃗) × b⃗ = a⃗ × (λb⃗).</p>
+<p>(The proof of Property 3 is beyond our scope; it is checked in components in Exercise 10.4, Q7.)</p>
+<p><strong>Cross product in components.</strong> Let a⃗ = a₁î + a₂ĵ + a₃k̂ and b⃗ = b₁î + b₂ĵ + b₃k̂. Using Properties 3 and 4,</p>
+<p>a⃗ × b⃗ = a₁b₁(î × î) + a₁b₂(î × ĵ) + a₁b₃(î × k̂) + a₂b₁(ĵ × î) + a₂b₂(ĵ × ĵ) + a₂b₃(ĵ × k̂) + a₃b₁(k̂ × î) + a₃b₂(k̂ × ĵ) + a₃b₃(k̂ × k̂)</p>
+<p>= a₁b₂k̂ − a₁b₃ĵ − a₂b₁k̂ + a₂b₃î + a₃b₁ĵ − a₃b₂î</p>
+<p>= (a₂b₃ − a₃b₂)î − (a₁b₃ − a₃b₁)ĵ + (a₁b₂ − a₂b₁)k̂</p>
+<p>This is exactly the expansion of a determinant along its first row:</p>
+<pre><code>          | î    ĵ    k̂  |
+a⃗ × b⃗ =  | a₁   a₂   a₃ |
+          | b₁   b₂   b₃ |</code></pre>
+<p><strong>How to compute:</strong> write the components of a⃗ in the second row and those of b⃗ in the third, then expand: the î-component is a₂b₃ − a₃b₂, the ĵ-component is −(a₁b₃ − a₃b₁), the k̂-component is a₁b₂ − a₂b₁. Do not forget the minus sign on the middle term.</p>
+<p><strong>Example 22.</strong> Find |a⃗ × b⃗| if a⃗ = 2î + ĵ + 3k̂ and b⃗ = 3î + 5ĵ − 2k̂.</p>
+<p><em>Solution.</em></p>
+<pre><code>          | î   ĵ    k̂ |
+a⃗ × b⃗ =  | 2   1    3 |
+          | 3   5   −2 |</code></pre>
+<p>= î(1·(−2) − 3·5) − ĵ(2·(−2) − 3·3) + k̂(2·5 − 1·3) = −17î + 13ĵ + 7k̂.</p>
+<p>|a⃗ × b⃗| = √(289 + 169 + 49) = <strong>√507</strong> (= 13√3).</p>
+<p><strong>Example 23.</strong> Find a unit vector perpendicular to each of a⃗ + b⃗ and a⃗ − b⃗, where a⃗ = î + ĵ + k̂ and b⃗ = î + 2ĵ + 3k̂.</p>
+<p><em>Solution.</em> a⃗ + b⃗ = 2î + 3ĵ + 4k̂ and a⃗ − b⃗ = −ĵ − 2k̂. A vector perpendicular to both is their cross product:</p>
+<pre><code>                       | î    ĵ    k̂ |
+(a⃗ + b⃗) × (a⃗ − b⃗) =  | 2    3    4 |
+                       | 0   −1   −2 |</code></pre>
+<p>= î(−6 + 4) − ĵ(−4 − 0) + k̂(−2 − 0) = −2î + 4ĵ − 2k̂.</p>
+<p>Its magnitude is √(4 + 16 + 4) = √24 = 2√6. The required unit vector is <strong>(−î + 2ĵ − k̂)/√6</strong> = −(1/√6)î + (2/√6)ĵ − (1/√6)k̂.</p>
+<blockquote><p><strong>Note:</strong> Two unit vectors are perpendicular to any plane, pointing opposite ways. So <strong>(î − 2ĵ + k̂)/√6</strong> is also a correct answer. In such questions write ± (or give either one).</p></blockquote>
+<p><strong>Example 24.</strong> Find the area of the triangle with vertices A(1, 1, 1), B(1, 2, 3) and C(2, 3, 1).</p>
+<p><em>Solution.</em> AB⃗ = ĵ + 2k̂ and AC⃗ = î + 2ĵ.</p>
+<pre><code>            | î   ĵ   k̂ |
+AB⃗ × AC⃗ =  | 0   1   2 |
+            | 1   2   0 |</code></pre>
+<p>= î(0 − 4) − ĵ(0 − 2) + k̂(0 − 1) = −4î + 2ĵ − k̂, with magnitude √(16 + 4 + 1) = √21.</p>
+<p>Area = ½|AB⃗ × AC⃗| = <strong>√21/2 square units</strong>.</p>
+<p><strong>Example 25.</strong> Find the area of the parallelogram whose adjacent sides are a⃗ = 3î + ĵ + 4k̂ and b⃗ = î − ĵ + k̂.</p>
+<p><em>Solution.</em></p>
+<pre><code>          | î    ĵ   k̂ |
+a⃗ × b⃗ =  | 3    1   4 |
+          | 1   −1   1 |</code></pre>
+<p>= î(1 + 4) − ĵ(3 − 4) + k̂(−3 − 1) = 5î + ĵ − 4k̂.</p>
+<p>Area = |a⃗ × b⃗| = √(25 + 1 + 16) = <strong>√42 square units</strong>.</p>
+<h3 id="miscellaneous-examples">Miscellaneous Examples</h3>
+<p><strong>Example 26.</strong> Write all the unit vectors in the XY-plane.</p>
+<p><em>Solution.</em> Let r⃗ = xî + yĵ be a unit vector in the XY-plane making an angle θ with the positive x-axis. Its components are x = |r⃗| cos θ = cos θ and y = |r⃗| sin θ = sin θ. So</p>
+<p><strong>r⃗ = cos θ î + sin θ ĵ</strong>, 0 ≤ θ &lt; 2π.</p>
+<p>Check: |r⃗| = √(cos²θ + sin²θ) = 1. As θ runs from 0 to 2π, the head of r⃗ traces the unit circle; every unit vector of the plane appears exactly once.</p>
+<p><strong>Example 27.</strong> The position vectors of A, B, C, D are î + ĵ + k̂, 2î + 5ĵ, 3î + 2ĵ − 3k̂ and î − 6ĵ − k̂. Find the angle between AB⃗ and CD⃗. Deduce that AB⃗ and CD⃗ are collinear.</p>
+<p><em>Solution.</em> AB⃗ = (2 − 1)î + (5 − 1)ĵ + (0 − 1)k̂ = î + 4ĵ − k̂, |AB⃗| = √18 = 3√2.</p>
+<p>CD⃗ = (1 − 3)î + (−6 − 2)ĵ + (−1 + 3)k̂ = −2î − 8ĵ + 2k̂, |CD⃗| = √72 = 6√2.</p>
+<p>AB⃗ · CD⃗ = −2 − 32 − 2 = −36. So cos θ = −36/(3√2 × 6√2) = −36/36 = −1, giving <strong>θ = π</strong>.</p>
+<p>The angle between them is π, so they point in exactly opposite directions along parallel lines: <strong>AB⃗ and CD⃗ are collinear</strong> (indeed CD⃗ = −2AB⃗).</p>
+<p><strong>Example 28.</strong> a⃗, b⃗, c⃗ satisfy |a⃗| = 3, |b⃗| = 4, |c⃗| = 5, and each is perpendicular to the sum of the other two. Find |a⃗ + b⃗ + c⃗|.</p>
+<p><em>Solution.</em> We are given a⃗ · (b⃗ + c⃗) = 0, b⃗ · (c⃗ + a⃗) = 0 and c⃗ · (a⃗ + b⃗) = 0. Adding these, 2(a⃗ · b⃗ + b⃗ · c⃗ + c⃗ · a⃗) = 0. Now</p>
+<p>|a⃗ + b⃗ + c⃗|² = |a⃗|² + |b⃗|² + |c⃗|² + 2(a⃗ · b⃗ + b⃗ · c⃗ + c⃗ · a⃗) = 9 + 16 + 25 + 0 = 50.</p>
+<p>So <strong>|a⃗ + b⃗ + c⃗| = √50 = 5√2</strong>.</p>
+<p><strong>Example 29.</strong> a⃗ + b⃗ + c⃗ = 0⃗, |a⃗| = 3, |b⃗| = 4 and |c⃗| = 2. Find μ = a⃗ · b⃗ + b⃗ · c⃗ + c⃗ · a⃗.</p>
+<p><em>Solution.</em> Since a⃗ + b⃗ + c⃗ = 0⃗, its square is zero:</p>
+<p>0 = |a⃗ + b⃗ + c⃗|² = |a⃗|² + |b⃗|² + |c⃗|² + 2μ = 9 + 16 + 4 + 2μ.</p>
+<p>So 2μ = −29 and <strong>μ = −29/2</strong>.</p>
+<p><strong>Example 30.</strong> For α⃗ = 3î − ĵ and β⃗ = 2î + ĵ − 3k̂, express β⃗ as β⃗₁ + β⃗₂, where β⃗₁ is parallel to α⃗ and β⃗₂ is perpendicular to α⃗.</p>
+<p><em>Solution.</em> Since β⃗₁ ∥ α⃗, write β⃗₁ = λα⃗ = 3λî − λĵ. Then</p>
+<p>β⃗₂ = β⃗ − β⃗₁ = (2 − 3λ)î + (1 + λ)ĵ − 3k̂.</p>
+<p>β⃗₂ ⊥ α⃗ means β⃗₂ · α⃗ = 0: 3(2 − 3λ) − (1 + λ) + 0 = 0, so 5 − 10λ = 0 and λ = 1/2.</p>
+<p>Hence <strong>β⃗₁ = (3/2)î − (1/2)ĵ</strong> and <strong>β⃗₂ = (1/2)î + (3/2)ĵ − 3k̂</strong>. (Check: β⃗₁ + β⃗₂ = 2î + ĵ − 3k̂ ✔ and β⃗₂ · α⃗ = 3/2 − 3/2 = 0 ✔.)</p>
+<h2 id="summary">Summary</h2>
+<ul><li>The position vector of P(x, y, z) is OP⃗ = r⃗ = xî + yĵ + zk̂, and |r⃗| = √(x² + y² + z²).</li><li>The scalar components of a vector are its direction ratios; they are its projections on the three axes.</li><li>If a vector has magnitude r and direction ratios a, b, c, its direction cosines are l = a/r, m = b/r, n = c/r, and l² + m² + n² = 1.</li><li>The vectors along the three sides of a triangle, taken in order, add up to 0⃗.</li><li>The sum of two coinitial vectors is the diagonal (through their common point) of the parallelogram they span.</li><li>λa⃗ has magnitude |λ||a⃗|; it points the same way as a⃗ if λ &gt; 0 and the opposite way if λ &lt; 0.</li><li>The unit vector along a non-zero vector a⃗ is â = a⃗/|a⃗|.</li><li>If A and B have position vectors a⃗ and b⃗, the point dividing AB in the ratio m : n has position vector (mb⃗ + na⃗)/(m + n) internally and (mb⃗ − na⃗)/(m − n) externally.</li><li>a⃗ · b⃗ = |a⃗||b⃗| cos θ; so cos θ = (a⃗ · b⃗)/(|a⃗||b⃗|), and a⃗ · b⃗ = a₁b₁ + a₂b₂ + a₃b₃ in components.</li><li>a⃗ × b⃗ = |a⃗||b⃗| sin θ n̂, where n̂ is perpendicular to both and a⃗, b⃗, n̂ form a right-handed system; in components it is the determinant with rows î ĵ k̂ / a₁ a₂ a₃ / b₁ b₂ b₃.</li><li>Sum, difference and scalar multiple in components: add, subtract or multiply corresponding components.</li></ul>
+<h2 id="historical-note">Historical Note</h2>
+<p>The word <em>vector</em> comes from the Latin <em>vehere</em>, &quot;to carry&quot;. The idea of a directed quantity grew slowly:</p>
+<ul><li>Physicists such as <strong>Simon Stevin</strong> (around 1586) already combined forces by what we now call the parallelogram law, though without vector notation.</li><li>Around 1800, <strong>Caspar Wessel</strong> and <strong>Jean-Robert Argand</strong> represented complex numbers as directed segments in a plane, which made addition of such segments natural.</li><li>In 1843 <strong>W. R. Hamilton</strong> invented <em>quaternions</em>, four-part numbers whose &quot;vector part&quot; behaved like a directed line in space; he is credited with the name <em>vector</em>. His dot-and-cross ideas were hidden inside quaternion multiplication.</li><li>In the 1880s <strong>J. W. Gibbs</strong> (USA) and <strong>Oliver Heaviside</strong> (England) separated the vector part from quaternions and set up vector analysis much as we use it now, with separate scalar (dot) and vector (cross) products. Their system spread quickly through physics, especially electromagnetism.</li></ul>
+<h2 id="key-formulas">Key formulas</h2>
+<div class="table"><table><thead><tr><th>Idea</th><th>Formula or rule</th></tr></thead><tbody><tr><td>Position vector of P(x, y, z)</td><td>r⃗ = xî + yĵ + zk̂, │r⃗│ = √(x² + y² + z²)</td></tr><tr><td>Direction cosines of a⃗ = a₁î + a₂ĵ + a₃k̂</td><td>l = a₁/│a⃗│, m = a₂/│a⃗│, n = a₃/│a⃗│; l² + m² + n² = 1</td></tr><tr><td>Unit vector</td><td>â = a⃗/│a⃗│</td></tr><tr><td>Vector joining two points</td><td>AB⃗ = (x₂ − x₁)î + (y₂ − y₁)ĵ + (z₂ − z₁)k̂ = b⃗ − a⃗</td></tr><tr><td>Collinear vectors</td><td>b⃗ = λa⃗ ⇔ b₁/a₁ = b₂/a₂ = b₃/a₃</td></tr><tr><td>Section formula (internal / external)</td><td>(mb⃗ + na⃗)/(m + n) / (mb⃗ − na⃗)/(m − n)</td></tr><tr><td>Midpoint</td><td>(a⃗ + b⃗)/2</td></tr><tr><td>Dot product</td><td>a⃗ · b⃗ = │a⃗││b⃗│ cos θ = a₁b₁ + a₂b₂ + a₃b₃</td></tr><tr><td>Angle between vectors</td><td>cos θ = (a⃗ · b⃗)/(│a⃗││b⃗│)</td></tr><tr><td>Perpendicular</td><td>a⃗ · b⃗ = 0</td></tr><tr><td>Projection of a⃗ on b⃗</td><td>(a⃗ · b⃗)/│b⃗│</td></tr><tr><td>Cross product</td><td>a⃗ × b⃗ = │a⃗││b⃗│ sin θ n̂ = (a₂b₃ − a₃b₂)î − (a₁b₃ − a₃b₁)ĵ + (a₁b₂ − a₂b₁)k̂</td></tr><tr><td>Parallel</td><td>a⃗ × b⃗ = 0⃗</td></tr><tr><td>Areas</td><td>parallelogram = │a⃗ × b⃗│; triangle = ½│a⃗ × b⃗│; parallelogram from diagonals d⃗₁, d⃗₂ = ½│d⃗₁ × d⃗₂│</td></tr><tr><td>Unit products</td><td>î · î = 1, î · ĵ = 0; î × ĵ = k̂, ĵ × k̂ = î, k̂ × î = ĵ, î × î = 0⃗</td></tr></tbody></table></div>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul><li>Writing AB⃗ as (position vector of A) − (position vector of B). It is always <strong>head minus tail</strong>: b⃗ − a⃗.</li><li>Mixing up the section formula: for AR : RB = m : n, m multiplies b⃗ (the far end from A), not a⃗.</li><li>Forgetting the minus sign on the ĵ-term when expanding the cross-product determinant.</li><li>Writing a⃗ × b⃗ = b⃗ × a⃗. The cross product changes sign when the order changes.</li><li>Treating a⃗ · b⃗ as a vector or a⃗ × b⃗ as a number.</li><li>Concluding a⃗ = 0⃗ or b⃗ = 0⃗ from a⃗ · b⃗ = 0. Two non-zero perpendicular vectors also give 0.</li><li>Giving only one unit vector when asked for &quot;a unit vector perpendicular to both&quot;: both ±(a⃗ × b⃗)/|a⃗ × b⃗| are correct.</li><li>Using ½|a⃗ × b⃗| for a parallelogram (that is the triangle) or |d⃗₁ × d⃗₂| when diagonals are given (it should be ½|d⃗₁ × d⃗₂|).</li><li>Thinking a² + b² + c² = 1 for direction ratios; only direction cosines satisfy l² + m² + n² = 1.</li></ul>
+<h2 id="ncert-exercise-solutions">NCERT exercise solutions</h2>
+<h3 id="exercise-10-1">Exercise 10.1</h3>
+<p><strong>1.</strong> Represent graphically a displacement of 40 km, 30° east of north.</p>
+<p><em>Solution.</em> Draw the compass directions N, S, E, W through a point O. Take a scale, say 1 cm = 10 km. &quot;30° east of north&quot; means: start facing north and turn 30° towards the east. Draw OP of length 4 cm making an angle of 30° with ON, on the east side of ON, and put an arrowhead at P. <strong>OP⃗ represents the displacement: magnitude 40 km, direction 30° east of north.</strong></p>
+<p><strong>2.</strong> Classify each measure as a scalar or a vector: (i) 10 kg (ii) 2 metres north-west (iii) 40° (iv) 40 watt (v) 10⁻¹⁹ coulomb (vi) 20 m/s².</p>
+<p><em>Solution.</em></p>
+<p>(i) 10 kg is a mass: <strong>scalar</strong>.</p>
+<p>(ii) 2 m north-west is a displacement (magnitude and direction): <strong>vector</strong>.</p>
+<p>(iii) 40° is an angle: <strong>scalar</strong>.</p>
+<p>(iv) 40 W is power: <strong>scalar</strong>.</p>
+<p>(v) 10⁻¹⁹ C is a charge: <strong>scalar</strong>.</p>
+<p>(vi) 20 m/s² is an acceleration: <strong>vector</strong>.</p>
+<p><strong>3.</strong> Classify each quantity as scalar or vector: (i) time period (ii) distance (iii) force (iv) velocity (v) work done.</p>
+<p><em>Solution.</em> (i) time period: <strong>scalar</strong>; (ii) distance: <strong>scalar</strong>; (iii) force: <strong>vector</strong>; (iv) velocity: <strong>vector</strong>; (v) work done: <strong>scalar</strong> (work is the dot product of force and displacement, a number).</p>
+<p><strong>4.</strong> In the figure (a square with a vector along each side), identify (i) coinitial vectors (ii) equal vectors (iii) collinear but not equal vectors.</p>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-maths/ch10-square-vectors.svg" alt="A square with a⃗ along the bottom side (left to right), b⃗ up the right side, c⃗ along the top side (right to left) and d⃗ up the left side" loading="lazy"><figcaption>A square with a⃗ along the bottom side (left to right), b⃗ up the right side, c⃗ along the top side (right to left) and d⃗ up the left side</figcaption></figure>
+<p><em>Solution.</em> In the NCERT figure, a⃗ and d⃗ start from the same corner, b⃗ and d⃗ run up opposite sides in the same direction, and a⃗ and c⃗ run along opposite sides in opposite directions (as in the figure above).</p>
+<p>(i) <strong>a⃗ and d⃗</strong> are coinitial (same starting corner).</p>
+<p>(ii) <strong>b⃗ and d⃗</strong> are equal (opposite sides of a square: same length, same direction).</p>
+<p>(iii) <strong>a⃗ and c⃗</strong> are collinear (parallel) but not equal, because they point in opposite directions (c⃗ = −a⃗).</p>
+<p><strong>5.</strong> State whether each statement is true or false.</p>
+<p>(i) a⃗ and −a⃗ are collinear.</p>
+<p>(ii) Two collinear vectors are always equal in magnitude.</p>
+<p>(iii) Two vectors having the same magnitude are collinear.</p>
+<p>(iv) Two collinear vectors having the same magnitude are equal.</p>
+<p><em>Solution.</em></p>
+<p>(i) <strong>True.</strong> −a⃗ lies along the same line as a⃗ (opposite direction), so they are parallel.</p>
+<p>(ii) <strong>False.</strong> a⃗ and 3a⃗ are collinear but have different magnitudes.</p>
+<p>(iii) <strong>False.</strong> î and ĵ both have magnitude 1 but are perpendicular, not parallel.</p>
+<p>(iv) <strong>False.</strong> a⃗ and −a⃗ are collinear with the same magnitude, but they point in opposite directions, so they are not equal.</p>
+<h3 id="exercise-10-2">Exercise 10.2</h3>
+<p><strong>1.</strong> Find the magnitudes of a⃗ = î + ĵ + k̂, b⃗ = 2î − 7ĵ − 3k̂ and c⃗ = (1/√3)î + (1/√3)ĵ − (1/√3)k̂.</p>
+<p><em>Solution.</em></p>
+<p>|a⃗| = √(1 + 1 + 1) = <strong>√3</strong>.</p>
+<p>|b⃗| = √(4 + 49 + 9) = <strong>√62</strong>.</p>
+<p>|c⃗| = √(1/3 + 1/3 + 1/3) = √1 = <strong>1</strong>.</p>
+<p><strong>2.</strong> Write two different vectors having the same magnitude.</p>
+<p><em>Solution.</em> For example a⃗ = î − 2ĵ + 3k̂ and b⃗ = 2î + ĵ − 3k̂. Both have magnitude √(1 + 4 + 9) = √14 = √(4 + 1 + 9), but their components differ, so they are different vectors. (Many other answers are possible.)</p>
+<p><strong>3.</strong> Write two different vectors having the same direction.</p>
+<p><em>Solution.</em> For example p⃗ = î + ĵ + k̂ and q⃗ = 2î + 2ĵ + 2k̂ = 2p⃗. Both have direction cosines 1/√3, 1/√3, 1/√3, so they point the same way, but |p⃗| = √3 and |q⃗| = 2√3, so they are different vectors.</p>
+<p><strong>4.</strong> Find x and y if 2î + 3ĵ and xî + yĵ are equal.</p>
+<p><em>Solution.</em> Equal vectors have equal components: <strong>x = 2, y = 3</strong>.</p>
+<p><strong>5.</strong> Find the scalar and vector components of the vector with initial point (2, 1) and terminal point (−5, 7).</p>
+<p><em>Solution.</em> The vector is (−5 − 2)î + (7 − 1)ĵ = −7î + 6ĵ.</p>
+<p><strong>Scalar components: −7 and 6. Vector components: −7î and 6ĵ.</strong></p>
+<p><strong>6.</strong> Find the sum of a⃗ = î − 2ĵ + k̂, b⃗ = −2î + 4ĵ + 5k̂ and c⃗ = î − 6ĵ − 7k̂.</p>
+<p><em>Solution.</em> Add the components: (1 − 2 + 1)î + (−2 + 4 − 6)ĵ + (1 + 5 − 7)k̂ = <strong>−4ĵ − k̂</strong>.</p>
+<p><strong>7.</strong> Find the unit vector in the direction of a⃗ = î + ĵ + 2k̂.</p>
+<p><em>Solution.</em> |a⃗| = √(1 + 1 + 4) = √6, so â = <strong>(1/√6)î + (1/√6)ĵ + (2/√6)k̂</strong>.</p>
+<p><strong>8.</strong> Find the unit vector in the direction of PQ⃗, where P(1, 2, 3) and Q(4, 5, 6).</p>
+<p><em>Solution.</em> PQ⃗ = 3î + 3ĵ + 3k̂, |PQ⃗| = √27 = 3√3. Unit vector = (3î + 3ĵ + 3k̂)/(3√3) = <strong>(1/√3)î + (1/√3)ĵ + (1/√3)k̂</strong>.</p>
+<p><strong>9.</strong> For a⃗ = 2î − ĵ + 2k̂ and b⃗ = −î + ĵ − k̂, find the unit vector in the direction of a⃗ + b⃗.</p>
+<p><em>Solution.</em> a⃗ + b⃗ = î + 0ĵ + k̂, with magnitude √2. Unit vector = <strong>(1/√2)î + (1/√2)k̂</strong>.</p>
+<p><strong>10.</strong> Find a vector in the direction of 5î − ĵ + 2k̂ with magnitude 8 units.</p>
+<p><em>Solution.</em> |5î − ĵ + 2k̂| = √(25 + 1 + 4) = √30. The unit vector is (5î − ĵ + 2k̂)/√30, so the required vector is</p>
+<p>(8/√30)(5î − ĵ + 2k̂) = <strong>(40/√30)î − (8/√30)ĵ + (16/√30)k̂</strong>.</p>
+<p><strong>11.</strong> Show that 2î − 3ĵ + 4k̂ and −4î + 6ĵ − 8k̂ are collinear.</p>
+<p><em>Solution.</em> Let a⃗ = 2î − 3ĵ + 4k̂ and b⃗ = −4î + 6ĵ − 8k̂. Then b⃗ = −2(2î − 3ĵ + 4k̂) = −2a⃗. Since b⃗ = λa⃗ with λ = −2, <strong>the vectors are collinear</strong> (they point in opposite directions, and |b⃗| = 2|a⃗|).</p>
+<p><strong>12.</strong> Find the direction cosines of î + 2ĵ + 3k̂.</p>
+<p><em>Solution.</em> Magnitude = √(1 + 4 + 9) = √14. Direction cosines: <strong>1/√14, 2/√14, 3/√14</strong>.</p>
+<p><strong>13.</strong> Find the direction cosines of the vector joining A(1, 2, −3) and B(−1, −2, 1), directed from A to B.</p>
+<p><em>Solution.</em> AB⃗ = (−1 − 1)î + (−2 − 2)ĵ + (1 + 3)k̂ = −2î − 4ĵ + 4k̂, |AB⃗| = √(4 + 16 + 16) = 6.</p>
+<p>Direction cosines: −2/6, −4/6, 4/6, that is <strong>−1/3, −2/3, 2/3</strong>.</p>
+<p><strong>14.</strong> Show that î + ĵ + k̂ is equally inclined to the axes OX, OY and OZ.</p>
+<p><em>Solution.</em> Let a⃗ = î + ĵ + k̂, so |a⃗| = √3. Its direction cosines are 1/√3, 1/√3, 1/√3. If α, β, γ are its angles with the axes, then cos α = cos β = cos γ = 1/√3, and since each angle lies in [0, π], <strong>α = β = γ = cos⁻¹(1/√3)</strong>. So the vector is equally inclined to the three axes.</p>
+<p><strong>15.</strong> P and Q have position vectors î + 2ĵ − k̂ and −î + ĵ + k̂. Find the position vector of the point R dividing PQ in the ratio 2 : 1 (i) internally (ii) externally.</p>
+<p><em>Solution.</em> Let p⃗ = î + 2ĵ − k̂ and q⃗ = −î + ĵ + k̂, with m = 2, n = 1.</p>
+<p>(i) r⃗ = (2q⃗ + p⃗)/3 = (−2î + 2ĵ + 2k̂ + î + 2ĵ − k̂)/3 = (−î + 4ĵ + k̂)/3 = <strong>−(1/3)î + (4/3)ĵ + (1/3)k̂</strong>.</p>
+<p>(ii) r⃗ = (2q⃗ − p⃗)/(2 − 1) = −2î + 2ĵ + 2k̂ − î − 2ĵ + k̂ = <strong>−3î + 3k̂</strong>.</p>
+<p><strong>16.</strong> Find the position vector of the midpoint of the segment joining P(2, 3, 4) and Q(4, 1, −2).</p>
+<p><em>Solution.</em> r⃗ = ((2î + 3ĵ + 4k̂) + (4î + ĵ − 2k̂))/2 = (6î + 4ĵ + 2k̂)/2 = <strong>3î + 2ĵ + k̂</strong>.</p>
+<p><strong>17.</strong> Show that A, B, C with position vectors a⃗ = 3î − 4ĵ − 4k̂, b⃗ = 2î − ĵ + k̂ and c⃗ = î − 3ĵ − 5k̂ form the vertices of a right-angled triangle.</p>
+<p><em>Solution.</em></p>
+<p>AB⃗ = b⃗ − a⃗ = −î + 3ĵ + 5k̂, |AB⃗|² = 1 + 9 + 25 = 35.</p>
+<p>BC⃗ = c⃗ − b⃗ = −î − 2ĵ − 6k̂, |BC⃗|² = 1 + 4 + 36 = 41.</p>
+<p>CA⃗ = a⃗ − c⃗ = 2î − ĵ + k̂, |CA⃗|² = 4 + 1 + 1 = 6.</p>
+<p>AB⃗ and BC⃗ are not parallel (−1/−1 ≠ 3/−2), so A, B, C form a triangle. Since <strong>|AB⃗|² + |CA⃗|² = 35 + 6 = 41 = |BC⃗|²</strong>, the triangle is <strong>right-angled at A</strong>.</p>
+<p><strong>18.</strong> In triangle ABC, which statement is <strong>not</strong> true?</p>
+<p>(A) AB⃗ + BC⃗ + CA⃗ = 0⃗ (B) AB⃗ + BC⃗ − AC⃗ = 0⃗ (C) AB⃗ + BC⃗ − CA⃗ = 0⃗ (D) AB⃗ − CB⃗ + CA⃗ = 0⃗</p>
+<p><em>Solution.</em> By the triangle law AB⃗ + BC⃗ = AC⃗.</p>
+<p>(A) AB⃗ + BC⃗ + CA⃗ = AC⃗ + CA⃗ = 0⃗: true.</p>
+<p>(B) AB⃗ + BC⃗ − AC⃗ = AC⃗ − AC⃗ = 0⃗: true.</p>
+<p>(C) AB⃗ + BC⃗ − CA⃗ = AC⃗ + AC⃗ = 2AC⃗ ≠ 0⃗: <strong>not true</strong>.</p>
+<p>(D) AB⃗ − CB⃗ + CA⃗ = AB⃗ + BC⃗ + CA⃗ = 0⃗: true.</p>
+<p><strong>Answer: (C).</strong></p>
+<p><strong>19.</strong> If a⃗ and b⃗ are two collinear vectors, which of the following are incorrect?</p>
+<p>(A) b⃗ = λa⃗ for some scalar λ (B) a⃗ = ±b⃗ (C) the respective components of a⃗ and b⃗ are proportional (D) both vectors have the same direction but different magnitudes</p>
+<p><em>Solution.</em> (A) is correct: collinear vectors are scalar multiples of each other. (C) is correct: this is the same fact written with components. (D) is incorrect: collinear vectors may point in <strong>opposite</strong> directions (for example a⃗ and −2a⃗), and they may also have equal magnitudes. (B) is also not true in general: a⃗ = ±b⃗ holds only when |a⃗| = |b⃗|; for example a⃗ and 3a⃗ are collinear but a⃗ ≠ ±3a⃗.</p>
+<p><strong>Answer: (D)</strong> (the option given in the NCERT answer key). Strictly, (B) also fails in general, so the incorrect statements are (B) and (D).</p>
+<h3 id="exercise-10-3">Exercise 10.3</h3>
+<p><strong>1.</strong> Find the angle between a⃗ and b⃗ if |a⃗| = √3, |b⃗| = 2 and a⃗ · b⃗ = √6.</p>
+<p><em>Solution.</em> cos θ = √6/(√3 × 2) = √2/2 = 1/√2, so <strong>θ = π/4</strong>.</p>
+<p><strong>2.</strong> Find the angle between î − 2ĵ + 3k̂ and 3î − 2ĵ + k̂.</p>
+<p><em>Solution.</em> Dot product = 3 + 4 + 3 = 10. Each vector has magnitude √14. cos θ = 10/14 = 5/7, so <strong>θ = cos⁻¹(5/7)</strong>.</p>
+<p><strong>3.</strong> Find the projection of î − ĵ on î + ĵ.</p>
+<p><em>Solution.</em> (î − ĵ) · (î + ĵ) = 1 − 1 = 0, so the projection = 0/√2 = <strong>0</strong> (the two vectors are perpendicular).</p>
+<p><strong>4.</strong> Find the projection of î + 3ĵ + 7k̂ on 7î − ĵ + 8k̂.</p>
+<p><em>Solution.</em> Dot product = 7 − 3 + 56 = 60. |7î − ĵ + 8k̂| = √(49 + 1 + 64) = √114.</p>
+<p>Projection = <strong>60/√114</strong> (= 10√114/19).</p>
+<p><strong>5.</strong> Show that (1/7)(2î + 3ĵ + 6k̂), (1/7)(3î − 6ĵ + 2k̂) and (1/7)(6î + 2ĵ − 3k̂) are unit vectors, mutually perpendicular.</p>
+<p><em>Solution.</em> Call them a⃗, b⃗, c⃗.</p>
+<p>|a⃗| = (1/7)√(4 + 9 + 36) = 7/7 = 1; |b⃗| = (1/7)√(9 + 36 + 4) = 1; |c⃗| = (1/7)√(36 + 4 + 9) = 1. So all three are <strong>unit vectors</strong>.</p>
+<p>a⃗ · b⃗ = (1/49)(6 − 18 + 12) = 0; b⃗ · c⃗ = (1/49)(18 − 12 − 6) = 0; c⃗ · a⃗ = (1/49)(12 + 6 − 18) = 0.</p>
+<p>So they are <strong>mutually perpendicular</strong>.</p>
+<p><strong>6.</strong> Find |a⃗| and |b⃗| if (a⃗ + b⃗) · (a⃗ − b⃗) = 8 and |a⃗| = 8|b⃗|.</p>
+<p><em>Solution.</em> (a⃗ + b⃗) · (a⃗ − b⃗) = |a⃗|² − |b⃗|² = 8. Put |a⃗| = 8|b⃗|: 64|b⃗|² − |b⃗|² = 8, so 63|b⃗|² = 8 and |b⃗|² = 8/63.</p>
+<p><strong>|b⃗| = √(8/63) = 2√2/(3√7)</strong> (= 2√14/21) and <strong>|a⃗| = 8|b⃗| = 16√2/(3√7)</strong> (= 16√14/21).</p>
+<p><strong>7.</strong> Evaluate (3a⃗ − 5b⃗) · (2a⃗ + 7b⃗).</p>
+<p><em>Solution.</em> Expand using the distributive law and a⃗ · b⃗ = b⃗ · a⃗:</p>
+<p>6a⃗ · a⃗ + 21a⃗ · b⃗ − 10b⃗ · a⃗ − 35b⃗ · b⃗ = <strong>6|a⃗|² + 11a⃗ · b⃗ − 35|b⃗|²</strong>.</p>
+<p><strong>8.</strong> Find the magnitudes of two vectors a⃗ and b⃗ of equal magnitude whose angle is 60° and whose scalar product is 1/2.</p>
+<p><em>Solution.</em> Let |a⃗| = |b⃗| = x. Then a⃗ · b⃗ = x · x · cos 60° = x²/2 = 1/2, so x² = 1 and <strong>|a⃗| = |b⃗| = 1</strong>.</p>
+<p><strong>9.</strong> Find |x⃗| if a⃗ is a unit vector and (x⃗ − a⃗) · (x⃗ + a⃗) = 12.</p>
+<p><em>Solution.</em> |x⃗|² − |a⃗|² = 12, so |x⃗|² = 13 and <strong>|x⃗| = √13</strong>.</p>
+<p><strong>10.</strong> a⃗ = 2î + 2ĵ + 3k̂, b⃗ = −î + 2ĵ + k̂ and c⃗ = 3î + ĵ. Find λ such that a⃗ + λb⃗ is perpendicular to c⃗.</p>
+<p><em>Solution.</em> a⃗ + λb⃗ = (2 − λ)î + (2 + 2λ)ĵ + (3 + λ)k̂. Perpendicular to c⃗ means</p>
+<p>(a⃗ + λb⃗) · c⃗ = 3(2 − λ) + 1(2 + 2λ) + 0 = 8 − λ = 0, so <strong>λ = 8</strong>.</p>
+<p><strong>11.</strong> Show that |a⃗|b⃗ + |b⃗|a⃗ is perpendicular to |a⃗|b⃗ − |b⃗|a⃗, for any two non-zero vectors a⃗ and b⃗.</p>
+<p><em>Solution.</em> (|a⃗|b⃗ + |b⃗|a⃗) · (|a⃗|b⃗ − |b⃗|a⃗)</p>
+<p>= |a⃗|²(b⃗ · b⃗) − |a⃗||b⃗|(b⃗ · a⃗) + |b⃗||a⃗|(a⃗ · b⃗) − |b⃗|²(a⃗ · a⃗)</p>
+<p>= |a⃗|²|b⃗|² − |b⃗|²|a⃗|² = 0 (the middle terms cancel since a⃗ · b⃗ = b⃗ · a⃗).</p>
+<p>A zero dot product means the vectors are <strong>perpendicular</strong> (when both are non-zero; if one of them is 0⃗ the statement holds trivially).</p>
+<p><strong>12.</strong> If a⃗ · a⃗ = 0 and a⃗ · b⃗ = 0, what can be concluded about b⃗?</p>
+<p><em>Solution.</em> a⃗ · a⃗ = |a⃗|² = 0 gives a⃗ = 0⃗. Then a⃗ · b⃗ = 0 holds for <strong>every</strong> vector b⃗. So <strong>b⃗ can be any vector</strong>; nothing can be concluded about it.</p>
+<p><strong>13.</strong> a⃗, b⃗, c⃗ are unit vectors with a⃗ + b⃗ + c⃗ = 0⃗. Find a⃗ · b⃗ + b⃗ · c⃗ + c⃗ · a⃗.</p>
+<p><em>Solution.</em> 0 = |a⃗ + b⃗ + c⃗|² = |a⃗|² + |b⃗|² + |c⃗|² + 2(a⃗ · b⃗ + b⃗ · c⃗ + c⃗ · a⃗) = 3 + 2S. So <strong>S = −3/2</strong>.</p>
+<p><strong>14.</strong> If either a⃗ = 0⃗ or b⃗ = 0⃗, then a⃗ · b⃗ = 0. Is the converse true? Justify with an example.</p>
+<p><em>Solution.</em> <strong>No.</strong> Take a⃗ = 2î + 4ĵ + 3k̂ and b⃗ = 3î + 3ĵ − 6k̂. Then a⃗ · b⃗ = 6 + 12 − 18 = 0, but neither vector is zero (|a⃗| = √29, |b⃗| = √54). They are simply perpendicular.</p>
+<p><strong>15.</strong> A(1, 2, 3), B(−1, 0, 0) and C(0, 1, 2) are the vertices of △ABC. Find ∠ABC. (∠ABC is the angle between BA⃗ and BC⃗.)</p>
+<p><em>Solution.</em> BA⃗ = (1 + 1)î + (2 − 0)ĵ + (3 − 0)k̂ = 2î + 2ĵ + 3k̂, |BA⃗| = √17.</p>
+<p>BC⃗ = (0 + 1)î + (1 − 0)ĵ + (2 − 0)k̂ = î + ĵ + 2k̂, |BC⃗| = √6.</p>
+<p>BA⃗ · BC⃗ = 2 + 2 + 6 = 10. cos ∠ABC = 10/(√17 √6) = 10/√102.</p>
+<p><strong>∠ABC = cos⁻¹(10/√102).</strong></p>
+<p><strong>16.</strong> Show that A(1, 2, 7), B(2, 6, 3) and C(3, 10, −1) are collinear.</p>
+<p><em>Solution.</em> AB⃗ = î + 4ĵ − 4k̂ and BC⃗ = î + 4ĵ − 4k̂. So |AB⃗| = |BC⃗| = √33 and AC⃗ = 2î + 8ĵ − 8k̂ has |AC⃗| = 2√33. Since |AC⃗| = |AB⃗| + |BC⃗| (equivalently BC⃗ = AB⃗, with B common), <strong>A, B and C are collinear</strong>.</p>
+<p><strong>17.</strong> Show that 2î − ĵ + k̂, î − 3ĵ − 5k̂ and 3î − 4ĵ − 4k̂ are the position vectors of the vertices of a right-angled triangle.</p>
+<p><em>Solution.</em> Let these be A, B, C.</p>
+<p>AB⃗ = −î − 2ĵ − 6k̂, |AB⃗|² = 41. BC⃗ = 2î − ĵ + k̂, |BC⃗|² = 6. CA⃗ = −î + 3ĵ + 5k̂, |CA⃗|² = 35.</p>
+<p>Check with the dot product: BC⃗ · CA⃗ = −2 − 3 + 5 = 0, so BC ⊥ CA. The points are not collinear (AB⃗ is not a multiple of BC⃗), so <strong>△ABC is right-angled at C</strong>. (Also 41 = 6 + 35.)</p>
+<p><strong>18.</strong> If a⃗ is a non-zero vector of magnitude a and λ is a non-zero scalar, then λa⃗ is a unit vector if</p>
+<p>(A) λ = 1 (B) λ = −1 (C) a = |λ| (D) a = 1/|λ|</p>
+<p><em>Solution.</em> |λa⃗| = |λ| a = 1 exactly when a = 1/|λ|. <strong>Answer: (D).</strong></p>
+<h3 id="exercise-10-4">Exercise 10.4</h3>
+<p><strong>1.</strong> Find |a⃗ × b⃗| if a⃗ = î − 7ĵ + 7k̂ and b⃗ = 3î − 2ĵ + 2k̂.</p>
+<p><em>Solution.</em></p>
+<pre><code>          | î    ĵ   k̂ |
+a⃗ × b⃗ =  | 1   −7   7 |
+          | 3   −2   2 |</code></pre>
+<p>= î(−14 + 14) − ĵ(2 − 21) + k̂(−2 + 21) = 0î + 19ĵ + 19k̂.</p>
+<p>|a⃗ × b⃗| = √(361 + 361) = <strong>19√2</strong>.</p>
+<p><strong>2.</strong> Find a unit vector perpendicular to each of a⃗ + b⃗ and a⃗ − b⃗, where a⃗ = 3î + 2ĵ + 2k̂ and b⃗ = î + 2ĵ − 2k̂.</p>
+<p><em>Solution.</em> a⃗ + b⃗ = 4î + 4ĵ and a⃗ − b⃗ = 2î + 4k̂.</p>
+<pre><code>                       | î   ĵ   k̂ |
+(a⃗ + b⃗) × (a⃗ − b⃗) =  | 4   4   0 |
+                       | 2   0   4 |</code></pre>
+<p>= î(16 − 0) − ĵ(16 − 0) + k̂(0 − 8) = 16î − 16ĵ − 8k̂, with magnitude √(256 + 256 + 64) = 24.</p>
+<p>Required unit vector = <strong>±(1/24)(16î − 16ĵ − 8k̂) = ±((2/3)î − (2/3)ĵ − (1/3)k̂)</strong>.</p>
+<p><strong>3.</strong> A unit vector a⃗ makes angles π/3 with î, π/4 with ĵ and an acute angle θ with k̂. Find θ and the components of a⃗.</p>
+<p><em>Solution.</em> Its direction cosines are cos(π/3) = 1/2, cos(π/4) = 1/√2 and cos θ. Since l² + m² + n² = 1:</p>
+<p>1/4 + 1/2 + cos²θ = 1, so cos²θ = 1/4 and cos θ = 1/2 (θ is acute, so cos θ &gt; 0).</p>
+<p><strong>θ = π/3</strong>, and since |a⃗| = 1, <strong>a⃗ = (1/2)î + (1/√2)ĵ + (1/2)k̂</strong>.</p>
+<p><strong>4.</strong> Show that (a⃗ − b⃗) × (a⃗ + b⃗) = 2(a⃗ × b⃗).</p>
+<p><em>Solution.</em> Using the distributive law:</p>
+<p>(a⃗ − b⃗) × (a⃗ + b⃗) = a⃗ × a⃗ + a⃗ × b⃗ − b⃗ × a⃗ − b⃗ × b⃗</p>
+<p>= 0⃗ + a⃗ × b⃗ + a⃗ × b⃗ − 0⃗ (since a⃗ × a⃗ = b⃗ × b⃗ = 0⃗ and −b⃗ × a⃗ = a⃗ × b⃗)</p>
+<p>= <strong>2(a⃗ × b⃗)</strong>.</p>
+<p><strong>5.</strong> Find λ and μ if (2î + 6ĵ + 27k̂) × (î + λĵ + μk̂) = 0⃗.</p>
+<p><em>Solution.</em></p>
+<pre><code>| î   ĵ    k̂ |
+| 2   6   27 |   = î(6μ − 27λ) − ĵ(2μ − 27) + k̂(2λ − 6) = 0⃗
+| 1   λ    μ |</code></pre>
+<p>So 6μ − 27λ = 0, 2μ − 27 = 0 and 2λ − 6 = 0. These give <strong>λ = 3</strong> and <strong>μ = 27/2</strong>, and then 6(27/2) − 27(3) = 81 − 81 = 0 ✔. (The two vectors are parallel: 1/2 = 3/6 = (27/2)/27.)</p>
+<p><strong>6.</strong> Given a⃗ · b⃗ = 0 and a⃗ × b⃗ = 0⃗, what can you conclude about a⃗ and b⃗?</p>
+<p><em>Solution.</em> If both were non-zero, a⃗ · b⃗ = 0 would make them perpendicular and a⃗ × b⃗ = 0⃗ would make them parallel. A pair of non-zero vectors cannot be both. So <strong>either a⃗ = 0⃗ or b⃗ = 0⃗</strong> (or both).</p>
+<p><strong>7.</strong> For a⃗ = a₁î + a₂ĵ + a₃k̂, b⃗ = b₁î + b₂ĵ + b₃k̂ and c⃗ = c₁î + c₂ĵ + c₃k̂, show that a⃗ × (b⃗ + c⃗) = a⃗ × b⃗ + a⃗ × c⃗.</p>
+<p><em>Solution.</em> b⃗ + c⃗ = (b₁ + c₁)î + (b₂ + c₂)ĵ + (b₃ + c₃)k̂. So</p>
+<p>a⃗ × (b⃗ + c⃗) = [a₂(b₃ + c₃) − a₃(b₂ + c₂)]î − [a₁(b₃ + c₃) − a₃(b₁ + c₁)]ĵ + [a₁(b₂ + c₂) − a₂(b₁ + c₁)]k̂</p>
+<p>= [(a₂b₃ − a₃b₂) + (a₂c₃ − a₃c₂)]î − [(a₁b₃ − a₃b₁) + (a₁c₃ − a₃c₁)]ĵ + [(a₁b₂ − a₂b₁) + (a₁c₂ − a₂c₁)]k̂</p>
+<p>Collect the b-terms and the c-terms separately:</p>
+<p>= {(a₂b₃ − a₃b₂)î − (a₁b₃ − a₃b₁)ĵ + (a₁b₂ − a₂b₁)k̂} + {(a₂c₃ − a₃c₂)î − (a₁c₃ − a₃c₁)ĵ + (a₁c₂ − a₂c₁)k̂}</p>
+<p>= <strong>a⃗ × b⃗ + a⃗ × c⃗</strong>.</p>
+<p><strong>8.</strong> If either a⃗ = 0⃗ or b⃗ = 0⃗, then a⃗ × b⃗ = 0⃗. Is the converse true? Justify with an example.</p>
+<p><em>Solution.</em> <strong>No.</strong> Take a⃗ = 2î + 3ĵ + 4k̂ and b⃗ = 4î + 6ĵ + 8k̂ = 2a⃗.</p>
+<pre><code>          | î   ĵ   k̂ |
+a⃗ × b⃗ =  | 2   3   4 |   = î(24 − 24) − ĵ(16 − 16) + k̂(12 − 12) = 0⃗
+          | 4   6   8 |</code></pre>
+<p>Yet |a⃗| = √29 ≠ 0 and |b⃗| = 2√29 ≠ 0. The cross product is zero because the vectors are parallel.</p>
+<p><strong>9.</strong> Find the area of the triangle with vertices A(1, 1, 2), B(2, 3, 5) and C(1, 5, 5).</p>
+<p><em>Solution.</em> AB⃗ = î + 2ĵ + 3k̂ and AC⃗ = 0î + 4ĵ + 3k̂.</p>
+<pre><code>            | î   ĵ   k̂ |
+AB⃗ × AC⃗ =  | 1   2   3 |   = î(6 − 12) − ĵ(3 − 0) + k̂(4 − 0) = −6î − 3ĵ + 4k̂
+            | 0   4   3 |</code></pre>
+<p>|AB⃗ × AC⃗| = √(36 + 9 + 16) = √61. Area = <strong>√61/2 square units</strong>.</p>
+<p><strong>10.</strong> Find the area of the parallelogram whose adjacent sides are a⃗ = î − ĵ + 3k̂ and b⃗ = 2î − 7ĵ + k̂.</p>
+<p><em>Solution.</em></p>
+<pre><code>          | î    ĵ   k̂ |
+a⃗ × b⃗ =  | 1   −1   3 |   = î(−1 + 21) − ĵ(1 − 6) + k̂(−7 + 2) = 20î + 5ĵ − 5k̂
+          | 2   −7   1 |</code></pre>
+<p>Area = |a⃗ × b⃗| = √(400 + 25 + 25) = √450 = <strong>15√2 square units</strong>.</p>
+<p><strong>11.</strong> |a⃗| = 3 and |b⃗| = √2/3. Then a⃗ × b⃗ is a unit vector if the angle between a⃗ and b⃗ is</p>
+<p>(A) π/6 (B) π/4 (C) π/3 (D) π/2</p>
+<p><em>Solution.</em> |a⃗ × b⃗| = |a⃗||b⃗| sin θ = 3 × (√2/3) × sin θ = √2 sin θ = 1, so sin θ = 1/√2 and θ = π/4 (θ = 3π/4 also satisfies this but is not offered). <strong>Answer: (B).</strong></p>
+<p><strong>12.</strong> The area of the rectangle with vertices A, B, C, D having position vectors −î + (1/2)ĵ + 4k̂, î + (1/2)ĵ + 4k̂, î − (1/2)ĵ + 4k̂ and −î − (1/2)ĵ + 4k̂ is</p>
+<p>(A) 1/2 (B) 1 (C) 2 (D) 4</p>
+<p><em>Solution.</em> AB⃗ = 2î and BC⃗ = −ĵ are adjacent sides. AB⃗ × BC⃗ = 2î × (−ĵ) = −2k̂, with magnitude 2. (Directly: length 2 × breadth 1 = 2.) <strong>Answer: (C) 2.</strong></p>
+<h3 id="miscellaneous-exercise-on-chapter-10">Miscellaneous Exercise on Chapter 10</h3>
+<p><strong>1.</strong> Write the unit vector in the XY-plane making an angle of 30° with the positive x-axis.</p>
+<p><em>Solution.</em> By Example 26, it is cos 30° î + sin 30° ĵ = <strong>(√3/2)î + (1/2)ĵ</strong>.</p>
+<p><strong>2.</strong> Find the scalar components and the magnitude of the vector joining P(x₁, y₁, z₁) and Q(x₂, y₂, z₂).</p>
+<p><em>Solution.</em> PQ⃗ = (x₂ − x₁)î + (y₂ − y₁)ĵ + (z₂ − z₁)k̂.</p>
+<p><strong>Scalar components: x₂ − x₁, y₂ − y₁, z₂ − z₁.</strong></p>
+<p><strong>Magnitude: |PQ⃗| = √((x₂ − x₁)² + (y₂ − y₁)² + (z₂ − z₁)²).</strong></p>
+<p><strong>3.</strong> A girl walks 4 km towards the west, then 3 km in a direction 30° east of north, and stops. Find her displacement from the starting point.</p>
+<p><em>Solution.</em> Take î towards the east and ĵ towards the north, with the start at O.</p>
+<p>First walk: OA⃗ = −4î.</p>
+<p>Second walk: 3 km at 30° east of north. Its east component is 3 sin 30° = 3/2 and its north component is 3 cos 30° = 3√3/2, so AB⃗ = (3/2)î + (3√3/2)ĵ.</p>
+<p>Displacement OB⃗ = OA⃗ + AB⃗ = (−4 + 3/2)î + (3√3/2)ĵ = <strong>−(5/2)î + (3√3/2)ĵ</strong>.</p>
+<p>Its magnitude is √(25/4 + 27/4) = √13 km (about 3.6 km), towards the north-west side.</p>
+<p><strong>4.</strong> If a⃗ = b⃗ + c⃗, is it true that |a⃗| = |b⃗| + |c⃗|? Justify.</p>
+<p><em>Solution.</em> <strong>Not in general.</strong> If b⃗ and c⃗ are two sides of a triangle and a⃗ is the third, then by the triangle inequality |a⃗| &lt; |b⃗| + |c⃗|. For example b⃗ = î and c⃗ = ĵ give a⃗ = î + ĵ, with |a⃗| = √2 but |b⃗| + |c⃗| = 2. Equality holds only when b⃗ and c⃗ point in the same direction.</p>
+<p><strong>5.</strong> Find x such that x(î + ĵ + k̂) is a unit vector.</p>
+<p><em>Solution.</em> |x(î + ĵ + k̂)| = |x|√3 = 1, so |x| = 1/√3 and <strong>x = ±1/√3</strong>.</p>
+<p><strong>6.</strong> Find a vector of magnitude 5 units parallel to the resultant of a⃗ = 2î + 3ĵ − k̂ and b⃗ = î − 2ĵ + k̂.</p>
+<p><em>Solution.</em> Resultant c⃗ = a⃗ + b⃗ = 3î + ĵ + 0k̂, |c⃗| = √10.</p>
+<p>Required vector = 5ĉ = (5/√10)(3î + ĵ) = <strong>(3√10/2)î + (√10/2)ĵ</strong> (that is, (15/√10)î + (5/√10)ĵ). The opposite vector −5ĉ is also parallel to c⃗.</p>
+<p><strong>7.</strong> For a⃗ = î + ĵ + k̂, b⃗ = 2î − ĵ + 3k̂ and c⃗ = î − 2ĵ + k̂, find a unit vector parallel to 2a⃗ − b⃗ + 3c⃗.</p>
+<p><em>Solution.</em> 2a⃗ − b⃗ + 3c⃗ = (2 − 2 + 3)î + (2 + 1 − 6)ĵ + (2 − 3 + 3)k̂ = 3î − 3ĵ + 2k̂, with magnitude √(9 + 9 + 4) = √22.</p>
+<p>Unit vector = <strong>(1/√22)(3î − 3ĵ + 2k̂)</strong> = (3/√22)î − (3/√22)ĵ + (2/√22)k̂.</p>
+<p><strong>8.</strong> Show that A(1, −2, −8), B(5, 0, −2) and C(11, 3, 7) are collinear, and find the ratio in which B divides AC.</p>
+<p><em>Solution.</em> AB⃗ = 4î + 2ĵ + 6k̂ and BC⃗ = 6î + 3ĵ + 9k̂ = (3/2)AB⃗. So AB⃗ and BC⃗ are parallel with the common point B: <strong>A, B, C are collinear</strong>. (Lengths: |AB⃗| = √56 = 2√14, |BC⃗| = √126 = 3√14, |AC⃗| = √350 = 5√14 = 2√14 + 3√14.)</p>
+<p>Let B divide AC in the ratio λ : 1. Then b⃗ = (λc⃗ + a⃗)/(λ + 1):</p>
+<p>5î − 2k̂ = ((11λ + 1)î + (3λ − 2)ĵ + (7λ − 8)k̂)/(λ + 1).</p>
+<p>From the î-components: 5λ + 5 = 11λ + 1, so λ = 2/3. (Check ĵ: 3(2/3) − 2 = 0 ✔; k̂: (14/3 − 8)/(5/3) = −2 ✔.)</p>
+<p>So <strong>B divides AC internally in the ratio 2 : 3</strong> (as also seen from |AB⃗| : |BC⃗| = 2√14 : 3√14).</p>
+<p><strong>9.</strong> P and Q have position vectors 2a⃗ + b⃗ and a⃗ − 3b⃗. Find the position vector of R dividing PQ externally in the ratio 1 : 2, and show that P is the midpoint of RQ.</p>
+<p><em>Solution.</em> External division with m = 1, n = 2:</p>
+<p>OR⃗ = (1·(a⃗ − 3b⃗) − 2·(2a⃗ + b⃗))/(1 − 2) = (a⃗ − 3b⃗ − 4a⃗ − 2b⃗)/(−1) = (−3a⃗ − 5b⃗)/(−1) = <strong>3a⃗ + 5b⃗</strong>.</p>
+<p>Midpoint of RQ = ((3a⃗ + 5b⃗) + (a⃗ − 3b⃗))/2 = (4a⃗ + 2b⃗)/2 = 2a⃗ + b⃗ = OP⃗. So <strong>P is the midpoint of RQ</strong>.</p>
+<p><strong>10.</strong> Two adjacent sides of a parallelogram are 2î − 4ĵ + 5k̂ and î − 2ĵ − 3k̂. Find the unit vector parallel to its diagonal, and its area.</p>
+<p><em>Solution.</em> Let a⃗ = 2î − 4ĵ + 5k̂ and b⃗ = î − 2ĵ − 3k̂. The diagonal from their common vertex is a⃗ + b⃗ = 3î − 6ĵ + 2k̂, with magnitude √(9 + 36 + 4) = 7.</p>
+<p>Unit vector along the diagonal = <strong>(1/7)(3î − 6ĵ + 2k̂)</strong> = (3/7)î − (6/7)ĵ + (2/7)k̂.</p>
+<p>(The other diagonal a⃗ − b⃗ = î − 2ĵ + 8k̂ gives the unit vector (î − 2ĵ + 8k̂)/√69; NCERT takes a⃗ + b⃗.)</p>
+<p>Area:</p>
+<pre><code>          | î    ĵ    k̂ |
+a⃗ × b⃗ =  | 2   −4    5 |   = î(12 + 10) − ĵ(−6 − 5) + k̂(−4 + 4) = 22î + 11ĵ + 0k̂
+          | 1   −2   −3 |</code></pre>
+<p>Area = |a⃗ × b⃗| = √(484 + 121) = √605 = <strong>11√5 square units</strong>.</p>
+<p><strong>11.</strong> Show that the direction cosines of a vector equally inclined to OX, OY and OZ are ±(1/√3, 1/√3, 1/√3).</p>
+<p><em>Solution.</em> Let the vector make the same angle α with each axis. Then its direction cosines are l = m = n = cos α. Since l² + m² + n² = 1, 3cos²α = 1, so cos α = ±1/√3. Hence the direction cosines are <strong>(1/√3, 1/√3, 1/√3) or (−1/√3, −1/√3, −1/√3)</strong>, that is ±(1/√3, 1/√3, 1/√3).</p>
+<p><strong>12.</strong> a⃗ = î + 4ĵ + 2k̂, b⃗ = 3î − 2ĵ + 7k̂ and c⃗ = 2î − ĵ + 4k̂. Find a vector d⃗ perpendicular to both a⃗ and b⃗ with c⃗ · d⃗ = 15.</p>
+<p><em>Solution.</em> A vector perpendicular to both a⃗ and b⃗ is parallel to a⃗ × b⃗:</p>
+<pre><code>          | î    ĵ   k̂ |
+a⃗ × b⃗ =  | 1    4   2 |   = î(28 + 4) − ĵ(7 − 6) + k̂(−2 − 12) = 32î − ĵ − 14k̂
+          | 3   −2   7 |</code></pre>
+<p>So d⃗ = λ(32î − ĵ − 14k̂). Then c⃗ · d⃗ = λ(64 + 1 − 56) = 9λ = 15, so λ = 5/3.</p>
+<p><strong>d⃗ = (5/3)(32î − ĵ − 14k̂) = (160/3)î − (5/3)ĵ − (70/3)k̂.</strong></p>
+<p><strong>13.</strong> The scalar product of î + ĵ + k̂ with a unit vector along the sum of 2î + 4ĵ − 5k̂ and λî + 2ĵ + 3k̂ is equal to 1. Find λ.</p>
+<p><em>Solution.</em> Sum s⃗ = (2 + λ)î + 6ĵ − 2k̂, |s⃗| = √((2 + λ)² + 36 + 4) = √(λ² + 4λ + 44).</p>
+<p>(î + ĵ + k̂) · s⃗/|s⃗| = (2 + λ + 6 − 2)/√(λ² + 4λ + 44) = (λ + 6)/√(λ² + 4λ + 44) = 1.</p>
+<p>Squaring: λ² + 12λ + 36 = λ² + 4λ + 44, so 8λ = 8 and <strong>λ = 1</strong>. (Check: λ + 6 = 7 &gt; 0 and √(1 + 4 + 44) = 7 ✔.)</p>
+<p><strong>14.</strong> a⃗, b⃗, c⃗ are mutually perpendicular vectors of equal magnitude. Show that a⃗ + b⃗ + c⃗ is equally inclined to a⃗, b⃗ and c⃗.</p>
+<p><em>Solution.</em> Let |a⃗| = |b⃗| = |c⃗| = k, and a⃗ · b⃗ = b⃗ · c⃗ = c⃗ · a⃗ = 0.</p>
+<p>|a⃗ + b⃗ + c⃗|² = k² + k² + k² + 0 = 3k², so |a⃗ + b⃗ + c⃗| = √3 k.</p>
+<p>Angle α with a⃗: cos α = (a⃗ + b⃗ + c⃗) · a⃗/(√3 k · k) = (k² + 0 + 0)/(√3 k²) = 1/√3.</p>
+<p>In the same way, the angles β with b⃗ and γ with c⃗ satisfy cos β = cos γ = 1/√3. So <strong>α = β = γ = cos⁻¹(1/√3)</strong>: the sum is equally inclined to all three.</p>
+<p><strong>15.</strong> Prove that (a⃗ + b⃗) · (a⃗ + b⃗) = |a⃗|² + |b⃗|² if and only if a⃗ and b⃗ are perpendicular, for non-zero a⃗ and b⃗.</p>
+<p><em>Solution.</em> (a⃗ + b⃗) · (a⃗ + b⃗) = |a⃗|² + 2a⃗ · b⃗ + |b⃗|² always. So</p>
+<p>(a⃗ + b⃗) · (a⃗ + b⃗) = |a⃗|² + |b⃗|² ⇔ 2a⃗ · b⃗ = 0 ⇔ a⃗ · b⃗ = 0 ⇔ <strong>a⃗ ⊥ b⃗</strong> (since both are non-zero).</p>
+<p>(This is Pythagoras&#x27; theorem in vector form.)</p>
+<p><strong>16.</strong> If θ is the angle between a⃗ and b⃗, then a⃗ · b⃗ ≥ 0 only when</p>
+<p>(A) 0 &lt; θ &lt; π/2 (B) 0 ≤ θ ≤ π/2 (C) 0 &lt; θ &lt; π (D) 0 ≤ θ ≤ π</p>
+<p><em>Solution.</em> a⃗ · b⃗ = |a⃗||b⃗| cos θ ≥ 0 ⇔ cos θ ≥ 0 ⇔ 0 ≤ θ ≤ π/2 (θ lies in [0, π]). <strong>Answer: (B).</strong></p>
+<p><strong>17.</strong> a⃗ and b⃗ are unit vectors and θ is the angle between them. Then a⃗ + b⃗ is a unit vector if</p>
+<p>(A) θ = π/4 (B) θ = π/3 (C) θ = π/2 (D) θ = 2π/3</p>
+<p><em>Solution.</em> |a⃗ + b⃗|² = 1 + 1 + 2cos θ = 2 + 2cos θ. For this to equal 1: cos θ = −1/2, so θ = 2π/3. <strong>Answer: (D).</strong></p>
+<p><strong>18.</strong> The value of î · (ĵ × k̂) + ĵ · (î × k̂) + k̂ · (î × ĵ) is</p>
+<p>(A) 0 (B) −1 (C) 1 (D) 3</p>
+<p><em>Solution.</em> ĵ × k̂ = î, î × k̂ = −ĵ and î × ĵ = k̂. So the value is î · î + ĵ · (−ĵ) + k̂ · k̂ = 1 − 1 + 1 = 1. <strong>Answer: (C).</strong></p>
+<p><strong>19.</strong> If θ is the angle between any two vectors a⃗ and b⃗, then |a⃗ · b⃗| = |a⃗ × b⃗| when θ is</p>
+<p>(A) 0 (B) π/4 (C) π/2 (D) π</p>
+<p><em>Solution.</em> |a⃗||b⃗||cos θ| = |a⃗||b⃗| sin θ, so |cos θ| = sin θ, which happens at θ = π/4 (or 3π/4, not offered). Check the others: at θ = 0 or π, |a⃗ · b⃗| = |a⃗||b⃗| but |a⃗ × b⃗| = 0; at θ = π/2 it is the other way round. <strong>Answer: (B).</strong></p>
+<h2 id="think-deeper-short-and-long-answers">Think deeper: short and long answers</h2>
+<h3 id="short-answer-questions-3-marks-each">Short answer questions (3 marks each)</h3>
+<p><strong>Q1.</strong> If a⃗ and b⃗ are unit vectors inclined at an angle θ, prove that |a⃗ − b⃗| = 2 sin(θ/2).</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">Write the square of the magnitude as a dot product: |a⃗ − b⃗|² = (a⃗ − b⃗) · (a⃗ − b⃗) = |a⃗|² − 2a⃗ · b⃗ + |b⃗|².</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">Both are unit vectors and a⃗ · b⃗ = cos θ, so |a⃗ − b⃗|² = 1 − 2cos θ + 1 = 2(1 − cos θ).</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">Use 1 − cos θ = 2sin²(θ/2): |a⃗ − b⃗|² = 4sin²(θ/2).</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">Since 0 ≤ θ ≤ π, θ/2 lies in [0, π/2], so sin(θ/2) ≥ 0 and the positive square root is 2 sin(θ/2).</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>Since a magnitude is the square root of a dot product, |a⃗ − b⃗|² = (a⃗ − b⃗) · (a⃗ − b⃗) = |a⃗|² + |b⃗|² − 2a⃗ · b⃗. For unit vectors |a⃗| = |b⃗| = 1 and a⃗ · b⃗ = 1 × 1 × cos θ = cos θ, so |a⃗ − b⃗|² = 2 − 2cos θ = 2(1 − cos θ) = 4sin²(θ/2). The angle between two vectors lies between 0 and π, so θ/2 is between 0 and π/2 and sin(θ/2) is not negative. Taking the non-negative square root gives |a⃗ − b⃗| = 2 sin(θ/2), as required.</p></div></div>
+<p><strong>Q2.</strong> Find a vector of magnitude 6 that is perpendicular to both a⃗ = 2î − ĵ + 2k̂ and b⃗ = 4î − ĵ + 3k̂.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">A vector perpendicular to both is parallel to a⃗ × b⃗. Expand the determinant with rows î ĵ k̂ / 2 −1 2 / 4 −1 3.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">î((−1)(3) − (2)(−1)) − ĵ((2)(3) − (2)(4)) + k̂((2)(−1) − (−1)(4)) = −î + 2ĵ + 2k̂.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">Its magnitude is √(1 + 4 + 4) = 3, so the unit vectors are ±(−î + 2ĵ + 2k̂)/3.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">Multiply by 6: ±(−2î + 4ĵ + 4k̂). Check: (−2)(2) + 4(−1) + 4(2) = 0 and (−2)(4) + 4(−1) + 4(3) = 0.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>Any vector perpendicular to both a⃗ and b⃗ is parallel to their cross product. Expanding the determinant, a⃗ × b⃗ = î(−3 + 2) − ĵ(6 − 8) + k̂(−2 + 4) = −î + 2ĵ + 2k̂, whose magnitude is √(1 + 4 + 4) = 3. So the unit vectors perpendicular to both are ±(1/3)(−î + 2ĵ + 2k̂). Multiplying by 6, the required vectors are −2î + 4ĵ + 4k̂ and 2î − 4ĵ − 4k̂. Both have dot product zero with a⃗ and with b⃗, and both have magnitude √(4 + 16 + 16) = 6.</p></div></div>
+<h3 id="long-answer-question-5-marks">Long answer question (5 marks)</h3>
+<p><strong>Q3.</strong> Let a⃗ = î + ĵ + k̂ and b⃗ = ĵ − k̂. Find a vector c⃗ such that a⃗ × c⃗ = b⃗ and a⃗ · c⃗ = 3. Explain why such a c⃗ can exist only because a⃗ · b⃗ = 0.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">Let c⃗ = xî + yĵ + zk̂. Expanding the determinant with rows î ĵ k̂ / 1 1 1 / x y z gives a⃗ × c⃗ = (z − y)î + (x − z)ĵ + (y − x)k̂.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">Compare with b⃗ = 0î + 1ĵ − 1k̂: z − y = 0, x − z = 1, y − x = −1 (the third follows from the first two).</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">The dot condition gives x + y + z = 3. With z = y and x = y + 1: 3y + 1 = 3, so y = 2/3.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">Then z = 2/3 and x = 5/3, so c⃗ = (5/3)î + (2/3)ĵ + (2/3)k̂. Check a⃗ × c⃗ = ĵ − k̂ and a⃗ · c⃗ = 3.</span></li><li class="sv-step"><span class="sv-n">5</span><span class="sv-t">a⃗ × c⃗ is always perpendicular to a⃗, so a⃗ × c⃗ = b⃗ is possible only if a⃗ · b⃗ = 0; here a⃗ · b⃗ = 0 + 1 − 1 = 0.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>Let c⃗ = xî + yĵ + zk̂. Expanding the determinant with rows î, ĵ, k̂; 1, 1, 1; x, y, z gives a⃗ × c⃗ = (z − y)î + (x − z)ĵ + (y − x)k̂. For this to equal b⃗ = ĵ − k̂ we need z − y = 0, x − z = 1 and y − x = −1. The three equations are not independent (they add up to 0 = 0), so the cross-product condition alone cannot fix c⃗: any vector λa⃗ can be added to one solution without changing a⃗ × c⃗.</p><p>The second condition removes this freedom. a⃗ · c⃗ = x + y + z = 3. Putting z = y and x = y + 1 gives (y + 1) + y + y = 3, so 3y = 2 and y = 2/3. Hence z = 2/3 and x = 5/3, and c⃗ = (5/3)î + (2/3)ĵ + (2/3)k̂ = (1/3)(5î + 2ĵ + 2k̂). Checking: a⃗ × c⃗ = (2/3 − 2/3)î + (5/3 − 2/3)ĵ + (2/3 − 5/3)k̂ = ĵ − k̂ = b⃗, and a⃗ · c⃗ = 5/3 + 2/3 + 2/3 = 3.</p><p>Such a c⃗ can exist only because b⃗ is perpendicular to a⃗. The vector a⃗ × c⃗ is, by definition, perpendicular to a⃗ for every c⃗, so the equation a⃗ × c⃗ = b⃗ has no solution unless a⃗ · b⃗ = 0. Here a⃗ · b⃗ = 0 + 1 − 1 = 0, so the equation is consistent, and the dot-product condition then picks out exactly one vector, c⃗ = (5î + 2ĵ + 2k̂)/3.</p></div></div>
+<h2 id="practice-questions">Practice questions</h2>
+<ol><li>(1 mark) Find the unit vector in the direction of 6î − 2ĵ + 3k̂.</li><li>(1 mark) If |a⃗| = 4, |b⃗| = 3 and a⃗ · b⃗ = 6, find the angle between a⃗ and b⃗.</li><li>(2 marks) Find λ if 2î + λĵ + k̂ and î − 2ĵ + 3k̂ are perpendicular.</li><li>(2 marks) Find the projection of a⃗ = 2î − ĵ + k̂ on b⃗ = î + 2ĵ + 2k̂.</li><li>(2 marks) The diagonals of a parallelogram are d⃗₁ = 3î + ĵ − 2k̂ and d⃗₂ = î − 3ĵ + 4k̂. Find its area.</li><li>(3 marks) Find the position vector of the point R that divides the join of P(1, 2, −1) and Q(4, −1, 5) externally in the ratio 2 : 1.</li><li>(3 marks) If a⃗ + b⃗ + c⃗ = 0⃗ with |a⃗| = 3, |b⃗| = 5 and |c⃗| = 7, find the angle between a⃗ and b⃗.</li><li>(3 marks) Find the unit vectors perpendicular to both a⃗ = î + ĵ + k̂ and b⃗ = î − ĵ + 2k̂.</li><li>(5 marks) A(1, 2, 3), B(2, −1, 4) and C(4, 5, −1) are the vertices of a triangle. Find (a) the area of △ABC, (b) cos A, and (c) the length of the altitude from C to AB.</li><li>(Case-based, 4 marks) A drone takes off from its base O. In the first leg it flies along a⃗ = 2î + 3ĵ + 6k̂ (in km), and in the second leg along b⃗ = 4î − 3ĵ (in km). (a) How far does it fly in the first leg? (1) (b) Find the direction cosines of the first leg. (1) (c) Find its final displacement from O and the cosine of the angle between the two legs. (2)</li></ol>
+<h3 id="answers">Answers</h3>
+<ol><li>|6î − 2ĵ + 3k̂| = √(36 + 4 + 9) = 7, so the unit vector is <strong>(6/7)î − (2/7)ĵ + (3/7)k̂</strong>.</li><li>cos θ = 6/(4 × 3) = 1/2, so <strong>θ = π/3</strong>.</li><li>2 − 2λ + 3 = 0, so <strong>λ = 5/2</strong>.</li><li>a⃗ · b⃗ = 2 − 2 + 2 = 2 and |b⃗| = 3, so the projection is <strong>2/3</strong>.</li><li>d⃗₁ × d⃗₂ = −2î − 14ĵ − 10k̂, magnitude √300 = 10√3. Area = ½|d⃗₁ × d⃗₂| = <strong>5√3 square units</strong>.</li><li>r⃗ = (2q⃗ − p⃗)/(2 − 1) = 2(4î − ĵ + 5k̂) − (î + 2ĵ − k̂) = <strong>7î − 4ĵ + 11k̂</strong>.</li><li>c⃗ = −(a⃗ + b⃗), so 49 = 9 + 25 + 2a⃗ · b⃗, giving a⃗ · b⃗ = 15/2. cos θ = (15/2)/(3 × 5) = 1/2, so <strong>θ = π/3 (60°)</strong>.</li><li>a⃗ × b⃗ = 3î − ĵ − 2k̂, magnitude √14. Unit vectors: <strong>±(3î − ĵ − 2k̂)/√14</strong>.</li><li>AB⃗ = î − 3ĵ + k̂, AC⃗ = 3î + 3ĵ − 4k̂. (a) AB⃗ × AC⃗ = 9î + 7ĵ + 12k̂, magnitude √274, so <strong>area = √274/2 square units</strong>. (b) AB⃗ · AC⃗ = 3 − 9 − 4 = −10, |AB⃗| = √11, |AC⃗| = √34, so <strong>cos A = −10/√374</strong> (angle A is obtuse). (c) Area = ½ × AB × h, so h = √274/√11 = <strong>√(274/11) ≈ 4.99 units</strong>.</li><li>(a) |a⃗| = √(4 + 9 + 36) = <strong>7 km</strong>. (b) <strong>2/7, 3/7, 6/7</strong>. (c) Displacement a⃗ + b⃗ = <strong>6î + 0ĵ + 6k̂</strong>, magnitude <strong>6√2 km</strong>. a⃗ · b⃗ = 8 − 9 + 0 = −1 and |b⃗| = 5, so cos θ = <strong>−1/35</strong>.</li></ol>
+    </div></div>
+  </div>
+  <div class="wrap"><aside class="safe" role="note" aria-label="Important: please read"><p class="safe-h">🛡️ Please read before you study</p><ul><li><span aria-hidden="true">📘</span> For study only. These notes are prepared with the help of AI and checked, but they can still contain mistakes. Confirm important facts with your textbook, official sources and teachers. Always check the current CBSE syllabus for your session and follow your NCERT textbook and teachers.</li><li><span aria-hidden="true">🏛️</span> Aarambh is an independent, free library. It is not connected with or approved by CBSE, NCERT, UPSC, NTA, NMC, BCI, any university or any exam board.</li></ul><p class="safe-f">Found an error? <a class="lnk btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Mathematics%20%2F%20Chapter%2010%20Vector%20Algebra.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a> · Read the full <a href="../../../terms/">Terms of use and disclaimer</a>.</p></aside></div>
+  <div class="wrap ch-end">
+    <button class="btn ch-done" type="button" data-done data-key="c12-maths/vector-algebra" data-subj="c12-maths" data-title="Vector Algebra" data-sub="Class 12 Mathematics">✓ Mark this chapter as done</button>
+    <p class="ch-report">Spotted an error in this chapter? <a class="lnk btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Mathematics%20%2F%20Chapter%2010%20Vector%20Algebra.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a> and it will be checked and fixed.</p>
+  </div>
+  <div class="wrap"><nav class="pn" aria-label="Chapters"><a class="pn-prev" href="../../../subjects/c12-maths/differential-equations/"><span>Chapter 9</span>Differential Equations</a><a class="pn-next" href="../../../subjects/c12-maths/three-dimensional-geometry/"><span>Chapter 11</span>Three Dimensional Geometry</a></nav></div>
+</article>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p class="foot-name">Aarambh</p>
+    <p>Notes for school, UPSC, law, MBBS and personality development. Free to read, download and share for study.</p>
+    <p class="foot-links"><a href="../../../about/">About</a><a href="../../../privacy/">Privacy policy</a><a href="../../../terms/">Terms and disclaimer</a><a href="../../../feedback/">Feedback</a></p>
+    <p class="foot-small">Aarambh is an independent study resource. It is not affiliated with the Union Public Service Commission (UPSC), any government body, or any university.</p>
+    <p class="foot-small">Notes are prepared for exam revision. Check figures, dates and sections against your standard textbooks and the current syllabus before relying on them. MBBS notes are for exam study, not medical advice.</p>
+  </div>
+</footer>
+<script src="../../../assets/site.js?v=da087dc71c" defer></script>
+<script src="../../../assets/quiz.js?v=da087dc71c" defer></script>
+<script src="../../../assets/anim.js?v=da087dc71c" defer></script>
+<script src="../../../assets/level.js?v=da087dc71c" defer></script>
+<script src="../../../assets/solve.js?v=da087dc71c" defer></script>
+<script src="../../../assets/progress.js?v=da087dc71c" defer></script>
+<script src="../../../assets/ticker.js?v=da087dc71c" defer></script>
+<script src="../../../assets/mindmap.js?v=da087dc71c" defer></script>
+<script src="../../../assets/scenes.js?v=da087dc71c" defer></script>
+
+</body>
+</html>

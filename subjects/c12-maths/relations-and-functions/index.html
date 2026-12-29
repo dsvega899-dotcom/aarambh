@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-palette="saffron">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://docs.google.com; frame-src 'none'; worker-src 'self'; manifest-src 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relations and Functions · Class 12 Mathematics · Aarambh</title>
+<meta name="description" content="Empty and universal relations, reflexive, symmetric and transitive relations, equivalence relations and equivalence classes, one-one (injective), onto (surjecti">
+<link rel="canonical" href="https://dsvega899-dotcom.github.io/aarambh/subjects/c12-maths/relations-and-functions/">
+<meta property="og:site_name" content="Aarambh">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Relations and Functions · Class 12 Mathematics">
+<meta property="og:description" content="Empty and universal relations, reflexive, symmetric and transitive relations, equivalence relations and equivalence classes, one-one (injective), onto (surjecti">
+<meta property="og:url" content="https://dsvega899-dotcom.github.io/aarambh/subjects/c12-maths/relations-and-functions/">
+<meta property="og:image" content="https://dsvega899-dotcom.github.io/aarambh/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aarambh: free UPSC and college notes">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://dsvega899-dotcom.github.io/aarambh/assets/og.png">
+<meta name="theme-color" content="#060a14">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../../assets/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Aarambh">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="../../../assets/site.css?v=da087dc71c">
+<script src="../../../assets/boot.js?v=da087dc71c"></script>
+</head>
+<body class="is-entry is-chapter" data-root="../../../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <a class="mark" href="../../../" title="Go to the Aarambh home page" aria-label="Aarambh home"><span class="mark-glyph" aria-hidden="true">आ</span><span class="mark-name">Aarambh</span></a>
+  <nav class="topnav" aria-label="Main">
+    <button type="button" class="lvl-chip" data-open-level aria-label="Change what you are studying"><span data-lvl-label>📚 Choose level</span> ▾</button>
+    <a href="../../../departments/" data-nav="departments">Departments</a>
+    <a href="../../../boards/" data-nav="boards">🎯 Boards</a>
+    <a href="../../../pyq/" data-nav="pyq">PYQs</a>
+    <a href="../../../my-study/" data-nav="mystudy">📌 My study</a>
+    <a href="../../../search/?kind=question" data-nav="questions">Questions</a>
+    <a href="../../../quiz/" data-nav="quiz">Quiz</a>
+    <a href="../../../search/" data-nav="search">Search</a>
+    <a href="../../../feedback/" data-nav="feedback">Feedback</a>
+    <a href="../../../notices/" data-nav="notices" class="bell" aria-label="Notifications"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="bell-n" data-bell hidden></span></a>
+    <button class="install-btn" type="button" data-install hidden>Install app</button>
+  </nav>
+</header>
+<div class="ticker" data-ticker role="region" aria-label="Today's news and updates"><span class="tk-badge"><i></i>TODAY</span><div class="tk-view"><div class="tk-track" data-tk-track><a class="tk-item tk-soon" data-until="2026-12-31" href="../../../subjects/c12-maths/"><span class="tk-ico">🔜</span>Writing now: Class 12 Mathematics · 13 chapters live · new chapters every few hours</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2026-12-29" href="../../../subjects/c12-chemistry/"><span class="tk-ico">🆕</span>New: Class 12 Chemistry complete · 10 chapters, every NCERT example and exercise solved, 52 diagrams, video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-07" href="https://consortiumofnlus.ac.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CLAT 2027: UG counselling is on hold while the Delhi High Court hears result challenges · next hearing 7 January · result grievances close 24 December</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-14" href="https://upsc.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>UPSC Civil Services 2027 notification on 13 January 2027 · Prelims on 23 May 2027</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-21" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE boards from 16 Feb 2027 · Class 10: Maths 17 Feb, Science 22 Feb, Social Science 8 Mar · Class 12: Physics 16 Feb, Chemistry 27 Feb, Maths 9 Mar</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-10" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE Class 10 and 12 practical exams start 1 January 2027 in regular schools · check your date with your school</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-20" href="https://www.nta.ac.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>JEE Main 2027 Session 1 exams on 20–24 and 28 January · exam city slip expected on 30 December on the NTA site</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-10" href="https://nationallawuniversitydelhi.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>AILET 2027 results are out (17 Dec) · download your scorecard and follow admission updates on the NLU Delhi website</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-10" href="https://ugcnet.nta.nic.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>UGC NET December 2026 exams ended on 21 Dec · the provisional answer key and objection window will come on the NTA site</a><span class="tk-sep">◆</span><span class="tk-item tk-soon" data-until="2027-03-31"><span class="tk-ico">🔜</span>हिंदी संस्करण जल्द आ रहा है · Hindi version coming soon for School and UPSC</span><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-03-31" href="../../../departments/"><span class="tk-ico">🔜</span>New subjects with full chapters come every few hours on weekdays</a><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-01-31" href="../../../school/"><span class="tk-ico">🔜</span>Class 12 complete chapter-wise notes · all streams by mid-January 2027</a><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-02-15" href="../../../school/"><span class="tk-ico">🔜</span>Class 10 complete chapter-wise notes · by end of January 2027, before the boards</a><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-03-31" href="../../../departments/"><span class="tk-ico">🔜</span>Class 9 and Class 11 complete notes · by mid-February 2027 · UPSC by mid-March</a><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-04-30" href="../../../departments/"><span class="tk-ico">🔜</span>Law and MBBS complete notes · by end of April 2027 · Hindi version after that</a><span class="tk-sep">◆</span></div></div><button type="button" class="tk-x" data-tk-x aria-label="Hide the news strip for today">✕</button></div>
+<main id="main">
+<article class="entry entry--note chapter" style="--c:#3b5bdb">
+  <div class="wrap entry-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a><span>/</span><a href="../../../subjects/c12-maths/">Class 12 Mathematics</a><span>/</span><span>Chapter 1</span></nav>
+    <p class="eyebrow"><span class="kind">Chapter 1 of 13</span> · Class 12 · CBSE</p>
+    <h1>Relations and Functions</h1>
+    <p class="entry-meta"><span class="rt">70 min read</span> · Notes, diagrams and practice questions</p>
+    <div class="entry-actions">
+      <button class="btn" type="button" data-print>⬇ Download this chapter (PDF)</button>
+      <a class="btn btn--quiet" href="../../../subjects/c12-maths/all/">⬇ Whole subject (PDF)</a>
+      <button class="btn btn--quiet" type="button" data-save data-key="c12-maths/relations-and-functions" data-title="Relations and Functions" data-sub="Class 12 Mathematics">☆ Save</button>
+      <button class="btn btn--quiet" type="button" data-share>Copy link</button>
+      <a class="btn btn--quiet btn--wa" href="https://wa.me/?text=Relations%20and%20Functions%20%28Class%2012%20Mathematics%29%3A%20free%20notes%20on%20Aarambh%20https%3A%2F%2Fdsvega899-dotcom.github.io%2Faarambh%2Fsubjects%2Fc12-maths%2Frelations-and-functions%2F" target="_blank" rel="noopener noreferrer">🟢 Share on WhatsApp</a>
+      <a class="btn btn--quiet btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Mathematics%20%2F%20Chapter%201%20Relations%20and%20Functions.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a>
+    </div>
+  </div>
+  <div class="wrap entry-grid">
+    <nav class="toc" aria-label="In this chapter"><p>In this chapter</p><ol><li class="toc-2"><a href="#chapter-coverage">Chapter coverage</a></li><li class="toc-2"><a href="#1-1-introduction">1.1 Introduction</a></li><li class="toc-2"><a href="#1-2-types-of-relations">1.2 Types of Relations</a></li><li class="toc-2"><a href="#1-3-types-of-functions">1.3 Types of Functions</a></li><li class="toc-2"><a href="#1-4-composition-of-functions-and-invertible-function">1.4 Composition of Functions and Invertible Function</a></li><li class="toc-2"><a href="#miscellaneous-examples">Miscellaneous Examples</a></li><li class="toc-2"><a href="#summary">Summary</a></li><li class="toc-2"><a href="#historical-note">Historical Note</a></li><li class="toc-2"><a href="#key-formulas">Key formulas</a></li><li class="toc-2"><a href="#common-mistakes">Common mistakes</a></li><li class="toc-2"><a href="#ncert-exercise-solutions">NCERT exercise solutions</a></li><li class="toc-2"><a href="#think-deeper-short-and-long-answers">Think deeper: short and long answers</a></li><li class="toc-2"><a href="#practice-questions">Practice questions</a></li></ol></nav>
+    <div class="sheet"><div class="prose">
+<h2 id="chapter-coverage">Chapter coverage</h2>
+<p>Every part of the NCERT chapter (Mathematics Part I, Class 12, Chapter 1, current rationalised book), in book order:</p>
+<ul><li>✅ 1.1 Introduction · relation from A to B as a subset of A × B · function as a special relation · domain, codomain and range (recap of Class XI)</li><li>✅ 1.2 Types of Relations · empty relation and universal relation (trivial relations) · Example 1 · remark on the notation a R b · reflexive, symmetric and transitive relations · equivalence relation · Examples 2–5 · equivalence classes and partitions (even/odd integers; ℤ split by remainders on division by 3) · Example 6</li><li>✅ 1.3 Types of Functions · arrow diagrams of four functions · one-one (injective) and many-one functions · onto (surjective) functions · remark: onto ⇔ range = codomain · one-one and onto (bijective) functions · Examples 7–14 · remark: for a finite set, one-one ⇔ onto</li><li>✅ 1.4 Composition of Functions and Invertible Function · definition of gof · Examples 15–16 · invertible function and its inverse f⁻¹ · f is invertible ⇔ f is one-one and onto · Example 17</li><li>✅ Miscellaneous Examples 18–26</li><li>✅ Summary · Historical Note</li><li>✅ All NCERT exercise questions solved (Exercise 1.1, Exercise 1.2, Miscellaneous Exercise on Chapter 1)</li></ul>
+<blockquote><p><strong>CBSE 2026-27:</strong> This chapter and Chapter 2 together make up <strong>Unit I Relations and Functions (8 marks)</strong>. The syllabus for this chapter is: <strong>types of relations</strong> (reflexive, symmetric, transitive and equivalence relations) and <strong>one-one and onto functions</strong>. Section 1.4 (composition of functions and invertible functions) is still printed in the rationalised book, with Examples 15–17 but <strong>no exercise</strong>. It is not named in the CBSE 2026-27 syllabus, so read it to understand the ideas, but it is not examined on its own. <strong>Binary operations</strong> (old Section 1.5) and the old Exercises 1.3 and 1.4 were <strong>removed</strong> in the 2023 rationalisation.</p></blockquote>
+<h2 id="1-1-introduction">1.1 Introduction</h2>
+<p>In everyday language a <strong>relation</strong> is a link between two things: &quot;is the brother of&quot;, &quot;is a student of&quot;, &quot;is taller than&quot;, &quot;lives in the same town as&quot;. In mathematics we meet links such as &quot;is less than&quot;, &quot;is parallel to&quot;, &quot;is a subset of&quot;, &quot;is congruent to&quot; and &quot;divides&quot;.</p>
+<p>All of these have the same shape: we have two sets, and some objects of the first set are linked to some objects of the second. We record the link by listing the <strong>ordered pairs</strong> (a, b) in which a is linked to b. This gives the mathematical meaning:</p>
+<p><strong>Relation.</strong> A relation R from a set A to a set B is any subset of the Cartesian product A × B. If (a, b) ∈ R we say &quot;a is related to b&quot;. A relation <strong>from A to A</strong> is called a <strong>relation in (or on) A</strong>; it is a subset of A × A.</p>
+<p>The subset is chosen by some rule that connects the first entry of a pair with the second, but mathematically <em>any</em> subset of A × B counts as a relation. The rule does not need to have a meaning in real life.</p>
+<p><strong>Function.</strong> A function f from A to B is a special relation from A to B in which <strong>every element of A</strong> is related to <strong>exactly one element of B</strong>. We write f : A → B, and f(a) for the element of B linked to a.</p>
+<ul><li><strong>A</strong> is the <strong>domain</strong> of f, <strong>B</strong> is the <strong>codomain</strong>.</li><li>The <strong>range</strong> of f is the set of all images {f(a) : a ∈ A}. It is a subset of the codomain.</li></ul>
+<p>In Class XI you met relations and functions, their domains and ranges, and graphs of real functions. In this chapter we sort relations into types (reflexive, symmetric, transitive, equivalence), sort functions into types (one-one, onto, bijective), and then look at how two functions can be combined (composition) and when a function can be &quot;undone&quot; (inverse).</p>
+<h2 id="1-2-types-of-relations">1.2 Types of Relations</h2>
+<p>Throughout this section R is a relation in a set A, that is, R ⊂ A × A.</p>
+<h3 id="empty-and-universal-relations">Empty and universal relations</h3>
+<p><strong>Definition 1 (empty relation).</strong> R is the <strong>empty relation</strong> if no element of A is related to any element of A, that is, <strong>R = ∅</strong> ⊂ A × A.</p>
+<p><strong>Definition 2 (universal relation).</strong> R is the <strong>universal relation</strong> if every element of A is related to every element of A, that is, <strong>R = A × A</strong>.</p>
+<p>These two extreme cases are called <strong>trivial relations</strong>. They are the smallest and the largest relations possible in A.</p>
+<p><strong>Example 1.</strong> Let A be the set of all students of a boys&#x27; school. Show that the relation R = {(a, b) : a is a sister of b} is empty, and that R′ = {(a, b) : the heights of a and b differ by less than 3 metres} is universal.</p>
+<p><em>Solution.</em> Every student of the school is a boy, so no student can be the sister of any student. Hence no pair (a, b) belongs to R, and <strong>R = ∅, the empty relation</strong>.</p>
+<p>No two school students can have heights that differ by 3 m or more (no human is anywhere near 3 m taller than another). So every pair (a, b) ∈ A × A satisfies the condition, and <strong>R′ = A × A, the universal relation</strong>.</p>
+<blockquote><p><strong>Remark (notation):</strong> Instead of writing (a, b) ∈ R we often write <strong>a R b</strong>, read &quot;a is related to b&quot;. Relations can be described in roster form (listing pairs) or in set-builder form. For example, the relation in {1, 2, 3, 4} given by R = {(a, b) : b = a + 1} is {(1, 2), (2, 3), (3, 4)} in roster form, and we may also say &quot;a R b if and only if b = a + 1&quot;.</p></blockquote>
+<h3 id="reflexive-symmetric-and-transitive-relations">Reflexive, symmetric and transitive relations</h3>
+<p><strong>Definition 3.</strong> A relation R in a set A is called</p>
+<p>(i) <strong>reflexive</strong> if (a, a) ∈ R for <strong>every</strong> a ∈ A;</p>
+<p>(ii) <strong>symmetric</strong> if (a₁, a₂) ∈ R implies (a₂, a₁) ∈ R, for all a₁, a₂ ∈ A;</p>
+<p>(iii) <strong>transitive</strong> if (a₁, a₂) ∈ R and (a₂, a₃) ∈ R together imply (a₁, a₃) ∈ R, for all a₁, a₂, a₃ ∈ A.</p>
+<p>In words: reflexive means &quot;every element is related to itself&quot;; symmetric means &quot;if a is related to b, then b is related to a&quot;; transitive means &quot;if a is related to b and b to c, then a is related to c&quot;.</p>
+<p><strong>Definition 4 (equivalence relation).</strong> A relation R in A is an <strong>equivalence relation</strong> if it is reflexive, symmetric <strong>and</strong> transitive.</p>
+<p><strong>How to test a relation:</strong></p>
+<div class="table"><table><thead><tr><th>Property</th><th>To prove it</th><th>To disprove it</th></tr></thead><tbody><tr><td>Reflexive</td><td>show (a, a) ∈ R for an arbitrary a ∈ A</td><td>find one a with (a, a) ∉ R</td></tr><tr><td>Symmetric</td><td>assume (a, b) ∈ R, deduce (b, a) ∈ R</td><td>find one pair (a, b) ∈ R with (b, a) ∉ R</td></tr><tr><td>Transitive</td><td>assume (a, b), (b, c) ∈ R, deduce (a, c) ∈ R</td><td>find (a, b), (b, c) ∈ R with (a, c) ∉ R</td></tr></tbody></table></div>
+<p>A property that is a promise &quot;if … then …&quot; (symmetric, transitive) is automatically true when there is nothing to check. For example, if no two pairs of R fit together as (a, b), (b, c), then R is transitive (we say it is <strong>vacuously</strong> transitive).</p>
+<p><strong>Example 2.</strong> Let T be the set of all triangles in a plane, and R = {(T₁, T₂) : T₁ is congruent to T₂}. Show that R is an equivalence relation.</p>
+<p><em>Solution.</em></p>
+<ul><li><strong>Reflexive:</strong> every triangle is congruent to itself, so (T, T) ∈ R for every T ∈ T.</li><li><strong>Symmetric:</strong> if T₁ ≅ T₂ then T₂ ≅ T₁. So (T₁, T₂) ∈ R ⇒ (T₂, T₁) ∈ R.</li><li><strong>Transitive:</strong> if T₁ ≅ T₂ and T₂ ≅ T₃, then T₁ ≅ T₃. So (T₁, T₂), (T₂, T₃) ∈ R ⇒ (T₁, T₃) ∈ R.</li></ul>
+<p>Hence <strong>R is an equivalence relation</strong>.</p>
+<p><strong>Example 3.</strong> Let L be the set of all lines in a plane and R = {(L₁, L₂) : L₁ is perpendicular to L₂}. Show that R is symmetric but neither reflexive nor transitive.</p>
+<p><em>Solution.</em></p>
+<ul><li><strong>Not reflexive:</strong> no line is perpendicular to itself, so (L, L) ∉ R for any L.</li><li><strong>Symmetric:</strong> if L₁ ⊥ L₂ then L₂ ⊥ L₁, so (L₁, L₂) ∈ R ⇒ (L₂, L₁) ∈ R.</li><li><strong>Not transitive:</strong> take L₁ ⊥ L₂ and L₂ ⊥ L₃. Two lines perpendicular to the same line are parallel, so L₁ ∥ L₃, and L₁ is <strong>not</strong> perpendicular to L₃. So (L₁, L₂), (L₂, L₃) ∈ R but (L₁, L₃) ∉ R.</li></ul>
+<p><strong>R is symmetric, but neither reflexive nor transitive.</strong></p>
+<p><strong>Example 4.</strong> Show that the relation R = {(1, 1), (2, 2), (3, 3), (1, 2), (2, 3)} in the set {1, 2, 3} is reflexive, but neither symmetric nor transitive.</p>
+<p><em>Solution.</em></p>
+<ul><li><strong>Reflexive:</strong> (1, 1), (2, 2), (3, 3) all belong to R.</li><li><strong>Not symmetric:</strong> (1, 2) ∈ R but (2, 1) ∉ R.</li><li><strong>Not transitive:</strong> (1, 2) ∈ R and (2, 3) ∈ R, but (1, 3) ∉ R.</li></ul>
+<p><strong>Example 5.</strong> Show that the relation R in the set ℤ of integers given by R = {(a, b) : 2 divides a − b} is an equivalence relation.</p>
+<p><em>Solution.</em></p>
+<ul><li><strong>Reflexive:</strong> for every integer a, a − a = 0 and 2 divides 0. So (a, a) ∈ R.</li><li><strong>Symmetric:</strong> if 2 divides a − b, then a − b = 2k for some integer k. Then b − a = 2(−k), so 2 divides b − a. Hence (a, b) ∈ R ⇒ (b, a) ∈ R.</li><li><strong>Transitive:</strong> if 2 divides a − b and b − c, say a − b = 2k and b − c = 2m, then a − c = (a − b) + (b − c) = 2(k + m), so 2 divides a − c. Hence (a, b), (b, c) ∈ R ⇒ (a, c) ∈ R.</li></ul>
+<p>So <strong>R is an equivalence relation</strong> in ℤ.</p>
+<h3 id="equivalence-classes">Equivalence classes</h3>
+<p>Look again at Example 5. Two integers are related exactly when their difference is even:</p>
+<ul><li>every <strong>even</strong> integer is related to 0 (since even − 0 is even), and all even integers are related to each other;</li><li>every <strong>odd</strong> integer is related to 1, and all odd integers are related to each other;</li><li>no even integer is related to any odd integer (even − odd is odd).</li></ul>
+<p>Let E be the set of even integers and O the set of odd integers. Then E and O are <strong>disjoint</strong>, <strong>E ∪ O = ℤ</strong>, every two elements inside E are related, every two elements inside O are related, and no element of E is related to an element of O. We call E the <strong>equivalence class containing 0</strong>, written <strong>[0]</strong>, and O the equivalence class containing 1, written <strong>[1]</strong>. Note that [0] = [2] = [−4] = E and [1] = [3] = [−5] = O: a class can be named by <strong>any</strong> of its members. There are only two distinct classes, [0] ≠ [1].</p>
+<p><strong>The general fact.</strong> For <strong>any</strong> equivalence relation R in a set X, the set X splits into pieces Aᵢ (called a <strong>partition</strong> of X) such that:</p>
+<ol><li>all elements of a piece Aᵢ are related to each other;</li><li>no element of Aᵢ is related to any element of a different piece Aⱼ (i ≠ j);</li><li>the pieces are pairwise disjoint (Aᵢ ∩ Aⱼ = ∅ for i ≠ j) and their union is X.</li></ol>
+<p>These pieces are the <strong>equivalence classes</strong>. The class of an element a is <strong>[a] = {x ∈ X : x R a}</strong>: everything related to a.</p>
+<p><strong>The converse is also true.</strong> Start from any partition of a set into disjoint pieces and say &quot;a R b if a and b are in the same piece&quot;. This R is always an equivalence relation, and its classes are exactly the pieces.</p>
+<p>For example, split ℤ into three disjoint subsets:</p>
+<p>A₁ = {x ∈ ℤ : x is a multiple of 3} = {…, −6, −3, 0, 3, 6, …}</p>
+<p>A₂ = {x ∈ ℤ : x − 1 is a multiple of 3} = {…, −5, −2, 1, 4, 7, …}</p>
+<p>A₃ = {x ∈ ℤ : x − 2 is a multiple of 3} = {…, −4, −1, 2, 5, 8, …}</p>
+<p>Define R = {(a, b) : 3 divides a − b} in ℤ. Exactly as in Example 5 (with 3 in place of 2), R is an equivalence relation. Two integers are related exactly when they leave the same remainder on division by 3, so the classes are <strong>[0] = A₁, [1] = A₂, [2] = A₃</strong>, and these three are the only classes.</p>
+<p>![The integers split into three equivalence classes [0], [1] and [2] by the relation &quot;3 divides a − b&quot;: the classes are the integers leaving remainder 0, 1 and 2 on division by 3](diagrams/c12-maths/ch01-equivalence-classes.svg)</p>
+<p><strong>Example 6.</strong> Let R be the relation in A = {1, 2, 3, 4, 5, 6, 7} given by R = {(a, b) : a and b are both odd or both even}. Show that R is an equivalence relation. Further, show that all elements of {1, 3, 5, 7} are related to each other, all elements of {2, 4, 6} are related to each other, but no element of {1, 3, 5, 7} is related to any element of {2, 4, 6}.</p>
+<p><em>Solution.</em></p>
+<ul><li><strong>Reflexive:</strong> any a is either odd or even, and a has the same parity as itself, so (a, a) ∈ R.</li><li><strong>Symmetric:</strong> if a and b are both odd or both even, then so are b and a. So (a, b) ∈ R ⇒ (b, a) ∈ R.</li><li><strong>Transitive:</strong> if (a, b) ∈ R and (b, c) ∈ R, then a has the same parity as b, and b the same parity as c, so a has the same parity as c. Hence (a, c) ∈ R.</li></ul>
+<p>So <strong>R is an equivalence relation</strong>.</p>
+<p>Any two elements of {1, 3, 5, 7} are both odd, so they are related. Any two elements of {2, 4, 6} are both even, so they are related. An element of {1, 3, 5, 7} is odd and an element of {2, 4, 6} is even, so they are never related. In the language of classes: <strong>[1] = {1, 3, 5, 7}</strong> and <strong>[2] = {2, 4, 6}</strong>, and these two classes partition A.</p>
+<h2 id="1-3-types-of-functions">1.3 Types of Functions</h2>
+<p>You already know functions such as the identity function, constant functions, polynomial functions, rational functions, the modulus function, the signum function and the greatest integer function, together with their graphs. Now we sort functions by <strong>how their arrows land in the codomain</strong>.</p>
+<p>Consider the four functions shown below, each drawn as an arrow diagram (domain on the left, codomain on the right):</p>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-maths/ch01-types-of-functions.svg" alt="Four arrow diagrams: (i) f₁ from {1, 2, 3} to {a, b, c, d} with different images and d unused (one-one, not onto); (ii) f₂ sends 1 and 2 to a (many-one, not onto); (iii) f₃ from {1, 2, 3, 4} onto {a, b, c} with 3 and 4 both going to c (onto, not one-one); (iv) f₄ pairs 1, 2, 3 with a, b, c (one-one and onto)" loading="lazy"><figcaption>Four arrow diagrams: (i) f₁ from {1, 2, 3} to {a, b, c, d} with different images and d unused (one-one, not onto); (ii) f₂ sends 1 and 2 to a (many-one, not onto); (iii) f₃ from {1, 2, 3, 4} onto {a, b, c} with 3 and 4 both going to c (onto, not one-one); (iv) f₄ pairs 1, 2, 3 with a, b, c (one-one and onto)</figcaption></figure>
+<ul><li>In f₁, <strong>different elements have different images</strong>, but d receives no arrow.</li><li>In f₂, two different elements (1 and 2) have the <strong>same</strong> image a, and c receives no arrow.</li><li>In f₃, <strong>every element of the codomain receives an arrow</strong>, but 3 and 4 share the image c.</li><li>In f₄, different elements have different images <strong>and</strong> every element of the codomain receives an arrow.</li></ul>
+<p>These observations give the following definitions.</p>
+<p><strong>Definition 5 (one-one).</strong> A function f : X → Y is <strong>one-one</strong> (or <strong>injective</strong>) if different elements of X have different images under f. Equivalently, for all x₁, x₂ ∈ X:</p>
+<p><strong>f(x₁) = f(x₂) ⇒ x₁ = x₂</strong>.</p>
+<p>A function that is not one-one is called <strong>many-one</strong> (some element of Y is the image of two or more elements of X). In the diagrams, f₁ and f₄ are one-one, while f₂ and f₃ are many-one.</p>
+<p><strong>Definition 6 (onto).</strong> A function f : X → Y is <strong>onto</strong> (or <strong>surjective</strong>) if every element of Y is the image of some element of X: for every y ∈ Y there is an x ∈ X with <strong>f(x) = y</strong>. In the diagrams, f₃ and f₄ are onto, while f₁ and f₂ are not.</p>
+<blockquote><p><strong>Remark:</strong> f : X → Y is onto <strong>if and only if the range of f equals the codomain Y</strong>. (The range is always inside Y; onto means it fills all of Y.)</p></blockquote>
+<p><strong>Definition 7 (bijective).</strong> A function f : X → Y is <strong>one-one and onto</strong> (or <strong>bijective</strong>) if it is both one-one and onto. In the diagrams, only f₄ is bijective.</p>
+<p><strong>How to prove the two properties for a real function:</strong></p>
+<ul><li><strong>One-one:</strong> assume f(x₁) = f(x₂), do algebra, and arrive at x₁ = x₂. To <strong>disprove</strong>, find two different inputs with the same output.</li><li><strong>Onto:</strong> take an arbitrary y in the codomain, <strong>solve f(x) = y for x</strong>, and check that this x lies in the domain. To <strong>disprove</strong>, find one y in the codomain that is never an output.</li><li>On a graph: f is one-one if no horizontal line meets the graph more than once; f : ℝ → ℝ is onto if every horizontal line meets the graph at least once.</li></ul>
+<p><strong>Example 7.</strong> Let A be the set of all 50 students of Class X in a school, and let f : A → ℕ be given by f(x) = roll number of the student x. Show that f is one-one but not onto.</p>
+<p><em>Solution.</em> Two different students of a class never have the same roll number, so different elements of A have different images: <strong>f is one-one</strong>.</p>
+<p>The 50 roll numbers form a set of only 50 natural numbers, while ℕ is infinite. For instance, if the roll numbers are 1 to 50, then 51 is not the roll number of any student. So some elements of the codomain ℕ have no pre-image, and <strong>f is not onto</strong>.</p>
+<p><strong>Example 8.</strong> Show that f : ℕ → ℕ, f(x) = 2x, is one-one but not onto.</p>
+<p><em>Solution.</em> <strong>One-one:</strong> f(x₁) = f(x₂) ⇒ 2x₁ = 2x₂ ⇒ x₁ = x₂.</p>
+<p><strong>Not onto:</strong> for 1 ∈ ℕ, the equation 2x = 1 gives x = 1/2 ∉ ℕ. So 1 has no pre-image in ℕ. (In fact, no odd number is an image.)</p>
+<p><strong>Example 9.</strong> Prove that f : ℝ → ℝ, f(x) = 2x, is one-one and onto.</p>
+<p><em>Solution.</em> <strong>One-one:</strong> f(x₁) = f(x₂) ⇒ 2x₁ = 2x₂ ⇒ x₁ = x₂.</p>
+<p><strong>Onto:</strong> take any y ∈ ℝ. Then x = y/2 is a real number and f(y/2) = 2 × (y/2) = y. So every real number is an image.</p>
+<p>Hence <strong>f is bijective</strong>. Compare with Example 8: the same rule 2x is onto on ℝ but not on ℕ, because y/2 is always real but not always natural. <strong>Whether a function is onto depends on the domain and codomain, not only on the formula.</strong></p>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-maths/ch01-graphs-2x-and-x-squared.svg" alt="Left: the line y = 2x, which every horizontal line meets exactly once, so 2x is one-one and onto on ℝ. Right: the parabola y = x², which the line y = 1 meets twice (at x = −1 and x = 1) and the line y = −2 never meets, so x² on ℝ is neither one-one nor onto" loading="lazy"><figcaption>Left: the line y = 2x, which every horizontal line meets exactly once, so 2x is one-one and onto on ℝ. Right: the parabola y = x², which the line y = 1 meets twice (at x = −1 and x = 1) and the line y = −2 never meets, so x² on ℝ is neither one-one nor onto</figcaption></figure>
+<p><strong>Example 10.</strong> Show that f : ℕ → ℕ given by f(1) = f(2) = 1 and f(x) = x − 1 for every x &gt; 2 is onto but not one-one.</p>
+<p><em>Solution.</em> <strong>Not one-one:</strong> f(1) = 1 = f(2), but 1 ≠ 2.</p>
+<p><strong>Onto:</strong> take any y ∈ ℕ. Then y + 1 ≥ 2.</p>
+<ul><li>If y = 1: f(2) = 1 = y (also f(1) = 1).</li><li>If y ≥ 2: y + 1 &gt; 2, so f(y + 1) = (y + 1) − 1 = y.</li></ul>
+<p>So every natural number y is an image, and <strong>f is onto</strong>.</p>
+<p><strong>Example 11.</strong> Show that f : ℝ → ℝ, f(x) = x², is neither one-one nor onto.</p>
+<p><em>Solution.</em> <strong>Not one-one:</strong> f(−1) = 1 = f(1), but −1 ≠ 1.</p>
+<p><strong>Not onto:</strong> −2 ∈ ℝ, but x² = −2 has no real solution (a square is never negative). So −2 has no pre-image. (See the graph above.)</p>
+<p><strong>Example 12.</strong> Show that f : ℕ → ℕ given by f(x) = x + 1 if x is odd, and f(x) = x − 1 if x is even, is both one-one and onto.</p>
+<p><em>Solution.</em> Note that f sends an odd number to the next (even) number, and an even number to the previous (odd) number: f(1) = 2, f(2) = 1, f(3) = 4, f(4) = 3, and so on. So f swaps 1 ↔ 2, 3 ↔ 4, 5 ↔ 6, ….</p>
+<p><strong>One-one:</strong> suppose f(x₁) = f(x₂).</p>
+<ul><li>Both odd: x₁ + 1 = x₂ + 1 ⇒ x₁ = x₂.</li><li>Both even: x₁ − 1 = x₂ − 1 ⇒ x₁ = x₂.</li><li>One odd, one even (say x₁ odd, x₂ even): then f(x₁) = x₁ + 1 is even and f(x₂) = x₂ − 1 is odd, so they cannot be equal. This case never happens.</li></ul>
+<p>Hence f(x₁) = f(x₂) ⇒ x₁ = x₂.</p>
+<p><strong>Onto:</strong> take any r ∈ ℕ.</p>
+<ul><li>If r is odd, then r + 1 is even and f(r + 1) = (r + 1) − 1 = r.</li><li>If r is even, then r − 1 is odd and r − 1 ≥ 1, so r − 1 ∈ ℕ and f(r − 1) = (r − 1) + 1 = r.</li></ul>
+<p>So every r has a pre-image. <strong>f is one-one and onto.</strong></p>
+<p><strong>Example 13.</strong> Show that an onto function f : {1, 2, 3} → {1, 2, 3} is always one-one.</p>
+<p><em>Solution.</em> Suppose f is onto but <strong>not</strong> one-one. Then two different elements, say 1 and 2, have the same image. Then the set of images {f(1), f(2), f(3)} has at most <strong>two</strong> different elements. But the codomain {1, 2, 3} has three elements, so at least one of them is not an image, and f is not onto. This contradicts our assumption. Hence <strong>f must be one-one</strong>.</p>
+<p><strong>Example 14.</strong> Show that a one-one function f : {1, 2, 3} → {1, 2, 3} must be onto.</p>
+<p><em>Solution.</em> Since f is one-one, f(1), f(2), f(3) are three <strong>different</strong> elements of {1, 2, 3}. The codomain has only three elements, so f(1), f(2), f(3) use up all of them. Every element of the codomain is an image, so <strong>f is onto</strong>.</p>
+<blockquote><p><strong>Remark (finite sets):</strong> Examples 13 and 14 work for any finite set. <strong>If X is a finite set, a function f : X → X is one-one if and only if it is onto.</strong> This fails for infinite sets: f(x) = 2x on ℕ (Example 8) is one-one but not onto, and the function of Example 10 on ℕ is onto but not one-one.</p></blockquote>
+<h2 id="1-4-composition-of-functions-and-invertible-function">1.4 Composition of Functions and Invertible Function</h2>
+<p><em>(In the rationalised book but not in the CBSE 2026-27 syllabus; there is no exercise on it.)</em></p>
+<p>Often the output of one function is fed into another. For instance, a student&#x27;s roll number might be turned into a code, and the code turned into a locker number. Doing the two steps one after the other gives a single new function.</p>
+<p><strong>Definition 8 (composition).</strong> Let f : A → B and g : B → C be two functions. The <strong>composition</strong> of f and g, written <strong>gof</strong> (read &quot;g circle f&quot; or &quot;g of f&quot;), is the function from A to C defined by</p>
+<p><strong>(gof)(x) = g(f(x)) for all x ∈ A</strong>.</p>
+<p>First apply f, then apply g to the result. For gof to be defined, the outputs of f must lie in the domain of g (here the codomain of f equals the domain of g).</p>
+<p><strong>Example 15.</strong> Let f : {2, 3, 4, 5} → {3, 4, 5, 9} and g : {3, 4, 5, 9} → {7, 11, 15} be given by f(2) = 3, f(3) = 4, f(4) = f(5) = 5 and g(3) = g(4) = 7, g(5) = g(9) = 11. Find gof.</p>
+<p><em>Solution.</em></p>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-maths/ch01-composition-gof.svg" alt="Arrow diagram of Example 15: f sends 2, 3, 4, 5 in A to 3, 4, 5, 5 in B, and g sends 3, 4, 5, 9 in B to 7, 7, 11, 11 in C, so gof sends 2, 3, 4, 5 to 7, 7, 11, 11" loading="lazy"><figcaption>Arrow diagram of Example 15: f sends 2, 3, 4, 5 in A to 3, 4, 5, 5 in B, and g sends 3, 4, 5, 9 in B to 7, 7, 11, 11 in C, so gof sends 2, 3, 4, 5 to 7, 7, 11, 11</figcaption></figure>
+<p>gof(2) = g(f(2)) = g(3) = 7</p>
+<p>gof(3) = g(f(3)) = g(4) = 7</p>
+<p>gof(4) = g(f(4)) = g(5) = 11</p>
+<p>gof(5) = g(f(5)) = g(5) = 11</p>
+<p>So <strong>gof = {(2, 7), (3, 7), (4, 11), (5, 11)}</strong>, a function from {2, 3, 4, 5} to {7, 11, 15}.</p>
+<p><strong>Example 16.</strong> If f : ℝ → ℝ and g : ℝ → ℝ are given by f(x) = cos x and g(x) = 3x², show that gof ≠ fog.</p>
+<p><em>Solution.</em> (gof)(x) = g(f(x)) = g(cos x) = <strong>3cos²x</strong>.</p>
+<p>(fog)(x) = f(g(x)) = f(3x²) = <strong>cos(3x²)</strong>.</p>
+<p>These are different functions: for example, at x = 0, gof(0) = 3cos²0 = 3, while fog(0) = cos 0 = 1. Hence <strong>gof ≠ fog</strong>. Composition of functions is <strong>not commutative</strong>: the order matters.</p>
+<h3 id="invertible-functions">Invertible functions</h3>
+<p>A function f : X → Y can be &quot;undone&quot; if there is a function g : Y → X that sends each output back to the input it came from.</p>
+<p><strong>Definition 9 (invertible function).</strong> A function f : X → Y is <strong>invertible</strong> if there is a function g : Y → X such that</p>
+<p><strong>gof = I_X and fog = I_Y</strong>,</p>
+<p>where I_X(x) = x for all x ∈ X and I_Y(y) = y for all y ∈ Y are the identity functions. The function g is called the <strong>inverse</strong> of f and is written <strong>f⁻¹</strong>.</p>
+<p>So f⁻¹(f(x)) = x for every x ∈ X, and f(f⁻¹(y)) = y for every y ∈ Y.</p>
+<p><strong>Key fact.</strong> <strong>f is invertible if and only if f is one-one and onto.</strong></p>
+<p>The idea: to send each y back to a single x, every y must come from <strong>some</strong> x (onto) and from <strong>only one</strong> x (one-one). The fact is useful in practice: to show that f is invertible we may simply prove that f is bijective, without actually finding f⁻¹. (Its full proof is beyond the scope of the book.)</p>
+<p><strong>Example 17.</strong> Let Y = {y ∈ ℕ : y = 4x + 3 for some x ∈ ℕ} = {7, 11, 15, …}, and let f : ℕ → Y be given by f(x) = 4x + 3. Show that f is invertible and find its inverse.</p>
+<p><em>Solution.</em> Take any y ∈ Y. Then y = 4x + 3 for some x ∈ ℕ, so x = (y − 3)/4. Define g : Y → ℕ by</p>
+<p><strong>g(y) = (y − 3)/4</strong>.</p>
+<p>(For y ∈ Y, (y − 3)/4 is the natural number x with y = 4x + 3, so g really maps Y into ℕ.) Now check both compositions:</p>
+<p>(gof)(x) = g(4x + 3) = ((4x + 3) − 3)/4 = 4x/4 = x, for every x ∈ ℕ, so gof = I_ℕ.</p>
+<p>(fog)(y) = f((y − 3)/4) = 4 × (y − 3)/4 + 3 = y − 3 + 3 = y, for every y ∈ Y, so fog = I_Y.</p>
+<p>Hence <strong>f is invertible</strong> and <strong>f⁻¹(y) = (y − 3)/4</strong>.</p>
+<h2 id="miscellaneous-examples">Miscellaneous Examples</h2>
+<p><strong>Example 18.</strong> If R₁ and R₂ are equivalence relations in a set A, show that R₁ ∩ R₂ is also an equivalence relation.</p>
+<p><em>Solution.</em> Let R = R₁ ∩ R₂. A pair belongs to R exactly when it belongs to both R₁ and R₂.</p>
+<ul><li><strong>Reflexive:</strong> for every a ∈ A, (a, a) ∈ R₁ and (a, a) ∈ R₂ (both are reflexive). So (a, a) ∈ R.</li><li><strong>Symmetric:</strong> if (a, b) ∈ R, then (a, b) ∈ R₁ and (a, b) ∈ R₂. Since both are symmetric, (b, a) ∈ R₁ and (b, a) ∈ R₂, so (b, a) ∈ R.</li><li><strong>Transitive:</strong> if (a, b), (b, c) ∈ R, then both pairs are in R₁, so (a, c) ∈ R₁ (R₁ is transitive); both pairs are in R₂, so (a, c) ∈ R₂. Hence (a, c) ∈ R.</li></ul>
+<p>So <strong>R₁ ∩ R₂ is an equivalence relation</strong>.</p>
+<p><strong>Example 19.</strong> Let R be the relation on the set of ordered pairs of positive integers given by (x, y) R (u, v) if and only if xv = yu. Show that R is an equivalence relation.</p>
+<p><em>Solution.</em> (Think of (x, y) as the fraction x/y: two pairs are related when the fractions are equal.)</p>
+<ul><li><strong>Reflexive:</strong> xy = yx, so (x, y) R (x, y).</li><li><strong>Symmetric:</strong> if (x, y) R (u, v), then xv = yu, so uy = vx, which says (u, v) R (x, y).</li><li><strong>Transitive:</strong> suppose (x, y) R (u, v) and (u, v) R (a, b). Then xv = yu and ub = va. Multiply the two equations: xv × ub = yu × va. Since u and v are positive integers, uv ≠ 0, and cancelling uv gives <strong>xb = ya</strong>, so (x, y) R (a, b).</li></ul>
+<p>Hence <strong>R is an equivalence relation</strong>.</p>
+<p><strong>Example 20.</strong> Let X = {1, 2, 3, 4, 5, 6, 7, 8, 9}. Let R₁ = {(x, y) : x − y is divisible by 3} and R₂ = {(x, y) : {x, y} ⊂ {1, 4, 7} or {x, y} ⊂ {2, 5, 8} or {x, y} ⊂ {3, 6, 9}} be relations in X. Show that R₁ = R₂.</p>
+<p><em>Solution.</em> Sort the elements of X by their remainder on division by 3:</p>
+<p>remainder 1: {1, 4, 7}; remainder 2: {2, 5, 8}; remainder 0: {3, 6, 9}.</p>
+<p>x − y is divisible by 3 <strong>exactly when x and y leave the same remainder</strong> on division by 3, that is, exactly when x and y lie in the same one of these three sets. That is precisely the condition for (x, y) ∈ R₂. So (x, y) ∈ R₁ ⇔ (x, y) ∈ R₂, and <strong>R₁ = R₂</strong>. (The three sets are the equivalence classes of R₁.)</p>
+<p><strong>Example 21.</strong> Let f : X → Y be a function. Define a relation R in X by R = {(a, b) : f(a) = f(b)}. Examine whether R is an equivalence relation.</p>
+<p><em>Solution.</em></p>
+<ul><li><strong>Reflexive:</strong> f(a) = f(a) for every a ∈ X, so (a, a) ∈ R.</li><li><strong>Symmetric:</strong> if f(a) = f(b) then f(b) = f(a), so (a, b) ∈ R ⇒ (b, a) ∈ R.</li><li><strong>Transitive:</strong> if f(a) = f(b) and f(b) = f(c), then f(a) = f(c), so (a, b), (b, c) ∈ R ⇒ (a, c) ∈ R.</li></ul>
+<p>Hence <strong>R is an equivalence relation</strong>. (Its classes are the sets of elements sharing the same image.)</p>
+<p><strong>Example 22.</strong> Find the number of all one-one functions from the set A = {1, 2, 3} to itself.</p>
+<p><em>Solution.</em> A one-one function from {1, 2, 3} to itself is the same as an arrangement (permutation) of the symbols 1, 2, 3: f(1) can be chosen in 3 ways, then f(2) in 2 ways (it must differ from f(1)), then f(3) in 1 way. Total = 3 × 2 × 1 = 3! = <strong>6</strong>.</p>
+<p><strong>Example 23.</strong> Let A = {1, 2, 3}. Show that the number of relations containing (1, 2) and (2, 3) that are reflexive and transitive but not symmetric is three.</p>
+<p><em>Solution.</em> <strong>Smallest such relation.</strong> To be reflexive, R must contain (1, 1), (2, 2), (3, 3). It contains (1, 2) and (2, 3), so for transitivity it must contain (1, 3). So</p>
+<p>R₁ = {(1, 1), (2, 2), (3, 3), (1, 2), (2, 3), (1, 3)}.</p>
+<p>R₁ is reflexive and transitive (every chain (a, b), (b, c) gives a pair already in R₁), and it is not symmetric since (2, 1) ∉ R₁.</p>
+<p><strong>Adding more pairs.</strong> The only pairs of A × A not yet in R₁ are (2, 1), (3, 2) and (3, 1).</p>
+<ul><li><strong>Add (2, 1):</strong> R₂ = R₁ ∪ {(2, 1)}. Check new chains: (2, 1), (1, 2) → (2, 2) ✓; (2, 1), (1, 3) → (2, 3) ✓; (1, 2), (2, 1) → (1, 1) ✓. So R₂ is transitive. It is not symmetric since (2, 3) ∈ R₂ but (3, 2) ∉ R₂. ✓</li><li><strong>Add (3, 2):</strong> R₃ = R₁ ∪ {(3, 2)}. New chains: (3, 2), (2, 3) → (3, 3) ✓; (2, 3), (3, 2) → (2, 2) ✓; (1, 3), (3, 2) → (1, 2) ✓. So R₃ is transitive, and it is not symmetric since (1, 2) ∈ R₃ but (2, 1) ∉ R₃. ✓</li><li><strong>Add (3, 1):</strong> then (3, 1), (1, 2) forces (3, 2), and (2, 3), (3, 1) forces (2, 1). We end up with all nine pairs, which is the universal relation, and that is symmetric. ✗</li><li><strong>Add (2, 1) and (3, 2) together:</strong> then (3, 2), (2, 1) forces (3, 1), again giving the universal relation. ✗</li></ul>
+<p>So exactly <strong>three</strong> relations qualify: R₁, R₂ and R₃.</p>
+<p><strong>Example 24.</strong> Show that the number of equivalence relations in the set {1, 2, 3} containing (1, 2) and (2, 1) is two.</p>
+<p><em>Solution.</em> The smallest equivalence relation containing (1, 2) and (2, 1) needs the reflexive pairs too:</p>
+<p>R₁ = {(1, 1), (2, 2), (3, 3), (1, 2), (2, 1)}.</p>
+<p>It is reflexive, symmetric and transitive (its classes are {1, 2} and {3}).</p>
+<p>The pairs left are (2, 3), (3, 2), (1, 3), (3, 1). If we add any one of them, say (2, 3), symmetry forces (3, 2), and transitivity then forces (1, 3) (from (1, 2), (2, 3)) and (3, 1). So adding anything leads to the universal relation R₂ = A × A, which is an equivalence relation.</p>
+<p>Hence there are exactly <strong>two</strong> such equivalence relations: R₁ and the universal relation.</p>
+<p><strong>Example 25.</strong> Consider the identity function I_ℕ : ℕ → ℕ, I_ℕ(x) = x. Show that although I_ℕ is onto, the function I_ℕ + I_ℕ : ℕ → ℕ, defined by (I_ℕ + I_ℕ)(x) = I_ℕ(x) + I_ℕ(x) = 2x, is not onto.</p>
+<p><em>Solution.</em> I_ℕ is onto: every y ∈ ℕ is the image of itself.</p>
+<p>(I_ℕ + I_ℕ)(x) = 2x. Take 3 ∈ ℕ: 2x = 3 gives x = 3/2 ∉ ℕ. So 3 has no pre-image in ℕ and <strong>I_ℕ + I_ℕ is not onto</strong>. (The sum of two onto functions need not be onto.)</p>
+<p><strong>Example 26.</strong> Consider f : [0, π/2] → ℝ, f(x) = sin x, and g : [0, π/2] → ℝ, g(x) = cos x. Show that f and g are one-one, but f + g is not one-one.</p>
+<p><em>Solution.</em> On [0, π/2], sin x is strictly <strong>increasing</strong> (from 0 to 1), so two different x give two different values of sin x; for x₁, x₂ ∈ [0, π/2], sin x₁ = sin x₂ ⇒ x₁ = x₂. So <strong>f is one-one</strong>.</p>
+<p>On [0, π/2], cos x is strictly <strong>decreasing</strong> (from 1 to 0), so cos x₁ = cos x₂ ⇒ x₁ = x₂. So <strong>g is one-one</strong>.</p>
+<p>Now (f + g)(x) = sin x + cos x. Then</p>
+<p>(f + g)(0) = sin 0 + cos 0 = 0 + 1 = 1 and (f + g)(π/2) = sin(π/2) + cos(π/2) = 1 + 0 = 1.</p>
+<p>Two different inputs 0 and π/2 give the same output, so <strong>f + g is not one-one</strong>. (The sum of two one-one functions need not be one-one.)</p>
+<h2 id="summary">Summary</h2>
+<ul><li>A <strong>relation</strong> R in a set A is a subset of A × A. The <strong>empty relation</strong> is ∅ and the <strong>universal relation</strong> is A × A.</li><li>R is <strong>reflexive</strong> if (a, a) ∈ R for every a ∈ A; <strong>symmetric</strong> if (a, b) ∈ R ⇒ (b, a) ∈ R; <strong>transitive</strong> if (a, b) ∈ R and (b, c) ∈ R ⇒ (a, c) ∈ R.</li><li>R is an <strong>equivalence relation</strong> if it is reflexive, symmetric and transitive.</li><li>For a ∈ A, the <strong>equivalence class [a]</strong> is the set of all elements of A related to a. An equivalence relation splits A into disjoint classes whose union is A; conversely every partition comes from an equivalence relation.</li><li>f : X → Y is <strong>one-one (injective)</strong> if f(x₁) = f(x₂) ⇒ x₁ = x₂; otherwise it is <strong>many-one</strong>.</li><li>f : X → Y is <strong>onto (surjective)</strong> if every y ∈ Y equals f(x) for some x ∈ X, that is, range = codomain.</li><li>f is <strong>bijective</strong> if it is one-one and onto.</li><li>For a <strong>finite</strong> set X, f : X → X is one-one ⇔ f is onto. This is false for infinite sets.</li><li>For f : A → B and g : B → C, the <strong>composition</strong> gof : A → C is (gof)(x) = g(f(x)). In general gof ≠ fog.</li><li>f : X → Y is <strong>invertible</strong> if some g : Y → X has gof = I_X and fog = I_Y; then g = f⁻¹. <strong>f is invertible ⇔ f is bijective.</strong></li></ul>
+<h2 id="historical-note">Historical Note</h2>
+<p>The idea of a function grew slowly over about 250 years.</p>
+<ul><li><strong>René Descartes</strong> (1596–1650), in his <em>Géométrie</em> (1637), used the word &quot;function&quot; for a positive integral power xⁿ of a variable while studying curves such as the parabola, ellipse and hyperbola.</li><li><strong>James Gregory</strong> (1636–1675), in <em>Vera Circuli et Hyperbolae Quadratura</em> (1667), described a function as a quantity obtained from other quantities by repeated algebraic or other operations.</li><li><strong>G. W. Leibniz</strong> (1646–1716) used &quot;function&quot; in 1673 for quantities that vary from point to point on a curve (coordinates, slope, tangent, normal), and later (1714) for quantities that depend on a variable. He was the first to say &quot;function of x&quot;.</li><li><strong>Johann Bernoulli</strong> (1667–1748) used the notation φx for a function of x in 1718.</li><li><strong>Leonhard Euler</strong> (1707–1783) brought symbols like f, F, φ, ψ into general use for functions.</li><li><strong>J. L. Lagrange</strong> (1736–1813), in his work on analytic functions (1793), used the notations f(x), F(x), φ(x).</li><li><strong>Lejeune Dirichlet</strong> (1805–1859) gave a definition of function close to the modern one, and after <strong>Georg Cantor</strong> (1845–1918) created set theory, the present set-theoretic definition (a set of ordered pairs) was formed as a precise version of Dirichlet&#x27;s idea.</li></ul>
+<h2 id="key-formulas">Key formulas</h2>
+<div class="table"><table><thead><tr><th>Idea</th><th>Rule or result</th></tr></thead><tbody><tr><td>Relation in A</td><td>any subset R of A × A</td></tr><tr><td>Empty / universal relation</td><td>R = ∅ / R = A × A</td></tr><tr><td>Reflexive</td><td>(a, a) ∈ R for all a ∈ A</td></tr><tr><td>Symmetric</td><td>(a, b) ∈ R ⇒ (b, a) ∈ R</td></tr><tr><td>Transitive</td><td>(a, b), (b, c) ∈ R ⇒ (a, c) ∈ R</td></tr><tr><td>Equivalence relation</td><td>reflexive + symmetric + transitive</td></tr><tr><td>Equivalence class</td><td>[a] = {x ∈ A : x R a}</td></tr><tr><td>One-one</td><td>f(x₁) = f(x₂) ⇒ x₁ = x₂</td></tr><tr><td>Onto</td><td>for every y ∈ Y, some x ∈ X has f(x) = y (range = codomain)</td></tr><tr><td>Bijective</td><td>one-one and onto</td></tr><tr><td>Finite set X</td><td>f : X → X one-one ⇔ onto</td></tr><tr><td>Number of relations on a set with n elements</td><td>2^(n²)</td></tr><tr><td>Number of functions from an m-element set to an n-element set</td><td>nᵐ</td></tr><tr><td>Number of one-one (= onto = bijective) functions from an n-element set to itself</td><td>n!</td></tr><tr><td>Composition</td><td>(gof)(x) = g(f(x))</td></tr><tr><td>Inverse</td><td>f⁻¹ exists ⇔ f is bijective; f⁻¹(f(x)) = x, f(f⁻¹(y)) = y</td></tr></tbody></table></div>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul><li><strong>Checking reflexivity on only some elements.</strong> Reflexive needs (a, a) ∈ R for <strong>every</strong> a in the set. In Exercise 1.1 Q15, missing even one (a, a) would break it.</li><li><strong>Forgetting vacuous truth.</strong> If there are no pairs (a, b), (b, c) in R at all, R <strong>is</strong> transitive. For example, {(1, 6), (2, 7), (3, 8)} is transitive.</li><li><strong>Disproving a property with a general argument instead of one counterexample.</strong> To show &quot;not symmetric&quot; or &quot;not transitive&quot;, one specific counterexample with actual numbers is enough and is the clearest answer.</li><li><strong>Proving &quot;one-one&quot; by checking a few values.</strong> Checking f(1) ≠ f(2) proves nothing; start from f(x₁) = f(x₂) and deduce x₁ = x₂.</li><li><strong>Forgetting to check the domain when proving onto.</strong> For f(x) = 2x on ℕ, solving gives x = y/2, which is not always in ℕ. Always check that the solved x lies in the domain (and avoids excluded values).</li><li><strong>Judging a function by its formula alone.</strong> x² is one-one on ℕ but not on ℤ or ℝ; 2x is onto on ℝ but not on ℕ.</li><li><strong>Writing gof as &quot;f first, g second&quot; in the wrong order.</strong> gof means apply f first, then g.</li><li><strong>Confusing ⊂ with &quot;proper subset&quot; in relations like A ⊂ B on P(X).</strong> In NCERT, A ⊂ B allows A = B, so A ⊂ A is true and the relation is reflexive.</li></ul>
+<h2 id="ncert-exercise-solutions">NCERT exercise solutions</h2>
+<h3 id="exercise-1-1">Exercise 1.1</h3>
+<p><strong>1.</strong> Decide whether each relation is reflexive, symmetric and transitive.</p>
+<p>(i) R in A = {1, 2, 3, …, 13, 14} given by R = {(x, y) : 3x − y = 0}</p>
+<p>(ii) R in ℕ given by R = {(x, y) : y = x + 5 and x &lt; 4}</p>
+<p>(iii) R in A = {1, 2, 3, 4, 5, 6} given by R = {(x, y) : y is divisible by x}</p>
+<p>(iv) R in ℤ given by R = {(x, y) : x − y is an integer}</p>
+<p>(v) R in the set A of human beings in a town at a particular time, given by (a) R = {(x, y) : x and y work at the same place} (b) R = {(x, y) : x and y live in the same locality} (c) R = {(x, y) : x is exactly 7 cm taller than y} (d) R = {(x, y) : x is the wife of y} (e) R = {(x, y) : x is the father of y}</p>
+<p><em>Solution.</em></p>
+<p>(i) y = 3x with x, y ∈ {1, …, 14} gives R = {(1, 3), (2, 6), (3, 9), (4, 12)}.</p>
+<ul><li>Not reflexive: (1, 1) ∉ R.</li><li>Not symmetric: (1, 3) ∈ R but (3, 1) ∉ R.</li><li>Not transitive: (1, 3), (3, 9) ∈ R but (1, 9) ∉ R.</li></ul>
+<p><strong>Answer:</strong> neither reflexive, nor symmetric, nor transitive.</p>
+<p>(ii) x ∈ {1, 2, 3}, so R = {(1, 6), (2, 7), (3, 8)}.</p>
+<ul><li>Not reflexive: (1, 1) ∉ R.</li><li>Not symmetric: (1, 6) ∈ R but (6, 1) ∉ R.</li><li>Transitive: for a chain (x, y), (y, z) ∈ R we would need y ∈ {6, 7, 8} to be a first entry, but the first entries are only 1, 2, 3. So no chain exists, and the condition holds vacuously.</li></ul>
+<p><strong>Answer:</strong> neither reflexive nor symmetric, but transitive.</p>
+<p>(iii) R = {(x, y) : x divides y} in {1, …, 6}.</p>
+<ul><li>Reflexive: every x divides itself, so (x, x) ∈ R.</li><li>Not symmetric: (1, 2) ∈ R (1 divides 2) but (2, 1) ∉ R.</li><li>Transitive: if x divides y and y divides z, say y = kx and z = my, then z = (mk)x, so x divides z.</li></ul>
+<p><strong>Answer:</strong> reflexive and transitive, but not symmetric.</p>
+<p>(iv)</p>
+<ul><li>Reflexive: x − x = 0 is an integer.</li><li>Symmetric: if x − y is an integer, so is y − x = −(x − y).</li><li>Transitive: if x − y and y − z are integers, so is x − z = (x − y) + (y − z).</li></ul>
+<p><strong>Answer:</strong> reflexive, symmetric and transitive (an equivalence relation).</p>
+<p>(v)(a) Assuming each person works at one place: everyone works at the same place as themselves (reflexive); if x works where y works, y works where x works (symmetric); if x and y work at the same place and y and z do too, then x and z do (transitive). <strong>Answer:</strong> reflexive, symmetric and transitive.</p>
+<p>(v)(b) In the same way (each person lives in one locality): <strong>reflexive, symmetric and transitive</strong>.</p>
+<p>(v)(c)</p>
+<ul><li>Not reflexive: no one is 7 cm taller than themselves.</li><li>Not symmetric: if x is 7 cm taller than y, then y is 7 cm shorter than x, not taller.</li><li>Not transitive: if x is 7 cm taller than y and y is 7 cm taller than z, then x is 14 cm taller than z, not 7 cm.</li></ul>
+<p><strong>Answer:</strong> neither reflexive, nor symmetric, nor transitive.</p>
+<p>(v)(d)</p>
+<ul><li>Not reflexive: no one is their own wife.</li><li>Not symmetric: if x is the wife of y, then y is the husband of x, not the wife.</li><li>Transitive: a chain (x, y), (y, z) ∈ R would need y to be a husband (because x is his wife) and also a wife (of z). That is impossible, so no chain exists and the condition holds vacuously.</li></ul>
+<p><strong>Answer:</strong> neither reflexive nor symmetric, but transitive.</p>
+<p>(v)(e)</p>
+<ul><li>Not reflexive: no one is their own father.</li><li>Not symmetric: if x is the father of y, y is not the father of x.</li><li>Not transitive: if x is the father of y and y is the father of z, then x is the grandfather of z, not the father.</li></ul>
+<p><strong>Answer:</strong> neither reflexive, nor symmetric, nor transitive.</p>
+<p><strong>2.</strong> Show that the relation R in ℝ defined by R = {(a, b) : a ≤ b²} is neither reflexive nor symmetric nor transitive.</p>
+<p><em>Solution.</em></p>
+<ul><li>Not reflexive: take a = 1/2. Then (1/2)² = 1/4 and 1/2 ≤ 1/4 is false, so (1/2, 1/2) ∉ R.</li><li>Not symmetric: (1, 4) ∈ R since 1 ≤ 16, but (4, 1) ∉ R since 4 ≤ 1 is false.</li><li>Not transitive: (3, 2) ∈ R since 3 ≤ 4, and (2, 1.5) ∈ R since 2 ≤ 2.25, but (3, 1.5) ∉ R since 3 ≤ 2.25 is false.</li></ul>
+<p><strong>Answer:</strong> R is neither reflexive, nor symmetric, nor transitive.</p>
+<p><strong>3.</strong> Check whether the relation R in {1, 2, 3, 4, 5, 6} given by R = {(a, b) : b = a + 1} is reflexive, symmetric or transitive.</p>
+<p><em>Solution.</em> R = {(1, 2), (2, 3), (3, 4), (4, 5), (5, 6)}.</p>
+<ul><li>Not reflexive: (1, 1) ∉ R (a ≠ a + 1).</li><li>Not symmetric: (1, 2) ∈ R but (2, 1) ∉ R.</li><li>Not transitive: (1, 2), (2, 3) ∈ R but (1, 3) ∉ R.</li></ul>
+<p><strong>Answer:</strong> neither reflexive, nor symmetric, nor transitive.</p>
+<p><strong>4.</strong> Show that the relation R in ℝ given by R = {(a, b) : a ≤ b} is reflexive and transitive but not symmetric.</p>
+<p><em>Solution.</em></p>
+<ul><li>Reflexive: a ≤ a for every real a.</li><li>Transitive: a ≤ b and b ≤ c ⇒ a ≤ c.</li><li>Not symmetric: (1, 2) ∈ R since 1 ≤ 2, but (2, 1) ∉ R since 2 ≤ 1 is false.</li></ul>
+<p><strong>Answer:</strong> reflexive and transitive, but not symmetric.</p>
+<p><strong>5.</strong> Check whether the relation R in ℝ given by R = {(a, b) : a ≤ b³} is reflexive, symmetric or transitive.</p>
+<p><em>Solution.</em></p>
+<ul><li>Not reflexive: a = 1/2 gives (1/2)³ = 1/8, and 1/2 ≤ 1/8 is false.</li><li>Not symmetric: (1, 2) ∈ R since 1 ≤ 8, but (2, 1) ∉ R since 2 ≤ 1 is false.</li><li>Not transitive: (3, 3/2) ∈ R since 3 ≤ 27/8 = 3.375; (3/2, 4/3) ∈ R since 3/2 ≤ 64/27 ≈ 2.37; but (3, 4/3) ∉ R since 3 ≤ 64/27 ≈ 2.37 is false.</li></ul>
+<p><strong>Answer:</strong> neither reflexive, nor symmetric, nor transitive.</p>
+<p><strong>6.</strong> Show that the relation R = {(1, 2), (2, 1)} in {1, 2, 3} is symmetric but neither reflexive nor transitive.</p>
+<p><em>Solution.</em></p>
+<ul><li>Symmetric: the only pairs are (1, 2) and (2, 1), and each one&#x27;s reverse is in R.</li><li>Not reflexive: (1, 1) ∉ R.</li><li>Not transitive: (1, 2), (2, 1) ∈ R but (1, 1) ∉ R.</li></ul>
+<p><strong>Answer:</strong> symmetric, but neither reflexive nor transitive.</p>
+<p><strong>7.</strong> Show that the relation R in the set A of all books in a college library, given by R = {(x, y) : x and y have the same number of pages}, is an equivalence relation.</p>
+<p><em>Solution.</em></p>
+<ul><li>Reflexive: every book has the same number of pages as itself.</li><li>Symmetric: if x and y have the same number of pages, so do y and x.</li><li>Transitive: if x and y have the same number of pages, and y and z have the same number of pages, then x and z have the same number of pages.</li></ul>
+<p><strong>Answer:</strong> R is an equivalence relation.</p>
+<p><strong>8.</strong> Show that the relation R in A = {1, 2, 3, 4, 5} given by R = {(a, b) : |a − b| is even} is an equivalence relation. Show that all elements of {1, 3, 5} are related to each other, all elements of {2, 4} are related to each other, but no element of {1, 3, 5} is related to any element of {2, 4}.</p>
+<p><em>Solution.</em></p>
+<ul><li>Reflexive: |a − a| = 0, which is even.</li><li>Symmetric: |b − a| = |a − b|, so if one is even so is the other.</li><li>Transitive: if |a − b| and |b − c| are even, then a − b and b − c are even, so a − c = (a − b) + (b − c) is even and |a − c| is even.</li></ul>
+<p>So R is an equivalence relation. Note that |a − b| is even exactly when a and b are both odd or both even.</p>
+<ul><li>Any two of 1, 3, 5 are odd, so their difference is even: they are related.</li><li>2 and 4 are even, |2 − 4| = 2 is even: they are related.</li><li>An odd number minus an even number is odd, so no element of {1, 3, 5} is related to any element of {2, 4}.</li></ul>
+<p><strong>Answer:</strong> R is an equivalence relation with classes {1, 3, 5} and {2, 4}.</p>
+<p><strong>9.</strong> Show that each relation R in A = {x ∈ ℤ : 0 ≤ x ≤ 12} is an equivalence relation, and find the set of all elements related to 1 in each case.</p>
+<p>(i) R = {(a, b) : |a − b| is a multiple of 4}</p>
+<p>(ii) R = {(a, b) : a = b}</p>
+<p><em>Solution.</em> A = {0, 1, 2, …, 12}.</p>
+<p>(i)</p>
+<ul><li>Reflexive: |a − a| = 0 = 4 × 0, a multiple of 4.</li><li>Symmetric: |b − a| = |a − b|.</li><li>Transitive: if a − b = 4k and b − c = 4m, then a − c = 4(k + m), a multiple of 4.</li></ul>
+<p>So R is an equivalence relation. Elements related to 1: b with |1 − b| ∈ {0, 4, 8, 12, …} and 0 ≤ b ≤ 12, that is b = 1, 5, 9. <strong>Answer:</strong> {1, 5, 9}.</p>
+<p>(ii)</p>
+<ul><li>Reflexive: a = a.</li><li>Symmetric: a = b ⇒ b = a.</li><li>Transitive: a = b and b = c ⇒ a = c.</li></ul>
+<p>So R is an equivalence relation. The only element equal to 1 is 1. <strong>Answer:</strong> {1}.</p>
+<p><strong>10.</strong> Give an example of a relation which is</p>
+<p>(i) symmetric but neither reflexive nor transitive;</p>
+<p>(ii) transitive but neither reflexive nor symmetric;</p>
+<p>(iii) reflexive and symmetric but not transitive;</p>
+<p>(iv) reflexive and transitive but not symmetric;</p>
+<p>(v) symmetric and transitive but not reflexive.</p>
+<p><em>Solution.</em> (Many answers are possible. Each example below is checked.)</p>
+<p>(i) In A = {1, 2, 3}: <strong>R = {(1, 2), (2, 1)}</strong>. Symmetric; not reflexive as (1, 1) ∉ R; not transitive as (1, 2), (2, 1) ∈ R but (1, 1) ∉ R.</p>
+<p>(ii) In ℝ: <strong>R = {(a, b) : a &lt; b}</strong>. Transitive (a &lt; b and b &lt; c ⇒ a &lt; c); not reflexive (a &lt; a is false); not symmetric (1 &lt; 2 but 2 &lt; 1 is false).</p>
+<p>(iii) In A = {1, 2, 3}: <strong>R = {(1, 1), (2, 2), (3, 3), (1, 2), (2, 1), (2, 3), (3, 2)}</strong>. Reflexive and symmetric; not transitive because (1, 2), (2, 3) ∈ R but (1, 3) ∉ R.</p>
+<p>(iv) In ℝ: <strong>R = {(a, b) : a ≤ b}</strong> (see Q4). Reflexive and transitive, not symmetric.</p>
+<p>(v) In A = {1, 2, 3}: <strong>R = {(1, 1), (1, 2), (2, 1), (2, 2)}</strong>. Symmetric; transitive (every chain stays inside {1, 2}, where all four pairs are present); not reflexive because (3, 3) ∉ R.</p>
+<p><strong>11.</strong> Show that the relation R in the set A of all points in a plane, given by R = {(P, Q) : the distance of P from the origin equals the distance of Q from the origin}, is an equivalence relation. Show further that the set of all points related to a point P ≠ (0, 0) is the circle through P with centre at the origin.</p>
+<p><em>Solution.</em> Let O be the origin; (P, Q) ∈ R means OP = OQ.</p>
+<ul><li>Reflexive: OP = OP.</li><li>Symmetric: OP = OQ ⇒ OQ = OP.</li><li>Transitive: OP = OQ and OQ = OS ⇒ OP = OS.</li></ul>
+<p>So R is an equivalence relation.</p>
+<p>For a fixed P ≠ O, the points related to P are the points Q with OQ = OP = r, where r &gt; 0. The set of all points at distance r from O is the <strong>circle with centre O and radius OP</strong>, which passes through P. <strong>Answer:</strong> the equivalence class of P is the circle through P centred at the origin.</p>
+<p><strong>12.</strong> Show that the relation R in the set A of all triangles, R = {(T₁, T₂) : T₁ is similar to T₂}, is an equivalence relation. Consider the right-angled triangles T₁ with sides 3, 4, 5, T₂ with sides 5, 12, 13 and T₃ with sides 6, 8, 10. Which of T₁, T₂, T₃ are related?</p>
+<p><em>Solution.</em></p>
+<ul><li>Reflexive: every triangle is similar to itself.</li><li>Symmetric: if T₁ ~ T₂ then T₂ ~ T₁.</li><li>Transitive: if T₁ ~ T₂ and T₂ ~ T₃, then T₁ ~ T₃ (the corresponding angles are equal in all three).</li></ul>
+<p>So R is an equivalence relation.</p>
+<p>Triangles are similar when their sides are proportional. For T₁ and T₃: 3/6 = 4/8 = 5/10 = 1/2, so <strong>T₁ and T₃ are related</strong>. For T₁ and T₂: 3/5 ≠ 4/12, so they are not similar; and T₂, T₃: 5/6 ≠ 12/8, not similar.</p>
+<p><strong>Answer:</strong> only T₁ and T₃ are related (and each triangle with itself).</p>
+<p><strong>13.</strong> Show that the relation R in the set A of all polygons, R = {(P₁, P₂) : P₁ and P₂ have the same number of sides}, is an equivalence relation. What is the set of all elements of A related to the right-angled triangle T with sides 3, 4 and 5?</p>
+<p><em>Solution.</em></p>
+<ul><li>Reflexive: P₁ has the same number of sides as itself.</li><li>Symmetric: if P₁ and P₂ have the same number of sides, so do P₂ and P₁.</li><li>Transitive: if P₁, P₂ have the same number of sides and P₂, P₃ do too, then P₁, P₃ do.</li></ul>
+<p>So R is an equivalence relation. T has 3 sides, so the polygons related to T are those with 3 sides. <strong>Answer:</strong> the set of all triangles.</p>
+<p><strong>14.</strong> Let L be the set of all lines in the XY-plane and R = {(L₁, L₂) : L₁ is parallel to L₂}. Show that R is an equivalence relation. Find the set of all lines related to the line y = 2x + 4.</p>
+<p><em>Solution.</em> (We follow the usual convention that a line is parallel to itself.)</p>
+<ul><li>Reflexive: L₁ ∥ L₁.</li><li>Symmetric: L₁ ∥ L₂ ⇒ L₂ ∥ L₁.</li><li>Transitive: L₁ ∥ L₂ and L₂ ∥ L₃ ⇒ L₁ ∥ L₃.</li></ul>
+<p>So R is an equivalence relation.</p>
+<p>Lines parallel to y = 2x + 4 have the same slope 2. <strong>Answer:</strong> the set of all lines <strong>y = 2x + c, where c ∈ ℝ</strong>.</p>
+<p><strong>15.</strong> Let R be the relation in {1, 2, 3, 4} given by R = {(1, 2), (2, 2), (1, 1), (4, 4), (1, 3), (3, 3), (3, 2)}. Choose the correct answer. (A) R is reflexive and symmetric but not transitive. (B) R is reflexive and transitive but not symmetric. (C) R is symmetric and transitive but not reflexive. (D) R is an equivalence relation.</p>
+<p><em>Solution.</em></p>
+<ul><li>Reflexive: (1, 1), (2, 2), (3, 3), (4, 4) are all in R.</li><li>Not symmetric: (1, 2) ∈ R but (2, 1) ∉ R.</li><li>Transitive: list every chain (a, b), (b, c) with a ≠ b: (1, 2), (2, 2) → (1, 2) ✓; (1, 3), (3, 3) → (1, 3) ✓; (1, 3), (3, 2) → (1, 2) ✓; (3, 2), (2, 2) → (3, 2) ✓. Chains starting with a pair (a, a) give back a pair already in R. So R is transitive.</li></ul>
+<p><strong>Answer: (B)</strong>.</p>
+<p><strong>16.</strong> Let R be the relation in ℕ given by R = {(a, b) : a = b − 2, b &gt; 6}. Choose the correct answer. (A) (2, 4) ∈ R (B) (3, 8) ∈ R (C) (6, 8) ∈ R (D) (8, 7) ∈ R</p>
+<p><em>Solution.</em></p>
+<p>(A) b = 4 is not greater than 6. ✗</p>
+<p>(B) b − 2 = 6 ≠ 3. ✗</p>
+<p>(C) b = 8 &gt; 6 and b − 2 = 6 = a. ✓</p>
+<p>(D) b = 7 &gt; 6 but b − 2 = 5 ≠ 8. ✗</p>
+<p><strong>Answer: (C)</strong>.</p>
+<h3 id="exercise-1-2">Exercise 1.2</h3>
+<p><strong>1.</strong> Show that f : ℝ<em> → ℝ</em>, f(x) = 1/x, is one-one and onto, where ℝ<em> is the set of all non-zero real numbers. Is the result true if the domain ℝ</em> is replaced by ℕ, with the codomain still ℝ*?</p>
+<p><em>Solution.</em> <strong>One-one:</strong> f(x₁) = f(x₂) ⇒ 1/x₁ = 1/x₂ ⇒ x₁ = x₂.</p>
+<p><strong>Onto:</strong> take any y ∈ ℝ<em>. Then x = 1/y is a non-zero real number, so x ∈ ℝ</em>, and f(1/y) = y. So f is onto.</p>
+<p>Hence <strong>f is bijective</strong>.</p>
+<p><strong>With domain ℕ:</strong> g : ℕ → ℝ<em>, g(x) = 1/x. It is still </em><em>one-one</em><em> (same argument). But it is </em><em>not onto</em><em>: for y = 2 ∈ ℝ</em>, 1/x = 2 gives x = 1/2 ∉ ℕ. So 2 has no pre-image.</p>
+<p><strong>Answer:</strong> f is one-one and onto; with domain ℕ the function is one-one but not onto, so the result is not true.</p>
+<p><strong>2.</strong> Check the injectivity and surjectivity of each function.</p>
+<p>(i) f : ℕ → ℕ, f(x) = x²</p>
+<p>(ii) f : ℤ → ℤ, f(x) = x²</p>
+<p>(iii) f : ℝ → ℝ, f(x) = x²</p>
+<p>(iv) f : ℕ → ℕ, f(x) = x³</p>
+<p>(v) f : ℤ → ℤ, f(x) = x³</p>
+<p><em>Solution.</em></p>
+<p>(i) For natural numbers, x₁² = x₂² ⇒ x₁ = x₂ (both are positive), so f is injective. 2 ∈ ℕ is not a square of a natural number (x² = 2 gives x = √2 ∉ ℕ), so f is not surjective. <strong>Answer:</strong> injective, not surjective.</p>
+<p>(ii) f(−1) = 1 = f(1), so f is not injective. −1 ∈ ℤ is not a square (x² ≥ 0), so f is not surjective. <strong>Answer:</strong> neither injective nor surjective.</p>
+<p>(iii) f(−1) = f(1) = 1, not injective; −1 has no real square root, not surjective. <strong>Answer:</strong> neither injective nor surjective.</p>
+<p>(iv) x₁³ = x₂³ ⇒ x₁ = x₂ (cubes of different numbers are different), so f is injective. 2 is not a cube of a natural number (x³ = 2 gives x = ∛2 ∉ ℕ), so f is not surjective. <strong>Answer:</strong> injective, not surjective.</p>
+<p>(v) x₁³ = x₂³ ⇒ x₁ = x₂, so f is injective. 2 ∈ ℤ has no integer cube root, so f is not surjective. <strong>Answer:</strong> injective, not surjective.</p>
+<p><strong>3.</strong> Prove that the greatest integer function f : ℝ → ℝ, f(x) = [x], is neither one-one nor onto, where [x] is the greatest integer less than or equal to x.</p>
+<p><em>Solution.</em> <strong>Not one-one:</strong> f(1.2) = [1.2] = 1 and f(1.9) = [1.9] = 1, but 1.2 ≠ 1.9. (In fact every number in [1, 2) has image 1.)</p>
+<p><strong>Not onto:</strong> [x] is always an integer, so a non-integer such as 0.7 ∈ ℝ is never an image.</p>
+<p><strong>Answer:</strong> the greatest integer function is neither one-one nor onto.</p>
+<p><strong>4.</strong> Show that the modulus function f : ℝ → ℝ, f(x) = |x|, is neither one-one nor onto, where |x| = x if x is positive or 0 and |x| = −x if x is negative.</p>
+<p><em>Solution.</em> <strong>Not one-one:</strong> f(−1) = |−1| = 1 = f(1), but −1 ≠ 1.</p>
+<p><strong>Not onto:</strong> |x| ≥ 0 for every x, so −1 ∈ ℝ is never an image.</p>
+<p><strong>Answer:</strong> neither one-one nor onto.</p>
+<p><strong>5.</strong> Show that the signum function f : ℝ → ℝ, given by f(x) = 1 if x &gt; 0, f(x) = 0 if x = 0 and f(x) = −1 if x &lt; 0, is neither one-one nor onto.</p>
+<p><em>Solution.</em> <strong>Not one-one:</strong> f(1) = f(2) = 1, but 1 ≠ 2.</p>
+<p><strong>Not onto:</strong> the range is {−1, 0, 1}, so, for example, 2 ∈ ℝ is never an image.</p>
+<p><strong>Answer:</strong> neither one-one nor onto.</p>
+<p><strong>6.</strong> Let A = {1, 2, 3}, B = {4, 5, 6, 7} and f = {(1, 4), (2, 5), (3, 6)} be a function from A to B. Show that f is one-one.</p>
+<p><em>Solution.</em> f(1) = 4, f(2) = 5, f(3) = 6: the three elements of A have three different images. So <strong>f is one-one</strong>. (It is not onto, since 7 has no pre-image.)</p>
+<p><strong>7.</strong> In each case, state whether the function is one-one, onto or bijective. Justify.</p>
+<p>(i) f : ℝ → ℝ, f(x) = 3 − 4x</p>
+<p>(ii) f : ℝ → ℝ, f(x) = 1 + x²</p>
+<p><em>Solution.</em></p>
+<p>(i) <strong>One-one:</strong> 3 − 4x₁ = 3 − 4x₂ ⇒ −4x₁ = −4x₂ ⇒ x₁ = x₂.</p>
+<p><strong>Onto:</strong> for any y ∈ ℝ, solve 3 − 4x = y: x = (3 − y)/4, which is real. Check: f((3 − y)/4) = 3 − (3 − y) = y.</p>
+<p><strong>Answer:</strong> f is one-one and onto, that is, <strong>bijective</strong>.</p>
+<p>(ii) <strong>Not one-one:</strong> f(−1) = 2 = f(1).</p>
+<p><strong>Not onto:</strong> 1 + x² ≥ 1 for every real x, so, for example, 0 (or −2) is never an image.</p>
+<p><strong>Answer:</strong> <strong>neither one-one nor onto</strong>.</p>
+<p><strong>8.</strong> Let A and B be sets. Show that f : A × B → B × A, f(a, b) = (b, a), is a bijective function.</p>
+<p><em>Solution.</em> <strong>One-one:</strong> suppose f(a₁, b₁) = f(a₂, b₂). Then (b₁, a₁) = (b₂, a₂), so b₁ = b₂ and a₁ = a₂, that is, (a₁, b₁) = (a₂, b₂).</p>
+<p><strong>Onto:</strong> take any (b, a) ∈ B × A. Then (a, b) ∈ A × B and f(a, b) = (b, a). So every element of B × A is an image.</p>
+<p><strong>Answer:</strong> f is bijective.</p>
+<p><strong>9.</strong> Let f : ℕ → ℕ be given by f(n) = (n + 1)/2 if n is odd, and f(n) = n/2 if n is even. State whether f is bijective. Justify.</p>
+<p><em>Solution.</em> Some values: f(1) = 1, f(2) = 1, f(3) = 2, f(4) = 2, f(5) = 3, f(6) = 3, ….</p>
+<p><strong>Not one-one:</strong> f(1) = (1 + 1)/2 = 1 and f(2) = 2/2 = 1, but 1 ≠ 2.</p>
+<p><strong>Onto:</strong> for any m ∈ ℕ, 2m is even and f(2m) = 2m/2 = m.</p>
+<p><strong>Answer:</strong> f is onto but not one-one, so <strong>f is not bijective</strong>.</p>
+<p><strong>10.</strong> Let A = ℝ − {3} and B = ℝ − {1}. Consider f : A → B, f(x) = (x − 2)/(x − 3). Is f one-one and onto? Justify.</p>
+<p><em>Solution.</em> <strong>One-one:</strong> suppose (x₁ − 2)/(x₁ − 3) = (x₂ − 2)/(x₂ − 3). Cross-multiplying:</p>
+<p>(x₁ − 2)(x₂ − 3) = (x₂ − 2)(x₁ − 3)</p>
+<p>x₁x₂ − 3x₁ − 2x₂ + 6 = x₁x₂ − 3x₂ − 2x₁ + 6</p>
+<p>−3x₁ − 2x₂ = −3x₂ − 2x₁</p>
+<p>−x₁ = −x₂, so x₁ = x₂.</p>
+<p><strong>Onto:</strong> take any y ∈ B (so y ≠ 1). Solve (x − 2)/(x − 3) = y:</p>
+<p>x − 2 = xy − 3y ⇒ x − xy = 2 − 3y ⇒ x(1 − y) = 2 − 3y ⇒ <strong>x = (2 − 3y)/(1 − y)</strong>,</p>
+<p>which is defined because y ≠ 1. Is x ≠ 3? If (2 − 3y)/(1 − y) = 3, then 2 − 3y = 3 − 3y, that is 2 = 3, which is false. So x ∈ A. Check: x − 2 = (2 − 3y − 2 + 2y)/(1 − y) = −y/(1 − y) and x − 3 = (2 − 3y − 3 + 3y)/(1 − y) = −1/(1 − y), so f(x) = (−y)/(−1) = y. ✓</p>
+<p><strong>Answer:</strong> yes, f is one-one and onto (bijective).</p>
+<p><strong>11.</strong> Let f : ℝ → ℝ be f(x) = x⁴. Choose the correct answer. (A) f is one-one onto (B) f is many-one onto (C) f is one-one but not onto (D) f is neither one-one nor onto</p>
+<p><em>Solution.</em> f(−1) = 1 = f(1), so f is many-one (not one-one). x⁴ ≥ 0, so −1 is never an image: f is not onto.</p>
+<p><strong>Answer: (D)</strong>.</p>
+<p><strong>12.</strong> Let f : ℝ → ℝ be f(x) = 3x. Choose the correct answer. (A) f is one-one onto (B) f is many-one onto (C) f is one-one but not onto (D) f is neither one-one nor onto</p>
+<p><em>Solution.</em> 3x₁ = 3x₂ ⇒ x₁ = x₂, so f is one-one. For any y ∈ ℝ, f(y/3) = y, so f is onto.</p>
+<p><strong>Answer: (A)</strong>.</p>
+<h3 id="miscellaneous-exercise-on-chapter-1">Miscellaneous Exercise on Chapter 1</h3>
+<p><strong>1.</strong> Show that f : ℝ → {x ∈ ℝ : −1 &lt; x &lt; 1}, defined by f(x) = x/(1 + |x|), x ∈ ℝ, is one-one and onto.</p>
+<p><em>Solution.</em> First, f really maps into (−1, 1): |f(x)| = |x|/(1 + |x|) &lt; 1 because the denominator is larger than the numerator. Also note that <strong>f(x) has the same sign as x</strong>: f(x) ≥ 0 when x ≥ 0 and f(x) &lt; 0 when x &lt; 0.</p>
+<p><strong>One-one.</strong> Suppose f(x₁) = f(x₂). By the sign remark, x₁ and x₂ are both ≥ 0 or both &lt; 0.</p>
+<ul><li>Both ≥ 0: x₁/(1 + x₁) = x₂/(1 + x₂) ⇒ x₁ + x₁x₂ = x₂ + x₁x₂ ⇒ x₁ = x₂.</li><li>Both &lt; 0: |x| = −x, so x₁/(1 − x₁) = x₂/(1 − x₂) ⇒ x₁ − x₁x₂ = x₂ − x₁x₂ ⇒ x₁ = x₂.</li></ul>
+<p>So f is one-one.</p>
+<p><strong>Onto.</strong> Take any y with −1 &lt; y &lt; 1.</p>
+<ul><li>If 0 ≤ y &lt; 1: let x = y/(1 − y). Then x ≥ 0 and f(x) = x/(1 + x) = [y/(1 − y)] / [1/(1 − y)] = y.</li><li>If −1 &lt; y &lt; 0: let x = y/(1 + y). Then 1 + y &gt; 0, so x &lt; 0, and f(x) = x/(1 − x) = [y/(1 + y)] / [1/(1 + y)] = y.</li></ul>
+<p>So every y in (−1, 1) is an image, and f is onto.</p>
+<p><strong>Answer:</strong> f is one-one and onto.</p>
+<p><strong>2.</strong> Show that f : ℝ → ℝ given by f(x) = x³ is injective.</p>
+<p><em>Solution.</em> Suppose x³ = y³. Then x³ − y³ = 0, that is,</p>
+<p>(x − y)(x² + xy + y²) = 0.</p>
+<p>Now x² + xy + y² = (x + y/2)² + 3y²/4, a sum of two squares, which is zero only when y = 0 and x + y/2 = 0, that is, x = y = 0. So either x − y = 0, or x = y = 0. In both cases <strong>x = y</strong>.</p>
+<p><strong>Answer:</strong> f(x) = x³ is injective (one-one).</p>
+<p><strong>3.</strong> Given a non-empty set X, consider P(X), the set of all subsets of X. Define the relation R in P(X) by: for subsets A, B in P(X), A R B if and only if A ⊂ B. Is R an equivalence relation on P(X)? Justify.</p>
+<p><em>Solution.</em></p>
+<ul><li><strong>Reflexive:</strong> every set is a subset of itself, A ⊂ A. So A R A.</li><li><strong>Transitive:</strong> if A ⊂ B and B ⊂ C, then every element of A is in B, hence in C, so A ⊂ C.</li><li><strong>Not symmetric:</strong> X is non-empty, so ∅ ≠ X. Now ∅ ⊂ X, so ∅ R X, but X ⊄ ∅ (X has an element and ∅ has none). So X R ∅ is false.</li></ul>
+<p><strong>Answer:</strong> R is reflexive and transitive but not symmetric, so <strong>R is not an equivalence relation</strong>.</p>
+<p><strong>4.</strong> Find the number of all onto functions from the set {1, 2, 3, …, n} to itself.</p>
+<p><em>Solution.</em> The set is finite, so (by the remark after Example 14) a function from it to itself is onto exactly when it is one-one, that is, when it is a bijection. A bijection of {1, 2, …, n} is an arrangement of the n numbers: f(1) can be chosen in n ways, f(2) in n − 1 ways, …, f(n) in 1 way.</p>
+<p><strong>Answer:</strong> n × (n − 1) × … × 2 × 1 = <strong>n!</strong></p>
+<p><strong>5.</strong> Let A = {−1, 0, 1, 2}, B = {−4, −2, 0, 2}, and let f, g : A → B be given by f(x) = x² − x and g(x) = 2|x − 1/2| − 1, x ∈ A. Are f and g equal? Justify. (Hint: two functions f : A → B and g : A → B are equal if f(a) = g(a) for every a ∈ A.)</p>
+<p><em>Solution.</em> Work out both functions at each of the four elements of A (for g, first find the distance of x from 1/2, double it and subtract 1):</p>
+<div class="table"><table><thead><tr><th>x</th><th>f(x) = x² − x</th><th>g(x)</th></tr></thead><tbody><tr><td>−1</td><td>1 + 1 = 2</td><td>2 × 3/2 − 1 = 2</td></tr><tr><td>0</td><td>0 − 0 = 0</td><td>2 × 1/2 − 1 = 0</td></tr><tr><td>1</td><td>1 − 1 = 0</td><td>2 × 1/2 − 1 = 0</td></tr><tr><td>2</td><td>4 − 2 = 2</td><td>2 × 3/2 − 1 = 2</td></tr></tbody></table></div>
+<p>f(a) = g(a) for every a ∈ A, and both have the same domain A and codomain B.</p>
+<p><strong>Answer:</strong> yes, <strong>f and g are equal</strong>.</p>
+<p><strong>6.</strong> Let A = {1, 2, 3}. The number of relations containing (1, 2) and (1, 3) which are reflexive and symmetric but not transitive is (A) 1 (B) 2 (C) 3 (D) 4</p>
+<p><em>Solution.</em> Reflexive needs (1, 1), (2, 2), (3, 3). Symmetric with (1, 2), (1, 3) needs (2, 1), (3, 1). So the smallest such relation is</p>
+<p>R = {(1, 1), (2, 2), (3, 3), (1, 2), (2, 1), (1, 3), (3, 1)}.</p>
+<p>It is reflexive and symmetric, and <strong>not transitive</strong>: (2, 1), (1, 3) ∈ R but (2, 3) ∉ R.</p>
+<p>The only pairs left are (2, 3) and (3, 2). Symmetry means we must add both or neither. Adding both gives the universal relation A × A, which <strong>is</strong> transitive, so it does not qualify. Hence only R works.</p>
+<p><strong>Answer: (A) 1</strong>.</p>
+<p><strong>7.</strong> Let A = {1, 2, 3}. The number of equivalence relations containing (1, 2) is (A) 1 (B) 2 (C) 3 (D) 4</p>
+<p><em>Solution.</em> An equivalence relation containing (1, 2) must also contain (2, 1) (symmetry) and (1, 1), (2, 2), (3, 3) (reflexivity). So the smallest one is</p>
+<p>R₁ = {(1, 1), (2, 2), (3, 3), (1, 2), (2, 1)},</p>
+<p>which is an equivalence relation (classes {1, 2} and {3}). As in Example 24, adding any further pair (2, 3), (3, 2), (1, 3) or (3, 1) forces, by symmetry and transitivity, all the others, giving the universal relation A × A, which is also an equivalence relation. So there are exactly two.</p>
+<p><strong>Answer: (B) 2</strong>.</p>
+<h2 id="think-deeper-short-and-long-answers">Think deeper: short and long answers</h2>
+<h3 id="short-answer-questions-3-marks-each">Short answer questions (3 marks each)</h3>
+<p><strong>Q1.</strong> Show that the relation R in ℤ given by R = {(a, b) : 5 divides a − b} is an equivalence relation, and write the equivalence class [2].</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">Reflexive: a − a = 0 = 5 × 0, so 5 divides a − a and (a, a) ∈ R for every integer a.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">Symmetric: if a − b = 5k, then b − a = 5(−k), so (a, b) ∈ R ⇒ (b, a) ∈ R.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">Transitive: if a − b = 5k and b − c = 5m, then a − c = 5(k + m), so (a, c) ∈ R.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">[2] is the set of integers x with x − 2 a multiple of 5, that is x = 5k + 2.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>For every integer a, a − a = 0 is divisible by 5, so R is reflexive. If 5 divides a − b, say a − b = 5k, then b − a = 5(−k), so R is symmetric. If a − b = 5k and b − c = 5m, then adding gives a − c = 5(k + m), so R is transitive. Hence R is an equivalence relation. The class of 2 contains every integer x for which x − 2 is a multiple of 5, so [2] = {…, −8, −3, 2, 7, 12, …} = {5k + 2 : k ∈ ℤ}, the integers leaving remainder 2 on division by 5.</p></div></div>
+<p><strong>Q2.</strong> Show that f : ℝ → ℝ given by f(x) = x|x| is one-one and onto.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">Write f piecewise: f(x) = x² when x ≥ 0 and f(x) = −x² when x &lt; 0. So f(x) has the same sign as x.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">One-one: if f(x₁) = f(x₂), x₁ and x₂ have the same sign; then x₁² = x₂² with the same sign gives x₁ = x₂.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">Onto, y ≥ 0: take x = √y ≥ 0; then f(x) = (√y)² = y.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">Onto, y &lt; 0: take x = −√(−y) &lt; 0; then f(x) = −(√(−y))² = y.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>For x ≥ 0, f(x) = x², and for x &lt; 0, f(x) = −x², so f(x) is positive, zero or negative exactly as x is. If f(x₁) = f(x₂), then x₁ and x₂ have the same sign, and |x₁|² = |x₂|² gives |x₁| = |x₂|; equal sign and equal size give x₁ = x₂, so f is one-one. For onto, let y ∈ ℝ. If y ≥ 0, x = √y gives f(x) = y; if y &lt; 0, x = −√(−y) gives f(x) = −(−y) = y. Every real number is an image, so f is one-one and onto, that is, bijective.</p></div></div>
+<h3 id="long-answer-question-5-marks">Long answer question (5 marks)</h3>
+<p><strong>Q3.</strong> Let A = ℕ × ℕ and define R on A by (a, b) R (c, d) if and only if a + d = b + c. Show that R is an equivalence relation, and find the equivalence class of (2, 5).</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">Reflexive: a + b = b + a for all natural numbers, so (a, b) R (a, b).</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">Symmetric: (a, b) R (c, d) means a + d = b + c; rewriting, c + b = d + a, which says (c, d) R (a, b).</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">Transitive: from a + d = b + c and c + f = d + e, add to get a + d + c + f = b + c + d + e.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">Cancel c + d: a + f = b + e, so (a, b) R (e, f). Hence R is an equivalence relation.</span></li><li class="sv-step"><span class="sv-n">5</span><span class="sv-t">[(2, 5)] contains (c, d) with 2 + d = 5 + c, that is d = c + 3: {(1, 4), (2, 5), (3, 6), …}.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>Notice that (a, b) R (c, d) says a − b = c − d: two pairs are related when they have the same difference of entries. Reflexive: for any (a, b) ∈ A, a + b = b + a, so (a, b) R (a, b). Symmetric: if (a, b) R (c, d), then a + d = b + c, which can be rewritten as c + b = d + a, and this is exactly the statement (c, d) R (a, b).</p><p>Transitive: suppose (a, b) R (c, d) and (c, d) R (e, f). Then a + d = b + c and c + f = d + e. Adding the two equations gives a + d + c + f = b + c + d + e. Cancelling c + d from both sides leaves a + f = b + e, which means (a, b) R (e, f). Since R is reflexive, symmetric and transitive, R is an equivalence relation on ℕ × ℕ.</p><p>The equivalence class of (2, 5) consists of all pairs (c, d) of natural numbers with (c, d) R (2, 5), that is, c + 5 = d + 2, or d = c + 3. As c runs through 1, 2, 3, …, we get [(2, 5)] = {(1, 4), (2, 5), (3, 6), (4, 7), …} = {(c, c + 3) : c ∈ ℕ}. These are all the pairs whose second entry exceeds the first by 3.</p></div></div>
+<h2 id="practice-questions">Practice questions</h2>
+<ol><li>(1 mark) Write the smallest equivalence relation on the set A = {1, 2, 3}.</li><li>(1 mark) How many relations are there in a set with 3 elements? How many of them are reflexive?</li><li>(2 marks) Show that f : ℤ → ℤ, f(x) = 2x + 3, is one-one but not onto.</li><li>(2 marks) Let R be the relation in ℝ given by a R b if and only if |a| = |b|. Show that R is an equivalence relation and write the class [−2].</li><li>(2 marks) Is f : ℕ → ℕ, f(n) = n² + n + 1, one-one? Is it onto? Justify.</li><li>(3 marks) Show that the relation R in the set {1, 2, 3, 4, 5, 6} given by R = {(a, b) : b is divisible by a, or a is divisible by b} is reflexive and symmetric but not transitive.</li><li>(3 marks) Check whether f : ℝ → ℝ, f(x) = x² + 2x, is one-one and onto.</li><li>(5 marks) Let A = ℝ − {−4/3}. Show that f : A → ℝ − {4/3}, f(x) = 4x/(3x + 4), is one-one and onto.</li><li>(5 marks) Show that the relation R in the set A = {1, 2, 3, …, 12} given by R = {(a, b) : |a − b| is a multiple of 3} is an equivalence relation. Find the equivalence classes [1], [2] and [3], and show that they form a partition of A.</li><li>(Case-based, 4 marks) A class has 40 students. The school gives each student a locker from the lockers numbered 1 to 50, and no two students share a locker. Let f : S → {1, 2, …, 50} assign to each student s ∈ S their locker number. (a) Is f one-one? Why? (1) (b) Is f onto? Why? (1) (c) Next year the school keeps only lockers 1 to 40 and again gives every student a different locker. Is the new function onto? Justify. (1) (d) Lockers 1–10 are in row 1, 11–20 in row 2, and so on. Define R on S by s R t if s and t have lockers in the same row. Is R an equivalence relation? (1)</li></ol>
+<h3 id="answers">Answers</h3>
+<ol><li>The smallest equivalence relation must be reflexive and needs nothing more: <strong>R = {(1, 1), (2, 2), (3, 3)}</strong> (the identity relation).</li><li>A × A has 9 pairs, so there are 2⁹ = <strong>512</strong> relations. A reflexive relation must contain the 3 pairs (a, a) and may contain any of the other 6 pairs, giving 2⁶ = <strong>64</strong> reflexive relations.</li><li>2x₁ + 3 = 2x₂ + 3 ⇒ x₁ = x₂, so f is <strong>one-one</strong>. 2x + 3 is always odd, so an even number such as 4 is never an image (2x + 3 = 4 gives x = 1/2 ∉ ℤ): <strong>not onto</strong>.</li><li>|a| = |a| (reflexive); |a| = |b| ⇒ |b| = |a| (symmetric); |a| = |b| and |b| = |c| ⇒ |a| = |c| (transitive). So R is an equivalence relation, and <strong>[−2] = {−2, 2}</strong>.</li><li>For natural numbers, n² + n + 1 increases strictly as n increases, so different n give different values: <strong>one-one</strong>. The smallest value is f(1) = 3, so 1 and 2 are never images: <strong>not onto</strong>.</li><li>Reflexive: a divides a. Symmetric: the condition &quot;b divisible by a, or a divisible by b&quot; does not change when a and b are swapped. Not transitive: (2, 1) ∈ R (2 is divisible by 1) and (1, 3) ∈ R (3 is divisible by 1), but (2, 3) ∉ R since neither of 2, 3 divides the other.</li><li>f(0) = 0 = f(−2), so <strong>not one-one</strong>. f(x) = (x + 1)² − 1 ≥ −1, so −2 is never an image: <strong>not onto</strong>.</li><li>One-one: 4x₁/(3x₁ + 4) = 4x₂/(3x₂ + 4) ⇒ 12x₁x₂ + 16x₁ = 12x₁x₂ + 16x₂ ⇒ x₁ = x₂. Onto: for y ≠ 4/3, solving 4x/(3x + 4) = y gives 4x = 3xy + 4y, so <strong>x = 4y/(4 − 3y)</strong>, defined since y ≠ 4/3. And x ≠ −4/3, because 4y/(4 − 3y) = −4/3 would give 12y = −16 + 12y, that is 0 = −16, impossible. Check: 3x + 4 = (12y + 16 − 12y)/(4 − 3y) = 16/(4 − 3y), so f(x) = [16y/(4 − 3y)] / [16/(4 − 3y)] = y. Hence f is <strong>bijective</strong>.</li><li>Reflexive: |a − a| = 0 = 3 × 0. Symmetric: |b − a| = |a − b|. Transitive: if a − b = 3k and b − c = 3m, then a − c = 3(k + m). So R is an equivalence relation. <strong>[1] = {1, 4, 7, 10}, [2] = {2, 5, 8, 11}, [3] = {3, 6, 9, 12}.</strong> They are pairwise disjoint (an element leaves only one remainder on division by 3) and their union is all of A, so they form a partition of A.</li><li>(a) <strong>Yes</strong>: no two students share a locker, so different students have different images. (b) <strong>No</strong>: only 40 of the 50 lockers are used, so 10 locker numbers have no pre-image. (c) <strong>Yes</strong>: a one-one function between two finite sets with the same number of elements (40 and 40) uses every element of the codomain, so it is onto (and bijective). (d) <strong>Yes</strong>: &quot;same row as&quot; is reflexive, symmetric and transitive (it is &quot;same value of the row number&quot;, as in Example 21), so R is an equivalence relation; its classes are the groups of students in each row.</li></ol>
+    </div></div>
+  </div>
+  <div class="wrap"><aside class="safe" role="note" aria-label="Important: please read"><p class="safe-h">🛡️ Please read before you study</p><ul><li><span aria-hidden="true">📘</span> For study only. These notes are prepared with the help of AI and checked, but they can still contain mistakes. Confirm important facts with your textbook, official sources and teachers. Always check the current CBSE syllabus for your session and follow your NCERT textbook and teachers.</li><li><span aria-hidden="true">🏛️</span> Aarambh is an independent, free library. It is not connected with or approved by CBSE, NCERT, UPSC, NTA, NMC, BCI, any university or any exam board.</li></ul><p class="safe-f">Found an error? <a class="lnk btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Mathematics%20%2F%20Chapter%201%20Relations%20and%20Functions.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a> · Read the full <a href="../../../terms/">Terms of use and disclaimer</a>.</p></aside></div>
+  <div class="wrap ch-end">
+    <button class="btn ch-done" type="button" data-done data-key="c12-maths/relations-and-functions" data-subj="c12-maths" data-title="Relations and Functions" data-sub="Class 12 Mathematics">✓ Mark this chapter as done</button>
+    <p class="ch-report">Spotted an error in this chapter? <a class="lnk btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Mathematics%20%2F%20Chapter%201%20Relations%20and%20Functions.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a> and it will be checked and fixed.</p>
+  </div>
+  <div class="wrap"><nav class="pn" aria-label="Chapters"><span></span><a class="pn-next" href="../../../subjects/c12-maths/inverse-trigonometric-functions/"><span>Chapter 2</span>Inverse Trigonometric Functions</a></nav></div>
+</article>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p class="foot-name">Aarambh</p>
+    <p>Notes for school, UPSC, law, MBBS and personality development. Free to read, download and share for study.</p>
+    <p class="foot-links"><a href="../../../about/">About</a><a href="../../../privacy/">Privacy policy</a><a href="../../../terms/">Terms and disclaimer</a><a href="../../../feedback/">Feedback</a></p>
+    <p class="foot-small">Aarambh is an independent study resource. It is not affiliated with the Union Public Service Commission (UPSC), any government body, or any university.</p>
+    <p class="foot-small">Notes are prepared for exam revision. Check figures, dates and sections against your standard textbooks and the current syllabus before relying on them. MBBS notes are for exam study, not medical advice.</p>
+  </div>
+</footer>
+<script src="../../../assets/site.js?v=da087dc71c" defer></script>
+<script src="../../../assets/quiz.js?v=da087dc71c" defer></script>
+<script src="../../../assets/anim.js?v=da087dc71c" defer></script>
+<script src="../../../assets/level.js?v=da087dc71c" defer></script>
+<script src="../../../assets/solve.js?v=da087dc71c" defer></script>
+<script src="../../../assets/progress.js?v=da087dc71c" defer></script>
+<script src="../../../assets/ticker.js?v=da087dc71c" defer></script>
+<script src="../../../assets/mindmap.js?v=da087dc71c" defer></script>
+<script src="../../../assets/scenes.js?v=da087dc71c" defer></script>
+
+</body>
+</html>

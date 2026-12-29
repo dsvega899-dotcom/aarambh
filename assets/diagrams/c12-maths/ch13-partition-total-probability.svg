@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="260" fill="#fff"/>
+<rect x="20" y="30" width="300" height="190" fill="#f8f9fa" stroke="#495057" stroke-width="1.5"/>
+<line x1="95" y1="30" x2="95" y2="220" stroke="#495057" stroke-width="1.5"/>
+<line x1="170" y1="30" x2="170" y2="220" stroke="#495057" stroke-width="1.5"/>
+<line x1="245" y1="30" x2="245" y2="220" stroke="#495057" stroke-width="1.5"/>
+<text x="57.5" y="50" font-size="14" text-anchor="middle" fill="#1864ab" font-weight="bold">E₁</text>
+<text x="132.5" y="50" font-size="14" text-anchor="middle" fill="#1864ab" font-weight="bold">E₂</text>
+<text x="207.5" y="50" font-size="14" text-anchor="middle" fill="#1864ab" font-weight="bold">E₃</text>
+<text x="282.5" y="50" font-size="14" text-anchor="middle" fill="#1864ab" font-weight="bold">E₄</text>
+<ellipse cx="170" cy="140" rx="128" ry="52" fill="#f08c00" fill-opacity="0.35" stroke="#e8590c" stroke-width="2"/>
+<text x="63.5" y="145" font-size="11" text-anchor="middle" fill="#212529">A ∩ E₁</text>
+<text x="132.5" y="145" font-size="11" text-anchor="middle" fill="#212529">A ∩ E₂</text>
+<text x="207.5" y="145" font-size="11" text-anchor="middle" fill="#212529">A ∩ E₃</text>
+<text x="276.5" y="145" font-size="11" text-anchor="middle" fill="#212529">A ∩ E₄</text>
+<text x="292" y="100" font-size="15" text-anchor="middle" fill="#d9480f" font-weight="bold">A</text>
+<text x="26" y="46" font-size="12" text-anchor="start" fill="#495057" font-weight="bold">S</text>
+<text x="335" y="50" font-size="13" text-anchor="start" fill="#212529" font-weight="bold">Partition of S:</text>
+<text x="335" y="72" font-size="12" text-anchor="start" fill="#343a40">• E₁, E₂, E₃, E₄ do not overlap</text>
+<text x="335" y="90" font-size="12" text-anchor="start" fill="#343a40">• together they fill S</text>
+<text x="335" y="108" font-size="12" text-anchor="start" fill="#343a40">• each P(Eᵢ) &gt; 0</text>
+<text x="335" y="126" font-size="12" text-anchor="start" fill="#343a40"></text>
+<text x="335" y="144" font-size="12" text-anchor="start" fill="#343a40">Event A is cut into the</text>
+<text x="335" y="162" font-size="12" text-anchor="start" fill="#343a40">disjoint pieces A ∩ Eᵢ, so</text>
+<text x="335" y="180" font-size="12" text-anchor="start" fill="#c92a2a" font-weight="bold">P(A) = Σ P(A ∩ Eᵢ)</text>
+<text x="335" y="198" font-size="12" text-anchor="start" fill="#c92a2a" font-weight="bold">     = Σ P(Eᵢ) P(A|Eᵢ)</text>
+<text x="260" y="248" font-size="11" text-anchor="middle" fill="#868e96">Theorem of total probability: add the pieces of A that lie in each part.</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 412" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="412" fill="#fff"/>
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#495057"/></marker></defs>
+<rect x="10" y="12" width="262" height="30" rx="6" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="1.2"/>
+<text x="141.0" y="32.0" fill="#495057" text-anchor="middle" font-size="12">Start: look at the integrand</text>
+<line x1="141.0" y1="42" x2="141.0" y2="60" stroke="#495057" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="10" y="50" width="262" height="46" rx="6" fill="#f1f3f5" stroke="#495057" stroke-width="1.2"/>
+<text x="141.0" y="70.5" fill="#495057" text-anchor="middle" font-size="12">Is it a standard form, or a simple</text>
+<text x="141.0" y="85.5" fill="#495057" text-anchor="middle" font-size="12">algebraic/trig rewrite of one?</text>
+<rect x="300" y="56" width="212" height="34" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.2"/>
+<text x="406.0" y="78.0" fill="#495057" text-anchor="middle" font-size="12">Table of standard integrals</text>
+<line x1="272" y1="73" x2="300" y2="73" stroke="#495057" stroke-width="1.2" marker-end="url(#ar)"/>
+<text x="286.0" y="67.0" fill="#2f9e44" text-anchor="middle" font-size="11" font-weight="bold">yes</text>
+<line x1="141.0" y1="96" x2="141.0" y2="114" stroke="#495057" stroke-width="1.2" marker-end="url(#ar)"/>
+<text x="157.0" y="110.0" fill="#2f9e44" text-anchor="middle" font-size="11" font-weight="bold">no</text>
+<rect x="10" y="114" width="262" height="46" rx="6" fill="#f1f3f5" stroke="#495057" stroke-width="1.2"/>
+<text x="141.0" y="134.5" fill="#495057" text-anchor="middle" font-size="12">Is a function present together</text>
+<text x="141.0" y="149.5" fill="#495057" text-anchor="middle" font-size="12">with its derivative (f(g(x))·g′(x))?</text>
+<rect x="300" y="120" width="212" height="34" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.2"/>
+<text x="406.0" y="142.0" fill="#495057" text-anchor="middle" font-size="12">Substitution t = g(x)</text>
+<line x1="272" y1="137" x2="300" y2="137" stroke="#495057" stroke-width="1.2" marker-end="url(#ar)"/>
+<text x="286.0" y="131.0" fill="#2f9e44" text-anchor="middle" font-size="11" font-weight="bold">yes</text>
+<line x1="141.0" y1="160" x2="141.0" y2="178" stroke="#495057" stroke-width="1.2" marker-end="url(#ar)"/>
+<text x="157.0" y="174.0" fill="#2f9e44" text-anchor="middle" font-size="11" font-weight="bold">no</text>
+<rect x="10" y="178" width="262" height="46" rx="6" fill="#f1f3f5" stroke="#495057" stroke-width="1.2"/>
+<text x="141.0" y="198.5" fill="#495057" text-anchor="middle" font-size="12">Rational P(x)/Q(x) with Q factorisable?</text>
+<text x="141.0" y="213.5" fill="#495057" text-anchor="middle" font-size="12">(If deg P ≥ deg Q, divide first)</text>
+<rect x="300" y="184" width="212" height="34" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.2"/>
+<text x="406.0" y="206.0" fill="#495057" text-anchor="middle" font-size="12">Partial fractions</text>
+<line x1="272" y1="201" x2="300" y2="201" stroke="#495057" stroke-width="1.2" marker-end="url(#ar)"/>
+<text x="286.0" y="195.0" fill="#2f9e44" text-anchor="middle" font-size="11" font-weight="bold">yes</text>
+<line x1="141.0" y1="224" x2="141.0" y2="242" stroke="#495057" stroke-width="1.2" marker-end="url(#ar)"/>
+<text x="157.0" y="238.0" fill="#2f9e44" text-anchor="middle" font-size="11" font-weight="bold">no</text>
+<rect x="10" y="242" width="262" height="46" rx="6" fill="#f1f3f5" stroke="#495057" stroke-width="1.2"/>
+<text x="141.0" y="262.5" fill="#495057" text-anchor="middle" font-size="12">Quadratic ax² + bx + c in the denominator,</text>
+<text x="141.0" y="277.5" fill="#495057" text-anchor="middle" font-size="12">under a root, or as √(ax² + bx + c)?</text>
+<rect x="300" y="248" width="212" height="34" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.2"/>
+<text x="406.0" y="270.0" fill="#495057" text-anchor="middle" font-size="12">Complete square → special formulas</text>
+<line x1="272" y1="265" x2="300" y2="265" stroke="#495057" stroke-width="1.2" marker-end="url(#ar)"/>
+<text x="286.0" y="259.0" fill="#2f9e44" text-anchor="middle" font-size="11" font-weight="bold">yes</text>
+<line x1="141.0" y1="288" x2="141.0" y2="306" stroke="#495057" stroke-width="1.2" marker-end="url(#ar)"/>
+<text x="157.0" y="302.0" fill="#2f9e44" text-anchor="middle" font-size="11" font-weight="bold">no</text>
+<rect x="10" y="306" width="262" height="46" rx="6" fill="#f1f3f5" stroke="#495057" stroke-width="1.2"/>
+<text x="141.0" y="326.5" fill="#495057" text-anchor="middle" font-size="12">Product of two different kinds</text>
+<text x="141.0" y="341.5" fill="#495057" text-anchor="middle" font-size="12">(x·eˣ, x·sin x, log x, inverse trig …)?</text>
+<rect x="300" y="312" width="212" height="34" rx="6" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.2"/>
+<text x="406.0" y="334.0" fill="#495057" text-anchor="middle" font-size="12">By parts (ILATE) or eˣ[f + f′]</text>
+<line x1="272" y1="329" x2="300" y2="329" stroke="#495057" stroke-width="1.2" marker-end="url(#ar)"/>
+<text x="286.0" y="323.0" fill="#2f9e44" text-anchor="middle" font-size="11" font-weight="bold">yes</text>
+<line x1="141.0" y1="352" x2="141.0" y2="368" stroke="#495057" stroke-width="1.2" marker-end="url(#ar)"/>
+<text x="157.0" y="364.0" fill="#2f9e44" text-anchor="middle" font-size="11" font-weight="bold">no</text>
+<rect x="10" y="370" width="262" height="34" rx="6" fill="#fff4e6" stroke="#e8590c" stroke-width="1.2"/>
+<text x="141.0" y="392.0" fill="#495057" text-anchor="middle" font-size="12">Use trig identities / rewrite, then try again</text>
+</svg>

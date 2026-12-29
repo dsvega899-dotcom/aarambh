@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="260" fill="#fff"/>
+<line x1="200.0" y1="170.0" x2="128.5" y2="218.4" stroke="#495057" stroke-width="1.4"/>
+<polygon points="121.9,222.9 126.7,215.8 130.3,221.1" fill="#495057"/>
+<text x="113.9" y="234.9" font-size="13" text-anchor="middle" fill="#495057" font-weight="bold">X</text>
+<line x1="200.0" y1="170.0" x2="372.0" y2="170.0" stroke="#495057" stroke-width="1.4"/>
+<polygon points="380.0,170.0 372.0,173.2 372.0,166.8" fill="#495057"/>
+<text x="390.0" y="174.0" font-size="13" text-anchor="middle" fill="#495057" font-weight="bold">Y</text>
+<line x1="200.0" y1="170.0" x2="200.0" y2="40.0" stroke="#495057" stroke-width="1.4"/>
+<polygon points="200.0,32.0 203.2,40.0 196.8,40.0" fill="#495057"/>
+<text x="210.0" y="36.0" font-size="13" text-anchor="middle" fill="#495057" font-weight="bold">Z</text>
+<line x1="144.2" y1="207.8" x2="264.2" y2="207.8" stroke="#adb5bd" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="320.0" y1="170.0" x2="264.2" y2="207.8" stroke="#adb5bd" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="264.2" y1="207.8" x2="264.2" y2="117.8" stroke="#adb5bd" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="200.0" y1="80.0" x2="264.2" y2="117.8" stroke="#adb5bd" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="200.0" y1="80.0" x2="144.2" y2="117.8" stroke="#adb5bd" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="144.2" y1="207.8" x2="144.2" y2="117.8" stroke="#adb5bd" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="144.2" y1="117.8" x2="264.2" y2="117.8" stroke="#adb5bd" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="320.0" y1="170.0" x2="320.0" y2="80.0" stroke="#adb5bd" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="200.0" y1="80.0" x2="320.0" y2="80.0" stroke="#adb5bd" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="320.0" y1="80.0" x2="264.2" y2="117.8" stroke="#adb5bd" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="200.0" y1="170.0" x2="152.5" y2="202.2" stroke="#1c7ed6" stroke-width="2.4"/>
+<polygon points="144.2,207.8 150.2,198.9 154.7,205.5" fill="#1c7ed6"/>
+<line x1="144.2" y1="207.8" x2="254.2" y2="207.8" stroke="#2f9e44" stroke-width="2.4"/>
+<polygon points="264.2,207.8 254.2,211.8 254.2,203.8" fill="#2f9e44"/>
+<line x1="264.2" y1="207.8" x2="264.2" y2="127.8" stroke="#e8590c" stroke-width="2.4"/>
+<polygon points="264.2,117.8 268.2,127.8 260.2,127.8" fill="#e8590c"/>
+<line x1="200.0" y1="170.0" x2="256.4" y2="124.1" stroke="#e03131" stroke-width="2.6"/>
+<polygon points="264.2,117.8 259.0,127.2 253.9,121.0" fill="#e03131"/>
+<text x="169.3" y="208.8" font-size="14" text-anchor="middle" fill="#1c7ed6" font-weight="bold">xî</text>
+<text x="204.2" y="225.8" font-size="14" text-anchor="middle" fill="#2f9e44" font-weight="bold">yĵ</text>
+<text x="284.2" y="162.8" font-size="14" text-anchor="middle" fill="#e8590c" font-weight="bold">zk̂</text>
+<text x="214.1" y="135.9" font-size="16" text-anchor="middle" fill="#e03131" font-weight="bold">r⃗</text>
+<circle cx="264.2" cy="117.8" r="3.5" fill="#e03131"/>
+<text x="258.2" y="105.8" font-size="13" text-anchor="end" fill="#e03131" font-weight="bold">P(x, y, z)</text>
+<circle cx="200.0" cy="170.0" r="3.5" fill="#212529"/>
+<text x="190.0" y="164.0" font-size="14" text-anchor="middle" fill="#212529" font-weight="bold">O</text>
+<text x="272.2" y="223.8" font-size="11" text-anchor="start" fill="#495057">Q(x, y, 0)</text>
+<text x="440.0" y="40.0" font-size="13" text-anchor="middle" fill="#e03131" font-weight="bold">OP⃗ = r⃗ = xî + yĵ + zk̂</text>
+<text x="440.0" y="62.0" font-size="12" text-anchor="middle" fill="#495057">|r⃗| = √(x² + y² + z²)</text>
+<text x="440.0" y="92.0" font-size="11" text-anchor="middle" fill="#495057">x, y, z: scalar components</text>
+<text x="440.0" y="108.0" font-size="11" text-anchor="middle" fill="#495057">xî, yĵ, zk̂: vector components</text>
+<text x="440.0" y="132.0" font-size="11" text-anchor="middle" fill="#495057">î, ĵ, k̂: unit vectors along</text>
+<text x="440.0" y="146.0" font-size="11" text-anchor="middle" fill="#495057">OX, OY, OZ</text>
+</svg>

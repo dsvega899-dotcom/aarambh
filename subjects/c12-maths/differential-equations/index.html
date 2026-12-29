@@ -1,0 +1,898 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-palette="saffron">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://docs.google.com; frame-src 'none'; worker-src 'self'; manifest-src 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Differential Equations · Class 12 Mathematics · Aarambh</title>
+<meta name="description" content="What a differential equation is, its order and degree, general and particular solutions and how to verify them, and the three methods for first order, first deg">
+<link rel="canonical" href="https://dsvega899-dotcom.github.io/aarambh/subjects/c12-maths/differential-equations/">
+<meta property="og:site_name" content="Aarambh">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Differential Equations · Class 12 Mathematics">
+<meta property="og:description" content="What a differential equation is, its order and degree, general and particular solutions and how to verify them, and the three methods for first order, first deg">
+<meta property="og:url" content="https://dsvega899-dotcom.github.io/aarambh/subjects/c12-maths/differential-equations/">
+<meta property="og:image" content="https://dsvega899-dotcom.github.io/aarambh/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aarambh: free UPSC and college notes">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://dsvega899-dotcom.github.io/aarambh/assets/og.png">
+<meta name="theme-color" content="#060a14">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../../assets/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Aarambh">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="../../../assets/site.css?v=da087dc71c">
+<script src="../../../assets/boot.js?v=da087dc71c"></script>
+</head>
+<body class="is-entry is-chapter" data-root="../../../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <a class="mark" href="../../../" title="Go to the Aarambh home page" aria-label="Aarambh home"><span class="mark-glyph" aria-hidden="true">आ</span><span class="mark-name">Aarambh</span></a>
+  <nav class="topnav" aria-label="Main">
+    <button type="button" class="lvl-chip" data-open-level aria-label="Change what you are studying"><span data-lvl-label>📚 Choose level</span> ▾</button>
+    <a href="../../../departments/" data-nav="departments">Departments</a>
+    <a href="../../../boards/" data-nav="boards">🎯 Boards</a>
+    <a href="../../../pyq/" data-nav="pyq">PYQs</a>
+    <a href="../../../my-study/" data-nav="mystudy">📌 My study</a>
+    <a href="../../../search/?kind=question" data-nav="questions">Questions</a>
+    <a href="../../../quiz/" data-nav="quiz">Quiz</a>
+    <a href="../../../search/" data-nav="search">Search</a>
+    <a href="../../../feedback/" data-nav="feedback">Feedback</a>
+    <a href="../../../notices/" data-nav="notices" class="bell" aria-label="Notifications"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="bell-n" data-bell hidden></span></a>
+    <button class="install-btn" type="button" data-install hidden>Install app</button>
+  </nav>
+</header>
+<div class="ticker" data-ticker role="region" aria-label="Today's news and updates"><span class="tk-badge"><i></i>TODAY</span><div class="tk-view"><div class="tk-track" data-tk-track><a class="tk-item tk-soon" data-until="2026-12-31" href="../../../subjects/c12-maths/"><span class="tk-ico">🔜</span>Writing now: Class 12 Mathematics · 13 chapters live · new chapters every few hours</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2026-12-29" href="../../../subjects/c12-chemistry/"><span class="tk-ico">🆕</span>New: Class 12 Chemistry complete · 10 chapters, every NCERT example and exercise solved, 52 diagrams, video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-07" href="https://consortiumofnlus.ac.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CLAT 2027: UG counselling is on hold while the Delhi High Court hears result challenges · next hearing 7 January · result grievances close 24 December</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-14" href="https://upsc.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>UPSC Civil Services 2027 notification on 13 January 2027 · Prelims on 23 May 2027</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-21" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE boards from 16 Feb 2027 · Class 10: Maths 17 Feb, Science 22 Feb, Social Science 8 Mar · Class 12: Physics 16 Feb, Chemistry 27 Feb, Maths 9 Mar</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-10" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE Class 10 and 12 practical exams start 1 January 2027 in regular schools · check your date with your school</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-20" href="https://www.nta.ac.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>JEE Main 2027 Session 1 exams on 20–24 and 28 January · exam city slip expected on 30 December on the NTA site</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-10" href="https://nationallawuniversitydelhi.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>AILET 2027 results are out (17 Dec) · download your scorecard and follow admission updates on the NLU Delhi website</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-10" href="https://ugcnet.nta.nic.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>UGC NET December 2026 exams ended on 21 Dec · the provisional answer key and objection window will come on the NTA site</a><span class="tk-sep">◆</span><span class="tk-item tk-soon" data-until="2027-03-31"><span class="tk-ico">🔜</span>हिंदी संस्करण जल्द आ रहा है · Hindi version coming soon for School and UPSC</span><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-03-31" href="../../../departments/"><span class="tk-ico">🔜</span>New subjects with full chapters come every few hours on weekdays</a><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-01-31" href="../../../school/"><span class="tk-ico">🔜</span>Class 12 complete chapter-wise notes · all streams by mid-January 2027</a><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-02-15" href="../../../school/"><span class="tk-ico">🔜</span>Class 10 complete chapter-wise notes · by end of January 2027, before the boards</a><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-03-31" href="../../../departments/"><span class="tk-ico">🔜</span>Class 9 and Class 11 complete notes · by mid-February 2027 · UPSC by mid-March</a><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-04-30" href="../../../departments/"><span class="tk-ico">🔜</span>Law and MBBS complete notes · by end of April 2027 · Hindi version after that</a><span class="tk-sep">◆</span></div></div><button type="button" class="tk-x" data-tk-x aria-label="Hide the news strip for today">✕</button></div>
+<main id="main">
+<article class="entry entry--note chapter" style="--c:#3b5bdb">
+  <div class="wrap entry-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a><span>/</span><a href="../../../subjects/c12-maths/">Class 12 Mathematics</a><span>/</span><span>Chapter 9</span></nav>
+    <p class="eyebrow"><span class="kind">Chapter 9 of 13</span> · Class 12 · CBSE</p>
+    <h1>Differential Equations</h1>
+    <p class="entry-meta"><span class="rt">82 min read</span> · Notes, diagrams and practice questions</p>
+    <div class="entry-actions">
+      <button class="btn" type="button" data-print>⬇ Download this chapter (PDF)</button>
+      <a class="btn btn--quiet" href="../../../subjects/c12-maths/all/">⬇ Whole subject (PDF)</a>
+      <button class="btn btn--quiet" type="button" data-save data-key="c12-maths/differential-equations" data-title="Differential Equations" data-sub="Class 12 Mathematics">☆ Save</button>
+      <button class="btn btn--quiet" type="button" data-share>Copy link</button>
+      <a class="btn btn--quiet btn--wa" href="https://wa.me/?text=Differential%20Equations%20%28Class%2012%20Mathematics%29%3A%20free%20notes%20on%20Aarambh%20https%3A%2F%2Fdsvega899-dotcom.github.io%2Faarambh%2Fsubjects%2Fc12-maths%2Fdifferential-equations%2F" target="_blank" rel="noopener noreferrer">🟢 Share on WhatsApp</a>
+      <a class="btn btn--quiet btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Mathematics%20%2F%20Chapter%209%20Differential%20Equations.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a>
+    </div>
+  </div>
+  <div class="wrap entry-grid">
+    <nav class="toc" aria-label="In this chapter"><p>In this chapter</p><ol><li class="toc-2"><a href="#chapter-coverage">Chapter coverage</a></li><li class="toc-2"><a href="#9-1-introduction">9.1 Introduction</a></li><li class="toc-2"><a href="#9-2-basic-concepts">9.2 Basic Concepts</a></li><li class="toc-2"><a href="#9-3-general-and-particular-solutions-of-a-differential-equation">9.3 General and Particular Solutions of a Differential Equation</a></li><li class="toc-2"><a href="#9-4-methods-of-solving-first-order-first-degree-differential-equations">9.4 Methods of Solving First Order, First Degree Differential Equations</a></li><li class="toc-2"><a href="#miscellaneous-examples">Miscellaneous Examples</a></li><li class="toc-2"><a href="#summary">Summary</a></li><li class="toc-2"><a href="#key-formulas">Key formulas</a></li><li class="toc-2"><a href="#common-mistakes">Common mistakes</a></li><li class="toc-2"><a href="#ncert-exercise-solutions">NCERT exercise solutions</a></li><li class="toc-2"><a href="#think-deeper-short-and-long-answers">Think deeper: short and long answers</a></li><li class="toc-2"><a href="#practice-questions">Practice questions</a></li></ol></nav>
+    <div class="sheet"><div class="prose">
+<h2 id="chapter-coverage">Chapter coverage</h2>
+<p>Every part of the NCERT chapter (Mathematics Part II, Class 12, Chapter 9, current rationalised book), in book order:</p>
+<ul><li>✅ 9.1 Introduction · equations involving derivatives · where differential equations are used</li><li>✅ 9.2 Basic Concepts · definition · ordinary and partial differential equations · notation y′, y″, y‴, yₙ · 9.2.1 Order of a differential equation · 9.2.2 Degree of a differential equation (defined only for equations polynomial in the derivatives) · Example 1</li><li>✅ 9.3 General and Particular Solutions of a Differential Equation · solution, general solution (arbitrary constants), particular solution · y = a sin(x + b) and 2 sin(x + π/4) for y″ + y = 0 · Examples 2–3</li><li>✅ 9.4 Methods of Solving First Order, First Degree Differential Equations · 9.4.1 Differential equations with variables separable (Examples 4–9, including compound interest) · 9.4.2 Homogeneous differential equations (homogeneous functions, degree, y = vx and x = vy; Examples 10–13) · 9.4.3 Linear differential equations (integrating factor, both forms; Examples 14–18)</li><li>✅ Miscellaneous Examples 19–22</li><li>✅ Summary · Historical Note</li><li>✅ All NCERT exercise questions solved (Exercise 9.1, 9.2, 9.3, 9.4, 9.5, Miscellaneous Exercise on Chapter 9)</li></ul>
+<blockquote><p><strong>CBSE 2026-27:</strong> This chapter is part of <strong>Unit III Calculus</strong> (35 marks for the whole unit). The syllabus covers: <strong>definition, order and degree, general and particular solutions</strong> of a differential equation; solution by the method of <strong>separation of variables</strong>; solutions of <strong>homogeneous</strong> differential equations of first order and first degree; and solutions of <strong>linear</strong> differential equations of the type <strong>dy/dx + Py = Q</strong>, where P and Q are functions of x or constants, and <strong>dx/dy + Px = Q</strong>, where P and Q are functions of y or constants. The section <strong>&quot;Formation of a differential equation whose general solution is given&quot;</strong> (with its exercise and the related examples and miscellaneous questions) was removed in the 2023 rationalisation and is not examined.</p></blockquote>
+<h2 id="9-1-introduction">9.1 Introduction</h2>
+<p>In earlier chapters you learnt to differentiate functions and, in Chapter 7, to integrate them. For instance, if</p>
+<p>dy/dx = g(x),</p>
+<p>then y = ∫ g(x) dx = G(x) + C, where G is an antiderivative of g and C is an arbitrary constant. An equation such as dy/dx = g(x), which contains a <strong>derivative</strong> of an unknown function, is called a <strong>differential equation</strong>. Solving it means finding the unknown function.</p>
+<p>Differential equations are one of the main languages of science. Whenever we know how fast something changes (its rate of change) and want to know the quantity itself, we get a differential equation: the growth of money in a bank, the growth of bacteria or population, radioactive decay, cooling of a body, motion of a particle, the shape of a curve whose slope is known, and so on. They are used in physics, chemistry, biology, geology, economics and many other subjects.</p>
+<p>In this chapter we study:</p>
+<ul><li>the basic ideas: order, degree, general and particular solutions;</li><li>three methods for solving differential equations of <strong>first order and first degree</strong>: separation of variables, homogeneous equations and linear equations;</li><li>some applications.</li></ul>
+<h2 id="9-2-basic-concepts">9.2 Basic Concepts</h2>
+<p>Equations you have met so far, such as</p>
+<p>x² − 3x + 3 = 0, sin x + cos x = 0, x + y = 7,</p>
+<p>contain only the variables themselves. Now look at</p>
+<p><strong>x (dy/dx) + y = 0</strong></p>
+<p>This equation contains the variables x and y <strong>and</strong> the derivative dy/dx of y with respect to x. It is a differential equation.</p>
+<p><strong>Definition.</strong> An equation involving the <strong>derivative(s)</strong> of a dependent variable with respect to one or more independent variables is called a <strong>differential equation</strong>.</p>
+<ul><li>If the derivatives are with respect to <strong>only one</strong> independent variable, it is an <strong>ordinary differential equation</strong>. Example: 2 d²y/dx² + (dy/dx)³ = 0.</li><li>If the derivatives are with respect to more than one independent variable (partial derivatives), it is a <strong>partial differential equation</strong>. These are beyond our syllabus.</li></ul>
+<p>In this chapter &quot;differential equation&quot; always means an <strong>ordinary</strong> differential equation.</p>
+<p><strong>Notation.</strong> We write</p>
+<p>dy/dx = y′, d²y/dx² = y″, d³y/dx³ = y‴.</p>
+<p>For higher derivatives so many dashes are clumsy, so the n-th derivative dⁿy/dxⁿ is written as <strong>yₙ</strong> (for example y₄ = d⁴y/dx⁴).</p>
+<h3 id="9-2-1-order-of-a-differential-equation">9.2.1 Order of a differential equation</h3>
+<p><strong>Definition.</strong> The <strong>order</strong> of a differential equation is the order of the <strong>highest order derivative</strong> of the dependent variable (with respect to the independent variable) that occurs in the equation.</p>
+<div class="table"><table><thead><tr><th>Equation</th><th>Highest derivative</th><th>Order</th></tr></thead><tbody><tr><td>dy/dx = eˣ</td><td>dy/dx</td><td>1</td></tr><tr><td>d²y/dx² + y = 0</td><td>d²y/dx²</td><td>2</td></tr><tr><td>d³y/dx³ + x²(d²y/dx²)³ = 0</td><td>d³y/dx³</td><td>3</td></tr></tbody></table></div>
+<p>The order of a differential equation is always a <strong>positive integer</strong>.</p>
+<h3 id="9-2-2-degree-of-a-differential-equation">9.2.2 Degree of a differential equation</h3>
+<p>The degree is defined only when the equation is a <strong>polynomial equation in its derivatives</strong> y′, y″, y‴, … . (It does not matter how y or x appear; only the derivatives must occur as positive integer powers, not inside sin, cos, e^( ), log, square roots and so on.)</p>
+<p>Consider:</p>
+<p>(a) d³y/dx³ + 2(d²y/dx²)² − dy/dx + y = 0</p>
+<p>(b) (dy/dx)² + (dy/dx) − sin²y = 0</p>
+<p>(c) dy/dx + sin(dy/dx) = 0</p>
+<p>Equation (a) is a polynomial in y‴, y″ and y′. Equation (b) is a polynomial in y′ (the term sin²y does not matter, because y itself is not a derivative). Equation (c) is <strong>not</strong> a polynomial in y′, because of the term sin(dy/dx), so its degree is <strong>not defined</strong>.</p>
+<p><strong>Definition.</strong> If a differential equation is a polynomial equation in its derivatives, its <strong>degree</strong> is the <strong>highest power</strong> (positive integer only) of the <strong>highest order derivative</strong> occurring in it.</p>
+<p>So (a) has order 3 and degree 1 (the power of y‴ is 1), (b) has order 1 and degree 2, and the degree of (c) is not defined.</p>
+<p><strong>Note.</strong> The order and the degree (if defined) of a differential equation are always <strong>positive integers</strong>.</p>
+<p><strong>How to find order and degree:</strong></p>
+<ol><li>Find the highest order derivative: that gives the <strong>order</strong>.</li><li>Check that every derivative appears only with positive integer powers (clear fractional powers or radicals first if possible). If a derivative is inside sin, cos, tan, e^( ), log etc., the <strong>degree is not defined</strong>.</li><li>Otherwise the power of the highest order derivative is the <strong>degree</strong>.</li></ol>
+<p><strong>Example 1.</strong> Find the order and degree, if defined, of each differential equation:</p>
+<p>(i) dy/dx − cos x = 0</p>
+<p>(ii) xy (d²y/dx²) + x(dy/dx)² − y (dy/dx) = 0</p>
+<p>(iii) y‴ + y² + e^(y′) = 0</p>
+<p><em>Solution.</em></p>
+<p>(i) The highest derivative is dy/dx, so the <strong>order is 1</strong>. The equation is a polynomial in y′ and the highest power of y′ is 1, so the <strong>degree is 1</strong>.</p>
+<p>(ii) The highest derivative is d²y/dx², so the <strong>order is 2</strong>. The equation is a polynomial in y″ and y′; the power of y″ is 1, so the <strong>degree is 1</strong>. (The square on dy/dx does not matter, since dy/dx is not the highest order derivative.)</p>
+<p>(iii) The highest derivative is y‴, so the <strong>order is 3</strong>. The term e^(y′) is not a polynomial in y′, so the <strong>degree is not defined</strong>.</p>
+<p><em>Now try Exercise 9.1 (solutions below).</em></p>
+<h2 id="9-3-general-and-particular-solutions-of-a-differential-equation">9.3 General and Particular Solutions of a Differential Equation</h2>
+<p>For an ordinary equation such as x² + 1 = 0, a solution is a <strong>number</strong> that satisfies it. For a differential equation, a solution is a <strong>function</strong>.</p>
+<p><strong>Definition.</strong> A function y = φ(x) is a <strong>solution</strong> of a differential equation if, when y and its derivatives are replaced by φ(x) and its derivatives, the equation is satisfied (both sides become identically equal).</p>
+<p><strong>Illustration.</strong> Consider</p>
+<p>d²y/dx² + y = 0.</p>
+<p>Try y = φ(x) = a sin(x + b), where a, b ∈ ℝ. Then φ′(x) = a cos(x + b) and φ″(x) = −a sin(x + b). So</p>
+<p>φ″(x) + φ(x) = −a sin(x + b) + a sin(x + b) = 0.</p>
+<p>The equation is satisfied, so y = a sin(x + b) is a solution, <strong>for every choice of a and b</strong>. If we choose a = 2 and b = π/4, we get</p>
+<p>y = φ₁(x) = 2 sin(x + π/4),</p>
+<p>which is also a solution.</p>
+<ul><li>A solution that contains <strong>arbitrary constants</strong> (also called parameters; here a and b) is called the <strong>general solution</strong> (or primitive). Normally the general solution of an equation of order n contains <strong>n</strong> arbitrary constants.</li><li>A solution <strong>free from arbitrary constants</strong>, obtained by giving particular values to the constants, is called a <strong>particular solution</strong>. Here y = 2 sin(x + π/4) is a particular solution.</li></ul>
+<p>The values of the constants are usually fixed by extra information, called <strong>initial conditions</strong> or <strong>boundary conditions</strong>, such as &quot;y = 1 when x = 0&quot; or &quot;the curve passes through (1, 2)&quot;.</p>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-maths/ch09-solution-family.svg" alt="The general solution y³ = 3x² + C of dy/dx = 2x/y² is a family of curves, one for each C (grey); the particular solution y³ = 3x² + 15 (blue) is the one that passes through (−2, 3)" loading="lazy"><figcaption>The general solution y³ = 3x² + C of dy/dx = 2x/y² is a family of curves, one for each C (grey); the particular solution y³ = 3x² + 15 (blue) is the one that passes through (−2, 3)</figcaption></figure>
+<p>Geometrically, the general solution is a <strong>family of curves</strong>; a particular solution is <strong>one member</strong> of the family (see Example 8 for the curves in the figure).</p>
+<p><strong>To verify that a function is a solution:</strong> differentiate it as many times as the order of the equation, substitute into the left side (and right side), and simplify until both sides agree.</p>
+<p><strong>Example 2.</strong> Verify that y = e^(−3x) is a solution of d²y/dx² + dy/dx − 6y = 0.</p>
+<p><em>Solution.</em> y = e^(−3x), so dy/dx = −3e^(−3x) and d²y/dx² = 9e^(−3x).</p>
+<p>LHS = 9e^(−3x) + (−3e^(−3x)) − 6e^(−3x) = (9 − 3 − 6)e^(−3x) = 0 = RHS.</p>
+<p>So <strong>y = e^(−3x) is a solution</strong> of the given equation.</p>
+<p><strong>Example 3.</strong> Verify that y = a cos x + b sin x, where a, b ∈ ℝ, is a solution of d²y/dx² + y = 0.</p>
+<p><em>Solution.</em> y = a cos x + b sin x, so dy/dx = −a sin x + b cos x and</p>
+<p>d²y/dx² = −a cos x − b sin x.</p>
+<p>LHS = (−a cos x − b sin x) + (a cos x + b sin x) = 0 = RHS.</p>
+<p>So the given function is a solution. (It has two arbitrary constants and the equation has order 2, so it is the general solution.)</p>
+<p><em>Now try Exercise 9.2 (solutions below).</em></p>
+<h2 id="9-4-methods-of-solving-first-order-first-degree-differential-equations">9.4 Methods of Solving First Order, First Degree Differential Equations</h2>
+<p>A differential equation of <strong>first order and first degree</strong> can be written as</p>
+<p><strong>dy/dx = F(x, y)</strong></p>
+<p>(or as dx/dy = G(x, y)). We study three types: equations with <strong>variables separable</strong>, <strong>homogeneous</strong> equations and <strong>linear</strong> equations.</p>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-maths/ch09-method-flowchart.svg" alt="Flowchart: for dy/dx = F(x, y), test whether it can be written as g(x)·h(y) (variables separable), whether F is homogeneous of degree 0 (put y = vx), or whether it is linear dy/dx + Py = Q (use the integrating factor)" loading="lazy"><figcaption>Flowchart: for dy/dx = F(x, y), test whether it can be written as g(x)·h(y) (variables separable), whether F is homogeneous of degree 0 (put y = vx), or whether it is linear dy/dx + Py = Q (use the integrating factor)</figcaption></figure>
+<h3 id="9-4-1-differential-equations-with-variables-separable">9.4.1 Differential equations with variables separable</h3>
+<p>If F(x, y) can be written as a product <strong>g(x) · h(y)</strong>, where g is a function of x only and h is a function of y only, then the equation</p>
+<p>dy/dx = h(y) · g(x)</p>
+<p>is said to have <strong>variables separable</strong>. If h(y) ≠ 0, we can bring all the y&#x27;s to one side and all the x&#x27;s to the other:</p>
+<p>(1/h(y)) dy = g(x) dx.</p>
+<p>Integrating both sides,</p>
+<p>∫ (1/h(y)) dy = ∫ g(x) dx,</p>
+<p>that is <strong>H(y) = G(x) + C</strong>, where H(y) and G(x) are antiderivatives of 1/h(y) and g(x), and C is an arbitrary constant. This is the general solution. (Only <strong>one</strong> constant is needed: constants from the two sides combine into one.)</p>
+<p><strong>Example 4.</strong> Find the general solution of dy/dx = (x + 1)/(2 − y), y ≠ 2.</p>
+<p><em>Solution.</em> Separating the variables: (2 − y) dy = (x + 1) dx.</p>
+<p>Integrating: ∫(2 − y) dy = ∫(x + 1) dx</p>
+<p>2y − y²/2 = x²/2 + x + C₁</p>
+<p>Multiplying by 2: 4y − y² = x² + 2x + 2C₁, that is</p>
+<p><strong>x² + y² + 2x − 4y + C = 0</strong>, where C = 2C₁ is an arbitrary constant.</p>
+<p>This is the general solution (a family of circles centred at (−1, 2)).</p>
+<p><strong>Example 5.</strong> Find the general solution of dy/dx = (1 + y²)/(1 + x²).</p>
+<p><em>Solution.</em> 1 + y² is never 0, so we may divide by it:</p>
+<p>dy/(1 + y²) = dx/(1 + x²)</p>
+<p>Integrating: <strong>tan⁻¹y = tan⁻¹x + C</strong>, the general solution.</p>
+<p><strong>Example 6.</strong> Find the particular solution of dy/dx = −4xy², given that y = 1 when x = 0.</p>
+<p><em>Solution.</em> For y ≠ 0, separate the variables: dy/y² = −4x dx.</p>
+<p>Integrating: ∫ y⁻² dy = −4 ∫ x dx</p>
+<p>−1/y = −2x² + C, so y = 1/(2x² − C).</p>
+<p>Put x = 0, y = 1: 1 = 1/(0 − C), so C = −1.</p>
+<p><strong>Particular solution: y = 1/(2x² + 1).</strong></p>
+<p><strong>Example 7.</strong> Find the equation of the curve passing through (1, 1) whose differential equation is x dy = (2x² + 1) dx, x ≠ 0.</p>
+<p><em>Solution.</em> dy = ((2x² + 1)/x) dx = (2x + 1/x) dx.</p>
+<p>Integrating: y = x² + log|x| + C. This is the family of solution curves.</p>
+<p>The curve passes through (1, 1): 1 = 1 + log 1 + C = 1 + 0 + C, so C = 0.</p>
+<p><strong>The curve is y = x² + log|x|.</strong></p>
+<p><strong>Example 8.</strong> Find the equation of a curve passing through (−2, 3), given that the slope of the tangent to the curve at any point (x, y) is 2x/y².</p>
+<p><em>Solution.</em> The slope of the tangent is dy/dx, so dy/dx = 2x/y². Separating: y² dy = 2x dx.</p>
+<p>Integrating: y³/3 = x² + C.</p>
+<p>Through (−2, 3): 27/3 = 4 + C, so 9 = 4 + C and C = 5.</p>
+<p>So y³/3 = x² + 5, that is y³ = 3x² + 15, or <strong>y = (3x² + 15)^(1/3)</strong>. (This is the blue curve in the figure in Section 9.3.)</p>
+<p><strong>Example 9.</strong> In a bank, the principal increases continuously at the rate of 5% per year. In how many years does ₹1000 double itself?</p>
+<p><em>Solution.</em> Let P be the principal (in ₹) at time t years. &quot;Increases continuously at 5% per year&quot; means the rate of increase is 5% of the principal at that moment:</p>
+<p>dP/dt = (5/100) × P = P/20.</p>
+<p>Separating: dP/P = dt/20. Integrating: log P = t/20 + C₁, so P = e^(C₁) e^(t/20) = C e^(t/20), where C = e^(C₁).</p>
+<p>At t = 0, P = 1000, so C = 1000. Hence <strong>P = 1000 e^(t/20)</strong>.</p>
+<p>Let the money double in t years: 2000 = 1000 e^(t/20), so e^(t/20) = 2, t/20 = logₑ 2 and</p>
+<p><strong>t = 20 logₑ 2 years</strong> (about 20 × 0.6931 ≈ 13.86 years).</p>
+<p><em>Now try Exercise 9.3 (solutions below).</em></p>
+<h3 id="9-4-2-homogeneous-differential-equations">9.4.2 Homogeneous differential equations</h3>
+<p><strong>Homogeneous functions.</strong> Look at these functions and what happens when x and y are replaced by λx and λy (λ any non-zero constant):</p>
+<div class="table"><table><thead><tr><th>Function</th><th>F(λx, λy)</th><th>Conclusion</th></tr></thead><tbody><tr><td>F₁(x, y) = y² + 2xy</td><td>λ²y² + 2λ²xy = λ² F₁(x, y)</td><td>homogeneous of degree 2</td></tr><tr><td>F₂(x, y) = 2x − 3y</td><td>2λx − 3λy = λ¹ F₂(x, y)</td><td>homogeneous of degree 1</td></tr><tr><td>F₃(x, y) = cos(y²/x²)</td><td>cos(λ²y²/λ²x²) = λ⁰ F₃(x, y)</td><td>homogeneous of degree 0</td></tr><tr><td>F₄(x, y) = sin x + cos y</td><td>sin λx + cos λy</td><td><strong>not</strong> of the form λⁿF₄: not homogeneous</td></tr></tbody></table></div>
+<p><strong>Definition.</strong> A function F(x, y) is a <strong>homogeneous function of degree n</strong> if F(λx, λy) = λⁿ F(x, y) for every non-zero constant λ.</p>
+<p>Equivalently, a homogeneous function of degree n can be written as</p>
+<p>F(x, y) = xⁿ g(y/x) or F(x, y) = yⁿ h(x/y).</p>
+<p>For example, F₁ = x²(y²/x² + 2y/x) = x² g(y/x), and also F₁ = y²(1 + 2x/y) = y² h(x/y). Similarly F₂ = x(2 − 3y/x) and F₃ = x⁰ cos(y²/x²). But sin x + cos y cannot be written as xⁿ g(y/x) for any n.</p>
+<p><strong>Definition.</strong> A differential equation of the form <strong>dy/dx = F(x, y)</strong> is called <strong>homogeneous</strong> if F(x, y) is a homogeneous function of <strong>degree zero</strong>.</p>
+<p><strong>Method of solution.</strong> If F is homogeneous of degree 0, then F(x, y) = x⁰ g(y/x) = g(y/x), so the equation is</p>
+<p>dy/dx = g(y/x).</p>
+<ol><li>Substitute <strong>y = vx</strong>, where v is a function of x. Then by the product rule <strong>dy/dx = v + x (dv/dx)</strong>.</li><li>The equation becomes v + x dv/dx = g(v), that is x dv/dx = g(v) − v.</li><li>Now the variables separate: dv/(g(v) − v) = dx/x.</li><li>Integrate: ∫ dv/(g(v) − v) = ∫ (1/x) dx + C.</li><li>Replace v by <strong>y/x</strong> to get the general solution.</li></ol>
+<p><strong>Note.</strong> If the homogeneous equation is given in the form <strong>dx/dy = F(x, y)</strong>, with F homogeneous of degree 0, it is easier to substitute <strong>x = vy</strong> (that is v = x/y). Then <strong>dx/dy = v + y (dv/dy)</strong>, and we proceed in the same way, writing dx/dy = h(x/y).</p>
+<p><strong>To test whether dy/dx = F(x, y) is homogeneous:</strong> replace x by λx and y by λy in F; if you get λ⁰F(x, y), it is homogeneous. A quick check: in a ratio of two polynomials, every term of the numerator and of the denominator must have the <strong>same total degree</strong>.</p>
+<p><strong>Example 10.</strong> Show that the differential equation (x − y) dy/dx = x + 2y is homogeneous and solve it.</p>
+<p><em>Solution.</em> dy/dx = (x + 2y)/(x − y) = F(x, y). Then</p>
+<p>F(λx, λy) = (λx + 2λy)/(λx − λy) = λ⁰ F(x, y),</p>
+<p>so F is homogeneous of degree 0 and the equation is <strong>homogeneous</strong>.</p>
+<p>Put y = vx, dy/dx = v + x dv/dx:</p>
+<p>v + x dv/dx = (1 + 2v)/(1 − v)</p>
+<p>x dv/dx = (1 + 2v)/(1 − v) − v = (1 + 2v − v + v²)/(1 − v) = (v² + v + 1)/(1 − v)</p>
+<p>Separating: (v − 1)/(v² + v + 1) dv = −dx/x.</p>
+<p>Write v − 1 = ½(2v + 1) − 3/2. Then</p>
+<p>∫ (v − 1)/(v² + v + 1) dv = ½ ∫ (2v + 1)/(v² + v + 1) dv − (3/2) ∫ dv/((v + ½)² + (√3/2)²)</p>
+<p>= ½ log|v² + v + 1| − (3/2) × (2/√3) tan⁻¹((2v + 1)/√3)</p>
+<p>= ½ log|v² + v + 1| − √3 tan⁻¹((2v + 1)/√3).</p>
+<p>So ½ log|v² + v + 1| − √3 tan⁻¹((2v + 1)/√3) = −log|x| + C₁.</p>
+<p>Bring the log terms together: ½ log|v² + v + 1| + ½ log x² = √3 tan⁻¹((2v + 1)/√3) + C₁, that is</p>
+<p>½ log|(v² + v + 1)x²| = √3 tan⁻¹((2v + 1)/√3) + C₁.</p>
+<p>Now v = y/x, so (v² + v + 1)x² = y² + xy + x² and (2v + 1)/√3 = (x + 2y)/(√3 x). Multiplying by 2:</p>
+<p><strong>log|x² + xy + y²| = 2√3 tan⁻¹((x + 2y)/(√3 x)) + C</strong>, where C = 2C₁. This is the general solution.</p>
+<p><strong>Example 11.</strong> Show that x cos(y/x) dy/dx = y cos(y/x) + x is homogeneous and solve it.</p>
+<p><em>Solution.</em> dy/dx = (y cos(y/x) + x)/(x cos(y/x)) = F(x, y). Replacing x, y by λx, λy, the λ&#x27;s cancel inside y/x and in the ratio, so F(λx, λy) = λ⁰ F(x, y): the equation is <strong>homogeneous</strong>.</p>
+<p>Put y = vx:</p>
+<p>v + x dv/dx = (v cos v + 1)/cos v = v + 1/cos v</p>
+<p>x dv/dx = 1/cos v, so cos v dv = dx/x.</p>
+<p>Integrating: sin v = log|x| + log|C|, that is sin(y/x) = log|Cx|.</p>
+<p><strong>General solution: sin(y/x) = log|Cx|.</strong></p>
+<p><strong>Example 12.</strong> Show that 2y e^(x/y) dx + (y − 2x e^(x/y)) dy = 0 is homogeneous, and find its particular solution given that x = 0 when y = 1.</p>
+<p><em>Solution.</em> Here it is convenient to write dx/dy:</p>
+<p>dx/dy = (2x e^(x/y) − y)/(2y e^(x/y)) = F(x, y).</p>
+<p>F(λx, λy) = (2λx e^(x/y) − λy)/(2λy e^(x/y)) = λ⁰ F(x, y), so the equation is <strong>homogeneous</strong>.</p>
+<p>Since it is of the form dx/dy = h(x/y), put <strong>x = vy</strong>, dx/dy = v + y dv/dy:</p>
+<p>v + y dv/dy = (2v e^v − 1)/(2e^v) = v − 1/(2e^v)</p>
+<p>y dv/dy = −1/(2e^v), so 2e^v dv = −dy/y.</p>
+<p>Integrating: 2e^v = −log|y| + C, that is <strong>2e^(x/y) + log|y| = C</strong> (general solution).</p>
+<p>Put x = 0, y = 1: 2e⁰ + log 1 = C, so C = 2.</p>
+<p><strong>Particular solution: 2e^(x/y) + log|y| = 2.</strong></p>
+<p><strong>Example 13.</strong> Show that the family of curves for which the slope of the tangent at any point (x, y) is (x² + y²)/(2xy) is given by x² − y² = cx.</p>
+<p><em>Solution.</em> dy/dx = (x² + y²)/(2xy). Numerator and denominator are both of degree 2, so the right side is homogeneous of degree 0. Put y = vx:</p>
+<p>v + x dv/dx = (1 + v²)/(2v)</p>
+<p>x dv/dx = (1 + v² − 2v²)/(2v) = (1 − v²)/(2v)</p>
+<p>Separating: 2v dv/(1 − v²) = dx/x.</p>
+<p>Integrating: −log|1 − v²| = log|x| + log|C₁|, so log|(1 − v²) C₁ x| = 0 and (1 − v²) x = ±1/C₁.</p>
+<p>With v = y/x: (1 − y²/x²) x = (x² − y²)/x = c (writing c for ±1/C₁).</p>
+<p><strong>Hence x² − y² = cx</strong>, as required.</p>
+<p><em>Now try Exercise 9.4 (solutions below).</em></p>
+<h3 id="9-4-3-linear-differential-equations">9.4.3 Linear differential equations</h3>
+<p><strong>Definition.</strong> A differential equation of the form</p>
+<p><strong>dy/dx + Py = Q</strong>,</p>
+<p>where P and Q are constants or functions of <strong>x only</strong>, is called a <strong>first order linear differential equation</strong>. (It is &quot;linear&quot; because y and dy/dx occur only to the first power and are not multiplied together.)</p>
+<p>Examples: dy/dx + y = sin x; dy/dx + (1/x) y = eˣ; dy/dx + (1/(x log x)) y = 1/x.</p>
+<p><strong>The other form.</strong> An equation of the form <strong>dx/dy + P₁x = Q₁</strong>, where P₁ and Q₁ are constants or functions of <strong>y only</strong>, is also a first order linear differential equation (now x is the dependent variable). Examples: dx/dy + x = cos y; dx/dy + (−2/y) x = y²e^(−y).</p>
+<p><strong>Finding the solution.</strong> Start with dy/dx + Py = Q. Multiply both sides by a function g(x) (to be chosen):</p>
+<p>g (dy/dx) + P g y = Q g.</p>
+<p>We choose g so that the left side becomes the derivative of the product y·g. Since d/dx (y g) = g (dy/dx) + y g′, we need</p>
+<p>P g = g′, that is g′/g = P.</p>
+<p>Integrating, log g = ∫ P dx, so <strong>g(x) = e^(∫P dx)</strong>. This function is called the <strong>integrating factor (I.F.)</strong> of the equation.</p>
+<p>With this choice the equation becomes d/dx (y e^(∫P dx)) = Q e^(∫P dx). Integrating both sides with respect to x:</p>
+<p><strong>y · e^(∫P dx) = ∫ (Q · e^(∫P dx)) dx + C</strong>, that is y = e^(−∫P dx) [∫ (Q e^(∫P dx)) dx + C],</p>
+<p>which is the general solution.</p>
+<p><strong>Steps for solving a first order linear differential equation:</strong></p>
+<ol><li>Write the equation in the form dy/dx + Py = Q and read off P and Q (functions of x or constants). Divide by the coefficient of dy/dx first if needed.</li><li>Find the integrating factor <strong>I.F. = e^(∫P dx)</strong>. (Use e^(log f(x)) = f(x) to simplify; no constant is needed here.)</li><li>Write the solution as <strong>y · (I.F.) = ∫ (Q × I.F.) dx + C</strong>.</li></ol>
+<p>If the equation is in the form dx/dy + P₁x = Q₁ (P₁, Q₁ functions of y or constants), then <strong>I.F. = e^(∫P₁ dy)</strong> and the solution is <strong>x · (I.F.) = ∫ (Q₁ × I.F.) dy + C</strong>.</p>
+<p><strong>Example 14.</strong> Find the general solution of dy/dx − y = cos x.</p>
+<p><em>Solution.</em> This is dy/dx + Py = Q with P = −1, Q = cos x. I.F. = e^(∫−1 dx) = <strong>e^(−x)</strong>.</p>
+<p>Solution: y e^(−x) = ∫ e^(−x) cos x dx + C. … (1)</p>
+<p>Let I = ∫ e^(−x) cos x dx. Integrating by parts (cos x as the first function):</p>
+<p>I = cos x (−e^(−x)) − ∫ (−sin x)(−e^(−x)) dx = −e^(−x) cos x − ∫ e^(−x) sin x dx</p>
+<p>= −e^(−x) cos x − [sin x (−e^(−x)) − ∫ cos x (−e^(−x)) dx]</p>
+<p>= −e^(−x) cos x + e^(−x) sin x − I.</p>
+<p>So 2I = e^(−x)(sin x − cos x), and I = e^(−x)(sin x − cos x)/2.</p>
+<p>From (1): y e^(−x) = e^(−x)(sin x − cos x)/2 + C, so</p>
+<p><strong>y = (sin x − cos x)/2 + Ceˣ.</strong></p>
+<p><strong>Example 15.</strong> Find the general solution of x dy/dx + 2y = x², x ≠ 0.</p>
+<p><em>Solution.</em> Divide by x: dy/dx + (2/x) y = x. So P = 2/x, Q = x.</p>
+<p>I.F. = e^(∫2/x dx) = e^(2 log|x|) = e^(log x²) = <strong>x²</strong>.</p>
+<p>Solution: y · x² = ∫ x · x² dx + C = x⁴/4 + C.</p>
+<p><strong>y = x²/4 + C x⁻²</strong>, the general solution.</p>
+<p><strong>Example 16.</strong> Find the general solution of y dx − (x + 2y²) dy = 0.</p>
+<p><em>Solution.</em> Solving for dy/dx would not give a linear equation in y, so write dx/dy:</p>
+<p>dx/dy = (x + 2y²)/y, that is <strong>dx/dy − (1/y) x = 2y</strong>.</p>
+<p>This is dx/dy + P₁x = Q₁ with P₁ = −1/y, Q₁ = 2y. I.F. = e^(∫−1/y dy) = e^(−log y) = <strong>1/y</strong> (taking y &gt; 0).</p>
+<p>Solution: x · (1/y) = ∫ 2y · (1/y) dy + C = 2y + C.</p>
+<p><strong>x = 2y² + Cy.</strong></p>
+<p><strong>Example 17.</strong> Find the particular solution of dy/dx + y cot x = 2x + x² cot x (x ≠ 0), given that y = 0 when x = π/2.</p>
+<p><em>Solution.</em> P = cot x, Q = 2x + x² cot x. I.F. = e^(∫cot x dx) = e^(log sin x) = <strong>sin x</strong>.</p>
+<p>Solution: y sin x = ∫ (2x + x² cot x) sin x dx + C = ∫ 2x sin x dx + ∫ x² cos x dx + C.</p>
+<p>Integrate the second integral by parts (x² as the first function):</p>
+<p>∫ x² cos x dx = x² sin x − ∫ 2x sin x dx.</p>
+<p>So y sin x = ∫ 2x sin x dx + x² sin x − ∫ 2x sin x dx + C = x² sin x + C,</p>
+<p>that is <strong>y = x² + C cosec x</strong> (general solution).</p>
+<p>Put x = π/2, y = 0: 0 = π²/4 + C × 1, so C = −π²/4.</p>
+<p><strong>Particular solution: y = x² − (π²/4) cosec x.</strong></p>
+<p><strong>Example 18.</strong> Find the equation of a curve passing through (0, 1), if the slope of the tangent to the curve at any point (x, y) equals the sum of the x-coordinate and the product of the x-coordinate and the y-coordinate of that point.</p>
+<p><em>Solution.</em> dy/dx = x + xy, that is <strong>dy/dx − xy = x</strong>. Linear with P = −x, Q = x.</p>
+<p>I.F. = e^(∫−x dx) = <strong>e^(−x²/2)</strong>.</p>
+<p>Solution: y e^(−x²/2) = ∫ x e^(−x²/2) dx + C. Put t = −x²/2, dt = −x dx: ∫ x e^(−x²/2) dx = −∫ eᵗ dt = −e^(−x²/2).</p>
+<p>So y e^(−x²/2) = −e^(−x²/2) + C, that is y = −1 + C e^(x²/2).</p>
+<p>Through (0, 1): 1 = −1 + C, so C = 2.</p>
+<p><strong>The curve is y = 2e^(x²/2) − 1</strong> (or y + 1 = 2e^(x²/2)).</p>
+<p><em>Now try Exercise 9.5 (solutions below).</em></p>
+<h2 id="miscellaneous-examples">Miscellaneous Examples</h2>
+<p><strong>Example 19.</strong> Verify that y = c₁e^(ax) cos bx + c₂e^(ax) sin bx, where c₁ and c₂ are arbitrary constants, is a solution of d²y/dx² − 2a dy/dx + (a² + b²)y = 0.</p>
+<p><em>Solution.</em> y = e^(ax)(c₁ cos bx + c₂ sin bx). By the product rule,</p>
+<p>dy/dx = a e^(ax)(c₁ cos bx + c₂ sin bx) + e^(ax)(−bc₁ sin bx + bc₂ cos bx)</p>
+<p>= e^(ax)[(ac₁ + bc₂) cos bx + (ac₂ − bc₁) sin bx].</p>
+<p>Differentiating again in the same way:</p>
+<p>d²y/dx² = e^(ax)[(a(ac₁ + bc₂) + b(ac₂ − bc₁)) cos bx + (a(ac₂ − bc₁) − b(ac₁ + bc₂)) sin bx]</p>
+<p>= e^(ax)[(a²c₁ − b²c₁ + 2abc₂) cos bx + (a²c₂ − b²c₂ − 2abc₁) sin bx].</p>
+<p>Now form d²y/dx² − 2a dy/dx + (a² + b²)y and collect the coefficients (after taking out e^(ax)):</p>
+<p>Coefficient of cos bx: (a²c₁ − b²c₁ + 2abc₂) − 2a(ac₁ + bc₂) + (a² + b²)c₁ = a²c₁ − b²c₁ + 2abc₂ − 2a²c₁ − 2abc₂ + a²c₁ + b²c₁ = 0.</p>
+<p>Coefficient of sin bx: (a²c₂ − b²c₂ − 2abc₁) − 2a(ac₂ − bc₁) + (a² + b²)c₂ = a²c₂ − b²c₂ − 2abc₁ − 2a²c₂ + 2abc₁ + a²c₂ + b²c₂ = 0.</p>
+<p>So the left side is e^(ax)(0 · cos bx + 0 · sin bx) = 0 = RHS, and the <strong>given function is a solution</strong>.</p>
+<p><strong>Example 20.</strong> Find the particular solution of log(dy/dx) = 3x + 4y, given that y = 0 when x = 0.</p>
+<p><em>Solution.</em> log(dy/dx) = 3x + 4y means dy/dx = e^(3x + 4y) = e^(3x) · e^(4y). Separate:</p>
+<p>e^(−4y) dy = e^(3x) dx.</p>
+<p>Integrating: −e^(−4y)/4 = e^(3x)/3 + C. Multiply by 12: 4e^(3x) + 3e^(−4y) + 12C = 0.</p>
+<p>Put x = 0, y = 0: 4 + 3 + 12C = 0, so 12C = −7.</p>
+<p><strong>Particular solution: 4e^(3x) + 3e^(−4y) − 7 = 0.</strong></p>
+<p><strong>Example 21.</strong> Solve (x dy − y dx) y sin(y/x) = (y dx + x dy) x cos(y/x).</p>
+<p><em>Solution.</em> Collect the dy and dx terms:</p>
+<p>(xy sin(y/x) − x² cos(y/x)) dy = (xy cos(y/x) + y² sin(y/x)) dx</p>
+<p>dy/dx = (xy cos(y/x) + y² sin(y/x))/(xy sin(y/x) − x² cos(y/x)).</p>
+<p>Dividing numerator and denominator by x², the right side is a function of y/x only, so the equation is <strong>homogeneous</strong>. Put y = vx:</p>
+<p>v + x dv/dx = (v cos v + v² sin v)/(v sin v − cos v)</p>
+<p>x dv/dx = (v cos v + v² sin v − v² sin v + v cos v)/(v sin v − cos v) = 2v cos v/(v sin v − cos v).</p>
+<p>Separating: ((v sin v − cos v)/(v cos v)) dv = 2 dx/x, that is (tan v − 1/v) dv = 2 dx/x.</p>
+<p>Integrating: log|sec v| − log|v| = 2 log|x| + log|C₁|, so log|sec v/(v x²)| = log|C₁| and sec v = C v x² (C = ±C₁).</p>
+<p>With v = y/x: sec(y/x) = C (y/x) x², that is</p>
+<p><strong>sec(y/x) = Cxy</strong> (equivalently xy cos(y/x) = constant).</p>
+<p><strong>Example 22.</strong> Solve (tan⁻¹y − x) dy = (1 + y²) dx.</p>
+<p><em>Solution.</em> Write dx/dy:</p>
+<p>dx/dy = (tan⁻¹y − x)/(1 + y²), that is <strong>dx/dy + (1/(1 + y²)) x = tan⁻¹y/(1 + y²)</strong>.</p>
+<p>This is linear in x: P₁ = 1/(1 + y²), Q₁ = tan⁻¹y/(1 + y²). I.F. = e^(∫dy/(1 + y²)) = <strong>e^(tan⁻¹y)</strong>.</p>
+<p>Solution: x e^(tan⁻¹y) = ∫ (tan⁻¹y/(1 + y²)) e^(tan⁻¹y) dy + C.</p>
+<p>Put t = tan⁻¹y, dt = dy/(1 + y²): ∫ t eᵗ dt = t eᵗ − eᵗ = eᵗ(t − 1).</p>
+<p>So x e^(tan⁻¹y) = e^(tan⁻¹y)(tan⁻¹y − 1) + C, that is</p>
+<p><strong>x = (tan⁻¹y − 1) + C e^(−tan⁻¹y).</strong></p>
+<p><em>Now try the Miscellaneous Exercise (solutions below).</em></p>
+<h2 id="summary">Summary</h2>
+<ul><li>An equation involving derivatives of the dependent variable with respect to the independent variable(s) is a <strong>differential equation</strong>.</li><li>The <strong>order</strong> of a differential equation is the order of the highest order derivative occurring in it.</li><li>The <strong>degree</strong> of a differential equation is defined only if it is a polynomial equation in its derivatives.</li><li>The <strong>degree</strong> (when defined) is the highest power (positive integer only) of the highest order derivative in it.</li><li>A function that satisfies a differential equation is a <strong>solution</strong>. A solution containing as many arbitrary constants as the order of the equation is the <strong>general solution</strong>; a solution free from arbitrary constants is a <strong>particular solution</strong>.</li><li>The <strong>variable separable</strong> method is used when the variables can be separated completely: dy/dx = g(x)h(y) gives ∫ dy/h(y) = ∫ g(x) dx + C.</li><li>A differential equation that can be written as dy/dx = f(x, y) or dx/dy = g(x, y), where f(x, y) and g(x, y) are <strong>homogeneous functions of degree zero</strong>, is a <strong>homogeneous differential equation</strong>; solve it with y = vx (or x = vy).</li><li>A differential equation of the form <strong>dy/dx + Py = Q</strong>, where P and Q are constants or functions of x only, is a <strong>first order linear differential equation</strong>; its solution is y · (I.F.) = ∫ (Q × I.F.) dx + C, with I.F. = e^(∫P dx). Similarly for dx/dy + P₁x = Q₁.</li></ul>
+<p><strong>Historical note (in brief).</strong> Differential equations grew up together with calculus in the late 17th century. <strong>G. W. Leibnitz</strong> found the method of <strong>separation of variables</strong> and the method of reducing <strong>homogeneous</strong> equations to separable ones (both around 1691), and the method of solving <strong>first order linear</strong> equations (1694). The <strong>Bernoulli</strong> brothers, Jacob and John, and later <strong>Euler</strong> and many others developed the subject, finding methods for many special types. Today differential equations are a basic tool in almost every branch of science and engineering.</p>
+<h2 id="key-formulas">Key formulas</h2>
+<div class="table"><table><thead><tr><th>Idea</th><th>Formula or rule</th></tr></thead><tbody><tr><td>Order</td><td>order of the highest derivative present</td></tr><tr><td>Degree</td><td>power of the highest order derivative, if the equation is a polynomial in the derivatives (else not defined)</td></tr><tr><td>General solution of an n-th order equation</td><td>contains n arbitrary constants</td></tr><tr><td>Variables separable</td><td>dy/dx = g(x)h(y) ⇒ ∫ dy/h(y) = ∫ g(x) dx + C</td></tr><tr><td>Homogeneous function of degree n</td><td>F(λx, λy) = λⁿ F(x, y)</td></tr><tr><td>Homogeneous equation</td><td>dy/dx = g(y/x): put y = vx, dy/dx = v + x dv/dx</td></tr><tr><td>Homogeneous, other form</td><td>dx/dy = h(x/y): put x = vy, dx/dy = v + y dv/dy</td></tr><tr><td>Linear in y</td><td>dy/dx + Py = Q; I.F. = e^(∫P dx); y·I.F. = ∫ Q·I.F. dx + C</td></tr><tr><td>Linear in x</td><td>dx/dy + P₁x = Q₁; I.F. = e^(∫P₁ dy); x·I.F. = ∫ Q₁·I.F. dy + C</td></tr><tr><td>Useful</td><td>e^(log f) = f; e^(−log f) = 1/f; e^(k log x) = xᵏ</td></tr><tr><td>Growth or decay</td><td>dy/dt = ky ⇒ y = y₀ e^(kt)</td></tr></tbody></table></div>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul><li>Taking the degree from a lower derivative: in y″ + (y′)³ = 0 the degree is 1 (power of y″), not 3.</li><li>Giving a degree when a derivative sits inside sin, cos, e^( ) or log: then the degree is <strong>not defined</strong>.</li><li>Forgetting the constant C, or adding a constant on both sides of a separated equation (one constant is enough).</li><li>Dropping the modulus in log|x| too early, or forgetting that log|C| can be used as a convenient form of the constant.</li><li>In a homogeneous equation, substituting y = vx but writing dy/dx = v instead of <strong>v + x dv/dx</strong>.</li><li>Finding the integrating factor without first making the coefficient of dy/dx equal to 1 (for x dy/dx + 2y = x², P is 2/x, not 2).</li><li>Using I.F. = e^(∫P dx) when the equation is linear in <strong>x</strong> (dx/dy + P₁x = Q₁); then integrate with respect to y.</li><li>Putting in the initial condition before integrating, or not substituting it at all when a particular solution is asked.</li></ul>
+<h2 id="ncert-exercise-solutions">NCERT exercise solutions</h2>
+<h3 id="exercise-9-1">Exercise 9.1</h3>
+<p>In each of Questions 1 to 10, determine the order and degree (if defined) of the differential equation.</p>
+<p><strong>1.</strong> d⁴y/dx⁴ + sin(y‴) = 0</p>
+<p>The highest derivative is d⁴y/dx⁴, so the <strong>order is 4</strong>. The term sin(y‴) is not a polynomial in y‴, so the <strong>degree is not defined</strong>.</p>
+<p><strong>2.</strong> y′ + 5y = 0</p>
+<p>Highest derivative y′: <strong>order 1</strong>. Polynomial in y′, power of y′ is 1: <strong>degree 1</strong>.</p>
+<p><strong>3.</strong> (ds/dt)⁴ + 3s (d²s/dt²) = 0</p>
+<p>Highest derivative d²s/dt²: <strong>order 2</strong>. It is a polynomial in the derivatives and d²s/dt² appears to the power 1: <strong>degree 1</strong>. (The fourth power is on ds/dt, which is not the highest derivative.)</p>
+<p><strong>4.</strong> (d²y/dx²)² + cos(dy/dx) = 0</p>
+<p>Highest derivative d²y/dx²: <strong>order 2</strong>. The term cos(dy/dx) is not a polynomial in dy/dx: <strong>degree not defined</strong>.</p>
+<p><strong>5.</strong> d²y/dx² = cos 3x + sin 3x</p>
+<p>Highest derivative d²y/dx²: <strong>order 2</strong>. Polynomial in y″ with power 1: <strong>degree 1</strong>. (The right side contains only x, not derivatives.)</p>
+<p><strong>6.</strong> (y‴)² + (y″)³ + (y′)⁴ + y⁵ = 0</p>
+<p>Highest derivative y‴: <strong>order 3</strong>. Its highest power is 2: <strong>degree 2</strong>.</p>
+<p><strong>7.</strong> y‴ + 2y″ + y′ = 0</p>
+<p>Highest derivative y‴: <strong>order 3</strong>; its power is 1: <strong>degree 1</strong>.</p>
+<p><strong>8.</strong> y′ + y = eˣ</p>
+<p>Highest derivative y′: <strong>order 1</strong>; power 1: <strong>degree 1</strong>.</p>
+<p><strong>9.</strong> y″ + (y′)² + 2y = 0</p>
+<p>Highest derivative y″: <strong>order 2</strong>; power of y″ is 1: <strong>degree 1</strong>.</p>
+<p><strong>10.</strong> y″ + 2y′ + sin y = 0</p>
+<p>Highest derivative y″: <strong>order 2</strong>; power 1: <strong>degree 1</strong>. (sin y is allowed: y itself is not a derivative.)</p>
+<p><strong>11.</strong> The degree of the differential equation (d²y/dx²)³ + (dy/dx)² + sin(dy/dx) + 1 = 0 is (A) 3 (B) 2 (C) 1 (D) not defined</p>
+<p>The term sin(dy/dx) means the equation is not a polynomial in dy/dx, so the degree is not defined. <strong>Answer: (D).</strong> (Its order is 2.)</p>
+<p><strong>12.</strong> The order of the differential equation 2x² (d²y/dx²) − 3 (dy/dx) + y = 0 is (A) 2 (B) 1 (C) 0 (D) not defined</p>
+<p>The highest derivative is d²y/dx². <strong>Answer: (A) 2.</strong></p>
+<h3 id="exercise-9-2">Exercise 9.2</h3>
+<p>In each of Questions 1 to 10, verify that the given function (explicit or implicit) is a solution of the corresponding differential equation.</p>
+<p><strong>1.</strong> y = eˣ + 1 : y″ − y′ = 0</p>
+<p>y′ = eˣ and y″ = eˣ. LHS = eˣ − eˣ = 0 = RHS. <strong>Verified.</strong></p>
+<p><strong>2.</strong> y = x² + 2x + C : y′ − 2x − 2 = 0</p>
+<p>y′ = 2x + 2. LHS = 2x + 2 − 2x − 2 = 0 = RHS. <strong>Verified.</strong></p>
+<p><strong>3.</strong> y = cos x + C : y′ + sin x = 0</p>
+<p>y′ = −sin x. LHS = −sin x + sin x = 0 = RHS. <strong>Verified.</strong></p>
+<p><strong>4.</strong> y = √(1 + x²) : y′ = xy/(1 + x²)</p>
+<p>y′ = (1/(2√(1 + x²))) × 2x = x/√(1 + x²). Multiply top and bottom by √(1 + x²):</p>
+<p>y′ = x√(1 + x²)/(1 + x²) = xy/(1 + x²) = RHS. <strong>Verified.</strong></p>
+<p><strong>5.</strong> y = Ax : xy′ = y (x ≠ 0)</p>
+<p>y′ = A, so LHS = x × A = Ax = y = RHS. <strong>Verified.</strong></p>
+<p><strong>6.</strong> y = x sin x : xy′ = y + x√(x² − y²) (x ≠ 0 and x &gt; y or x &lt; −y)</p>
+<p>y′ = sin x + x cos x, so LHS = x sin x + x² cos x.</p>
+<p>RHS = x sin x + x√(x² − x² sin²x) = x sin x + x√(x² cos²x) = x sin x + x · x cos x = x sin x + x² cos x.</p>
+<p>So LHS = RHS. <strong>Verified.</strong> (Here √(x² cos²x) is taken as x cos x, which is correct where x cos x ≥ 0; the condition x² &gt; y² in the question keeps the square root real.)</p>
+<p><strong>7.</strong> xy = log y + C : y′ = y²/(1 − xy) (xy ≠ 1)</p>
+<p>Differentiate both sides with respect to x: y + x y′ = (1/y) y′.</p>
+<p>Collect the y′ terms: y′/y − x y′ = y, that is y′ (1 − xy)/y = y.</p>
+<p>So y′ = <strong>y²/(1 − xy)</strong> = RHS. <strong>Verified.</strong></p>
+<p><strong>8.</strong> y − cos y = x : (y sin y + cos y + x) y′ = y</p>
+<p>Differentiate: y′ + sin y · y′ = 1, so y′ = 1/(1 + sin y).</p>
+<p>From the given relation x = y − cos y, so y sin y + cos y + x = y sin y + cos y + y − cos y = y(1 + sin y).</p>
+<p>LHS = y(1 + sin y) × 1/(1 + sin y) = y = RHS. <strong>Verified.</strong></p>
+<p><strong>9.</strong> x + y = tan⁻¹y : y² y′ + y² + 1 = 0</p>
+<p>Differentiate: 1 + y′ = y′/(1 + y²). So y′(1/(1 + y²) − 1) = 1, that is y′ (−y²/(1 + y²)) = 1, and</p>
+<p>y′ = −(1 + y²)/y².</p>
+<p>LHS = y² × (−(1 + y²)/y²) + y² + 1 = −1 − y² + y² + 1 = 0 = RHS. <strong>Verified.</strong></p>
+<p><strong>10.</strong> y = √(a² − x²), x ∈ (−a, a) : x + y (dy/dx) = 0 (y ≠ 0)</p>
+<p>dy/dx = −2x/(2√(a² − x²)) = −x/√(a² − x²).</p>
+<p>LHS = x + √(a² − x²) × (−x/√(a² − x²)) = x − x = 0 = RHS. <strong>Verified.</strong></p>
+<p><strong>11.</strong> The number of arbitrary constants in the general solution of a differential equation of fourth order is (A) 0 (B) 2 (C) 3 (D) 4</p>
+<p>The general solution of an equation of order n has n arbitrary constants. <strong>Answer: (D) 4.</strong></p>
+<p><strong>12.</strong> The number of arbitrary constants in the particular solution of a differential equation of third order is (A) 3 (B) 2 (C) 1 (D) 0</p>
+<p>A particular solution is free from arbitrary constants. <strong>Answer: (D) 0.</strong></p>
+<h3 id="exercise-9-3">Exercise 9.3</h3>
+<p>For each of the differential equations in Questions 1 to 10, find the general solution.</p>
+<p><strong>1.</strong> dy/dx = (1 − cos x)/(1 + cos x)</p>
+<p><em>Solution.</em> Using 1 − cos x = 2 sin²(x/2) and 1 + cos x = 2 cos²(x/2):</p>
+<p>dy/dx = tan²(x/2) = sec²(x/2) − 1.</p>
+<p>So dy = (sec²(x/2) − 1) dx. Integrating (∫ sec²(x/2) dx = 2 tan(x/2)):</p>
+<p><strong>y = 2 tan(x/2) − x + C.</strong></p>
+<p><strong>2.</strong> dy/dx = √(4 − y²), −2 &lt; y &lt; 2</p>
+<p><em>Solution.</em> Separating: dy/√(4 − y²) = dx. Integrating: sin⁻¹(y/2) = x + C.</p>
+<p>So y/2 = sin(x + C), that is <strong>y = 2 sin(x + C)</strong>.</p>
+<p><strong>3.</strong> dy/dx + y = 1, y ≠ 1</p>
+<p><em>Solution.</em> dy/dx = 1 − y, so dy/(1 − y) = dx.</p>
+<p>Integrating: −log|1 − y| = x + C₁, so |1 − y| = e^(−C₁) e^(−x) and 1 − y = ±e^(−C₁) e^(−x).</p>
+<p>Writing A = ∓e^(−C₁) (an arbitrary non-zero constant): <strong>y = 1 + Ae^(−x).</strong></p>
+<p><strong>4.</strong> sec²x tan y dx + sec²y tan x dy = 0</p>
+<p><em>Solution.</em> Divide by tan x tan y: (sec²x/tan x) dx + (sec²y/tan y) dy = 0.</p>
+<p>Each fraction has the form f′/f, so integrating: log|tan x| + log|tan y| = log|C|.</p>
+<p>log|tan x tan y| = log|C|, so <strong>tan x · tan y = C.</strong></p>
+<p><strong>5.</strong> (eˣ + e⁻ˣ) dy − (eˣ − e⁻ˣ) dx = 0</p>
+<p><em>Solution.</em> dy = ((eˣ − e⁻ˣ)/(eˣ + e⁻ˣ)) dx. The numerator is the derivative of the denominator, so</p>
+<p><strong>y = log(eˣ + e⁻ˣ) + C</strong> (eˣ + e⁻ˣ &gt; 0, so no modulus is needed).</p>
+<p><strong>6.</strong> dy/dx = (1 + x²)(1 + y²)</p>
+<p><em>Solution.</em> dy/(1 + y²) = (1 + x²) dx. Integrating:</p>
+<p><strong>tan⁻¹y = x + x³/3 + C.</strong></p>
+<p><strong>7.</strong> y log y dx − x dy = 0</p>
+<p><em>Solution.</em> Separate: dy/(y log y) = dx/x. For the left side put t = log y, dt = dy/y: ∫ dt/t = log|t|.</p>
+<p>log|log y| = log|x| + log|C|, so log y = Cx and <strong>y = e^(Cx)</strong>.</p>
+<p><strong>8.</strong> x⁵ (dy/dx) = −y⁵</p>
+<p><em>Solution.</em> Separate: y⁻⁵ dy = −x⁻⁵ dx. Integrating:</p>
+<p>−y⁻⁴/4 = x⁻⁴/4 + C₁, so x⁻⁴ + y⁻⁴ = −4C₁.</p>
+<p><strong>x⁻⁴ + y⁻⁴ = C.</strong></p>
+<p><strong>9.</strong> dy/dx = sin⁻¹x</p>
+<p><em>Solution.</em> y = ∫ sin⁻¹x dx. Integrate by parts (sin⁻¹x as the first function, 1 as the second):</p>
+<p>∫ sin⁻¹x dx = x sin⁻¹x − ∫ x/√(1 − x²) dx = x sin⁻¹x + √(1 − x²) + C</p>
+<p>(because ∫ x/√(1 − x²) dx = −√(1 − x²)).</p>
+<p><strong>y = x sin⁻¹x + √(1 − x²) + C.</strong></p>
+<p><strong>10.</strong> eˣ tan y dx + (1 − eˣ) sec²y dy = 0</p>
+<p><em>Solution.</em> Divide by (1 − eˣ) tan y:</p>
+<p>(eˣ/(1 − eˣ)) dx + (sec²y/tan y) dy = 0.</p>
+<p>Integrating: −log|1 − eˣ| + log|tan y| = log|C|, so log|tan y/(1 − eˣ)| = log|C|.</p>
+<p><strong>tan y = C(1 − eˣ).</strong></p>
+<p>For each of the differential equations in Questions 11 to 14, find a particular solution satisfying the given condition.</p>
+<p><strong>11.</strong> (x³ + x² + x + 1) dy/dx = 2x² + x; y = 1 when x = 0</p>
+<p><em>Solution.</em> Factorise: x³ + x² + x + 1 = x²(x + 1) + (x + 1) = (x + 1)(x² + 1). So</p>
+<p>dy = ((2x² + x)/((x + 1)(x² + 1))) dx.</p>
+<p>Partial fractions: (2x² + x)/((x + 1)(x² + 1)) = A/(x + 1) + (Bx + D)/(x² + 1), so 2x² + x = A(x² + 1) + (Bx + D)(x + 1).</p>
+<ul><li>x = −1: 2 − 1 = 2A, so A = 1/2.</li><li>Coefficient of x²: 2 = A + B, so B = 3/2.</li><li>Constant term: 0 = A + D, so D = −1/2.</li></ul>
+<p>So dy = [ (1/2)/(x + 1) + (3/2)·x/(x² + 1) − (1/2)·1/(x² + 1) ] dx. Integrating:</p>
+<p>y = (1/2) log|x + 1| + (3/4) log(x² + 1) − (1/2) tan⁻¹x + C</p>
+<p>= (1/4) log[(x + 1)²(x² + 1)³] − (1/2) tan⁻¹x + C.</p>
+<p>Put x = 0, y = 1: 1 = (1/4) log 1 − 0 + C, so C = 1.</p>
+<p><strong>y = (1/4) log[(x + 1)²(x² + 1)³] − (1/2) tan⁻¹x + 1.</strong></p>
+<p><strong>12.</strong> x(x² − 1) dy/dx = 1; y = 0 when x = 2</p>
+<p><em>Solution.</em> dy = dx/(x(x − 1)(x + 1)). Partial fractions:</p>
+<p>1/(x(x − 1)(x + 1)) = A/x + B/(x − 1) + D/(x + 1).</p>
+<p>Cover-up rule: A = 1/((0 − 1)(0 + 1)) = −1; B = 1/(1 × 2) = 1/2; D = 1/((−1)(−2)) = 1/2.</p>
+<p>y = −log|x| + (1/2) log|x − 1| + (1/2) log|x + 1| + C = (1/2) log|(x² − 1)/x²| + C.</p>
+<p>Put x = 2, y = 0: 0 = (1/2) log(3/4) + C, so C = −(1/2) log(3/4).</p>
+<p><strong>y = (1/2) log((x² − 1)/x²) − (1/2) log(3/4)</strong>, which can also be written y = (1/2) log(4(x² − 1)/(3x²)).</p>
+<p><strong>13.</strong> cos(dy/dx) = a (a ∈ ℝ); y = 1 when x = 0</p>
+<p><em>Solution.</em> dy/dx = cos⁻¹a, a constant. So y = x cos⁻¹a + C.</p>
+<p>Put x = 0, y = 1: C = 1. So y − 1 = x cos⁻¹a, that is (y − 1)/x = cos⁻¹a.</p>
+<p><strong>cos((y − 1)/x) = a</strong> (equivalently y = x cos⁻¹a + 1; this needs |a| ≤ 1).</p>
+<p><strong>14.</strong> dy/dx = y tan x; y = 1 when x = 0</p>
+<p><em>Solution.</em> dy/y = tan x dx. Integrating: log|y| = log|sec x| + log|C|, so y = C sec x.</p>
+<p>Put x = 0, y = 1: 1 = C × 1, C = 1. <strong>y = sec x.</strong></p>
+<p><strong>15.</strong> Find the equation of a curve passing through (0, 0) whose differential equation is y′ = eˣ sin x.</p>
+<p><em>Solution.</em> y = ∫ eˣ sin x dx. Let I = ∫ eˣ sin x dx. Integrating by parts twice (sin x and then cos x as first function):</p>
+<p>I = sin x · eˣ − ∫ cos x · eˣ dx = eˣ sin x − [cos x · eˣ + ∫ sin x · eˣ dx] = eˣ sin x − eˣ cos x − I.</p>
+<p>So 2I = eˣ(sin x − cos x) and y = eˣ(sin x − cos x)/2 + C.</p>
+<p>Through (0, 0): 0 = (0 − 1)/2 + C, so C = 1/2.</p>
+<p><strong>2y = eˣ(sin x − cos x) + 1</strong>, that is 2y − 1 = eˣ(sin x − cos x).</p>
+<p><strong>16.</strong> For the differential equation xy (dy/dx) = (x + 2)(y + 2), find the solution curve passing through (1, −1).</p>
+<p><em>Solution.</em> Separate: (y/(y + 2)) dy = ((x + 2)/x) dx, that is (1 − 2/(y + 2)) dy = (1 + 2/x) dx.</p>
+<p>Integrating: y − 2 log|y + 2| = x + 2 log|x| + C.</p>
+<p>Through (1, −1): −1 − 2 log 1 = 1 + 2 log 1 + C, so C = −2.</p>
+<p>y − 2 log|y + 2| = x + 2 log|x| − 2, so y − x + 2 = 2 log|x| + 2 log|y + 2|.</p>
+<p><strong>y − x + 2 = log[x²(y + 2)²].</strong></p>
+<p><strong>17.</strong> Find the equation of a curve passing through (0, −2), given that at any point (x, y) on the curve, the product of the slope of its tangent and the y-coordinate of the point equals the x-coordinate of the point.</p>
+<p><em>Solution.</em> The condition is y (dy/dx) = x. Separate: y dy = x dx. Integrating: y²/2 = x²/2 + C, so y² − x² = 2C.</p>
+<p>Through (0, −2): 4 − 0 = 2C.</p>
+<p><strong>y² − x² = 4.</strong> (This is a rectangular hyperbola; the curve through (0, −2) is its lower branch.)</p>
+<p><strong>18.</strong> At any point (x, y) of a curve, the slope of the tangent is twice the slope of the line segment joining the point of contact to the point (−4, −3). Find the equation of the curve, given that it passes through (−2, 1).</p>
+<p><em>Solution.</em> The slope of the tangent is dy/dx. The slope of the segment from (x, y) to (−4, −3) is (y + 3)/(x + 4). So</p>
+<p>dy/dx = 2(y + 3)/(x + 4).</p>
+<p>Separate: dy/(y + 3) = 2 dx/(x + 4). Integrating: log|y + 3| = 2 log|x + 4| + log|C|, so y + 3 = C(x + 4)².</p>
+<p>Through (−2, 1): 4 = C × 4, so C = 1.</p>
+<p><strong>(x + 4)² = y + 3</strong>, a parabola with vertex (−4, −3).</p>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-maths/ch09-tangent-twice-chord.svg" alt="The parabola y + 3 = (x + 4)² with the point P(−2, 1): the tangent at P has slope 4 and the chord from P to (−4, −3) has slope 2" loading="lazy"><figcaption>The parabola y + 3 = (x + 4)² with the point P(−2, 1): the tangent at P has slope 4 and the chord from P to (−4, −3) has slope 2</figcaption></figure>
+<p>(Check at (−2, 1): tangent slope = 2(x + 4) = 4; chord slope = (1 + 3)/(−2 + 4) = 2; and 4 = 2 × 2 ✔.)</p>
+<p><strong>19.</strong> The volume of a spherical balloon being inflated changes at a constant rate. If initially its radius is 3 units and after 3 seconds it is 6 units, find the radius of the balloon after t seconds.</p>
+<p><em>Solution.</em> Let r be the radius and V = (4/3)πr³ the volume at time t. &quot;Volume changes at a constant rate&quot; means dV/dt = k, a constant:</p>
+<p>d/dt((4/3)πr³) = k, so (4/3)π d(r³) = k dt.</p>
+<p>Integrating: (4/3)πr³ = kt + C.</p>
+<p>At t = 0, r = 3: (4/3)π × 27 = C, so C = 36π.</p>
+<p>At t = 3, r = 6: (4/3)π × 216 = 3k + 36π, so 288π = 3k + 36π and k = 84π.</p>
+<p>So (4/3)πr³ = 84πt + 36π. Multiply by 3/(4π): r³ = 63t + 27.</p>
+<p><strong>r = (63t + 27)^(1/3)</strong> units.</p>
+<p><strong>20.</strong> In a bank, principal increases continuously at the rate of r% per year. Find the value of r if ₹100 doubles itself in 10 years (logₑ 2 = 0.6931).</p>
+<p><em>Solution.</em> Let p be the principal at time t years: dp/dt = (r/100) p. Separate: dp/p = (r/100) dt.</p>
+<p>Integrating: log p = rt/100 + C₁, so p = A e^(rt/100).</p>
+<p>At t = 0, p = 100: A = 100. So p = 100 e^(rt/100).</p>
+<p>At t = 10, p = 200: 200 = 100 e^(10r/100), so e^(r/10) = 2, r/10 = logₑ 2 = 0.6931.</p>
+<p><strong>r = 6.931</strong>, so the rate is about <strong>6.93% per year</strong>.</p>
+<p><strong>21.</strong> In a bank, principal increases continuously at the rate of 5% per year. An amount of ₹1000 is deposited. Find its value after 10 years (e^0.5 = 1.648).</p>
+<p><em>Solution.</em> dp/dt = (5/100) p = p/20, so dp/p = dt/20 and log p = t/20 + C₁, p = A e^(t/20).</p>
+<p>At t = 0, p = 1000: A = 1000. So p = 1000 e^(t/20).</p>
+<p>At t = 10: p = 1000 e^(10/20) = 1000 e^0.5 = 1000 × 1.648 = <strong>₹1648</strong>.</p>
+<p><strong>22.</strong> In a culture, the bacteria count is 1,00,000. The number increased by 10% in 2 hours. In how many hours will the count reach 2,00,000, if the rate of growth of bacteria is proportional to the number present?</p>
+<p><em>Solution.</em> Let y be the number of bacteria at time t hours. Then dy/dt = ky (k a constant). Separate: dy/y = k dt, so log y = kt + C₁ and y = y₀ e^(kt), where y₀ = 1,00,000 (the count at t = 0).</p>
+<p>After 2 hours the count is 1,00,000 + 10% of it = 1,10,000:</p>
+<p>1,10,000 = 1,00,000 e^(2k), so e^(2k) = 11/10 and k = (1/2) log(11/10).</p>
+<p>Let the count be 2,00,000 after t hours: 2,00,000 = 1,00,000 e^(kt), so kt = log 2 and</p>
+<p>t = log 2/k = <strong>2 log 2 / log(11/10) hours</strong> (about 14.5 hours).</p>
+<p><strong>23.</strong> The general solution of dy/dx = e^(x + y) is (A) eˣ + e⁻ʸ = C (B) eˣ + eʸ = C (C) e⁻ˣ + eʸ = C (D) e⁻ˣ + e⁻ʸ = C</p>
+<p><em>Solution.</em> dy/dx = eˣ · eʸ, so e⁻ʸ dy = eˣ dx. Integrating: −e⁻ʸ = eˣ + C₁, so eˣ + e⁻ʸ = −C₁ = C.</p>
+<p><strong>Answer: (A) eˣ + e⁻ʸ = C.</strong></p>
+<h3 id="exercise-9-4">Exercise 9.4</h3>
+<p>In each of Questions 1 to 10, show that the given differential equation is homogeneous and solve it.</p>
+<p><strong>1.</strong> (x² + xy) dy = (x² + y²) dx</p>
+<p><em>Solution.</em> dy/dx = (x² + y²)/(x² + xy) = F(x, y). F(λx, λy) = λ²(x² + y²)/(λ²(x² + xy)) = λ⁰F(x, y), so it is <strong>homogeneous</strong>.</p>
+<p>Put y = vx, dy/dx = v + x dv/dx:</p>
+<p>v + x dv/dx = (1 + v²)/(1 + v), so x dv/dx = (1 + v² − v − v²)/(1 + v) = (1 − v)/(1 + v).</p>
+<p>Separate: ((1 + v)/(1 − v)) dv = dx/x. Since (1 + v)/(1 − v) = −1 + 2/(1 − v):</p>
+<p>−v − 2 log|1 − v| = log|x| − log|C|.</p>
+<p>With v = y/x: −y/x − 2 log|(x − y)/x| = log|x| − log|C|, that is −y/x − 2 log|x − y| + 2 log|x| − log|x| = −log|C|.</p>
+<p>So log|Cx/(x − y)²| = y/x, which gives Cx/(x − y)² = e^(y/x), or</p>
+<p><strong>(x − y)² = Cx e^(−y/x).</strong></p>
+<p><strong>2.</strong> y′ = (x + y)/x</p>
+<p><em>Solution.</em> F(x, y) = (x + y)/x, and F(λx, λy) = λ(x + y)/(λx) = λ⁰F: <strong>homogeneous</strong>.</p>
+<p>Put y = vx: v + x dv/dx = 1 + v, so x dv/dx = 1 and dv = dx/x.</p>
+<p>Integrating: v = log|x| + C, that is y/x = log|x| + C.</p>
+<p><strong>y = x log|x| + Cx.</strong></p>
+<p><strong>3.</strong> (x − y) dy − (x + y) dx = 0</p>
+<p><em>Solution.</em> dy/dx = (x + y)/(x − y). F(λx, λy) = λ⁰F: <strong>homogeneous</strong>.</p>
+<p>Put y = vx: v + x dv/dx = (1 + v)/(1 − v), so x dv/dx = (1 + v − v + v²)/(1 − v) = (1 + v²)/(1 − v).</p>
+<p>Separate: ((1 − v)/(1 + v²)) dv = dx/x, that is (1/(1 + v²) − v/(1 + v²)) dv = dx/x.</p>
+<p>Integrating: tan⁻¹v − (1/2) log(1 + v²) = log|x| + C.</p>
+<p>With v = y/x: tan⁻¹(y/x) − (1/2) log((x² + y²)/x²) = log|x| + C, that is tan⁻¹(y/x) − (1/2) log(x² + y²) + log|x| = log|x| + C.</p>
+<p><strong>tan⁻¹(y/x) = (1/2) log(x² + y²) + C.</strong></p>
+<p><strong>4.</strong> (x² − y²) dx + 2xy dy = 0</p>
+<p><em>Solution.</em> dy/dx = −(x² − y²)/(2xy) = (y² − x²)/(2xy). Every term has degree 2, so F(λx, λy) = λ⁰F: <strong>homogeneous</strong>.</p>
+<p>Put y = vx: v + x dv/dx = (v² − 1)/(2v), so x dv/dx = (v² − 1 − 2v²)/(2v) = −(1 + v²)/(2v).</p>
+<p>Separate: (2v/(1 + v²)) dv = −dx/x. Integrating: log(1 + v²) = −log|x| + log|C|, so (1 + v²) x = C.</p>
+<p>With v = y/x: ((x² + y²)/x²) x = C, that is <strong>x² + y² = Cx.</strong></p>
+<p><strong>5.</strong> x² (dy/dx) = x² − 2y² + xy</p>
+<p><em>Solution.</em> dy/dx = (x² − 2y² + xy)/x². Every term has degree 2, so F(λx, λy) = λ⁰F: <strong>homogeneous</strong>.</p>
+<p>Put y = vx: v + x dv/dx = 1 − 2v² + v, so x dv/dx = 1 − 2v².</p>
+<p>Separate: dv/(1 − 2v²) = dx/x, that is (1/2) dv/((1/√2)² − v²) = dx/x.</p>
+<p>Using ∫ dv/(a² − v²) = (1/(2a)) log|(a + v)/(a − v)| with a = 1/√2:</p>
+<p>(1/2) × (√2/2) log|(1/√2 + v)/(1/√2 − v)| = log|x| + C, that is (1/(2√2)) log|(1 + √2 v)/(1 − √2 v)| = log|x| + C.</p>
+<p>With v = y/x:</p>
+<p><strong>(1/(2√2)) log|(x + √2 y)/(x − √2 y)| = log|x| + C.</strong></p>
+<p><strong>6.</strong> x dy − y dx = √(x² + y²) dx</p>
+<p><em>Solution.</em> dy/dx = (y + √(x² + y²))/x. For λ &gt; 0, F(λx, λy) = (λy + λ√(x² + y²))/(λx) = λ⁰F: <strong>homogeneous</strong>.</p>
+<p>Put y = vx (take x &gt; 0): v + x dv/dx = v + √(1 + v²), so x dv/dx = √(1 + v²).</p>
+<p>Separate: dv/√(1 + v²) = dx/x. Integrating: log|v + √(1 + v²)| = log|x| + log|C|, so v + √(1 + v²) = Cx.</p>
+<p>With v = y/x: (y + √(x² + y²))/x = Cx, that is</p>
+<p><strong>y + √(x² + y²) = Cx².</strong></p>
+<p><strong>7.</strong> {x cos(y/x) + y sin(y/x)} y dx = {y sin(y/x) − x cos(y/x)} x dy</p>
+<p><em>Solution.</em> dy/dx = y(x cos(y/x) + y sin(y/x)) / (x(y sin(y/x) − x cos(y/x))). Replacing x, y by λx, λy leaves y/x unchanged and multiplies the top and bottom by λ², so F(λx, λy) = λ⁰F: <strong>homogeneous</strong>.</p>
+<p>Put y = vx. Dividing the top and bottom by x²:</p>
+<p>v + x dv/dx = (v cos v + v² sin v)/(v sin v − cos v)</p>
+<p>x dv/dx = (v cos v + v² sin v − v² sin v + v cos v)/(v sin v − cos v) = 2v cos v/(v sin v − cos v).</p>
+<p>Separate: ((v sin v − cos v)/(v cos v)) dv = 2 dx/x, that is (tan v − 1/v) dv = 2 dx/x.</p>
+<p>Integrating: log|sec v| − log|v| = 2 log|x| + log|C₁|, so sec v = C₁ v x² (absorbing signs into C₁).</p>
+<p>With v = y/x: sec(y/x) = C₁ (y/x) x² = C₁xy, that is 1/cos(y/x) = C₁xy.</p>
+<p><strong>xy cos(y/x) = C</strong> (where C = 1/C₁).</p>
+<p><strong>8.</strong> x (dy/dx) − y + x sin(y/x) = 0</p>
+<p><em>Solution.</em> dy/dx = (y − x sin(y/x))/x. F(λx, λy) = λ⁰F: <strong>homogeneous</strong>.</p>
+<p>Put y = vx: v + x dv/dx = v − sin v, so x dv/dx = −sin v.</p>
+<p>Separate: cosec v dv = −dx/x. Integrating: log|cosec v − cot v| = −log|x| + log|C|, so x(cosec v − cot v) = C.</p>
+<p>That is x(1 − cos v)/sin v = C, and with v = y/x:</p>
+<p><strong>x[1 − cos(y/x)] = C sin(y/x).</strong></p>
+<p><strong>9.</strong> y dx + x log(y/x) dy − 2x dy = 0</p>
+<p><em>Solution.</em> dy/dx = −y/(x log(y/x) − 2x) = y/(2x − x log(y/x)). F(λx, λy) = λy/(λ(2x − x log(y/x))) = λ⁰F: <strong>homogeneous</strong>.</p>
+<p>Put y = vx: v + x dv/dx = v/(2 − log v), so</p>
+<p>x dv/dx = v/(2 − log v) − v = (v − 2v + v log v)/(2 − log v) = v(log v − 1)/(2 − log v).</p>
+<p>Separate: ((2 − log v)/(v(log v − 1))) dv = dx/x.</p>
+<p>Put t = log v − 1, so dt = dv/v and 2 − log v = 1 − t:</p>
+<p>∫ ((1 − t)/t) dt = log|t| − t.</p>
+<p>So log|log v − 1| − (log v − 1) = log|x| + C₂, that is log|(log v − 1)/x| = log v + C₃ (C₃ = C₂ − 1).</p>
+<p>So |(log v − 1)/x| = e^(C₃) v = e^(C₃) y/x, and therefore log v − 1 = Cy (C = ±e^(C₃)).</p>
+<p><strong>Cy = log|y/x| − 1.</strong></p>
+<p><strong>10.</strong> (1 + e^(x/y)) dx + e^(x/y)(1 − x/y) dy = 0</p>
+<p><em>Solution.</em> dx/dy = −e^(x/y)(1 − x/y)/(1 + e^(x/y)) = F(x, y). Replacing x, y by λx, λy does not change x/y, so F(λx, λy) = λ⁰F: <strong>homogeneous</strong>, of the form dx/dy = h(x/y).</p>
+<p>Put x = vy, dx/dy = v + y dv/dy:</p>
+<p>v + y dv/dy = −e^v(1 − v)/(1 + e^v)</p>
+<p>y dv/dy = (−e^v + v e^v − v − v e^v)/(1 + e^v) = −(v + e^v)/(1 + e^v).</p>
+<p>Separate: ((1 + e^v)/(v + e^v)) dv = −dy/y. The numerator is the derivative of v + e^v, so</p>
+<p>log|v + e^v| = −log|y| + log|C|, that is y(v + e^v) = C.</p>
+<p>With v = x/y: <strong>x + y e^(x/y) = C.</strong></p>
+<p>For each of the differential equations in Questions 11 to 15, find the particular solution satisfying the given condition.</p>
+<p><strong>11.</strong> (x + y) dy + (x − y) dx = 0; y = 1 when x = 1</p>
+<p><em>Solution.</em> dy/dx = (y − x)/(x + y), homogeneous (degree 0). Put y = vx:</p>
+<p>v + x dv/dx = (v − 1)/(1 + v), so x dv/dx = (v − 1 − v − v²)/(1 + v) = −(1 + v²)/(1 + v).</p>
+<p>Separate: ((1 + v)/(1 + v²)) dv = −dx/x, that is (1/(1 + v²) + v/(1 + v²)) dv = −dx/x.</p>
+<p>Integrating: tan⁻¹v + (1/2) log(1 + v²) = −log|x| + C.</p>
+<p>With v = y/x: tan⁻¹(y/x) + (1/2) log((x² + y²)/x²) + log|x| = C, that is tan⁻¹(y/x) + (1/2) log(x² + y²) = C.</p>
+<p>At x = 1, y = 1: π/4 + (1/2) log 2 = C.</p>
+<p>So tan⁻¹(y/x) + (1/2) log(x² + y²) = π/4 + (1/2) log 2. Multiplying by 2:</p>
+<p><strong>log(x² + y²) + 2 tan⁻¹(y/x) = π/2 + log 2.</strong></p>
+<p><strong>12.</strong> x² dy + (xy + y²) dx = 0; y = 1 when x = 1</p>
+<p><em>Solution.</em> dy/dx = −(xy + y²)/x², homogeneous. Put y = vx:</p>
+<p>v + x dv/dx = −v − v², so x dv/dx = −2v − v² = −v(v + 2).</p>
+<p>Separate: dv/(v(v + 2)) = −dx/x. Since 1/(v(v + 2)) = (1/2)(1/v − 1/(v + 2)):</p>
+<p>(1/2) log|v/(v + 2)| = −log|x| + log|C|, so v/(v + 2) = K/x² (K = ±C²).</p>
+<p>With v = y/x: y/(y + 2x) = K/x², that is x²y = K(y + 2x).</p>
+<p>At x = 1, y = 1: 1 = K × 3, K = 1/3. So 3x²y = y + 2x.</p>
+<p><strong>y + 2x = 3x²y.</strong></p>
+<p><strong>13.</strong> [x sin²(y/x) − y] dx + x dy = 0; y = π/4 when x = 1</p>
+<p><em>Solution.</em> dy/dx = (y − x sin²(y/x))/x, homogeneous. Put y = vx:</p>
+<p>v + x dv/dx = v − sin²v, so x dv/dx = −sin²v.</p>
+<p>Separate: −cosec²v dv = dx/x. Integrating: cot v = log|x| + C.</p>
+<p>At x = 1, y = π/4 (so v = π/4): cot(π/4) = 1 = 0 + C, C = 1.</p>
+<p>cot(y/x) = log|x| + 1 = log|x| + log e, so <strong>cot(y/x) = log|ex|.</strong></p>
+<p><strong>14.</strong> dy/dx − y/x + cosec(y/x) = 0; y = 0 when x = 1</p>
+<p><em>Solution.</em> dy/dx = y/x − cosec(y/x), homogeneous. Put y = vx:</p>
+<p>v + x dv/dx = v − cosec v, so x dv/dx = −cosec v, that is sin v dv = −dx/x.</p>
+<p>Integrating: −cos v = −log|x| − C, so cos v = log|x| + C.</p>
+<p>At x = 1, y = 0: cos 0 = 1 = 0 + C, C = 1.</p>
+<p>cos(y/x) = log|x| + 1, that is <strong>cos(y/x) = log|ex|.</strong></p>
+<p><strong>15.</strong> 2xy + y² − 2x² (dy/dx) = 0; y = 2 when x = 1</p>
+<p><em>Solution.</em> dy/dx = (2xy + y²)/(2x²), homogeneous. Put y = vx:</p>
+<p>v + x dv/dx = (2v + v²)/2 = v + v²/2, so x dv/dx = v²/2.</p>
+<p>Separate: 2 dv/v² = dx/x. Integrating: −2/v = log|x| + C, that is −2x/y = log|x| + C.</p>
+<p>At x = 1, y = 2: −1 = 0 + C, C = −1. So −2x/y = log|x| − 1, giving</p>
+<p><strong>y = 2x/(1 − log|x|)</strong> (x ≠ 0, x ≠ e).</p>
+<p><strong>16.</strong> A homogeneous differential equation of the form dx/dy = h(x/y) can be solved by making the substitution (A) y = vx (B) v = yx (C) x = vy (D) x = v</p>
+<p><em>Solution.</em> For dx/dy = h(x/y) we put x/y = v, that is x = vy (see the Note in 9.4.2). <strong>Answer: (C).</strong></p>
+<p><strong>17.</strong> Which of the following is a homogeneous differential equation? (A) (4x + 6y + 5) dy − (3y + 2x + 4) dx = 0 (B) (xy) dx − (x³ + y³) dy = 0 (C) (x³ + 2y²) dx + 2xy dy = 0 (D) y² dx + (x² − xy − y²) dy = 0</p>
+<p><em>Solution.</em> Write each as dy/dx = F(x, y) and check the degrees:</p>
+<p>(A) F = (3y + 2x + 4)/(4x + 6y + 5): the constants 4 and 5 have degree 0 while the other terms have degree 1, so it is not homogeneous.</p>
+<p>(B) F = xy/(x³ + y³): F(λx, λy) = λ⁻¹F, degree −1, not 0. Not homogeneous (as a differential equation).</p>
+<p>(C) F = −(x³ + 2y²)/(2xy): x³ has degree 3 but 2y² has degree 2. Not homogeneous.</p>
+<p>(D) F = −y²/(x² − xy − y²): every term has degree 2, so F(λx, λy) = λ⁰F. <strong>Homogeneous.</strong></p>
+<p><strong>Answer: (D).</strong></p>
+<h3 id="exercise-9-5">Exercise 9.5</h3>
+<p>For each of the differential equations in Questions 1 to 12, find the general solution.</p>
+<p><strong>1.</strong> dy/dx + 2y = sin x</p>
+<p><em>Solution.</em> Linear with P = 2, Q = sin x. I.F. = e^(∫2 dx) = <strong>e^(2x)</strong>.</p>
+<p>y e^(2x) = ∫ e^(2x) sin x dx + C. Let I = ∫ e^(2x) sin x dx. By parts, taking sin x and then cos x as the first function:</p>
+<p>I = sin x · (e^(2x)/2) − ∫ cos x · (e^(2x)/2) dx = (e^(2x) sin x)/2 − (1/2)[cos x · (e^(2x)/2) + ∫ sin x · (e^(2x)/2) dx]</p>
+<p>= (e^(2x) sin x)/2 − (e^(2x) cos x)/4 − I/4.</p>
+<p>So (5/4) I = e^(2x)(2 sin x − cos x)/4, and I = e^(2x)(2 sin x − cos x)/5.</p>
+<p>y e^(2x) = e^(2x)(2 sin x − cos x)/5 + C, so</p>
+<p><strong>y = (2 sin x − cos x)/5 + Ce^(−2x).</strong></p>
+<p><strong>2.</strong> dy/dx + 3y = e^(−2x)</p>
+<p><em>Solution.</em> P = 3, Q = e^(−2x). I.F. = <strong>e^(3x)</strong>.</p>
+<p>y e^(3x) = ∫ e^(−2x) e^(3x) dx + C = ∫ eˣ dx + C = eˣ + C.</p>
+<p><strong>y = e^(−2x) + Ce^(−3x).</strong></p>
+<p><strong>3.</strong> dy/dx + y/x = x²</p>
+<p><em>Solution.</em> P = 1/x, Q = x². I.F. = e^(∫dx/x) = e^(log x) = <strong>x</strong> (x &gt; 0).</p>
+<p>y · x = ∫ x² · x dx + C = x⁴/4 + C.</p>
+<p><strong>xy = x⁴/4 + C.</strong></p>
+<p><strong>4.</strong> dy/dx + (sec x) y = tan x (0 ≤ x &lt; π/2)</p>
+<p><em>Solution.</em> P = sec x, Q = tan x. I.F. = e^(∫sec x dx) = e^(log(sec x + tan x)) = <strong>sec x + tan x</strong>.</p>
+<p>y(sec x + tan x) = ∫ tan x (sec x + tan x) dx + C = ∫ (sec x tan x + tan²x) dx + C</p>
+<p>= ∫ (sec x tan x + sec²x − 1) dx + C = sec x + tan x − x + C.</p>
+<p><strong>y(sec x + tan x) = sec x + tan x − x + C.</strong></p>
+<p><strong>5.</strong> cos²x (dy/dx) + y = tan x (0 ≤ x &lt; π/2)</p>
+<p><em>Solution.</em> Divide by cos²x: dy/dx + (sec²x) y = sec²x tan x. P = sec²x, Q = sec²x tan x.</p>
+<p>I.F. = e^(∫sec²x dx) = <strong>e^(tan x)</strong>.</p>
+<p>y e^(tan x) = ∫ sec²x tan x e^(tan x) dx + C. Put t = tan x, dt = sec²x dx:</p>
+<p>∫ t eᵗ dt = t eᵗ − eᵗ = (t − 1)eᵗ.</p>
+<p>So y e^(tan x) = (tan x − 1) e^(tan x) + C, that is</p>
+<p><strong>y = (tan x − 1) + Ce^(−tan x).</strong></p>
+<p><strong>6.</strong> x (dy/dx) + 2y = x² log x</p>
+<p><em>Solution.</em> Divide by x: dy/dx + (2/x) y = x log x. I.F. = e^(2 log x) = <strong>x²</strong>.</p>
+<p>y x² = ∫ x³ log x dx + C. By parts (log x first): ∫ x³ log x dx = (x⁴/4) log x − ∫ (x⁴/4)(1/x) dx = (x⁴/4) log x − x⁴/16.</p>
+<p>So y x² = (x⁴/16)(4 log x − 1) + C.</p>
+<p><strong>y = (x²/16)(4 log x − 1) + Cx⁻².</strong></p>
+<p><strong>7.</strong> x log x (dy/dx) + y = (2/x) log x</p>
+<p><em>Solution.</em> Divide by x log x: dy/dx + y/(x log x) = 2/x². So P = 1/(x log x), Q = 2/x².</p>
+<p>I.F. = e^(∫dx/(x log x)) = e^(log(log x)) = <strong>log x</strong> (put t = log x to integrate).</p>
+<p>y log x = ∫ (2/x²) log x dx + C. By parts (log x first, x⁻² second):</p>
+<p>∫ log x · x⁻² dx = log x · (−1/x) − ∫ (1/x)(−1/x) dx = −(log x)/x − 1/x.</p>
+<p>So y log x = 2(−(log x)/x − 1/x) + C:</p>
+<p><strong>y log x = −(2/x)(1 + log|x|) + C.</strong></p>
+<p><strong>8.</strong> (1 + x²) dy + 2xy dx = cot x dx (x ≠ 0)</p>
+<p><em>Solution.</em> Divide by (1 + x²) dx: dy/dx + (2x/(1 + x²)) y = cot x/(1 + x²).</p>
+<p>I.F. = e^(∫2x/(1 + x²) dx) = e^(log(1 + x²)) = <strong>1 + x²</strong>.</p>
+<p>y(1 + x²) = ∫ (cot x/(1 + x²))(1 + x²) dx + C = ∫ cot x dx + C = log|sin x| + C.</p>
+<p><strong>y(1 + x²) = log|sin x| + C</strong>, that is y = (1 + x²)⁻¹ log|sin x| + C(1 + x²)⁻¹.</p>
+<p><strong>9.</strong> x (dy/dx) + y − x + xy cot x = 0 (x ≠ 0)</p>
+<p><em>Solution.</em> Divide by x: dy/dx + (1/x + cot x) y = 1. So P = 1/x + cot x, Q = 1.</p>
+<p>I.F. = e^(∫(1/x + cot x) dx) = e^(log x + log sin x) = e^(log(x sin x)) = <strong>x sin x</strong>.</p>
+<p>y x sin x = ∫ x sin x dx + C = −x cos x + sin x + C (by parts).</p>
+<p>Divide by x sin x:</p>
+<p><strong>y = 1/x − cot x + C/(x sin x).</strong></p>
+<p><strong>10.</strong> (x + y) (dy/dx) = 1</p>
+<p><em>Solution.</em> This is not linear in y, but dx/dy = x + y, that is <strong>dx/dy − x = y</strong>, which is linear in x with P₁ = −1, Q₁ = y.</p>
+<p>I.F. = e^(∫−1 dy) = <strong>e^(−y)</strong>.</p>
+<p>x e^(−y) = ∫ y e^(−y) dy + C = −y e^(−y) − e^(−y) + C (by parts).</p>
+<p>So x = −y − 1 + Ceʸ, that is <strong>x + y + 1 = Ceʸ.</strong></p>
+<p><strong>11.</strong> y dx + (x − y²) dy = 0</p>
+<p><em>Solution.</em> dx/dy = (y² − x)/y, that is <strong>dx/dy + (1/y) x = y</strong>. Linear in x: P₁ = 1/y, Q₁ = y.</p>
+<p>I.F. = e^(∫dy/y) = e^(log y) = <strong>y</strong>.</p>
+<p>x y = ∫ y · y dy + C = y³/3 + C.</p>
+<p><strong>x = y²/3 + C/y.</strong></p>
+<p><strong>12.</strong> (x + 3y²) (dy/dx) = y (y &gt; 0)</p>
+<p><em>Solution.</em> dx/dy = (x + 3y²)/y, that is <strong>dx/dy − (1/y) x = 3y</strong>. P₁ = −1/y, Q₁ = 3y.</p>
+<p>I.F. = e^(−log y) = <strong>1/y</strong>.</p>
+<p>x/y = ∫ 3y · (1/y) dy + C = 3y + C.</p>
+<p><strong>x = 3y² + Cy.</strong></p>
+<p>For each of the differential equations in Questions 13 to 15, find a particular solution satisfying the given condition.</p>
+<p><strong>13.</strong> dy/dx + 2y tan x = sin x; y = 0 when x = π/3</p>
+<p><em>Solution.</em> P = 2 tan x, Q = sin x. I.F. = e^(2∫tan x dx) = e^(2 log sec x) = <strong>sec²x</strong>.</p>
+<p>y sec²x = ∫ sin x sec²x dx + C = ∫ sec x tan x dx + C = sec x + C.</p>
+<p>At x = π/3, y = 0: 0 = sec(π/3) + C = 2 + C, so C = −2.</p>
+<p>y sec²x = sec x − 2. Multiplying by cos²x:</p>
+<p><strong>y = cos x − 2 cos²x.</strong></p>
+<p><strong>14.</strong> (1 + x²) dy/dx + 2xy = 1/(1 + x²); y = 0 when x = 1</p>
+<p><em>Solution.</em> Divide by 1 + x²: dy/dx + (2x/(1 + x²)) y = 1/(1 + x²)². I.F. = <strong>1 + x²</strong>.</p>
+<p>y(1 + x²) = ∫ (1/(1 + x²)²)(1 + x²) dx + C = ∫ dx/(1 + x²) + C = tan⁻¹x + C.</p>
+<p>At x = 1, y = 0: 0 = π/4 + C, so C = −π/4.</p>
+<p><strong>y(1 + x²) = tan⁻¹x − π/4.</strong></p>
+<p><strong>15.</strong> dy/dx − 3y cot x = sin 2x; y = 2 when x = π/2</p>
+<p><em>Solution.</em> P = −3 cot x, Q = sin 2x. I.F. = e^(−3∫cot x dx) = e^(−3 log sin x) = 1/sin³x = <strong>cosec³x</strong>.</p>
+<p>y cosec³x = ∫ sin 2x cosec³x dx + C = ∫ (2 sin x cos x)/sin³x dx + C = 2∫ cot x cosec x dx + C = −2 cosec x + C.</p>
+<p>At x = π/2, y = 2: 2 × 1 = −2 × 1 + C, so C = 4.</p>
+<p>y cosec³x = 4 − 2 cosec x. Multiply by sin³x:</p>
+<p><strong>y = 4 sin³x − 2 sin²x.</strong></p>
+<p><strong>16.</strong> Find the equation of a curve passing through the origin, given that the slope of the tangent to the curve at any point (x, y) equals the sum of the coordinates of the point.</p>
+<p><em>Solution.</em> dy/dx = x + y, that is <strong>dy/dx − y = x</strong>. I.F. = <strong>e^(−x)</strong>.</p>
+<p>y e^(−x) = ∫ x e^(−x) dx + C = −x e^(−x) − e^(−x) + C, so y = −x − 1 + Ceˣ.</p>
+<p>Through (0, 0): 0 = 0 − 1 + C, C = 1. So y = eˣ − x − 1.</p>
+<p><strong>x + y + 1 = eˣ.</strong></p>
+<p><strong>17.</strong> Find the equation of a curve passing through (0, 2), given that the sum of the coordinates of any point on the curve exceeds the magnitude of the slope of the tangent to the curve at that point by 5.</p>
+<p><em>Solution.</em> Following NCERT, write the condition as x + y = dy/dx + 5, that is</p>
+<p><strong>dy/dx − y = x − 5.</strong> Linear with P = −1, Q = x − 5; I.F. = <strong>e^(−x)</strong>.</p>
+<p>y e^(−x) = ∫ (x − 5) e^(−x) dx + C. By parts: ∫ (x − 5)e^(−x) dx = −(x − 5)e^(−x) − e^(−x) = (4 − x)e^(−x).</p>
+<p>So y = 4 − x + Ceˣ. Through (0, 2): 2 = 4 + C, C = −2.</p>
+<p><strong>y = 4 − x − 2eˣ.</strong></p>
+<p>(Honest note: on this curve dy/dx = −1 − 2eˣ is negative and x + y − 5 = −1 − 2eˣ, so the curve satisfies dy/dx = x + y − 5, which is the equation NCERT intends. Read literally with the modulus, |dy/dx| = x + y − 5 would need x + y ≥ 5, which fails at (0, 2); the book&#x27;s answer is y = 4 − x − 2eˣ.)</p>
+<p><strong>18.</strong> The integrating factor of the differential equation x (dy/dx) − y = 2x² is (A) e⁻ˣ (B) e⁻ʸ (C) 1/x (D) x</p>
+<p><em>Solution.</em> Divide by x: dy/dx − (1/x) y = 2x. P = −1/x, so I.F. = e^(−log x) = 1/x. <strong>Answer: (C) 1/x.</strong></p>
+<p><strong>19.</strong> The integrating factor of the differential equation (1 − y²) (dx/dy) + yx = ay (−1 &lt; y &lt; 1) is (A) 1/(y² − 1) (B) 1/√(y² − 1) (C) 1/(1 − y²) (D) 1/√(1 − y²)</p>
+<p><em>Solution.</em> Divide by 1 − y²: dx/dy + (y/(1 − y²)) x = ay/(1 − y²). This is linear in x with P₁ = y/(1 − y²).</p>
+<p>∫ y/(1 − y²) dy = −(1/2) log(1 − y²), so I.F. = e^(−(1/2) log(1 − y²)) = 1/√(1 − y²).</p>
+<p><strong>Answer: (D) 1/√(1 − y²).</strong></p>
+<h3 id="miscellaneous-exercise-on-chapter-9">Miscellaneous Exercise on Chapter 9</h3>
+<p><strong>1.</strong> For each of the differential equations given below, indicate its order and degree (if defined).</p>
+<p>(i) d²y/dx² + 5x (dy/dx)² − 6y = log x</p>
+<p>(ii) (dy/dx)³ − 4(dy/dx)² + 7y = sin x</p>
+<p>(iii) d⁴y/dx⁴ − sin(d³y/dx³) = 0</p>
+<p><em>Solution.</em></p>
+<p>(i) Highest derivative d²y/dx², with power 1: <strong>order 2, degree 1</strong>. (log x involves only x.)</p>
+<p>(ii) Only dy/dx occurs; its highest power is 3: <strong>order 1, degree 3</strong>.</p>
+<p>(iii) Highest derivative d⁴y/dx⁴: <strong>order 4</strong>. The term sin(d³y/dx³) is not a polynomial in the derivatives: <strong>degree not defined</strong>.</p>
+<p><strong>2.</strong> For each of the exercises given below, verify that the given function (implicit or explicit) is a solution of the corresponding differential equation.</p>
+<p>(i) xy = aeˣ + be⁻ˣ + x² : x (d²y/dx²) + 2 (dy/dx) − xy + x² − 2 = 0</p>
+<p>(ii) y = eˣ(a cos x + b sin x) : d²y/dx² − 2 (dy/dx) + 2y = 0</p>
+<p>(iii) y = x sin 3x : d²y/dx² + 9y − 6 cos 3x = 0</p>
+<p>(iv) x² = 2y² log y : (x² + y²)(dy/dx) − xy = 0</p>
+<p><em>Solution.</em></p>
+<p>(i) Differentiate xy = aeˣ + be⁻ˣ + x² with respect to x: y + x y′ = aeˣ − be⁻ˣ + 2x.</p>
+<p>Differentiate again: y′ + y′ + x y″ = aeˣ + be⁻ˣ + 2, that is x y″ + 2y′ = aeˣ + be⁻ˣ + 2.</p>
+<p>From the given relation, aeˣ + be⁻ˣ = xy − x². So x y″ + 2y′ = xy − x² + 2, which gives</p>
+<p>x y″ + 2y′ − xy + x² − 2 = 0. <strong>Verified.</strong></p>
+<p>(ii) y = eˣ(a cos x + b sin x).</p>
+<p>y′ = eˣ(a cos x + b sin x) + eˣ(−a sin x + b cos x) = eˣ[(a + b) cos x + (b − a) sin x].</p>
+<p>y″ = eˣ[(a + b) cos x + (b − a) sin x] + eˣ[−(a + b) sin x + (b − a) cos x] = eˣ[2b cos x − 2a sin x].</p>
+<p>y″ − 2y′ + 2y = eˣ[2b cos x − 2a sin x − 2(a + b) cos x − 2(b − a) sin x + 2a cos x + 2b sin x]</p>
+<p>= eˣ[(2b − 2a − 2b + 2a) cos x + (−2a − 2b + 2a + 2b) sin x] = 0. <strong>Verified.</strong></p>
+<p>(iii) y = x sin 3x. y′ = sin 3x + 3x cos 3x. y″ = 3 cos 3x + 3 cos 3x − 9x sin 3x = 6 cos 3x − 9x sin 3x.</p>
+<p>y″ + 9y − 6 cos 3x = 6 cos 3x − 9x sin 3x + 9x sin 3x − 6 cos 3x = 0. <strong>Verified.</strong></p>
+<p>(iv) Differentiate x² = 2y² log y: 2x = 2[2y log y + y² × (1/y)] y′ = (4y log y + 2y) y′.</p>
+<p>So y′ = x/(y(2 log y + 1)).</p>
+<p>Also x² + y² = 2y² log y + y² = y²(2 log y + 1). So</p>
+<p>(x² + y²) y′ − xy = y²(2 log y + 1) × x/(y(2 log y + 1)) − xy = xy − xy = 0. <strong>Verified.</strong></p>
+<p><strong>3.</strong> Prove that x² − y² = c(x² + y²)² is the general solution of the differential equation (x³ − 3xy²) dx = (y³ − 3x²y) dy, where c is a parameter.</p>
+<p><em>Solution.</em> dy/dx = (x³ − 3xy²)/(y³ − 3x²y). Every term has degree 3, so the equation is homogeneous. Put y = vx (dividing top and bottom by x³):</p>
+<p>v + x dv/dx = (1 − 3v²)/(v³ − 3v)</p>
+<p>x dv/dx = (1 − 3v² − v⁴ + 3v²)/(v³ − 3v) = (1 − v⁴)/(v³ − 3v).</p>
+<p>Separate: ((v³ − 3v)/(1 − v⁴)) dv = dx/x.</p>
+<p>Put w = v², so v dv = dw/2 and (v³ − 3v) dv = (v² − 3) v dv = (w − 3) dw/2, while 1 − v⁴ = (1 − w)(1 + w). Partial fractions:</p>
+<p>(w − 3)/((1 − w)(1 + w)) = −1/(1 − w) − 2/(1 + w)</p>
+<p>(check: −(1 + w) − 2(1 − w) = w − 3 ✔). So</p>
+<p>∫ ((v³ − 3v)/(1 − v⁴)) dv = (1/2)[log|1 − w| − 2 log|1 + w|] = (1/2) log(|1 − v²|/(1 + v²)²).</p>
+<p>Hence (1/2) log(|1 − v²|/(1 + v²)²) = log|x| + log|C₁|, so (1 − v²)/(1 + v²)² = c′x² for a constant c′.</p>
+<p>With v = y/x: ((x² − y²)/x²) × (x⁴/(x² + y²)²) = c′x², that is x²(x² − y²)/(x² + y²)² = c′x².</p>
+<p>So x² − y² = c′(x² + y²)². This is the given relation with c = c′, so <strong>x² − y² = c(x² + y²)² is the general solution.</strong></p>
+<p>(Alternatively, differentiate x² − y² = c(x² + y²)², eliminate c using the relation itself, and simplify to (x³ − 3xy²) dx = (y³ − 3x²y) dy.)</p>
+<p><strong>4.</strong> Find the general solution of dy/dx + √((1 − y²)/(1 − x²)) = 0.</p>
+<p><em>Solution.</em> dy/dx = −√(1 − y²)/√(1 − x²), so dy/√(1 − y²) = −dx/√(1 − x²).</p>
+<p>Integrating: sin⁻¹y = −sin⁻¹x + C.</p>
+<p><strong>sin⁻¹x + sin⁻¹y = C.</strong></p>
+<p><strong>5.</strong> Show that the general solution of dy/dx + (y² + y + 1)/(x² + x + 1) = 0 is given by (x + y + 1) = A(1 − x − y − 2xy), where A is a parameter.</p>
+<p><em>Solution.</em> Separate: dy/(y² + y + 1) + dx/(x² + x + 1) = 0.</p>
+<p>Since y² + y + 1 = (y + 1/2)² + (√3/2)², ∫ dy/(y² + y + 1) = (2/√3) tan⁻¹((2y + 1)/√3), and similarly for x. So</p>
+<p>(2/√3) tan⁻¹((2y + 1)/√3) + (2/√3) tan⁻¹((2x + 1)/√3) = C₁, that is</p>
+<p>tan⁻¹((2x + 1)/√3) + tan⁻¹((2y + 1)/√3) = C (C = √3 C₁/2).</p>
+<p>Use tan⁻¹p + tan⁻¹q = tan⁻¹((p + q)/(1 − pq)):</p>
+<p>(p + q) = (2x + 2y + 2)/√3 and 1 − pq = 1 − (2x + 1)(2y + 1)/3 = (3 − 4xy − 2x − 2y − 1)/3 = (2 − 2x − 2y − 4xy)/3.</p>
+<p>So (p + q)/(1 − pq) = (2(x + y + 1)/√3) × (3/(2(1 − x − y − 2xy))) = √3(x + y + 1)/(1 − x − y − 2xy).</p>
+<p>Hence tan⁻¹[√3(x + y + 1)/(1 − x − y − 2xy)] = C, so √3(x + y + 1)/(1 − x − y − 2xy) = tan C, that is</p>
+<p><strong>x + y + 1 = A(1 − x − y − 2xy)</strong>, where A = (tan C)/√3 is a parameter. Shown.</p>
+<p><strong>6.</strong> Find the equation of the curve passing through (0, π/4) whose differential equation is sin x cos y dx + cos x sin y dy = 0.</p>
+<p><em>Solution.</em> Divide by cos x cos y: tan x dx + tan y dy = 0.</p>
+<p>Integrating: log|sec x| + log|sec y| = log|C|, so sec x · sec y = C.</p>
+<p>At (0, π/4): sec 0 · sec(π/4) = 1 × √2 = C.</p>
+<p>sec x sec y = √2, that is <strong>cos y = sec x/√2</strong> (equivalently √2 cos x cos y = 1).</p>
+<p><strong>7.</strong> Find the particular solution of (1 + e^(2x)) dy + (1 + y²) eˣ dx = 0, given that y = 1 when x = 0.</p>
+<p><em>Solution.</em> Separate: dy/(1 + y²) = −eˣ dx/(1 + e^(2x)).</p>
+<p>For the right side put t = eˣ, dt = eˣ dx: ∫ eˣ dx/(1 + e^(2x)) = ∫ dt/(1 + t²) = tan⁻¹(eˣ).</p>
+<p>So tan⁻¹y = −tan⁻¹(eˣ) + C.</p>
+<p>At x = 0, y = 1: π/4 = −π/4 + C, so C = π/2.</p>
+<p><strong>tan⁻¹y + tan⁻¹(eˣ) = π/2.</strong> (Since tan⁻¹(eˣ) + tan⁻¹(e⁻ˣ) = π/2, this is the same as y = e⁻ˣ.)</p>
+<p><strong>8.</strong> Solve y e^(x/y) dx = (x e^(x/y) + y²) dy (y ≠ 0).</p>
+<p><em>Solution.</em> Move the x e^(x/y) dy term to the left:</p>
+<p>e^(x/y)(y dx − x dy) = y² dy, so e^(x/y) · (y dx − x dy)/y² = dy.</p>
+<p>But (y dx − x dy)/y² = d(x/y). So e^(x/y) d(x/y) = dy, that is d(e^(x/y)) = dy.</p>
+<p>Integrating: <strong>e^(x/y) = y + C.</strong></p>
+<p>(One can also put x = vy: the equation becomes e^v dv = dy, with the same answer.)</p>
+<p><strong>9.</strong> Find the particular solution of (x − y)(dx + dy) = dx − dy, given that y = −1 when x = 0. (Hint: put x − y = t.)</p>
+<p><em>Solution.</em> Put x − y = t, so dx − dy = dt and dy = dx − dt, which gives dx + dy = 2dx − dt. The equation becomes</p>
+<p>t(2dx − dt) = dt, that is 2t dx = (1 + t) dt, so 2 dx = (1 + 1/t) dt.</p>
+<p>Integrating: 2x = t + log|t| + C. With t = x − y: 2x = x − y + log|x − y| + C, that is x + y = log|x − y| + C.</p>
+<p>At x = 0, y = −1: −1 = log 1 + C, so C = −1.</p>
+<p><strong>log|x − y| = x + y + 1.</strong></p>
+<p><strong>10.</strong> Solve [e^(−2√x)/√x − y/√x] (dx/dy) = 1 (x ≠ 0).</p>
+<p><em>Solution.</em> dy/dx = e^(−2√x)/√x − y/√x, that is <strong>dy/dx + (1/√x) y = e^(−2√x)/√x</strong>. Linear with P = 1/√x.</p>
+<p>I.F. = e^(∫x^(−1/2) dx) = <strong>e^(2√x)</strong>.</p>
+<p>y e^(2√x) = ∫ (e^(−2√x)/√x) e^(2√x) dx + C = ∫ x^(−1/2) dx + C = 2√x + C.</p>
+<p><strong>y e^(2√x) = 2√x + C.</strong></p>
+<p><strong>11.</strong> Find a particular solution of dy/dx + y cot x = 4x cosec x (x ≠ 0), given that y = 0 when x = π/2.</p>
+<p><em>Solution.</em> P = cot x, Q = 4x cosec x. I.F. = e^(log sin x) = <strong>sin x</strong>.</p>
+<p>y sin x = ∫ 4x cosec x · sin x dx + C = ∫ 4x dx + C = 2x² + C.</p>
+<p>At x = π/2, y = 0: 0 = 2(π²/4) + C, so C = −π²/2.</p>
+<p><strong>y sin x = 2x² − π²/2.</strong></p>
+<p><strong>12.</strong> Find a particular solution of (x + 1) dy/dx = 2e^(−y) − 1, given that y = 0 when x = 0.</p>
+<p><em>Solution.</em> Separate: dy/(2e^(−y) − 1) = dx/(x + 1). Multiply the left fraction by eʸ/eʸ: eʸ dy/(2 − eʸ) = dx/(x + 1).</p>
+<p>Integrating (the numerator eʸ is minus the derivative of 2 − eʸ): −log|2 − eʸ| = log|x + 1| + log|C|, so (2 − eʸ)(x + 1) = K (a constant).</p>
+<p>At x = 0, y = 0: (2 − 1)(1) = K, K = 1. So 2 − eʸ = 1/(x + 1), eʸ = 2 − 1/(x + 1) = (2x + 1)/(x + 1).</p>
+<p><strong>y = log|(2x + 1)/(x + 1)|</strong>, x ≠ −1.</p>
+<p><strong>13.</strong> The general solution of the differential equation (y dx − x dy)/y = 0 is (A) xy = C (B) x = Cy² (C) y = Cx (D) y = Cx²</p>
+<p><em>Solution.</em> y dx = x dy, so dy/y = dx/x. Integrating: log|y| = log|x| + log|C|, so y = Cx. <strong>Answer: (C).</strong></p>
+<p><strong>14.</strong> The general solution of a differential equation of the type dx/dy + P₁x = Q₁ is (A) y e^(∫P₁dy) = ∫ (Q₁ e^(∫P₁dy)) dy + C (B) y · e^(∫P₁dx) = ∫ (Q₁ e^(∫P₁dx)) dx + C (C) x e^(∫P₁dy) = ∫ (Q₁ e^(∫P₁dy)) dy + C (D) x e^(∫P₁dx) = ∫ (Q₁ e^(∫P₁dx)) dx + C</p>
+<p><em>Solution.</em> Here x is the dependent variable and y the independent one, so I.F. = e^(∫P₁ dy) and the solution is x · I.F. = ∫ Q₁ · I.F. dy + C. <strong>Answer: (C).</strong></p>
+<p><strong>15.</strong> The general solution of the differential equation eˣ dy + (y eˣ + 2x) dx = 0 is (A) x eʸ + x² = C (B) x eʸ + y² = C (C) y eˣ + x² = C (D) y eʸ + x² = C</p>
+<p><em>Solution.</em> Divide by eˣ dx: dy/dx + y = −2x e⁻ˣ. Linear with P = 1, I.F. = eˣ.</p>
+<p>y eˣ = ∫ (−2x e⁻ˣ) eˣ dx + C = −x² + C, so y eˣ + x² = C. (Or note eˣ dy + y eˣ dx = d(y eˣ).) <strong>Answer: (C).</strong></p>
+<h2 id="think-deeper-short-and-long-answers">Think deeper: short and long answers</h2>
+<h3 id="short-answer-questions-3-marks-each">Short answer questions (3 marks each)</h3>
+<p><strong>Q1.</strong> Find the general solution of the differential equation (1 + x²) dy/dx + y = tan⁻¹x.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">Divide by 1 + x²: dy/dx + y/(1 + x²) = tan⁻¹x/(1 + x²). This is linear with P = 1/(1 + x²).</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">I.F. = e^(∫dx/(1 + x²)) = e^(tan⁻¹x).</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">y e^(tan⁻¹x) = ∫ (tan⁻¹x/(1 + x²)) e^(tan⁻¹x) dx + C. Put t = tan⁻¹x: ∫ t eᵗ dt = (t − 1)eᵗ.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">So y e^(tan⁻¹x) = (tan⁻¹x − 1) e^(tan⁻¹x) + C, giving y = tan⁻¹x − 1 + Ce^(−tan⁻¹x).</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>Dividing by 1 + x² puts the equation in the linear form dy/dx + Py = Q with P = 1/(1 + x²) and Q = tan⁻¹x/(1 + x²). The integrating factor is e^(∫P dx) = e^(tan⁻¹x). So y e^(tan⁻¹x) = ∫ (tan⁻¹x/(1 + x²)) e^(tan⁻¹x) dx + C. Substituting t = tan⁻¹x, dt = dx/(1 + x²), the integral becomes ∫ t eᵗ dt = t eᵗ − eᵗ. Hence y e^(tan⁻¹x) = (tan⁻¹x − 1)e^(tan⁻¹x) + C, and the general solution is y = tan⁻¹x − 1 + Ce^(−tan⁻¹x).</p></div></div>
+<p><strong>Q2.</strong> Show that the differential equation x (dy/dx) = y + x tan(y/x) is homogeneous and solve it.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">dy/dx = y/x + tan(y/x) = F(x, y); replacing x, y by λx, λy leaves F unchanged, so F is homogeneous of degree 0.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">Put y = vx: v + x dv/dx = v + tan v, so x dv/dx = tan v.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">Separate: cot v dv = dx/x. Integrate: log|sin v| = log|x| + log|C|.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">So sin v = Cx, that is sin(y/x) = Cx.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>Writing the equation as dy/dx = y/x + tan(y/x) = F(x, y), we see that F(λx, λy) = λy/(λx) + tan(λy/λx) = λ⁰F(x, y), so F is homogeneous of degree zero and the equation is homogeneous. Substituting y = vx and dy/dx = v + x dv/dx gives v + x dv/dx = v + tan v, so x dv/dx = tan v. Separating the variables, cot v dv = dx/x, and integrating, log|sin v| = log|x| + log|C|. Hence sin v = Cx, and the general solution is sin(y/x) = Cx.</p></div></div>
+<h3 id="long-answer-question-5-marks">Long answer question (5 marks)</h3>
+<p><strong>Q3.</strong> Show that the differential equation x² (dy/dx) = y² + 2xy is homogeneous. Find its general solution, and the particular solution for which y = 1 when x = 1.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">dy/dx = (y² + 2xy)/x²; all terms have degree 2, so F(λx, λy) = λ⁰F: homogeneous.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">Put y = vx: v + x dv/dx = v² + 2v, so x dv/dx = v² + v = v(v + 1).</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">Separate and use partial fractions: (1/v − 1/(v + 1)) dv = dx/x, so log|v/(v + 1)| = log|x| + log|C|.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">v/(v + 1) = Cx gives y/(x + y) = Cx, the general solution.</span></li><li class="sv-step"><span class="sv-n">5</span><span class="sv-t">At (1, 1): 1/2 = C. So 2y = x(x + y), that is y(2 − x) = x², y = x²/(2 − x).</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>The equation can be written dy/dx = (y² + 2xy)/x² = F(x, y). Every term in the numerator and denominator has degree 2, so F(λx, λy) = λ²(y² + 2xy)/(λ²x²) = λ⁰F(x, y). Thus F is homogeneous of degree zero and the differential equation is homogeneous.</p><p>Put y = vx, so dy/dx = v + x dv/dx. Then v + x dv/dx = v² + 2v, which gives x dv/dx = v² + v = v(v + 1). Separating the variables and using 1/(v(v + 1)) = 1/v − 1/(v + 1), we get (1/v − 1/(v + 1)) dv = dx/x. Integrating, log|v| − log|v + 1| = log|x| + log|C|, that is v/(v + 1) = Cx. Replacing v by y/x, v/(v + 1) = y/(x + y), so the general solution is y/(x + y) = Cx, or y = Cx(x + y).</p><p>For the particular solution, put x = 1 and y = 1: 1/(1 + 1) = C, so C = 1/2. Then y/(x + y) = x/2, that is 2y = x² + xy, or y(2 − x) = x². Hence the particular solution is y = x²/(2 − x), x ≠ 2. Check: dy/dx = (4x − x²)/(2 − x)², and (y² + 2xy)/x² = (x² + 2x(2 − x))/(2 − x)² = (4x − x²)/(2 − x)², so the equation is satisfied.</p></div></div>
+<h2 id="practice-questions">Practice questions</h2>
+<ol><li>(1 mark) Write the order and degree of (d²y/dx²)³ + (dy/dx)⁴ + y = 0.</li><li>(1 mark) How many arbitrary constants are there in the general solution of a differential equation of order 3?</li><li>(1 mark) Find the integrating factor of dy/dx + (3/x) y = x² (x &gt; 0).</li><li>(2 marks) Find the general solution of dy/dx = e^(x − y).</li><li>(2 marks) Verify that y = e^(2x) + e^(−2x) is a solution of d²y/dx² − 4y = 0.</li><li>(3 marks) Solve dy/dx + y = e^(−x).</li><li>(3 marks) Find the particular solution of dy/dx = 2x(1 + y²), given that y = 1 when x = 0.</li><li>(3 marks) Show that dy/dx = y/x + x/y is homogeneous and solve it.</li><li>(5 marks) Find the particular solution of (x² − 1) dy/dx + 2xy = 2/(x² − 1), |x| &lt; 1, given that y = 0 when x = 0.</li><li>(Case-based, 4 marks) A cup of tea at 90 °C is left in a room at 25 °C. By Newton&#x27;s law of cooling, the rate of fall of its temperature T (°C) is proportional to the excess of T over the room temperature: dT/dt = −k(T − 25), where t is in minutes and k &gt; 0. After 10 minutes the tea is at 60 °C. (a) Which method solves this differential equation, and what is its order and degree? (1) (b) Find T in terms of t and k. (1) (c) Find k, and the temperature of the tea after 20 minutes. (2)</li></ol>
+<h3 id="answers">Answers</h3>
+<ol><li>Highest derivative d²y/dx²: <strong>order 2</strong>; its power is 3: <strong>degree 3</strong>.</li><li><strong>3</strong> (the general solution of an n-th order equation has n arbitrary constants).</li><li>I.F. = e^(∫3/x dx) = e^(3 log x) = <strong>x³</strong>.</li><li>eʸ dy = eˣ dx, so <strong>eʸ = eˣ + C</strong>.</li><li>y′ = 2e^(2x) − 2e^(−2x), y″ = 4e^(2x) + 4e^(−2x) = 4y, so y″ − 4y = 0 ✔.</li><li>I.F. = eˣ; y eˣ = ∫ e^(−x) eˣ dx = x + C, so <strong>y = (x + C)e^(−x)</strong>.</li><li>dy/(1 + y²) = 2x dx, so tan⁻¹y = x² + C; at (0, 1), C = π/4. <strong>y = tan(x² + π/4)</strong>.</li><li>F(λx, λy) = λ⁰F, homogeneous. y = vx: x dv/dx = 1/v, so v dv = dx/x and v²/2 = log|x| + C. <strong>y² = 2x² log|x| + Cx²</strong> (C a new constant).</li><li>Divide by x² − 1: dy/dx + (2x/(x² − 1)) y = 2/(x² − 1)²; I.F. = x² − 1 (up to sign). y(x² − 1) = ∫ 2/(x² − 1) dx = log|(x − 1)/(x + 1)| + C. At x = 0, y = 0: 0 = log 1 + C, C = 0. <strong>y = (1/(x² − 1)) log|(x − 1)/(x + 1)|</strong>.</li><li>(a) <strong>Variables separable</strong>; <strong>order 1, degree 1</strong>. (b) dT/(T − 25) = −k dt, so log(T − 25) = −kt + C; at t = 0, T = 90, so <strong>T = 25 + 65e^(−kt)</strong>. (c) 60 = 25 + 65e^(−10k) gives e^(−10k) = 7/13, so <strong>k = (1/10) log(13/7) ≈ 0.0619 per minute</strong>; after 20 minutes T = 25 + 65(7/13)² = 25 + 3185/169 ≈ <strong>43.8 °C</strong>.</li></ol>
+    </div></div>
+  </div>
+  <div class="wrap"><aside class="safe" role="note" aria-label="Important: please read"><p class="safe-h">🛡️ Please read before you study</p><ul><li><span aria-hidden="true">📘</span> For study only. These notes are prepared with the help of AI and checked, but they can still contain mistakes. Confirm important facts with your textbook, official sources and teachers. Always check the current CBSE syllabus for your session and follow your NCERT textbook and teachers.</li><li><span aria-hidden="true">🏛️</span> Aarambh is an independent, free library. It is not connected with or approved by CBSE, NCERT, UPSC, NTA, NMC, BCI, any university or any exam board.</li></ul><p class="safe-f">Found an error? <a class="lnk btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Mathematics%20%2F%20Chapter%209%20Differential%20Equations.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a> · Read the full <a href="../../../terms/">Terms of use and disclaimer</a>.</p></aside></div>
+  <div class="wrap ch-end">
+    <button class="btn ch-done" type="button" data-done data-key="c12-maths/differential-equations" data-subj="c12-maths" data-title="Differential Equations" data-sub="Class 12 Mathematics">✓ Mark this chapter as done</button>
+    <p class="ch-report">Spotted an error in this chapter? <a class="lnk btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Mathematics%20%2F%20Chapter%209%20Differential%20Equations.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a> and it will be checked and fixed.</p>
+  </div>
+  <div class="wrap"><nav class="pn" aria-label="Chapters"><a class="pn-prev" href="../../../subjects/c12-maths/application-of-integrals/"><span>Chapter 8</span>Application of Integrals</a><a class="pn-next" href="../../../subjects/c12-maths/vector-algebra/"><span>Chapter 10</span>Vector Algebra</a></nav></div>
+</article>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p class="foot-name">Aarambh</p>
+    <p>Notes for school, UPSC, law, MBBS and personality development. Free to read, download and share for study.</p>
+    <p class="foot-links"><a href="../../../about/">About</a><a href="../../../privacy/">Privacy policy</a><a href="../../../terms/">Terms and disclaimer</a><a href="../../../feedback/">Feedback</a></p>
+    <p class="foot-small">Aarambh is an independent study resource. It is not affiliated with the Union Public Service Commission (UPSC), any government body, or any university.</p>
+    <p class="foot-small">Notes are prepared for exam revision. Check figures, dates and sections against your standard textbooks and the current syllabus before relying on them. MBBS notes are for exam study, not medical advice.</p>
+  </div>
+</footer>
+<script src="../../../assets/site.js?v=da087dc71c" defer></script>
+<script src="../../../assets/quiz.js?v=da087dc71c" defer></script>
+<script src="../../../assets/anim.js?v=da087dc71c" defer></script>
+<script src="../../../assets/level.js?v=da087dc71c" defer></script>
+<script src="../../../assets/solve.js?v=da087dc71c" defer></script>
+<script src="../../../assets/progress.js?v=da087dc71c" defer></script>
+<script src="../../../assets/ticker.js?v=da087dc71c" defer></script>
+<script src="../../../assets/mindmap.js?v=da087dc71c" defer></script>
+<script src="../../../assets/scenes.js?v=da087dc71c" defer></script>
+
+</body>
+</html>

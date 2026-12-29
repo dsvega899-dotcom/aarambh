@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="260" fill="#fff"/>
+<polygon points="190.0,210.0 330.0,210.0 330.0,70.0 190.0,70.0" fill="#f8f9fa" fill-opacity="1.0" stroke="#adb5bd"/>
+<line x1="190.0" y1="210.0" x2="320.0" y2="210.0" stroke="#1c7ed6" stroke-width="2.2"/>
+<polygon points="330.0,210.0 320.0,214.0 320.0,206.0" fill="#1c7ed6"/>
+<line x1="190.0" y1="210.0" x2="190.0" y2="80.0" stroke="#e8590c" stroke-width="2.2"/>
+<polygon points="190.0,70.0 194.0,80.0 186.0,80.0" fill="#e8590c"/>
+<line x1="330.0" y1="210.0" x2="330.0" y2="80.0" stroke="#2f9e44" stroke-width="2.2"/>
+<polygon points="330.0,70.0 334.0,80.0 326.0,80.0" fill="#2f9e44"/>
+<line x1="330.0" y1="70.0" x2="200.0" y2="70.0" stroke="#7048e8" stroke-width="2.2"/>
+<polygon points="190.0,70.0 200.0,66.0 200.0,74.0" fill="#7048e8"/>
+<text x="260.0" y="232.0" font-size="16" text-anchor="middle" fill="#1c7ed6" font-weight="bold">a⃗</text>
+<text x="172.0" y="145.0" font-size="16" text-anchor="middle" fill="#e8590c" font-weight="bold">d⃗</text>
+<text x="350.0" y="145.0" font-size="16" text-anchor="middle" fill="#2f9e44" font-weight="bold">b⃗</text>
+<text x="260.0" y="60.0" font-size="16" text-anchor="middle" fill="#7048e8" font-weight="bold">c⃗</text>
+<text x="100.0" y="30.0" font-size="14" text-anchor="start" fill="#212529" font-weight="bold">Figure for Exercise 10.1, Q4</text>
+<text x="420.0" y="110.0" font-size="11" text-anchor="middle" fill="#495057">a⃗: bottom side, left to right</text>
+<text x="420.0" y="128.0" font-size="11" text-anchor="middle" fill="#495057">b⃗: right side, upwards</text>
+<text x="420.0" y="146.0" font-size="11" text-anchor="middle" fill="#495057">c⃗: top side, right to left</text>
+<text x="420.0" y="164.0" font-size="11" text-anchor="middle" fill="#495057">d⃗: left side, upwards</text>
+</svg>
