@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 280" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="280" fill="#fff"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#495057"/></marker></defs>
+<text x="260" y="18" text-anchor="middle" font-size="13" font-weight="bold">Settling a retiring or deceased partner</text>
+<rect x="10" y="32" width="160" height="150" rx="6" fill="#ebfbee" stroke="#2b8a3e"/>
+<text x="90" y="50" text-anchor="middle" font-weight="bold" fill="#2b8a3e">Credit his capital with</text>
+<text x="20" y="68">capital and current a/c (Cr)</text>
+<text x="20" y="83">share of goodwill</text>
+<text x="20" y="98">  (from gaining partners)</text>
+<text x="20" y="113">share of reserves</text>
+<text x="20" y="128">revaluation profit</text>
+<text x="20" y="143">profit to date (P&amp;L Suspense)</text>
+<text x="20" y="158">interest on capital, salary</text>
+<rect x="180" y="32" width="160" height="150" rx="6" fill="#fff5f5" stroke="#c92a2a"/>
+<text x="260" y="50" text-anchor="middle" font-weight="bold" fill="#c92a2a">Debit his capital with</text>
+<text x="190" y="68">drawings, interest on drawings</text>
+<text x="190" y="83">current a/c (Dr balance)</text>
+<text x="190" y="98">old goodwill written off</text>
+<text x="190" y="113">accumulated losses</text>
+<text x="190" y="128">revaluation loss</text>
+<text x="190" y="143">loss to date</text>
+<rect x="350" y="32" width="160" height="150" rx="6" fill="#e7f5ff" stroke="#1864ab"/>
+<text x="430" y="50" text-anchor="middle" font-weight="bold" fill="#1864ab">Balance = amount due</text>
+<text x="360" y="72">Retirement:</text>
+<text x="360" y="87">paid in cash, or to his</text>
+<text x="360" y="102">Loan A/c (instalments</text>
+<text x="360" y="117">with interest)</text>
+<text x="360" y="139">Death:</text>
+<text x="360" y="154">transferred to the</text>
+<text x="360" y="169">Executor's A/c</text>
+<line x1="340" y1="107" x2="349" y2="107" stroke="#495057" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="10" y="196" width="500" height="74" rx="6" fill="#fff" stroke="#adb5bd"/>
+<text x="20" y="214" font-weight="bold">Ratios used</text>
+<text x="20" y="230">Old ratio (all partners): revaluation result, reserves, accumulated losses, old goodwill written off</text>
+<text x="20" y="246">Gaining ratio (new share − old share): payment of the outgoing partner's goodwill share</text>
+<text x="20" y="262">Section 37: if unpaid and business continues, 6% interest or share of profit, at his option</text>
+</svg>
