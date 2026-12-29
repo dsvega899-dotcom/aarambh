@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<text x="260" y="16" text-anchor="middle" font-size="12" font-weight="bold">Marketing management philosophies</text>
+<rect x="9" y="62" width="94" height="150" rx="4" fill="#fdf1e4" stroke="#c77d2e"/>
+<text x="56.0" y="100.0" text-anchor="middle" font-size="10" font-weight="bold">Production</text>
+<text x="56.0" y="116.0" text-anchor="middle" font-size="9">Focus: quantity</text>
+<text x="56.0" y="132.0" text-anchor="middle" font-size="9">Means: cheap and</text>
+<text x="56.0" y="148.0" text-anchor="middle" font-size="9">widely available</text>
+<text x="56.0" y="164.0" text-anchor="middle" font-size="9">Profit: volume</text>
+<text x="56.0" y="180.0" text-anchor="middle" font-size="9">of production</text>
+<rect x="111" y="62" width="94" height="150" rx="4" fill="#fdf1e4" stroke="#c77d2e"/>
+<text x="158.0" y="92.0" text-anchor="middle" font-size="10" font-weight="bold">Product</text>
+<text x="158.0" y="108.0" text-anchor="middle" font-size="9">Focus: quality,</text>
+<text x="158.0" y="124.0" text-anchor="middle" font-size="9">features</text>
+<text x="158.0" y="140.0" text-anchor="middle" font-size="9">Means: product</text>
+<text x="158.0" y="156.0" text-anchor="middle" font-size="9">improvement</text>
+<text x="158.0" y="172.0" text-anchor="middle" font-size="9">Profit: product</text>
+<text x="158.0" y="188.0" text-anchor="middle" font-size="9">quality</text>
+<rect x="213" y="62" width="94" height="150" rx="4" fill="#fdf1e4" stroke="#c77d2e"/>
+<text x="260.0" y="92.0" text-anchor="middle" font-size="10" font-weight="bold">Selling</text>
+<text x="260.0" y="108.0" text-anchor="middle" font-size="9">Focus: existing</text>
+<text x="260.0" y="124.0" text-anchor="middle" font-size="9">product</text>
+<text x="260.0" y="140.0" text-anchor="middle" font-size="9">Means: aggressive</text>
+<text x="260.0" y="156.0" text-anchor="middle" font-size="9">selling</text>
+<text x="260.0" y="172.0" text-anchor="middle" font-size="9">Profit: sales</text>
+<text x="260.0" y="188.0" text-anchor="middle" font-size="9">volume</text>
+<rect x="315" y="62" width="94" height="150" rx="4" fill="#e8f5e9" stroke="#3c8d40"/>
+<text x="362.0" y="92.0" text-anchor="middle" font-size="10" font-weight="bold">Marketing</text>
+<text x="362.0" y="108.0" text-anchor="middle" font-size="9">Focus: customer</text>
+<text x="362.0" y="124.0" text-anchor="middle" font-size="9">needs</text>
+<text x="362.0" y="140.0" text-anchor="middle" font-size="9">Means: integrated</text>
+<text x="362.0" y="156.0" text-anchor="middle" font-size="9">marketing</text>
+<text x="362.0" y="172.0" text-anchor="middle" font-size="9">Profit: customer</text>
+<text x="362.0" y="188.0" text-anchor="middle" font-size="9">satisfaction</text>
+<rect x="417" y="62" width="94" height="150" rx="4" fill="#e8f5e9" stroke="#3c8d40"/>
+<text x="464.0" y="84.0" text-anchor="middle" font-size="10" font-weight="bold">Societal mktg.</text>
+<text x="464.0" y="100.0" text-anchor="middle" font-size="9">Focus: needs +</text>
+<text x="464.0" y="116.0" text-anchor="middle" font-size="9">society's welfare</text>
+<text x="464.0" y="132.0" text-anchor="middle" font-size="9">Means: integrated</text>
+<text x="464.0" y="148.0" text-anchor="middle" font-size="9">marketing</text>
+<text x="464.0" y="164.0" text-anchor="middle" font-size="9">Profit: customer</text>
+<text x="464.0" y="180.0" text-anchor="middle" font-size="9">satisfaction +</text>
+<text x="464.0" y="196.0" text-anchor="middle" font-size="9">social welfare</text>
+<path d="M9,52 L9,44 L307,44 L307,52" fill="none" stroke="#c77d2e"/>
+<text x="158.0" y="38" text-anchor="middle" fill="#8a4f12">Starting point: the FACTORY (what we make)</text>
+<path d="M315,52 L315,44 L511,44 L511,52" fill="none" stroke="#3c8d40"/>
+<text x="413.0" y="38" text-anchor="middle" fill="#25632a">Starting point: the MARKET</text>
+<line x1="30" y1="236" x2="490" y2="236" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<text x="260" y="252" text-anchor="middle">Thinking moved over time from the factory to the customer and then to society</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#fff"/>
+<defs>
+<marker id="d" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#b5442b"/></marker>
+<marker id="r" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#2f5d9e"/></marker>
+<marker id="c" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#2e7d43"/></marker>
+</defs>
+<text x="260" y="14" text-anchor="middle" font-size="12" font-weight="bold">Elements of delegation and the direction they flow</text>
+<rect x="180" y="22" width="160" height="32" rx="5" fill="#eef3fb" stroke="#4a6fa5"/>
+<text x="260" y="42" text-anchor="middle" font-weight="bold">Superior (manager)</text>
+<rect x="180" y="174" width="160" height="32" rx="5" fill="#fff7e6" stroke="#c98a1b"/>
+<text x="260" y="194" text-anchor="middle" font-weight="bold">Subordinate</text>
+<line x1="215" y1="54" x2="215" y2="171" stroke="#b5442b" stroke-width="2" marker-end="url(#d)"/>
+<line x1="290" y1="174" x2="290" y2="57" stroke="#2f5d9e" stroke-width="2" marker-end="url(#r)"/>
+<line x1="320" y1="174" x2="320" y2="57" stroke="#2e7d43" stroke-width="2" marker-end="url(#c)"/>
+<g text-anchor="end" fill="#b5442b">
+<text x="205" y="96" font-weight="bold">AUTHORITY</text>
+<text x="205" y="109">right to command;</text>
+<text x="205" y="122">delegated by superior;</text>
+<text x="205" y="135">flows downward</text>
+</g>
+<g fill="#2f5d9e">
+<text x="335" y="80" font-weight="bold">RESPONSIBILITY</text>
+<text x="335" y="93">obligation to do the task;</text>
+<text x="335" y="106">assumed; flows upward</text>
+</g>
+<g fill="#2e7d43">
+<text x="335" y="128" font-weight="bold">ACCOUNTABILITY</text>
+<text x="335" y="141">answerability for results;</text>
+<text x="335" y="154">imposed; cannot be</text>
+<text x="335" y="167">delegated; flows upward</text>
+</g>
+<text x="260" y="230" text-anchor="middle">Authority is delegated, responsibility is assumed, accountability is imposed.</text>
+<text x="260" y="246" text-anchor="middle" font-size="9">Authority given must match the responsibility expected (parity of authority and responsibility).</text>
+</svg>

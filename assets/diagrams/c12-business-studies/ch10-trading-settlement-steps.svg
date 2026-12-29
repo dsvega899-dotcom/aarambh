@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#fff"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<text x="260" y="16" text-anchor="middle" font-size="12" font-weight="bold">Screen-based trading and settlement: the 10 steps</text>
+<g font-size="9">
+<rect x="10" y="35" width="96" height="64" rx="6" fill="#eef4fb" stroke="#2b5d8a"/>
+<text x="58.0" y="51.0" text-anchor="middle">1 Approach broker;</text>
+<text x="58.0" y="64.0" text-anchor="middle">sign broker-client</text>
+<text x="58.0" y="77.0" text-anchor="middle">agreement and</text>
+<text x="58.0" y="90.0" text-anchor="middle">registration form</text>
+<rect x="111" y="35" width="96" height="64" rx="6" fill="#eef4fb" stroke="#2b5d8a"/>
+<text x="159.0" y="51.0" text-anchor="middle">2 Open demat (BO)</text>
+<text x="159.0" y="64.0" text-anchor="middle">account with a DP</text>
+<text x="159.0" y="77.0" text-anchor="middle">and a bank</text>
+<text x="159.0" y="90.0" text-anchor="middle">account</text>
+<rect x="212" y="35" width="96" height="64" rx="6" fill="#eef4fb" stroke="#2b5d8a"/>
+<text x="260.0" y="51.0" text-anchor="middle">3 Place buy or</text>
+<text x="260.0" y="64.0" text-anchor="middle">sell order; get</text>
+<text x="260.0" y="77.0" text-anchor="middle">order confirmation</text>
+<text x="260.0" y="90.0" text-anchor="middle">slip</text>
+<rect x="313" y="35" width="96" height="64" rx="6" fill="#eef4fb" stroke="#2b5d8a"/>
+<text x="361.0" y="51.0" text-anchor="middle">4 Broker goes</text>
+<text x="361.0" y="64.0" text-anchor="middle">online; order</text>
+<text x="361.0" y="77.0" text-anchor="middle">matched at best</text>
+<text x="361.0" y="90.0" text-anchor="middle">available price</text>
+<rect x="414" y="35" width="96" height="64" rx="6" fill="#eef4fb" stroke="#2b5d8a"/>
+<text x="462.0" y="51.0" text-anchor="middle">5 Trade executed</text>
+<text x="462.0" y="64.0" text-anchor="middle">electronically;</text>
+<text x="462.0" y="77.0" text-anchor="middle">trade confirmation</text>
+<text x="462.0" y="90.0" text-anchor="middle">slip issued</text>
+<rect x="10" y="150" width="96" height="64" rx="6" fill="#eef4fb" stroke="#2b5d8a"/>
+<text x="58.0" y="166.0" text-anchor="middle">10 Shares credited</text>
+<text x="58.0" y="179.0" text-anchor="middle">to buyer's demat</text>
+<text x="58.0" y="192.0" text-anchor="middle">account; seller</text>
+<text x="58.0" y="205.0" text-anchor="middle">gets payment</text>
+<rect x="111" y="150" width="96" height="64" rx="6" fill="#eef4fb" stroke="#2b5d8a"/>
+<text x="159.0" y="166.0" text-anchor="middle">9 Pay-out day:</text>
+<text x="159.0" y="179.0" text-anchor="middle">exchange pays</text>
+<text x="159.0" y="192.0" text-anchor="middle">broker, who pays</text>
+<text x="159.0" y="205.0" text-anchor="middle">client in 24 hrs</text>
+<rect x="212" y="150" width="96" height="64" rx="6" fill="#eef4fb" stroke="#2b5d8a"/>
+<text x="260.0" y="166.0" text-anchor="middle">8 Settlement:</text>
+<text x="260.0" y="179.0" text-anchor="middle">book: T+2 rolling</text>
+<text x="260.0" y="192.0" text-anchor="middle">(1 April 2003);</text>
+<text x="260.0" y="205.0" text-anchor="middle">now T+1</text>
+<rect x="313" y="150" width="96" height="64" rx="6" fill="#eef4fb" stroke="#2b5d8a"/>
+<text x="361.0" y="166.0" text-anchor="middle">7 Pay-in day:</text>
+<text x="361.0" y="179.0" text-anchor="middle">investor pays</text>
+<text x="361.0" y="192.0" text-anchor="middle">cash or delivers</text>
+<text x="361.0" y="205.0" text-anchor="middle">shares</text>
+<rect x="414" y="150" width="96" height="64" rx="6" fill="#eef4fb" stroke="#2b5d8a"/>
+<text x="462.0" y="166.0" text-anchor="middle">6 Contract note</text>
+<text x="462.0" y="179.0" text-anchor="middle">issued within</text>
+<text x="462.0" y="192.0" text-anchor="middle">24 hours of</text>
+<text x="462.0" y="205.0" text-anchor="middle">the trade</text>
+</g>
+<line x1="106" y1="67" x2="110" y2="67" stroke="#333" stroke-width="1.3" marker-end="url(#arr)"/>
+<line x1="207" y1="67" x2="211" y2="67" stroke="#333" stroke-width="1.3" marker-end="url(#arr)"/>
+<line x1="308" y1="67" x2="312" y2="67" stroke="#333" stroke-width="1.3" marker-end="url(#arr)"/>
+<line x1="409" y1="67" x2="413" y2="67" stroke="#333" stroke-width="1.3" marker-end="url(#arr)"/>
+<line x1="462.0" y1="99" x2="462.0" y2="148" stroke="#333" stroke-width="1.3" marker-end="url(#arr)"/>
+<line x1="414" y1="182" x2="410" y2="182" stroke="#333" stroke-width="1.3" marker-end="url(#arr)"/>
+<line x1="313" y1="182" x2="309" y2="182" stroke="#333" stroke-width="1.3" marker-end="url(#arr)"/>
+<line x1="212" y1="182" x2="208" y2="182" stroke="#333" stroke-width="1.3" marker-end="url(#arr)"/>
+<line x1="111" y1="182" x2="107" y2="182" stroke="#333" stroke-width="1.3" marker-end="url(#arr)"/>
+<text x="260" y="234" text-anchor="middle" fill="#555">T = trade day. Book: T+2 rolling settlement (from 1 April 2003).</text>
+<text x="260" y="248" text-anchor="middle" fill="#555">Current SEBI rule: T+1 for all listed shares from 27 January 2023.</text>
+</svg>

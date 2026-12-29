@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#fff"/>
+<defs>
+<marker id="e" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#c0392b"/></marker>
+<marker id="s" markerWidth="8" markerHeight="8" refX="1" refY="4" orient="auto"><path d="M8,0 L0,4 L8,8 Z" fill="#c0392b"/></marker>
+</defs>
+<g stroke="#333">
+<line x1="260" y1="28" x2="210" y2="62"/><line x1="210" y1="62" x2="180" y2="96"/>
+<line x1="180" y1="96" x2="150" y2="130"/><line x1="150" y1="130" x2="120" y2="164"/>
+<line x1="120" y1="164" x2="90" y2="198"/>
+<line x1="260" y1="28" x2="310" y2="62"/><line x1="310" y1="62" x2="340" y2="96"/>
+<line x1="340" y1="96" x2="370" y2="130"/><line x1="370" y1="130" x2="400" y2="164"/>
+<line x1="400" y1="164" x2="430" y2="198"/>
+</g>
+<g fill="#cfe2f3" stroke="#333">
+<circle cx="260" cy="28" r="13" fill="#e6d7f0"/>
+<circle cx="210" cy="62" r="12"/><circle cx="180" cy="96" r="12"/><circle cx="150" cy="130" r="12"/>
+<circle cx="120" cy="164" r="12"/><circle cx="90" cy="198" r="12"/>
+<circle cx="310" cy="62" r="12"/><circle cx="340" cy="96" r="12"/><circle cx="370" cy="130" r="12"/>
+<circle cx="400" cy="164" r="12"/><circle cx="430" cy="198" r="12"/>
+</g>
+<g text-anchor="middle" font-weight="bold">
+<text x="260" y="32">A</text>
+<text x="210" y="66">B</text><text x="180" y="100">C</text><text x="150" y="134">D</text>
+<text x="120" y="168">E</text><text x="90" y="202">F</text>
+<text x="310" y="66">L</text><text x="340" y="100">M</text><text x="370" y="134">N</text>
+<text x="400" y="168">O</text><text x="430" y="202">P</text>
+</g>
+<line x1="106" y1="198" x2="414" y2="198" stroke="#c0392b" stroke-width="1.5" stroke-dasharray="5,3" marker-start="url(#s)" marker-end="url(#e)"/>
+<text x="260" y="192" text-anchor="middle" fill="#c0392b" font-weight="bold">Gang plank</text>
+<text x="260" y="216" text-anchor="middle">F and P (same level) talk directly in an emergency,</text>
+<text x="260" y="228" text-anchor="middle">with the consent of their superiors, and inform them later</text>
+<text x="260" y="248" text-anchor="middle" font-size="9">Normal scalar chain route: F, E, D, C, B, A, L, M, N, O, P (up one side, down the other)</text>
+<text x="10" y="40">Scalar chain:</text>
+<text x="10" y="52">chain of authority</text>
+<text x="10" y="64">from top to bottom</text>
+</svg>

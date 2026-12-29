@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#fff"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#333"/></marker></defs>
+
+<text x="260" y="18" text-anchor="middle" font-size="12" font-weight="bold">The staffing process (8 steps)</text>
+<rect x="5" y="30" width="114" height="88" rx="5" fill="#eef3fb" stroke="#4a6fa5"/>
+<text x="62" y="46" text-anchor="middle" font-weight="bold">1. Estimating</text>
+<text x="62" y="59" text-anchor="middle" font-weight="bold">manpower needs</text>
+<text x="62" y="76" text-anchor="middle" font-size="9">workload vs</text>
+<text x="62" y="88" text-anchor="middle" font-size="9">workforce analysis</text>
+<rect x="137" y="30" width="114" height="88" rx="5" fill="#eef3fb" stroke="#4a6fa5"/>
+<text x="194" y="46" text-anchor="middle" font-weight="bold">2. Recruitment</text>
+<text x="194" y="65" text-anchor="middle" font-size="9">search for and</text>
+<text x="194" y="77" text-anchor="middle" font-size="9">attract candidates</text>
+<text x="194" y="89" text-anchor="middle" font-size="9">(build a pool)</text>
+<rect x="269" y="30" width="114" height="88" rx="5" fill="#eef3fb" stroke="#4a6fa5"/>
+<text x="326" y="46" text-anchor="middle" font-weight="bold">3. Selection</text>
+<text x="326" y="65" text-anchor="middle" font-size="9">choose the best</text>
+<text x="326" y="77" text-anchor="middle" font-size="9">through tests and</text>
+<text x="326" y="89" text-anchor="middle" font-size="9">interviews</text>
+<rect x="401" y="30" width="114" height="88" rx="5" fill="#eef3fb" stroke="#4a6fa5"/>
+<text x="458" y="46" text-anchor="middle" font-weight="bold">4. Placement and</text>
+<text x="458" y="59" text-anchor="middle" font-weight="bold">orientation</text>
+<text x="458" y="76" text-anchor="middle" font-size="9">put in the job;</text>
+<text x="458" y="88" text-anchor="middle" font-size="9">introduce rules,</text>
+<text x="458" y="100" text-anchor="middle" font-size="9">people, workplace</text>
+<line x1="119" y1="74" x2="135" y2="74" stroke="#333" marker-end="url(#a)"/>
+<line x1="251" y1="74" x2="267" y2="74" stroke="#333" marker-end="url(#a)"/>
+<line x1="383" y1="74" x2="399" y2="74" stroke="#333" marker-end="url(#a)"/>
+<rect x="5" y="150" width="114" height="88" rx="5" fill="#fff7e6" stroke="#c98a1b"/>
+<text x="62" y="166" text-anchor="middle" font-weight="bold">5. Training and</text>
+<text x="62" y="179" text-anchor="middle" font-weight="bold">development</text>
+<text x="62" y="196" text-anchor="middle" font-size="9">build skills and</text>
+<text x="62" y="208" text-anchor="middle" font-size="9">career growth</text>
+<rect x="137" y="150" width="114" height="88" rx="5" fill="#fff7e6" stroke="#c98a1b"/>
+<text x="194" y="166" text-anchor="middle" font-weight="bold">6. Performance</text>
+<text x="194" y="179" text-anchor="middle" font-weight="bold">appraisal</text>
+<text x="194" y="196" text-anchor="middle" font-size="9">compare work with</text>
+<text x="194" y="208" text-anchor="middle" font-size="9">set standards;</text>
+<text x="194" y="220" text-anchor="middle" font-size="9">give feedback</text>
+<rect x="269" y="150" width="114" height="88" rx="5" fill="#fff7e6" stroke="#c98a1b"/>
+<text x="326" y="166" text-anchor="middle" font-weight="bold">7. Promotion and</text>
+<text x="326" y="179" text-anchor="middle" font-weight="bold">career planning</text>
+<text x="326" y="196" text-anchor="middle" font-size="9">higher post, pay</text>
+<text x="326" y="208" text-anchor="middle" font-size="9">and responsibility</text>
+<rect x="401" y="150" width="114" height="88" rx="5" fill="#fff7e6" stroke="#c98a1b"/>
+<text x="458" y="166" text-anchor="middle" font-weight="bold">8. Compensation</text>
+<text x="458" y="185" text-anchor="middle" font-size="9">direct: wages, bonus</text>
+<text x="458" y="197" text-anchor="middle" font-size="9">indirect: insurance,</text>
+<text x="458" y="209" text-anchor="middle" font-size="9">paid vacations</text>
+<line x1="119" y1="194" x2="135" y2="194" stroke="#333" marker-end="url(#a)"/>
+<line x1="251" y1="194" x2="267" y2="194" stroke="#333" marker-end="url(#a)"/>
+<line x1="383" y1="194" x2="399" y2="194" stroke="#333" marker-end="url(#a)"/>
+<path d="M458,118 L458,134 L62,134 L62,147" fill="none" stroke="#333" marker-end="url(#a)"/>
+<text x="260" y="254" text-anchor="middle" font-size="9">Recruitment, selection and training are the three core aspects of staffing.</text>
+</svg>

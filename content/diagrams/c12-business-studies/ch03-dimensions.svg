@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<text x="260" y="18" text-anchor="middle" font-size="12" font-weight="bold">Business environment: specific and general forces</text>
+<text x="75" y="36" text-anchor="middle" font-weight="bold" fill="#1a5276">Specific forces (direct)</text>
+<text x="445" y="36" text-anchor="middle" font-weight="bold" fill="#7d3c98">General forces (indirect)</text>
+<g fill="#d6eaf8" stroke="#1a5276">
+<rect x="20" y="50" width="110" height="26" rx="4"/>
+<rect x="20" y="88" width="110" height="26" rx="4"/>
+<rect x="20" y="126" width="110" height="26" rx="4"/>
+<rect x="20" y="164" width="110" height="26" rx="4"/>
+</g>
+<g text-anchor="middle">
+<text x="75" y="67">Customers</text>
+<text x="75" y="105">Competitors</text>
+<text x="75" y="143">Suppliers</text>
+<text x="75" y="181">Investors</text>
+</g>
+<g fill="#ebdef0" stroke="#7d3c98">
+<rect x="390" y="44" width="110" height="26" rx="4"/>
+<rect x="390" y="78" width="110" height="26" rx="4"/>
+<rect x="390" y="112" width="110" height="26" rx="4"/>
+<rect x="390" y="146" width="110" height="26" rx="4"/>
+<rect x="390" y="180" width="110" height="26" rx="4"/>
+</g>
+<g text-anchor="middle">
+<text x="445" y="61">Economic</text>
+<text x="445" y="95">Social</text>
+<text x="445" y="129">Technological</text>
+<text x="445" y="163">Political</text>
+<text x="445" y="197">Legal</text>
+</g>
+<rect x="200" y="102" width="120" height="46" rx="6" fill="#fdebd0" stroke="#b9770e" stroke-width="1.5"/>
+<text x="260" y="122" text-anchor="middle" font-weight="bold" font-size="11">Business firm</text>
+<text x="260" y="138" text-anchor="middle">(its performance)</text>
+<g stroke="#333" fill="none" marker-end="url(#a)">
+<line x1="130" y1="63" x2="198" y2="112"/>
+<line x1="130" y1="101" x2="198" y2="120"/>
+<line x1="130" y1="139" x2="198" y2="130"/>
+<line x1="130" y1="177" x2="198" y2="140"/>
+</g>
+<g stroke="#333" fill="none" stroke-dasharray="4,3" marker-end="url(#a)">
+<line x1="390" y1="57" x2="322" y2="110"/>
+<line x1="390" y1="91" x2="322" y2="118"/>
+<line x1="390" y1="125" x2="322" y2="125"/>
+<line x1="390" y1="159" x2="322" y2="132"/>
+<line x1="390" y1="193" x2="322" y2="140"/>
+</g>
+<text x="260" y="228" text-anchor="middle">Solid arrows: direct effect on one firm. Dashed arrows: indirect effect on all firms.</text>
+<text x="260" y="244" text-anchor="middle">The firm cannot control these forces; it must scan them and adapt.</text>
+</svg>

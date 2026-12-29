@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<text x="260" y="16" text-anchor="middle" font-size="12" font-weight="bold">Demonetisation: features and impact</text>
+<rect x="40" y="24" width="440" height="26" rx="5" fill="#fdebd0" stroke="#b9770e"/>
+<text x="260" y="41" text-anchor="middle">8 November 2016: old ₹500 and ₹1,000 notes cease to be legal tender</text>
+<g stroke="#333" fill="none" marker-end="url(#a)">
+<line x1="200" y1="50" x2="135" y2="68"/>
+<line x1="320" y1="50" x2="385" y2="68"/>
+</g>
+<text x="135" y="80" text-anchor="middle" font-weight="bold" fill="#1a5276">Features</text>
+<text x="385" y="80" text-anchor="middle" font-weight="bold" fill="#1e8449">Impact (NCERT table)</text>
+<g fill="#d6eaf8" stroke="#1a5276">
+<rect x="20" y="88" width="230" height="30" rx="4"/>
+<rect x="20" y="124" width="230" height="30" rx="4"/>
+<rect x="20" y="160" width="230" height="30" rx="4"/>
+<rect x="20" y="196" width="230" height="30" rx="4"/>
+</g>
+<g text-anchor="middle">
+<text x="135" y="107">1. Tax administration measure</text>
+<text x="135" y="143">2. No tolerance of tax evasion</text>
+<text x="135" y="179">3. Savings into formal financial system</text>
+<text x="135" y="215">4. Cash-lite (less-cash) economy</text>
+</g>
+<rect x="270" y="88" width="230" height="138" rx="4" fill="#d5f5e3" stroke="#1e8449"/>
+<g>
+<text x="282" y="106">• Cash use down; deposits, savings up</text>
+<text x="282" y="127">• Private wealth declined</text>
+<text x="282" y="148">• Public sector wealth: no effect</text>
+<text x="282" y="169">• Digital transactions rose</text>
+<text x="282" y="190">• Real-estate prices declined</text>
+<text x="282" y="211">• Income tax collection rose</text>
+</g>
+<text x="260" y="248" text-anchor="middle">Aim: curb black money, corruption and counterfeit notes</text>
+</svg>

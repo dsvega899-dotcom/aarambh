@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#fff"/>
+<text x="260" y="18" text-anchor="middle" font-size="13" font-weight="bold">Maslow's Need Hierarchy</text>
+<rect x="100" y="28" width="140" height="40" fill="#d9ecd0" stroke="#4a7"/>
+<text x="170" y="52" text-anchor="middle" font-size="11" font-weight="bold">5. Self-actualisation</text>
+<rect x="80" y="70" width="180" height="40" fill="#e3effc" stroke="#36a"/>
+<text x="170" y="94" text-anchor="middle" font-size="11" font-weight="bold">4. Esteem needs</text>
+<rect x="60" y="112" width="220" height="40" fill="#efe3f7" stroke="#85a"/>
+<text x="170" y="136" text-anchor="middle" font-size="11" font-weight="bold">3. Affiliation / belonging</text>
+<rect x="40" y="154" width="260" height="40" fill="#fff1d6" stroke="#b80"/>
+<text x="170" y="178" text-anchor="middle" font-size="11" font-weight="bold">2. Safety / security needs</text>
+<rect x="20" y="196" width="300" height="40" fill="#fde2e2" stroke="#b33"/>
+<text x="170" y="220" text-anchor="middle" font-size="11" font-weight="bold">1. Basic physiological needs</text>
+<g font-size="10" fill="#333">
+<text x="335" y="52">Growth, self-fulfilment</text>
+<text x="335" y="94">Status, recognition, respect</text>
+<text x="335" y="136">Friendship, acceptance</text>
+<text x="335" y="178">Job security, pension</text>
+<text x="335" y="220">Food, shelter; basic salary</text>
+</g>
+<text x="260" y="253" text-anchor="middle" font-size="10" fill="#444">A satisfied need stops motivating; the next higher need then motivates.</text>
+</svg>

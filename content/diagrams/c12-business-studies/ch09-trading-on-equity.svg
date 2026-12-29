@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#fff"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<text x="260" y="18" text-anchor="middle" font-size="12" font-weight="bold">Trading on equity: same debt levels, opposite results (NCERT Examples I and II)</text>
+<text x="140" y="40" text-anchor="middle" font-weight="bold">Company X: EBIT Rs 4,00,000</text>
+<text x="140" y="54" text-anchor="middle">RoI 13.33% is more than 10% interest</text>
+<line x1="40" y1="210" x2="245" y2="210" stroke="#333"/>
+<rect x="55" y="143.3" width="40" height="66.7" fill="#3a7d44"/>
+<text x="75" y="139.3" text-anchor="middle">EPS 0.93</text>
+<text x="75" y="223" text-anchor="middle">Debt Nil</text>
+<rect x="120" y="135.0" width="40" height="75.0" fill="#3a7d44"/>
+<text x="140" y="131.0" text-anchor="middle">EPS 1.05</text>
+<text x="140" y="223" text-anchor="middle">Debt 10 lakh</text>
+<rect x="185" y="110.0" width="40" height="100.0" fill="#3a7d44"/>
+<text x="205" y="106.0" text-anchor="middle">EPS 1.40</text>
+<text x="205" y="223" text-anchor="middle">Debt 20 lakh</text>
+<text x="140" y="243" text-anchor="middle" font-weight="bold">EPS rises: favourable</text>
+<text x="390" y="40" text-anchor="middle" font-weight="bold">Company Y: EBIT Rs 2,00,000</text>
+<text x="390" y="54" text-anchor="middle">RoI 6.67% is less than 10% interest</text>
+<line x1="290" y1="210" x2="495" y2="210" stroke="#333"/>
+<rect x="305" y="176.7" width="40" height="33.3" fill="#b03a2e"/>
+<text x="325" y="172.7" text-anchor="middle">EPS 0.47</text>
+<text x="325" y="223" text-anchor="middle">Debt Nil</text>
+<rect x="370" y="185.0" width="40" height="25.0" fill="#b03a2e"/>
+<text x="390" y="181.0" text-anchor="middle">EPS 0.35</text>
+<text x="390" y="223" text-anchor="middle">Debt 10 lakh</text>
+<text x="455" y="206.0" text-anchor="middle">EPS Nil</text>
+<text x="455" y="223" text-anchor="middle">Debt 20 lakh</text>
+<text x="390" y="243" text-anchor="middle" font-weight="bold">EPS falls: unfavourable</text>
+<line x1="260" y1="32" x2="260" y2="245" stroke="#ccc"/>
+</svg>

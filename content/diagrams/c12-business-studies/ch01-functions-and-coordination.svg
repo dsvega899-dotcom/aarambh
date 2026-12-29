@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#fff"/>
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#333"/></marker></defs>
+<rect x="190" y="8" width="140" height="40" rx="5" fill="#cfe2f3" stroke="#333"/>
+<text x="260" y="24" text-anchor="middle" font-weight="bold">Planning</text>
+<text x="260" y="39" text-anchor="middle">decide in advance</text>
+<rect x="360" y="70" width="140" height="40" rx="5" fill="#d9ead3" stroke="#333"/>
+<text x="430" y="86" text-anchor="middle" font-weight="bold">Organising</text>
+<text x="430" y="101" text-anchor="middle">group tasks, resources</text>
+<rect x="330" y="195" width="140" height="40" rx="5" fill="#fff2cc" stroke="#333"/>
+<text x="400" y="211" text-anchor="middle" font-weight="bold">Staffing</text>
+<text x="400" y="226" text-anchor="middle">right person, right job</text>
+<rect x="50" y="195" width="140" height="40" rx="5" fill="#f4cccc" stroke="#333"/>
+<text x="120" y="211" text-anchor="middle" font-weight="bold">Directing</text>
+<text x="120" y="226" text-anchor="middle">lead and motivate</text>
+<rect x="20" y="70" width="140" height="40" rx="5" fill="#e6d7f0" stroke="#333"/>
+<text x="90" y="86" text-anchor="middle" font-weight="bold">Controlling</text>
+<text x="90" y="101" text-anchor="middle">compare and correct</text>
+<circle cx="260" cy="135" r="52" fill="#fdebd0" stroke="#333"/>
+<text x="260" y="125" text-anchor="middle" font-weight="bold">Coordination</text>
+<text x="260" y="140" text-anchor="middle">the essence that</text>
+<text x="260" y="153" text-anchor="middle">binds all functions</text>
+<line x1="330" y1="30" x2="398" y2="68" stroke="#333" stroke-width="1.3" marker-end="url(#ar)"/>
+<line x1="428" y1="110" x2="410" y2="193" stroke="#333" stroke-width="1.3" marker-end="url(#ar)"/>
+<line x1="330" y1="215" x2="192" y2="215" stroke="#333" stroke-width="1.3" marker-end="url(#ar)"/>
+<line x1="112" y1="195" x2="94" y2="112" stroke="#333" stroke-width="1.3" marker-end="url(#ar)"/>
+<line x1="122" y1="70" x2="188" y2="30" stroke="#333" stroke-width="1.3" marker-end="url(#ar)"/>
+<text x="260" y="253" text-anchor="middle" font-size="9">The five functions are interrelated and repeat; coordination runs through all of them.</text>
+</svg>
