@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 320" font-family="Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="264" y1="30" x2="264" y2="310" stroke="#cccccc" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="130" y="18" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#1a202c">Anatropous ovule (L.S., schematic)</text>
+<rect x="5" y="296" width="60" height="12" fill="#d9f2d9" stroke="#2f855a" stroke-width="1"/>
+<path d="M30,298 Q45,250 82,235" fill="none" stroke="#68a868" stroke-width="9" stroke-linecap="round"/>
+<ellipse cx="125" cy="160" rx="62" ry="105" fill="#f6e7c8" stroke="#8a6d3b" stroke-width="1.5"/>
+<ellipse cx="125" cy="160" rx="50" ry="92" fill="#fbf1dc" stroke="#8a6d3b" stroke-width="1.2"/>
+<ellipse cx="125" cy="160" rx="38" ry="78" fill="#eaf5e1" stroke="#5a8a3a" stroke-width="1.2"/>
+<rect x="117" y="240" width="16" height="28" fill="#ffffff"/>
+<ellipse cx="125" cy="190" rx="15" ry="34" fill="#fdecef" stroke="#b83280" stroke-width="1.5"/>
+<circle cx="82" cy="235" r="3" fill="#1a202c"/>
+<g font-size="10" fill="#1a202c">
+<line x1="128" y1="57" x2="197" y2="59" stroke="#555555" stroke-width="0.8"/>
+<text x="200" y="62">Chalaza</text>
+<line x1="175" y1="115" x2="197" y2="113" stroke="#555555" stroke-width="0.8"/>
+<text x="200" y="110">Outer</text>
+<text x="200" y="122">integument</text>
+<line x1="169" y1="156" x2="197" y2="153" stroke="#555555" stroke-width="0.8"/>
+<text x="200" y="151">Inner</text>
+<text x="200" y="163">integument</text>
+<line x1="138" y1="192" x2="197" y2="198" stroke="#555555" stroke-width="0.8"/>
+<text x="200" y="196">Embryo</text>
+<text x="200" y="208">sac</text>
+<text x="125" y="283" text-anchor="middle">Micropyle</text>
+<line x1="58" y1="147" x2="95" y2="150" stroke="#555555" stroke-width="0.8"/>
+<text x="56" y="150" text-anchor="end">Nucellus</text>
+<line x1="54" y1="226" x2="79" y2="233" stroke="#555555" stroke-width="0.8"/>
+<text x="52" y="228" text-anchor="end">Hilum</text>
+<text x="2" y="264">Funicle</text>
+<text x="70" y="307">Placenta</text>
+</g>
+<text x="392" y="18" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#1a202c">Mature embryo sac (7 cells, 8 nuclei)</text>
+<text x="392" y="44" font-size="9.5" font-style="italic" text-anchor="middle" fill="#333333">chalazal end</text>
+<ellipse cx="392" cy="168" rx="58" ry="115" fill="#fdecef" stroke="#b83280" stroke-width="1.5"/>
+<circle cx="374" cy="84" r="11" fill="#f8d4e0" stroke="#b83280" stroke-width="1"/>
+<circle cx="392" cy="74" r="11" fill="#f8d4e0" stroke="#b83280" stroke-width="1"/>
+<circle cx="410" cy="84" r="11" fill="#f8d4e0" stroke="#b83280" stroke-width="1"/>
+<circle cx="374" cy="84" r="3" fill="#702459"/>
+<circle cx="392" cy="74" r="3" fill="#702459"/>
+<circle cx="410" cy="84" r="3" fill="#702459"/>
+<circle cx="382" cy="168" r="6" fill="#d53f8c" stroke="#702459" stroke-width="1"/>
+<circle cx="402" cy="168" r="6" fill="#d53f8c" stroke="#702459" stroke-width="1"/>
+<ellipse cx="392" cy="216" rx="13" ry="15" fill="#fbb6ce" stroke="#702459" stroke-width="1"/>
+<circle cx="392" cy="214" r="4" fill="#702459"/>
+<ellipse cx="377" cy="250" rx="11" ry="17" fill="#f8d4e0" stroke="#702459" stroke-width="1"/>
+<ellipse cx="407" cy="250" rx="11" ry="17" fill="#f8d4e0" stroke="#702459" stroke-width="1"/>
+<circle cx="377" cy="246" r="3" fill="#702459"/>
+<circle cx="407" cy="246" r="3" fill="#702459"/>
+<g stroke="#1a202c" stroke-width="1.2">
+<line x1="374" y1="260" x2="374" y2="266"/><line x1="377" y1="261" x2="377" y2="267"/><line x1="380" y1="260" x2="380" y2="266"/>
+<line x1="404" y1="260" x2="404" y2="266"/><line x1="407" y1="261" x2="407" y2="267"/><line x1="410" y1="260" x2="410" y2="266"/>
+</g>
+<g font-size="9.5" fill="#1a202c">
+<line x1="421" y1="82" x2="455" y2="80" stroke="#555555" stroke-width="0.8"/>
+<text x="458" y="78">3 antipodal</text>
+<text x="458" y="90">cells</text>
+<line x1="428" y1="132" x2="455" y2="130" stroke="#555555" stroke-width="0.8"/>
+<text x="458" y="128">Central</text>
+<text x="458" y="140">cell</text>
+<line x1="408" y1="168" x2="455" y2="168" stroke="#555555" stroke-width="0.8"/>
+<text x="458" y="166">2 polar</text>
+<text x="458" y="178">nuclei</text>
+<line x1="405" y1="214" x2="455" y2="212" stroke="#555555" stroke-width="0.8"/>
+<text x="458" y="215">Egg cell</text>
+<line x1="411" y1="265" x2="455" y2="262" stroke="#555555" stroke-width="0.8"/>
+<text x="458" y="260">Filiform</text>
+<text x="458" y="272">apparatus</text>
+<path d="M336,201 L332,201 L332,268 L336,268" fill="none" stroke="#555555" stroke-width="1"/>
+<text x="328" y="228" text-anchor="end">Egg</text>
+<text x="328" y="240" text-anchor="end">apparatus</text>
+<line x1="330" y1="286" x2="369" y2="262" stroke="#555555" stroke-width="0.8"/>
+<text x="328" y="292" text-anchor="end">2 synergids</text>
+</g>
+<text x="392" y="300" font-size="9.5" font-style="italic" text-anchor="middle" fill="#333333">micropylar end</text>
+</svg>
