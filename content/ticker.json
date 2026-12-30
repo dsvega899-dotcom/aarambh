@@ -61,7 +61,7 @@
  },
  {
   "kind": "news",
-  "text": "JEE Main 2027 Session 1 on 20–24 and 28 January · exam city slip due on 30 December on the NTA JEE Main site",
+  "text": "JEE Main 2027 Session 1 (20–24 and 28 January): exam city slip is out on the NTA JEE Main site · check your exam city now",
   "url": "https://jeemain.nta.nic.in/",
   "until": "2027-01-20"
  },
@@ -70,6 +70,12 @@
   "text": "CBSE Class 9 and 11 registration is open · schools register students by 1 February 2027 (fee ₹320) · check your details with your school",
   "url": "https://www.cbse.gov.in/",
   "until": "2027-01-28"
+ },
+ {
+  "kind": "news",
+  "text": "CUET PG 2027 applications are open on the NTA site · apply by 11 January 2027 · exam from 2 March 2027",
+  "url": "https://nta.ac.in/",
+  "until": "2027-01-11"
  },
  {
   "kind": "soon",

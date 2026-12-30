@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-31",
+  "title": "Mixed GS: Medieval History, Polity, Environment, Science, IR",
+  "questions": [
+    {"q": "The Qutb Minar in Delhi was begun by Qutb-ud-din Aibak. Which Delhi Sultan completed it?",
+     "options": ["Balban", "Iltutmish", "Alauddin Khalji", "Muhammad bin Tughlaq"],
+     "answer": 1, "subject": "medieval-history",
+     "explain": "Qutb-ud-din Aibak began the Qutb Minar and his successor Iltutmish completed it. Later, Firoz Shah Tughlaq repaired the upper storeys after lightning damage."},
+    {"q": "Under which Article of the Constitution can the President proclaim a National Emergency?",
+     "options": ["Article 356", "Article 360", "Article 352", "Article 368"],
+     "answer": 2, "subject": "polity",
+     "explain": "Article 352 covers National Emergency (war, external aggression or armed rebellion). Article 356 is President's Rule in a state, Article 360 is Financial Emergency and Article 368 is amendment of the Constitution."},
+    {"q": "Which gas makes up the largest share (about 78%) of the Earth's atmosphere by volume?",
+     "options": ["Oxygen", "Nitrogen", "Argon", "Carbon dioxide"],
+     "answer": 1, "subject": "environment-ecology",
+     "explain": "Dry air is about 78% nitrogen, 21% oxygen and nearly 1% argon; carbon dioxide is only about 0.04%."},
+    {"q": "What is the pH of pure water at 25 °C?",
+     "options": ["0", "5", "7", "14"],
+     "answer": 2, "subject": "c10-science",
+     "explain": "Pure water is neutral, with pH 7 at 25 °C. A pH below 7 is acidic and above 7 is basic (alkaline)."},
+    {"q": "In which year did the United Nations come into existence, when its Charter came into force on 24 October?",
+     "options": ["1919", "1939", "1945", "1948"],
+     "answer": 2, "subject": "international-relations",
+     "explain": "The UN Charter was signed at San Francisco in June 1945 and came into force on 24 October 1945, now celebrated as UN Day. 1919 saw the League of Nations created by the Treaty of Versailles."}
+  ]
+}
