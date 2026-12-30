@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#ffffff"/>
+<text x="260" y="15" text-anchor="middle" font-size="12" font-weight="bold" fill="#222222">Divisions of a fashion retail organisation</text>
+<rect x="110" y="24" width="300" height="38" rx="4" fill="#fdebd0" stroke="#b9770e"/>
+<text x="260" y="39" text-anchor="middle" font-weight="bold" fill="#222222">Fashion retail organisation</text>
+<text x="260" y="54" text-anchor="middle" fill="#333333">varies with goods, firm size, customers</text>
+<line x1="260" y1="62" x2="260" y2="75" stroke="#555555"/>
+<line x1="54" y1="75" x2="466" y2="75" stroke="#555555"/>
+<line x1="54" y1="75" x2="54" y2="88" stroke="#555555"/>
+<line x1="157" y1="75" x2="157" y2="88" stroke="#555555"/>
+<line x1="260" y1="75" x2="260" y2="88" stroke="#555555"/>
+<line x1="363" y1="75" x2="363" y2="88" stroke="#555555"/>
+<line x1="466" y1="75" x2="466" y2="88" stroke="#555555"/>
+<rect x="6" y="88" width="96" height="162" rx="4" fill="#eaf2f8" stroke="#2e86c1"/>
+<rect x="109" y="88" width="96" height="162" rx="4" fill="#eafaf1" stroke="#28b463"/>
+<rect x="212" y="88" width="96" height="162" rx="4" fill="#fef9e7" stroke="#d4ac0d"/>
+<rect x="315" y="88" width="96" height="162" rx="4" fill="#f4ecf7" stroke="#8e44ad"/>
+<rect x="418" y="88" width="96" height="162" rx="4" fill="#f2f3f4" stroke="#717d7e"/>
+<text x="54" y="104" text-anchor="middle" font-weight="bold" fill="#222222">Merchandising</text>
+<text x="54" y="136" text-anchor="middle" fill="#333333">Buying</text>
+<text x="54" y="149" text-anchor="middle" fill="#333333">Planning and</text>
+<text x="54" y="162" text-anchor="middle" fill="#333333">control of stock</text>
+<text x="54" y="175" text-anchor="middle" fill="#333333">Selling</text>
+<text x="54" y="188" text-anchor="middle" fill="#333333">Fashion</text>
+<text x="54" y="201" text-anchor="middle" fill="#333333">coordination</text>
+<text x="157" y="104" text-anchor="middle" font-weight="bold" fill="#222222">Sales and</text>
+<text x="157" y="116" text-anchor="middle" font-weight="bold" fill="#222222">promotion</text>
+<text x="157" y="136" text-anchor="middle" fill="#333333">Advertising</text>
+<text x="157" y="149" text-anchor="middle" fill="#333333">Visual</text>
+<text x="157" y="162" text-anchor="middle" fill="#333333">merchandising</text>
+<text x="157" y="175" text-anchor="middle" fill="#333333">Special events</text>
+<text x="157" y="188" text-anchor="middle" fill="#333333">Publicity and</text>
+<text x="157" y="201" text-anchor="middle" fill="#333333">public relations</text>
+<text x="260" y="104" text-anchor="middle" font-weight="bold" fill="#222222">Finance and</text>
+<text x="260" y="116" text-anchor="middle" font-weight="bold" fill="#222222">control</text>
+<text x="260" y="136" text-anchor="middle" fill="#333333">Credit</text>
+<text x="260" y="149" text-anchor="middle" fill="#333333">Accounts payable</text>
+<text x="260" y="162" text-anchor="middle" fill="#333333">Inventory</text>
+<text x="260" y="175" text-anchor="middle" fill="#333333">control</text>
+<text x="363" y="104" text-anchor="middle" font-weight="bold" fill="#222222">Operations</text>
+<text x="363" y="136" text-anchor="middle" fill="#333333">Maintenance</text>
+<text x="363" y="149" text-anchor="middle" fill="#333333">Facilities</text>
+<text x="363" y="162" text-anchor="middle" fill="#333333">Merchandise</text>
+<text x="363" y="175" text-anchor="middle" fill="#333333">protection</text>
+<text x="363" y="188" text-anchor="middle" fill="#333333">Customer service</text>
+<text x="363" y="201" text-anchor="middle" fill="#333333">Receiving and</text>
+<text x="363" y="214" text-anchor="middle" fill="#333333">marking goods</text>
+<text x="466" y="104" text-anchor="middle" font-weight="bold" fill="#222222">Personnel and</text>
+<text x="466" y="116" text-anchor="middle" font-weight="bold" fill="#222222">branch stores</text>
+<text x="466" y="136" text-anchor="middle" fill="#333333">A separate</text>
+<text x="466" y="149" text-anchor="middle" fill="#333333">division only in</text>
+<text x="466" y="162" text-anchor="middle" fill="#333333">very large</text>
+<text x="466" y="175" text-anchor="middle" fill="#333333">stores</text>
+</svg>

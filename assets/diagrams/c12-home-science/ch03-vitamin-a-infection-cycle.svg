@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#ffffff"/>
+<text x="260" y="18" text-anchor="middle" font-size="12" font-weight="bold" fill="#222222">Vicious cycle of vitamin A deficiency and infection</text>
+<rect x="180" y="35" width="160" height="40" rx="6" fill="#fff4d6" stroke="#b7791f"/>
+<text x="260" y="52" text-anchor="middle" font-weight="bold" fill="#222222">Vitamin A deficiency</text>
+<text x="260" y="66" text-anchor="middle" fill="#222222">(low intake of vitamin A)</text>
+<rect x="345" y="105" width="165" height="50" rx="6" fill="#e6f0fb" stroke="#2b6cb0"/>
+<text x="427" y="124" text-anchor="middle" fill="#222222">Lowered immunity; damaged</text>
+<text x="427" y="138" text-anchor="middle" fill="#222222">linings of eyes, gut, lungs</text>
+<rect x="180" y="190" width="160" height="45" rx="6" fill="#fde8e8" stroke="#c53030"/>
+<text x="260" y="208" text-anchor="middle" fill="#222222">Frequent infections</text>
+<text x="260" y="222" text-anchor="middle" fill="#222222">(diarrhoea, measles, ARI)</text>
+<rect x="8" y="105" width="170" height="50" rx="6" fill="#e8f5e9" stroke="#2f855a"/>
+<text x="93" y="124" text-anchor="middle" fill="#222222">Poor appetite and absorption;</text>
+<text x="93" y="138" text-anchor="middle" fill="#222222">more vitamin A used up</text>
+<line x1="340" y1="55" x2="414" y2="101" stroke="#444444" stroke-width="1.5"/>
+<path d="M420 105 L408.9 103.9 L414.2 95.5 Z" fill="#444444"/>
+<line x1="427" y1="155" x2="346" y2="208" stroke="#444444" stroke-width="1.5"/>
+<path d="M340 212 L345.6 202.3 L351.1 210.7 Z" fill="#444444"/>
+<line x1="180" y1="212" x2="99" y2="159" stroke="#444444" stroke-width="1.5"/>
+<path d="M93 155 L104.1 156.3 L98.7 164.7 Z" fill="#444444"/>
+<line x1="93" y1="105" x2="174" y2="58" stroke="#444444" stroke-width="1.5"/>
+<path d="M180 55 L173.8 64.3 L168.8 55.7 Z" fill="#444444"/>
+<text x="262" y="120" text-anchor="middle" font-weight="bold" fill="#555555">Each turn of the</text>
+<text x="262" y="134" text-anchor="middle" font-weight="bold" fill="#555555">cycle deepens</text>
+<text x="262" y="148" text-anchor="middle" font-weight="bold" fill="#555555">the deficiency</text>
+<text x="260" y="252" text-anchor="middle" fill="#555555">Outcome if unchecked: night blindness, then blindness; poor growth</text>
+</svg>

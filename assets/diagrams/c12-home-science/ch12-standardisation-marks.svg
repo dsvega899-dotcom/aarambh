@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#ffffff"/>
+<text x="260" y="17" text-anchor="middle" font-size="12" font-weight="bold" fill="#1f2937">Standardisation marks in the NCERT chapter</text>
+<rect x="10" y="26" width="500" height="24" fill="#1e3a8a"/>
+<text x="20" y="42" fill="#ffffff" font-weight="bold">Mark</text>
+<text x="92" y="42" fill="#ffffff" font-weight="bold">Given by / under</text>
+<text x="275" y="42" fill="#ffffff" font-weight="bold">Used for</text>
+<rect x="10" y="50" width="500" height="25" fill="#eff6ff"/>
+<text x="20" y="66" font-weight="bold" fill="#111827">ISI</text>
+<text x="92" y="66" fill="#1f2937">Bureau of Indian Standards</text>
+<text x="275" y="66" fill="#1f2937">foods, electrical goods, soaps, paints</text>
+<rect x="10" y="75" width="500" height="25" fill="#ffffff"/>
+<text x="20" y="91" font-weight="bold" fill="#111827">AGMARK</text>
+<text x="92" y="91" fill="#1f2937">Government of India</text>
+<text x="275" y="91" fill="#1f2937">agricultural products</text>
+<rect x="10" y="100" width="500" height="25" fill="#eff6ff"/>
+<text x="20" y="116" font-weight="bold" fill="#111827">FPO</text>
+<text x="92" y="116" fill="#1f2937">Government of India</text>
+<text x="275" y="116" fill="#1f2937">fruit and vegetable products</text>
+<rect x="10" y="125" width="500" height="25" fill="#ffffff"/>
+<text x="20" y="141" font-weight="bold" fill="#111827">Woolmark</text>
+<text x="92" y="141" fill="#1f2937">International Wool Secretariat</text>
+<text x="275" y="141" fill="#1f2937">pure wool and woollen garments</text>
+<rect x="10" y="150" width="500" height="25" fill="#eff6ff"/>
+<text x="20" y="166" font-weight="bold" fill="#111827">Silk Mark</text>
+<text x="92" y="166" fill="#1f2937">label and brand for pure silk</text>
+<text x="275" y="166" fill="#1f2937">100% natural silk</text>
+<rect x="10" y="175" width="500" height="25" fill="#ffffff"/>
+<text x="20" y="191" font-weight="bold" fill="#111827">Hallmark</text>
+<text x="92" y="191" fill="#1f2937">BIS, via assaying centres</text>
+<text x="275" y="191" fill="#1f2937">gold, silver and platinum articles</text>
+<rect x="10" y="200" width="500" height="25" fill="#eff6ff"/>
+<text x="20" y="216" font-weight="bold" fill="#111827">Ecomark</text>
+<text x="92" y="216" fill="#1f2937">BIS (logo: earthen pot)</text>
+<text x="275" y="216" fill="#1f2937">eco-friendly household products</text>
+<rect x="10" y="225" width="500" height="25" fill="#ffffff"/>
+<text x="20" y="241" font-weight="bold" fill="#111827">FSSAI</text>
+<text x="92" y="241" fill="#1f2937">FSS Act 2006 authority</text>
+<text x="275" y="241" fill="#1f2937">safe food: standards, sale, storage</text>
+<line x1="85" y1="26" x2="85" y2="250" stroke="#9ca3af"/>
+<line x1="268" y1="26" x2="268" y2="250" stroke="#9ca3af"/>
+<rect x="10" y="26" width="500" height="224" fill="none" stroke="#1e3a8a"/>
+</svg>

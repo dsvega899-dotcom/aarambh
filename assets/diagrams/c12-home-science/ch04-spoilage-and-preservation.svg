@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#ffffff"/>
+<text x="260" y="18" text-anchor="middle" font-weight="bold" font-size="11">Why food spoils and how preservation stops it</text>
+<rect x="10" y="30" width="160" height="200" rx="4" fill="#fdecea" stroke="#c62828"/>
+<text x="90" y="48" text-anchor="middle" font-weight="bold">Causes of spoilage</text>
+<text x="20" y="72">• Pests and insects</text>
+<text x="20" y="91">• Wrong temperature</text>
+<text x="20" y="110">• Excess light, radiation</text>
+<text x="20" y="129">• Oxygen</text>
+<text x="20" y="148">• Moisture</text>
+<text x="20" y="167">• Microbes: bacteria,</text>
+<text x="30" y="180">yeasts, moulds, fungi</text>
+<text x="20" y="199">• Chemicals (pesticides)</text>
+<text x="20" y="218">• Natural enzymes</text>
+<rect x="185" y="62" width="150" height="110" rx="4" fill="#fff8e1" stroke="#b28704"/>
+<text x="260" y="80" text-anchor="middle" font-weight="bold">Food deteriorates</text>
+<text x="260" y="100" text-anchor="middle">off-flavour, poor texture,</text>
+<text x="260" y="116" text-anchor="middle">discolouration,</text>
+<text x="260" y="132" text-anchor="middle">loss of nutrients and</text>
+<text x="260" y="148" text-anchor="middle">appeal; unsafe to eat</text>
+<rect x="185" y="184" width="150" height="46" rx="4" fill="#ede7f6" stroke="#5e35b1"/>
+<text x="260" y="202" text-anchor="middle" font-weight="bold">Danger Zone: 5 to 60 °C</text>
+<text x="260" y="219" text-anchor="middle">high-risk: protein foods</text>
+<line x1="170" y1="117" x2="178" y2="117" stroke="#333333" stroke-width="1.5"/>
+<path d="M178 112 L185 117 L178 122 Z" fill="#333333"/>
+<line x1="335" y1="117" x2="343" y2="117" stroke="#333333" stroke-width="1.5"/>
+<path d="M343 112 L350 117 L343 122 Z" fill="#333333"/>
+<rect x="350" y="30" width="160" height="200" rx="4" fill="#e8f5e9" stroke="#2e7d32"/>
+<text x="430" y="46" text-anchor="middle" font-weight="bold">Five principles of</text>
+<text x="430" y="59" text-anchor="middle" font-weight="bold">preventing spoilage</text>
+<text x="360" y="78">1. Apply heat</text>
+<text x="372" y="90" font-size="9">pasteurising, canning</text>
+<text x="360" y="110">2. Remove water/moisture</text>
+<text x="372" y="122" font-size="9">sun drying, dehydration</text>
+<text x="360" y="142">3. Lower the temperature</text>
+<text x="372" y="154" font-size="9">refrigeration, freezing</text>
+<text x="360" y="174">4. Reduce pH</text>
+<text x="372" y="186" font-size="9">pickling, fermentation</text>
+<text x="360" y="206">5. Control oxygen</text>
+<text x="372" y="218" font-size="9">sealed cans, airtight packs</text>
+</svg>

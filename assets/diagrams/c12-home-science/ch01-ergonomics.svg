@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#ffffff"/>
+<text x="260" y="20" text-anchor="middle" font-size="13" font-weight="bold">Ergonomics: fitting the work to the worker</text>
+<rect x="8" y="36" width="160" height="60" rx="6" fill="#ddebf7" stroke="#2e75b6"/>
+<text x="88" y="54" text-anchor="middle" font-weight="bold">Worker's capacity</text>
+<text x="88" y="69" text-anchor="middle">physiological and</text>
+<text x="88" y="84" text-anchor="middle">psychological limits</text>
+<rect x="8" y="106" width="160" height="60" rx="6" fill="#ddebf7" stroke="#2e75b6"/>
+<text x="88" y="124" text-anchor="middle" font-weight="bold">Task demands</text>
+<text x="88" y="139" text-anchor="middle">nature, complexity,</text>
+<text x="88" y="154" text-anchor="middle">force, duration, posture</text>
+<rect x="8" y="176" width="160" height="60" rx="6" fill="#ddebf7" stroke="#2e75b6"/>
+<text x="88" y="194" text-anchor="middle" font-weight="bold">Work environment</text>
+<text x="88" y="209" text-anchor="middle">noise, light, heat,</text>
+<text x="88" y="224" text-anchor="middle">humidity, vibration</text>
+<line x1="168" y1="66" x2="186" y2="110" stroke="#404040"/>
+<line x1="168" y1="136" x2="184" y2="136" stroke="#404040"/>
+<line x1="168" y1="206" x2="186" y2="162" stroke="#404040"/>
+<path d="M184 131 L190 136 L184 141 Z" fill="#404040"/>
+<rect x="190" y="56" width="145" height="160" rx="6" fill="#fff2cc" stroke="#bf9000"/>
+<text x="262" y="74" text-anchor="middle" font-weight="bold">Ergonomic design</text>
+<text x="262" y="89" text-anchor="middle">of workstation, task,</text>
+<text x="262" y="104" text-anchor="middle">equipment, facilities</text>
+<line x1="200" y1="114" x2="325" y2="114" stroke="#bf9000"/>
+<text x="262" y="130" text-anchor="middle" font-weight="bold">Four pillars</text>
+<text x="262" y="146" text-anchor="middle">anthropometry</text>
+<text x="262" y="161" text-anchor="middle">biomechanics</text>
+<text x="262" y="176" text-anchor="middle">physiology</text>
+<text x="262" y="191" text-anchor="middle">industrial psychology</text>
+<line x1="335" y1="136" x2="352" y2="136" stroke="#404040"/>
+<path d="M352 131 L358 136 L352 141 Z" fill="#404040"/>
+<rect x="358" y="36" width="154" height="200" rx="6" fill="#e2efda" stroke="#548235"/>
+<text x="435" y="56" text-anchor="middle" font-weight="bold">Benefits</text>
+<line x1="368" y1="64" x2="502" y2="64" stroke="#548235"/>
+<text x="435" y="82" text-anchor="middle">fewer injuries and</text>
+<text x="435" y="97" text-anchor="middle">accidents</text>
+<text x="435" y="117" text-anchor="middle">higher productivity</text>
+<text x="435" y="137" text-anchor="middle">fewer errors, less rework</text>
+<text x="435" y="157" text-anchor="middle">less absenteeism</text>
+<text x="435" y="177" text-anchor="middle">better morale and</text>
+<text x="435" y="192" text-anchor="middle">job satisfaction</text>
+<text x="435" y="216" text-anchor="middle" font-style="italic">ergon = work</text>
+<text x="435" y="229" text-anchor="middle" font-style="italic">nomics = natural laws</text>
+</svg>
