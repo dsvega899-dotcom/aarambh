@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-palette="saffron">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://docs.google.com; frame-src 'none'; worker-src 'self'; manifest-src 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Structured Query Language (SQL) · Class 12 Computer Science · Aarambh</title>
+<meta name="description" content="MySQL for CBSE Class 12 — data types, constraints, CREATE/ALTER/DROP, INSERT/UPDATE/DELETE, SELECT with WHERE, IN, BETWEEN, LIKE, NULL and ORDER BY, single-row ">
+<link rel="canonical" href="https://dsvega899-dotcom.github.io/aarambh/subjects/c12-computer-science/structured-query-language-sql/">
+<meta property="og:site_name" content="Aarambh">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Structured Query Language (SQL) · Class 12 Computer Science">
+<meta property="og:description" content="MySQL for CBSE Class 12 — data types, constraints, CREATE/ALTER/DROP, INSERT/UPDATE/DELETE, SELECT with WHERE, IN, BETWEEN, LIKE, NULL and ORDER BY, single-row ">
+<meta property="og:url" content="https://dsvega899-dotcom.github.io/aarambh/subjects/c12-computer-science/structured-query-language-sql/">
+<meta property="og:image" content="https://dsvega899-dotcom.github.io/aarambh/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aarambh: free UPSC and college notes">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://dsvega899-dotcom.github.io/aarambh/assets/og.png">
+<meta name="theme-color" content="#060a14">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../../assets/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Aarambh">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="../../../assets/site.css?v=da087dc71c">
+<script src="../../../assets/boot.js?v=da087dc71c"></script>
+</head>
+<body class="is-entry is-chapter" data-root="../../../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <a class="mark" href="../../../" title="Go to the Aarambh home page" aria-label="Aarambh home"><span class="mark-glyph" aria-hidden="true">आ</span><span class="mark-name">Aarambh</span></a>
+  <nav class="topnav" aria-label="Main">
+    <button type="button" class="lvl-chip" data-open-level aria-label="Change what you are studying"><span data-lvl-label>📚 Choose level</span> ▾</button>
+    <a href="../../../departments/" data-nav="departments">Departments</a>
+    <a href="../../../boards/" data-nav="boards">🎯 Boards</a>
+    <a href="../../../pyq/" data-nav="pyq">PYQs</a>
+    <a href="../../../my-study/" data-nav="mystudy">📌 My study</a>
+    <a href="../../../search/?kind=question" data-nav="questions">Questions</a>
+    <a href="../../../quiz/" data-nav="quiz">Quiz</a>
+    <a href="../../../search/" data-nav="search">Search</a>
+    <a href="../../../feedback/" data-nav="feedback">Feedback</a>
+    <a href="../../../notices/" data-nav="notices" class="bell" aria-label="Notifications"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="bell-n" data-bell hidden></span></a>
+    <button class="install-btn" type="button" data-install hidden>Install app</button>
+  </nav>
+</header>
+<div class="ticker" data-ticker role="region" aria-label="Today's news and updates"><span class="tk-badge"><i></i>TODAY</span><div class="tk-view"><div class="tk-track" data-tk-track><a class="tk-item tk-soon" data-until="2027-01-01" href="../../../subjects/c12-informatics-practices/"><span class="tk-ico">🔜</span>Up next: Class 12 Informatics Practices · complete chapter-wise notes coming soon</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-01" href="../../../subjects/c12-maths/"><span class="tk-ico">🆕</span>Complete: Class 12 Mathematics · all 13 chapters live</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-01" href="../../../subjects/c12-biology/"><span class="tk-ico">🆕</span>Complete: Class 12 Biology · all 13 chapters live</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-04" href="../../../subjects/c12-computer-science/"><span class="tk-ico">🆕</span>New: Class 12 Computer Science complete · 11 chapters, every NCERT exercise solved, tested Python and SQL, 25 diagrams, video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-04" href="../../../subjects/c12-applied-mathematics/"><span class="tk-ico">🆕</span>New: Class 12 Applied Mathematics complete · 11 chapters, every syllabus topic with solved exercises, 27 diagrams, video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-03" href="../../../subjects/c12-business-studies/"><span class="tk-ico">🆕</span>New: Class 12 Business Studies complete · 12 chapters, every NCERT exercise solved, 32 diagrams, video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-03" href="../../../subjects/c12-accountancy/"><span class="tk-ico">🆕</span>New: Class 12 Accountancy complete · 10 chapters, every NCERT exercise solved, video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-03" href="../../../school/"><span class="tk-ico">🆕</span>New: Class 12 Biology and Mathematics complete · every NCERT exercise solved, 130 diagrams, video solutions + board practice papers</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-07" href="https://consortiumofnlus.ac.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CLAT 2027: UG counselling is on hold by Delhi High Court order · next hearing on 7 January · follow updates on the Consortium site</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-14" href="https://upsc.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>UPSC Civil Services 2027 notification on 13 January 2027 · Prelims on 23 May 2027</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-21" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE boards from 16 Feb 2027 · Class 10: Maths 17 Feb, Science 22 Feb, Social Science 8 Mar · Class 12: Physics 16 Feb, Chemistry 27 Feb, Maths 9 Mar</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-10" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE Class 10 and 12 practical exams start 1 January 2027 in regular schools · check your date with your school</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-20" href="https://jeemain.nta.nic.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>JEE Main 2027 Session 1 on 20–24 and 28 January · exam city slip due on 30 December on the NTA JEE Main site</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-28" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE Class 9 and 11 registration is open · schools register students by 1 February 2027 (fee ₹320) · check your details with your school</a><span class="tk-sep">◆</span><span class="tk-item tk-soon" data-until="2027-03-31"><span class="tk-ico">🔜</span>हिंदी संस्करण जल्द आ रहा है · Hindi version coming soon for School and UPSC</span><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-03-31" href="../../../departments/"><span class="tk-ico">🔜</span>New subjects with full chapters come every few hours on weekdays</a><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-01-31" href="../../../departments/"><span class="tk-ico">🔜</span>Coming: Class 12 by mid-Jan · Class 10 by end-Jan · Class 9 and 11 by mid-Feb · UPSC by mid-March · Law and MBBS by end-April</a><span class="tk-sep">◆</span></div></div><button type="button" class="tk-x" data-tk-x aria-label="Hide the news strip for today">✕</button></div>
+<main id="main">
+<article class="entry entry--note chapter" style="--c:#1971c2">
+  <div class="wrap entry-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a><span>/</span><a href="../../../subjects/c12-computer-science/">Class 12 Computer Science</a><span>/</span><span>Chapter 10</span></nav>
+    <p class="eyebrow"><span class="kind">Chapter 10 of 11</span> · Class 12 · CBSE</p>
+    <h1>Structured Query Language (SQL)</h1>
+    <p class="entry-meta"><span class="rt">81 min read</span> · Notes, diagrams and practice questions</p>
+    <div class="entry-actions">
+      <button class="btn" type="button" data-print>⬇ Download this chapter (PDF)</button>
+      <a class="btn btn--quiet" href="../../../subjects/c12-computer-science/all/">⬇ Whole subject (PDF)</a>
+      <button class="btn btn--quiet" type="button" data-save data-key="c12-computer-science/structured-query-language-sql" data-title="Structured Query Language (SQL)" data-sub="Class 12 Computer Science">☆ Save</button>
+      <button class="btn btn--quiet" type="button" data-share>Copy link</button>
+      <a class="btn btn--quiet btn--wa" href="https://wa.me/?text=Structured%20Query%20Language%20%28SQL%29%20%28Class%2012%20Computer%20Science%29%3A%20free%20notes%20on%20Aarambh%20https%3A%2F%2Fdsvega899-dotcom.github.io%2Faarambh%2Fsubjects%2Fc12-computer-science%2Fstructured-query-language-sql%2F" target="_blank" rel="noopener noreferrer">🟢 Share on WhatsApp</a>
+      <a class="btn btn--quiet btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Computer%20Science%20%2F%20Chapter%2010%20Structured%20Query%20Language%20%28SQL%29.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a>
+    </div>
+  </div>
+  <div class="wrap entry-grid">
+    <nav class="toc" aria-label="In this chapter"><p>In this chapter</p><ol><li class="toc-2"><a href="#chapter-coverage">Chapter coverage</a></li><li class="toc-2"><a href="#9-1-introduction">9.1 Introduction</a></li><li class="toc-2"><a href="#9-2-structured-query-language-sql">9.2 Structured Query Language (SQL)</a></li><li class="toc-2"><a href="#9-3-data-types-and-constraints-in-mysql">9.3 Data types and constraints in MySQL</a></li><li class="toc-2"><a href="#9-4-sql-for-data-definition">9.4 SQL for data definition</a></li><li class="toc-2"><a href="#9-5-sql-for-data-manipulation">9.5 SQL for data manipulation</a></li><li class="toc-2"><a href="#9-6-sql-for-data-query">9.6 SQL for data query</a></li><li class="toc-2"><a href="#9-7-data-updation-and-deletion">9.7 Data updation and deletion</a></li><li class="toc-2"><a href="#9-8-functions-in-sql">9.8 Functions in SQL</a></li><li class="toc-2"><a href="#9-9-group-by-clause-in-sql">9.9 GROUP BY clause in SQL</a></li><li class="toc-2"><a href="#9-10-operations-on-relations">9.10 Operations on relations</a></li><li class="toc-2"><a href="#9-11-using-two-relations-in-a-query">9.11 Using two relations in a query</a></li><li class="toc-2"><a href="#cbse-style-query-practice">CBSE-style query practice</a></li><li class="toc-2"><a href="#ncert-activities-and-think-and-reflect-answered">NCERT activities and Think and Reflect (answered)</a></li><li class="toc-2"><a href="#key-terms">Key terms</a></li><li class="toc-2"><a href="#summary-key-points-to-remember">Summary / Key points to remember</a></li><li class="toc-2"><a href="#common-mistakes-in-the-exam">Common mistakes in the exam</a></li><li class="toc-2"><a href="#ncert-exercise-solutions">NCERT exercise solutions</a></li><li class="toc-2"><a href="#think-deeper-short-and-long-answers">Think deeper: short and long answers</a></li><li class="toc-2"><a href="#practice-questions">Practice questions</a></li></ol></nav>
+    <div class="sheet"><div class="prose">
+<h2 id="chapter-coverage">Chapter coverage</h2>
+<ul><li>✅ 9.1 Introduction · why a DBMS needs a query language</li><li>✅ 9.2 Structured Query Language (SQL) · 9.2.1 Installing MySQL, rules for writing SQL statements, categories of commands (DDL, DML, DQL)</li><li>✅ 9.3 Data types and constraints in MySQL · 9.3.1 data types (CHAR, VARCHAR, INT, FLOAT, DATE) · 9.3.2 constraints (NOT NULL, UNIQUE, DEFAULT, PRIMARY KEY, FOREIGN KEY)</li><li>✅ 9.4 SQL for data definition · 9.4.1 CREATE DATABASE, USE, SHOW TABLES · 9.4.2 CREATE TABLE · 9.4.3 DESCRIBE · 9.4.4 ALTER TABLE (add primary key, foreign key, unique, attribute; modify data type, constraint, default; drop attribute, drop primary key) · 9.4.5 DROP</li><li>✅ 9.5 SQL for data manipulation · 9.5.1 INSERT (StudentAttendance database)</li><li>✅ 9.6 SQL for data query · 9.6.1 SELECT · 9.6.2 querying the OFFICE database: column alias, DISTINCT, WHERE, IN, ORDER BY, handling NULL, LIKE with % and _</li><li>✅ 9.7 Data updation and deletion · 9.7.1 UPDATE · 9.7.2 DELETE</li><li>✅ 9.8 Functions in SQL · 9.8.1 single-row functions (math, string, date) · 9.8.2 aggregate functions, COUNT(*) vs COUNT(column)</li><li>✅ 9.9 GROUP BY clause and HAVING</li><li>✅ 9.10 Operations on relations · UNION, INTERSECT, MINUS, Cartesian product</li><li>✅ 9.11 Using two relations in a query · Cartesian product with WHERE, JOIN … ON, equi-join, NATURAL JOIN</li><li>✅ CBSE syllabus additions · SHOW DATABASES, DROP DATABASE, operators (arithmetic, relational, logical), BETWEEN, IS NULL / IS NOT NULL</li><li>✅ CBSE-style query practice (two tables, 15 queries with outputs)</li><li>✅ NCERT Activities 9.1–9.15 and Think and Reflect boxes</li><li>✅ NCERT exercise solutions (all questions)</li></ul>
+<blockquote><p><strong>CBSE 2026-27:</strong> This chapter belongs to Unit 3, Database Management (20 marks with the relational-model chapter and the Python–MySQL interface). The syllabus asks for SQL as DDL and DML; the data types char(n), varchar(n), int, float and date; the constraints not null, unique and primary key; CREATE, USE, SHOW and DROP DATABASE; SHOW TABLES, CREATE TABLE, DESCRIBE, ALTER TABLE (add/remove an attribute, add/remove a primary key), DROP TABLE; INSERT, DELETE, UPDATE and SELECT; mathematical, relational and logical operators; aliasing, DISTINCT, WHERE, IN, BETWEEN, ORDER BY, NULL with IS NULL / IS NOT NULL, LIKE; the aggregate functions MAX, MIN, AVG, SUM, COUNT; GROUP BY and HAVING; and joins (Cartesian product, equi-join, natural join). The single-row functions of NCERT 9.8.1 are part of the prescribed textbook, so they are covered fully here too. Board papers regularly carry &quot;write the query&quot; and &quot;write the output&quot; questions on two small tables — the practice section near the end is built for exactly that.</p></blockquote>
+<h2 id="9-1-introduction">9.1 Introduction</h2>
+<p>A database management system stores data in tables, but the data is useful only if we can <em>talk</em> to the DBMS: tell it what tables to create, what rows to add, and what information to fetch. In the previous chapter we met relations, attributes, tuples and keys. This chapter teaches the language used to work with them in a relational DBMS such as MySQL.</p>
+<p>Older file-based programs had to be told <em>how</em> to find data (open this file, read line by line, compare …). With a relational DBMS we only describe <em>what</em> we want, for example &quot;names of all students born in 2003&quot;, and the DBMS works out how to fetch it. A language that works this way is called a <strong>declarative</strong> (non-procedural) language, and SQL is the standard one.</p>
+<h2 id="9-2-structured-query-language-sql">9.2 Structured Query Language (SQL)</h2>
+<p><strong>SQL (Structured Query Language)</strong> is the standard language for creating, changing and querying relational databases. Almost every RDBMS — MySQL, Oracle, PostgreSQL, Microsoft SQL Server, SQLite — understands SQL, with small differences between products. CBSE uses <strong>MySQL</strong>, an open-source RDBMS, so every statement in these notes is written in MySQL syntax.</p>
+<p>Why SQL is popular:</p>
+<ul><li>It is easy to read: statements look like simple English (<code>SELECT name FROM student WHERE class = 12;</code>).</li><li>It is declarative: we state the result we want, not the steps to get it.</li><li>One language does everything — defining tables, adding and changing data, querying, and controlling access.</li><li>It is portable: the same core statements work on all major RDBMSs.</li></ul>
+<h3 id="9-2-1-installing-mysql">9.2.1 Installing MySQL</h3>
+<p>MySQL Community Server is free to download from the official MySQL website for Windows, Linux and macOS. After installation we open the <strong>MySQL command-line client</strong> (or MySQL Shell / Workbench), enter the root password set during installation, and the prompt changes to:</p>
+<pre><code>mysql&gt;</code></pre>
+<p>Every SQL statement is typed at this prompt. If a statement is not finished when you press Enter, MySQL shows the continuation prompt <code>-&gt;</code> and waits for the rest.</p>
+<h3 id="rules-for-writing-sql-statements-in-mysql">Rules for writing SQL statements in MySQL</h3>
+<ol><li>SQL keywords are <strong>not case sensitive</strong>: <code>SELECT</code>, <code>select</code> and <code>Select</code> are the same. (By convention keywords are written in capitals.)</li><li>Every statement ends with a <strong>semicolon</strong> <code>;</code>. A statement may run over several lines; MySQL executes it only when it sees the semicolon.</li><li>Text (string) values and dates are written inside <strong>single quotes</strong>, e.g. <code>&#x27;Delhi&#x27;</code>, <code>&#x27;2003-05-15&#x27;</code>. Numbers are written without quotes.</li><li>Whether table and database <strong>names</strong> are case sensitive depends on the operating system (case sensitive on Linux, not on Windows), so always type a name exactly as you created it.</li><li>Comments: <code>-- comment</code> (a space after the two dashes) or <code># comment</code> till the end of the line, and <code>/* … */</code> for several lines.</li></ol>
+<h3 id="categories-of-sql-commands">Categories of SQL commands</h3>
+<p>SQL statements are grouped by the job they do.</p>
+<div class="table"><table><thead><tr><th>Category</th><th>Full form</th><th>Job</th><th>Commands</th></tr></thead><tbody><tr><td>DDL</td><td>Data Definition Language</td><td>creates, changes and removes the <em>structure</em> (schema) of databases and tables</td><td>CREATE, ALTER, DROP</td></tr><tr><td>DML</td><td>Data Manipulation Language</td><td>adds, changes and removes the <em>data</em> (rows) inside tables</td><td>INSERT, UPDATE, DELETE</td></tr><tr><td>DQL</td><td>Data Query Language</td><td>retrieves data</td><td>SELECT</td></tr></tbody></table></div>
+<p>Many books (NCERT included) treat SELECT as part of DML because it also works on the data, not the structure. Either way, remember: DDL touches the <em>schema</em>, DML touches the <em>rows</em>.</p>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-computer-science/ch10-sql-command-types.svg" alt="SQL commands grouped into DDL (CREATE, ALTER, DROP), DML (INSERT, UPDATE, DELETE) and DQL (SELECT)" loading="lazy"><figcaption>SQL commands grouped into DDL (CREATE, ALTER, DROP), DML (INSERT, UPDATE, DELETE) and DQL (SELECT)</figcaption></figure>
+<h2 id="9-3-data-types-and-constraints-in-mysql">9.3 Data types and constraints in MySQL</h2>
+<p>Before creating a table we must decide, for each attribute, <strong>what kind of value</strong> it will hold (its data type) and <strong>which rules</strong> its values must obey (its constraints).</p>
+<h3 id="9-3-1-data-type-of-an-attribute">9.3.1 Data type of an attribute</h3>
+<p>The data type fixes the kind of values an attribute can store and the operations allowed on it (we can add two INT values, but not two dates in the same way). The commonly used MySQL data types are:</p>
+<div class="table"><table><thead><tr><th>Data type</th><th>What it stores</th><th>Notes and examples</th></tr></thead><tbody><tr><td>CHAR(n)</td><td>fixed-length text of exactly n characters, n from 0 to 255</td><td><code>CHAR(10)</code> for a phone number. If a shorter value is stored, MySQL pads it with spaces up to n, so the full n characters of space are always used.</td></tr><tr><td>VARCHAR(n)</td><td>variable-length text of up to n characters (n can go up to 65535, subject to the row-size limit)</td><td><code>VARCHAR(30)</code> for an address. Only the actual characters (plus 1–2 bytes for the length) are stored, so <code>&#x27;Delhi&#x27;</code> uses 5 characters, not 30.</td></tr><tr><td>INT</td><td>whole numbers, 4 bytes</td><td>range −2147483648 to 2147483647. For larger whole numbers use BIGINT (8 bytes).</td></tr><tr><td>FLOAT</td><td>numbers with a fractional part (approximate value), 4 bytes</td><td>marks like 87.5. FLOAT is stored approximately; for money, <code>DECIMAL(p, s)</code> (exact, p digits with s after the point) is preferred, e.g. <code>DECIMAL(10,2)</code> for 582613.00.</td></tr><tr><td>DATE</td><td>a calendar date in the format <code>&#x27;YYYY-MM-DD&#x27;</code></td><td>supported range &#x27;1000-01-01&#x27; to &#x27;9999-12-31&#x27;. <code>&#x27;2003-05-15&#x27;</code> is 15 May 2003.</td></tr></tbody></table></div>
+<p><strong>CHAR vs VARCHAR</strong> — use CHAR when every value has the same length (PIN code, roll code, Aadhaar-like 12-digit IDs, gender &#x27;M&#x27;/&#x27;F&#x27;); use VARCHAR when lengths differ a lot (names, addresses, e-mail IDs).</p>
+<h3 id="9-3-2-constraints">9.3.2 Constraints</h3>
+<p>A <strong>constraint</strong> is a rule applied on an attribute (or a group of attributes) that MySQL checks every time data is inserted or changed. A row breaking the rule is rejected, so constraints protect the correctness (integrity) of data.</p>
+<div class="table"><table><thead><tr><th>Constraint</th><th>Meaning</th></tr></thead><tbody><tr><td>NOT NULL</td><td>the column cannot be left empty; every row must have a value</td></tr><tr><td>UNIQUE</td><td>no two rows can have the same value in this column (NULLs are allowed, and several NULLs do not clash)</td></tr><tr><td>DEFAULT</td><td>the value stored automatically when no value is given for the column</td></tr><tr><td>PRIMARY KEY</td><td>the column(s) that uniquely identify each row; it is UNIQUE <strong>and</strong> NOT NULL together; a table has only one primary key</td></tr><tr><td>FOREIGN KEY</td><td>the column&#x27;s values must match values of the primary key of another (referenced) table, or be NULL</td></tr></tbody></table></div>
+<p>MySQL 8.0.16 and later also <em>enforce</em> a <strong>CHECK</strong> constraint, e.g. <code>CHECK (Price &gt; 0)</code>; older versions accepted the syntax but ignored it.</p>
+<h2 id="9-4-sql-for-data-definition">9.4 SQL for data definition</h2>
+<p>The schema of a database is defined with DDL statements. Through this section we build the <strong>StudentAttendance</strong> database that a school uses to record daily attendance. It has three relations:</p>
+<ul><li><strong>STUDENT</strong> (RollNumber, SName, SDateofBirth, GUID) — GUID is the guardian&#x27;s 12-digit ID</li><li><strong>GUARDIAN</strong> (GUID, GName, GPhone, GAddress)</li><li><strong>ATTENDANCE</strong> (AttendanceDate, RollNumber, AttendanceStatus) — status &#x27;P&#x27; or &#x27;A&#x27;</li></ul>
+<p>Keys: RollNumber is the primary key of STUDENT, GUID of GUARDIAN, and the pair (AttendanceDate, RollNumber) is the composite primary key of ATTENDANCE (one student has one status per day). STUDENT.GUID is a foreign key referring to GUARDIAN, and ATTENDANCE.RollNumber is a foreign key referring to STUDENT.</p>
+<h3 id="9-4-1-create-database">9.4.1 CREATE DATABASE</h3>
+<pre><code>CREATE DATABASE StudentAttendance;</code></pre>
+<p>This creates an empty database (a named container for tables). Creating a database does not select it. Before working inside it we must say which database to use:</p>
+<pre><code>USE StudentAttendance;</code></pre>
+<p>MySQL replies <code>Database changed</code>. Now list the tables present in the current database:</p>
+<pre><code>SHOW TABLES;</code></pre>
+<p>Output: <code>Empty set</code> — the database is new and has no tables yet.</p>
+<p><strong>CBSE syllabus addition — SHOW DATABASES and DROP DATABASE.</strong> <code>SHOW DATABASES;</code> lists every database on the server (including MySQL&#x27;s own system databases such as <code>mysql</code>, <code>information_schema</code>, <code>performance_schema</code> and <code>sys</code>). <code>CREATE DATABASE IF NOT EXISTS StudentAttendance;</code> avoids an error if the database already exists. <code>DROP DATABASE StudentAttendance;</code> permanently deletes the database <strong>with all its tables and data</strong> — use it with great care.</p>
+<h3 id="9-4-2-create-table">9.4.2 CREATE TABLE</h3>
+<p>Syntax:</p>
+<pre><code>CREATE TABLE tablename (
+    attribute1 datatype [constraint],
+    attribute2 datatype [constraint],
+    ...
+    [table-level constraints]
+);</code></pre>
+<ul><li>The number of columns is the <strong>degree</strong> of the relation; each column needs a name and a data type.</li><li>A constraint written next to a column is a <em>column-level</em> constraint; one written after all the columns (needed when it involves two or more columns, like a composite primary key) is a <em>table-level</em> constraint.</li></ul>
+<p>Create STUDENT with RollNumber as primary key:</p>
+<pre><code>CREATE TABLE STUDENT (
+    RollNumber INT,
+    SName VARCHAR(20),
+    SDateofBirth DATE,
+    GUID CHAR(12),
+    PRIMARY KEY (RollNumber)
+);</code></pre>
+<p>MySQL replies <code>Query OK, 0 rows affected</code>. Now the other two tables, deliberately created <em>without</em> keys so that we can add the keys later with ALTER TABLE:</p>
+<pre><code>CREATE TABLE GUARDIAN (
+    GUID CHAR(12),
+    GName VARCHAR(20),
+    GPhone CHAR(10),
+    GAddress VARCHAR(30)
+);
+
+CREATE TABLE ATTENDANCE (
+    AttendanceDate DATE,
+    RollNumber INT,
+    AttendanceStatus CHAR(1)
+);</code></pre>
+<pre><code>SHOW TABLES;</code></pre>
+<div class="table"><table><thead><tr><th>Tables_in_studentattendance</th></tr></thead><tbody><tr><td>attendance</td></tr><tr><td>guardian</td></tr><tr><td>student</td></tr></tbody></table></div>
+<p>(On Windows MySQL stores names in lower case by default, which is why the list appears in lower case.)</p>
+<blockquote><p><strong>Note:</strong> Writing the same CREATE TABLE twice gives an error because the table already exists. <code>CREATE TABLE IF NOT EXISTS …</code> avoids the error.</p></blockquote>
+<h3 id="9-4-3-describe-table">9.4.3 DESCRIBE table</h3>
+<p><code>DESCRIBE tablename;</code> (or the short form <code>DESC tablename;</code>) shows the structure of a table: column names, types, whether NULL is allowed, keys and defaults.</p>
+<pre><code>DESCRIBE STUDENT;</code></pre>
+<div class="table"><table><thead><tr><th>Field</th><th>Type</th><th>Null</th><th>Key</th><th>Default</th><th>Extra</th></tr></thead><tbody><tr><td>RollNumber</td><td>int</td><td>NO</td><td>PRI</td><td>NULL</td><td></td></tr><tr><td>SName</td><td>varchar(20)</td><td>YES</td><td></td><td>NULL</td><td></td></tr><tr><td>SDateofBirth</td><td>date</td><td>YES</td><td></td><td>NULL</td><td></td></tr><tr><td>GUID</td><td>char(12)</td><td>YES</td><td></td><td>NULL</td><td></td></tr></tbody></table></div>
+<p><code>PRI</code> marks the primary key, and its Null column is automatically <code>NO</code>. (MySQL versions before 8.0.19 print <code>int(11)</code> instead of <code>int</code>.)</p>
+<h3 id="9-4-4-alter-table">9.4.4 ALTER TABLE</h3>
+<p>After a table is created we may need to add or remove a column, change a type, or add a key. <code>ALTER TABLE</code> changes the <strong>structure</strong> of an existing table without losing its data.</p>
+<p><strong>(a) Add a primary key to a relation</strong></p>
+<pre><code>ALTER TABLE GUARDIAN ADD PRIMARY KEY (GUID);</code></pre>
+<p>For a composite primary key, list both columns:</p>
+<pre><code>ALTER TABLE ATTENDANCE ADD PRIMARY KEY (AttendanceDate, RollNumber);</code></pre>
+<p><strong>(b) Add a foreign key to a relation</strong></p>
+<pre><code>ALTER TABLE STUDENT
+ADD FOREIGN KEY (GUID) REFERENCES GUARDIAN (GUID);
+
+ALTER TABLE ATTENDANCE
+ADD FOREIGN KEY (RollNumber) REFERENCES STUDENT (RollNumber);</code></pre>
+<p>Points to remember: the referenced table (GUARDIAN) must already exist, the referenced column should be its primary key (or a unique column), and both columns must have the same data type. After this, DESCRIBE STUDENT shows <code>MUL</code> in the Key column of GUID (the index created for the foreign key allows repeated values — two siblings have the same guardian).</p>
+<p><strong>(c) Add a UNIQUE constraint</strong> — no two guardians may share a phone number:</p>
+<pre><code>ALTER TABLE GUARDIAN ADD UNIQUE (GPhone);</code></pre>
+<p><strong>(d) Add an attribute (column)</strong></p>
+<pre><code>ALTER TABLE GUARDIAN ADD Income INT;</code></pre>
+<p>The new column is added at the end and is NULL in all existing rows.</p>
+<p><strong>(e) Modify the data type of an attribute</strong> — allow longer addresses:</p>
+<pre><code>ALTER TABLE GUARDIAN MODIFY GAddress VARCHAR(40);</code></pre>
+<p><strong>(f) Modify a constraint of an attribute</strong> — make the student name compulsory:</p>
+<pre><code>ALTER TABLE STUDENT MODIFY SName VARCHAR(20) NOT NULL;</code></pre>
+<p>With MODIFY we must repeat the data type; the column is redefined completely.</p>
+<p><strong>(g) Add a default value</strong></p>
+<pre><code>ALTER TABLE STUDENT MODIFY SDateofBirth DATE DEFAULT &#x27;2000-05-15&#x27;;</code></pre>
+<p>Now, if a row is inserted without a date of birth, &#x27;2000-05-15&#x27; is stored.</p>
+<p><strong>(h) Remove an attribute</strong></p>
+<pre><code>ALTER TABLE GUARDIAN DROP Income;</code></pre>
+<p><strong>(i) Remove the primary key</strong></p>
+<pre><code>ALTER TABLE GUARDIAN DROP PRIMARY KEY;</code></pre>
+<p>Only the key is removed; the column and its data stay. If another table has a foreign key referring to this primary key, MySQL refuses — the foreign key must be dropped first. (We keep the key in our database, so think of (i) as a demonstration.)</p>
+<p>Other useful forms: <code>ALTER TABLE T RENAME TO NewName;</code> renames a table, and <code>ALTER TABLE T RENAME COLUMN OldCol TO NewCol;</code> (MySQL 8.0) or <code>ALTER TABLE T CHANGE OldCol NewCol datatype;</code> renames a column.</p>
+<p>After (a) to (g), DESCRIBE STUDENT shows:</p>
+<div class="table"><table><thead><tr><th>Field</th><th>Type</th><th>Null</th><th>Key</th><th>Default</th><th>Extra</th></tr></thead><tbody><tr><td>RollNumber</td><td>int</td><td>NO</td><td>PRI</td><td>NULL</td><td></td></tr><tr><td>SName</td><td>varchar(20)</td><td>NO</td><td></td><td>NULL</td><td></td></tr><tr><td>SDateofBirth</td><td>date</td><td>YES</td><td></td><td>2000-05-15</td><td></td></tr><tr><td>GUID</td><td>char(12)</td><td>YES</td><td>MUL</td><td>NULL</td><td></td></tr></tbody></table></div>
+<h3 id="9-4-5-drop-statement">9.4.5 DROP statement</h3>
+<p><code>DROP</code> removes a database object permanently — its structure and all its data.</p>
+<pre><code>DROP TABLE tablename;
+DROP DATABASE databasename;</code></pre>
+<p>DROP cannot be undone. A table that is referred to by another table&#x27;s foreign key (like GUARDIAN) cannot be dropped until the referring table or its foreign key is removed.</p>
+<blockquote><p><strong>Quick check:</strong> How is <code>ALTER TABLE GUARDIAN DROP GPhone;</code> different from <code>DROP TABLE GUARDIAN;</code>? <em>Answer:</em> The first removes only one column from the table; the second removes the whole table along with every row.</p></blockquote>
+<h2 id="9-5-sql-for-data-manipulation">9.5 SQL for data manipulation</h2>
+<p>Once the structure exists we fill it with data. DML statements insert, change and delete rows; the structure is not affected.</p>
+<h3 id="9-5-1-insertion-of-records">9.5.1 Insertion of records</h3>
+<pre><code>INSERT INTO tablename VALUES (value1, value2, ...);
+INSERT INTO tablename (column1, column2, ...) VALUES (value1, value2, ...);</code></pre>
+<ul><li>The first form needs a value for <strong>every</strong> column, in the order the columns were created.</li><li>The second form names the columns; the values go into those columns in the given order, and every column not named gets NULL (or its DEFAULT).</li><li>Text and dates go in single quotes; dates as &#x27;YYYY-MM-DD&#x27;.</li><li>Because of the foreign keys, rows must be inserted in the right order: <strong>GUARDIAN first</strong>, then STUDENT, then ATTENDANCE. A student whose GUID is not present in GUARDIAN is rejected.</li></ul>
+<p>Insert the first guardian:</p>
+<pre><code>INSERT INTO GUARDIAN VALUES (&#x27;444444444444&#x27;, &#x27;Rakesh Ahuja&#x27;, &#x27;5711492685&#x27;, &#x27;G-35, Ashok Vihar, Delhi&#x27;);</code></pre>
+<pre><code>SELECT * FROM GUARDIAN;</code></pre>
+<div class="table"><table><thead><tr><th>GUID</th><th>GName</th><th>GPhone</th><th>GAddress</th></tr></thead><tbody><tr><td>444444444444</td><td>Rakesh Ahuja</td><td>5711492685</td><td>G-35, Ashok Vihar, Delhi</td></tr></tbody></table></div>
+<p>Three more guardians with all values:</p>
+<pre><code>INSERT INTO GUARDIAN VALUES (&#x27;111111111111&#x27;, &#x27;Pema Bhutia&#x27;, &#x27;7110047139&#x27;, &#x27;Flat 5, Hill View Apts, Shimla&#x27;);
+INSERT INTO GUARDIAN VALUES (&#x27;101010101010&#x27;, &#x27;Hitesh Shah&#x27;, &#x27;9818184855&#x27;, &#x27;26/77, Patel Nagar, Ahmedabad&#x27;);
+INSERT INTO GUARDIAN VALUES (&#x27;466444444666&#x27;, &#x27;Sujata Pillai&#x27;, &#x27;3802643251&#x27;, &#x27;H-13, Anna Nagar, Madurai&#x27;);</code></pre>
+<p>Suppose Denzil Dsouza has not given a phone number. Name only the columns we have values for; GPhone gets NULL:</p>
+<pre><code>INSERT INTO GUARDIAN (GUID, GName, GAddress) VALUES (&#x27;333333333333&#x27;, &#x27;Denzil Dsouza&#x27;, &#x27;S-13, Ashok Village, Daman&#x27;);</code></pre>
+<p>The same effect is obtained with <code>INSERT INTO GUARDIAN VALUES (&#x27;333333333333&#x27;, &#x27;Denzil Dsouza&#x27;, NULL, &#x27;S-13, Ashok Village, Daman&#x27;);</code>.</p>
+<pre><code>SELECT * FROM GUARDIAN;</code></pre>
+<div class="table"><table><thead><tr><th>GUID</th><th>GName</th><th>GPhone</th><th>GAddress</th></tr></thead><tbody><tr><td>101010101010</td><td>Hitesh Shah</td><td>9818184855</td><td>26/77, Patel Nagar, Ahmedabad</td></tr><tr><td>111111111111</td><td>Pema Bhutia</td><td>7110047139</td><td>Flat 5, Hill View Apts, Shimla</td></tr><tr><td>333333333333</td><td>Denzil Dsouza</td><td>NULL</td><td>S-13, Ashok Village, Daman</td></tr><tr><td>444444444444</td><td>Rakesh Ahuja</td><td>5711492685</td><td>G-35, Ashok Vihar, Delhi</td></tr><tr><td>466444444666</td><td>Sujata Pillai</td><td>3802643251</td><td>H-13, Anna Nagar, Madurai</td></tr></tbody></table></div>
+<p>Now the students. Taleem Shah&#x27;s guardian ID is not known yet, so NULL is inserted (a foreign key may be NULL):</p>
+<pre><code>INSERT INTO STUDENT VALUES (1, &#x27;Atharv Ahuja&#x27;, &#x27;2003-05-15&#x27;, &#x27;444444444444&#x27;);
+INSERT INTO STUDENT VALUES (2, &#x27;Daizy Bhutia&#x27;, &#x27;2002-02-28&#x27;, &#x27;111111111111&#x27;);
+INSERT INTO STUDENT VALUES (3, &#x27;Taleem Shah&#x27;, &#x27;2002-02-28&#x27;, NULL);
+INSERT INTO STUDENT VALUES (4, &#x27;John Dsouza&#x27;, &#x27;2003-08-18&#x27;, &#x27;333333333333&#x27;);
+INSERT INTO STUDENT VALUES (5, &#x27;Ali Shah&#x27;, &#x27;2003-07-05&#x27;, &#x27;101010101010&#x27;);
+INSERT INTO STUDENT VALUES (6, &#x27;Manika Pillai&#x27;, &#x27;2002-03-10&#x27;, &#x27;466444444666&#x27;);</code></pre>
+<pre><code>SELECT * FROM STUDENT;</code></pre>
+<div class="table"><table><thead><tr><th>RollNumber</th><th>SName</th><th>SDateofBirth</th><th>GUID</th></tr></thead><tbody><tr><td>1</td><td>Atharv Ahuja</td><td>2003-05-15</td><td>444444444444</td></tr><tr><td>2</td><td>Daizy Bhutia</td><td>2002-02-28</td><td>111111111111</td></tr><tr><td>3</td><td>Taleem Shah</td><td>2002-02-28</td><td>NULL</td></tr><tr><td>4</td><td>John Dsouza</td><td>2003-08-18</td><td>333333333333</td></tr><tr><td>5</td><td>Ali Shah</td><td>2003-07-05</td><td>101010101010</td></tr><tr><td>6</td><td>Manika Pillai</td><td>2002-03-10</td><td>466444444666</td></tr></tbody></table></div>
+<p>Some attendance records:</p>
+<pre><code>INSERT INTO ATTENDANCE VALUES (&#x27;2024-07-01&#x27;, 1, &#x27;P&#x27;), (&#x27;2024-07-01&#x27;, 2, &#x27;P&#x27;), (&#x27;2024-07-01&#x27;, 3, &#x27;A&#x27;),
+(&#x27;2024-07-01&#x27;, 4, &#x27;P&#x27;), (&#x27;2024-07-01&#x27;, 5, &#x27;A&#x27;), (&#x27;2024-07-01&#x27;, 6, &#x27;P&#x27;), (&#x27;2024-07-02&#x27;, 1, &#x27;P&#x27;), (&#x27;2024-07-02&#x27;, 2, &#x27;A&#x27;);</code></pre>
+<p>MySQL allows several rows in one INSERT, separated by commas, as above.</p>
+<p>What MySQL rejects:</p>
+<ul><li><code>INSERT INTO STUDENT VALUES (7, &#x27;Kiran Rao&#x27;, &#x27;2003-01-11&#x27;, &#x27;999999999999&#x27;);</code> — rejected, because no guardian with GUID 999999999999 exists (foreign key violation).</li><li><code>INSERT INTO STUDENT VALUES (1, &#x27;Neha Jain&#x27;, &#x27;2003-04-02&#x27;, NULL);</code> — rejected, because RollNumber 1 already exists (duplicate primary key).</li><li><code>INSERT INTO GUARDIAN VALUES (&#x27;121212121212&#x27;, &#x27;Asha Rao&#x27;, &#x27;9818184855&#x27;, &#x27;Pune&#x27;);</code> — rejected, because GPhone is UNIQUE and this number belongs to Hitesh Shah.</li></ul>
+<blockquote><p><strong>Activity:</strong> Insert the attendance of all six students for 3 July 2024 using a single INSERT statement.</p></blockquote>
+<h2 id="9-6-sql-for-data-query">9.6 SQL for data query</h2>
+<p>Storing data is only half the job; the real power of SQL is in fetching exactly the rows and columns we need.</p>
+<h3 id="9-6-1-select-statement">9.6.1 SELECT statement</h3>
+<pre><code>SELECT attribute1, attribute2, ...
+FROM table_name
+WHERE condition;</code></pre>
+<ul><li>The <strong>FROM</strong> clause names the table to read.</li><li>The list after <strong>SELECT</strong> names the columns to show (<code>*</code> means all columns). This is the relational <em>projection</em>.</li><li>The <strong>WHERE</strong> clause keeps only the rows for which the condition is true (the relational <em>selection</em>). It is optional.</li></ul>
+<p>The order in which MySQL logically processes a full query is FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY.</p>
+<p><strong>Row order:</strong> a relation is a <em>set</em> of rows, so without ORDER BY the order of output rows is not guaranteed. MySQL&#x27;s default storage engine (InnoDB) keeps a table&#x27;s rows arranged by primary key, so a plain <code>SELECT * FROM table;</code> usually lists them in primary-key order — this is why GUARDIAN above came out sorted by GUID and not in the order of insertion. The outputs in these notes follow that order.</p>
+<p>Show the name and date of birth of the student with roll number 1:</p>
+<pre><code>SELECT SName, SDateofBirth FROM STUDENT WHERE RollNumber = 1;</code></pre>
+<div class="table"><table><thead><tr><th>SName</th><th>SDateofBirth</th></tr></thead><tbody><tr><td>Atharv Ahuja</td><td>2003-05-15</td></tr></tbody></table></div>
+<p>Show the names of all students:</p>
+<pre><code>SELECT SName FROM STUDENT;</code></pre>
+<div class="table"><table><thead><tr><th>SName</th></tr></thead><tbody><tr><td>Atharv Ahuja</td></tr><tr><td>Daizy Bhutia</td></tr><tr><td>Taleem Shah</td></tr><tr><td>John Dsouza</td></tr><tr><td>Ali Shah</td></tr><tr><td>Manika Pillai</td></tr></tbody></table></div>
+<h3 id="9-6-2-querying-using-database-office">9.6.2 Querying using database OFFICE</h3>
+<p>To practise queries we use the database <strong>OFFICE</strong>, whose table EMPLOYEE holds employee number, name, salary, bonus and department ID. Some employees have not been given a bonus yet, so their Bonus is NULL.</p>
+<pre><code>SELECT * FROM EMPLOYEE;</code></pre>
+<div class="table"><table><thead><tr><th>EmpNo</th><th>Ename</th><th>Salary</th><th>Bonus</th><th>DeptId</th></tr></thead><tbody><tr><td>101</td><td>Aaliya</td><td>10000</td><td>234</td><td>D02</td></tr><tr><td>102</td><td>Kritika</td><td>60000</td><td>123</td><td>D01</td></tr><tr><td>103</td><td>Shabbir</td><td>45000</td><td>566</td><td>D01</td></tr><tr><td>104</td><td>Gurpreet</td><td>19000</td><td>565</td><td>D04</td></tr><tr><td>105</td><td>Joseph</td><td>34000</td><td>875</td><td>D03</td></tr><tr><td>106</td><td>Sanya</td><td>48000</td><td>695</td><td>D02</td></tr><tr><td>107</td><td>Vergese</td><td>15000</td><td>NULL</td><td>D01</td></tr><tr><td>108</td><td>Nachaobi</td><td>29000</td><td>NULL</td><td>D05</td></tr><tr><td>109</td><td>Daribha</td><td>42000</td><td>NULL</td><td>D04</td></tr><tr><td>110</td><td>Tanya</td><td>50000</td><td>467</td><td>D05</td></tr></tbody></table></div>
+<h3 id="a-retrieve-selected-columns-and-use-arithmetic">(A) Retrieve selected columns and use arithmetic</h3>
+<pre><code>SELECT EmpNo, Ename, Salary FROM EMPLOYEE WHERE DeptId = &#x27;D01&#x27;;</code></pre>
+<div class="table"><table><thead><tr><th>EmpNo</th><th>Ename</th><th>Salary</th></tr></thead><tbody><tr><td>102</td><td>Kritika</td><td>60000</td></tr><tr><td>103</td><td>Shabbir</td><td>45000</td></tr><tr><td>107</td><td>Vergese</td><td>15000</td></tr></tbody></table></div>
+<p>Arithmetic operators can be used on columns in the SELECT list. The table itself is not changed.</p>
+<pre><code>SELECT Ename, Salary * 12 FROM EMPLOYEE WHERE DeptId = &#x27;D02&#x27;;</code></pre>
+<div class="table"><table><thead><tr><th>Ename</th><th>Salary * 12</th></tr></thead><tbody><tr><td>Aaliya</td><td>120000</td></tr><tr><td>Sanya</td><td>576000</td></tr></tbody></table></div>
+<h3 id="b-renaming-a-column-column-alias">(B) Renaming a column — column alias</h3>
+<p>The heading <code>Salary * 12</code> is not friendly. An <strong>alias</strong> gives a column a temporary name in the output using <code>AS</code>. An alias containing a space must be inside quotes.</p>
+<pre><code>SELECT Ename AS Name, Salary * 12 AS &#x27;Annual Income&#x27; FROM EMPLOYEE WHERE DeptId = &#x27;D02&#x27;;</code></pre>
+<div class="table"><table><thead><tr><th>Name</th><th>Annual Income</th></tr></thead><tbody><tr><td>Aaliya</td><td>120000</td></tr><tr><td>Sanya</td><td>576000</td></tr></tbody></table></div>
+<p>The keyword AS is optional (<code>SELECT Ename Name …</code> also works), but writing it is clearer. A table can have an alias too (<code>FROM EMPLOYEE E</code>) — very useful in joins (9.11).</p>
+<h3 id="c-distinct-clause">(C) DISTINCT clause</h3>
+<p><code>SELECT DeptId FROM EMPLOYEE;</code> prints ten department IDs, with repeats. <strong>DISTINCT</strong> removes duplicate rows from the result:</p>
+<pre><code>SELECT DISTINCT DeptId FROM EMPLOYEE;</code></pre>
+<div class="table"><table><thead><tr><th>DeptId</th></tr></thead><tbody><tr><td>D02</td></tr><tr><td>D01</td></tr><tr><td>D04</td></tr><tr><td>D03</td></tr><tr><td>D05</td></tr></tbody></table></div>
+<p>When several columns follow DISTINCT, it removes rows in which the <em>combination</em> of all those columns repeats.</p>
+<h3 id="d-where-clause-and-operators">(D) WHERE clause and operators</h3>
+<p><strong>CBSE syllabus addition — operators used in conditions and expressions:</strong></p>
+<div class="table"><table><thead><tr><th>Type</th><th>Operators</th><th>Example</th></tr></thead><tbody><tr><td>Arithmetic (mathematical)</td><td><code>+</code>  <code>-</code>  <code>*</code>  <code>/</code>  <code>%</code> or MOD (remainder), DIV (integer division)</td><td><code>Salary + Bonus</code>, <code>17 % 5</code> gives 2, <code>17 DIV 5</code> gives 3</td></tr><tr><td>Relational (comparison)</td><td><code>=</code>  <code>&lt;&gt;</code> or <code>!=</code>  <code>&lt;</code>  <code>&gt;</code>  <code>&lt;=</code>  <code>&gt;=</code></td><td><code>Salary &gt;= 40000</code>, <code>DeptId &lt;&gt; &#x27;D01&#x27;</code></td></tr><tr><td>Logical</td><td><code>AND</code>, <code>OR</code>, <code>NOT</code></td><td><code>Salary &gt; 40000 AND DeptId = &#x27;D01&#x27;</code></td></tr><tr><td>Special</td><td><code>BETWEEN … AND …</code>, <code>IN (…)</code>, <code>LIKE</code>, <code>IS NULL</code></td><td>explained below</td></tr></tbody></table></div>
+<p>Precedence: NOT is applied before AND, and AND before OR; use brackets to make your meaning clear.</p>
+<p>Employees of D04 earning more than 5000:</p>
+<pre><code>SELECT * FROM EMPLOYEE WHERE Salary &gt; 5000 AND DeptId = &#x27;D04&#x27;;</code></pre>
+<div class="table"><table><thead><tr><th>EmpNo</th><th>Ename</th><th>Salary</th><th>Bonus</th><th>DeptId</th></tr></thead><tbody><tr><td>104</td><td>Gurpreet</td><td>19000</td><td>565</td><td>D04</td></tr><tr><td>109</td><td>Daribha</td><td>42000</td><td>NULL</td><td>D04</td></tr></tbody></table></div>
+<p>Employees <strong>not</strong> in department D01:</p>
+<pre><code>SELECT Ename, DeptId FROM EMPLOYEE WHERE NOT DeptId = &#x27;D01&#x27;;</code></pre>
+<div class="table"><table><thead><tr><th>Ename</th><th>DeptId</th></tr></thead><tbody><tr><td>Aaliya</td><td>D02</td></tr><tr><td>Gurpreet</td><td>D04</td></tr><tr><td>Joseph</td><td>D03</td></tr><tr><td>Sanya</td><td>D02</td></tr><tr><td>Nachaobi</td><td>D05</td></tr><tr><td>Daribha</td><td>D04</td></tr><tr><td>Tanya</td><td>D05</td></tr></tbody></table></div>
+<p>The same result comes from <code>WHERE DeptId &lt;&gt; &#x27;D01&#x27;</code> or <code>WHERE DeptId != &#x27;D01&#x27;</code>.</p>
+<p><strong>BETWEEN (CBSE syllabus addition).</strong> <code>BETWEEN a AND b</code> checks a range <strong>including both ends</strong>, so it is the same as <code>&gt;= a AND &lt;= b</code>.</p>
+<pre><code>SELECT Ename, Salary FROM EMPLOYEE WHERE Salary BETWEEN 20000 AND 50000;</code></pre>
+<div class="table"><table><thead><tr><th>Ename</th><th>Salary</th></tr></thead><tbody><tr><td>Shabbir</td><td>45000</td></tr><tr><td>Joseph</td><td>34000</td></tr><tr><td>Sanya</td><td>48000</td></tr><tr><td>Nachaobi</td><td>29000</td></tr><tr><td>Daribha</td><td>42000</td></tr><tr><td>Tanya</td><td>50000</td></tr></tbody></table></div>
+<p><code>NOT BETWEEN 20000 AND 50000</code> gives the other five employees. BETWEEN also works on dates: <code>WHERE SDateofBirth BETWEEN &#x27;2003-01-01&#x27; AND &#x27;2003-12-31&#x27;</code>.</p>
+<h3 id="e-membership-operator-in">(E) Membership operator IN</h3>
+<p><code>IN</code> checks whether a value is one of a list. It replaces a chain of ORs. Employees working in D01, D02 or D04:</p>
+<pre><code>SELECT EmpNo, Ename, DeptId FROM EMPLOYEE WHERE DeptId IN (&#x27;D01&#x27;, &#x27;D02&#x27;, &#x27;D04&#x27;);</code></pre>
+<div class="table"><table><thead><tr><th>EmpNo</th><th>Ename</th><th>DeptId</th></tr></thead><tbody><tr><td>101</td><td>Aaliya</td><td>D02</td></tr><tr><td>102</td><td>Kritika</td><td>D01</td></tr><tr><td>103</td><td>Shabbir</td><td>D01</td></tr><tr><td>104</td><td>Gurpreet</td><td>D04</td></tr><tr><td>106</td><td>Sanya</td><td>D02</td></tr><tr><td>107</td><td>Vergese</td><td>D01</td></tr><tr><td>109</td><td>Daribha</td><td>D04</td></tr></tbody></table></div>
+<p>This is the same as <code>WHERE DeptId = &#x27;D01&#x27; OR DeptId = &#x27;D02&#x27; OR DeptId = &#x27;D04&#x27;</code>. <code>NOT IN</code> keeps the rows whose value is <em>not</em> in the list:</p>
+<pre><code>SELECT EmpNo, Ename, DeptId FROM EMPLOYEE WHERE DeptId NOT IN (&#x27;D01&#x27;, &#x27;D02&#x27;, &#x27;D04&#x27;);</code></pre>
+<div class="table"><table><thead><tr><th>EmpNo</th><th>Ename</th><th>DeptId</th></tr></thead><tbody><tr><td>105</td><td>Joseph</td><td>D03</td></tr><tr><td>108</td><td>Nachaobi</td><td>D05</td></tr><tr><td>110</td><td>Tanya</td><td>D05</td></tr></tbody></table></div>
+<h3 id="f-order-by-clause">(F) ORDER BY clause</h3>
+<p>ORDER BY arranges the output rows. Ascending order (<code>ASC</code>) is the default; <code>DESC</code> gives descending order. ORDER BY is always the last clause of the query.</p>
+<pre><code>SELECT EmpNo, Ename, Salary FROM EMPLOYEE ORDER BY Salary;</code></pre>
+<div class="table"><table><thead><tr><th>EmpNo</th><th>Ename</th><th>Salary</th></tr></thead><tbody><tr><td>101</td><td>Aaliya</td><td>10000</td></tr><tr><td>107</td><td>Vergese</td><td>15000</td></tr><tr><td>104</td><td>Gurpreet</td><td>19000</td></tr><tr><td>108</td><td>Nachaobi</td><td>29000</td></tr><tr><td>105</td><td>Joseph</td><td>34000</td></tr><tr><td>109</td><td>Daribha</td><td>42000</td></tr><tr><td>103</td><td>Shabbir</td><td>45000</td></tr><tr><td>106</td><td>Sanya</td><td>48000</td></tr><tr><td>110</td><td>Tanya</td><td>50000</td></tr><tr><td>102</td><td>Kritika</td><td>60000</td></tr></tbody></table></div>
+<pre><code>SELECT EmpNo, Ename, Salary FROM EMPLOYEE ORDER BY Salary DESC;</code></pre>
+<div class="table"><table><thead><tr><th>EmpNo</th><th>Ename</th><th>Salary</th></tr></thead><tbody><tr><td>102</td><td>Kritika</td><td>60000</td></tr><tr><td>110</td><td>Tanya</td><td>50000</td></tr><tr><td>106</td><td>Sanya</td><td>48000</td></tr><tr><td>103</td><td>Shabbir</td><td>45000</td></tr><tr><td>109</td><td>Daribha</td><td>42000</td></tr><tr><td>105</td><td>Joseph</td><td>34000</td></tr><tr><td>108</td><td>Nachaobi</td><td>29000</td></tr><tr><td>104</td><td>Gurpreet</td><td>19000</td></tr><tr><td>107</td><td>Vergese</td><td>15000</td></tr><tr><td>101</td><td>Aaliya</td><td>10000</td></tr></tbody></table></div>
+<p>Sorting on two columns — department in ascending order and, within the same department, salary in descending order:</p>
+<pre><code>SELECT DeptId, Ename, Salary FROM EMPLOYEE ORDER BY DeptId, Salary DESC;</code></pre>
+<div class="table"><table><thead><tr><th>DeptId</th><th>Ename</th><th>Salary</th></tr></thead><tbody><tr><td>D01</td><td>Kritika</td><td>60000</td></tr><tr><td>D01</td><td>Shabbir</td><td>45000</td></tr><tr><td>D01</td><td>Vergese</td><td>15000</td></tr><tr><td>D02</td><td>Sanya</td><td>48000</td></tr><tr><td>D02</td><td>Aaliya</td><td>10000</td></tr><tr><td>D03</td><td>Joseph</td><td>34000</td></tr><tr><td>D04</td><td>Daribha</td><td>42000</td></tr><tr><td>D04</td><td>Gurpreet</td><td>19000</td></tr><tr><td>D05</td><td>Tanya</td><td>50000</td></tr><tr><td>D05</td><td>Nachaobi</td><td>29000</td></tr></tbody></table></div>
+<p>Text is sorted alphabetically, dates chronologically. You may also sort by an alias: <code>ORDER BY &#x27;Annual Income&#x27;</code> does <em>not</em> work as intended (a quoted string is a constant), so either write an alias without spaces such as <code>AS AnnualIncome</code> and use <code>ORDER BY AnnualIncome</code>, or quote the alias with backticks: `<code>ORDER BY </code>Annual Income<code> </code>`.</p>
+<h3 id="g-handling-null-values">(G) Handling NULL values</h3>
+<p><strong>NULL</strong> means &quot;value not known / not applicable&quot;. It is not zero and not an empty string. Two rules follow:</p>
+<ol><li>Any arithmetic with NULL gives NULL: <code>Salary + NULL</code> is NULL.</li><li>NULL cannot be tested with <code>=</code> or <code>&lt;&gt;</code>. A comparison with NULL is neither true nor false (it is &quot;unknown&quot;), so <code>WHERE Bonus = NULL</code> selects <strong>no</strong> rows. Use <strong>IS NULL</strong> and <strong>IS NOT NULL</strong> (CBSE syllabus addition).</li></ol>
+<pre><code>SELECT * FROM EMPLOYEE WHERE Bonus IS NULL;</code></pre>
+<div class="table"><table><thead><tr><th>EmpNo</th><th>Ename</th><th>Salary</th><th>Bonus</th><th>DeptId</th></tr></thead><tbody><tr><td>107</td><td>Vergese</td><td>15000</td><td>NULL</td><td>D01</td></tr><tr><td>108</td><td>Nachaobi</td><td>29000</td><td>NULL</td><td>D05</td></tr><tr><td>109</td><td>Daribha</td><td>42000</td><td>NULL</td><td>D04</td></tr></tbody></table></div>
+<pre><code>SELECT Ename, Bonus FROM EMPLOYEE WHERE Bonus IS NOT NULL AND Salary &gt; 40000;</code></pre>
+<div class="table"><table><thead><tr><th>Ename</th><th>Bonus</th></tr></thead><tbody><tr><td>Kritika</td><td>123</td></tr><tr><td>Shabbir</td><td>566</td></tr><tr><td>Sanya</td><td>695</td></tr><tr><td>Tanya</td><td>467</td></tr></tbody></table></div>
+<p>Watch the NULLs spread through arithmetic:</p>
+<pre><code>SELECT Ename, Salary + Bonus AS Total FROM EMPLOYEE WHERE DeptId IN (&#x27;D01&#x27;, &#x27;D04&#x27;);</code></pre>
+<div class="table"><table><thead><tr><th>Ename</th><th>Total</th></tr></thead><tbody><tr><td>Kritika</td><td>60123</td></tr><tr><td>Shabbir</td><td>45566</td></tr><tr><td>Gurpreet</td><td>19565</td></tr><tr><td>Vergese</td><td>NULL</td></tr><tr><td>Daribha</td><td>NULL</td></tr></tbody></table></div>
+<pre><code>SELECT * FROM EMPLOYEE WHERE Bonus = NULL;</code></pre>
+<p>Output: <code>Empty set</code> (no row satisfies the condition).</p>
+<p>(MySQL&#x27;s IFNULL function can replace NULL by a value, e.g. <code>Salary + IFNULL(Bonus, 0)</code>, but it is not part of the syllabus.)</p>
+<h3 id="h-substring-pattern-matching-like">(H) Substring pattern matching — LIKE</h3>
+<p>Sometimes we know only part of a value: &quot;names starting with K&quot;. <code>LIKE</code> compares text with a <strong>pattern</strong> made of two wildcard characters:</p>
+<div class="table"><table><thead><tr><th>Wildcard</th><th>Matches</th><th>Example pattern</th><th>Matches</th></tr></thead><tbody><tr><td><code>%</code></td><td>any sequence of zero or more characters</td><td><code>&#x27;K%&#x27;</code></td><td>Kritika, K, Kabir</td></tr><tr><td><code>_</code> (underscore)</td><td>exactly one character</td><td><code>&#x27;_a%&#x27;</code></td><td>any value whose 2nd letter is a</td></tr></tbody></table></div>
+<p>In MySQL&#x27;s default setting, LIKE comparisons on text ignore case (&#x27;k%&#x27; also finds Kritika).</p>
+<p>Names starting with K:</p>
+<pre><code>SELECT * FROM EMPLOYEE WHERE Ename LIKE &#x27;K%&#x27;;</code></pre>
+<div class="table"><table><thead><tr><th>EmpNo</th><th>Ename</th><th>Salary</th><th>Bonus</th><th>DeptId</th></tr></thead><tbody><tr><td>102</td><td>Kritika</td><td>60000</td><td>123</td><td>D01</td></tr></tbody></table></div>
+<p>Names ending with a:</p>
+<pre><code>SELECT Ename, DeptId FROM EMPLOYEE WHERE Ename LIKE &#x27;%a&#x27;;</code></pre>
+<div class="table"><table><thead><tr><th>Ename</th><th>DeptId</th></tr></thead><tbody><tr><td>Aaliya</td><td>D02</td></tr><tr><td>Kritika</td><td>D01</td></tr><tr><td>Sanya</td><td>D02</td></tr><tr><td>Daribha</td><td>D04</td></tr><tr><td>Tanya</td><td>D05</td></tr></tbody></table></div>
+<p>Names of exactly five letters (five underscores):</p>
+<pre><code>SELECT Ename FROM EMPLOYEE WHERE Ename LIKE &#x27;_____&#x27;;</code></pre>
+<div class="table"><table><thead><tr><th>Ename</th></tr></thead><tbody><tr><td>Sanya</td></tr><tr><td>Tanya</td></tr></tbody></table></div>
+<p>Names with a as the second letter:</p>
+<pre><code>SELECT Ename FROM EMPLOYEE WHERE Ename LIKE &#x27;_a%&#x27;;</code></pre>
+<div class="table"><table><thead><tr><th>Ename</th></tr></thead><tbody><tr><td>Aaliya</td></tr><tr><td>Sanya</td></tr><tr><td>Nachaobi</td></tr><tr><td>Daribha</td></tr><tr><td>Tanya</td></tr></tbody></table></div>
+<p>Names containing the letter e anywhere, and names that do <em>not</em> contain the letter i:</p>
+<pre><code>SELECT Ename FROM EMPLOYEE WHERE Ename LIKE &#x27;%e%&#x27;;</code></pre>
+<div class="table"><table><thead><tr><th>Ename</th></tr></thead><tbody><tr><td>Gurpreet</td></tr><tr><td>Joseph</td></tr><tr><td>Vergese</td></tr></tbody></table></div>
+<pre><code>SELECT Ename FROM EMPLOYEE WHERE Ename NOT LIKE &#x27;%i%&#x27;;</code></pre>
+<div class="table"><table><thead><tr><th>Ename</th></tr></thead><tbody><tr><td>Gurpreet</td></tr><tr><td>Joseph</td></tr><tr><td>Sanya</td></tr><tr><td>Vergese</td></tr><tr><td>Tanya</td></tr></tbody></table></div>
+<blockquote><p><strong>Quick check:</strong> What does <code>LIKE &#x27;%&#x27;</code> match? <em>Answer:</em> every non-NULL value, because % allows any number of characters, even zero. It does not match NULL.</p></blockquote>
+<h2 id="9-7-data-updation-and-deletion">9.7 Data updation and deletion</h2>
+<h3 id="9-7-1-data-updation">9.7.1 Data updation</h3>
+<p><code>UPDATE</code> changes values in existing rows.</p>
+<pre><code>UPDATE table_name
+SET attribute1 = value1, attribute2 = value2, ...
+WHERE condition;</code></pre>
+<p>Taleem Shah (roll 3) turns out to be the sibling of Ali Shah, so his guardian is Hitesh Shah (GUID 101010101010):</p>
+<pre><code>UPDATE STUDENT SET GUID = &#x27;101010101010&#x27; WHERE RollNumber = 3;</code></pre>
+<pre><code>SELECT * FROM STUDENT;</code></pre>
+<div class="table"><table><thead><tr><th>RollNumber</th><th>SName</th><th>SDateofBirth</th><th>GUID</th></tr></thead><tbody><tr><td>1</td><td>Atharv Ahuja</td><td>2003-05-15</td><td>444444444444</td></tr><tr><td>2</td><td>Daizy Bhutia</td><td>2002-02-28</td><td>111111111111</td></tr><tr><td>3</td><td>Taleem Shah</td><td>2002-02-28</td><td>101010101010</td></tr><tr><td>4</td><td>John Dsouza</td><td>2003-08-18</td><td>333333333333</td></tr><tr><td>5</td><td>Ali Shah</td><td>2003-07-05</td><td>101010101010</td></tr><tr><td>6</td><td>Manika Pillai</td><td>2002-03-10</td><td>466444444666</td></tr></tbody></table></div>
+<p>Several columns can be changed in one statement. Sujata Pillai has moved and changed her number:</p>
+<pre><code>UPDATE GUARDIAN SET GAddress = &#x27;WZ-68, Azad Avenue, Bhopal&#x27;, GPhone = &#x27;9010810547&#x27; WHERE GUID = &#x27;466444444666&#x27;;</code></pre>
+<pre><code>SELECT * FROM GUARDIAN WHERE GUID = &#x27;466444444666&#x27;;</code></pre>
+<div class="table"><table><thead><tr><th>GUID</th><th>GName</th><th>GPhone</th><th>GAddress</th></tr></thead><tbody><tr><td>466444444666</td><td>Sujata Pillai</td><td>9010810547</td><td>WZ-68, Azad Avenue, Bhopal</td></tr></tbody></table></div>
+<p>The new value can be an expression using the old value, e.g. <code>UPDATE EMPLOYEE SET Salary = Salary + 1000 WHERE DeptId = &#x27;D01&#x27;;</code>.</p>
+<p><strong>Caution:</strong> without a WHERE clause, UPDATE changes <strong>every</strong> row: <code>UPDATE STUDENT SET GUID = &#x27;101010101010&#x27;;</code> would give all students the same guardian.</p>
+<h3 id="9-7-2-data-deletion">9.7.2 Data deletion</h3>
+<p><code>DELETE</code> removes whole rows (never part of a row) from a table.</p>
+<pre><code>DELETE FROM table_name WHERE condition;</code></pre>
+<p>Daizy Bhutia (roll 2) has left the school. The statement <code>DELETE FROM STUDENT WHERE RollNumber = 2;</code> is <strong>refused</strong> at first, because rows of ATTENDANCE still refer to roll 2 through the foreign key (deleting the student would leave &quot;orphan&quot; attendance rows). So her attendance is deleted first, then her record:</p>
+<pre><code>DELETE FROM ATTENDANCE WHERE RollNumber = 2;
+DELETE FROM STUDENT WHERE RollNumber = 2;</code></pre>
+<pre><code>SELECT * FROM STUDENT;</code></pre>
+<div class="table"><table><thead><tr><th>RollNumber</th><th>SName</th><th>SDateofBirth</th><th>GUID</th></tr></thead><tbody><tr><td>1</td><td>Atharv Ahuja</td><td>2003-05-15</td><td>444444444444</td></tr><tr><td>3</td><td>Taleem Shah</td><td>2002-02-28</td><td>101010101010</td></tr><tr><td>4</td><td>John Dsouza</td><td>2003-08-18</td><td>333333333333</td></tr><tr><td>5</td><td>Ali Shah</td><td>2003-07-05</td><td>101010101010</td></tr><tr><td>6</td><td>Manika Pillai</td><td>2002-03-10</td><td>466444444666</td></tr></tbody></table></div>
+<p><strong>Caution:</strong> <code>DELETE FROM STUDENT;</code> with no WHERE removes all rows but keeps the (now empty) table; <code>DROP TABLE STUDENT;</code> removes the table itself.</p>
+<h2 id="9-8-functions-in-sql">9.8 Functions in SQL</h2>
+<p>A <strong>function</strong> takes one or more values (arguments), does a fixed job, and returns a value. MySQL has two kinds:</p>
+<div class="table"><table><thead><tr><th>Single-row (scalar) functions</th><th>Multiple-row (aggregate / group) functions</th></tr></thead><tbody><tr><td>work on one row at a time and return <strong>one result per row</strong></td><td>work on a set of rows and return <strong>one result for the whole set</strong> (or for each group)</td></tr><tr><td>e.g. 10 rows in → 10 values out</td><td>e.g. 10 rows in → 1 value out</td></tr><tr><td>can be used in SELECT, WHERE and ORDER BY</td><td>used in SELECT and HAVING, not in WHERE</td></tr><tr><td>math, string and date functions: ROUND, UCASE, MONTH …</td><td>MAX, MIN, AVG, SUM, COUNT</td></tr></tbody></table></div>
+<p>For this section we use the database <strong>CARSHOWROOM</strong> of a car dealer, with four tables. Prices are stored as DECIMAL(10,2).</p>
+<pre><code>SELECT * FROM INVENTORY;</code></pre>
+<div class="table"><table><thead><tr><th>CarId</th><th>CarName</th><th>Price</th><th>Model</th><th>YearManufacture</th><th>FuelType</th><th>FinalPrice</th></tr></thead><tbody><tr><td>B001</td><td>Baleno</td><td>567031.00</td><td>Sigma1.2</td><td>2019</td><td>Petrol</td><td>NULL</td></tr><tr><td>B002</td><td>Baleno</td><td>647858.00</td><td>Delta1.2</td><td>2018</td><td>Petrol</td><td>NULL</td></tr><tr><td>D001</td><td>Dzire</td><td>582613.00</td><td>LXI</td><td>2017</td><td>Petrol</td><td>NULL</td></tr><tr><td>D002</td><td>Dzire</td><td>673112.00</td><td>VXI</td><td>2018</td><td>Petrol</td><td>NULL</td></tr><tr><td>E001</td><td>EECO</td><td>355205.00</td><td>5 STR STD</td><td>2017</td><td>CNG</td><td>NULL</td></tr><tr><td>E002</td><td>EECO</td><td>654914.00</td><td>CARE</td><td>2018</td><td>CNG</td><td>NULL</td></tr><tr><td>S001</td><td>SWIFT</td><td>514000.00</td><td>LXI</td><td>2017</td><td>Petrol</td><td>NULL</td></tr><tr><td>S002</td><td>SWIFT</td><td>614000.00</td><td>VXI</td><td>2018</td><td>Petrol</td><td>NULL</td></tr></tbody></table></div>
+<p>FinalPrice is still empty; we will fill it using a function.</p>
+<pre><code>SELECT * FROM CUSTOMER;</code></pre>
+<div class="table"><table><thead><tr><th>CustId</th><th>CustName</th><th>CustAdd</th><th>Phone</th><th>Email</th></tr></thead><tbody><tr><td>C0001</td><td>Amit Saha</td><td>L-10, Pitampura</td><td>4564587852</td><td>amitsaha2@mymail.in</td></tr><tr><td>C0002</td><td>Rehnuma</td><td>J-12, Saket</td><td>5527688761</td><td>rehnuma@webpost.in</td></tr><tr><td>C0003</td><td>Charvi</td><td>10/9, FF, Rohini</td><td>6811635425</td><td>charvi123@mymail.in</td></tr><tr><td>C0004</td><td>Gurpreet</td><td>A-10/2, SF, Mayur Vihar</td><td>3511056125</td><td>gur_singh@webpost.in</td></tr></tbody></table></div>
+<pre><code>SELECT * FROM SALE;</code></pre>
+<div class="table"><table><thead><tr><th>InvoiceNo</th><th>CarId</th><th>CustId</th><th>SaleDate</th><th>PaymentMode</th><th>EmpID</th><th>SalePrice</th></tr></thead><tbody><tr><td>I00001</td><td>D001</td><td>C0001</td><td>2019-01-24</td><td>Credit Card</td><td>E004</td><td>613248.00</td></tr><tr><td>I00002</td><td>S001</td><td>C0002</td><td>2018-12-12</td><td>Online</td><td>E001</td><td>590321.00</td></tr><tr><td>I00003</td><td>S002</td><td>C0004</td><td>2019-01-25</td><td>Cheque</td><td>E010</td><td>604000.00</td></tr><tr><td>I00004</td><td>D002</td><td>C0001</td><td>2018-10-15</td><td>Bank Finance</td><td>E007</td><td>659982.00</td></tr><tr><td>I00005</td><td>E001</td><td>C0003</td><td>2018-12-20</td><td>Credit Card</td><td>E002</td><td>369310.00</td></tr><tr><td>I00006</td><td>S002</td><td>C0002</td><td>2019-01-30</td><td>Bank Finance</td><td>E007</td><td>620214.00</td></tr></tbody></table></div>
+<pre><code>SELECT * FROM EMPLOYEE;</code></pre>
+<div class="table"><table><thead><tr><th>EmpID</th><th>EmpName</th><th>DOB</th><th>DOJ</th><th>Designation</th><th>Salary</th></tr></thead><tbody><tr><td>E001</td><td>Rushil</td><td>1994-07-10</td><td>2017-12-12</td><td>Salesman</td><td>25550</td></tr><tr><td>E002</td><td>Sanjay</td><td>1990-03-12</td><td>2016-06-05</td><td>Salesman</td><td>33100</td></tr><tr><td>E003</td><td>Zohar</td><td>1975-08-30</td><td>1999-01-08</td><td>Peon</td><td>20000</td></tr><tr><td>E004</td><td>Arpit</td><td>1989-06-06</td><td>2010-12-02</td><td>Salesman</td><td>39100</td></tr><tr><td>E006</td><td>Sanjucta</td><td>1985-11-03</td><td>2012-07-01</td><td>Receptionist</td><td>27350</td></tr><tr><td>E007</td><td>Mayank</td><td>1993-04-03</td><td>2017-01-01</td><td>Salesman</td><td>27352</td></tr><tr><td>E010</td><td>Rajkumar</td><td>1987-02-26</td><td>2013-10-23</td><td>Salesman</td><td>31111</td></tr></tbody></table></div>
+<h3 id="9-8-1-single-row-functions">9.8.1 Single-row functions</h3>
+<h3 id="a-math-numeric-functions">(A) Math (numeric) functions</h3>
+<div class="table"><table><thead><tr><th>Function</th><th>Returns</th><th>Example</th><th>Output</th></tr></thead><tbody><tr><td>POWER(x, y) or POW(x, y)</td><td>x raised to the power y</td><td>POWER(2, 3)</td><td>8</td></tr><tr><td>ROUND(n, d)</td><td>n rounded to d digits after the decimal point; d = 0 if omitted; a negative d rounds to the left of the point</td><td>ROUND(2912.564, 1)</td><td>2912.6</td></tr><tr><td>MOD(a, b)</td><td>remainder when a is divided by b</td><td>MOD(21, 2)</td><td>1</td></tr></tbody></table></div>
+<pre><code>SELECT POWER(2, 3), POW(5, 2), ROUND(2912.564, 1), ROUND(283.2), ROUND(2.5), ROUND(567.46, -1), MOD(21, 2), MOD(17, 5);</code></pre>
+<div class="table"><table><thead><tr><th>POWER(2, 3)</th><th>POW(5, 2)</th><th>ROUND(2912.564, 1)</th><th>ROUND(283.2)</th><th>ROUND(2.5)</th><th>ROUND(567.46, -1)</th><th>MOD(21, 2)</th><th>MOD(17, 5)</th></tr></thead><tbody><tr><td>8</td><td>25</td><td>2912.6</td><td>283</td><td>3</td><td>570</td><td>1</td><td>2</td></tr></tbody></table></div>
+<p>How ROUND decides: look at the first digit being dropped; 5 or more rounds up, less than 5 drops. So ROUND(283.2) = 283, ROUND(2.5) = 3 (for exact numbers MySQL rounds a half away from zero), and ROUND(567.46, -1) rounds to the nearest ten, 570.</p>
+<p>The showroom charges 12% GST. Show the GST on each car rounded to one decimal place:</p>
+<pre><code>SELECT CarId, Price, ROUND(Price * 0.12, 1) AS GST FROM INVENTORY;</code></pre>
+<div class="table"><table><thead><tr><th>CarId</th><th>Price</th><th>GST</th></tr></thead><tbody><tr><td>B001</td><td>567031.00</td><td>68043.7</td></tr><tr><td>B002</td><td>647858.00</td><td>77743.0</td></tr><tr><td>D001</td><td>582613.00</td><td>69913.6</td></tr><tr><td>D002</td><td>673112.00</td><td>80773.4</td></tr><tr><td>E001</td><td>355205.00</td><td>42624.6</td></tr><tr><td>E002</td><td>654914.00</td><td>78589.7</td></tr><tr><td>S001</td><td>514000.00</td><td>61680.0</td></tr><tr><td>S002</td><td>614000.00</td><td>73680.0</td></tr></tbody></table></div>
+<p>Fill the FinalPrice column (price plus GST) and look at the result:</p>
+<pre><code>UPDATE INVENTORY SET FinalPrice = Price + ROUND(Price * 0.12, 1);</code></pre>
+<pre><code>SELECT CarId, CarName, Price, FinalPrice FROM INVENTORY;</code></pre>
+<div class="table"><table><thead><tr><th>CarId</th><th>CarName</th><th>Price</th><th>FinalPrice</th></tr></thead><tbody><tr><td>B001</td><td>Baleno</td><td>567031.00</td><td>635074.7</td></tr><tr><td>B002</td><td>Baleno</td><td>647858.00</td><td>725601.0</td></tr><tr><td>D001</td><td>Dzire</td><td>582613.00</td><td>652526.6</td></tr><tr><td>D002</td><td>Dzire</td><td>673112.00</td><td>753885.4</td></tr><tr><td>E001</td><td>EECO</td><td>355205.00</td><td>397829.6</td></tr><tr><td>E002</td><td>EECO</td><td>654914.00</td><td>733503.7</td></tr><tr><td>S001</td><td>SWIFT</td><td>514000.00</td><td>575680.0</td></tr><tr><td>S002</td><td>SWIFT</td><td>614000.00</td><td>687680.0</td></tr></tbody></table></div>
+<p>For an advertisement, the dealer quotes prices in full thousands. MOD gives the part beyond the last full thousand, which is then knocked off:</p>
+<pre><code>SELECT CarId, Price, MOD(Price, 1000) AS Extra, Price - MOD(Price, 1000) AS Quoted FROM INVENTORY WHERE FuelType = &#x27;CNG&#x27;;</code></pre>
+<div class="table"><table><thead><tr><th>CarId</th><th>Price</th><th>Extra</th><th>Quoted</th></tr></thead><tbody><tr><td>E001</td><td>355205.00</td><td>205.00</td><td>355000.00</td></tr><tr><td>E002</td><td>654914.00</td><td>914.00</td><td>654000.00</td></tr></tbody></table></div>
+<h3 id="b-string-functions">(B) String functions</h3>
+<p>Positions inside a string are counted from <strong>1</strong>.</p>
+<div class="table"><table><thead><tr><th>Function</th><th>Returns</th><th>Example</th><th>Output</th></tr></thead><tbody><tr><td>UCASE(s) / UPPER(s)</td><td>s in capital letters</td><td>UCASE(&#x27;Informatics&#x27;)</td><td>INFORMATICS</td></tr><tr><td>LCASE(s) / LOWER(s)</td><td>s in small letters</td><td>LCASE(&#x27;CompuTER&#x27;)</td><td>computer</td></tr><tr><td>MID(s, p, n) / SUBSTRING(s, p, n) / SUBSTR(s, p, n)</td><td>n characters of s starting at position p; with SUBSTRING/SUBSTR, if n is left out, everything from p to the end is returned</td><td>MID(&#x27;Informatics&#x27;, 3, 4)</td><td>form</td></tr><tr><td>LENGTH(s)</td><td>number of characters (strictly, bytes) in s</td><td>LENGTH(&#x27;Hello World&#x27;)</td><td>11</td></tr><tr><td>LEFT(s, n)</td><td>first n characters</td><td>LEFT(&#x27;Computer&#x27;, 4)</td><td>Comp</td></tr><tr><td>RIGHT(s, n)</td><td>last n characters</td><td>RIGHT(&#x27;Computer&#x27;, 3)</td><td>ter</td></tr><tr><td>INSTR(s, t)</td><td>position of the first occurrence of t in s; <strong>0 if not found</strong></td><td>INSTR(&#x27;Informatics&#x27;, &#x27;for&#x27;)</td><td>3</td></tr><tr><td>LTRIM(s)</td><td>s without leading (left) spaces</td><td>LTRIM(&#x27;  DELHI  &#x27;)</td><td>&#x27;DELHI  &#x27;</td></tr><tr><td>RTRIM(s)</td><td>s without trailing (right) spaces</td><td>RTRIM(&#x27;  DELHI  &#x27;)</td><td>&#x27;  DELHI&#x27;</td></tr><tr><td>TRIM(s)</td><td>s without leading and trailing spaces</td><td>TRIM(&#x27;  DELHI  &#x27;)</td><td>&#x27;DELHI&#x27;</td></tr></tbody></table></div>
+<pre><code>SELECT UCASE(&#x27;Informatics Practices&#x27;), LCASE(&#x27;CompuTER&#x27;), LENGTH(&#x27;Hello World&#x27;), INSTR(&#x27;Informatics&#x27;, &#x27;for&#x27;), INSTR(&#x27;Informatics&#x27;, &#x27;x&#x27;);</code></pre>
+<div class="table"><table><thead><tr><th>UCASE(&#x27;Informatics Practices&#x27;)</th><th>LCASE(&#x27;CompuTER&#x27;)</th><th>LENGTH(&#x27;Hello World&#x27;)</th><th>INSTR(&#x27;Informatics&#x27;, &#x27;for&#x27;)</th><th>INSTR(&#x27;Informatics&#x27;, &#x27;x&#x27;)</th></tr></thead><tbody><tr><td>INFORMATICS PRACTICES</td><td>computer</td><td>11</td><td>3</td><td>0</td></tr></tbody></table></div>
+<pre><code>SELECT MID(&#x27;Informatics&#x27;, 3, 4), SUBSTRING(&#x27;Informatics&#x27;, 5), LEFT(&#x27;Computer&#x27;, 4), RIGHT(&#x27;Computer&#x27;, 3);</code></pre>
+<div class="table"><table><thead><tr><th>MID(&#x27;Informatics&#x27;, 3, 4)</th><th>SUBSTRING(&#x27;Informatics&#x27;, 5)</th><th>LEFT(&#x27;Computer&#x27;, 4)</th><th>RIGHT(&#x27;Computer&#x27;, 3)</th></tr></thead><tbody><tr><td>form</td><td>rmatics</td><td>Comp</td><td>ter</td></tr></tbody></table></div>
+<p>Spaces cannot be seen in output, so we check the trim functions with LENGTH. &#x27;  DELHI  &#x27; has 2 + 5 + 2 = 9 characters:</p>
+<pre><code>SELECT LENGTH(&#x27;  DELHI  &#x27;), LENGTH(LTRIM(&#x27;  DELHI  &#x27;)), LENGTH(RTRIM(&#x27;  DELHI  &#x27;)), LENGTH(TRIM(&#x27;  DELHI  &#x27;));</code></pre>
+<div class="table"><table><thead><tr><th>LENGTH(&#x27;  DELHI  &#x27;)</th><th>LENGTH(LTRIM(&#x27;  DELHI  &#x27;))</th><th>LENGTH(RTRIM(&#x27;  DELHI  &#x27;))</th><th>LENGTH(TRIM(&#x27;  DELHI  &#x27;))</th></tr></thead><tbody><tr><td>9</td><td>7</td><td>7</td><td>5</td></tr></tbody></table></div>
+<p>String functions on the CUSTOMER table — names in capitals and their lengths:</p>
+<pre><code>SELECT CustName, UCASE(CustName) AS UpperName, LENGTH(CustName) AS NameLength FROM CUSTOMER;</code></pre>
+<div class="table"><table><thead><tr><th>CustName</th><th>UpperName</th><th>NameLength</th></tr></thead><tbody><tr><td>Amit Saha</td><td>AMIT SAHA</td><td>9</td></tr><tr><td>Rehnuma</td><td>REHNUMA</td><td>7</td></tr><tr><td>Charvi</td><td>CHARVI</td><td>6</td></tr><tr><td>Gurpreet</td><td>GURPREET</td><td>8</td></tr></tbody></table></div>
+<p>Split each e-mail ID into the user name (before @) and the domain (after @). INSTR finds the @; LEFT takes the part before it, SUBSTRING the part after it:</p>
+<pre><code>SELECT CustName, INSTR(Email, &#x27;@&#x27;) AS AtPos, LEFT(Email, INSTR(Email, &#x27;@&#x27;) - 1) AS UserName, SUBSTRING(Email, INSTR(Email, &#x27;@&#x27;) + 1) AS Domain FROM CUSTOMER;</code></pre>
+<div class="table"><table><thead><tr><th>CustName</th><th>AtPos</th><th>UserName</th><th>Domain</th></tr></thead><tbody><tr><td>Amit Saha</td><td>10</td><td>amitsaha2</td><td>mymail.in</td></tr><tr><td>Rehnuma</td><td>8</td><td>rehnuma</td><td>webpost.in</td></tr><tr><td>Charvi</td><td>10</td><td>charvi123</td><td>mymail.in</td></tr><tr><td>Gurpreet</td><td>10</td><td>gur_singh</td><td>webpost.in</td></tr></tbody></table></div>
+<p>Show the first three digits of each phone number and the last four letters of the address, for customers whose name has an &#x27;a&#x27; as the last letter:</p>
+<pre><code>SELECT CustName, LEFT(Phone, 3), RIGHT(CustAdd, 4) FROM CUSTOMER WHERE CustName LIKE &#x27;%a&#x27;;</code></pre>
+<div class="table"><table><thead><tr><th>CustName</th><th>LEFT(Phone, 3)</th><th>RIGHT(CustAdd, 4)</th></tr></thead><tbody><tr><td>Amit Saha</td><td>456</td><td>pura</td></tr><tr><td>Rehnuma</td><td>552</td><td>aket</td></tr></tbody></table></div>
+<p>Single-row functions can also appear in WHERE: <code>SELECT CustName FROM CUSTOMER WHERE LENGTH(CustName) &gt; 7;</code> gives Amit Saha (9 characters, the space counts) and Gurpreet (8).</p>
+<h3 id="c-date-functions">(C) Date functions</h3>
+<div class="table"><table><thead><tr><th>Function</th><th>Returns</th><th>Example (with &#x27;2024-08-15&#x27;)</th><th>Output</th></tr></thead><tbody><tr><td>NOW()</td><td>current date and time of the computer</td><td>NOW()</td><td>e.g. 2026-12-30 10:42:15</td></tr><tr><td>DATE(dt)</td><td>date part of a date-time</td><td>DATE(&#x27;2024-08-15 10:30:00&#x27;)</td><td>2024-08-15</td></tr><tr><td>MONTH(d)</td><td>month number 1–12</td><td>MONTH(&#x27;2024-08-15&#x27;)</td><td>8</td></tr><tr><td>MONTHNAME(d)</td><td>month name</td><td>MONTHNAME(&#x27;2024-08-15&#x27;)</td><td>August</td></tr><tr><td>YEAR(d)</td><td>year</td><td>YEAR(&#x27;2024-08-15&#x27;)</td><td>2024</td></tr><tr><td>DAY(d)</td><td>day of the month 1–31</td><td>DAY(&#x27;2024-08-15&#x27;)</td><td>15</td></tr><tr><td>DAYNAME(d)</td><td>name of the weekday</td><td>DAYNAME(&#x27;2024-08-15&#x27;)</td><td>Thursday</td></tr></tbody></table></div>
+<pre><code>SELECT NOW(), DATE(NOW());</code></pre>
+<div class="table"><table><thead><tr><th>NOW()</th><th>DATE(NOW())</th></tr></thead><tbody><tr><td>2026-12-30 10:42:15</td><td>2026-12-30</td></tr></tbody></table></div>
+<p>(The output depends on the clock of the computer at the moment the query runs, so yours will be different.)</p>
+<pre><code>SELECT DATE(&#x27;2024-08-15 10:30:00&#x27;), MONTH(&#x27;2024-08-15&#x27;), MONTHNAME(&#x27;2024-08-15&#x27;), YEAR(&#x27;2024-08-15&#x27;), DAY(&#x27;2024-08-15&#x27;), DAYNAME(&#x27;2024-08-15&#x27;);</code></pre>
+<div class="table"><table><thead><tr><th>DATE(&#x27;2024-08-15 10:30:00&#x27;)</th><th>MONTH(&#x27;2024-08-15&#x27;)</th><th>MONTHNAME(&#x27;2024-08-15&#x27;)</th><th>YEAR(&#x27;2024-08-15&#x27;)</th><th>DAY(&#x27;2024-08-15&#x27;)</th><th>DAYNAME(&#x27;2024-08-15&#x27;)</th></tr></thead><tbody><tr><td>2024-08-15</td><td>8</td><td>August</td><td>2024</td><td>15</td><td>Thursday</td></tr></tbody></table></div>
+<p>On which weekday did each employee join, and in which month were they born?</p>
+<pre><code>SELECT EmpName, DOJ, DAYNAME(DOJ) AS JoinDay, MONTHNAME(DOB) AS BirthMonth FROM EMPLOYEE;</code></pre>
+<div class="table"><table><thead><tr><th>EmpName</th><th>DOJ</th><th>JoinDay</th><th>BirthMonth</th></tr></thead><tbody><tr><td>Rushil</td><td>2017-12-12</td><td>Tuesday</td><td>July</td></tr><tr><td>Sanjay</td><td>2016-06-05</td><td>Sunday</td><td>March</td></tr><tr><td>Zohar</td><td>1999-01-08</td><td>Friday</td><td>August</td></tr><tr><td>Arpit</td><td>2010-12-02</td><td>Thursday</td><td>June</td></tr><tr><td>Sanjucta</td><td>2012-07-01</td><td>Sunday</td><td>November</td></tr><tr><td>Mayank</td><td>2017-01-01</td><td>Sunday</td><td>April</td></tr><tr><td>Rajkumar</td><td>2013-10-23</td><td>Wednesday</td><td>February</td></tr></tbody></table></div>
+<p>Employees who joined after 2015, with the year of joining:</p>
+<pre><code>SELECT EmpName, YEAR(DOJ) FROM EMPLOYEE WHERE YEAR(DOJ) &gt; 2015;</code></pre>
+<div class="table"><table><thead><tr><th>EmpName</th><th>YEAR(DOJ)</th></tr></thead><tbody><tr><td>Rushil</td><td>2017</td></tr><tr><td>Sanjay</td><td>2016</td></tr><tr><td>Mayank</td><td>2017</td></tr></tbody></table></div>
+<p>Sales made in January (of any year):</p>
+<pre><code>SELECT InvoiceNo, SaleDate, DAY(SaleDate) FROM SALE WHERE MONTH(SaleDate) = 1;</code></pre>
+<div class="table"><table><thead><tr><th>InvoiceNo</th><th>SaleDate</th><th>DAY(SaleDate)</th></tr></thead><tbody><tr><td>I00001</td><td>2019-01-24</td><td>24</td></tr><tr><td>I00003</td><td>2019-01-25</td><td>25</td></tr><tr><td>I00006</td><td>2019-01-30</td><td>30</td></tr></tbody></table></div>
+<h3 id="9-8-2-aggregate-functions">9.8.2 Aggregate functions</h3>
+<p>Aggregate functions summarise a column. <strong>All of them ignore NULL values</strong>, except <code>COUNT(*)</code>, which counts rows.</p>
+<div class="table"><table><thead><tr><th>Function</th><th>Returns</th></tr></thead><tbody><tr><td>MAX(column)</td><td>largest value (also works on text and dates)</td></tr><tr><td>MIN(column)</td><td>smallest value</td></tr><tr><td>AVG(column)</td><td>average of the non-NULL values (numbers only)</td></tr><tr><td>SUM(column)</td><td>total of the non-NULL values (numbers only)</td></tr><tr><td>COUNT(column)</td><td>number of non-NULL values in the column</td></tr><tr><td>COUNT(*)</td><td>number of rows, whatever they contain</td></tr></tbody></table></div>
+<pre><code>SELECT MAX(Price), MIN(Price), SUM(Price), AVG(Price) FROM INVENTORY;</code></pre>
+<div class="table"><table><thead><tr><th>MAX(Price)</th><th>MIN(Price)</th><th>SUM(Price)</th><th>AVG(Price)</th></tr></thead><tbody><tr><td>673112.00</td><td>355205.00</td><td>4608733.00</td><td>576091.625000</td></tr></tbody></table></div>
+<p>MySQL shows the average of a DECIMAL(10,2) column with four extra decimal places. Some more:</p>
+<pre><code>SELECT COUNT(*) AS TotalSales, COUNT(DISTINCT CustId) AS Customers, MAX(SaleDate), MIN(SaleDate) FROM SALE;</code></pre>
+<div class="table"><table><thead><tr><th>TotalSales</th><th>Customers</th><th>MAX(SaleDate)</th><th>MIN(SaleDate)</th></tr></thead><tbody><tr><td>6</td><td>4</td><td>2019-01-30</td><td>2018-10-15</td></tr></tbody></table></div>
+<p>Total and average sale amount of cars sold on bank finance:</p>
+<pre><code>SELECT SUM(SalePrice), AVG(SalePrice) FROM SALE WHERE PaymentMode = &#x27;Bank Finance&#x27;;</code></pre>
+<div class="table"><table><thead><tr><th>SUM(SalePrice)</th><th>AVG(SalePrice)</th></tr></thead><tbody><tr><td>1280196.00</td><td>640098.000000</td></tr></tbody></table></div>
+<h3 id="count-vs-count-column-the-effect-of-null">COUNT(*) vs COUNT(column) — the effect of NULL</h3>
+<p>In the OFFICE database three employees have a NULL bonus.</p>
+<pre><code>SELECT COUNT(*), COUNT(Bonus), SUM(Bonus), AVG(Bonus) FROM EMPLOYEE;</code></pre>
+<div class="table"><table><thead><tr><th>COUNT(*)</th><th>COUNT(Bonus)</th><th>SUM(Bonus)</th><th>AVG(Bonus)</th></tr></thead><tbody><tr><td>10</td><td>7</td><td>3525</td><td>503.5714</td></tr></tbody></table></div>
+<ul><li>COUNT(*) counts all 10 rows; COUNT(Bonus) counts only the 7 non-NULL bonuses.</li><li>AVG(Bonus) = 3525 / 7 = 503.5714 — it divides by 7, not 10, because NULLs are ignored. If NULL were treated as 0, the average would be 3525 / 10 = 352.5.</li></ul>
+<p>An aggregate function cannot be placed directly in WHERE (<code>WHERE Salary &gt; AVG(Salary)</code> is an error); conditions on aggregates go in HAVING (next section).</p>
+<h2 id="9-9-group-by-clause-in-sql">9.9 GROUP BY clause in SQL</h2>
+<p>Often we want a summary <strong>for each category</strong>: number of cars sold by each salesman, total sale for each payment mode. <code>GROUP BY column</code> collects the rows having the same value in that column into one group, and an aggregate function then gives one value per group. The output has <strong>one row per group</strong>.</p>
+<pre><code>SELECT column, aggregate_function(column)
+FROM table
+[WHERE condition on rows]
+GROUP BY column
+[HAVING condition on groups]
+[ORDER BY ...];</code></pre>
+<p>Rule: every column in the SELECT list must either be in GROUP BY or be inside an aggregate function. (MySQL 8 rejects <code>SELECT PaymentMode, CustId, COUNT(*) FROM SALE GROUP BY PaymentMode;</code> because CustId has several values in a group.)</p>
+<p><strong>Note on row order:</strong> MySQL does not promise any particular order for grouped output unless you add ORDER BY. Grouped results below are shown sorted on the grouping column.</p>
+<p>How many times has each car been sold?</p>
+<pre><code>SELECT CarId, COUNT(*) FROM SALE GROUP BY CarId;</code></pre>
+<div class="table"><table><thead><tr><th>CarId</th><th>COUNT(*)</th></tr></thead><tbody><tr><td>D001</td><td>1</td></tr><tr><td>D002</td><td>1</td></tr><tr><td>E001</td><td>1</td></tr><tr><td>S001</td><td>1</td></tr><tr><td>S002</td><td>2</td></tr></tbody></table></div>
+<p>Number of sales and total amount for each payment mode:</p>
+<pre><code>SELECT PaymentMode, COUNT(*) AS NoOfSales, SUM(SalePrice) AS Amount FROM SALE GROUP BY PaymentMode;</code></pre>
+<div class="table"><table><thead><tr><th>PaymentMode</th><th>NoOfSales</th><th>Amount</th></tr></thead><tbody><tr><td>Bank Finance</td><td>2</td><td>1280196.00</td></tr><tr><td>Cheque</td><td>1</td><td>604000.00</td></tr><tr><td>Credit Card</td><td>2</td><td>982558.00</td></tr><tr><td>Online</td><td>1</td><td>590321.00</td></tr></tbody></table></div>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-computer-science/ch10-group-by.svg" alt="GROUP BY PaymentMode: the six SALE rows fall into four groups, and COUNT and SUM give one row per group" loading="lazy"><figcaption>GROUP BY PaymentMode: the six SALE rows fall into four groups, and COUNT and SUM give one row per group</figcaption></figure>
+<p>Number of cars of each fuel type, with average price:</p>
+<pre><code>SELECT FuelType, COUNT(*), AVG(Price) FROM INVENTORY GROUP BY FuelType;</code></pre>
+<div class="table"><table><thead><tr><th>FuelType</th><th>COUNT(*)</th><th>AVG(Price)</th></tr></thead><tbody><tr><td>CNG</td><td>2</td><td>505059.500000</td></tr><tr><td>Petrol</td><td>6</td><td>599769.000000</td></tr></tbody></table></div>
+<p>Sales in each month (grouping on a function):</p>
+<pre><code>SELECT MONTHNAME(SaleDate) AS Month, COUNT(*) FROM SALE GROUP BY MONTHNAME(SaleDate) ORDER BY COUNT(*) DESC, Month;</code></pre>
+<div class="table"><table><thead><tr><th>Month</th><th>COUNT(*)</th></tr></thead><tbody><tr><td>January</td><td>3</td></tr><tr><td>December</td><td>2</td></tr><tr><td>October</td><td>1</td></tr></tbody></table></div>
+<h3 id="having-clause">HAVING clause</h3>
+<p><strong>WHERE</strong> filters individual rows <em>before</em> grouping; <strong>HAVING</strong> filters groups <em>after</em> grouping, so HAVING can use aggregate functions.</p>
+<p>Customers who bought more than one car:</p>
+<pre><code>SELECT CustId, COUNT(*) FROM SALE GROUP BY CustId HAVING COUNT(*) &gt; 1;</code></pre>
+<div class="table"><table><thead><tr><th>CustId</th><th>COUNT(*)</th></tr></thead><tbody><tr><td>C0001</td><td>2</td></tr><tr><td>C0002</td><td>2</td></tr></tbody></table></div>
+<p>Salesmen whose total sales exceed 6,00,000 (ordered by total):</p>
+<pre><code>SELECT EmpID, COUNT(*), SUM(SalePrice) FROM SALE GROUP BY EmpID HAVING SUM(SalePrice) &gt; 600000 ORDER BY SUM(SalePrice);</code></pre>
+<div class="table"><table><thead><tr><th>EmpID</th><th>COUNT(*)</th><th>SUM(SalePrice)</th></tr></thead><tbody><tr><td>E010</td><td>1</td><td>604000.00</td></tr><tr><td>E004</td><td>1</td><td>613248.00</td></tr><tr><td>E007</td><td>2</td><td>1280196.00</td></tr></tbody></table></div>
+<p>All the clauses together (OFFICE database): ignore employees earning 15000 or less, group by department, keep departments with at least two such employees, list in order of department:</p>
+<pre><code>SELECT DeptId, COUNT(*), AVG(Salary) FROM EMPLOYEE WHERE Salary &gt; 15000 GROUP BY DeptId HAVING COUNT(*) &gt;= 2 ORDER BY DeptId;</code></pre>
+<div class="table"><table><thead><tr><th>DeptId</th><th>COUNT(*)</th><th>AVG(Salary)</th></tr></thead><tbody><tr><td>D01</td><td>2</td><td>52500.0000</td></tr><tr><td>D04</td><td>2</td><td>30500.0000</td></tr><tr><td>D05</td><td>2</td><td>39500.0000</td></tr></tbody></table></div>
+<p>Trace: WHERE removes Aaliya (10000) and Vergese (15000). D01 keeps Kritika and Shabbir (2), D02 only Sanya (1, dropped by HAVING), D03 only Joseph (1, dropped), D04 Gurpreet and Daribha (2), D05 Nachaobi and Tanya (2).</p>
+<div class="table"><table><thead><tr><th>WHERE</th><th>HAVING</th></tr></thead><tbody><tr><td>works on individual rows, before grouping</td><td>works on groups, after grouping</td></tr><tr><td>cannot contain aggregate functions</td><td>usually contains aggregate functions</td></tr><tr><td>can be used without GROUP BY</td><td>normally used with GROUP BY</td></tr></tbody></table></div>
+<h2 id="9-10-operations-on-relations">9.10 Operations on relations</h2>
+<p>Relational algebra defines operations that take relations as input and give a new relation as output. Suppose a school keeps the students of its Dance club and its Music club in two tables with the same structure. A student such as Mahira may be in both.</p>
+<pre><code>SELECT * FROM DANCE;</code></pre>
+<div class="table"><table><thead><tr><th>SNo</th><th>Name</th><th>Class</th></tr></thead><tbody><tr><td>1</td><td>Aastha</td><td>7A</td></tr><tr><td>2</td><td>Mahira</td><td>6A</td></tr><tr><td>3</td><td>Mohit</td><td>7B</td></tr><tr><td>4</td><td>Sanjay</td><td>7A</td></tr></tbody></table></div>
+<pre><code>SELECT * FROM MUSIC;</code></pre>
+<div class="table"><table><thead><tr><th>SNo</th><th>Name</th><th>Class</th></tr></thead><tbody><tr><td>1</td><td>Mehak</td><td>8A</td></tr><tr><td>2</td><td>Mahira</td><td>6A</td></tr><tr><td>3</td><td>Lavanya</td><td>7A</td></tr><tr><td>4</td><td>Sanjay</td><td>7A</td></tr><tr><td>5</td><td>Abhay</td><td>8A</td></tr></tbody></table></div>
+<p>UNION, INTERSECT and MINUS are <strong>set operations</strong>. They need the two relations to be <strong>union-compatible</strong>: the same number of attributes, with matching domains (data types), taken in the same order.</p>
+<h3 id="union">UNION (∪)</h3>
+<p>DANCE ∪ MUSIC contains every row that is in DANCE, in MUSIC or in both. Duplicate rows appear only once.</p>
+<pre><code>SELECT * FROM DANCE
+UNION
+SELECT * FROM MUSIC;</code></pre>
+<div class="table"><table><thead><tr><th>SNo</th><th>Name</th><th>Class</th></tr></thead><tbody><tr><td>1</td><td>Aastha</td><td>7A</td></tr><tr><td>2</td><td>Mahira</td><td>6A</td></tr><tr><td>3</td><td>Mohit</td><td>7B</td></tr><tr><td>4</td><td>Sanjay</td><td>7A</td></tr><tr><td>1</td><td>Mehak</td><td>8A</td></tr><tr><td>3</td><td>Lavanya</td><td>7A</td></tr><tr><td>5</td><td>Abhay</td><td>8A</td></tr></tbody></table></div>
+<p>(2, Mahira, 6A) and (4, Sanjay, 7A) are in both tables but appear once — 4 + 5 − 2 = 7 rows. <code>UNION ALL</code> keeps duplicates and would give 9 rows.</p>
+<h3 id="intersect">INTERSECT (∩)</h3>
+<p>DANCE ∩ MUSIC contains only the rows present in <strong>both</strong> relations — students in both clubs.</p>
+<div class="table"><table><thead><tr><th>SNo</th><th>Name</th><th>Class</th></tr></thead><tbody><tr><td>2</td><td>Mahira</td><td>6A</td></tr><tr><td>4</td><td>Sanjay</td><td>7A</td></tr></tbody></table></div>
+<h3 id="minus-set-difference">MINUS (set difference, −)</h3>
+<p>DANCE − MUSIC contains the rows of DANCE that are <strong>not</strong> in MUSIC — students only in the Dance club. Note that DANCE − MUSIC and MUSIC − DANCE are different.</p>
+<div class="table"><table><thead><tr><th>SNo</th><th>Name</th><th>Class</th></tr></thead><tbody><tr><td>1</td><td>Aastha</td><td>7A</td></tr><tr><td>3</td><td>Mohit</td><td>7B</td></tr></tbody></table></div>
+<p>MUSIC − DANCE would give (1, Mehak, 8A), (3, Lavanya, 7A) and (5, Abhay, 8A).</p>
+<p><strong>MySQL note:</strong> MySQL has supported UNION for a long time. INTERSECT and EXCEPT (MySQL&#x27;s keyword for MINUS) were added only in MySQL 8.0.31; the keyword MINUS itself is used by Oracle, not MySQL. In MySQL 8.0.31 or later:</p>
+<pre><code>SELECT * FROM DANCE INTERSECT SELECT * FROM MUSIC;
+SELECT * FROM DANCE EXCEPT SELECT * FROM MUSIC;</code></pre>
+<p>These two statements give exactly the INTERSECT and MINUS results shown above. (The UNION, INTERSECT and EXCEPT outputs shown here were also checked by running the queries.)</p>
+<h3 id="cartesian-product">Cartesian product (×)</h3>
+<p>The <strong>Cartesian product</strong> of two relations pairs <strong>every</strong> row of the first with <strong>every</strong> row of the second. The relations need not be union-compatible.</p>
+<ul><li>Degree of A × B = degree of A + degree of B</li><li>Cardinality of A × B = cardinality of A × cardinality of B</li></ul>
+<p>For DANCE × MUSIC: degree 3 + 3 = 6, cardinality 4 × 5 = 20.</p>
+<pre><code>SELECT * FROM DANCE, MUSIC;</code></pre>
+<div class="table"><table><thead><tr><th>SNo</th><th>Name</th><th>Class</th><th>SNo</th><th>Name</th><th>Class</th></tr></thead><tbody><tr><td>1</td><td>Aastha</td><td>7A</td><td>1</td><td>Mehak</td><td>8A</td></tr><tr><td>1</td><td>Aastha</td><td>7A</td><td>2</td><td>Mahira</td><td>6A</td></tr><tr><td>1</td><td>Aastha</td><td>7A</td><td>3</td><td>Lavanya</td><td>7A</td></tr><tr><td>1</td><td>Aastha</td><td>7A</td><td>4</td><td>Sanjay</td><td>7A</td></tr><tr><td>1</td><td>Aastha</td><td>7A</td><td>5</td><td>Abhay</td><td>8A</td></tr><tr><td>2</td><td>Mahira</td><td>6A</td><td>1</td><td>Mehak</td><td>8A</td></tr><tr><td>2</td><td>Mahira</td><td>6A</td><td>2</td><td>Mahira</td><td>6A</td></tr><tr><td>2</td><td>Mahira</td><td>6A</td><td>3</td><td>Lavanya</td><td>7A</td></tr><tr><td>2</td><td>Mahira</td><td>6A</td><td>4</td><td>Sanjay</td><td>7A</td></tr><tr><td>2</td><td>Mahira</td><td>6A</td><td>5</td><td>Abhay</td><td>8A</td></tr><tr><td>3</td><td>Mohit</td><td>7B</td><td>1</td><td>Mehak</td><td>8A</td></tr><tr><td>3</td><td>Mohit</td><td>7B</td><td>2</td><td>Mahira</td><td>6A</td></tr><tr><td>3</td><td>Mohit</td><td>7B</td><td>3</td><td>Lavanya</td><td>7A</td></tr><tr><td>3</td><td>Mohit</td><td>7B</td><td>4</td><td>Sanjay</td><td>7A</td></tr><tr><td>3</td><td>Mohit</td><td>7B</td><td>5</td><td>Abhay</td><td>8A</td></tr><tr><td>4</td><td>Sanjay</td><td>7A</td><td>1</td><td>Mehak</td><td>8A</td></tr><tr><td>4</td><td>Sanjay</td><td>7A</td><td>2</td><td>Mahira</td><td>6A</td></tr><tr><td>4</td><td>Sanjay</td><td>7A</td><td>3</td><td>Lavanya</td><td>7A</td></tr><tr><td>4</td><td>Sanjay</td><td>7A</td><td>4</td><td>Sanjay</td><td>7A</td></tr><tr><td>4</td><td>Sanjay</td><td>7A</td><td>5</td><td>Abhay</td><td>8A</td></tr></tbody></table></div>
+<p><em>20 rows in set</em></p>
+<p>Most of these rows are meaningless pairings; the product becomes useful only when we keep the pairs that satisfy a condition — that is a join (next section). The row order of a Cartesian product is not fixed and may differ on your computer; the set of rows is the same.</p>
+<blockquote><p><strong>Quick check:</strong> If A has 3 columns and 10 rows and B has 4 columns and 0 rows, what are the degree and cardinality of A × B? <em>Answer:</em> degree 7, cardinality 0 — an empty relation gives an empty product.</p></blockquote>
+<h2 id="9-11-using-two-relations-in-a-query">9.11 Using two relations in a query</h2>
+<p>Real queries usually need data from more than one table: the name of a uniform comes from one table and its price from another. A shop selling school uniforms keeps the database <strong>SchoolUniform</strong> with two relations. UCode is the primary key of UNIFORM and (UCode, Size) is the composite primary key of COST. COST.UCode holds the codes of UNIFORM items (Exercise 6 turns it into a proper foreign key).</p>
+<pre><code>SELECT * FROM UNIFORM;</code></pre>
+<div class="table"><table><thead><tr><th>UCode</th><th>UName</th><th>UColor</th></tr></thead><tbody><tr><td>1</td><td>Shirt</td><td>White</td></tr><tr><td>2</td><td>Pant</td><td>Grey</td></tr><tr><td>3</td><td>Tie</td><td>Blue</td></tr></tbody></table></div>
+<pre><code>SELECT * FROM COST;</code></pre>
+<div class="table"><table><thead><tr><th>UCode</th><th>Size</th><th>Price</th></tr></thead><tbody><tr><td>1</td><td>L</td><td>580</td></tr><tr><td>1</td><td>M</td><td>500</td></tr><tr><td>2</td><td>L</td><td>890</td></tr><tr><td>2</td><td>M</td><td>810</td></tr></tbody></table></div>
+<h3 id="9-11-1-cartesian-product-on-two-tables">9.11.1 Cartesian product on two tables</h3>
+<p>Writing two tables in FROM, separated by a comma, gives their Cartesian product: 3 × 4 = 12 rows and 3 + 3 = 6 columns. When both tables have a column with the same name, the output shows both, and in a query we must write <em>table.column</em> (or <em>alias.column</em>) to say which one we mean.</p>
+<pre><code>SELECT * FROM UNIFORM, COST;</code></pre>
+<div class="table"><table><thead><tr><th>UCode</th><th>UName</th><th>UColor</th><th>UCode</th><th>Size</th><th>Price</th></tr></thead><tbody><tr><td>1</td><td>Shirt</td><td>White</td><td>1</td><td>L</td><td>580</td></tr><tr><td>1</td><td>Shirt</td><td>White</td><td>1</td><td>M</td><td>500</td></tr><tr><td>1</td><td>Shirt</td><td>White</td><td>2</td><td>L</td><td>890</td></tr><tr><td>1</td><td>Shirt</td><td>White</td><td>2</td><td>M</td><td>810</td></tr><tr><td>2</td><td>Pant</td><td>Grey</td><td>1</td><td>L</td><td>580</td></tr><tr><td>2</td><td>Pant</td><td>Grey</td><td>1</td><td>M</td><td>500</td></tr><tr><td>2</td><td>Pant</td><td>Grey</td><td>2</td><td>L</td><td>890</td></tr><tr><td>2</td><td>Pant</td><td>Grey</td><td>2</td><td>M</td><td>810</td></tr><tr><td>3</td><td>Tie</td><td>Blue</td><td>1</td><td>L</td><td>580</td></tr><tr><td>3</td><td>Tie</td><td>Blue</td><td>1</td><td>M</td><td>500</td></tr><tr><td>3</td><td>Tie</td><td>Blue</td><td>2</td><td>L</td><td>890</td></tr><tr><td>3</td><td>Tie</td><td>Blue</td><td>2</td><td>M</td><td>810</td></tr></tbody></table></div>
+<p><em>12 rows in set</em></p>
+<p>MySQL also accepts <code>SELECT * FROM UNIFORM CROSS JOIN COST;</code> and <code>SELECT * FROM UNIFORM JOIN COST;</code> (no condition) for the same product.</p>
+<h3 id="9-11-2-join-on-two-tables">9.11.2 JOIN on two tables</h3>
+<p>A <strong>join</strong> combines rows of two tables that satisfy a <strong>join condition</strong>. The condition usually equates the foreign key of one table with the primary key of the other.</p>
+<p><strong>(a) Cartesian product with a WHERE condition.</strong> Keep only the pairs where the uniform codes match. Table aliases U and C keep the query short:</p>
+<pre><code>SELECT * FROM UNIFORM U, COST C WHERE U.UCode = C.UCode;</code></pre>
+<div class="table"><table><thead><tr><th>UCode</th><th>UName</th><th>UColor</th><th>UCode</th><th>Size</th><th>Price</th></tr></thead><tbody><tr><td>1</td><td>Shirt</td><td>White</td><td>1</td><td>L</td><td>580</td></tr><tr><td>1</td><td>Shirt</td><td>White</td><td>1</td><td>M</td><td>500</td></tr><tr><td>2</td><td>Pant</td><td>Grey</td><td>2</td><td>L</td><td>890</td></tr><tr><td>2</td><td>Pant</td><td>Grey</td><td>2</td><td>M</td><td>810</td></tr></tbody></table></div>
+<p>Only 4 of the 12 rows survive. A join whose condition uses only the equality operator <code>=</code> is called an <strong>equi-join</strong>. Notice that UCode appears twice in its output.</p>
+<p><strong>(b) JOIN … ON.</strong> The explicit JOIN keyword gives the same equi-join; the condition goes after ON:</p>
+<pre><code>SELECT * FROM UNIFORM U JOIN COST C ON U.UCode = C.UCode;</code></pre>
+<div class="table"><table><thead><tr><th>UCode</th><th>UName</th><th>UColor</th><th>UCode</th><th>Size</th><th>Price</th></tr></thead><tbody><tr><td>1</td><td>Shirt</td><td>White</td><td>1</td><td>L</td><td>580</td></tr><tr><td>1</td><td>Shirt</td><td>White</td><td>1</td><td>M</td><td>500</td></tr><tr><td>2</td><td>Pant</td><td>Grey</td><td>2</td><td>L</td><td>890</td></tr><tr><td>2</td><td>Pant</td><td>Grey</td><td>2</td><td>M</td><td>810</td></tr></tbody></table></div>
+<p>We can select particular columns and add further conditions:</p>
+<pre><code>SELECT U.UCode, UName, UColor, Size, Price FROM UNIFORM U, COST C WHERE U.UCode = C.UCode AND Size = &#x27;M&#x27;;</code></pre>
+<div class="table"><table><thead><tr><th>UCode</th><th>UName</th><th>UColor</th><th>Size</th><th>Price</th></tr></thead><tbody><tr><td>1</td><td>Shirt</td><td>White</td><td>M</td><td>500</td></tr><tr><td>2</td><td>Pant</td><td>Grey</td><td>M</td><td>810</td></tr></tbody></table></div>
+<p>Here UName, UColor, Size and Price exist in only one table, so no prefix is needed, but UCode must be written as U.UCode or C.UCode — plain <code>UCode</code> gives an &quot;ambiguous column&quot; error.</p>
+<p><strong>(c) NATURAL JOIN.</strong> A natural join joins on <strong>all columns with the same name</strong> in both tables, using equality, and shows each such common column <strong>only once</strong>. No condition is written.</p>
+<pre><code>SELECT * FROM UNIFORM NATURAL JOIN COST;</code></pre>
+<div class="table"><table><thead><tr><th>UCode</th><th>UName</th><th>UColor</th><th>Size</th><th>Price</th></tr></thead><tbody><tr><td>1</td><td>Shirt</td><td>White</td><td>L</td><td>580</td></tr><tr><td>1</td><td>Shirt</td><td>White</td><td>M</td><td>500</td></tr><tr><td>2</td><td>Pant</td><td>Grey</td><td>L</td><td>890</td></tr><tr><td>2</td><td>Pant</td><td>Grey</td><td>M</td><td>810</td></tr></tbody></table></div>
+<p>The result has 5 columns instead of 6: the duplicate UCode is gone.</p>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-computer-science/ch10-joins.svg" alt="Cartesian product pairs all 3 × 4 rows of UNIFORM and COST (12 rows); the equi-join keeps only the 4 pairs whose UCode values match" loading="lazy"><figcaption>Cartesian product pairs all 3 × 4 rows of UNIFORM and COST (12 rows); the equi-join keeps only the 4 pairs whose UCode values match</figcaption></figure>
+<p>A join on the CARSHOWROOM tables — invoice, customer name and sale price:</p>
+<pre><code>SELECT S.InvoiceNo, C.CustName, S.SalePrice FROM SALE S, CUSTOMER C WHERE S.CustId = C.CustId ORDER BY S.InvoiceNo;</code></pre>
+<div class="table"><table><thead><tr><th>InvoiceNo</th><th>CustName</th><th>SalePrice</th></tr></thead><tbody><tr><td>I00001</td><td>Amit Saha</td><td>613248.00</td></tr><tr><td>I00002</td><td>Rehnuma</td><td>590321.00</td></tr><tr><td>I00003</td><td>Gurpreet</td><td>604000.00</td></tr><tr><td>I00004</td><td>Amit Saha</td><td>659982.00</td></tr><tr><td>I00005</td><td>Charvi</td><td>369310.00</td></tr><tr><td>I00006</td><td>Rehnuma</td><td>620214.00</td></tr></tbody></table></div>
+<p>Joins and GROUP BY together — number of cars and total amount sold by each salesman, with their names:</p>
+<pre><code>SELECT E.EmpName, COUNT(*), SUM(S.SalePrice) FROM SALE S, EMPLOYEE E WHERE S.EmpID = E.EmpID GROUP BY E.EmpName ORDER BY E.EmpName;</code></pre>
+<div class="table"><table><thead><tr><th>EmpName</th><th>COUNT(*)</th><th>SUM(S.SalePrice)</th></tr></thead><tbody><tr><td>Arpit</td><td>1</td><td>613248.00</td></tr><tr><td>Mayank</td><td>2</td><td>1280196.00</td></tr><tr><td>Rajkumar</td><td>1</td><td>604000.00</td></tr><tr><td>Rushil</td><td>1</td><td>590321.00</td></tr><tr><td>Sanjay</td><td>1</td><td>369310.00</td></tr></tbody></table></div>
+<div class="table"><table><thead><tr><th></th><th>Cartesian product</th><th>Equi-join</th><th>Natural join</th></tr></thead><tbody><tr><td>Condition</td><td>none</td><td>written by us, using <code>=</code></td><td>none written; equality on all same-named columns</td></tr><tr><td>Rows</td><td>m × n</td><td>only matching pairs</td><td>only matching pairs</td></tr><tr><td>Common column in output</td><td>appears twice</td><td>appears twice</td><td>appears once</td></tr></tbody></table></div>
+<blockquote><p><strong>Quick check:</strong> Why is the Cartesian product of large tables avoided? <em>Answer:</em> two tables of 1,000 rows each give 10,00,000 rows, almost all meaningless. Always give a join condition when using two tables.</p></blockquote>
+<h2 id="cbse-style-query-practice">CBSE-style query practice</h2>
+<p>This set imitates the board&#x27;s &quot;write the output&quot; and &quot;write the query&quot; questions. Study the two tables, cover the outputs and attempt each query yourself first. In STAFF, Meena Iyer&#x27;s salary is not yet fixed (NULL). DEPARTMENT has no row for D4, and no staff member works in D5.</p>
+<pre><code>SELECT * FROM STAFF;</code></pre>
+<div class="table"><table><thead><tr><th>SID</th><th>SName</th><th>Dept</th><th>Gender</th><th>Salary</th><th>DOJ</th><th>City</th></tr></thead><tbody><tr><td>S01</td><td>Ritu Sharma</td><td>D1</td><td>F</td><td>52000</td><td>2015-06-12</td><td>Delhi</td></tr><tr><td>S02</td><td>Arjun Mehta</td><td>D2</td><td>M</td><td>45000</td><td>2018-11-03</td><td>Mumbai</td></tr><tr><td>S03</td><td>Nisha Rao</td><td>D1</td><td>F</td><td>61000</td><td>2012-02-20</td><td>Chennai</td></tr><tr><td>S04</td><td>Kabir Khan</td><td>D3</td><td>M</td><td>38000</td><td>2020-07-15</td><td>Delhi</td></tr><tr><td>S05</td><td>Meena Iyer</td><td>D2</td><td>F</td><td>NULL</td><td>2021-01-10</td><td>Pune</td></tr><tr><td>S06</td><td>Vikram Singh</td><td>D3</td><td>M</td><td>47000</td><td>2016-09-25</td><td>Jaipur</td></tr><tr><td>S07</td><td>Tanvi Joshi</td><td>D1</td><td>F</td><td>39500</td><td>2019-04-01</td><td>Mumbai</td></tr><tr><td>S08</td><td>Rohan Das</td><td>D4</td><td>M</td><td>55000</td><td>2014-12-08</td><td>Kolkata</td></tr></tbody></table></div>
+<pre><code>SELECT * FROM DEPARTMENT;</code></pre>
+<div class="table"><table><thead><tr><th>Dept</th><th>DName</th><th>Floor</th></tr></thead><tbody><tr><td>D1</td><td>Sales</td><td>2</td></tr><tr><td>D2</td><td>Accounts</td><td>1</td></tr><tr><td>D3</td><td>Marketing</td><td>3</td></tr><tr><td>D5</td><td>HR</td><td>1</td></tr></tbody></table></div>
+<p><strong>Q1.</strong></p>
+<pre><code>SELECT Dept, COUNT(*) FROM STAFF GROUP BY Dept;</code></pre>
+<div class="table"><table><thead><tr><th>Dept</th><th>COUNT(*)</th></tr></thead><tbody><tr><td>D1</td><td>3</td></tr><tr><td>D2</td><td>2</td></tr><tr><td>D3</td><td>2</td></tr><tr><td>D4</td><td>1</td></tr></tbody></table></div>
+<p><strong>Q2.</strong></p>
+<pre><code>SELECT Dept, MAX(Salary), MIN(Salary) FROM STAFF GROUP BY Dept HAVING COUNT(*) &gt; 2;</code></pre>
+<div class="table"><table><thead><tr><th>Dept</th><th>MAX(Salary)</th><th>MIN(Salary)</th></tr></thead><tbody><tr><td>D1</td><td>61000</td><td>39500</td></tr></tbody></table></div>
+<p>Only D1 has more than two members.</p>
+<p><strong>Q3.</strong></p>
+<pre><code>SELECT SName, Salary FROM STAFF WHERE Salary BETWEEN 40000 AND 55000 ORDER BY Salary DESC;</code></pre>
+<div class="table"><table><thead><tr><th>SName</th><th>Salary</th></tr></thead><tbody><tr><td>Rohan Das</td><td>55000</td></tr><tr><td>Ritu Sharma</td><td>52000</td></tr><tr><td>Vikram Singh</td><td>47000</td></tr><tr><td>Arjun Mehta</td><td>45000</td></tr></tbody></table></div>
+<p>Both ends are included, so 55000 (Rohan Das) appears; the NULL salary never satisfies BETWEEN.</p>
+<p><strong>Q4.</strong></p>
+<pre><code>SELECT SName, City FROM STAFF WHERE SName LIKE &#x27;%a&#x27;;</code></pre>
+<div class="table"><table><thead><tr><th>SName</th><th>City</th></tr></thead><tbody><tr><td>Ritu Sharma</td><td>Delhi</td></tr><tr><td>Arjun Mehta</td><td>Mumbai</td></tr></tbody></table></div>
+<p><strong>Q5.</strong></p>
+<pre><code>SELECT SName, City FROM STAFF WHERE City IN (&#x27;Delhi&#x27;, &#x27;Mumbai&#x27;) AND Gender = &#x27;F&#x27;;</code></pre>
+<div class="table"><table><thead><tr><th>SName</th><th>City</th></tr></thead><tbody><tr><td>Ritu Sharma</td><td>Delhi</td></tr><tr><td>Tanvi Joshi</td><td>Mumbai</td></tr></tbody></table></div>
+<p><strong>Q6.</strong></p>
+<pre><code>SELECT COUNT(*), COUNT(Salary), AVG(Salary) FROM STAFF;</code></pre>
+<div class="table"><table><thead><tr><th>COUNT(*)</th><th>COUNT(Salary)</th><th>AVG(Salary)</th></tr></thead><tbody><tr><td>8</td><td>7</td><td>48214.2857</td></tr></tbody></table></div>
+<p>AVG divides the total 337500 by 7 (the NULL is ignored), giving 48214.2857.</p>
+<p><strong>Q7.</strong></p>
+<pre><code>SELECT SID, SName FROM STAFF WHERE Salary IS NULL;</code></pre>
+<div class="table"><table><thead><tr><th>SID</th><th>SName</th></tr></thead><tbody><tr><td>S05</td><td>Meena Iyer</td></tr></tbody></table></div>
+<p><strong>Q8.</strong></p>
+<pre><code>SELECT DISTINCT City FROM STAFF WHERE Dept &lt;&gt; &#x27;D1&#x27;;</code></pre>
+<div class="table"><table><thead><tr><th>City</th></tr></thead><tbody><tr><td>Mumbai</td></tr><tr><td>Delhi</td></tr><tr><td>Pune</td></tr><tr><td>Jaipur</td></tr><tr><td>Kolkata</td></tr></tbody></table></div>
+<p><strong>Q9.</strong></p>
+<pre><code>SELECT UCASE(LEFT(SName, 4)), LENGTH(SName), INSTR(SName, &#x27; &#x27;) FROM STAFF WHERE Dept = &#x27;D3&#x27;;</code></pre>
+<div class="table"><table><thead><tr><th>UCASE(LEFT(SName, 4))</th><th>LENGTH(SName)</th><th>INSTR(SName, &#x27; &#x27;)</th></tr></thead><tbody><tr><td>KABI</td><td>10</td><td>6</td></tr><tr><td>VIKR</td><td>12</td><td>7</td></tr></tbody></table></div>
+<p><strong>Q10.</strong></p>
+<pre><code>SELECT SName, YEAR(DOJ), MONTHNAME(DOJ) FROM STAFF WHERE YEAR(DOJ) &lt; 2016;</code></pre>
+<div class="table"><table><thead><tr><th>SName</th><th>YEAR(DOJ)</th><th>MONTHNAME(DOJ)</th></tr></thead><tbody><tr><td>Ritu Sharma</td><td>2015</td><td>June</td></tr><tr><td>Nisha Rao</td><td>2012</td><td>February</td></tr><tr><td>Rohan Das</td><td>2014</td><td>December</td></tr></tbody></table></div>
+<p><strong>Q11.</strong></p>
+<pre><code>SELECT S.SName, D.DName FROM STAFF S, DEPARTMENT D WHERE S.Dept = D.Dept AND S.Gender = &#x27;F&#x27;;</code></pre>
+<div class="table"><table><thead><tr><th>SName</th><th>DName</th></tr></thead><tbody><tr><td>Ritu Sharma</td><td>Sales</td></tr><tr><td>Nisha Rao</td><td>Sales</td></tr><tr><td>Meena Iyer</td><td>Accounts</td></tr><tr><td>Tanvi Joshi</td><td>Sales</td></tr></tbody></table></div>
+<p><strong>Q12.</strong></p>
+<pre><code>SELECT SName, Dept, DName, Floor FROM STAFF NATURAL JOIN DEPARTMENT WHERE Salary &gt; 45000;</code></pre>
+<div class="table"><table><thead><tr><th>SName</th><th>Dept</th><th>DName</th><th>Floor</th></tr></thead><tbody><tr><td>Ritu Sharma</td><td>D1</td><td>Sales</td><td>2</td></tr><tr><td>Nisha Rao</td><td>D1</td><td>Sales</td><td>2</td></tr><tr><td>Vikram Singh</td><td>D3</td><td>Marketing</td><td>3</td></tr></tbody></table></div>
+<p>Rohan Das (55000) is missing because his department D4 has no matching row in DEPARTMENT.</p>
+<p><strong>Q13.</strong></p>
+<pre><code>SELECT D.DName, COUNT(*), SUM(S.Salary) FROM STAFF S, DEPARTMENT D WHERE S.Dept = D.Dept GROUP BY D.DName ORDER BY D.DName;</code></pre>
+<div class="table"><table><thead><tr><th>DName</th><th>COUNT(*)</th><th>SUM(S.Salary)</th></tr></thead><tbody><tr><td>Accounts</td><td>2</td><td>45000</td></tr><tr><td>Marketing</td><td>2</td><td>85000</td></tr><tr><td>Sales</td><td>3</td><td>152500</td></tr></tbody></table></div>
+<p>SUM ignores Meena Iyer&#x27;s NULL, but COUNT(*) still counts her row in Accounts.</p>
+<p><strong>Q14.</strong></p>
+<pre><code>SELECT COUNT(*) FROM STAFF, DEPARTMENT;</code></pre>
+<div class="table"><table><thead><tr><th>COUNT(*)</th></tr></thead><tbody><tr><td>32</td></tr></tbody></table></div>
+<p>No join condition, so this counts the Cartesian product: 8 × 4 = 32.</p>
+<p><strong>Q15.</strong></p>
+<pre><code>SELECT Gender, COUNT(Salary), ROUND(AVG(Salary)) FROM STAFF GROUP BY Gender;</code></pre>
+<div class="table"><table><thead><tr><th>Gender</th><th>COUNT(Salary)</th><th>ROUND(AVG(Salary))</th></tr></thead><tbody><tr><td>F</td><td>3</td><td>50833</td></tr><tr><td>M</td><td>4</td><td>46250</td></tr></tbody></table></div>
+<p>For F: (52000 + 61000 + 39500) / 3 = 50833.33…, rounded to 50833. For M: 185000 / 4 = 46250.</p>
+<h2 id="ncert-activities-and-think-and-reflect-answered">NCERT activities and Think and Reflect (answered)</h2>
+<p>The NCERT chapter has short Activity and Think and Reflect boxes between its sections. Each one is answered below, in NCERT order, using this chapter&#x27;s tables.</p>
+<p><strong>Activity 9.1 — Database types other than RDBMS.</strong> Besides relational databases, there are:</p>
+<ul><li><em>hierarchical</em> databases, which store records in a tree of parent and child records (IBM&#x27;s IMS is the classic example);</li><li><em>network</em> databases, in which a record can have several parents;</li><li><em>object-oriented</em> databases, which store objects with their attributes and methods;</li><li><em>NoSQL</em> databases: document stores (MongoDB), key–value stores (Redis), column-family stores (Cassandra) and graph databases (Neo4j).</li></ul>
+<p><strong>Activity 9.2 — More MySQL data types.</strong></p>
+<div class="table"><table><thead><tr><th>Group</th><th>Types</th><th>Notes</th></tr></thead><tbody><tr><td>Integer</td><td>TINYINT (1 byte), SMALLINT (2), MEDIUMINT (3), INT/INTEGER (4), BIGINT (8)</td><td>each can be UNSIGNED, which gives non-negative values only and doubles the upper limit</td></tr><tr><td>Fractional</td><td>FLOAT (4 bytes, approximate), DOUBLE (8 bytes, approximate), DECIMAL(p, s) (exact)</td><td>use DECIMAL for money</td></tr><tr><td>Text</td><td>CHAR, VARCHAR, TEXT, ENUM(&#x27;a&#x27;,&#x27;b&#x27;,…), SET</td><td>ENUM allows exactly one value from a fixed list</td></tr><tr><td>Date/time</td><td>DATE, TIME, DATETIME, TIMESTAMP, YEAR</td><td>DATETIME is &#x27;YYYY-MM-DD hh:mm:ss&#x27;</td></tr><tr><td>Binary</td><td>BLOB, BINARY, VARBINARY</td><td>images or files stored as bytes</td></tr><tr><td>Others</td><td>BOOLEAN (a synonym for TINYINT(1))</td><td>stores 0 for false and 1 for true</td></tr></tbody></table></div>
+<p><strong>Think and Reflect — Which two constraints together act as a primary key?</strong> NOT NULL and UNIQUE. NOT NULL makes sure every row has a value, and UNIQUE makes sure no two rows share it, which is exactly what a primary key needs. A table can still have only one PRIMARY KEY, though. Any other NOT NULL UNIQUE columns are its alternate keys.</p>
+<p><strong>Think and Reflect — CHAR or VARCHAR for a mobile number?</strong> CHAR(10). Every Indian mobile number has exactly 10 digits, so fixed-length CHAR wastes no space and checks are simpler. VARCHAR only helps when lengths vary. A numeric type is also wrong here: we never do arithmetic on phone numbers, and 9818184855 is larger than the INT limit of 2147483647.</p>
+<p><strong>Activity 9.3 — List the databases and confirm StudentAttendance is there.</strong></p>
+<pre><code>SHOW DATABASES;</code></pre>
+<div class="table"><table><thead><tr><th>Database</th></tr></thead><tbody><tr><td>information_schema</td></tr><tr><td>mysql</td></tr><tr><td>performance_schema</td></tr><tr><td>studentattendance</td></tr><tr><td>sys</td></tr></tbody></table></div>
+<p>Besides MySQL&#x27;s own system databases, the list contains studentattendance, so <code>CREATE DATABASE</code> worked. The exact list depends on the computer, and on Windows names are shown in lower case.</p>
+<p><strong>Activity 9.4 — Create GUARDIAN and ATTENDANCE without constraints and describe them.</strong> The CREATE TABLE statements are the ones given in 9.4.2.</p>
+<pre><code>DESCRIBE GUARDIAN;</code></pre>
+<div class="table"><table><thead><tr><th>Field</th><th>Type</th><th>Null</th><th>Key</th><th>Default</th><th>Extra</th></tr></thead><tbody><tr><td>GUID</td><td>char(12)</td><td>YES</td><td></td><td>NULL</td><td></td></tr><tr><td>GName</td><td>varchar(20)</td><td>YES</td><td></td><td>NULL</td><td></td></tr><tr><td>GPhone</td><td>char(10)</td><td>YES</td><td></td><td>NULL</td><td></td></tr><tr><td>GAddress</td><td>varchar(30)</td><td>YES</td><td></td><td>NULL</td><td></td></tr></tbody></table></div>
+<pre><code>DESCRIBE ATTENDANCE;</code></pre>
+<div class="table"><table><thead><tr><th>Field</th><th>Type</th><th>Null</th><th>Key</th><th>Default</th><th>Extra</th></tr></thead><tbody><tr><td>AttendanceDate</td><td>date</td><td>YES</td><td></td><td>NULL</td><td></td></tr><tr><td>RollNumber</td><td>int</td><td>YES</td><td></td><td>NULL</td><td></td></tr><tr><td>AttendanceStatus</td><td>char(1)</td><td>YES</td><td></td><td>NULL</td><td></td></tr></tbody></table></div>
+<p>The Key column is empty and every column allows NULL, because no constraint has been added yet.</p>
+<p><strong>Activity 9.5 — Referencing and referenced tables for the foreign key in ATTENDANCE.</strong> In <code>ALTER TABLE ATTENDANCE ADD FOREIGN KEY (RollNumber) REFERENCES STUDENT (RollNumber);</code>:</p>
+<ul><li>ATTENDANCE is the <strong>referencing</strong> (child) table, because it holds the foreign key;</li><li>STUDENT is the <strong>referenced</strong> (parent) table, and its primary key RollNumber is the column being referred to.</li></ul>
+<p>So attendance can be recorded only for a roll number that already exists in STUDENT.</p>
+<p><strong>Think and Reflect — Name the foreign keys.</strong></p>
+<ul><li>ATTENDANCE: RollNumber, which refers to STUDENT(RollNumber).</li><li>STUDENT: GUID, which refers to GUARDIAN(GUID).</li><li>GUARDIAN: none. It refers to no other table, so it is only ever a parent table, which is why its rows must be inserted first.</li></ul>
+<p><strong>Think and Reflect — Range of an INT income attribute.</strong> A signed INT takes 4 bytes, so its range is −2147483648 (−2³¹) to 2147483647 (2³¹ − 1). An income cannot be negative, so <code>Income INT UNSIGNED</code> would be sensible: its range is 0 to 4294967295. For larger amounts use BIGINT, or DECIMAL if paise are needed.</p>
+<p><strong>Activity 9.6 — Insert the remaining guardians.</strong> These are the three rows given with all values in 9.5.1:</p>
+<pre><code>INSERT INTO GUARDIAN VALUES (&#x27;111111111111&#x27;, &#x27;Pema Bhutia&#x27;, &#x27;7110047139&#x27;, &#x27;Flat 5, Hill View Apts, Shimla&#x27;);
+INSERT INTO GUARDIAN VALUES (&#x27;101010101010&#x27;, &#x27;Hitesh Shah&#x27;, &#x27;9818184855&#x27;, &#x27;26/77, Patel Nagar, Ahmedabad&#x27;);
+INSERT INTO GUARDIAN VALUES (&#x27;466444444666&#x27;, &#x27;Sujata Pillai&#x27;, &#x27;3802643251&#x27;, &#x27;H-13, Anna Nagar, Madurai&#x27;);</code></pre>
+<p>MySQL replies <code>Query OK, 1 row affected</code> to each. After Denzil Dsouza&#x27;s row is also added, GUARDIAN holds the five rows shown in 9.5.1.</p>
+<p><strong>Activity 9.7 — Insert the remaining students.</strong> Roll numbers 1 and 2 are already in the table, so these are the other four:</p>
+<pre><code>INSERT INTO STUDENT VALUES (3, &#x27;Taleem Shah&#x27;, &#x27;2002-02-28&#x27;, NULL);
+INSERT INTO STUDENT VALUES (4, &#x27;John Dsouza&#x27;, &#x27;2003-08-18&#x27;, &#x27;333333333333&#x27;);
+INSERT INTO STUDENT VALUES (5, &#x27;Ali Shah&#x27;, &#x27;2003-07-05&#x27;, &#x27;101010101010&#x27;);
+INSERT INTO STUDENT VALUES (6, &#x27;Manika Pillai&#x27;, &#x27;2002-03-10&#x27;, &#x27;466444444666&#x27;);</code></pre>
+<p>Each GUID must already be in GUARDIAN, or be NULL. The resulting six-row STUDENT table is shown in 9.5.1.</p>
+<p><strong>Think and Reflect — Column order unknown? Can a roll number repeat?</strong> If we do not know the order in which the columns were created, we use the form that names the columns, for example <code>INSERT INTO STUDENT (SName, RollNumber, GUID, SDateofBirth) VALUES (&#x27;Ria Sen&#x27;, 7, NULL, &#x27;2003-02-11&#x27;);</code>. Each value goes into the column named in the same position, whatever the table&#x27;s own column order is. A roll number cannot repeat: RollNumber is the primary key, so <code>INSERT INTO STUDENT VALUES (1, …)</code> is rejected as a duplicate while roll 1 exists.</p>
+<p><strong>Think and Reflect — Everyday situations where storing and querying data helps.</strong></p>
+<ul><li>A school finds students whose attendance is below 75%.</li><li>A library lists books that are overdue.</li><li>A shop checks which items are running out of stock.</li><li>A bank prints a month&#x27;s transactions for one account.</li><li>A railway shows the seats still available on a train.</li><li>A hospital looks up a patient&#x27;s earlier visits.</li><li>A phone lists the calls made to one contact.</li></ul>
+<p>In each case the data is stored once and many different questions are answered from it with queries.</p>
+<p><strong>Think and Reflect — Does changing the case of a name in WHERE change the result?</strong> No. MySQL&#x27;s default collation compares text without regard to case, so these two queries return the same row:</p>
+<pre><code>SELECT * FROM EMPLOYEE WHERE Ename = &#x27;kritika&#x27;;</code></pre>
+<div class="table"><table><thead><tr><th>EmpNo</th><th>Ename</th><th>Salary</th><th>Bonus</th><th>DeptId</th></tr></thead><tbody><tr><td>102</td><td>Kritika</td><td>60000</td><td>123</td><td>D01</td></tr></tbody></table></div>
+<p><code>WHERE Ename = &#x27;KRITIKA&#x27;</code> and <code>WHERE Ename = &#x27;Kritika&#x27;</code> give the same output. (A column defined with a binary or case-sensitive collation would behave differently.)</p>
+<p><strong>Activity 9.8 — BETWEEN compared with AND and with OR.</strong> The BETWEEN query of 9.6.2 (D) returned six employees. The same condition written with AND gives exactly the same rows, because BETWEEN includes both ends:</p>
+<pre><code>SELECT Ename, Salary FROM EMPLOYEE WHERE Salary &gt;= 20000 AND Salary &lt;= 50000;</code></pre>
+<div class="table"><table><thead><tr><th>Ename</th><th>Salary</th></tr></thead><tbody><tr><td>Shabbir</td><td>45000</td></tr><tr><td>Joseph</td><td>34000</td></tr><tr><td>Sanya</td><td>48000</td></tr><tr><td>Nachaobi</td><td>29000</td></tr><tr><td>Daribha</td><td>42000</td></tr><tr><td>Tanya</td><td>50000</td></tr></tbody></table></div>
+<p>Change AND to OR and the meaning changes completely:</p>
+<pre><code>SELECT Ename, Salary FROM EMPLOYEE WHERE Salary &gt;= 20000 OR Salary &lt;= 50000;</code></pre>
+<div class="table"><table><thead><tr><th>Ename</th><th>Salary</th></tr></thead><tbody><tr><td>Aaliya</td><td>10000</td></tr><tr><td>Kritika</td><td>60000</td></tr><tr><td>Shabbir</td><td>45000</td></tr><tr><td>Gurpreet</td><td>19000</td></tr><tr><td>Joseph</td><td>34000</td></tr><tr><td>Sanya</td><td>48000</td></tr><tr><td>Vergese</td><td>15000</td></tr><tr><td>Nachaobi</td><td>29000</td></tr><tr><td>Daribha</td><td>42000</td></tr><tr><td>Tanya</td><td>50000</td></tr></tbody></table></div>
+<p>With AND a row must satisfy both conditions, so only salaries inside the range qualify. With OR one condition is enough, and every salary is either at least 20000 or at most 50000, so all 10 rows appear. In the same way, <code>DeptId = &#x27;D01&#x27; OR DeptId = &#x27;D02&#x27; OR DeptId = &#x27;D04&#x27;</code> gives the same seven rows as <code>DeptId IN (&#x27;D01&#x27;, &#x27;D02&#x27;, &#x27;D04&#x27;)</code>. Writing AND there would give no rows, because one employee cannot be in two departments.</p>
+<p><strong>Activity 9.9 — ORDER BY on two columns.</strong> The first query sorts departments in descending order and, within a department, bonus in ascending order. In ascending order MySQL lists NULL before any value.</p>
+<pre><code>SELECT DeptId, Ename, Bonus FROM EMPLOYEE ORDER BY DeptId DESC, Bonus;</code></pre>
+<div class="table"><table><thead><tr><th>DeptId</th><th>Ename</th><th>Bonus</th></tr></thead><tbody><tr><td>D05</td><td>Nachaobi</td><td>NULL</td></tr><tr><td>D05</td><td>Tanya</td><td>467</td></tr><tr><td>D04</td><td>Daribha</td><td>NULL</td></tr><tr><td>D04</td><td>Gurpreet</td><td>565</td></tr><tr><td>D03</td><td>Joseph</td><td>875</td></tr><tr><td>D02</td><td>Aaliya</td><td>234</td></tr><tr><td>D02</td><td>Sanya</td><td>695</td></tr><tr><td>D01</td><td>Vergese</td><td>NULL</td></tr><tr><td>D01</td><td>Kritika</td><td>123</td></tr><tr><td>D01</td><td>Shabbir</td><td>566</td></tr></tbody></table></div>
+<p>The second sorts cars by name, and the costlier model of the same car comes first:</p>
+<pre><code>SELECT CarName, Model, Price FROM INVENTORY ORDER BY CarName, Price DESC;</code></pre>
+<div class="table"><table><thead><tr><th>CarName</th><th>Model</th><th>Price</th></tr></thead><tbody><tr><td>Baleno</td><td>Delta1.2</td><td>647858.00</td></tr><tr><td>Baleno</td><td>Sigma1.2</td><td>567031.00</td></tr><tr><td>Dzire</td><td>VXI</td><td>673112.00</td></tr><tr><td>Dzire</td><td>LXI</td><td>582613.00</td></tr><tr><td>EECO</td><td>CARE</td><td>654914.00</td></tr><tr><td>EECO</td><td>5 STR STD</td><td>355205.00</td></tr><tr><td>SWIFT</td><td>VXI</td><td>614000.00</td></tr><tr><td>SWIFT</td><td>LXI</td><td>514000.00</td></tr></tbody></table></div>
+<p><strong>Think and Reflect — LIKE compared with searching phone contacts.</strong> Typing &quot;ra&quot; in the phone&#x27;s contact search lists Rahul, Rajesh and Tara, that is, every name containing &quot;ra&quot;. That is the same as <code>WHERE Name LIKE &#x27;%ra%&#x27;</code>. A search that only matches the start of a name is like <code>LIKE &#x27;ra%&#x27;</code>. Like MySQL&#x27;s default comparison, the phone ignores case. LIKE is more exact, though: with <code>_</code> we can fix the number of characters (<code>&#x27;R____&#x27;</code> for five-letter names starting with R). A phone search usually also matches surnames and numbers, while LIKE checks only the column we name.</p>
+<p><strong>Activity 9.10 — Commission on SALE, and credit-card sales.</strong> NCERT&#x27;s SALE table also records the salesperson&#x27;s commission, 12% of the sale price. Add the column and fill it first:</p>
+<pre><code>ALTER TABLE SALE ADD Commission DECIMAL(10,2);
+UPDATE SALE SET Commission = 12/100 * SalePrice;</code></pre>
+<pre><code>SELECT InvoiceNo, SalePrice, Commission FROM SALE;</code></pre>
+<div class="table"><table><thead><tr><th>InvoiceNo</th><th>SalePrice</th><th>Commission</th></tr></thead><tbody><tr><td>I00001</td><td>613248.00</td><td>73589.76</td></tr><tr><td>I00002</td><td>590321.00</td><td>70838.52</td></tr><tr><td>I00003</td><td>604000.00</td><td>72480.00</td></tr><tr><td>I00004</td><td>659982.00</td><td>79197.84</td></tr><tr><td>I00005</td><td>369310.00</td><td>44317.20</td></tr><tr><td>I00006</td><td>620214.00</td><td>74425.68</td></tr></tbody></table></div>
+<p>(a) Show InvoiceNo and the commission rounded to zero decimal places:</p>
+<pre><code>SELECT InvoiceNo, ROUND(Commission, 0) FROM SALE;</code></pre>
+<div class="table"><table><thead><tr><th>InvoiceNo</th><th>ROUND(Commission, 0)</th></tr></thead><tbody><tr><td>I00001</td><td>73590</td></tr><tr><td>I00002</td><td>70839</td></tr><tr><td>I00003</td><td>72480</td></tr><tr><td>I00004</td><td>79198</td></tr><tr><td>I00005</td><td>44317</td></tr><tr><td>I00006</td><td>74426</td></tr></tbody></table></div>
+<p>(b) Show the sales paid by credit card:</p>
+<pre><code>SELECT InvoiceNo, CarId, CustId, SaleDate, SalePrice FROM SALE WHERE PaymentMode = &#x27;Credit Card&#x27;;</code></pre>
+<div class="table"><table><thead><tr><th>InvoiceNo</th><th>CarId</th><th>CustId</th><th>SaleDate</th><th>SalePrice</th></tr></thead><tbody><tr><td>I00001</td><td>D001</td><td>C0001</td><td>2019-01-24</td><td>613248.00</td></tr><tr><td>I00005</td><td>E001</td><td>C0003</td><td>2018-12-20</td><td>369310.00</td></tr></tbody></table></div>
+<p><strong>Activity 9.11 — Upper case and substrings on INVENTORY.</strong> (a) Show car names in capitals for cars whose name starts with B:</p>
+<pre><code>SELECT CarId, UCASE(CarName) FROM INVENTORY WHERE CarName LIKE &#x27;B%&#x27;;</code></pre>
+<div class="table"><table><thead><tr><th>CarId</th><th>UCASE(CarName)</th></tr></thead><tbody><tr><td>B001</td><td>BALENO</td></tr><tr><td>B002</td><td>BALENO</td></tr></tbody></table></div>
+<p>(b) If a model name is longer than 4 characters, show it from the 3rd character to the end:</p>
+<pre><code>SELECT CarId, Model, SUBSTRING(Model, 3) FROM INVENTORY WHERE LENGTH(Model) &gt; 4;</code></pre>
+<div class="table"><table><thead><tr><th>CarId</th><th>Model</th><th>SUBSTRING(Model, 3)</th></tr></thead><tbody><tr><td>B001</td><td>Sigma1.2</td><td>gma1.2</td></tr><tr><td>B002</td><td>Delta1.2</td><td>lta1.2</td></tr><tr><td>E001</td><td>5 STR STD</td><td>STR STD</td></tr></tbody></table></div>
+<p>In &#x27;5 STR STD&#x27; the 2nd character is a space, so the substring starts at &#x27;S&#x27;. Models LXI, VXI and CARE have 4 or fewer characters, so they are left out.</p>
+<p><strong>Activity 9.12 — EMPLOYEE: ID suffix and position of a character.</strong> (a) Show each employee&#x27;s name and the last two characters of the EmpID:</p>
+<pre><code>SELECT EmpName, RIGHT(EmpID, 2) FROM EMPLOYEE;</code></pre>
+<div class="table"><table><thead><tr><th>EmpName</th><th>RIGHT(EmpID, 2)</th></tr></thead><tbody><tr><td>Rushil</td><td>01</td></tr><tr><td>Sanjay</td><td>02</td></tr><tr><td>Zohar</td><td>03</td></tr><tr><td>Arpit</td><td>04</td></tr><tr><td>Sanjucta</td><td>06</td></tr><tr><td>Mayank</td><td>07</td></tr><tr><td>Rajkumar</td><td>10</td></tr></tbody></table></div>
+<p>(b) Show each designation and the position of the letter &#x27;e&#x27; in it, if present:</p>
+<pre><code>SELECT DISTINCT Designation, INSTR(Designation, &#x27;e&#x27;) FROM EMPLOYEE WHERE INSTR(Designation, &#x27;e&#x27;) &gt; 0;</code></pre>
+<div class="table"><table><thead><tr><th>Designation</th><th>INSTR(Designation, &#x27;e&#x27;)</th></tr></thead><tbody><tr><td>Salesman</td><td>4</td></tr><tr><td>Peon</td><td>2</td></tr><tr><td>Receptionist</td><td>2</td></tr></tbody></table></div>
+<p>The condition <code>INSTR(...) &gt; 0</code> drops any designation without an &#x27;e&#x27;, because INSTR gives 0 when the letter is not found.</p>
+<p><strong>Activity 9.13 — Dates of birth of employees earning more than 25000.</strong></p>
+<pre><code>SELECT EmpName, DOB, Salary FROM EMPLOYEE WHERE Salary &gt; 25000;</code></pre>
+<div class="table"><table><thead><tr><th>EmpName</th><th>DOB</th><th>Salary</th></tr></thead><tbody><tr><td>Rushil</td><td>1994-07-10</td><td>25550</td></tr><tr><td>Sanjay</td><td>1990-03-12</td><td>33100</td></tr><tr><td>Arpit</td><td>1989-06-06</td><td>39100</td></tr><tr><td>Sanjucta</td><td>1985-11-03</td><td>27350</td></tr><tr><td>Mayank</td><td>1993-04-03</td><td>27352</td></tr><tr><td>Rajkumar</td><td>1987-02-26</td><td>31111</td></tr></tbody></table></div>
+<p>Only Zohar (20000) is excluded.</p>
+<p><strong>Think and Reflect — Can arithmetic operators be used on the results of date functions?</strong> Yes. YEAR, MONTH and DAY return ordinary numbers, so they can be added, subtracted and compared. For example, each employee&#x27;s approximate age when they joined:</p>
+<pre><code>SELECT EmpName, YEAR(DOJ) - YEAR(DOB) AS AgeAtJoining FROM EMPLOYEE;</code></pre>
+<div class="table"><table><thead><tr><th>EmpName</th><th>AgeAtJoining</th></tr></thead><tbody><tr><td>Rushil</td><td>23</td></tr><tr><td>Sanjay</td><td>26</td></tr><tr><td>Zohar</td><td>24</td></tr><tr><td>Arpit</td><td>21</td></tr><tr><td>Sanjucta</td><td>27</td></tr><tr><td>Mayank</td><td>24</td></tr><tr><td>Rajkumar</td><td>26</td></tr></tbody></table></div>
+<p>Similarly, <code>YEAR(NOW()) - YEAR(DOJ)</code> gives years of service. This is only approximate, because it ignores whether the birthday has already come that year. Subtracting two DATE values directly (<code>DOJ - DOB</code>) does <em>not</em> give a number of days in MySQL: the dates are treated as numbers like 20171212 and 19940710, so the result is meaningless. MySQL&#x27;s DATEDIFF function is used for that.</p>
+<p><strong>Activity 9.14 — Total for one customer; highest and lowest commission.</strong></p>
+<pre><code>SELECT SUM(SalePrice) FROM SALE WHERE CustId = &#x27;C0001&#x27;;</code></pre>
+<div class="table"><table><thead><tr><th>SUM(SalePrice)</th></tr></thead><tbody><tr><td>1273230.00</td></tr></tbody></table></div>
+<p>(613248.00 + 659982.00, for invoices I00001 and I00004.)</p>
+<pre><code>SELECT MAX(Commission), MIN(Commission) FROM SALE;</code></pre>
+<div class="table"><table><thead><tr><th>MAX(Commission)</th><th>MIN(Commission)</th></tr></thead><tbody><tr><td>79197.84</td><td>44317.20</td></tr></tbody></table></div>
+<p><strong>Activity 9.15 — Cars sold by each employee, and each employee&#x27;s largest sale.</strong></p>
+<pre><code>SELECT EmpID, COUNT(*) FROM SALE GROUP BY EmpID;</code></pre>
+<div class="table"><table><thead><tr><th>EmpID</th><th>COUNT(*)</th></tr></thead><tbody><tr><td>E001</td><td>1</td></tr><tr><td>E002</td><td>1</td></tr><tr><td>E004</td><td>1</td></tr><tr><td>E007</td><td>2</td></tr><tr><td>E010</td><td>1</td></tr></tbody></table></div>
+<pre><code>SELECT EmpID, MAX(SalePrice) FROM SALE GROUP BY EmpID;</code></pre>
+<div class="table"><table><thead><tr><th>EmpID</th><th>MAX(SalePrice)</th></tr></thead><tbody><tr><td>E001</td><td>590321.00</td></tr><tr><td>E002</td><td>369310.00</td></tr><tr><td>E004</td><td>613248.00</td></tr><tr><td>E007</td><td>659982.00</td></tr><tr><td>E010</td><td>604000.00</td></tr></tbody></table></div>
+<p>E007 (Mayank) made two sales, of 659982.00 and 620214.00, so his maximum is 659982.00.</p>
+<h2 id="key-terms">Key terms</h2>
+<ul><li><strong>SQL</strong> — Structured Query Language, the standard declarative language for relational databases.</li><li><strong>DDL</strong> — statements that define structure: CREATE, ALTER, DROP.</li><li><strong>DML</strong> — statements that change data: INSERT, UPDATE, DELETE (SELECT is often included too).</li><li><strong>Data type</strong> — the kind of values a column can hold (CHAR, VARCHAR, INT, FLOAT, DATE …).</li><li><strong>Constraint</strong> — a rule on a column checked on every insert/update (NOT NULL, UNIQUE, DEFAULT, PRIMARY KEY, FOREIGN KEY, CHECK).</li><li><strong>Primary key</strong> — column(s) uniquely identifying a row; NOT NULL + UNIQUE.</li><li><strong>Foreign key</strong> — column(s) whose values must exist in the primary key of the referenced table (or be NULL).</li><li><strong>Composite key</strong> — a primary key made of two or more columns.</li><li><strong>Alias</strong> — temporary name for a column or table in a query, given with AS.</li><li><strong>NULL</strong> — a missing or unknown value; tested with IS NULL / IS NOT NULL.</li><li><strong>Wildcards</strong> — <code>%</code> (any number of characters) and <code>_</code> (one character), used with LIKE.</li><li><strong>Single-row function</strong> — returns one value per row (ROUND, UCASE, MONTH …).</li><li><strong>Aggregate function</strong> — returns one value for a group of rows (MAX, MIN, AVG, SUM, COUNT).</li><li><strong>GROUP BY / HAVING</strong> — form groups of rows / filter those groups.</li><li><strong>Union-compatible</strong> — two relations with the same number of columns and matching domains.</li><li><strong>Cartesian product</strong> — every row of one relation combined with every row of the other.</li><li><strong>Equi-join</strong> — join with an equality condition; <strong>natural join</strong> — equi-join on same-named columns, common column shown once.</li><li><strong>Degree / cardinality</strong> — number of columns / number of rows of a relation.</li></ul>
+<h2 id="summary-key-points-to-remember">Summary / Key points to remember</h2>
+<ul><li>SQL is declarative; MySQL keywords are case-insensitive and every statement ends with <code>;</code>.</li><li>CREATE DATABASE, then USE it; SHOW TABLES lists tables; DESCRIBE shows a table&#x27;s structure.</li><li>CHAR(n) is fixed length, VARCHAR(n) variable length; DATE is &#x27;YYYY-MM-DD&#x27;.</li><li>PRIMARY KEY = UNIQUE + NOT NULL, one per table; a composite key is declared at table level.</li><li>ALTER TABLE … ADD / MODIFY / DROP changes structure; DROP TABLE removes the table; DELETE removes rows; UPDATE changes values.</li><li>Insert into the referenced (parent) table before the referring (child) table; delete in the reverse order.</li><li>UPDATE or DELETE without WHERE affects every row.</li><li>BETWEEN includes both ends; IN tests a list; LIKE uses % and _.</li><li>NULL is compared only with IS NULL / IS NOT NULL; arithmetic with NULL gives NULL.</li><li>ORDER BY sorts (ASC default) and comes last.</li><li>Aggregate functions ignore NULLs; COUNT(*) counts all rows.</li><li>WHERE filters rows before grouping; HAVING filters groups after grouping.</li><li>UNION / INTERSECT / MINUS need union-compatible relations; UNION removes duplicates.</li><li>Cartesian product: degree adds, cardinality multiplies. Equi-join adds an equality condition; natural join shows the common column once.</li></ul>
+<h2 id="common-mistakes-in-the-exam">Common mistakes in the exam</h2>
+<ul><li>Writing <code>WHERE Bonus = NULL</code> instead of <code>WHERE Bonus IS NULL</code>.</li><li>Putting an aggregate in WHERE (<code>WHERE COUNT(*) &gt; 2</code>) instead of HAVING.</li><li>Forgetting quotes around text and dates, or using the date format DD-MM-YYYY instead of &#x27;YYYY-MM-DD&#x27;.</li><li>Writing <code>LIKE &#x27;A*&#x27;</code> (the wildcard is %, not *), or using <code>=</code> with a pattern (<code>Name = &#x27;A%&#x27;</code> looks for the literal text A%).</li><li>Forgetting that BETWEEN includes both limits, and writing the larger value first (<code>BETWEEN 50000 AND 20000</code> returns nothing).</li><li>Counting NULLs in COUNT(column) or AVG — they are ignored; only COUNT(*) counts every row.</li><li>Writing a column in SELECT that is neither grouped nor aggregated in a GROUP BY query.</li><li>Leaving out the join condition and getting a Cartesian product; or writing an unqualified common column (<code>UCode</code>) in a join.</li><li>Confusing DELETE (rows), DROP (whole table) and ALTER … DROP (a column).</li><li>Taking positions in MID/SUBSTR/INSTR from 0 — they start at 1, and INSTR returns 0 when the text is not found.</li><li>In output questions, forgetting the column headings: an unaliased expression is shown with its own text as the heading, e.g. <code>COUNT(*)</code>.</li></ul>
+<h2 id="ncert-exercise-solutions">NCERT exercise solutions</h2>
+<p><strong>1. Answer the following questions.</strong></p>
+<p><strong>(a) Define RDBMS. Name any two RDBMS software.</strong></p>
+<p>A Relational Database Management System is software that stores data as related tables (relations) of rows and columns, links the tables through keys, enforces constraints and lets users create and query the data using SQL. Examples: MySQL, Oracle, PostgreSQL, Microsoft SQL Server (any two).</p>
+<p><strong>(b) What is the purpose of the following clauses in a SELECT statement? (i) ORDER BY (ii) GROUP BY</strong></p>
+<p>(i) ORDER BY arranges the rows of the result in ascending (default, ASC) or descending (DESC) order of one or more columns, e.g. <code>SELECT * FROM EMPLOYEE ORDER BY Salary DESC;</code>.</p>
+<p>(ii) GROUP BY collects rows having the same value in a column into groups so that an aggregate function gives one result per group, e.g. <code>SELECT DeptId, COUNT(*) FROM EMPLOYEE GROUP BY DeptId;</code> gives the number of employees in each department. HAVING can be used with it to filter groups.</p>
+<p><strong>(c) Cite any two differences between single-row functions and aggregate functions.</strong></p>
+<div class="table"><table><thead><tr><th>Single-row functions</th><th>Aggregate functions</th></tr></thead><tbody><tr><td>operate on one row at a time and return one value for each row</td><td>operate on a group of rows and return one value for the whole group</td></tr><tr><td>can be used in SELECT, WHERE and ORDER BY clauses</td><td>can be used in SELECT and HAVING but not in WHERE</td></tr><tr><td>examples: UCASE(), ROUND(), MONTH()</td><td>examples: SUM(), AVG(), COUNT()</td></tr></tbody></table></div>
+<p><strong>(d) What do you understand by Cartesian product?</strong></p>
+<p>The Cartesian product of two relations A and B is a relation containing every possible combination of a row of A with a row of B. Its degree is the sum of the degrees and its cardinality is the product of the cardinalities. For DANCE (4 rows, 3 columns) and MUSIC (5 rows, 3 columns), <code>SELECT * FROM DANCE, MUSIC;</code> gives 20 rows and 6 columns.</p>
+<p><strong>(e) Differentiate between the following statements: (i) ALTER and UPDATE (ii) DELETE and DROP</strong></p>
+<div class="table"><table><thead><tr><th>ALTER</th><th>UPDATE</th></tr></thead><tbody><tr><td>DDL statement</td><td>DML statement</td></tr><tr><td>changes the structure of a table: add/drop/modify columns and constraints</td><td>changes the data values in existing rows</td></tr><tr><td><code>ALTER TABLE STUDENT ADD Phone CHAR(10);</code></td><td><code>UPDATE STUDENT SET SName = &#x27;Ali&#x27; WHERE RollNumber = 5;</code></td></tr></tbody></table></div>
+<div class="table"><table><thead><tr><th>DELETE</th><th>DROP</th></tr></thead><tbody><tr><td>DML statement</td><td>DDL statement</td></tr><tr><td>removes some or all rows; the table structure remains</td><td>removes the whole table (structure and data) or database</td></tr><tr><td>can use WHERE to choose rows</td><td>no WHERE clause</td></tr><tr><td><code>DELETE FROM STUDENT WHERE RollNumber = 2;</code></td><td><code>DROP TABLE STUDENT;</code></td></tr></tbody></table></div>
+<p><strong>(f) Write the name of the functions to perform the following operations:</strong></p>
+<ol><li>To display the day like &quot;Monday&quot;, &quot;Tuesday&quot; from the date when India got independence — <code>DAYNAME()</code>: <code>SELECT DAYNAME(&#x27;1947-08-15&#x27;);</code> gives Friday.</li><li>To display the specified number of characters from a particular position of the given string — <code>MID()</code> (same as <code>SUBSTRING()</code> / <code>SUBSTR()</code>), e.g. <code>SELECT MID(&#x27;Informatics&#x27;, 3, 4);</code> gives form.</li><li>To display the name of the month in which you were born — <code>MONTHNAME()</code>, e.g. <code>SELECT MONTHNAME(&#x27;2009-11-26&#x27;);</code> gives November.</li><li>To display your name in capital letters — <code>UCASE()</code> or <code>UPPER()</code>, e.g. <code>SELECT UCASE(&#x27;Ananya&#x27;);</code> gives ANANYA.</li></ol>
+<p><strong>2. Write the output produced by the following SQL statements:</strong></p>
+<pre><code>SELECT POW(2, 3);</code></pre>
+<div class="table"><table><thead><tr><th>POW(2, 3)</th></tr></thead><tbody><tr><td>8</td></tr></tbody></table></div>
+<pre><code>SELECT ROUND(342.9234, -1);</code></pre>
+<div class="table"><table><thead><tr><th>ROUND(342.9234, -1)</th></tr></thead><tbody><tr><td>340</td></tr></tbody></table></div>
+<p>A negative second argument rounds to the left of the decimal point: to the nearest ten, so 342.9234 becomes 340.</p>
+<pre><code>SELECT LENGTH(&quot;Informatics Practices&quot;);</code></pre>
+<div class="table"><table><thead><tr><th>LENGTH(&quot;Informatics Practices&quot;)</th></tr></thead><tbody><tr><td>21</td></tr></tbody></table></div>
+<p>The space is also counted (11 + 1 + 9).</p>
+<pre><code>SELECT YEAR(&quot;1979/11/26&quot;), MONTH(&quot;1979/11/26&quot;), DAY(&quot;1979/11/26&quot;), MONTHNAME(&quot;1979/11/26&quot;);</code></pre>
+<div class="table"><table><thead><tr><th>YEAR(&quot;1979/11/26&quot;)</th><th>MONTH(&quot;1979/11/26&quot;)</th><th>DAY(&quot;1979/11/26&quot;)</th><th>MONTHNAME(&quot;1979/11/26&quot;)</th></tr></thead><tbody><tr><td>1979</td><td>11</td><td>26</td><td>November</td></tr></tbody></table></div>
+<p>MySQL accepts &#x27;/&#x27; as the separator in a date string, so all four functions work.</p>
+<pre><code>SELECT LEFT(&quot;INDIA&quot;, 3), RIGHT(&quot;ComputerScience&quot;, 4), MID(&quot;Informatics&quot;, 3, 4), SUBSTR(&quot;Practices&quot;, 3);</code></pre>
+<div class="table"><table><thead><tr><th>LEFT(&quot;INDIA&quot;, 3)</th><th>RIGHT(&quot;ComputerScience&quot;, 4)</th><th>MID(&quot;Informatics&quot;, 3, 4)</th><th>SUBSTR(&quot;Practices&quot;, 3)</th></tr></thead><tbody><tr><td>IND</td><td>ence</td><td>form</td><td>actices</td></tr></tbody></table></div>
+<p><strong>3. Consider the following MOVIE table and write the SQL queries based on it.</strong> (Movies 5 and 6 are not yet released, so their ReleaseDate and BusinessCost are NULL.)</p>
+<p><strong>(a) Display all information from the movie.</strong></p>
+<pre><code>SELECT * FROM MOVIE;</code></pre>
+<div class="table"><table><thead><tr><th>MovieID</th><th>MovieName</th><th>Category</th><th>ReleaseDate</th><th>ProductionCost</th><th>BusinessCost</th></tr></thead><tbody><tr><td>1</td><td>Hindi_Movie</td><td>Musical</td><td>2018-04-23</td><td>124500</td><td>130000</td></tr><tr><td>2</td><td>Tamil_Movie</td><td>Action</td><td>2016-05-17</td><td>112000</td><td>118000</td></tr><tr><td>3</td><td>English_Movie</td><td>Horror</td><td>2017-08-06</td><td>245000</td><td>360000</td></tr><tr><td>4</td><td>Bengali_Movie</td><td>Adventure</td><td>2017-01-04</td><td>72000</td><td>100000</td></tr><tr><td>5</td><td>Telugu_Movie</td><td>Action</td><td>NULL</td><td>100000</td><td>NULL</td></tr><tr><td>6</td><td>Punjabi_Movie</td><td>Comedy</td><td>NULL</td><td>30500</td><td>NULL</td></tr></tbody></table></div>
+<p><strong>(b) Display MovieID, MovieName and total earning (production cost + business cost) of released movies.</strong> For an unreleased movie BusinessCost is NULL, so the sum would be NULL; hence the condition.</p>
+<pre><code>SELECT MovieID, MovieName, ProductionCost + BusinessCost AS Total_Earning FROM MOVIE WHERE ReleaseDate IS NOT NULL;</code></pre>
+<div class="table"><table><thead><tr><th>MovieID</th><th>MovieName</th><th>Total_Earning</th></tr></thead><tbody><tr><td>1</td><td>Hindi_Movie</td><td>254500</td></tr><tr><td>2</td><td>Tamil_Movie</td><td>230000</td></tr><tr><td>3</td><td>English_Movie</td><td>605000</td></tr><tr><td>4</td><td>Bengali_Movie</td><td>172000</td></tr></tbody></table></div>
+<p><strong>(c) Display the types (categories) of movies.</strong></p>
+<pre><code>SELECT DISTINCT Category FROM MOVIE;</code></pre>
+<div class="table"><table><thead><tr><th>Category</th></tr></thead><tbody><tr><td>Musical</td></tr><tr><td>Action</td></tr><tr><td>Horror</td></tr><tr><td>Adventure</td></tr><tr><td>Comedy</td></tr></tbody></table></div>
+<p><strong>(d) Display MovieID, MovieName and net profit (business cost − production cost) of released movies.</strong></p>
+<pre><code>SELECT MovieID, MovieName, BusinessCost - ProductionCost AS NetProfit FROM MOVIE WHERE ReleaseDate IS NOT NULL;</code></pre>
+<div class="table"><table><thead><tr><th>MovieID</th><th>MovieName</th><th>NetProfit</th></tr></thead><tbody><tr><td>1</td><td>Hindi_Movie</td><td>5500</td></tr><tr><td>2</td><td>Tamil_Movie</td><td>6000</td></tr><tr><td>3</td><td>English_Movie</td><td>115000</td></tr><tr><td>4</td><td>Bengali_Movie</td><td>28000</td></tr></tbody></table></div>
+<p><strong>(e) Display MovieID, MovieName and ProductionCost of movies with production cost greater than 10,000 and less than 1,00,000.</strong></p>
+<pre><code>SELECT MovieID, MovieName, ProductionCost FROM MOVIE WHERE ProductionCost &gt; 10000 AND ProductionCost &lt; 100000;</code></pre>
+<div class="table"><table><thead><tr><th>MovieID</th><th>MovieName</th><th>ProductionCost</th></tr></thead><tbody><tr><td>4</td><td>Bengali_Movie</td><td>72000</td></tr><tr><td>6</td><td>Punjabi_Movie</td><td>30500</td></tr></tbody></table></div>
+<p>Telugu_Movie (exactly 100000) is excluded because the condition is &quot;less than&quot;.</p>
+<p><strong>(f) Display the list of movies of the Comedy or Action category.</strong></p>
+<pre><code>SELECT * FROM MOVIE WHERE Category IN (&#x27;Comedy&#x27;, &#x27;Action&#x27;);</code></pre>
+<div class="table"><table><thead><tr><th>MovieID</th><th>MovieName</th><th>Category</th><th>ReleaseDate</th><th>ProductionCost</th><th>BusinessCost</th></tr></thead><tbody><tr><td>2</td><td>Tamil_Movie</td><td>Action</td><td>2016-05-17</td><td>112000</td><td>118000</td></tr><tr><td>5</td><td>Telugu_Movie</td><td>Action</td><td>NULL</td><td>100000</td><td>NULL</td></tr><tr><td>6</td><td>Punjabi_Movie</td><td>Comedy</td><td>NULL</td><td>30500</td><td>NULL</td></tr></tbody></table></div>
+<p><strong>(g) Display the list of movies which are not released.</strong></p>
+<pre><code>SELECT * FROM MOVIE WHERE ReleaseDate IS NULL;</code></pre>
+<div class="table"><table><thead><tr><th>MovieID</th><th>MovieName</th><th>Category</th><th>ReleaseDate</th><th>ProductionCost</th><th>BusinessCost</th></tr></thead><tbody><tr><td>5</td><td>Telugu_Movie</td><td>Action</td><td>NULL</td><td>100000</td><td>NULL</td></tr><tr><td>6</td><td>Punjabi_Movie</td><td>Comedy</td><td>NULL</td><td>30500</td><td>NULL</td></tr></tbody></table></div>
+<p><strong>4. Sports database (matches between teams of Class XI and XII).</strong></p>
+<p><strong>(a) Create a database &quot;Sports&quot;.</strong></p>
+<pre><code>CREATE DATABASE Sports;
+USE Sports;</code></pre>
+<p><strong>(b) and (c) Create table TEAM — TeamID an integer from 1 to 9 identifying a team, TeamName a string of not less than 10 characters; TeamID as primary key using a table-level constraint.</strong></p>
+<pre><code>CREATE TABLE TEAM (
+    TeamID INT CHECK (TeamID BETWEEN 1 AND 9),
+    TeamName VARCHAR(20) CHECK (CHAR_LENGTH(TeamName) &gt;= 10),
+    PRIMARY KEY (TeamID)
+);</code></pre>
+<p><code>PRIMARY KEY (TeamID)</code> written after the columns is the table-level constraint. The CHECK constraints are enforced in MySQL 8.0.16 and later (CHAR_LENGTH counts characters).</p>
+<p><strong>(d) Show the structure of table TEAM.</strong></p>
+<pre><code>DESCRIBE TEAM;</code></pre>
+<div class="table"><table><thead><tr><th>Field</th><th>Type</th><th>Null</th><th>Key</th><th>Default</th><th>Extra</th></tr></thead><tbody><tr><td>TeamID</td><td>int</td><td>NO</td><td>PRI</td><td>NULL</td><td></td></tr><tr><td>TeamName</td><td>varchar(20)</td><td>YES</td><td></td><td>NULL</td><td></td></tr></tbody></table></div>
+<p><strong>(e) Insert the four teams.</strong></p>
+<pre><code>INSERT INTO TEAM VALUES (1, &#x27;Team Titan&#x27;);
+INSERT INTO TEAM VALUES (2, &#x27;Team Rockers&#x27;);
+INSERT INTO TEAM VALUES (3, &#x27;Team Magnet&#x27;);
+INSERT INTO TEAM VALUES (4, &#x27;Team Hurricane&#x27;);</code></pre>
+<p>(&#x27;Team Titan&#x27; has exactly 10 characters, so it passes the check.)</p>
+<p><strong>(f) Show the contents of TEAM using a DML statement.</strong></p>
+<pre><code>SELECT * FROM TEAM;</code></pre>
+<div class="table"><table><thead><tr><th>TeamID</th><th>TeamName</th></tr></thead><tbody><tr><td>1</td><td>Team Titan</td></tr><tr><td>2</td><td>Team Rockers</td></tr><tr><td>3</td><td>Team Magnet</td></tr><tr><td>4</td><td>Team Hurricane</td></tr></tbody></table></div>
+<p><strong>(g) Create MATCH_DETAILS and insert the given data.</strong></p>
+<pre><code>CREATE TABLE MATCH_DETAILS (
+    MatchID CHAR(2) PRIMARY KEY,
+    MatchDate DATE NOT NULL,
+    FirstTeamID INT NOT NULL,
+    SecondTeamID INT NOT NULL,
+    FirstTeamScore INT,
+    SecondTeamScore INT,
+    FOREIGN KEY (FirstTeamID) REFERENCES TEAM (TeamID),
+    FOREIGN KEY (SecondTeamID) REFERENCES TEAM (TeamID)
+);</code></pre>
+<pre><code>INSERT INTO MATCH_DETAILS VALUES
+(&#x27;M1&#x27;, &#x27;2018-07-17&#x27;, 1, 2, 90, 86),
+(&#x27;M2&#x27;, &#x27;2018-07-18&#x27;, 3, 4, 45, 48),
+(&#x27;M3&#x27;, &#x27;2018-07-19&#x27;, 1, 3, 78, 56),
+(&#x27;M4&#x27;, &#x27;2018-07-19&#x27;, 2, 4, 56, 67),
+(&#x27;M5&#x27;, &#x27;2018-07-18&#x27;, 1, 4, 32, 87),
+(&#x27;M6&#x27;, &#x27;2018-07-17&#x27;, 2, 3, 67, 51);</code></pre>
+<pre><code>SELECT * FROM MATCH_DETAILS;</code></pre>
+<div class="table"><table><thead><tr><th>MatchID</th><th>MatchDate</th><th>FirstTeamID</th><th>SecondTeamID</th><th>FirstTeamScore</th><th>SecondTeamScore</th></tr></thead><tbody><tr><td>M1</td><td>2018-07-17</td><td>1</td><td>2</td><td>90</td><td>86</td></tr><tr><td>M2</td><td>2018-07-18</td><td>3</td><td>4</td><td>45</td><td>48</td></tr><tr><td>M3</td><td>2018-07-19</td><td>1</td><td>3</td><td>78</td><td>56</td></tr><tr><td>M4</td><td>2018-07-19</td><td>2</td><td>4</td><td>56</td><td>67</td></tr><tr><td>M5</td><td>2018-07-18</td><td>1</td><td>4</td><td>32</td><td>87</td></tr><tr><td>M6</td><td>2018-07-17</td><td>2</td><td>3</td><td>67</td><td>51</td></tr></tbody></table></div>
+<p><strong>5. Queries on the Sports database.</strong></p>
+<p><strong>(a) MatchID of matches where both teams scored more than 70.</strong></p>
+<pre><code>SELECT MatchID FROM MATCH_DETAILS WHERE FirstTeamScore &gt; 70 AND SecondTeamScore &gt; 70;</code></pre>
+<div class="table"><table><thead><tr><th>MatchID</th></tr></thead><tbody><tr><td>M1</td></tr></tbody></table></div>
+<p><strong>(b) MatchID of matches where the first team scored less than 70 but the second team scored more than 70.</strong></p>
+<pre><code>SELECT MatchID FROM MATCH_DETAILS WHERE FirstTeamScore &lt; 70 AND SecondTeamScore &gt; 70;</code></pre>
+<div class="table"><table><thead><tr><th>MatchID</th></tr></thead><tbody><tr><td>M5</td></tr></tbody></table></div>
+<p><strong>(c) MatchID and date of matches played by Team 1 and won by it.</strong> Team 1 may be the first or the second team, so both cases are checked.</p>
+<pre><code>SELECT MatchID, MatchDate FROM MATCH_DETAILS WHERE (FirstTeamID = 1 AND FirstTeamScore &gt; SecondTeamScore) OR (SecondTeamID = 1 AND SecondTeamScore &gt; FirstTeamScore);</code></pre>
+<div class="table"><table><thead><tr><th>MatchID</th><th>MatchDate</th></tr></thead><tbody><tr><td>M1</td><td>2018-07-17</td></tr><tr><td>M3</td><td>2018-07-19</td></tr></tbody></table></div>
+<p>(Team 1 lost M5, 32 to 87.)</p>
+<p><strong>(d) MatchID of matches played by Team 2 and not won by it.</strong></p>
+<pre><code>SELECT MatchID FROM MATCH_DETAILS WHERE (FirstTeamID = 2 AND FirstTeamScore &lt;= SecondTeamScore) OR (SecondTeamID = 2 AND SecondTeamScore &lt;= FirstTeamScore);</code></pre>
+<div class="table"><table><thead><tr><th>MatchID</th></tr></thead><tbody><tr><td>M1</td></tr><tr><td>M4</td></tr></tbody></table></div>
+<p>Team 2 lost M1 (86 vs 90, as second team) and M4 (56 vs 67); it won M6. Using <code>&lt;=</code> also treats a tie as &quot;not won&quot;.</p>
+<p><strong>(e) Rename TEAM to T_DATA, and its attributes TeamID and TeamName to T_ID and T_NAME.</strong></p>
+<pre><code>ALTER TABLE TEAM RENAME TO T_DATA;
+ALTER TABLE T_DATA RENAME COLUMN TeamID TO T_ID;
+ALTER TABLE T_DATA RENAME COLUMN TeamName TO T_NAME;</code></pre>
+<p>RENAME COLUMN needs MySQL 8.0; in older versions use <code>ALTER TABLE T_DATA CHANGE TeamID T_ID INT;</code> and <code>ALTER TABLE T_DATA CHANGE TeamName T_NAME VARCHAR(20);</code>. <code>RENAME TABLE TEAM TO T_DATA;</code> is another way to rename the table.</p>
+<p><strong>6. The shop &quot;Wonderful Garments&quot; maintains the database SCHOOLUNIFORM with relations UNIFORM (UCode primary key) and COST ((UCode, Size) composite primary key), as in Section 9.11. Write SQL to rectify the following.</strong></p>
+<p><strong>(a) The shop also keeps handkerchiefs of red colour, medium size, at Rs. 100 each.</strong> The item must first be added to UNIFORM, then its price to COST:</p>
+<pre><code>INSERT INTO UNIFORM VALUES (7, &#x27;Handkerchief&#x27;, &#x27;Red&#x27;);
+INSERT INTO COST VALUES (7, &#x27;M&#x27;, 100);</code></pre>
+<pre><code>SELECT * FROM UNIFORM NATURAL JOIN COST WHERE UCode = 7;</code></pre>
+<div class="table"><table><thead><tr><th>UCode</th><th>UName</th><th>UColor</th><th>Size</th><th>Price</th></tr></thead><tbody><tr><td>7</td><td>Handkerchief</td><td>Red</td><td>M</td><td>100</td></tr></tbody></table></div>
+<p><strong>(b) The query <code>INSERT INTO COST (UCode, Size, Price) VALUES (7, &#x27;M&#x27;, 100);</code> could be run even before the handkerchief was entered in UNIFORM. Make a provision so that data can be entered in COST only if the item already exists in UNIFORM.</strong> Add a foreign key on COST.UCode referring to UNIFORM:</p>
+<pre><code>ALTER TABLE COST
+ADD FOREIGN KEY (UCode) REFERENCES UNIFORM (UCode);</code></pre>
+<p>Now a COST row with a UCode not present in UNIFORM is rejected.</p>
+<p><strong>(c) A new UCode can be entered in UNIFORM only with a valid UName (it must not be left empty).</strong></p>
+<pre><code>ALTER TABLE UNIFORM MODIFY UName VARCHAR(20) NOT NULL;</code></pre>
+<p><strong>(d) Add a constraint so that the price of an item is always greater than zero.</strong></p>
+<pre><code>ALTER TABLE COST ADD CHECK (Price &gt; 0);</code></pre>
+<p>(Enforced in MySQL 8.0.16 and later. A name can be given: <code>ALTER TABLE COST ADD CONSTRAINT chk_price CHECK (Price &gt; 0);</code>.)</p>
+<p><strong>7. Consider the table Product and answer the following.</strong></p>
+<pre><code>SELECT * FROM Product;</code></pre>
+<div class="table"><table><thead><tr><th>PCode</th><th>PName</th><th>UPrice</th><th>Manufacturer</th></tr></thead><tbody><tr><td>P01</td><td>Washing Powder</td><td>120.00</td><td>Surf</td></tr><tr><td>P02</td><td>Toothpaste</td><td>54.00</td><td>Colgate</td></tr><tr><td>P03</td><td>Soap</td><td>25.00</td><td>Lux</td></tr><tr><td>P04</td><td>Toothpaste</td><td>65.00</td><td>Pepsodent</td></tr><tr><td>P05</td><td>Soap</td><td>38.00</td><td>Dove</td></tr><tr><td>P06</td><td>Shampoo</td><td>245.00</td><td>Dove</td></tr></tbody></table></div>
+<p><strong>(a) Create the table Product with appropriate data types and constraints.</strong></p>
+<pre><code>CREATE TABLE Product (
+    PCode CHAR(3) PRIMARY KEY,
+    PName VARCHAR(20) NOT NULL,
+    UPrice DECIMAL(8,2) NOT NULL,
+    Manufacturer VARCHAR(20)
+);</code></pre>
+<p><strong>(b) Identify the primary key in Product.</strong> PCode — it is different for every product, whereas PName, UPrice and Manufacturer repeat (two Toothpastes, two Dove products).</p>
+<p><strong>(c) List the product code, product name and price in descending order of product name; if PName is the same, in ascending order of price.</strong></p>
+<pre><code>SELECT PCode, PName, UPrice FROM Product ORDER BY PName DESC, UPrice ASC;</code></pre>
+<div class="table"><table><thead><tr><th>PCode</th><th>PName</th><th>UPrice</th></tr></thead><tbody><tr><td>P01</td><td>Washing Powder</td><td>120.00</td></tr><tr><td>P02</td><td>Toothpaste</td><td>54.00</td></tr><tr><td>P04</td><td>Toothpaste</td><td>65.00</td></tr><tr><td>P03</td><td>Soap</td><td>25.00</td></tr><tr><td>P05</td><td>Soap</td><td>38.00</td></tr><tr><td>P06</td><td>Shampoo</td><td>245.00</td></tr></tbody></table></div>
+<p><strong>(d) Add a new column Discount to the table Product.</strong></p>
+<pre><code>ALTER TABLE Product ADD Discount DECIMAL(6,2);</code></pre>
+<p><strong>(e) Calculate the discount as 10 per cent of UPrice for products whose UPrice is more than 100; otherwise the discount is 0.</strong></p>
+<pre><code>UPDATE Product SET Discount = UPrice * 0.10 WHERE UPrice &gt; 100;
+UPDATE Product SET Discount = 0 WHERE UPrice &lt;= 100;</code></pre>
+<pre><code>SELECT * FROM Product;</code></pre>
+<div class="table"><table><thead><tr><th>PCode</th><th>PName</th><th>UPrice</th><th>Manufacturer</th><th>Discount</th></tr></thead><tbody><tr><td>P01</td><td>Washing Powder</td><td>120.00</td><td>Surf</td><td>12.00</td></tr><tr><td>P02</td><td>Toothpaste</td><td>54.00</td><td>Colgate</td><td>0.00</td></tr><tr><td>P03</td><td>Soap</td><td>25.00</td><td>Lux</td><td>0.00</td></tr><tr><td>P04</td><td>Toothpaste</td><td>65.00</td><td>Pepsodent</td><td>0.00</td></tr><tr><td>P05</td><td>Soap</td><td>38.00</td><td>Dove</td><td>0.00</td></tr><tr><td>P06</td><td>Shampoo</td><td>245.00</td><td>Dove</td><td>24.50</td></tr></tbody></table></div>
+<p><strong>(f) Increase the price by 12 per cent for all products manufactured by Dove.</strong></p>
+<pre><code>UPDATE Product SET UPrice = UPrice * 1.12 WHERE Manufacturer = &#x27;Dove&#x27;;</code></pre>
+<p>This changes P05 to 42.56 and P06 to 274.40.</p>
+<p><strong>(g) Display the total number of products manufactured by each manufacturer.</strong></p>
+<pre><code>SELECT Manufacturer, COUNT(*) AS TotalProducts FROM Product GROUP BY Manufacturer;</code></pre>
+<div class="table"><table><thead><tr><th>Manufacturer</th><th>TotalProducts</th></tr></thead><tbody><tr><td>Colgate</td><td>1</td></tr><tr><td>Dove</td><td>2</td></tr><tr><td>Lux</td><td>1</td></tr><tr><td>Pepsodent</td><td>1</td></tr><tr><td>Surf</td><td>1</td></tr></tbody></table></div>
+<p><strong>Write the outputs of (h) to (k) on the original data of the table Product</strong> (prices as first given):</p>
+<p><strong>(h)</strong></p>
+<pre><code>SELECT PName, AVG(UPrice) FROM Product GROUP BY PName;</code></pre>
+<div class="table"><table><thead><tr><th>PName</th><th>AVG(UPrice)</th></tr></thead><tbody><tr><td>Shampoo</td><td>245.000000</td></tr><tr><td>Soap</td><td>31.500000</td></tr><tr><td>Toothpaste</td><td>59.500000</td></tr><tr><td>Washing Powder</td><td>120.000000</td></tr></tbody></table></div>
+<p>(UPrice is DECIMAL(8,2), so MySQL shows the average with six decimal places; if UPrice were INT it would show four, e.g. 59.5000. The order of the groups may differ.)</p>
+<p><strong>(i)</strong></p>
+<pre><code>SELECT DISTINCT Manufacturer FROM Product;</code></pre>
+<div class="table"><table><thead><tr><th>Manufacturer</th></tr></thead><tbody><tr><td>Surf</td></tr><tr><td>Colgate</td></tr><tr><td>Lux</td></tr><tr><td>Pepsodent</td></tr><tr><td>Dove</td></tr></tbody></table></div>
+<p><strong>(j)</strong></p>
+<pre><code>SELECT COUNT(DISTINCT PName) FROM Product;</code></pre>
+<div class="table"><table><thead><tr><th>COUNT(DISTINCT PName)</th></tr></thead><tbody><tr><td>4</td></tr></tbody></table></div>
+<p>Four different names: Washing Powder, Toothpaste, Soap, Shampoo. (Write no space between COUNT and the bracket.)</p>
+<p><strong>(k)</strong></p>
+<pre><code>SELECT PName, MAX(UPrice), MIN(UPrice) FROM Product GROUP BY PName;</code></pre>
+<div class="table"><table><thead><tr><th>PName</th><th>MAX(UPrice)</th><th>MIN(UPrice)</th></tr></thead><tbody><tr><td>Shampoo</td><td>245.00</td><td>245.00</td></tr><tr><td>Soap</td><td>38.00</td><td>25.00</td></tr><tr><td>Toothpaste</td><td>65.00</td><td>54.00</td></tr><tr><td>Washing Powder</td><td>120.00</td><td>120.00</td></tr></tbody></table></div>
+<p><strong>8. Using the CARSHOWROOM database of this chapter, write SQL queries for the following.</strong></p>
+<p><strong>(a) Add a new column Discount to the INVENTORY table.</strong></p>
+<pre><code>ALTER TABLE INVENTORY ADD Discount DECIMAL(10,2);</code></pre>
+<p><strong>(b) Set discount values: no discount on model LXI, 10% (of Price) on model VXI, and 12% on all other models.</strong></p>
+<pre><code>UPDATE INVENTORY SET Discount = 0 WHERE Model = &#x27;LXI&#x27;;
+UPDATE INVENTORY SET Discount = Price * 0.10 WHERE Model = &#x27;VXI&#x27;;
+UPDATE INVENTORY SET Discount = Price * 0.12 WHERE Model NOT IN (&#x27;LXI&#x27;, &#x27;VXI&#x27;);</code></pre>
+<pre><code>SELECT CarId, CarName, Model, Price, Discount FROM INVENTORY;</code></pre>
+<div class="table"><table><thead><tr><th>CarId</th><th>CarName</th><th>Model</th><th>Price</th><th>Discount</th></tr></thead><tbody><tr><td>B001</td><td>Baleno</td><td>Sigma1.2</td><td>567031.00</td><td>68043.72</td></tr><tr><td>B002</td><td>Baleno</td><td>Delta1.2</td><td>647858.00</td><td>77742.96</td></tr><tr><td>D001</td><td>Dzire</td><td>LXI</td><td>582613.00</td><td>0.00</td></tr><tr><td>D002</td><td>Dzire</td><td>VXI</td><td>673112.00</td><td>67311.20</td></tr><tr><td>E001</td><td>EECO</td><td>5 STR STD</td><td>355205.00</td><td>42624.60</td></tr><tr><td>E002</td><td>EECO</td><td>CARE</td><td>654914.00</td><td>78589.68</td></tr><tr><td>S001</td><td>SWIFT</td><td>LXI</td><td>514000.00</td><td>0.00</td></tr><tr><td>S002</td><td>SWIFT</td><td>VXI</td><td>614000.00</td><td>61400.00</td></tr></tbody></table></div>
+<p><strong>(c) Display the name of the costliest car with fuel type &quot;Petrol&quot;.</strong></p>
+<pre><code>SELECT CarName, Model, Price FROM INVENTORY WHERE FuelType = &#x27;Petrol&#x27; ORDER BY Price DESC LIMIT 1;</code></pre>
+<div class="table"><table><thead><tr><th>CarName</th><th>Model</th><th>Price</th></tr></thead><tbody><tr><td>Dzire</td><td>VXI</td><td>673112.00</td></tr></tbody></table></div>
+<p><code>LIMIT 1</code> keeps only the first row of the sorted result. (First check the highest price with <code>SELECT MAX(Price) FROM INVENTORY WHERE FuelType = &#x27;Petrol&#x27;;</code> — it is 673112.00, the Dzire VXI.)</p>
+<p><strong>(d) Calculate the average discount and the total discount available on Baleno cars.</strong></p>
+<pre><code>SELECT AVG(Discount), SUM(Discount) FROM INVENTORY WHERE CarName = &#x27;Baleno&#x27;;</code></pre>
+<div class="table"><table><thead><tr><th>AVG(Discount)</th><th>SUM(Discount)</th></tr></thead><tbody><tr><td>72893.340000</td><td>145786.68</td></tr></tbody></table></div>
+<p>(567031 × 0.12 = 68043.72 and 647858 × 0.12 = 77742.96.)</p>
+<p><strong>(e) List the total number of cars having no discount.</strong></p>
+<pre><code>SELECT COUNT(*) FROM INVENTORY WHERE Discount = 0;</code></pre>
+<div class="table"><table><thead><tr><th>COUNT(*)</th></tr></thead><tbody><tr><td>2</td></tr></tbody></table></div>
+<p>Two LXI cars: D001 and S001.</p>
+<h2 id="think-deeper-short-and-long-answers">Think deeper: short and long answers</h2>
+<h3 id="short-answer-questions-3-marks-each">Short answer questions (3 marks each)</h3>
+<p><strong>Q1.</strong> In the OFFICE database, a student writes <code>SELECT Ename FROM EMPLOYEE WHERE Bonus = NULL;</code> to list employees without a bonus and gets an empty set, although three employees have no bonus. Explain why, and correct the query.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">NULL means an unknown value, so MySQL cannot say whether an unknown bonus equals anything.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">Any comparison such as Bonus = NULL therefore evaluates to unknown, never to true, for every row.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">WHERE keeps only rows whose condition is true, so no row is selected and the result is an empty set.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">The special operator IS NULL tests for missing values: <code>WHERE Bonus IS NULL</code> lists Vergese, Nachaobi and Daribha.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>NULL stands for a missing or unknown value, not for zero or blank. When a column is compared with NULL using = or &lt;&gt;, the result is &quot;unknown&quot; rather than true or false, and WHERE keeps only rows for which the condition is true. So <code>Bonus = NULL</code> is never true and the query returns an empty set. The correct query is <code>SELECT Ename FROM EMPLOYEE WHERE Bonus IS NULL;</code>, which returns Vergese, Nachaobi and Daribha. Similarly, IS NOT NULL must be used to find rows that do have a bonus.</p></div></div>
+<p><strong>Q2.</strong> Find the error in <code>SELECT DeptId, COUNT(*) FROM EMPLOYEE WHERE COUNT(*) &gt; 2 GROUP BY DeptId;</code> and rewrite it. What will the corrected query show for the OFFICE database?</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">WHERE is applied to single rows before any group is formed, so an aggregate like COUNT(*) has nothing to count there.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">MySQL therefore rejects an aggregate function inside WHERE with an error.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">A condition on groups belongs in HAVING, written after GROUP BY.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">Department counts are D01 = 3, D02 = 2, D04 = 2, D03 = 1, D05 = 2, so only D01 has more than 2.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>The query is wrong because an aggregate function cannot be used in the WHERE clause. WHERE filters individual rows before grouping, while COUNT(<em>) has a meaning only after the rows have been grouped. The condition on groups must be written in HAVING: `SELECT DeptId, COUNT(</em>) FROM EMPLOYEE GROUP BY DeptId HAVING COUNT(*) &gt; 2;`. In the OFFICE database D01 has three employees (Kritika, Shabbir, Vergese) and every other department has one or two, so the output is a single row: D01, 3.</p></div></div>
+<h3 id="long-answer-question-5-marks">Long answer question (5 marks)</h3>
+<p><strong>Q3.</strong> Using UNIFORM (3 rows: UCode, UName, UColor) and COST (4 rows: UCode, Size, Price), explain the Cartesian product, the equi-join and the natural join. Write a query for each, give the degree and cardinality of each result, and say when each is useful.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">The Cartesian product pairs every UNIFORM row with every COST row: degree 3 + 3 = 6, cardinality 3 × 4 = 12.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">Most of these 12 rows are meaningless, for example Shirt paired with a Pant&#x27;s price.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">An equi-join keeps only pairs whose UCode values are equal: <code>WHERE U.UCode = C.UCode</code>, giving 4 rows and 6 columns.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">A natural join equates all same-named columns automatically and shows UCode once: 4 rows, 5 columns.</span></li><li class="sv-step"><span class="sv-n">5</span><span class="sv-t">Tie never appears in the joins because COST has no row for UCode 3.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>The Cartesian product of two relations combines each row of the first with each row of the second. <code>SELECT * FROM UNIFORM, COST;</code> gives 3 × 4 = 12 rows and 3 + 3 = 6 columns. It is rarely wanted by itself, because most of the combinations, such as a Shirt row joined to the price of a Pant, have no real meaning; it is the starting point from which joins are built.</p><p>An equi-join adds an equality condition between the matching columns, normally the foreign key and the primary key: <code>SELECT * FROM UNIFORM U, COST C WHERE U.UCode = C.UCode;</code> or <code>SELECT * FROM UNIFORM U JOIN COST C ON U.UCode = C.UCode;</code>. Only 4 rows survive (Shirt L 580, Shirt M 500, Pant L 890, Pant M 810), and the degree stays 6 because UCode appears twice. The common column must be qualified as U.UCode or C.UCode in the query.</p><p>A natural join, <code>SELECT * FROM UNIFORM NATURAL JOIN COST;</code>, needs no condition: MySQL equates all columns having the same name, here UCode, and shows that column only once, so the result has 4 rows and 5 columns. The Tie (UCode 3) appears in no join result because COST has no price for it. Joins are used whenever one answer needs data stored in two related tables, such as the name and price of each item; the natural join is convenient only when the common columns have the same names and no other columns share a name by accident.</p></div></div>
+<h2 id="practice-questions">Practice questions</h2>
+<ol><li>(1 mark) Which SQL command is used to show the structure of a table?</li><li>(1 mark) What will <code>SELECT INSTR(&#x27;Database&#x27;, &#x27;z&#x27;);</code> return?</li><li>(1 mark) Name the constraint that allows NULL values but not repeated values.</li><li>(2 marks) Differentiate between CHAR and VARCHAR with an example.</li><li>(2 marks) Write the output: <code>SELECT MID(&#x27;Computer Science&#x27;, 4, 5), ROUND(76.457, 2), MOD(45, 7);</code></li><li>(2 marks) Table A has 5 rows and 3 columns; table B has 4 rows and 2 columns. Give the degree and cardinality of A × B.</li><li>(3 marks) Using the OFFICE database, write queries to (i) display names of employees whose salary is between 30000 and 50000 in descending order of salary, (ii) display the number of employees who get a bonus, (iii) increase the bonus of department D05 employees by 100.</li><li>(3 marks) Write the output of the following on the CARSHOWROOM table SALE: (i) <code>SELECT PaymentMode, MAX(SalePrice) FROM SALE GROUP BY PaymentMode HAVING COUNT(*) = 2;</code> (ii) <code>SELECT COUNT(DISTINCT EmpID) FROM SALE;</code> (iii) <code>SELECT InvoiceNo, MONTHNAME(SaleDate) FROM SALE WHERE SalePrice &lt; 600000;</code></li><li>(4 marks, case-based) A library keeps a table BOOK (BookID CHAR(4) primary key, Title VARCHAR(30) not null, Author VARCHAR(25), Price INT, Copies INT default 1). (i) Write the CREATE TABLE statement. (ii) Add a column PubYear of type INT. (iii) Display titles whose author&#x27;s name starts with &#x27;R&#x27;. (iv) Remove books whose Copies is 0.</li><li>(5 marks) Using STAFF and DEPARTMENT (CBSE-style practice section), write queries to: (i) display each department name with the average salary of its staff; (ii) display staff names and department names for staff on floor 2 or 3; (iii) display the number of staff in each city having more than one staff member; (iv) display the details of staff who joined in 2019 or later, in alphabetical order of name; (v) delete the department that has no staff.</li></ol>
+<h3 id="answers">Answers</h3>
+<ol><li><code>DESCRIBE tablename;</code> (or <code>DESC tablename;</code>).</li><li>0 — INSTR returns 0 when the substring is not found.</li><li>UNIQUE.</li><li>CHAR(n) is fixed length: every value uses n characters, shorter ones are padded with spaces (CHAR(10) for a phone number). VARCHAR(n) is variable length: only the characters actually entered are stored, up to n (VARCHAR(30) for a name). CHAR suits values of equal length; VARCHAR saves space when lengths vary.</li><li>| MID(&#x27;Computer Science&#x27;, 4, 5) | ROUND(76.457, 2) | MOD(45, 7) |</li></ol>
+<p>|---|---|---|</p>
+<p>| puter | 76.46 | 3 |</p>
+<p>(Positions 4–8 of &quot;Computer Science&quot; are p, u, t, e, r; 45 = 7 × 6 + 3.)</p>
+<ol><li>Degree = 3 + 2 = 5; cardinality = 5 × 4 = 20.</li><li>(i) <code>SELECT Ename FROM EMPLOYEE WHERE Salary BETWEEN 30000 AND 50000 ORDER BY Salary DESC;</code> gives Tanya, Sanya, Shabbir, Daribha, Joseph. (ii) <code>SELECT COUNT(Bonus) FROM EMPLOYEE;</code> gives 7 (COUNT on the column skips the three NULLs). (iii) <code>UPDATE EMPLOYEE SET Bonus = Bonus + 100 WHERE DeptId = &#x27;D05&#x27;;</code> — Tanya&#x27;s bonus becomes 567; Nachaobi&#x27;s stays NULL because NULL + 100 is NULL.</li><li>(i)</li></ol>
+<div class="table"><table><thead><tr><th>PaymentMode</th><th>MAX(SalePrice)</th></tr></thead><tbody><tr><td>Bank Finance</td><td>659982.00</td></tr><tr><td>Credit Card</td><td>613248.00</td></tr></tbody></table></div>
+<p>(ii) <code>COUNT(DISTINCT EmpID)</code> = 5 (E004, E001, E010, E007, E002). (iii)</p>
+<div class="table"><table><thead><tr><th>InvoiceNo</th><th>MONTHNAME(SaleDate)</th></tr></thead><tbody><tr><td>I00002</td><td>December</td></tr><tr><td>I00005</td><td>December</td></tr></tbody></table></div>
+<ol><li>(i) <code>CREATE TABLE BOOK (BookID CHAR(4) PRIMARY KEY, Title VARCHAR(30) NOT NULL, Author VARCHAR(25), Price INT, Copies INT DEFAULT 1);</code> (ii) <code>ALTER TABLE BOOK ADD PubYear INT;</code> (iii) <code>SELECT Title FROM BOOK WHERE Author LIKE &#x27;R%&#x27;;</code> (iv) <code>DELETE FROM BOOK WHERE Copies = 0;</code></li><li>(i) <code>SELECT D.DName, AVG(S.Salary) FROM STAFF S, DEPARTMENT D WHERE S.Dept = D.Dept GROUP BY D.DName;</code> — Accounts 45000.0000, Marketing 42500.0000, Sales 50833.3333 (Meena Iyer&#x27;s NULL is ignored). (ii) <code>SELECT S.SName, D.DName FROM STAFF S, DEPARTMENT D WHERE S.Dept = D.Dept AND D.Floor IN (2, 3);</code> — Ritu Sharma, Nisha Rao, Tanvi Joshi (Sales); Kabir Khan, Vikram Singh (Marketing). (iii) <code>SELECT City, COUNT(*) FROM STAFF GROUP BY City HAVING COUNT(*) &gt; 1;</code> — Delhi 2, Mumbai 2. (iv) <code>SELECT * FROM STAFF WHERE YEAR(DOJ) &gt;= 2019 ORDER BY SName;</code> (or <code>WHERE DOJ &gt;= &#x27;2019-01-01&#x27;</code>) — Kabir Khan, Meena Iyer, Tanvi Joshi. (v) <code>DELETE FROM DEPARTMENT WHERE Dept = &#x27;D5&#x27;;</code> — HR has no staff.</li></ol>
+    </div></div>
+  </div>
+  <div class="wrap"><aside class="safe" role="note" aria-label="Important: please read"><p class="safe-h">🛡️ Please read before you study</p><ul><li><span aria-hidden="true">📘</span> For study only. These notes are prepared with the help of AI and checked, but they can still contain mistakes. Confirm important facts with your textbook, official sources and teachers. Always check the current CBSE syllabus for your session and follow your NCERT textbook and teachers.</li><li><span aria-hidden="true">🏛️</span> Aarambh is an independent, free library. It is not connected with or approved by CBSE, NCERT, UPSC, NTA, NMC, BCI, any university or any exam board.</li></ul><p class="safe-f">Found an error? <a class="lnk btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Computer%20Science%20%2F%20Chapter%2010%20Structured%20Query%20Language%20%28SQL%29.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a> · Read the full <a href="../../../terms/">Terms of use and disclaimer</a>.</p></aside></div>
+  <div class="wrap ch-end">
+    <button class="btn ch-done" type="button" data-done data-key="c12-computer-science/structured-query-language-sql" data-subj="c12-computer-science" data-title="Structured Query Language (SQL)" data-sub="Class 12 Computer Science">✓ Mark this chapter as done</button>
+    <p class="ch-report">Spotted an error in this chapter? <a class="lnk btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Computer%20Science%20%2F%20Chapter%2010%20Structured%20Query%20Language%20%28SQL%29.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a> and it will be checked and fixed.</p>
+  </div>
+  <div class="wrap"><nav class="pn" aria-label="Chapters"><a class="pn-prev" href="../../../subjects/c12-computer-science/database-concepts/"><span>Chapter 9</span>Database Concepts</a><a class="pn-next" href="../../../subjects/c12-computer-science/interface-of-python-with-sql/"><span>Chapter 11</span>Interface of Python with an SQL Database</a></nav></div>
+</article>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p class="foot-name">Aarambh</p>
+    <p>Notes for school, UPSC, law, MBBS and personality development. Free to read, download and share for study.</p>
+    <p class="foot-links"><a href="../../../about/">About</a><a href="../../../privacy/">Privacy policy</a><a href="../../../terms/">Terms and disclaimer</a><a href="../../../feedback/">Feedback</a></p>
+    <p class="foot-small">Aarambh is an independent study resource. It is not affiliated with the Union Public Service Commission (UPSC), any government body, or any university.</p>
+    <p class="foot-small">Notes are prepared for exam revision. Check figures, dates and sections against your standard textbooks and the current syllabus before relying on them. MBBS notes are for exam study, not medical advice.</p>
+  </div>
+</footer>
+<script src="../../../assets/site.js?v=da087dc71c" defer></script>
+<script src="../../../assets/quiz.js?v=da087dc71c" defer></script>
+<script src="../../../assets/anim.js?v=da087dc71c" defer></script>
+<script src="../../../assets/level.js?v=da087dc71c" defer></script>
+<script src="../../../assets/solve.js?v=da087dc71c" defer></script>
+<script src="../../../assets/progress.js?v=da087dc71c" defer></script>
+<script src="../../../assets/ticker.js?v=da087dc71c" defer></script>
+<script src="../../../assets/mindmap.js?v=da087dc71c" defer></script>
+<script src="../../../assets/scenes.js?v=da087dc71c" defer></script>
+
+</body>
+</html>

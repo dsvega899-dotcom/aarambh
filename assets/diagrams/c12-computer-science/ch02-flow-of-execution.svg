@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 330" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="330" fill="#fff"/>
+<defs>
+<marker id="a1" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><polygon points="0,0 10,4 0,8" fill="#c01c28"/></marker>
+<marker id="a2" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><polygon points="0,0 10,4 0,8" fill="#1a5fb4"/></marker>
+</defs>
+<text x="260" y="24" text-anchor="middle" font-size="16" font-weight="bold">Flow of execution when a function is called</text>
+<rect x="20" y="40" width="330" height="200" rx="6" fill="#f7f7f7" stroke="#555"/>
+<rect x="28" y="48" width="314" height="84" rx="4" fill="#eef3fb" stroke="#1a5fb4" stroke-dasharray="4,3"/>
+<g font-family="Courier New, monospace" font-size="14">
+<text x="36" y="70">[1] def rectArea(l, b):</text>
+<text x="36" y="96">[2]</text><text x="104" y="96">area = l * b</text>
+<text x="36" y="122">[3]</text><text x="104" y="122">return area</text>
+<text x="36" y="158">[4] l = 10</text>
+<text x="36" y="182">[5] b = 5</text>
+<text x="36" y="206">[6] result = rectArea(l, b)</text>
+<text x="36" y="230">[7] print(result)</text>
+</g>
+<text x="358" y="64" font-size="11" fill="#1a5fb4">def line: header is</text>
+<text x="358" y="78" font-size="11" fill="#1a5fb4">read, body skipped</text>
+<path d="M 300 201 C 400 190, 400 105, 245 96" fill="none" stroke="#c01c28" stroke-width="2" marker-end="url(#a1)"/>
+<text x="388" y="150" font-size="12" fill="#c01c28">call: jump</text>
+<text x="388" y="165" font-size="12" fill="#c01c28">into body</text>
+<path d="M 200 126 C 260 150, 300 170, 322 196" fill="none" stroke="#1a5fb4" stroke-width="2" marker-end="url(#a2)"/>
+<text x="128" y="148" font-size="12" fill="#1a5fb4">return 50</text>
+<rect x="20" y="255" width="480" height="62" rx="6" fill="#fdf6e3" stroke="#b58900"/>
+<text x="260" y="279" text-anchor="middle" font-weight="bold">Order of execution: 1 → 4 → 5 → 6 → 2 → 3 → 6 → 7</text>
+<text x="260" y="303" text-anchor="middle" font-size="13">Line 6 starts the call, waits, then stores the returned value. Output: 50</text>
+</svg>

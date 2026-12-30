@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 330" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="330" fill="#fff"/>
+<text x="260" y="24" text-anchor="middle" font-size="16" font-weight="bold">One CSV file, two views: text and table</text>
+<text x="130" y="50" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f4e79">As stored (plain text)</text>
+<rect x="10" y="60" width="240" height="130" fill="#f7f7f7" stroke="#999"/>
+<text x="20" y="84" font-family="Courier New, monospace" font-size="14" font-weight="bold">RollNo,Name,Marks</text>
+<text x="20" y="110" font-family="Courier New, monospace" font-size="14">1,Aditi,88</text>
+<text x="20" y="136" font-family="Courier New, monospace" font-size="14">2,Bharat,72</text>
+<text x="20" y="162" font-family="Courier New, monospace" font-size="14">3,Chitra,95</text>
+<text x="196" y="84" font-size="11" fill="#b00020">\r\n</text>
+<text x="196" y="110" font-size="11" fill="#b00020">\r\n</text>
+<text x="196" y="136" font-size="11" fill="#b00020">\r\n</text>
+<text x="196" y="162" font-size="11" fill="#b00020">\r\n</text>
+<text x="390" y="50" text-anchor="middle" font-size="13" font-weight="bold" fill="#2f7d32">As shown in a spreadsheet</text>
+<rect x="290" y="60" width="200" height="26" fill="#2f7d32"/>
+<text x="320" y="78" text-anchor="middle" fill="#fff" font-size="13" font-weight="bold">RollNo</text>
+<text x="390" y="78" text-anchor="middle" fill="#fff" font-size="13" font-weight="bold">Name</text>
+<text x="460" y="78" text-anchor="middle" fill="#fff" font-size="13" font-weight="bold">Marks</text>
+<rect x="290" y="86" width="200" height="26" fill="#eef8ee" stroke="#bbb"/>
+<rect x="290" y="112" width="200" height="26" fill="#fff" stroke="#bbb"/>
+<rect x="290" y="138" width="200" height="26" fill="#eef8ee" stroke="#bbb"/>
+<line x1="350" y1="60" x2="350" y2="164" stroke="#999"/>
+<line x1="430" y1="60" x2="430" y2="164" stroke="#999"/>
+<text x="320" y="104" text-anchor="middle" font-size="13">1</text>
+<text x="390" y="104" text-anchor="middle" font-size="13">Aditi</text>
+<text x="460" y="104" text-anchor="middle" font-size="13">88</text>
+<text x="320" y="130" text-anchor="middle" font-size="13">2</text>
+<text x="390" y="130" text-anchor="middle" font-size="13">Bharat</text>
+<text x="460" y="130" text-anchor="middle" font-size="13">72</text>
+<text x="320" y="156" text-anchor="middle" font-size="13">3</text>
+<text x="390" y="156" text-anchor="middle" font-size="13">Chitra</text>
+<text x="460" y="156" text-anchor="middle" font-size="13">95</text>
+<line x1="252" y1="112" x2="280" y2="112" stroke="#555" stroke-width="2"/>
+<polygon points="288,112 278,107 278,117" fill="#555"/>
+<text x="270" y="104" text-anchor="middle" font-size="11" fill="#555">opens</text>
+<text x="20" y="182" font-size="11" fill="#b00020">\r\n = end of record (row)</text>
+<rect x="10" y="204" width="500" height="118" rx="6" fill="#fff6e0" stroke="#b7791f"/>
+<text x="22" y="226" font-size="13"><tspan font-weight="bold">Header row:</tspan> first line, gives the field (column) names.</text>
+<text x="22" y="248" font-size="13"><tspan font-weight="bold">Record:</tspan> each later line is one row of data, e.g. 2,Bharat,72</text>
+<text x="22" y="270" font-size="13"><tspan font-weight="bold">Field:</tspan> one value in a record; fields are separated by the</text>
+<text x="22" y="292" font-size="13"><tspan font-weight="bold">delimiter</tspan> (a comma by default; can be ; | or a tab).</text>
+<text x="22" y="314" font-size="13">csv.reader gives each record as a list of strings: ['2', 'Bharat', '72']</text>
+</svg>

@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-palette="saffron">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://docs.google.com; frame-src 'none'; worker-src 'self'; manifest-src 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revision of Python Basics (Class XI) · Class 12 Computer Science · Aarambh</title>
+<meta name="description" content="A complete revision of Class XI Python for the Class 12 board exam, covering features and execution modes, tokens, variables, data types, operators and preceden">
+<link rel="canonical" href="https://dsvega899-dotcom.github.io/aarambh/subjects/c12-computer-science/revision-of-python-basics/">
+<meta property="og:site_name" content="Aarambh">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Revision of Python Basics (Class XI) · Class 12 Computer Science">
+<meta property="og:description" content="A complete revision of Class XI Python for the Class 12 board exam, covering features and execution modes, tokens, variables, data types, operators and preceden">
+<meta property="og:url" content="https://dsvega899-dotcom.github.io/aarambh/subjects/c12-computer-science/revision-of-python-basics/">
+<meta property="og:image" content="https://dsvega899-dotcom.github.io/aarambh/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aarambh: free UPSC and college notes">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://dsvega899-dotcom.github.io/aarambh/assets/og.png">
+<meta name="theme-color" content="#060a14">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../../assets/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Aarambh">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="../../../assets/site.css?v=da087dc71c">
+<script src="../../../assets/boot.js?v=da087dc71c"></script>
+</head>
+<body class="is-entry is-chapter" data-root="../../../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <a class="mark" href="../../../" title="Go to the Aarambh home page" aria-label="Aarambh home"><span class="mark-glyph" aria-hidden="true">आ</span><span class="mark-name">Aarambh</span></a>
+  <nav class="topnav" aria-label="Main">
+    <button type="button" class="lvl-chip" data-open-level aria-label="Change what you are studying"><span data-lvl-label>📚 Choose level</span> ▾</button>
+    <a href="../../../departments/" data-nav="departments">Departments</a>
+    <a href="../../../boards/" data-nav="boards">🎯 Boards</a>
+    <a href="../../../pyq/" data-nav="pyq">PYQs</a>
+    <a href="../../../my-study/" data-nav="mystudy">📌 My study</a>
+    <a href="../../../search/?kind=question" data-nav="questions">Questions</a>
+    <a href="../../../quiz/" data-nav="quiz">Quiz</a>
+    <a href="../../../search/" data-nav="search">Search</a>
+    <a href="../../../feedback/" data-nav="feedback">Feedback</a>
+    <a href="../../../notices/" data-nav="notices" class="bell" aria-label="Notifications"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="bell-n" data-bell hidden></span></a>
+    <button class="install-btn" type="button" data-install hidden>Install app</button>
+  </nav>
+</header>
+<div class="ticker" data-ticker role="region" aria-label="Today's news and updates"><span class="tk-badge"><i></i>TODAY</span><div class="tk-view"><div class="tk-track" data-tk-track><a class="tk-item tk-soon" data-until="2027-01-01" href="../../../subjects/c12-informatics-practices/"><span class="tk-ico">🔜</span>Up next: Class 12 Informatics Practices · complete chapter-wise notes coming soon</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-01" href="../../../subjects/c12-maths/"><span class="tk-ico">🆕</span>Complete: Class 12 Mathematics · all 13 chapters live</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-01" href="../../../subjects/c12-biology/"><span class="tk-ico">🆕</span>Complete: Class 12 Biology · all 13 chapters live</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-04" href="../../../subjects/c12-computer-science/"><span class="tk-ico">🆕</span>New: Class 12 Computer Science complete · 11 chapters, every NCERT exercise solved, tested Python and SQL, 25 diagrams, video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-04" href="../../../subjects/c12-applied-mathematics/"><span class="tk-ico">🆕</span>New: Class 12 Applied Mathematics complete · 11 chapters, every syllabus topic with solved exercises, 27 diagrams, video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-03" href="../../../subjects/c12-business-studies/"><span class="tk-ico">🆕</span>New: Class 12 Business Studies complete · 12 chapters, every NCERT exercise solved, 32 diagrams, video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-03" href="../../../subjects/c12-accountancy/"><span class="tk-ico">🆕</span>New: Class 12 Accountancy complete · 10 chapters, every NCERT exercise solved, video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-03" href="../../../school/"><span class="tk-ico">🆕</span>New: Class 12 Biology and Mathematics complete · every NCERT exercise solved, 130 diagrams, video solutions + board practice papers</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-07" href="https://consortiumofnlus.ac.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CLAT 2027: UG counselling is on hold by Delhi High Court order · next hearing on 7 January · follow updates on the Consortium site</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-14" href="https://upsc.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>UPSC Civil Services 2027 notification on 13 January 2027 · Prelims on 23 May 2027</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-21" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE boards from 16 Feb 2027 · Class 10: Maths 17 Feb, Science 22 Feb, Social Science 8 Mar · Class 12: Physics 16 Feb, Chemistry 27 Feb, Maths 9 Mar</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-10" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE Class 10 and 12 practical exams start 1 January 2027 in regular schools · check your date with your school</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-20" href="https://jeemain.nta.nic.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>JEE Main 2027 Session 1 on 20–24 and 28 January · exam city slip due on 30 December on the NTA JEE Main site</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-28" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE Class 9 and 11 registration is open · schools register students by 1 February 2027 (fee ₹320) · check your details with your school</a><span class="tk-sep">◆</span><span class="tk-item tk-soon" data-until="2027-03-31"><span class="tk-ico">🔜</span>हिंदी संस्करण जल्द आ रहा है · Hindi version coming soon for School and UPSC</span><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-03-31" href="../../../departments/"><span class="tk-ico">🔜</span>New subjects with full chapters come every few hours on weekdays</a><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-01-31" href="../../../departments/"><span class="tk-ico">🔜</span>Coming: Class 12 by mid-Jan · Class 10 by end-Jan · Class 9 and 11 by mid-Feb · UPSC by mid-March · Law and MBBS by end-April</a><span class="tk-sep">◆</span></div></div><button type="button" class="tk-x" data-tk-x aria-label="Hide the news strip for today">✕</button></div>
+<main id="main">
+<article class="entry entry--note chapter" style="--c:#1971c2">
+  <div class="wrap entry-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a><span>/</span><a href="../../../subjects/c12-computer-science/">Class 12 Computer Science</a><span>/</span><span>Chapter 1</span></nav>
+    <p class="eyebrow"><span class="kind">Chapter 1 of 11</span> · Class 12 · CBSE</p>
+    <h1>Revision of Python Basics (Class XI)</h1>
+    <p class="entry-meta"><span class="rt">67 min read</span> · Notes, diagrams and practice questions</p>
+    <div class="entry-actions">
+      <button class="btn" type="button" data-print>⬇ Download this chapter (PDF)</button>
+      <a class="btn btn--quiet" href="../../../subjects/c12-computer-science/all/">⬇ Whole subject (PDF)</a>
+      <button class="btn btn--quiet" type="button" data-save data-key="c12-computer-science/revision-of-python-basics" data-title="Revision of Python Basics (Class XI)" data-sub="Class 12 Computer Science">☆ Save</button>
+      <button class="btn btn--quiet" type="button" data-share>Copy link</button>
+      <a class="btn btn--quiet btn--wa" href="https://wa.me/?text=Revision%20of%20Python%20Basics%20%28Class%20XI%29%20%28Class%2012%20Computer%20Science%29%3A%20free%20notes%20on%20Aarambh%20https%3A%2F%2Fdsvega899-dotcom.github.io%2Faarambh%2Fsubjects%2Fc12-computer-science%2Frevision-of-python-basics%2F" target="_blank" rel="noopener noreferrer">🟢 Share on WhatsApp</a>
+      <a class="btn btn--quiet btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Computer%20Science%20%2F%20Chapter%201%20Revision%20of%20Python%20Basics%20%28Class%20XI%29.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a>
+    </div>
+  </div>
+  <div class="wrap entry-grid">
+    <nav class="toc" aria-label="In this chapter"><p>In this chapter</p><ol><li class="toc-2"><a href="#chapter-coverage">Chapter coverage</a></li><li class="toc-2"><a href="#1-1-python-at-a-glance">1.1 Python at a glance</a></li><li class="toc-2"><a href="#1-2-character-set-and-tokens">1.2 Character set and tokens</a></li><li class="toc-2"><a href="#1-3-variables-comments-and-objects">1.3 Variables, comments and objects</a></li><li class="toc-2"><a href="#1-4-data-types-ncert-xi-5-7">1.4 Data types (NCERT XI 5.7)</a></li><li class="toc-2"><a href="#1-5-operators-ncert-xi-5-8">1.5 Operators (NCERT XI 5.8)</a></li><li class="toc-2"><a href="#1-6-expressions-and-precedence-ncert-xi-5-9">1.6 Expressions and precedence (NCERT XI 5.9)</a></li><li class="toc-2"><a href="#1-7-statements-input-and-output-ncert-xi-5-10-5-11">1.7 Statements, input and output (NCERT XI 5.10, 5.11)</a></li><li class="toc-2"><a href="#1-8-type-conversion-ncert-xi-5-12">1.8 Type conversion (NCERT XI 5.12)</a></li><li class="toc-2"><a href="#1-9-debugging-ncert-xi-5-13">1.9 Debugging (NCERT XI 5.13)</a></li><li class="toc-2"><a href="#1-10-flow-of-control-selection-ncert-xi-6-1-6-3">1.10 Flow of control: selection (NCERT XI 6.1–6.3)</a></li><li class="toc-2"><a href="#1-11-repetition-ncert-xi-6-4-6-6">1.11 Repetition (NCERT XI 6.4–6.6)</a></li><li class="toc-2"><a href="#1-12-strings-ncert-xi-chapter-8">1.12 Strings (NCERT XI Chapter 8)</a></li><li class="toc-2"><a href="#1-13-lists-ncert-xi-chapter-9">1.13 Lists (NCERT XI Chapter 9)</a></li><li class="toc-2"><a href="#1-14-tuples-ncert-xi-10-1-10-6">1.14 Tuples (NCERT XI 10.1–10.6)</a></li><li class="toc-2"><a href="#1-15-dictionaries-ncert-xi-10-7-10-12">1.15 Dictionaries (NCERT XI 10.7–10.12)</a></li><li class="toc-2"><a href="#1-16-sorted-and-mutable-versus-immutable-a-summary">1.16 sorted() and mutable versus immutable: a summary</a></li><li class="toc-2"><a href="#key-terms">Key terms</a></li><li class="toc-2"><a href="#summary-key-points-to-remember">Summary / Key points to remember</a></li><li class="toc-2"><a href="#common-mistakes-in-the-exam">Common mistakes in the exam</a></li><li class="toc-2"><a href="#exercise-solutions">Exercise solutions</a></li><li class="toc-2"><a href="#think-deeper-short-and-long-answers">Think deeper: short and long answers</a></li><li class="toc-2"><a href="#practice-questions">Practice questions</a></li></ol></nav>
+    <div class="sheet"><div class="prose">
+<h2 id="chapter-coverage">Chapter coverage</h2>
+<p>There is no NCERT Class XII chapter for this topic. The CBSE syllabus asks for a revision of the Python covered in Class XI, so these notes follow the NCERT <strong>Class XI</strong> Computer Science book, chapter by chapter:</p>
+<ul><li>✅ 1.1 Python at a glance · features of Python, working with Python, interactive and script mode (NCERT XI 5.1)</li><li>✅ 1.2 Character set and tokens · keywords, identifiers, literals, operators, punctuators (NCERT XI 5.2, 5.3; tokens and character set are a CBSE syllabus addition)</li><li>✅ 1.3 Variables, l-value and r-value, comments, &quot;everything is an object&quot; (NCERT XI 5.4–5.6)</li><li>✅ 1.4 Data types · number, sequence, set, None, mapping, mutable and immutable types, choosing a type (NCERT XI 5.7)</li><li>✅ 1.5 Operators · arithmetic, relational, assignment, logical, identity, membership (NCERT XI 5.8)</li><li>✅ 1.6 Expressions and operator precedence (NCERT XI 5.9)</li><li>✅ 1.7 Statements, input and output (NCERT XI 5.10, 5.11)</li><li>✅ 1.8 Type conversion · explicit and implicit (NCERT XI 5.12)</li><li>✅ 1.9 Debugging · syntax, logical and runtime errors (NCERT XI 5.13)</li><li>✅ 1.10 Flow of control: selection and indentation · if, if-else, if-elif-else (NCERT XI 6.1–6.3)</li><li>✅ 1.11 Repetition · for loop, range(), while loop, break, continue, pass, nested loops (NCERT XI 6.4–6.6)</li><li>✅ 1.12 Strings · indexing, immutability, concatenation, repetition, membership, slicing, traversal, methods and built-in functions, string handling programs (NCERT XI 8.1–8.6)</li><li>✅ 1.13 Lists · indexing, mutability, operations, slicing, traversal, methods, nested lists, copying, list as argument, list manipulation (NCERT XI 9.1–9.8)</li><li>✅ 1.14 Tuples · indexing, immutability, operations, methods, tuple assignment (packing and unpacking), nested tuples (NCERT XI 10.1–10.6)</li><li>✅ 1.15 Dictionaries · creating, accessing, adding, modifying, membership, traversal, all methods including pop, popitem, setdefault, fromkeys and copy (NCERT XI 10.7–10.12; the extra methods are a CBSE syllabus addition)</li><li>✅ 1.16 sorted() and mutable versus immutable objects with id() (revision summary)</li><li>✅ Key terms, summary and common mistakes</li><li>✅ Exercise solutions (30 questions from NCERT XI Chapters 5, 6, 8, 9 and 10, all tested)</li></ul>
+<blockquote><p><strong>CBSE 2026-27:</strong> This chapter belongs to <strong>Unit 1: Computational Thinking and Programming-2</strong>, which carries 40 of the 70 theory marks. The syllabus opens the unit with &quot;Revision of Python topics covered in Class XI&quot;. Board papers regularly test this revision through output-finding questions, error-spotting, short programs on strings, lists, tuples and dictionaries, and questions on mutable and immutable types. Everything in Class 12 (functions, file handling, stacks, Python–SQL connectivity) is built on these basics, so make sure each idea here is solid.</p></blockquote>
+<h2 id="1-1-python-at-a-glance">1.1 Python at a glance</h2>
+<p>A <strong>program</strong> is an ordered set of instructions that a computer carries out. A <strong>programming language</strong> is the language in which we write those instructions. The computer itself only understands <strong>machine language</strong> (0s and 1s), so a program written in a <strong>high-level language</strong> such as Python has to be translated first. Python uses an <strong>interpreter</strong>, which translates and runs the program <strong>one statement at a time</strong>. If it meets an error, it stops at that line. (A <strong>compiler</strong>, used by languages such as C++, translates the whole program at once before running it.)</p>
+<p>Python was created by <strong>Guido van Rossum</strong> and first released in 1991.</p>
+<h3 id="1-1-1-features-of-python">1.1.1 Features of Python</h3>
+<div class="table"><table><thead><tr><th>Feature</th><th>What it means for you</th></tr></thead><tbody><tr><td>High-level language</td><td>You write English-like statements; you do not handle memory or hardware details</td></tr><tr><td>Free and open source</td><td>Anyone can download, use and share it without paying</td></tr><tr><td>Interpreted</td><td>Runs line by line, so errors are easy to locate</td></tr><tr><td>Simple syntax</td><td>Programs are short and readable, so it suits beginners</td></tr><tr><td>Case-sensitive</td><td><code>Marks</code>, <code>marks</code> and <code>MARKS</code> are three different names</td></tr><tr><td>Portable and platform independent</td><td>The same program runs on Windows, Linux or macOS</td></tr><tr><td>Rich library</td><td>Ready-made modules (math, random, statistics, csv, pickle and many more)</td></tr><tr><td>Indentation defines blocks</td><td>Spaces at the start of a line group statements; no curly brackets are needed</td></tr><tr><td>Widely used</td><td>Web development, data science, AI, automation, scientific computing</td></tr></tbody></table></div>
+<h3 id="1-1-2-working-with-python">1.1.2 Working with Python</h3>
+<p>To write and run Python programs you need the <strong>Python interpreter</strong> installed. It comes with <strong>IDLE</strong> (Integrated Development and Learning Environment), which has an editor and a shell. Other editors such as Spyder, PyCharm or Jupyter Notebook can also be used. When the shell starts it shows the <strong>Python prompt</strong> <code>&gt;&gt;&gt;</code>, which means the interpreter is ready for your instruction.</p>
+<h3 id="1-1-3-execution-modes">1.1.3 Execution modes</h3>
+<p>Python can be used in two ways.</p>
+<p><strong>(A) Interactive mode.</strong> You type one statement at the <code>&gt;&gt;&gt;</code> prompt and press Enter; the interpreter runs it immediately and shows the result.</p>
+<pre><code>&gt;&gt;&gt; 5 + 3
+8
+&gt;&gt;&gt; print(&quot;Namaste&quot;)
+Namaste</code></pre>
+<p>It is handy for testing a single line, but the statements are <strong>not saved</strong>, and it is awkward for long programs.</p>
+<p><strong>(B) Script mode.</strong> You type the whole program in a file, save it with the extension <strong>.py</strong>, and then run the file (in IDLE: Run → Run Module, or press F5). The program can be saved, edited and run again any number of times. All programs in board exams are written in script mode.</p>
+<p>One difference to remember: in interactive mode, typing just an expression such as <code>x</code> shows its value. In script mode nothing is shown unless you use <code>print()</code>.</p>
+<h2 id="1-2-character-set-and-tokens">1.2 Character set and tokens</h2>
+<p><em>CBSE syllabus addition (the NCERT Class XI book covers keywords and identifiers in 5.2 and 5.3; the token classification is expected by CBSE).</em></p>
+<h3 id="1-2-1-character-set">1.2.1 Character set</h3>
+<p>The <strong>character set</strong> is the set of valid characters a language recognises. Python accepts:</p>
+<ul><li><strong>Letters:</strong> A–Z and a–z</li><li><strong>Digits:</strong> 0–9</li><li><strong>Special symbols:</strong> such as <code>+ - * / % = ( ) [ ] { } &lt; &gt; , . : ; &#x27; &quot; # _ @ ! &amp; |</code></li><li><strong>White space:</strong> blank space, tab, newline</li><li><strong>Other characters:</strong> Python 3 works with Unicode, so text in Hindi or any other script can be stored in strings</li></ul>
+<h3 id="1-2-2-tokens">1.2.2 Tokens</h3>
+<p>A <strong>token</strong> (lexical unit) is the smallest individual unit of a program. Python has five kinds of tokens.</p>
+<div class="table"><table><thead><tr><th>Token</th><th>Meaning</th><th>Examples</th></tr></thead><tbody><tr><td>Keyword</td><td>Reserved word with a fixed meaning</td><td><code>if</code>, <code>for</code>, <code>def</code>, <code>True</code>, <code>None</code></td></tr><tr><td>Identifier</td><td>Name given to a variable, function, list, etc.</td><td><code>marks</code>, <code>total_2</code>, <code>_count</code></td></tr><tr><td>Literal</td><td>A fixed data value written directly in code</td><td><code>25</code>, <code>3.14</code>, <code>&#x27;Delhi&#x27;</code>, <code>True</code>, <code>None</code></td></tr><tr><td>Operator</td><td>Symbol or word that performs an operation</td><td><code>+</code>, <code>**</code>, <code>==</code>, <code>and</code>, <code>in</code>, <code>is</code></td></tr><tr><td>Punctuator (delimiter)</td><td>Symbol that organises the code</td><td><code>( ) [ ] { } , : . ; &#x27; &quot; # = @</code></td></tr></tbody></table></div>
+<h3 id="1-2-3-keywords-ncert-xi-5-2">1.2.3 Keywords (NCERT XI 5.2)</h3>
+<p>Keywords are reserved words. Each has a special meaning for the interpreter, so <strong>a keyword cannot be used as an identifier</strong>. Python is case-sensitive, so keywords must be typed exactly; note that only <code>True</code>, <code>False</code> and <code>None</code> begin with a capital letter.</p>
+<div class="table"><table><thead><tr><th></th><th></th><th></th><th></th><th></th></tr></thead><tbody><tr><td>False</td><td>class</td><td>finally</td><td>is</td><td>return</td></tr><tr><td>None</td><td>continue</td><td>for</td><td>lambda</td><td>try</td></tr><tr><td>True</td><td>def</td><td>from</td><td>nonlocal</td><td>while</td></tr><tr><td>and</td><td>del</td><td>global</td><td>not</td><td>with</td></tr><tr><td>as</td><td>elif</td><td>if</td><td>or</td><td>yield</td></tr><tr><td>assert</td><td>else</td><td>import</td><td>pass</td><td>async</td></tr><tr><td>break</td><td>except</td><td>in</td><td>raise</td><td>await</td></tr></tbody></table></div>
+<p>NCERT&#x27;s Table 5.1 lists 33 keywords. Recent versions of Python also reserve <code>async</code> and <code>await</code>, so in Python 3.13 the keyword list has 35 entries:</p>
+<pre><code>import keyword
+print(len(keyword.kwlist))</code></pre>
+<p>Output:</p>
+<pre><code>35</code></pre>
+<h3 id="1-2-4-identifiers-ncert-xi-5-3">1.2.4 Identifiers (NCERT XI 5.3)</h3>
+<p>An <strong>identifier</strong> is a name used to identify a variable, function or any other object. Rules:</p>
+<ol><li>It may contain letters (a–z, A–Z), digits (0–9) and the underscore <code>_</code>.</li><li>It <strong>must not begin with a digit</strong>.</li><li>It <strong>cannot be a keyword</strong>.</li><li><strong>No special symbols</strong> such as <code>!</code>, <code>@</code>, <code>#</code>, <code>$</code>, <code>%</code>, <code>.</code> or <code>-</code>, and <strong>no spaces</strong>.</li><li>It can be of any length, and it is case-sensitive.</li></ol>
+<p>Good practice: choose meaningful names (<code>total_marks</code> rather than <code>tm</code>).</p>
+<div class="table"><table><thead><tr><th>Identifier</th><th>Valid?</th><th>Reason</th></tr></thead><tbody><tr><td><code>marks1</code></td><td>Valid</td><td>letters and digit, does not start with a digit</td></tr><tr><td><code>_percentage</code></td><td>Valid</td><td>may start with an underscore</td></tr><tr><td><code>1st_term</code></td><td>Invalid</td><td>starts with a digit</td></tr><tr><td><code>total marks</code></td><td>Invalid</td><td>contains a space</td></tr><tr><td><code>total-marks</code></td><td>Invalid</td><td><code>-</code> is the minus operator</td></tr><tr><td><code>Hundred$</code></td><td>Invalid</td><td><code>$</code> is not allowed</td></tr><tr><td><code>for</code></td><td>Invalid</td><td>keyword</td></tr><tr><td><code>For</code></td><td>Valid</td><td>Python is case-sensitive, so <code>For</code> is not the keyword</td></tr></tbody></table></div>
+<h3 id="1-2-5-literals">1.2.5 Literals</h3>
+<p>A <strong>literal</strong> is a value written directly in the program.</p>
+<ul><li><strong>String literals:</strong> text in single, double or triple quotes, e.g. <code>&#x27;Ravi&#x27;</code>, <code>&quot;Ravi&#x27;s book&quot;</code>, <code>&#x27;&#x27;&#x27;multi-line text&#x27;&#x27;&#x27;</code>.</li><li><strong>Numeric literals:</strong> integers (<code>45</code>, <code>-7</code>, <code>0o17</code> octal, <code>0x1F</code> hexadecimal, <code>0b101</code> binary), floats (<code>3.14</code>, <code>1.5e3</code> meaning 1500.0) and complex numbers (<code>3+4j</code>).</li><li><strong>Boolean literals:</strong> <code>True</code> and <code>False</code>.</li><li><strong>Special literal:</strong> <code>None</code>, meaning &quot;no value&quot;.</li><li><strong>Collection literals:</strong> <code>[1, 2]</code> (list), <code>(1, 2)</code> (tuple), <code>{&#x27;a&#x27;: 1}</code> (dictionary), <code>{1, 2}</code> (set).</li></ul>
+<h3 id="1-2-6-operators-and-punctuators">1.2.6 Operators and punctuators</h3>
+<p><strong>Operators</strong> are covered in 1.5. <strong>Punctuators</strong> are symbols that give structure: brackets group expressions and build lists, tuples and dictionaries; the comma separates items; the colon starts a block (after <code>if</code>, <code>for</code>, <code>def</code>) and separates key and value; the dot accesses a method (<code>s.upper()</code>); <code>#</code> starts a comment; quotes enclose strings.</p>
+<h2 id="1-3-variables-comments-and-objects">1.3 Variables, comments and objects</h2>
+<h3 id="1-3-1-variables-ncert-xi-5-4">1.3.1 Variables (NCERT XI 5.4)</h3>
+<p>A <strong>variable</strong> is a name that refers to a value stored in memory. In Python a variable is created the first time a value is <strong>assigned</strong> to it; there is no separate declaration and no type is written.</p>
+<pre><code>gender = &#x27;M&#x27;             # a string
+message = &quot;Keep Smiling&quot;
+price = 987.9            # a float
+roll_no = 12             # an integer</code></pre>
+<p>The same variable can later refer to a value of another type, because the type belongs to the value, not to the name.</p>
+<p><strong>Program 1-1 (NCERT XI style):</strong> area of a rectangle.</p>
+<pre><code># Find the area of a rectangle
+length = 10
+breadth = 20
+area = length * breadth
+print(area)</code></pre>
+<p>Output:</p>
+<pre><code>200</code></pre>
+<h3 id="1-3-2-l-value-and-r-value">1.3.2 l-value and r-value</h3>
+<p><em>CBSE syllabus addition.</em> In an assignment <code>x = expression</code>:</p>
+<ul><li>the <strong>l-value</strong> is what appears on the <strong>left</strong> of <code>=</code>. It must be something that can store a value (a variable, a list element <code>L[0]</code>, a dictionary entry <code>d[&#x27;k&#x27;]</code>).</li><li>the <strong>r-value</strong> is what appears on the <strong>right</strong>. It is an expression that produces a value (a literal, a variable, a calculation, a function call).</li></ul>
+<pre><code>a = 20          # a is the l-value, 20 is the r-value
+b = a + 5       # b is the l-value, a + 5 is the r-value</code></pre>
+<p>A literal can never be an l-value. <code>20 = a</code> gives <code>SyntaxError: cannot assign to literal here. Maybe you meant &#x27;==&#x27; instead of &#x27;=&#x27;?</code>.</p>
+<p><strong>Multiple assignment.</strong> Python allows <code>x = y = z = 0</code> (same value to all) and <code>a, b, c = 1, 2.5, &#x27;hi&#x27;</code> (values matched by position). The right side is evaluated completely before any assignment happens, which is why <code>a, b = b, a</code> swaps two values.</p>
+<h3 id="1-3-3-comments-ncert-xi-5-5">1.3.3 Comments (NCERT XI 5.5)</h3>
+<p>A <strong>comment</strong> is a note for the human reader; the interpreter ignores it. A comment starts with <code>#</code> and runs to the end of the line. Comments explain what the code does, who wrote it and why a step is there, which helps others (and you, later) understand the program.</p>
+<pre><code># Program to add two numbers
+num1 = 10
+num2 = 20
+result = num1 + num2   # result holds the sum
+print(result)</code></pre>
+<p>Output:</p>
+<pre><code>30</code></pre>
+<p>A string in triple quotes that is not assigned to anything (<code>&#x27;&#x27;&#x27;...&#x27;&#x27;&#x27;</code>) is often used for multi-line notes. Placed as the first line of a function or module it becomes a <strong>docstring</strong> (see Chapter 2).</p>
+<h3 id="1-3-4-everything-is-an-object-ncert-xi-5-6">1.3.4 Everything is an object (NCERT XI 5.6)</h3>
+<p>Every value in Python (a number, a string, a list, even a function) is an <strong>object</strong>. Each object has:</p>
+<ul><li>an <strong>identity</strong>, a unique number that stays fixed while the object exists, given by <code>id()</code>;</li><li>a <strong>type</strong>, given by <code>type()</code>;</li><li>a <strong>value</strong>.</li></ul>
+<pre><code>num1 = 20
+print(type(num1))
+print(id(num1))       # a large number; it differs from run to run</code></pre>
+<p>Output (the id will be different on your computer):</p>
+<pre><code>&lt;class &#x27;int&#x27;&gt;
+20130096</code></pre>
+<h2 id="1-4-data-types-ncert-xi-5-7">1.4 Data types (NCERT XI 5.7)</h2>
+<p>A <strong>data type</strong> tells what kind of value a variable holds and which operations are allowed on it.</p>
+<div class="table"><table><thead><tr><th>Category</th><th>Type</th><th>Example</th></tr></thead><tbody><tr><td>Number</td><td><code>int</code></td><td><code>-12</code>, <code>0</code>, <code>7845</code></td></tr><tr><td></td><td><code>float</code></td><td><code>-2.04</code>, <code>4.0</code>, <code>1.5e3</code></td></tr><tr><td></td><td><code>complex</code></td><td><code>3 + 4j</code></td></tr><tr><td></td><td><code>bool</code> (a sub-type of int)</td><td><code>True</code>, <code>False</code></td></tr><tr><td>Sequence</td><td><code>str</code></td><td><code>&#x27;Hello&#x27;</code></td></tr><tr><td></td><td><code>list</code></td><td><code>[5, &#x27;a&#x27;, 2.5]</code></td></tr><tr><td></td><td><code>tuple</code></td><td><code>(5, &#x27;a&#x27;, 2.5)</code></td></tr><tr><td>Set</td><td><code>set</code></td><td><code>{1, 2, 3}</code></td></tr><tr><td>None</td><td><code>NoneType</code></td><td><code>None</code></td></tr><tr><td>Mapping</td><td><code>dict</code></td><td><code>{&#x27;Ravi&#x27;: 89, &#x27;Asha&#x27;: 92}</code></td></tr></tbody></table></div>
+<h3 id="1-4-1-number">1.4.1 Number</h3>
+<ul><li><strong>int</strong>: whole numbers of any size (Python has no fixed limit).</li><li><strong>float</strong>: real numbers with a decimal point, or in exponent form (<code>2.5e-3</code> = 0.0025).</li><li><strong>complex</strong>: <code>a + bj</code>, where j stands for the square root of −1. <code>(3+4j).real</code> is <code>3.0</code> and <code>.imag</code> is <code>4.0</code>.</li><li><strong>bool</strong>: <code>True</code> and <code>False</code>, which behave like 1 and 0 in arithmetic (<code>True + True</code> gives <code>2</code>). Every value has a truth value: <code>0</code>, <code>0.0</code>, <code>&#x27;&#x27;</code>, <code>[]</code>, <code>()</code>, <code>{}</code> and <code>None</code> are false; everything else (for example <code>-3</code> or <code>&#x27;0&#x27;</code>) is true.</li></ul>
+<pre><code>print(type(5), type(5.0), type(3+4j), type(True))
+print(True + True, bool(0), bool(&#x27;0&#x27;), bool([]))</code></pre>
+<p>Output:</p>
+<pre><code>&lt;class &#x27;int&#x27;&gt; &lt;class &#x27;float&#x27;&gt; &lt;class &#x27;complex&#x27;&gt; &lt;class &#x27;bool&#x27;&gt;
+2 False True False</code></pre>
+<h3 id="1-4-2-sequence">1.4.2 Sequence</h3>
+<p>A <strong>sequence</strong> is an ordered collection of items, each with an integer <strong>index</strong> starting at 0.</p>
+<ul><li><strong>(A) String</strong>: a group of characters in quotes, <code>&#x27;Hello&#x27;</code>. Strings are immutable.</li><li><strong>(B) List</strong>: items of any types in square brackets, <code>[10, &#x27;Ravi&#x27;, 3.5]</code>. Lists are mutable.</li><li><strong>(C) Tuple</strong>: items in round brackets, <code>(10, &#x27;Ravi&#x27;, 3.5)</code>. Tuples are immutable.</li></ul>
+<h3 id="1-4-3-set">1.4.3 Set</h3>
+<p>A <strong>set</strong> is an <strong>unordered</strong> collection of <strong>unique</strong> items in curly brackets. Duplicates are removed automatically, and there is no indexing.</p>
+<pre><code>s = {1, 2, 2, 3}
+print(s)</code></pre>
+<p>Output:</p>
+<pre><code>{1, 2, 3}</code></pre>
+<h3 id="1-4-4-none">1.4.4 None</h3>
+<p><code>None</code> is a special value meaning &quot;nothing&quot; or &quot;no value&quot;. It is of type <code>NoneType</code>. It is not the same as <code>0</code> or an empty string. A function that has no <code>return</code> statement gives back <code>None</code>.</p>
+<h3 id="1-4-5-mapping-dictionary">1.4.5 Mapping: dictionary</h3>
+<p>A <strong>dictionary</strong> stores <strong>key : value</strong> pairs inside curly brackets, e.g. <code>{&#x27;Mohan&#x27;: 95, &#x27;Ram&#x27;: 89}</code>. Items are reached through keys, not positions. Keys must be unique and immutable.</p>
+<h3 id="1-4-6-mutable-and-immutable-data-types">1.4.6 Mutable and immutable data types</h3>
+<ul><li><strong>Immutable</strong> types cannot be changed after the object is made: <code>int</code>, <code>float</code>, <code>complex</code>, <code>bool</code>, <code>str</code>, <code>tuple</code>. &quot;Changing&quot; such a variable actually makes a <strong>new object</strong>, and the variable is made to refer to it, so its <code>id()</code> changes.</li><li><strong>Mutable</strong> types can be changed in place: <code>list</code>, <code>dict</code>, <code>set</code>. The <code>id()</code> stays the same after the change.</li></ul>
+<pre><code>num = 300
+print(id(num))
+num = num + 1
+print(id(num))        # different: a new int object was created
+lst = [1, 2, 3]
+print(id(lst))
+lst.append(4)
+print(id(lst))        # same: the list was changed in place</code></pre>
+<p>Running it showed (your numbers will differ, but the pattern will not):</p>
+<pre><code>139989397643664
+139989397641616
+139989402314048
+139989402314048</code></pre>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-computer-science/ch01-mutable-immutable.svg" alt="Immutable versus mutable: changing an int makes a new object and moves the name, while appending to a list changes the same object" loading="lazy"><figcaption>Immutable versus mutable: changing an int makes a new object and moves the name, while appending to a list changes the same object</figcaption></figure>
+<h3 id="1-4-7-deciding-which-data-type-to-use">1.4.7 Deciding which data type to use</h3>
+<ul><li>Use a <strong>list</strong> when the collection will change: adding, removing or editing items (marks of students being entered).</li><li>Use a <strong>tuple</strong> when the data must not change (names of months, days of the week); it is also slightly faster and safer.</li><li>Use a <strong>set</strong> when you need only unique items and order does not matter.</li><li>Use a <strong>dictionary</strong> when each value is looked up by a meaningful key (roll number → name, item → price).</li></ul>
+<h2 id="1-5-operators-ncert-xi-5-8">1.5 Operators (NCERT XI 5.8)</h2>
+<p>An <strong>operator</strong> performs an operation on values called <strong>operands</strong>. In <code>10 + num</code>, <code>+</code> is the operator and <code>10</code> and <code>num</code> are operands.</p>
+<h3 id="1-5-1-arithmetic-operators">1.5.1 Arithmetic operators</h3>
+<div class="table"><table><thead><tr><th>Operator</th><th>Operation</th><th>Example</th><th>Result</th></tr></thead><tbody><tr><td><code>+</code></td><td>Addition (joins strings and lists too)</td><td><code>5 + 3</code>, <code>&#x27;Hi&#x27; + &#x27;ya&#x27;</code></td><td><code>8</code>, <code>&#x27;Hiya&#x27;</code></td></tr><tr><td><code>-</code></td><td>Subtraction</td><td><code>5 - 8</code></td><td><code>-3</code></td></tr><tr><td><code>*</code></td><td>Multiplication (repeats strings/lists)</td><td><code>5 * 3</code>, <code>&#x27;ab&#x27; * 3</code></td><td><code>15</code>, <code>&#x27;ababab&#x27;</code></td></tr><tr><td><code>/</code></td><td>Division (always gives a float)</td><td><code>7 / 2</code>, <code>4 / 2</code></td><td><code>3.5</code>, <code>2.0</code></td></tr><tr><td><code>//</code></td><td>Floor division (rounds down)</td><td><code>7 // 2</code>, <code>-7 // 2</code></td><td><code>3</code>, <code>-4</code></td></tr><tr><td><code>%</code></td><td>Modulus (remainder)</td><td><code>7 % 3</code>, <code>-7 % 3</code></td><td><code>1</code>, <code>2</code></td></tr><tr><td><code>**</code></td><td>Exponent</td><td><code>2 ** 10</code></td><td><code>1024</code></td></tr></tbody></table></div>
+<p>Points to note: <code>//</code> rounds <strong>down</strong> towards minus infinity, so <code>-17 // 5</code> is <code>-4</code>; the remainder <code>%</code> takes the sign of the divisor, so <code>-17 % 5</code> is <code>3</code> and <code>7 % -3</code> is <code>-2</code>.</p>
+<h3 id="1-5-2-relational-comparison-operators">1.5.2 Relational (comparison) operators</h3>
+<p>They compare two values and give <code>True</code> or <code>False</code>: <code>==</code> (equal to), <code>!=</code> (not equal to), <code>&gt;</code>, <code>&lt;</code>, <code>&gt;=</code>, <code>&lt;=</code>.</p>
+<p>Strings are compared character by character using their Unicode (ASCII) values, so <code>&#x27;apple&#x27; &lt; &#x27;banana&#x27;</code> is <code>True</code>, <code>&#x27;Zebra&#x27; &lt; &#x27;apple&#x27;</code> is <code>True</code> (capital letters have smaller codes: <code>ord(&#x27;Z&#x27;)</code> is 90, <code>ord(&#x27;a&#x27;)</code> is 97) and <code>&#x27;Bye&#x27; == &#x27;BYE&#x27;</code> is <code>False</code>.</p>
+<p>Comparisons can be <strong>chained</strong>: <code>5 &lt; x &lt; 10</code> means <code>5 &lt; x and x &lt; 10</code>.</p>
+<h3 id="1-5-3-assignment-operators">1.5.3 Assignment operators</h3>
+<div class="table"><table><thead><tr><th>Operator</th><th>Meaning</th><th>Example (x = 10 first)</th><th>x becomes</th></tr></thead><tbody><tr><td><code>=</code></td><td>assign</td><td><code>x = 10</code></td><td>10</td></tr><tr><td><code>+=</code></td><td>x = x + y</td><td><code>x += 5</code></td><td>15</td></tr><tr><td><code>-=</code></td><td>x = x - y</td><td><code>x -= 5</code></td><td>5</td></tr><tr><td><code>*=</code></td><td>x = x * y</td><td><code>x *= 5</code></td><td>50</td></tr><tr><td><code>/=</code></td><td>x = x / y</td><td><code>x /= 4</code></td><td>2.5</td></tr><tr><td><code>//=</code></td><td>x = x // y</td><td><code>x //= 4</code></td><td>2</td></tr><tr><td><code>%=</code></td><td>x = x % y</td><td><code>x %= 4</code></td><td>2</td></tr><tr><td><code>**=</code></td><td>x = x ** y</td><td><code>x **= 2</code></td><td>100</td></tr></tbody></table></div>
+<p>In <code>x += y + z</code>, the whole right side is worked out first, then added to x.</p>
+<h3 id="1-5-4-logical-operators">1.5.4 Logical operators</h3>
+<p><code>and</code>, <code>or</code>, <code>not</code> combine conditions.</p>
+<div class="table"><table><thead><tr><th>Operator</th><th>Result</th></tr></thead><tbody><tr><td><code>x and y</code></td><td>True only if both are true</td></tr><tr><td><code>x or y</code></td><td>True if at least one is true</td></tr><tr><td><code>not x</code></td><td>reverses the truth value</td></tr></tbody></table></div>
+<p>Python <strong>short-circuits</strong>: in <code>x and y</code>, if <code>x</code> is false, <code>y</code> is never evaluated; in <code>x or y</code>, if <code>x</code> is true, <code>y</code> is skipped. With non-Boolean operands the result is one of the operands itself: <code>3 and 7</code> gives <code>7</code>, <code>5 and 0</code> gives <code>0</code>, <code>0 or &#x27;a&#x27;</code> gives <code>&#x27;a&#x27;</code>, while <code>not 5</code> gives <code>False</code>.</p>
+<h3 id="1-5-5-identity-operators">1.5.5 Identity operators</h3>
+<p><code>is</code> and <code>is not</code> check whether two names refer to the <strong>same object</strong> (same <code>id()</code>), not just equal values.</p>
+<pre><code>a = [1, 2]
+b = a
+c = [1, 2]
+print(a == c, a is c, a is b)</code></pre>
+<p>Output:</p>
+<pre><code>True False True</code></pre>
+<p><code>a</code> and <code>c</code> hold equal values, but they are two separate list objects.</p>
+<h3 id="1-5-6-membership-operators">1.5.6 Membership operators</h3>
+<p><code>in</code> and <code>not in</code> check whether a value is present in a sequence or dictionary.</p>
+<pre><code>print(&#x27;W&#x27; in &#x27;Hello World&#x27;, 4 in [1, 2, 3], &#x27;Ram&#x27; not in (&#x27;Sita&#x27;, &#x27;Gita&#x27;))</code></pre>
+<p>Output:</p>
+<pre><code>True False True</code></pre>
+<p>For a dictionary, <code>in</code> checks the <strong>keys</strong> only.</p>
+<h2 id="1-6-expressions-and-precedence-ncert-xi-5-9">1.6 Expressions and precedence (NCERT XI 5.9)</h2>
+<p>An <strong>expression</strong> is a combination of values, variables and operators that Python evaluates to a single value. <code>100</code>, <code>num</code>, <code>num - 20.4</code>, <code>3.0 + 3.14</code> and <code>23/3 - 5*7*(14-2)</code> are all expressions. A lone value or variable is also an expression.</p>
+<h3 id="1-6-1-precedence-of-operators">1.6.1 Precedence of operators</h3>
+<p>When an expression has more than one operator, <strong>precedence</strong> decides which is done first. Operators at the same level are worked <strong>left to right</strong>, except <code>**</code>, which works <strong>right to left</strong>. Parentheses override everything.</p>
+<div class="table"><table><thead><tr><th>Level (highest first)</th><th>Operators</th><th>Description</th></tr></thead><tbody><tr><td>1</td><td><code>( )</code></td><td>parentheses</td></tr><tr><td>2</td><td><code>**</code></td><td>exponent (right to left)</td></tr><tr><td>3</td><td><code>+x</code>, <code>-x</code>, <code>~x</code></td><td>unary plus, unary minus, bitwise complement</td></tr><tr><td>4</td><td><code>*</code>, <code>/</code>, <code>//</code>, <code>%</code></td><td>multiplication, division, floor division, modulus</td></tr><tr><td>5</td><td><code>+</code>, <code>-</code></td><td>addition, subtraction</td></tr><tr><td>6</td><td><code>&lt;</code>, <code>&lt;=</code>, <code>&gt;</code>, <code>&gt;=</code>, <code>==</code>, <code>!=</code>, <code>is</code>, <code>is not</code>, <code>in</code>, <code>not in</code></td><td>comparison, identity, membership</td></tr><tr><td>7</td><td><code>not</code></td><td>logical NOT</td></tr><tr><td>8</td><td><code>and</code></td><td>logical AND</td></tr><tr><td>9</td><td><code>or</code></td><td>logical OR</td></tr></tbody></table></div>
+<p>Notes:</p>
+<ul><li>NCERT&#x27;s Table 5.9 lists relational operators, then assignment operators, then identity, then membership. In Python itself, the comparison, identity and membership operators share <strong>one</strong> level, and assignment (<code>=</code>, <code>+=</code>, ...) is not part of an expression at all: it always happens last, after the right side has been fully evaluated.</li><li><code>**</code> binds more tightly than a unary minus on its left: <code>-2 ** 2</code> is <code>-4</code>, not <code>4</code>.</li><li><code>2 ** 3 ** 2</code> is <code>2 ** 9</code> = <code>512</code> (right to left).</li></ul>
+<p><strong>Worked examples</strong></p>
+<ol><li><code>20 + 30 * 40</code> → <code>30 * 40</code> first = 1200 → <code>20 + 1200</code> = <strong>1220</strong></li><li><code>20 - 30 + 40</code> → same level, left to right → <code>-10 + 40</code> = <strong>30</strong></li><li><code>(20 + 30) * 40</code> → brackets first → <code>50 * 40</code> = <strong>2000</strong></li><li><code>15.0 / 4 + (8 + 3.0)</code> → brackets: 11.0; division: 3.75; sum = <strong>14.75</strong></li><li><code>2 + 9 * ((3 * 12) - 8) / 10</code> → innermost 36, then 28, then <code>9 * 28</code> = 252, <code>252 / 10</code> = 25.2, <code>2 + 25.2</code> = <strong>27.2</strong></li></ol>
+<pre><code>print(20 + 30 * 40, 20 - 30 + 40, (20 + 30) * 40, 15.0 / 4 + (8 + 3.0))
+print(2 + 9 * ((3 * 12) - 8) / 10, 2 ** 3 ** 2, -2 ** 2)</code></pre>
+<p>Output:</p>
+<pre><code>1220 30 2000 14.75
+27.2 512 -4</code></pre>
+<h2 id="1-7-statements-input-and-output-ncert-xi-5-10-5-11">1.7 Statements, input and output (NCERT XI 5.10, 5.11)</h2>
+<p>A <strong>statement</strong> is a unit of code that the interpreter can execute: <code>x = 4</code> (assignment), <code>print(x)</code>, <code>if ...:</code>, <code>for ...:</code> and so on. An expression produces a value; a statement does something. A simple statement fits on one line; a <strong>compound statement</strong> (if, for, while, def) has a header ending in a colon and an indented <strong>block</strong> (body).</p>
+<h3 id="1-7-1-input">1.7.1 input()</h3>
+<p><code>input(prompt)</code> shows the prompt, waits for the user to type and press Enter, and returns what was typed <strong>as a string</strong>, always. To use the value as a number, convert it.</p>
+<pre><code>fname = input(&quot;Enter your first name: &quot;)
+age = int(input(&quot;Enter your age: &quot;))
+print(&quot;Hello&quot;, fname, &quot;- next year you will be&quot;, age + 1)</code></pre>
+<p>Sample run (user types Kiran and 16):</p>
+<pre><code>Enter your first name: Kiran
+Enter your age: 16
+Hello Kiran - next year you will be 17</code></pre>
+<h3 id="1-7-2-print">1.7.2 print()</h3>
+<p><code>print(value1, value2, ..., sep=&#x27; &#x27;, end=&#x27;\n&#x27;)</code> displays the values. <code>sep</code> is placed between the values (default one space) and <code>end</code> is printed at the end (default newline).</p>
+<pre><code>print(&#x27;Hi&#x27;, &#x27;there&#x27;, sep=&#x27;-&#x27;, end=&#x27;!\n&#x27;)
+print(1, 2, 3, sep=&#x27;&#x27;)
+print(&#x27;a&#x27;)
+print(&#x27;b&#x27;, end=&#x27; &#x27;)
+print(&#x27;c&#x27;)
+print(&quot;Total =&quot;, 5 + 3)</code></pre>
+<p>Output:</p>
+<pre><code>Hi-there!
+123
+a
+b c
+Total = 8</code></pre>
+<h2 id="1-8-type-conversion-ncert-xi-5-12">1.8 Type conversion (NCERT XI 5.12)</h2>
+<p>Changing a value from one data type to another is <strong>type conversion</strong>.</p>
+<h3 id="1-8-1-explicit-conversion-type-casting">1.8.1 Explicit conversion (type casting)</h3>
+<p>The programmer asks for the conversion by calling a function.</p>
+<div class="table"><table><thead><tr><th>Function</th><th>Converts to</th><th>Example</th><th>Result</th></tr></thead><tbody><tr><td><code>int(x)</code></td><td>integer (decimal part is cut off, not rounded)</td><td><code>int(7.9)</code>, <code>int(&#x27;25&#x27;)</code></td><td><code>7</code>, <code>25</code></td></tr><tr><td><code>float(x)</code></td><td>float</td><td><code>float(4)</code>, <code>float(&#x27;3.5&#x27;)</code></td><td><code>4.0</code>, <code>3.5</code></td></tr><tr><td><code>str(x)</code></td><td>string</td><td><code>str(45) + &#x27;6&#x27;</code></td><td><code>&#x27;456&#x27;</code></td></tr><tr><td><code>chr(x)</code></td><td>character for a Unicode code</td><td><code>chr(65)</code></td><td><code>&#x27;A&#x27;</code></td></tr><tr><td><code>ord(x)</code></td><td>Unicode code of a character</td><td><code>ord(&#x27;a&#x27;)</code></td><td><code>97</code></td></tr><tr><td><code>bool(x)</code></td><td>True/False</td><td><code>bool(1)</code></td><td><code>True</code></td></tr><tr><td><code>list(x)</code>, <code>tuple(x)</code></td><td>list / tuple</td><td><code>list(&#x27;ab&#x27;)</code></td><td><code>[&#x27;a&#x27;, &#x27;b&#x27;]</code></td></tr></tbody></table></div>
+<p><code>int(&#x27;3.14&#x27;)</code> fails with <code>ValueError: invalid literal for int() with base 10: &#x27;3.14&#x27;</code>, because the string is not a whole number. Use <code>int(float(&#x27;3.14&#x27;))</code> instead.</p>
+<p>Joining a string and a number without conversion is a common error:</p>
+<pre><code>print(&#x27;Age: &#x27; + 16)</code></pre>
+<pre><code>TypeError: can only concatenate str (not &quot;int&quot;) to str</code></pre>
+<p>The fix is <code>print(&#x27;Age: &#x27; + str(16))</code> or simply <code>print(&#x27;Age:&#x27;, 16)</code>.</p>
+<h3 id="1-8-2-implicit-conversion-coercion">1.8.2 Implicit conversion (coercion)</h3>
+<p>Python converts automatically when it is safe, always towards the &quot;wider&quot; type so that no information is lost: <code>bool → int → float → complex</code>.</p>
+<pre><code>print(10 + 2.5, True + 2, type(3 + 2.0), 5 / 1)</code></pre>
+<p>Output:</p>
+<pre><code>12.5 3 &lt;class &#x27;float&#x27;&gt; 5.0</code></pre>
+<h2 id="1-9-debugging-ncert-xi-5-13">1.9 Debugging (NCERT XI 5.13)</h2>
+<p>An error in a program is called a <strong>bug</strong>, and finding and removing errors is <strong>debugging</strong>. Errors are of three kinds.</p>
+<h3 id="1-9-1-syntax-errors">1.9.1 Syntax errors</h3>
+<p>The code breaks the grammar rules of Python, so the interpreter refuses to run <strong>any</strong> of it. Examples: a missing colon, unmatched brackets or quotes, using a keyword as a name, wrong indentation.</p>
+<pre><code>if 5 &gt; 2
+    print(&#x27;yes&#x27;)</code></pre>
+<pre><code>SyntaxError: expected &#x27;:&#x27;</code></pre>
+<p>Other real messages: <code>print(&#x27;hi)</code> gives <code>SyntaxError: unterminated string literal (detected at line 1)</code>; <code>True = 5</code> gives <code>SyntaxError: cannot assign to True</code>; a missing indented block gives <code>IndentationError: expected an indented block after &#x27;if&#x27; statement on line 1</code>.</p>
+<h3 id="1-9-2-logical-errors">1.9.2 Logical errors</h3>
+<p>The program runs without crashing but gives a <strong>wrong answer</strong>, because the logic is wrong. Python gives no message, so these are the hardest to find. Example: to find the average of 10 and 12, writing <code>10 + 12 / 2</code> gives 16.0 instead of 11.0; the correct expression is <code>(10 + 12) / 2</code>.</p>
+<h3 id="1-9-3-runtime-errors">1.9.3 Runtime errors</h3>
+<p>The syntax is correct and the program starts, but something goes wrong <strong>while it is running</strong>, and the program stops abnormally. Python calls such an error an <strong>exception</strong>.</p>
+<div class="table"><table><thead><tr><th>Code</th><th>Error message</th></tr></thead><tbody><tr><td><code>print(25 / 0)</code></td><td><code>ZeroDivisionError: division by zero</code></td></tr><tr><td><code>print(totl)</code> (name never assigned)</td><td><code>NameError: name &#x27;totl&#x27; is not defined</code></td></tr><tr><td><code>int(&#x27;abc&#x27;)</code></td><td><code>ValueError: invalid literal for int() with base 10: &#x27;abc&#x27;</code></td></tr><tr><td><code>&#x27;Age&#x27; + 16</code></td><td><code>TypeError: can only concatenate str (not &quot;int&quot;) to str</code></td></tr><tr><td><code>[1, 2][5]</code></td><td><code>IndexError: list index out of range</code></td></tr><tr><td><code>{&#x27;a&#x27;: 1}[&#x27;b&#x27;]</code></td><td><code>KeyError: &#x27;b&#x27;</code></td></tr></tbody></table></div>
+<p>Handling such exceptions with <code>try</code> and <code>except</code> is the subject of the next chapter of the Class 12 syllabus (Exception Handling).</p>
+<h2 id="1-10-flow-of-control-selection-ncert-xi-6-1-6-3">1.10 Flow of control: selection (NCERT XI 6.1–6.3)</h2>
+<p>The order in which statements run is the <strong>flow of control</strong>. Python supports three kinds: <strong>sequential</strong> (one after another, the default), <strong>selection</strong> (choose a path based on a condition) and <strong>repetition</strong> (repeat a block).</p>
+<h3 id="1-10-1-the-if-statement">1.10.1 The if statement</h3>
+<pre><code>age = 20
+if age &gt;= 18:
+    print(&quot;Eligible to vote&quot;)</code></pre>
+<p>The block runs only if the condition is <code>True</code>.</p>
+<h3 id="1-10-2-if-else">1.10.2 if-else</h3>
+<pre><code>num = 7
+if num % 2 == 0:
+    print(num, &quot;is even&quot;)
+else:
+    print(num, &quot;is odd&quot;)</code></pre>
+<p>Output:</p>
+<pre><code>7 is odd</code></pre>
+<h3 id="1-10-3-if-elif-else">1.10.3 if-elif-else</h3>
+<p><code>elif</code> (&quot;else if&quot;) lets you test several conditions in order. As soon as one condition is true, its block runs and <strong>the rest are skipped</strong>. The final <code>else</code> (optional) runs if none was true.</p>
+<p><strong>Program 1-2:</strong> grade from percentage.</p>
+<pre><code>pct = float(input(&quot;Enter percentage: &quot;))
+if pct &gt;= 90:
+    grade = &#x27;A&#x27;
+elif pct &gt;= 75:
+    grade = &#x27;B&#x27;
+elif pct &gt;= 60:
+    grade = &#x27;C&#x27;
+elif pct &gt;= 33:
+    grade = &#x27;D&#x27;
+else:
+    grade = &#x27;E&#x27;
+print(&quot;Grade:&quot;, grade)</code></pre>
+<p>Sample run:</p>
+<pre><code>Enter percentage: 72
+Grade: C</code></pre>
+<p>Ifs can be <strong>nested</strong> (an if inside another if&#x27;s block) when a second decision depends on the first.</p>
+<h3 id="1-10-4-indentation">1.10.4 Indentation</h3>
+<p>Python uses <strong>indentation</strong> (leading spaces, conventionally 4) to show which statements belong to a block. All statements of one block must have the same indentation. Wrong indentation causes an <code>IndentationError</code> or, worse, a logical error (a statement silently moves in or out of a block).</p>
+<h2 id="1-11-repetition-ncert-xi-6-4-6-6">1.11 Repetition (NCERT XI 6.4–6.6)</h2>
+<p>Repeating a set of statements is called <strong>iteration</strong> or a <strong>loop</strong>.</p>
+<h3 id="1-11-1-the-for-loop">1.11.1 The for loop</h3>
+<p>The <code>for</code> loop takes each item of a sequence (string, list, tuple, dictionary, range) in turn.</p>
+<pre><code>for letter in &#x27;Hi!&#x27;:
+    print(letter, end=&#x27;*&#x27;)
+print()
+for colour in [&#x27;Red&#x27;, &#x27;Green&#x27;]:
+    print(colour)</code></pre>
+<p>Output:</p>
+<pre><code>H*i*!*
+Red
+Green</code></pre>
+<h3 id="1-11-2-the-range-function">1.11.2 The range() function</h3>
+<p><code>range(start, stop, step)</code> produces a sequence of integers from <code>start</code> up to but <strong>not including</strong> <code>stop</code>, moving by <code>step</code>. <code>start</code> defaults to 0 and <code>step</code> to 1; <code>step</code> can be negative but not 0. All arguments must be integers.</p>
+<pre><code>print(list(range(5)))
+print(list(range(2, 8)))
+print(list(range(10, 0, -3)))
+print(list(range(5, 1)))
+print(list(range(0, -5, -1)))</code></pre>
+<p>Output:</p>
+<pre><code>[0, 1, 2, 3, 4]
+[2, 3, 4, 5, 6, 7]
+[10, 7, 4, 1]
+[]
+[0, -1, -2, -3, -4]</code></pre>
+<p><code>range(5, 1)</code> is empty because counting up from 5 can never reach 1.</p>
+<h3 id="1-11-3-the-while-loop">1.11.3 The while loop</h3>
+<p><code>while condition:</code> repeats its block <strong>as long as the condition is true</strong>. The condition is checked before each repetition, so if it is false at the start, the block never runs. Something in the body must eventually make the condition false, or the loop never ends (an <strong>infinite loop</strong>).</p>
+<pre><code>n = 1
+while n &lt;= 5:
+    print(n * n, end=&#x27; &#x27;)
+    n += 1        # without this line the loop would never end
+print()</code></pre>
+<p>Output:</p>
+<pre><code>1 4 9 16 25 </code></pre>
+<p><code>for</code> is used when the number of repetitions is known (or there is a sequence to walk through); <code>while</code> is used when repetition depends on a condition (for example, &quot;keep asking until the user types 0&quot;).</p>
+<h3 id="1-11-4-break-continue-and-pass-ncert-xi-6-5">1.11.4 break, continue and pass (NCERT XI 6.5)</h3>
+<ul><li><code>break</code> <strong>ends the loop immediately</strong>; control jumps to the first statement after the loop.</li><li><code>continue</code> <strong>skips the rest of the current iteration</strong> and goes to the next one.</li><li><code>pass</code> does <strong>nothing</strong>. It is a placeholder where Python needs a statement but you have nothing to write yet (an empty <code>if</code>, loop or function body).</li></ul>
+<pre><code>for i in range(1, 6):
+    if i == 4:
+        break
+    print(i, end=&#x27; &#x27;)
+print()
+for i in range(1, 6):
+    if i == 3:
+        continue
+    print(i, end=&#x27; &#x27;)
+print()
+for i in range(3):
+    pass
+print(&#x27;pass done&#x27;, i)</code></pre>
+<p>Output:</p>
+<pre><code>1 2 3 
+1 2 4 5 
+pass done 2</code></pre>
+<p><em>Extra point:</em> a loop may have an <code>else</code> block, which runs when the loop finishes normally (not through <code>break</code>).</p>
+<h3 id="1-11-5-nested-loops-ncert-xi-6-6">1.11.5 Nested loops (NCERT XI 6.6)</h3>
+<p>A loop inside another loop. For every single iteration of the outer loop, the inner loop runs completely.</p>
+<pre><code>for i in range(1, 4):
+    for j in range(1, i + 1):
+        print(&#x27;*&#x27;, end=&#x27;&#x27;)
+    print()</code></pre>
+<p>Output:</p>
+<pre><code>*
+**
+***</code></pre>
+<p>A <code>break</code> inside the inner loop stops only the inner loop; the outer loop carries on.</p>
+<h2 id="1-12-strings-ncert-xi-chapter-8">1.12 Strings (NCERT XI Chapter 8)</h2>
+<h3 id="1-12-1-what-a-string-is">1.12.1 What a string is</h3>
+<p>A <strong>string</strong> is a sequence of characters enclosed in single (<code>&#x27;...&#x27;</code>), double (<code>&quot;...&quot;</code>) or triple (<code>&#x27;&#x27;&#x27;...&#x27;&#x27;&#x27;</code> or <code>&quot;&quot;&quot;...&quot;&quot;&quot;</code>) quotes. Triple quotes allow the string to run over several lines. Use double quotes when the text contains an apostrophe: <code>&quot;Ravi&#x27;s pen&quot;</code>.</p>
+<h3 id="1-12-2-accessing-characters-indexing">1.12.2 Accessing characters (indexing)</h3>
+<p>Each character has an <strong>index</strong>. From the left, indices are 0, 1, 2, ...; from the right, they are −1, −2, −3, .... The last character is at index <code>len(s) - 1</code> or <code>-1</code>. An index outside the range gives <code>IndexError: string index out of range</code>. The index must be an integer (it may be an expression such as <code>s[2+4]</code>).</p>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-computer-science/ch01-string-index.svg" alt="Positive and negative indices of the string &quot;COMPUTER&quot;" loading="lazy"><figcaption>Positive and negative indices of the string &quot;COMPUTER&quot;</figcaption></figure>
+<pre><code>str1 = &#x27;Hello World!&#x27;
+print(str1[0], str1[6], str1[11], str1[-1], str1[-12], str1[2+4], len(str1))</code></pre>
+<p>Output:</p>
+<pre><code>H W ! ! H W 12</code></pre>
+<h3 id="1-12-3-strings-are-immutable">1.12.3 Strings are immutable</h3>
+<p>You can read a character, but you cannot change it in place:</p>
+<pre><code>s = &#x27;Hello&#x27;
+s[0] = &#x27;J&#x27;</code></pre>
+<pre><code>TypeError: &#x27;str&#x27; object does not support item assignment</code></pre>
+<p>To &quot;change&quot; a string, build a new one: <code>s = &#x27;J&#x27; + s[1:]</code> gives <code>&#x27;Jello&#x27;</code>.</p>
+<h3 id="1-12-4-string-operations">1.12.4 String operations</h3>
+<ul><li><strong>Concatenation</strong> <code>+</code> joins strings: <code>&#x27;Hello&#x27; + &#x27;World&#x27;</code> → <code>&#x27;HelloWorld&#x27;</code>.</li><li><strong>Repetition</strong> <code>*</code> repeats: <code>&#x27;Hi&#x27; * 3</code> → <code>&#x27;HiHiHi&#x27;</code>.</li><li><strong>Membership</strong> <code>in</code>, <code>not in</code>: <code>&#x27;W&#x27; in &#x27;Hello World&#x27;</code> → <code>True</code>; <code>&#x27;w&#x27; in &#x27;Hello World&#x27;</code> → <code>False</code> (case matters).</li><li><strong>Slicing</strong> <code>s[start:end:step]</code> gives the part from <code>start</code> up to <code>end - 1</code>. Missing <code>start</code> means the beginning, missing <code>end</code> means the end, and a negative step walks backwards. <strong>Slicing never gives an IndexError</strong>; an index past the end is simply trimmed.</li></ul>
+<pre><code>str1 = &#x27;Hello World!&#x27;
+print(str1[1:5])      # index 1 to 4
+print(str1[7:10])
+print(str1[3:20])     # end beyond length: trimmed
+print(str1[7:2])      # start after end: empty string
+print(str1[:5], str1[6:])
+print(str1[0:10:2])   # every second character
+print(str1[::-1])     # reversed
+print(str1[-6:-1])</code></pre>
+<p>Output:</p>
+<pre><code>ello
+orl
+lo World!
+
+Hello World!
+HloWr
+!dlroW olleH
+World</code></pre>
+<p>(The fourth line is empty.) A handy fact: <code>s[:n] + s[n:]</code> always gives back the whole string <code>s</code>.</p>
+<h3 id="1-12-5-traversing-a-string">1.12.5 Traversing a string</h3>
+<p>Visiting each character one by one:</p>
+<pre><code>s = &#x27;Python&#x27;
+for ch in s:              # method 1: for loop over characters
+    print(ch, end=&#x27; &#x27;)
+print()
+i = 0
+while i &lt; len(s):         # method 2: while loop over indices
+    print(s[i], end=&#x27; &#x27;)
+    i += 1
+print()</code></pre>
+<p>Output:</p>
+<pre><code>P y t h o n 
+P y t h o n </code></pre>
+<h3 id="1-12-6-string-methods-and-built-in-functions">1.12.6 String methods and built-in functions</h3>
+<p>A method is called with a dot: <code>s.upper()</code>. Because strings are immutable, <strong>every string method returns a new string (or a value); the original is unchanged</strong>.</p>
+<div class="table"><table><thead><tr><th>Method / function</th><th>What it returns</th><th>Example</th><th>Result</th></tr></thead><tbody><tr><td><code>len(s)</code></td><td>number of characters</td><td><code>len(&#x27;Hello&#x27;)</code></td><td><code>5</code></td></tr><tr><td><code>title()</code></td><td>first letter of every word capital</td><td><code>&#x27;hello WORLD&#x27;.title()</code></td><td><code>&#x27;Hello World&#x27;</code></td></tr><tr><td><code>capitalize()</code></td><td>first letter of the string capital, rest small</td><td><code>&#x27;hello WORLD&#x27;.capitalize()</code></td><td><code>&#x27;Hello world&#x27;</code></td></tr><tr><td><code>lower()</code>, <code>upper()</code></td><td>all small / all capital</td><td><code>&#x27;Hi&#x27;.upper()</code></td><td><code>&#x27;HI&#x27;</code></td></tr><tr><td><code>swapcase()</code></td><td>swaps the case of every letter</td><td><code>&#x27;Hi&#x27;.swapcase()</code></td><td><code>&#x27;hI&#x27;</code></td></tr><tr><td><code>count(sub, start, end)</code></td><td>number of times <code>sub</code> occurs</td><td><code>&#x27;banana&#x27;.count(&#x27;a&#x27;)</code></td><td><code>3</code></td></tr><tr><td><code>find(sub, start, end)</code></td><td>first index of <code>sub</code>, or <strong>−1</strong> if absent</td><td><code>&#x27;banana&#x27;.find(&#x27;n&#x27;)</code>, <code>&#x27;banana&#x27;.find(&#x27;z&#x27;)</code></td><td><code>2</code>, <code>-1</code></td></tr><tr><td><code>rfind(sub)</code></td><td>last index of <code>sub</code>, or −1</td><td><code>&#x27;banana&#x27;.rfind(&#x27;a&#x27;)</code></td><td><code>5</code></td></tr><tr><td><code>index(sub, start, end)</code></td><td>like find, but raises <strong>ValueError</strong> if absent</td><td><code>&#x27;banana&#x27;.index(&#x27;z&#x27;)</code></td><td><code>ValueError: substring not found</code></td></tr><tr><td><code>startswith(x)</code>, <code>endswith(x)</code></td><td>True/False</td><td><code>&#x27;Hello&#x27;.endswith(&#x27;lo&#x27;)</code></td><td><code>True</code></td></tr><tr><td><code>isalnum()</code></td><td>True if all characters are letters or digits (no space)</td><td><code>&#x27;abc 123&#x27;.isalnum()</code></td><td><code>False</code></td></tr><tr><td><code>isalpha()</code></td><td>True if all are letters</td><td><code>&#x27;Computer Science&#x27;.isalpha()</code></td><td><code>False</code> (space)</td></tr><tr><td><code>isdigit()</code></td><td>True if all are digits</td><td><code>&#x27;12.5&#x27;.isdigit()</code></td><td><code>False</code></td></tr><tr><td><code>islower()</code>, <code>isupper()</code></td><td>True if all cased letters are small / capital (needs at least one letter)</td><td><code>&#x27;HELLO 12&#x27;.isupper()</code></td><td><code>True</code></td></tr><tr><td><code>isspace()</code></td><td>True if all characters are white space (not empty)</td><td><code>&#x27;&#x27;.isspace()</code></td><td><code>False</code></td></tr><tr><td><code>istitle()</code></td><td>True if in title case</td><td><code>&#x27;Hello world&#x27;.istitle()</code></td><td><code>False</code></td></tr><tr><td><code>lstrip()</code>, <code>rstrip()</code>, <code>strip()</code></td><td>removes spaces (or given characters) from left / right / both ends</td><td><code>&#x27;***Hi**&#x27;.strip(&#x27;*&#x27;)</code></td><td><code>&#x27;Hi&#x27;</code></td></tr><tr><td><code>replace(old, new)</code></td><td>replaces every <code>old</code> with <code>new</code> (an optional third argument limits the count)</td><td><code>&#x27;Hello&#x27;.replace(&#x27;l&#x27;, &#x27;L&#x27;)</code></td><td><code>&#x27;HeLLo&#x27;</code></td></tr><tr><td><code>join(seq)</code></td><td>joins the items of a sequence of strings, putting the string in between</td><td><code>&#x27;-&#x27;.join(&#x27;abc&#x27;)</code></td><td><code>&#x27;a-b-c&#x27;</code></td></tr><tr><td><code>partition(sep)</code></td><td>tuple: (before, sep, after) at the <strong>first</strong> sep</td><td><code>&#x27;India is great&#x27;.partition(&#x27;is&#x27;)</code></td><td><code>(&#x27;India &#x27;, &#x27;is&#x27;, &#x27; great&#x27;)</code></td></tr><tr><td><code>split(sep)</code></td><td>list of words; default splits on white space</td><td><code>&#x27;a,b,,c&#x27;.split(&#x27;,&#x27;)</code></td><td><code>[&#x27;a&#x27;, &#x27;b&#x27;, &#x27;&#x27;, &#x27;c&#x27;]</code></td></tr></tbody></table></div>
+<p>More tested examples:</p>
+<pre><code>t = &#x27;hello WORLD, hello python&#x27;
+print(t.count(&#x27;hello&#x27;), t.count(&#x27;hello&#x27;, 10, 25))
+print(t.find(&#x27;hello&#x27;), t.find(&#x27;hello&#x27;, 10), t.find(&#x27;java&#x27;), t.rfind(&#x27;hello&#x27;))
+s2 = &#x27;   Hello  &#x27;
+print(&#x27;[&#x27; + s2.lstrip() + &#x27;]&#x27;, &#x27;[&#x27; + s2.rstrip() + &#x27;]&#x27;, &#x27;[&#x27; + s2.strip() + &#x27;]&#x27;)
+print(&#x27; &#x27;.join([&#x27;I&#x27;, &#x27;love&#x27;, &#x27;Python&#x27;]))
+print(&#x27;India&#x27;.partition(&#x27;z&#x27;))
+print(&#x27;one  two&#x27;.split(&#x27; &#x27;), &#x27;a b c d&#x27;.split(&#x27; &#x27;, 2))
+print(max(&#x27;python&#x27;), min(&#x27;python&#x27;), sorted(&#x27;python&#x27;))</code></pre>
+<p>Output:</p>
+<pre><code>2 1
+0 13 -1 13
+[Hello  ] [   Hello] [Hello]
+I love Python
+(&#x27;India&#x27;, &#x27;&#x27;, &#x27;&#x27;)
+[&#x27;one&#x27;, &#x27;&#x27;, &#x27;two&#x27;] [&#x27;a&#x27;, &#x27;b&#x27;, &#x27;c d&#x27;]
+y h [&#x27;h&#x27;, &#x27;n&#x27;, &#x27;o&#x27;, &#x27;p&#x27;, &#x27;t&#x27;, &#x27;y&#x27;]</code></pre>
+<p>Notice: when the separator is not found, <code>partition</code> returns the whole string followed by two empty strings; <code>split(&#x27; &#x27;)</code> with an explicit single space keeps an empty string between two spaces, while <code>split()</code> with no argument treats any run of spaces as one separator.</p>
+<h3 id="1-12-7-handling-strings-ncert-xi-8-6">1.12.7 Handling strings (NCERT XI 8.6)</h3>
+<p>Most string programs combine traversal with a test on each character. <strong>Program 1-3:</strong> count vowels.</p>
+<pre><code>text = input(&quot;Enter a string: &quot;)
+count = 0
+for ch in text:
+    if ch.lower() in &#x27;aeiou&#x27;:    # works for capital vowels too
+        count += 1
+print(&quot;Number of vowels:&quot;, count)</code></pre>
+<p>Sample run:</p>
+<pre><code>Enter a string: Education In India
+Number of vowels: 9</code></pre>
+<h2 id="1-13-lists-ncert-xi-chapter-9">1.13 Lists (NCERT XI Chapter 9)</h2>
+<h3 id="1-13-1-introduction-and-indexing">1.13.1 Introduction and indexing</h3>
+<p>A <strong>list</strong> is an ordered, <strong>mutable</strong> sequence of items, written in square brackets and separated by commas. Items can be of different types, including other lists: <code>[2, &#x27;Ravi&#x27;, 4.5, [1, 2]]</code>. Indexing works exactly as for strings.</p>
+<pre><code>list1 = [2, 4, 6, 8, 10, 12]
+print(list1[0], list1[3], list1[-1], list1[len(list1)-1])</code></pre>
+<p>Output:</p>
+<pre><code>2 8 12 12</code></pre>
+<h3 id="1-13-2-lists-are-mutable">1.13.2 Lists are mutable</h3>
+<pre><code>list1[3] = &#x27;Eight&#x27;
+print(list1)</code></pre>
+<p>Output:</p>
+<pre><code>[2, 4, 6, &#x27;Eight&#x27;, 10, 12]</code></pre>
+<h3 id="1-13-3-list-operations">1.13.3 List operations</h3>
+<ul><li><strong>Concatenation:</strong> <code>[1, 2] + [3]</code> → <code>[1, 2, 3]</code>. Both operands must be lists; <code>[1, 2] + 3</code> is a TypeError.</li><li><strong>Repetition:</strong> <code>[1, 2] * 3</code> → <code>[1, 2, 1, 2, 1, 2]</code>.</li><li><strong>Membership:</strong> <code>&#x27;Red&#x27; in [&#x27;Red&#x27;, &#x27;Green&#x27;]</code> → <code>True</code>.</li><li><strong>Slicing:</strong> same rules as strings.</li></ul>
+<pre><code>L = [&#x27;Red&#x27;, &#x27;Green&#x27;, &#x27;Blue&#x27;, &#x27;Cyan&#x27;, &#x27;Magenta&#x27;, &#x27;Yellow&#x27;, &#x27;Black&#x27;]
+print(L[2:6])
+print(L[2:10])
+print(L[7:2])
+print(L[0:6:2])
+print(L[-6:-2])
+print(L[::-1])</code></pre>
+<p>Output:</p>
+<pre><code>[&#x27;Blue&#x27;, &#x27;Cyan&#x27;, &#x27;Magenta&#x27;, &#x27;Yellow&#x27;]
+[&#x27;Blue&#x27;, &#x27;Cyan&#x27;, &#x27;Magenta&#x27;, &#x27;Yellow&#x27;, &#x27;Black&#x27;]
+[]
+[&#x27;Red&#x27;, &#x27;Blue&#x27;, &#x27;Magenta&#x27;]
+[&#x27;Green&#x27;, &#x27;Blue&#x27;, &#x27;Cyan&#x27;, &#x27;Magenta&#x27;]
+[&#x27;Black&#x27;, &#x27;Yellow&#x27;, &#x27;Magenta&#x27;, &#x27;Cyan&#x27;, &#x27;Blue&#x27;, &#x27;Green&#x27;, &#x27;Red&#x27;]</code></pre>
+<p>Because lists are mutable, a slice can also be replaced (<code>L[1:3] = [&#x27;x&#x27;]</code>) or deleted (<code>del L[1:3]</code>).</p>
+<h3 id="1-13-4-traversing-a-list">1.13.4 Traversing a list</h3>
+<pre><code>colours = [&#x27;Red&#x27;, &#x27;Green&#x27;, &#x27;Blue&#x27;]
+for item in colours:              # by item
+    print(item)
+for i in range(len(colours)):     # by index
+    print(i, colours[i])</code></pre>
+<p>Output:</p>
+<pre><code>Red
+Green
+Blue
+0 Red
+1 Green
+2 Blue</code></pre>
+<h3 id="1-13-5-list-methods-and-built-in-functions">1.13.5 List methods and built-in functions</h3>
+<div class="table"><table><thead><tr><th>Method / function</th><th>Action</th><th>Example</th><th>Result</th></tr></thead><tbody><tr><td><code>len(L)</code></td><td>number of items</td><td><code>len([10, 20, 30])</code></td><td><code>3</code></td></tr><tr><td><code>list(x)</code></td><td>makes a list from a sequence; <code>list()</code> is empty</td><td><code>list(&#x27;aeiou&#x27;)</code></td><td><code>[&#x27;a&#x27;, &#x27;e&#x27;, &#x27;i&#x27;, &#x27;o&#x27;, &#x27;u&#x27;]</code></td></tr><tr><td><code>append(x)</code></td><td>adds <strong>one</strong> item at the end (a list is added as one item)</td><td><code>[10, 20].append([30, 40])</code></td><td><code>[10, 20, [30, 40]]</code></td></tr><tr><td><code>extend(seq)</code></td><td>adds <strong>each</strong> item of a sequence at the end</td><td><code>[10, 20].extend([30, 40])</code></td><td><code>[10, 20, 30, 40]</code></td></tr><tr><td><code>insert(i, x)</code></td><td>inserts x at index i</td><td><code>[10, 20, 30].insert(2, 25)</code></td><td><code>[10, 20, 25, 30]</code></td></tr><tr><td><code>count(x)</code></td><td>how many times x occurs</td><td><code>[10, 20, 10].count(10)</code></td><td><code>2</code></td></tr><tr><td><code>index(x)</code></td><td>index of the first x; ValueError if absent</td><td><code>[10, 20, 30].index(30)</code></td><td><code>2</code></td></tr><tr><td><code>remove(x)</code></td><td>removes the <strong>first</strong> occurrence of the value x; ValueError if absent</td><td><code>[10, 20, 10].remove(10)</code></td><td><code>[20, 10]</code></td></tr><tr><td><code>pop(i)</code></td><td>removes and <strong>returns</strong> the item at index i (last item if no index)</td><td><code>[10, 20, 30].pop()</code></td><td>returns <code>30</code></td></tr><tr><td><code>reverse()</code></td><td>reverses the list in place</td><td><code>[1, 2, 3].reverse()</code></td><td><code>[3, 2, 1]</code></td></tr><tr><td><code>sort()</code></td><td>sorts the list in place (<code>reverse=True</code> for descending)</td><td><code>[3, 1, 2].sort()</code></td><td><code>[1, 2, 3]</code></td></tr><tr><td><code>sorted(L)</code></td><td>returns a <strong>new</strong> sorted list; the original is unchanged</td><td><code>sorted([3, 1, 2])</code></td><td><code>[1, 2, 3]</code></td></tr><tr><td><code>min(L)</code>, <code>max(L)</code>, <code>sum(L)</code></td><td>smallest, largest, total</td><td><code>sum([23, 45, 11])</code></td><td><code>79</code></td></tr><tr><td><code>clear()</code></td><td>removes all items</td><td><code>L.clear()</code></td><td><code>[]</code></td></tr><tr><td><code>del L[i]</code>, <code>del L[i:j]</code></td><td>deletes an item or a slice (statement, not method)</td><td></td><td></td></tr></tbody></table></div>
+<p>The methods <code>append</code>, <code>extend</code>, <code>insert</code>, <code>remove</code>, <code>reverse</code>, <code>sort</code> and <code>clear</code> change the list and <strong>return None</strong>. So <code>x = L.sort()</code> makes x equal to <code>None</code>, a classic exam trap.</p>
+<pre><code>c = [10, 20, 30, 10, 40, 10]
+print(c.count(10), c.index(30), c.index(10, 1))
+c.remove(10)
+print(c)
+print(c.pop(), c)
+print(c.pop(0), c)
+d = [34, 66, 12, 89, 28, 99]
+d.sort(reverse=True)
+print(d)
+words = [&#x27;Tiger&#x27;, &#x27;zebra&#x27;, &#x27;Lion&#x27;, &#x27;ant&#x27;]
+words.sort()
+print(words)
+e = [23, 45, 11, 67, 85, 56]
+f = sorted(e)
+print(e, f, min(e), max(e), sum(e))</code></pre>
+<p>Output:</p>
+<pre><code>3 2 3
+[20, 30, 10, 40, 10]
+10 [20, 30, 10, 40]
+20 [30, 10, 40]
+[99, 89, 66, 34, 28, 12]
+[&#x27;Lion&#x27;, &#x27;Tiger&#x27;, &#x27;ant&#x27;, &#x27;zebra&#x27;]
+[23, 45, 11, 67, 85, 56] [11, 23, 45, 56, 67, 85] 11 85 287</code></pre>
+<p>Strings sort by character codes, so all capitalised words come before lowercase ones.</p>
+<h3 id="1-13-6-nested-lists-ncert-xi-9-5">1.13.6 Nested lists (NCERT XI 9.5)</h3>
+<p>A list inside a list. Use two indices: the first picks the inner list, the second picks an item in it.</p>
+<pre><code>nested = [[1, 2, 3], [&#x27;a&#x27;, &#x27;b&#x27;], 6]
+print(nested[1], nested[1][0], nested[0][2], len(nested))</code></pre>
+<p>Output:</p>
+<pre><code>[&#x27;a&#x27;, &#x27;b&#x27;] a 3 3</code></pre>
+<h3 id="1-13-7-copying-lists-ncert-xi-9-6">1.13.7 Copying lists (NCERT XI 9.6)</h3>
+<p><code>list2 = list1</code> does <strong>not</strong> copy. Both names refer to the <strong>same</strong> list, so a change through one name shows through the other. To make an independent copy use slicing, <code>list()</code>, the <code>copy()</code> method, or <code>copy.copy()</code>.</p>
+<pre><code>l1 = [1, 2, 3]
+l2 = l1               # same object, just a second name
+l2.append(10)
+print(l1, l2, l1 is l2)
+l1 = [1, 2, 3]
+l3 = l1[:]            # real copy (also: list(l1), l1.copy())
+l3.append(99)
+print(l1, l3, l1 is l3)</code></pre>
+<p>Output:</p>
+<pre><code>[1, 2, 3, 10] [1, 2, 3, 10] True
+[1, 2, 3] [1, 2, 3, 99] False</code></pre>
+<h3 id="1-13-8-list-as-argument-to-a-function-ncert-xi-9-7">1.13.8 List as argument to a function (NCERT XI 9.7)</h3>
+<p>When a list is passed to a function, the function receives a reference to the <strong>same</strong> list. Changes made inside the function (append, item assignment) are therefore seen by the caller. If the function instead assigns a brand-new list to its parameter, the link is broken and the caller&#x27;s list is not affected. Chapter 2 treats this in detail.</p>
+<h3 id="1-13-9-list-manipulation-ncert-xi-9-8">1.13.9 List manipulation (NCERT XI 9.8)</h3>
+<p>NCERT builds a menu-driven program that appends, inserts, deletes, modifies, sorts and displays a list. The same tools appear in the programs of the Exercise solutions below (second largest, removing duplicates, positive and negative lists).</p>
+<h2 id="1-14-tuples-ncert-xi-10-1-10-6">1.14 Tuples (NCERT XI 10.1–10.6)</h2>
+<h3 id="1-14-1-introduction">1.14.1 Introduction</h3>
+<p>A <strong>tuple</strong> is an ordered, <strong>immutable</strong> sequence of items in round brackets: <code>(1, 2, 3)</code>, <code>(&#x27;Economics&#x27;, 87, &#x27;Accountancy&#x27;, 89.6)</code>. A tuple with <strong>one</strong> item needs a trailing comma, <code>(20,)</code>; without the comma, <code>(20)</code> is just the integer 20 in brackets. Brackets are optional: <code>seq = 1, 2, 3</code> also makes a tuple.</p>
+<pre><code>t5 = (20,)
+print(type(t5), type((20)))
+seq = 1, 2, 3
+print(seq, type(seq))</code></pre>
+<p>Output:</p>
+<pre><code>&lt;class &#x27;tuple&#x27;&gt; &lt;class &#x27;int&#x27;&gt;
+(1, 2, 3) &lt;class &#x27;tuple&#x27;&gt;</code></pre>
+<h3 id="1-14-2-accessing-elements-and-immutability">1.14.2 Accessing elements and immutability</h3>
+<p>Indexing and slicing work as for lists. But <code>t[0] = 5</code> gives <code>TypeError: &#x27;tuple&#x27; object does not support item assignment</code>. However, if a tuple <strong>contains</strong> a mutable item such as a list, that inner list can still be changed:</p>
+<pre><code>t3 = (10, 20, [30, 40])
+t3[2][0] = 300
+print(t3)</code></pre>
+<p>Output:</p>
+<pre><code>(10, 20, [300, 40])</code></pre>
+<h3 id="1-14-3-tuple-operations">1.14.3 Tuple operations</h3>
+<p>Concatenation <code>(1, 3) + (5, 7)</code> → <code>(1, 3, 5, 7)</code>; repetition <code>(&#x27;Hi&#x27;,) * 3</code> → <code>(&#x27;Hi&#x27;, &#x27;Hi&#x27;, &#x27;Hi&#x27;)</code>; membership <code>3 in (1, 2, 3)</code> → <code>True</code>; slicing <code>t[1:4]</code>. Concatenation creates a <strong>new</strong> tuple; the old one is untouched.</p>
+<h3 id="1-14-4-tuple-methods-and-built-in-functions">1.14.4 Tuple methods and built-in functions</h3>
+<div class="table"><table><thead><tr><th>Function / method</th><th>Result for <code>t = (10, 20, 30, 10, 40, 10)</code></th></tr></thead><tbody><tr><td><code>len(t)</code></td><td><code>6</code></td></tr><tr><td><code>tuple(seq)</code></td><td><code>tuple(&#x27;abc&#x27;)</code> → <code>(&#x27;a&#x27;, &#x27;b&#x27;, &#x27;c&#x27;)</code>; <code>tuple()</code> → <code>()</code></td></tr><tr><td><code>t.count(10)</code></td><td><code>3</code></td></tr><tr><td><code>t.index(30)</code></td><td><code>2</code> (ValueError if absent)</td></tr><tr><td><code>sorted(t)</code></td><td><code>[10, 10, 10, 20, 30, 40]</code> (a <strong>list</strong>)</td></tr><tr><td><code>min(t)</code>, <code>max(t)</code>, <code>sum(t)</code></td><td><code>10</code>, <code>40</code>, <code>120</code></td></tr></tbody></table></div>
+<p>Tuples have only two methods, <code>count()</code> and <code>index()</code>, because nothing else can change them.</p>
+<h3 id="1-14-5-tuple-assignment-packing-and-unpacking">1.14.5 Tuple assignment: packing and unpacking</h3>
+<p><strong>Packing</strong> is putting several values into one tuple: <code>rec = (&#x27;Asha&#x27;, 12, 91.5)</code>. <strong>Unpacking</strong> is assigning the items of a tuple to the same number of variables in one statement.</p>
+<pre><code>name, roll, marks = (&#x27;Asha&#x27;, 12, 91.5)   # unpacking
+print(name, roll, marks)
+a, b = 5, 9
+a, b = b, a                              # swap: pack (b, a), then unpack
+print(a, b)</code></pre>
+<p>Output:</p>
+<pre><code>Asha 12 91.5
+9 5</code></pre>
+<p>The number of variables must equal the number of items; <code>x, y = (1, 2, 3)</code> gives <code>ValueError: too many values to unpack (expected 2)</code>.</p>
+<h3 id="1-14-6-nested-tuples-and-tuple-handling">1.14.6 Nested tuples and tuple handling</h3>
+<p>A tuple can hold tuples, which is handy for records:</p>
+<pre><code>st = ((101, &#x27;Aman&#x27;, 98), (102, &#x27;Geet&#x27;, 95))
+for s in st:
+    print(s[0], s[1], s[2])</code></pre>
+<p>Output:</p>
+<pre><code>101 Aman 98
+102 Geet 95</code></pre>
+<h2 id="1-15-dictionaries-ncert-xi-10-7-10-12">1.15 Dictionaries (NCERT XI 10.7–10.12)</h2>
+<h3 id="1-15-1-creating-a-dictionary">1.15.1 Creating a dictionary</h3>
+<p>A <strong>dictionary</strong> is a <strong>mutable</strong> collection of <strong>key : value</strong> pairs in curly brackets. Keys must be <strong>unique</strong> and of an <strong>immutable</strong> type (number, string, tuple); values can be anything. Since Python 3.7, a dictionary remembers the order in which keys were inserted.</p>
+<pre><code>d0 = {}                       # empty dictionary
+d1 = dict()                   # also empty
+dict3 = {&#x27;Mohan&#x27;: 95, &#x27;Ram&#x27;: 89, &#x27;Suhel&#x27;: 92, &#x27;Sangeeta&#x27;: 85}
+print(dict([(&#x27;a&#x27;, 1), (&#x27;b&#x27;, 2)]), dict(name=&#x27;Ravi&#x27;, age=17))</code></pre>
+<p>Output:</p>
+<pre><code>{&#x27;a&#x27;: 1, &#x27;b&#x27;: 2} {&#x27;name&#x27;: &#x27;Ravi&#x27;, &#x27;age&#x27;: 17}</code></pre>
+<p>A list cannot be a key: <code>{[1, 2]: &#x27;x&#x27;}</code> gives <code>TypeError: unhashable type: &#x27;list&#x27;</code>.</p>
+<h3 id="1-15-2-accessing-adding-and-modifying-items">1.15.2 Accessing, adding and modifying items</h3>
+<p>Items are reached by key in square brackets, <code>dict3[&#x27;Ram&#x27;]</code> → <code>89</code>. A missing key gives <code>KeyError</code>. Assigning to a new key <strong>adds</strong> an item; assigning to an existing key <strong>changes</strong> its value.</p>
+<pre><code>dict3 = {&#x27;Mohan&#x27;: 95, &#x27;Ram&#x27;: 89, &#x27;Suhel&#x27;: 92, &#x27;Sangeeta&#x27;: 85}
+dict3[&#x27;Meena&#x27;] = 78          # new key: item added
+dict3[&#x27;Suhel&#x27;] = 93.5        # existing key: value replaced
+print(dict3)
+print(&#x27;Suhel&#x27; in dict3, 85 in dict3)   # membership checks keys only</code></pre>
+<p>Output:</p>
+<pre><code>{&#x27;Mohan&#x27;: 95, &#x27;Ram&#x27;: 89, &#x27;Suhel&#x27;: 93.5, &#x27;Sangeeta&#x27;: 85, &#x27;Meena&#x27;: 78}
+True False</code></pre>
+<h3 id="1-15-3-traversing-a-dictionary">1.15.3 Traversing a dictionary</h3>
+<pre><code>for key in dict3:
+    print(key, &#x27;:&#x27;, dict3[key])
+for k, v in dict3.items():
+    print(k, v, end=&#x27;; &#x27;)
+print()</code></pre>
+<p>Output:</p>
+<pre><code>Mohan : 95
+Ram : 89
+Suhel : 93.5
+Sangeeta : 85
+Meena : 78
+Mohan 95; Ram 89; Suhel 93.5; Sangeeta 85; Meena 78; </code></pre>
+<h3 id="1-15-4-dictionary-methods-and-built-in-functions">1.15.4 Dictionary methods and built-in functions</h3>
+<p>NCERT&#x27;s Table 10.2 gives <code>len()</code>, <code>dict()</code>, <code>keys()</code>, <code>values()</code>, <code>items()</code>, <code>get()</code>, <code>update()</code>, <code>del</code> and <code>clear()</code>. The CBSE syllabus also expects <code>pop()</code>, <code>popitem()</code>, <code>setdefault()</code>, <code>fromkeys()</code>, <code>copy()</code>, and <code>max()</code>, <code>min()</code>, <code>sorted()</code> on dictionaries (<em>CBSE syllabus addition</em>).</p>
+<div class="table"><table><thead><tr><th>Method</th><th>Action</th></tr></thead><tbody><tr><td><code>len(d)</code></td><td>number of key-value pairs</td></tr><tr><td><code>d.keys()</code></td><td>view of all keys</td></tr><tr><td><code>d.values()</code></td><td>view of all values</td></tr><tr><td><code>d.items()</code></td><td>view of all (key, value) tuples</td></tr><tr><td><code>d.get(k)</code></td><td>value for k; <strong>None</strong> (no error) if k is absent; <code>d.get(k, default)</code> returns default instead</td></tr><tr><td><code>d.update(d2)</code></td><td>adds the pairs of d2; existing keys get d2&#x27;s values</td></tr><tr><td><code>del d[k]</code></td><td>deletes the pair with key k (KeyError if absent); <code>del d</code> deletes the whole dictionary</td></tr><tr><td><code>d.pop(k)</code></td><td>removes key k and <strong>returns its value</strong>; <code>d.pop(k, default)</code> avoids the KeyError</td></tr><tr><td><code>d.popitem()</code></td><td>removes and returns the <strong>last inserted</strong> pair as a tuple; KeyError if empty</td></tr><tr><td><code>d.setdefault(k, v)</code></td><td>if k exists, returns its value and changes nothing; otherwise adds k with value v and returns v</td></tr><tr><td><code>dict.fromkeys(keys, v)</code></td><td>new dictionary with the given keys, all with value v (None if v is omitted)</td></tr><tr><td><code>d.copy()</code></td><td>a new, separate (shallow) copy</td></tr><tr><td><code>d.clear()</code></td><td>removes all items, leaving <code>{}</code></td></tr><tr><td><code>max(d)</code>, <code>min(d)</code>, <code>sorted(d)</code></td><td>work on the <strong>keys</strong></td></tr></tbody></table></div>
+<pre><code>d = {&#x27;Mohan&#x27;: 95, &#x27;Ram&#x27;: 89}
+print(d.get(&#x27;Ram&#x27;), d.get(&#x27;Sohan&#x27;), d.get(&#x27;Sohan&#x27;, 0))
+d.update({&#x27;Ram&#x27;: 90, &#x27;Gita&#x27;: 70})
+print(d)
+del d[&#x27;Mohan&#x27;]
+print(d)
+print(d.pop(&#x27;Ram&#x27;), d)
+print(d.pop(&#x27;Zara&#x27;, &#x27;not found&#x27;))
+d = {&#x27;a&#x27;: 1, &#x27;b&#x27;: 2, &#x27;c&#x27;: 3}
+print(d.popitem(), d)
+print(d.setdefault(&#x27;a&#x27;, 100), d.setdefault(&#x27;z&#x27;, 26), d)
+print(dict.fromkeys([&#x27;x&#x27;, &#x27;y&#x27;]), dict.fromkeys((&#x27;Maths&#x27;, &#x27;CS&#x27;), 0))
+e = d.copy()
+e[&#x27;a&#x27;] = &#x27;changed&#x27;
+print(d, e)
+d.clear()
+print(d)</code></pre>
+<p>Output:</p>
+<pre><code>89 None 0
+{&#x27;Mohan&#x27;: 95, &#x27;Ram&#x27;: 90, &#x27;Gita&#x27;: 70}
+{&#x27;Ram&#x27;: 90, &#x27;Gita&#x27;: 70}
+90 {&#x27;Gita&#x27;: 70}
+not found
+(&#x27;c&#x27;, 3) {&#x27;a&#x27;: 1, &#x27;b&#x27;: 2}
+1 26 {&#x27;a&#x27;: 1, &#x27;b&#x27;: 2, &#x27;z&#x27;: 26}
+{&#x27;x&#x27;: None, &#x27;y&#x27;: None} {&#x27;Maths&#x27;: 0, &#x27;CS&#x27;: 0}
+{&#x27;a&#x27;: 1, &#x27;b&#x27;: 2, &#x27;z&#x27;: 26} {&#x27;a&#x27;: &#x27;changed&#x27;, &#x27;b&#x27;: 2, &#x27;z&#x27;: 26}
+{}</code></pre>
+<h3 id="1-15-5-manipulating-dictionaries-ncert-xi-10-12">1.15.5 Manipulating dictionaries (NCERT XI 10.12)</h3>
+<p><strong>Program 1-4:</strong> frequency of each character in a string.</p>
+<pre><code>text = input(&quot;Enter a string: &quot;)
+freq = {}
+for ch in text:
+    if ch in freq:
+        freq[ch] += 1      # seen before: add one
+    else:
+        freq[ch] = 1       # first time: start at one
+print(freq)</code></pre>
+<p>Sample run:</p>
+<pre><code>Enter a string: w3resource
+{&#x27;w&#x27;: 1, &#x27;3&#x27;: 1, &#x27;r&#x27;: 2, &#x27;e&#x27;: 2, &#x27;s&#x27;: 1, &#x27;o&#x27;: 1, &#x27;u&#x27;: 1, &#x27;c&#x27;: 1}</code></pre>
+<p>(<code>freq[ch] = freq.get(ch, 0) + 1</code> does the same in one line.)</p>
+<h2 id="1-16-sorted-and-mutable-versus-immutable-a-summary">1.16 sorted() and mutable versus immutable: a summary</h2>
+<h3 id="1-16-1-sorted">1.16.1 sorted()</h3>
+<p><code>sorted(iterable, reverse=False)</code> works on <strong>any</strong> iterable (string, list, tuple, dictionary) and <strong>always returns a new list</strong>, leaving the original as it was. <code>list.sort()</code> works only on lists, sorts in place and returns None.</p>
+<pre><code>print(sorted([3, 1, 2], reverse=True), sorted(&#x27;cab&#x27;), sorted((3, 1)), sorted({&#x27;b&#x27;: 1, &#x27;a&#x27;: 2}))
+print(sorted([&#x27;banana&#x27;, &#x27;Apple&#x27;, &#x27;cherry&#x27;]), sorted([&#x27;kiwi&#x27;, &#x27;fig&#x27;, &#x27;banana&#x27;], key=len))</code></pre>
+<p>Output:</p>
+<pre><code>[3, 2, 1] [&#x27;a&#x27;, &#x27;b&#x27;, &#x27;c&#x27;] [1, 3] [&#x27;a&#x27;, &#x27;b&#x27;]
+[&#x27;Apple&#x27;, &#x27;banana&#x27;, &#x27;cherry&#x27;] [&#x27;fig&#x27;, &#x27;kiwi&#x27;, &#x27;banana&#x27;]</code></pre>
+<p>The optional <code>key=</code> argument names a function used to compare items (here <code>len</code>, so shorter words come first).</p>
+<h3 id="1-16-2-mutable-versus-immutable-at-a-glance">1.16.2 Mutable versus immutable at a glance</h3>
+<div class="table"><table><thead><tr><th></th><th>Immutable</th><th>Mutable</th></tr></thead><tbody><tr><td>Types</td><td>int, float, complex, bool, str, tuple</td><td>list, dict, set</td></tr><tr><td>Change in place?</td><td>No: a new object is created</td><td>Yes: same object is altered</td></tr><tr><td><code>id()</code> after a &quot;change&quot;</td><td>changes</td><td>stays the same</td></tr><tr><td>Can be a dictionary key?</td><td>Yes (a tuple only if all its items are immutable)</td><td>No</td></tr><tr><td>Passed to a function</td><td>the function cannot alter the caller&#x27;s object</td><td>the function can alter the caller&#x27;s object</td></tr></tbody></table></div>
+<pre><code>t = (1, 2, 3)
+old = id(t)
+t = t + (4,)
+print(t, &quot;same object?&quot;, id(t) == old)
+lst = [1, 2, 3]
+old = id(lst)
+lst.append(4)
+print(lst, &quot;same object?&quot;, id(lst) == old)</code></pre>
+<p>Output:</p>
+<pre><code>(1, 2, 3, 4) same object? False
+[1, 2, 3, 4] same object? True</code></pre>
+<h2 id="key-terms">Key terms</h2>
+<ul><li><strong>Interpreter:</strong> translates and executes a program one statement at a time.</li><li><strong>Token:</strong> smallest unit of a program: keyword, identifier, literal, operator or punctuator.</li><li><strong>Keyword:</strong> reserved word with a fixed meaning, which cannot be used as a name.</li><li><strong>Identifier:</strong> user-defined name for a variable, function or other object.</li><li><strong>Literal:</strong> a constant value written directly in code.</li><li><strong>l-value / r-value:</strong> the target on the left of <code>=</code> / the value-producing expression on the right.</li><li><strong>Data type:</strong> the kind of value and the operations allowed on it.</li><li><strong>Mutable / immutable:</strong> can / cannot be changed in place after creation.</li><li><strong>Expression:</strong> combination of operands and operators that evaluates to one value.</li><li><strong>Precedence:</strong> the order in which operators in an expression are applied.</li><li><strong>Type casting (explicit conversion):</strong> converting a value with a function such as int(); <strong>coercion (implicit conversion)</strong> is done automatically by Python.</li><li><strong>Syntax / logical / runtime error:</strong> grammar mistake / wrong logic giving wrong results / failure while running (exception).</li><li><strong>Indentation:</strong> leading spaces that mark a block.</li><li><strong>Infinite loop:</strong> a loop whose condition never becomes false.</li><li><strong>Slicing:</strong> extracting a part of a sequence with <code>[start:end:step]</code>.</li><li><strong>Packing / unpacking:</strong> combining values into a tuple / spreading a tuple&#x27;s values into variables.</li></ul>
+<h2 id="summary-key-points-to-remember">Summary / Key points to remember</h2>
+<ul><li>Python is a high-level, interpreted, case-sensitive, portable language that uses indentation for blocks. It runs in interactive mode (<code>&gt;&gt;&gt;</code>, not saved) or script mode (.py file).</li><li>Tokens: keywords, identifiers, literals, operators, punctuators. Identifiers cannot start with a digit, contain spaces or symbols other than <code>_</code>, or be keywords.</li><li>Every value is an object with an identity (<code>id()</code>), a type (<code>type()</code>) and a value.</li><li>Immutable: int, float, complex, bool, str, tuple. Mutable: list, dict, set.</li><li><code>/</code> always gives a float; <code>//</code> rounds down; <code>%</code> takes the sign of the divisor; <code>**</code> works right to left.</li><li>Precedence: <code>()</code> &gt; <code>**</code> &gt; unary <code>-</code> &gt; <code>* / // %</code> &gt; <code>+ -</code> &gt; comparisons, <code>is</code>, <code>in</code> &gt; <code>not</code> &gt; <code>and</code> &gt; <code>or</code>.</li><li><code>input()</code> always returns a string; convert with <code>int()</code> or <code>float()</code>.</li><li><code>if-elif-else</code> runs only the first true branch. <code>range(start, stop, step)</code> stops before <code>stop</code>.</li><li><code>break</code> leaves the loop; <code>continue</code> skips to the next iteration; <code>pass</code> does nothing.</li><li>Strings and tuples cannot be changed in place; lists and dictionaries can.</li><li><code>find()</code> returns −1 when not found, <code>index()</code> raises ValueError. <code>get()</code> returns None, <code>d[k]</code> raises KeyError.</li><li><code>append()</code> adds one item, <code>extend()</code> adds each item; <code>remove()</code> deletes by value, <code>pop()</code> by index and returns it.</li><li><code>sort()</code> changes the list and returns None; <code>sorted()</code> returns a new list from any iterable.</li><li><code>list2 = list1</code> makes an alias, not a copy; use <code>list1[:]</code>, <code>list(list1)</code> or <code>list1.copy()</code>.</li><li>A one-item tuple needs a comma: <code>(5,)</code>.</li></ul>
+<h2 id="common-mistakes-in-the-exam">Common mistakes in the exam</h2>
+<ul><li>Writing <code>if x = 5:</code> instead of <code>if x == 5:</code> (assignment is not comparison).</li><li>Forgetting that <code>input()</code> returns a string, then writing <code>age + 1</code> without <code>int()</code>.</li><li>Thinking <code>range(1, 10)</code> includes 10.</li><li>Writing <code>x = L.sort()</code> and then printing x (it is None).</li><li>Expecting <code>s.upper()</code> to change <code>s</code> itself; strings are immutable, so write <code>s = s.upper()</code>.</li><li>Confusing <code>append([50, 60])</code> (one nested item) with <code>extend([50, 60])</code> (two items).</li><li>Writing <code>(5)</code> for a single-item tuple.</li><li>Calling <code>d[&#x27;key&#x27;]</code> for a key that may be missing (use <code>get()</code> or check with <code>in</code>).</li><li>Saying <code>int(7.9)</code> is 8; int() cuts off the decimal part, giving 7.</li><li>Saying <code>-7 // 2</code> is −3; floor division rounds down to −4.</li><li>Forgetting that membership <code>in</code> on a dictionary checks keys, not values.</li><li>Assuming <code>list2 = list1</code> makes a copy.</li><li>Mixing up <code>is</code> (same object) with <code>==</code> (equal values).</li></ul>
+<h2 id="exercise-solutions">Exercise solutions</h2>
+<p>These are the important questions from the end-of-chapter exercises of NCERT Class XI Computer Science, Chapters 5, 6, 8, 9 and 10, plus programming problems from the same chapters. Every output below was produced by running the code in Python 3.13.</p>
+<p><strong>Q1. (Ch 5, Q1) Which of the following identifier names are invalid and why? <code>Serial_no.</code>, <code>1st_Room</code>, <code>Hundred$</code>, <code>Total Marks</code>, <code>Total_Marks</code>, <code>total-Marks</code>, <code>_Percentage</code>, <code>True</code></strong></p>
+<div class="table"><table><thead><tr><th>Identifier</th><th>Valid?</th><th>Reason</th></tr></thead><tbody><tr><td><code>Serial_no.</code></td><td>Invalid</td><td>contains the special symbol <code>.</code></td></tr><tr><td><code>1st_Room</code></td><td>Invalid</td><td>begins with a digit</td></tr><tr><td><code>Hundred$</code></td><td>Invalid</td><td>contains <code>$</code></td></tr><tr><td><code>Total Marks</code></td><td>Invalid</td><td>contains a space</td></tr><tr><td><code>Total_Marks</code></td><td>Valid</td><td>letters and underscore</td></tr><tr><td><code>total-Marks</code></td><td>Invalid</td><td><code>-</code> is an operator</td></tr><tr><td><code>_Percentage</code></td><td>Valid</td><td>may begin with an underscore</td></tr><tr><td><code>True</code></td><td>Invalid</td><td>it is a keyword</td></tr></tbody></table></div>
+<p>(Some copies print the second name as <code>lst_Room</code>, beginning with the letter l; that version is valid.)</p>
+<p><strong>Q2. (Ch 5, Q4) Add a pair of parentheses to each expression so that it evaluates to True: (a) <code>0 == 1 == 2</code> (b) <code>2 + 3 == 4 + 5 == 7</code> (c) <code>1 &lt; -1 == 3 &gt; 4</code></strong></p>
+<p>Without brackets all three are False (chained comparisons). With brackets:</p>
+<ul><li>(a) <code>0 == (1 == 2)</code> → <code>1 == 2</code> is False, and <code>0 == False</code> is True.</li><li>(b) <code>2 + (3 == 4) + 5 == 7</code> → <code>(3 == 4)</code> is False, i.e. 0, so <code>2 + 0 + 5 == 7</code> is True.</li><li>(c) <code>(1 &lt; -1) == (3 &gt; 4)</code> → False == False is True.</li></ul>
+<pre><code>print(0 == (1 == 2), 2 + (3 == 4) + 5 == 7, (1 &lt; -1) == (3 &gt; 4))</code></pre>
+<p>Output:</p>
+<pre><code>True True True</code></pre>
+<p><strong>Q3. (Ch 5, Q5) Write the output:</strong></p>
+<p>(a) <code>num1 = 4; num2 = num1 + 1; num1 = 2; print(num1, num2)</code> → <strong><code>2 5</code></strong>. num2 was calculated when num1 was 4; changing num1 later does not change num2.</p>
+<p>(b) <code>num1, num2 = 2, 6; num1, num2 = num2, num1 + 2; print(num1, num2)</code> → <strong><code>6 4</code></strong>. The right side <code>(6, 2 + 2)</code> is evaluated first with the old values.</p>
+<p>(c) <code>num1, num2 = 2, 3; num3, num2 = num1, num3 + 1; print(num1, num2, num3)</code> → <strong>error</strong>: <code>NameError: name &#x27;num3&#x27; is not defined</code>, because the right side uses num3 before it has been given any value.</p>
+<p><strong>Q4. (Ch 5, Q7) Given num1 = 4, num2 = 3, num3 = 2 (reset before each part), give the output:</strong></p>
+<div class="table"><table><thead><tr><th>Part</th><th>Code</th><th>Output</th><th>Reason</th></tr></thead><tbody><tr><td>a</td><td><code>num1 += num2 + num3; print(num1)</code></td><td><code>9</code></td><td>4 + 5</td></tr><tr><td>b</td><td><code>num1 = num1 ** (num2 + num3); print(num1)</code></td><td><code>1024</code></td><td>4⁵</td></tr><tr><td>c</td><td><code>num1 *= num2 + num3</code></td><td>nothing printed; num1 becomes <code>20</code></td><td>4 × 5</td></tr><tr><td>d</td><td><code>num1 = &#x27;5&#x27; + &#x27;5&#x27;; print(num1)</code></td><td><code>55</code></td><td>string concatenation</td></tr><tr><td>e</td><td><code>print(4.00 / (2.0 + 2.0))</code></td><td><code>1.0</code></td><td>float division</td></tr><tr><td>f</td><td><code>num1 = 2 + 9 * ((3 * 12) - 8) / 10; print(num1)</code></td><td><code>27.2</code></td><td>see 1.6.1</td></tr><tr><td>g</td><td><code>num1 = 24 // 4 // 2; print(num1)</code></td><td><code>3</code></td><td>(24 // 4) // 2 = 6 // 2</td></tr><tr><td>h</td><td><code>num1 = float(10); print(num1)</code></td><td><code>10.0</code></td><td></td></tr><tr><td>i</td><td><code>num1 = int(&#x27;3.14&#x27;); print(num1)</code></td><td><code>ValueError: invalid literal for int() with base 10: &#x27;3.14&#x27;</code></td><td>not a whole-number string</td></tr><tr><td>j</td><td><code>print(&#x27;Bye&#x27; == &#x27;BYE&#x27;)</code></td><td><code>False</code></td><td>case-sensitive</td></tr><tr><td>k</td><td><code>print(10 != 9 and 20 &gt;= 20)</code></td><td><code>True</code></td><td>True and True</td></tr><tr><td>l</td><td><code>print(10 + 6 * 2 ** 2 != 9 // 4 - 3 and 29 &gt;= 29 / 9)</code></td><td><code>True</code></td><td>34 != −1 is True; 29 &gt;= 3.22 is True</td></tr><tr><td>m</td><td><code>print(5 &lt; 10 + 10 &lt; 50 and 29 &lt;= 29)</code></td><td><code>True</code></td><td>the chain 5 &lt; 20 &lt; 50 is True, and 29 &lt;= 29 is True</td></tr><tr><td>n</td><td><code>print((0 &lt; 6) or (not (10 == 6) and (10 &lt; 0)))</code></td><td><code>True</code></td><td>first operand is True, so <code>or</code> short-circuits</td></tr></tbody></table></div>
+<p>(For part l the printed book has spacing errors; the intended expression is shown.)</p>
+<p><strong>Q5. (Ch 5, Q8) Categorise the errors: (a) <code>25 / 0</code> (b) <code>num1 = 25; num2 = 0; num1 / num2</code></strong></p>
+<p>Both are <strong>runtime errors</strong>: the syntax is fine, but dividing by zero fails while the program runs, raising <code>ZeroDivisionError: division by zero</code>.</p>
+<p><strong>Q6. (Ch 5, Q6) Name the most suitable data type:</strong> number of months in a year: <code>int</code>; whether a person is a resident of Delhi: <code>bool</code>; mobile number: <code>str</code> (it is not used for arithmetic and may start with + or 0); pocket money: <code>float</code>; volume of a sphere: <code>float</code>; perimeter of a square: <code>float</code> (or <code>int</code> if sides are whole numbers); name of a student: <code>str</code>; address of a student: <code>str</code>.</p>
+<p><strong>Q7. (Ch 5, Q9) A dartboard of radius 10 units is centred at (0, 0). Write a Python expression that is True if a dart at (x, y) hits the board, and evaluate it for (0, 0), (10, 10), (6, 6), (7, 8).</strong></p>
+<p>The dart hits if its distance from the centre is at most 10: <code>x**2 + y**2 &lt;= 10**2</code>.</p>
+<pre><code>for x, y in [(0, 0), (10, 10), (6, 6), (7, 8)]:
+    print((x, y), x**2 + y**2 &lt;= 100)</code></pre>
+<p>Output:</p>
+<pre><code>(0, 0) True
+(10, 10) False
+(6, 6) True
+(7, 8) False</code></pre>
+<p>(7, 8): 49 + 64 = 113 &gt; 100, so it misses.</p>
+<p><strong>Q8. (Ch 5, Q12) Three persons A, B and C can finish a job alone in x, y and z days. Write a program to find the days needed if they work together: x·y·z / (x·y + y·z + x·z).</strong></p>
+<pre><code>x = float(input(&quot;Days A alone: &quot;))
+y = float(input(&quot;Days B alone: &quot;))
+z = float(input(&quot;Days C alone: &quot;))
+days = (x * y * z) / (x * y + y * z + x * z)
+print(&quot;Working together they need&quot;, round(days, 2), &quot;days&quot;)</code></pre>
+<p>Sample run:</p>
+<pre><code>Days A alone: 3
+Days B alone: 6
+Days C alone: 9
+Working together they need 1.64 days</code></pre>
+<p><strong>Q9. (Ch 5, Q15) Swap two numbers without using a third variable.</strong></p>
+<pre><code>a = int(input(&quot;Enter a: &quot;))
+b = int(input(&quot;Enter b: &quot;))
+a = a + b      # a now holds the sum
+b = a - b      # sum - old b = old a
+a = a - b      # sum - old a = old b
+print(&quot;After swapping: a =&quot;, a, &quot;b =&quot;, b)</code></pre>
+<p>Sample run:</p>
+<pre><code>Enter a: 15
+Enter b: 40
+After swapping: a = 40 b = 15</code></pre>
+<p>In Python the simplest way is <code>a, b = b, a</code>.</p>
+<p><strong>Q10. (Ch 5, Q21) Find the height reached by a ladder of length L leaning at angle A with the ground (height = L × sin A) for 16 ft at 75°, 20 ft at 0°, 24 ft at 45° and 24 ft at 80°.</strong></p>
+<pre><code>import math
+for length, angle in [(16, 75), (20, 0), (24, 45), (24, 80)]:
+    height = length * math.sin(math.radians(angle))   # sin() needs radians
+    print(&quot;Ladder&quot;, length, &quot;ft at&quot;, angle, &quot;degrees reaches&quot;, round(height, 2), &quot;ft&quot;)</code></pre>
+<p>Output:</p>
+<pre><code>Ladder 16 ft at 75 degrees reaches 15.45 ft
+Ladder 20 ft at 0 degrees reaches 0.0 ft
+Ladder 24 ft at 45 degrees reaches 16.97 ft
+Ladder 24 ft at 80 degrees reaches 23.64 ft</code></pre>
+<p><strong>Q11. (Ch 6, Q1) What is the difference between else and elif?</strong></p>
+<p><code>else</code> has no condition; it runs only when every condition above it is false, and there can be at most one <code>else</code>, at the end. <code>elif</code> has its own condition, is checked only if the earlier conditions were false, and there can be any number of <code>elif</code> parts. Example: <code>if m &gt;= 90: g = &#x27;A&#x27;</code> / <code>elif m &gt;= 75: g = &#x27;B&#x27;</code> / <code>else: g = &#x27;C&#x27;</code>.</p>
+<p><strong>Q12. (Ch 6, Q3) Differentiate between break and continue with examples.</strong></p>
+<p><code>break</code> ends the whole loop at once; <code>continue</code> abandons only the current pass and moves to the next. For <code>i</code> in <code>range(1, 6)</code>, using <code>if i == 3: break</code> before <code>print(i)</code> prints <code>1 2</code>, while <code>if i == 3: continue</code> prints <code>1 2 4 5</code>.</p>
+<p><strong>Q13. (Ch 6, Q4) What is an infinite loop? Give an example.</strong></p>
+<p>A loop whose condition never becomes false, so it runs forever (until stopped with Ctrl+C). Example: <code>n = 1</code> then <code>while n &gt; 0: print(n)</code>; n is never changed, so <code>n &gt; 0</code> stays True. <code>while True:</code> without a <code>break</code> is also infinite.</p>
+<p><strong>Q14. (Ch 6, Q5) Find the output of the program segments.</strong></p>
+<p>(i)</p>
+<pre><code>a = 110
+while a &gt; 100:
+    print(a)
+    a -= 2</code></pre>
+<p>Output: <code>110 108 106 104 102</code>, each on a new line (102 − 2 = 100 fails the test).</p>
+<p>(ii) <code>for i in range(20, 30, 2): print(i)</code> → <code>20 22 24 26 28</code> on separate lines.</p>
+<p>(iii) <code>country = &#x27;INDIA&#x27;</code> / <code>for i in country: print(i)</code> → <code>I N D I A</code>, one letter per line.</p>
+<p>(iv)</p>
+<pre><code>i = 0; sum = 0
+while i &lt; 9:
+    if i % 4 == 0:
+        sum = sum + i
+    i = i + 2
+print(sum)</code></pre>
+<p>i takes 0, 2, 4, 6, 8; of these 0, 4 and 8 are divisible by 4, so the output is <strong>12</strong>.</p>
+<p>(v)</p>
+<pre><code>for x in range(1, 4):
+    for y in range(2, 5):
+        if x * y &gt; 10:
+            break
+        print(x * y)</code></pre>
+<p>Output (one per line): <code>2 3 4 4 6 8 6 9</code>. For x = 3, y = 4 gives 12 &gt; 10, so the inner loop breaks.</p>
+<p>(vi)</p>
+<pre><code>var = 7
+while var &gt; 0:
+    print(&#x27;Current variable value: &#x27;, var)
+    var = var - 1
+    if var == 3:
+        break
+    else:
+        if var == 6:
+            var = var - 1
+            continue
+        print(&quot;Good bye!&quot;)</code></pre>
+<p>Output:</p>
+<pre><code>Current variable value:  7
+Current variable value:  5
+Good bye!
+Current variable value:  4</code></pre>
+<p>Trace: 7 printed, var becomes 6, then 5 and <code>continue</code>; 5 printed, var becomes 4, &quot;Good bye!&quot;; 4 printed, var becomes 3, <code>break</code>.</p>
+<p><strong>Q15. (Ch 6, Programming exercise 4) Check whether a year is a leap year.</strong></p>
+<p>A year is a leap year if it is divisible by 4 but not by 100, or if it is divisible by 400.</p>
+<pre><code>year = int(input(&quot;Enter a year: &quot;))
+if (year % 4 == 0 and year % 100 != 0) or (year % 400 == 0):
+    print(year, &quot;is a leap year&quot;)
+else:
+    print(year, &quot;is not a leap year&quot;)</code></pre>
+<p>Runs with 2024, 1900 and 2000:</p>
+<pre><code>Enter a year: 2024
+2024 is a leap year
+Enter a year: 1900
+1900 is not a leap year
+Enter a year: 2000
+2000 is a leap year</code></pre>
+<p><strong>Q16. (Ch 6, Programming exercise 5) Generate the sequence −5, 10, −15, 20, −25, ... up to n terms.</strong></p>
+<pre><code>n = int(input(&quot;How many terms? &quot;))
+for i in range(1, n + 1):
+    term = 5 * i
+    if i % 2 == 1:          # odd position -&gt; negative
+        term = -term
+    print(term, end=&#x27; &#x27;)
+print()</code></pre>
+<p>Sample run:</p>
+<pre><code>How many terms? 6
+-5 10 -15 20 -25 30 </code></pre>
+<p><strong>Q17. (Ch 6, Programming exercises 7 and 8) Find the sum of the digits of an integer and check whether it is a palindrome.</strong></p>
+<pre><code>num = int(input(&quot;Enter a positive integer: &quot;))
+temp = num
+total = 0
+reverse = 0
+while temp &gt; 0:
+    digit = temp % 10          # last digit
+    total = total + digit
+    reverse = reverse * 10 + digit
+    temp = temp // 10          # drop the last digit
+print(&quot;Sum of digits =&quot;, total)
+if reverse == num:
+    print(num, &quot;is a palindrome&quot;)
+else:
+    print(num, &quot;is not a palindrome&quot;)</code></pre>
+<p>Two runs:</p>
+<pre><code>Enter a positive integer: 12321
+Sum of digits = 9
+12321 is a palindrome
+Enter a positive integer: 4072
+Sum of digits = 13
+4072 is not a palindrome</code></pre>
+<p><strong>Q18. (Ch 8, Q1) Given <code>mySubject = &quot;Computer Science&quot;</code>, find the output.</strong></p>
+<div class="table"><table><thead><tr><th>Statement</th><th>Output</th></tr></thead><tbody><tr><td><code>print(mySubject[0:len(mySubject)])</code></td><td><code>Computer Science</code></td></tr><tr><td><code>print(mySubject[-7:-1])</code></td><td><code>Scienc</code></td></tr><tr><td><code>print(mySubject[::2])</code></td><td><code>Cmue cec</code></td></tr><tr><td><code>print(mySubject[len(mySubject)-1])</code></td><td><code>e</code></td></tr><tr><td><code>print(2*mySubject)</code></td><td><code>Computer ScienceComputer Science</code></td></tr><tr><td><code>print(mySubject[::-2])</code></td><td><code>eniSrtpo</code></td></tr><tr><td><code>print(mySubject[:3] + mySubject[3:])</code></td><td><code>Computer Science</code></td></tr><tr><td><code>print(mySubject.swapcase())</code></td><td><code>cOMPUTER sCIENCE</code></td></tr><tr><td><code>print(mySubject.startswith(&#x27;Comp&#x27;))</code></td><td><code>True</code></td></tr><tr><td><code>print(mySubject.isalpha())</code></td><td><code>False</code> (the space is not a letter)</td></tr></tbody></table></div>
+<p><strong>Q19. (Ch 8, Q2) Given <code>myAddress = &quot;WZ-1,New Ganga Nagar,New Delhi&quot;</code>, find the output.</strong></p>
+<div class="table"><table><thead><tr><th>Statement</th><th>Output</th></tr></thead><tbody><tr><td><code>print(myAddress.lower())</code></td><td><code>wz-1,new ganga nagar,new delhi</code></td></tr><tr><td><code>print(myAddress.upper())</code></td><td><code>WZ-1,NEW GANGA NAGAR,NEW DELHI</code></td></tr><tr><td><code>print(myAddress.count(&#x27;New&#x27;))</code></td><td><code>2</code></td></tr><tr><td><code>print(myAddress.find(&#x27;New&#x27;))</code></td><td><code>5</code></td></tr><tr><td><code>print(myAddress.rfind(&#x27;New&#x27;))</code></td><td><code>21</code></td></tr><tr><td><code>print(myAddress.split(&#x27;,&#x27;))</code></td><td><code>[&#x27;WZ-1&#x27;, &#x27;New Ganga Nagar&#x27;, &#x27;New Delhi&#x27;]</code></td></tr><tr><td><code>print(myAddress.split(&#x27; &#x27;))</code></td><td><code>[&#x27;WZ-1,New&#x27;, &#x27;Ganga&#x27;, &#x27;Nagar,New&#x27;, &#x27;Delhi&#x27;]</code></td></tr><tr><td><code>print(myAddress.replace(&#x27;New&#x27;,&#x27;Old&#x27;))</code></td><td><code>WZ-1,Old Ganga Nagar,Old Delhi</code></td></tr><tr><td><code>print(myAddress.partition(&#x27;,&#x27;))</code></td><td><code>(&#x27;WZ-1&#x27;, &#x27;,&#x27;, &#x27;New Ganga Nagar,New Delhi&#x27;)</code></td></tr><tr><td><code>print(myAddress.index(&#x27;Agra&#x27;))</code></td><td><code>ValueError: substring not found</code></td></tr></tbody></table></div>
+<p><strong>Q20. (Ch 8, Programming problem 1) Read a line of text and count the total characters, alphabets, digits, special symbols and words.</strong></p>
+<pre><code>text = input(&quot;Enter a line of text: &quot;)
+alphabets = digits = special = 0
+for ch in text:
+    if ch.isalpha():
+        alphabets += 1
+    elif ch.isdigit():
+        digits += 1
+    elif ch != &#x27; &#x27;:
+        special += 1          # not a letter, digit or space
+words = len(text.split())
+print(&quot;Total characters :&quot;, len(text))
+print(&quot;Alphabets        :&quot;, alphabets)
+print(&quot;Digits           :&quot;, digits)
+print(&quot;Special symbols  :&quot;, special)
+print(&quot;Words            :&quot;, words)</code></pre>
+<p>Sample run:</p>
+<pre><code>Enter a line of text: Class 12-A has 40 students!
+Total characters : 27
+Alphabets        : 17
+Digits           : 4
+Special symbols  : 2
+Words            : 5</code></pre>
+<p><strong>Q21. (Ch 8, Programming problem 3) Write <code>deleteChar()</code> that takes a string and a character and returns the string with every occurrence of that character removed.</strong></p>
+<pre><code>def deleteChar(text, ch):
+    result = &#x27;&#x27;
+    for c in text:
+        if c != ch:
+            result = result + c   # keep every other character
+    return result
+
+s = input(&quot;Enter a string: &quot;)
+c = input(&quot;Character to delete: &quot;)
+print(&quot;New string:&quot;, deleteChar(s, c))</code></pre>
+<p>Sample run:</p>
+<pre><code>Enter a string: banana bread
+Character to delete: a
+New string: bnn bred</code></pre>
+<p><strong>Q22. (Ch 8, Programming problem 5) Write a function that replaces each blank in a sentence with a hyphen.</strong></p>
+<pre><code>def addHyphen(sentence):
+    new = &#x27;&#x27;
+    for ch in sentence:
+        if ch == &#x27; &#x27;:
+            new += &#x27;-&#x27;
+        else:
+            new += ch
+    return new
+
+print(addHyphen(&quot;Python is easy to learn&quot;))
+print(&quot;Python is easy to learn&quot;.replace(&#x27; &#x27;, &#x27;-&#x27;))   # same job with a method</code></pre>
+<p>Output:</p>
+<pre><code>Python-is-easy-to-learn
+Python-is-easy-to-learn</code></pre>
+<p><strong>Q23. (Ch 9, Q1) Write the output.</strong></p>
+<ul><li>(i) <code>list1 = [12,32,65,26,80,10]; list1.sort(); print(list1)</code> → <code>[10, 12, 26, 32, 65, 80]</code></li><li>(ii) <code>list1 = [12,32,65,26,80,10]; sorted(list1); print(list1)</code> → <code>[12, 32, 65, 26, 80, 10]</code>. sorted() returned a new list that was thrown away, so list1 is unchanged.</li><li>(iii) <code>list1 = [1,2,3,4,5,6,7,8,9,10]</code>: <code>list1[::-2]</code> → <code>[10, 8, 6, 4, 2]</code>; <code>list1[:3] + list1[3:]</code> → <code>[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]</code></li><li>(iv) <code>list1 = [1,2,3,4,5]; list1[len(list1)-1]</code> → <code>5</code></li></ul>
+<p><strong>Q24. (Ch 9, Q2 and Q5) Starting with <code>myList = [10,20,30,40]</code>, give the list after (i) <code>myList.append([50,60])</code> (ii) <code>myList.extend([80,90])</code>. Explain the difference between append() and extend().</strong></p>
+<ul><li>(i) <code>[10, 20, 30, 40, [50, 60]]</code></li><li>(ii) (applied after i) <code>[10, 20, 30, 40, [50, 60], 80, 90]</code></li></ul>
+<p><code>append()</code> adds its argument as <strong>one</strong> element, so a list becomes a nested list and the length grows by 1. <code>extend()</code> takes a sequence and adds <strong>each</strong> of its elements separately, so the length grows by the length of that sequence.</p>
+<p><strong>Q25. (Ch 9, Q3 and Q4) Outputs with <code>myList = [1,2,3,4,5,6,7,8,9,10]</code> (fresh each time).</strong></p>
+<pre><code>for i in range(0, len(myList)):
+    if i % 2 == 0:
+        print(myList[i])</code></pre>
+<p>prints the items at even indices: <code>1 3 5 7 9</code>, one per line.</p>
+<ul><li><code>del myList[3:]</code> → <code>[1, 2, 3]</code></li><li><code>del myList[:5]</code> → <code>[6, 7, 8, 9, 10]</code></li><li><code>del myList[::2]</code> → <code>[2, 4, 6, 8, 10]</code> (items at indices 0, 2, 4, 6, 8 are deleted)</li></ul>
+<p>*<em>Q26. (Ch 9, Q6) With `list1 = [6,7,8,9]`, what is the difference between `list1 </em> 2<code>, </code>list1 <em>= 2` and `list1 = list1 </em> 2`?**</p>
+<ul><li><code>list1 * 2</code> creates a new list <code>[6, 7, 8, 9, 6, 7, 8, 9]</code> but does not store it; list1 is unchanged.</li><li><code>list1 *= 2</code> changes <strong>the same list object</strong> in place; list1 becomes <code>[6, 7, 8, 9, 6, 7, 8, 9]</code> and its id() stays the same, so any other name for that list also sees the change.</li><li><code>list1 = list1 * 2</code> builds a <strong>new</strong> list and makes list1 refer to it; the value is the same, but the id() changes and another name still pointing at the old list sees <code>[6, 7, 8, 9]</code>.</li></ul>
+<pre><code>list1 = [6, 7, 8, 9]; a = list1
+list1 *= 2
+print(list1, a, a is list1)
+list1 = [6, 7, 8, 9]; a = list1
+list1 = list1 * 2
+print(list1, a, a is list1)</code></pre>
+<p>Output:</p>
+<pre><code>[6, 7, 8, 9, 6, 7, 8, 9] [6, 7, 8, 9, 6, 7, 8, 9] True
+[6, 7, 8, 9, 6, 7, 8, 9] [6, 7, 8, 9] False</code></pre>
+<p><strong>Q27. (Ch 9, Q7) <code>stRecord = [&#x27;Raman&#x27;, &#x27;A-36&#x27;, [56, 98, 99, 72, 69], 78.8]</code>. Write statements to get (a) the percentage (b) marks in the fifth subject (c) maximum marks (d) roll number (e) change the name to &#x27;Raghav&#x27;.</strong></p>
+<ul><li>(a) <code>stRecord[3]</code> → <code>78.8</code></li><li>(b) <code>stRecord[2][4]</code> → <code>69</code></li><li>(c) <code>max(stRecord[2])</code> → <code>99</code></li><li>(d) <code>stRecord[1]</code> → <code>&#x27;A-36&#x27;</code></li><li>(e) <code>stRecord[0] = &#x27;Raghav&#x27;</code> → <code>[&#x27;Raghav&#x27;, &#x27;A-36&#x27;, [56, 98, 99, 72, 69], 78.8]</code></li></ul>
+<p><strong>Q28. (Ch 9, Programming problems 3, 4 and 6) Find the largest and second largest element of a list, and remove duplicates.</strong></p>
+<pre><code>nums = eval(input(&quot;Enter a list of numbers: &quot;))
+largest = second = None
+for n in nums:
+    if largest is None or n &gt; largest:
+        second = largest        # old largest moves down
+        largest = n
+    elif n != largest and (second is None or n &gt; second):
+        second = n
+print(&quot;Largest:&quot;, largest)
+print(&quot;Second largest:&quot;, second)
+
+data = [3, 5, 3, 8, 5, 1, 8, 9]
+unique = []
+for x in data:
+    if x not in unique:         # keep the first occurrence only
+        unique.append(x)
+print(&quot;Without duplicates:&quot;, unique)</code></pre>
+<p>Sample run:</p>
+<pre><code>Enter a list of numbers: [45, 12, 89, 67, 89, 30]
+Largest: 89
+Second largest: 67
+Without duplicates: [3, 5, 8, 1, 9]</code></pre>
+<p>(<code>eval()</code> turns the typed text <code>[45, 12, ...]</code> into a real list.)</p>
+<p><strong>Q29. (Ch 10, Q1 and Q2) Find the output.</strong> <code>tuple1 = (23,1,45,67,45,9,55,45)</code>, <code>tuple2 = (100,200)</code> and the dictionary <code>stateCapital = {&quot;AndhraPradesh&quot;:&quot;Hyderabad&quot;, &quot;Bihar&quot;:&quot;Patna&quot;, &quot;Maharashtra&quot;:&quot;Mumbai&quot;, &quot;Rajasthan&quot;:&quot;Jaipur&quot;}</code>.</p>
+<div class="table"><table><thead><tr><th>Statement</th><th>Output</th></tr></thead><tbody><tr><td><code>print(tuple1.index(45))</code></td><td><code>2</code></td></tr><tr><td><code>print(tuple1.count(45))</code></td><td><code>3</code></td></tr><tr><td><code>print(tuple1 + tuple2)</code></td><td><code>(23, 1, 45, 67, 45, 9, 55, 45, 100, 200)</code></td></tr><tr><td><code>print(len(tuple2))</code></td><td><code>2</code></td></tr><tr><td><code>print(max(tuple1))</code>, <code>print(min(tuple1))</code></td><td><code>67</code>, <code>1</code></td></tr><tr><td><code>print(sum(tuple2))</code></td><td><code>300</code></td></tr><tr><td><code>print(sorted(tuple1))</code></td><td><code>[1, 9, 23, 45, 45, 45, 55, 67]</code></td></tr><tr><td><code>print(tuple1)</code></td><td><code>(23, 1, 45, 67, 45, 9, 55, 45)</code> (unchanged)</td></tr><tr><td><code>print(stateCapital.get(&quot;Bihar&quot;))</code></td><td><code>Patna</code></td></tr><tr><td><code>print(stateCapital.keys())</code></td><td><code>dict_keys([&#x27;AndhraPradesh&#x27;, &#x27;Bihar&#x27;, &#x27;Maharashtra&#x27;, &#x27;Rajasthan&#x27;])</code></td></tr><tr><td><code>print(stateCapital.values())</code></td><td><code>dict_values([&#x27;Hyderabad&#x27;, &#x27;Patna&#x27;, &#x27;Mumbai&#x27;, &#x27;Jaipur&#x27;])</code></td></tr><tr><td><code>print(stateCapital.items())</code></td><td><code>dict_items([(&#x27;AndhraPradesh&#x27;, &#x27;Hyderabad&#x27;), (&#x27;Bihar&#x27;, &#x27;Patna&#x27;), (&#x27;Maharashtra&#x27;, &#x27;Mumbai&#x27;), (&#x27;Rajasthan&#x27;, &#x27;Jaipur&#x27;)])</code></td></tr><tr><td><code>print(len(stateCapital))</code></td><td><code>4</code></td></tr><tr><td><code>print(&quot;Maharashtra&quot; in stateCapital)</code></td><td><code>True</code></td></tr><tr><td><code>print(stateCapital.get(&quot;Assam&quot;))</code></td><td><code>None</code></td></tr><tr><td><code>del stateCapital[&quot;Rajasthan&quot;]; print(stateCapital)</code></td><td><code>{&#x27;AndhraPradesh&#x27;: &#x27;Hyderabad&#x27;, &#x27;Bihar&#x27;: &#x27;Patna&#x27;, &#x27;Maharashtra&#x27;: &#x27;Mumbai&#x27;}</code></td></tr></tbody></table></div>
+<p><strong>Q30. (Ch 10, Q3, Q5, Q7 and Q8) Short answers on tuples.</strong></p>
+<ul><li><strong>Why are lists and tuples called ordered?</strong> Their items keep the position in which they were stored, and each position has a fixed index. <code>(1, 2) == (2, 1)</code> is False because order matters, and <code>t[0]</code> always gives the same item.</li><li><strong>Advantages of tuples over lists:</strong> they cannot be changed by mistake, so they are safe for fixed data; they use less memory and are slightly faster to process; a tuple of immutable items can be a dictionary key, a list never can.</li><li><strong>Prove that a variable is rebuilt when an immutable type is changed:</strong> run <code>t = (5, 6)</code>, print <code>id(t)</code>, then <code>t = t + (7,)</code> and print <code>id(t)</code> again; the ids differ (on one run they were 139995299708352 and then 139995299702528), showing that a new tuple was created and t now refers to it.</li><li><strong>Statement 1: <code>tuple1 = (5)</code>, statement 2: <code>len(tuple1)</code> gives a TypeError. Why?</strong> Without a comma, <code>(5)</code> is just the integer 5 in brackets, so tuple1 is an int, and <code>len()</code> cannot be applied to an int: <code>TypeError: object of type &#x27;int&#x27; has no len()</code>. Correct it with a trailing comma: <code>tuple1 = (5,)</code>, after which <code>len(tuple1)</code> is 1.</li></ul>
+<h2 id="think-deeper-short-and-long-answers">Think deeper: short and long answers</h2>
+<h3 id="short-answer-questions-3-marks-each">Short answer questions (3 marks each)</h3>
+<p><strong>Q1.</strong> Predict the output and explain the role of identity: <code>a = [1, 2, 3]</code>, <code>b = a</code>, <code>b += [4]</code>, <code>c = a + [5]</code>, then <code>print(a, b, c, a is b, a is c)</code>.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t"><code>b = a</code> does not copy the list; a and b are two names for one list object.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t"><code>b += [4]</code> extends that same list in place, so through either name the list is now [1, 2, 3, 4].</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t"><code>c = a + [5]</code> uses the + operator, which always builds a brand-new list [1, 2, 3, 4, 5]; a is untouched.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t"><code>a is b</code> compares identity, giving True; <code>a is c</code> gives False because c is a different object.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>The output is <code>[1, 2, 3, 4] [1, 2, 3, 4] [1, 2, 3, 4, 5] True False</code>. Assigning b = a only creates a second name (an alias) for the same list. Since lists are mutable, the augmented assignment b += [4] changes that one object in place, so the change is visible through a as well. The expression a + [5], however, creates a new list object and stores it in c. The <code>is</code> operator checks whether two names refer to the same object, so a is b is True while a is c is False even though their contents are related.</p></div></div>
+<p><strong>Q2.</strong> A student wants to capitalise the first letter of <code>s = &quot;python&quot;</code> and writes <code>s[0] = &#x27;P&#x27;</code>. Explain what happens, why, and give two correct ways to get &quot;Python&quot;.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">Strings are immutable: once created, their characters cannot be replaced in place.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">So item assignment on a string fails at runtime with TypeError: &#x27;str&#x27; object does not support item assignment.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">Fix 1: build a new string with concatenation and slicing, <code>s = &#x27;P&#x27; + s[1:]</code>.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">Fix 2: use a method that returns a new string, <code>s = s.capitalize()</code> (or <code>s.title()</code>), and store the result back in s.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>The statement raises a runtime error, <code>TypeError: &#x27;str&#x27; object does not support item assignment</code>, because str is an immutable type and no character of an existing string object can be changed. To obtain &quot;Python&quot; a new string must be made and the name s rebound to it. One way is <code>s = &#x27;P&#x27; + s[1:]</code>, which joins &#x27;P&#x27; with the slice &#x27;ython&#x27;. Another is <code>s = s.capitalize()</code>; string methods never change the original, they return a new string, so the result must be assigned back. After either fix, id(s) is different from before.</p></div></div>
+<h3 id="long-answer-question-5-marks">Long answer question (5 marks)</h3>
+<p><strong>Q3.</strong> Write a program that inputs the names and marks of n students into a dictionary (name as key), then displays the students who scored above 75, the topper with marks, the names in alphabetical order and the class average. Explain which dictionary features your program uses.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">Read n, then loop n times; read each name and marks and store them with <code>result[name] = marks</code>, which adds a new key-value pair.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">Traverse with <code>for name, marks in result.items():</code> and print those with marks above 75.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">Find the topper by looping over the keys, remembering the largest value seen and its key.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">Use sorted(result) for names in alphabetical order, since sorting a dictionary sorts its keys.</span></li><li class="sv-step"><span class="sv-n">5</span><span class="sv-t">Average = sum(result.values()) / len(result), rounded to 2 decimal places.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>Program: <code>n = int(input(&quot;Number of students: &quot;))</code>, <code>result = {}</code>, then <code>for i in range(n):</code> read <code>name = input(&quot;Name: &quot;)</code> and <code>marks = float(input(&quot;Marks: &quot;))</code> and store <code>result[name] = marks</code>. Next, <code>for name, marks in result.items(): if marks &gt; 75: print(name, marks)</code>. For the topper set <code>topper = &#x27;&#x27;</code> and <code>best = -1</code>, then <code>for name in result: if result[name] &gt; best: best = result[name]; topper = name</code>, and print both. Finally print <code>sorted(result)</code> and <code>round(sum(result.values()) / len(result), 2)</code>.</p><p>With the input Asha 82, Ravi 67, Meena 91 and Tarun 76, the program printed Asha 82.0, Meena 91.0 and Tarun 76.0 as scoring above 75, then &quot;Topper: Meena 91.0&quot;, then the names [&#x27;Asha&#x27;, &#x27;Meena&#x27;, &#x27;Ravi&#x27;, &#x27;Tarun&#x27;] and the class average 79.0. Marks are floats because they were converted with float().</p><p>Dictionary features used: an empty dictionary is created with {}; assigning to a new key adds an item; items() gives (key, value) pairs that can be unpacked in the for loop; looping over a dictionary directly gives its keys; values() gives the marks for sum(); len() counts the pairs; sorted() on a dictionary returns a list of its keys in order. Names act as keys, so they must be unique; a repeated name would overwrite the earlier marks, which is a limitation worth noting.</p></div></div>
+<h2 id="practice-questions">Practice questions</h2>
+<ol><li>(1 mark) Which of these is not a valid identifier: <code>_total</code>, <code>2ndTerm</code>, <code>total_2</code>, <code>Total</code>?</li><li>(1 mark) What is the output of <code>print(2 ** 3 ** 2)</code>?</li><li>(1 mark) What is the type of <code>(5,)</code> and of <code>(5)</code>?</li><li>(2 marks) Find the output: <code>s = &#x27;Board Exam&#x27;</code> then <code>print(s[-4:], s[::3])</code>.</li><li>(2 marks) Differentiate between <code>pop()</code> and <code>remove()</code> of a list, with an example.</li><li>(2 marks) Find the output: <code>d = {&#x27;x&#x27;: 1}</code>, <code>d.setdefault(&#x27;y&#x27;, 2)</code>, <code>d.setdefault(&#x27;x&#x27;, 9)</code>, <code>d.update({&#x27;x&#x27;: 5})</code>, <code>print(d)</code>.</li><li>(3 marks) Find the output: <code>x = &#x27;Kendriya&#x27;</code> then <code>print(x.upper()[::-2], x.find(&#x27;d&#x27;), x.count(&#x27;a&#x27;), x.replace(&#x27;a&#x27;, &#x27;A&#x27;, 1))</code>.</li><li>(3 marks) Rewrite using a while loop: <code>for i in range(10, 0, -2): print(i, end=&#x27; &#x27;)</code>.</li><li>(3 marks) Find the final list: <code>L = [5, 10, 15, 20]</code>, <code>L.insert(1, 7)</code>, <code>L.pop()</code>, <code>L.extend([1, 2])</code>, <code>L.remove(10)</code>, <code>print(L)</code>.</li><li>(4 marks, case-based) A stationery shop stores <code>stock = {&#x27;Pen&#x27;: (10, 50), &#x27;Pencil&#x27;: (5, 100), &#x27;Eraser&#x27;: (3, 0)}</code>, where each value is (price, quantity). Write statements to (a) print the price of a Pencil (b) print the items that are out of stock (c) find the total value of the stock (d) add &#x27;Sharpener&#x27; with price 8 and quantity 20.</li><li>(5 marks) Write a program that inputs a sentence and displays the number of words, the longest word, the sentence in title case and the words in sorted order.</li></ol>
+<h3 id="answers">Answers</h3>
+<ol><li><code>2ndTerm</code>, because an identifier cannot begin with a digit.</li><li><code>512</code>. <code>**</code> is evaluated right to left: 3 <strong> 2 = 9, then 2 </strong> 9 = 512.</li><li><code>(5,)</code> is a <code>tuple</code>; <code>(5)</code> is an <code>int</code>, since the comma, not the bracket, makes a tuple.</li><li><code>Exam BrEm</code>. <code>s[-4:]</code> is the last four characters; <code>s[::3]</code> takes indices 0, 3, 6, 9: B, r, E, m.</li><li><code>remove(x)</code> deletes the first occurrence of the <strong>value</strong> x and returns None, raising ValueError if x is absent. <code>pop(i)</code> deletes the item at <strong>index</strong> i (the last item by default) and returns it. For <code>L = [10, 20, 30]</code>, <code>L.remove(20)</code> leaves <code>[10, 30]</code>; <code>L.pop(0)</code> then returns 10 and leaves <code>[30]</code>.</li><li><code>{&#x27;x&#x27;: 5, &#x27;y&#x27;: 2}</code>. setdefault adds &#x27;y&#x27; because it is missing, does nothing for the existing &#x27;x&#x27;, and update then changes &#x27;x&#x27; to 5.</li><li><code>AIDE 3 1 KendriyA</code>. Upper case is &#x27;KENDRIYA&#x27;; stepping back by 2 from the end gives A, I, D, E. &#x27;d&#x27; is at index 3; &#x27;a&#x27; occurs once; replace changes only the first &#x27;a&#x27;.</li><li></li></ol>
+<pre><code>i = 10
+while i &gt; 0:
+    print(i, end=&#x27; &#x27;)
+    i -= 2</code></pre>
+<p>Output: <code>10 8 6 4 2</code>.</p>
+<ol><li><code>[5, 7, 15, 1, 2]</code>. After insert: [5, 7, 10, 15, 20]; pop removes 20; extend gives [5, 7, 10, 15, 1, 2]; remove deletes 10.</li><li></li></ol>
+<pre><code>stock = {&#x27;Pen&#x27;: (10, 50), &#x27;Pencil&#x27;: (5, 100), &#x27;Eraser&#x27;: (3, 0)}
+print(stock[&#x27;Pencil&#x27;][0])                     # (a) 5
+for item, (price, qty) in stock.items():      # (b)
+    if qty == 0:
+        print(item, &quot;is out of stock&quot;)
+total = 0                                     # (c)
+for price, qty in stock.values():
+    total += price * qty
+print(&quot;Stock value:&quot;, total)
+stock[&#x27;Sharpener&#x27;] = (8, 20)                  # (d)
+print(stock)</code></pre>
+<p>Output:</p>
+<pre><code>5
+Eraser is out of stock
+Stock value: 1000
+{&#x27;Pen&#x27;: (10, 50), &#x27;Pencil&#x27;: (5, 100), &#x27;Eraser&#x27;: (3, 0), &#x27;Sharpener&#x27;: (8, 20)}</code></pre>
+<ol><li></li></ol>
+<pre><code>text = input(&quot;Enter a sentence: &quot;)
+words = text.split()
+print(&quot;Number of words:&quot;, len(words))
+longest = &#x27;&#x27;
+for w in words:
+    if len(w) &gt; len(longest):      # keeps the first longest word
+        longest = w
+print(&quot;Longest word:&quot;, longest)
+print(&quot;Title case:&quot;, text.title())
+print(&quot;Sorted words:&quot;, sorted(words))</code></pre>
+<p>Sample run:</p>
+<pre><code>Enter a sentence: python makes coding fun and simple
+Number of words: 6
+Longest word: python
+Title case: Python Makes Coding Fun And Simple
+Sorted words: [&#x27;and&#x27;, &#x27;coding&#x27;, &#x27;fun&#x27;, &#x27;makes&#x27;, &#x27;python&#x27;, &#x27;simple&#x27;]</code></pre>
+    </div></div>
+  </div>
+  <div class="wrap"><aside class="safe" role="note" aria-label="Important: please read"><p class="safe-h">🛡️ Please read before you study</p><ul><li><span aria-hidden="true">📘</span> For study only. These notes are prepared with the help of AI and checked, but they can still contain mistakes. Confirm important facts with your textbook, official sources and teachers. Always check the current CBSE syllabus for your session and follow your NCERT textbook and teachers.</li><li><span aria-hidden="true">🏛️</span> Aarambh is an independent, free library. It is not connected with or approved by CBSE, NCERT, UPSC, NTA, NMC, BCI, any university or any exam board.</li></ul><p class="safe-f">Found an error? <a class="lnk btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Computer%20Science%20%2F%20Chapter%201%20Revision%20of%20Python%20Basics%20%28Class%20XI%29.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a> · Read the full <a href="../../../terms/">Terms of use and disclaimer</a>.</p></aside></div>
+  <div class="wrap ch-end">
+    <button class="btn ch-done" type="button" data-done data-key="c12-computer-science/revision-of-python-basics" data-subj="c12-computer-science" data-title="Revision of Python Basics (Class XI)" data-sub="Class 12 Computer Science">✓ Mark this chapter as done</button>
+    <p class="ch-report">Spotted an error in this chapter? <a class="lnk btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Computer%20Science%20%2F%20Chapter%201%20Revision%20of%20Python%20Basics%20%28Class%20XI%29.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a> and it will be checked and fixed.</p>
+  </div>
+  <div class="wrap"><nav class="pn" aria-label="Chapters"><span></span><a class="pn-next" href="../../../subjects/c12-computer-science/functions/"><span>Chapter 2</span>Functions</a></nav></div>
+</article>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p class="foot-name">Aarambh</p>
+    <p>Notes for school, UPSC, law, MBBS and personality development. Free to read, download and share for study.</p>
+    <p class="foot-links"><a href="../../../about/">About</a><a href="../../../privacy/">Privacy policy</a><a href="../../../terms/">Terms and disclaimer</a><a href="../../../feedback/">Feedback</a></p>
+    <p class="foot-small">Aarambh is an independent study resource. It is not affiliated with the Union Public Service Commission (UPSC), any government body, or any university.</p>
+    <p class="foot-small">Notes are prepared for exam revision. Check figures, dates and sections against your standard textbooks and the current syllabus before relying on them. MBBS notes are for exam study, not medical advice.</p>
+  </div>
+</footer>
+<script src="../../../assets/site.js?v=da087dc71c" defer></script>
+<script src="../../../assets/quiz.js?v=da087dc71c" defer></script>
+<script src="../../../assets/anim.js?v=da087dc71c" defer></script>
+<script src="../../../assets/level.js?v=da087dc71c" defer></script>
+<script src="../../../assets/solve.js?v=da087dc71c" defer></script>
+<script src="../../../assets/progress.js?v=da087dc71c" defer></script>
+<script src="../../../assets/ticker.js?v=da087dc71c" defer></script>
+<script src="../../../assets/mindmap.js?v=da087dc71c" defer></script>
+<script src="../../../assets/scenes.js?v=da087dc71c" defer></script>
+
+</body>
+</html>

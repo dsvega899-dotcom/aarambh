@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-palette="saffron">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://docs.google.com; frame-src 'none'; worker-src 'self'; manifest-src 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Working with CSV Files · Class 12 Computer Science · Aarambh</title>
+<meta name="description" content="CSV files and Python&#x27;s csv module, writer(), writerow(), writerows(), reader(), newline=&#x27;&#x27;, header rows, and board-style programs to search, count, append, upda">
+<link rel="canonical" href="https://dsvega899-dotcom.github.io/aarambh/subjects/c12-computer-science/csv-files/">
+<meta property="og:site_name" content="Aarambh">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Working with CSV Files · Class 12 Computer Science">
+<meta property="og:description" content="CSV files and Python&#x27;s csv module, writer(), writerow(), writerows(), reader(), newline=&#x27;&#x27;, header rows, and board-style programs to search, count, append, upda">
+<meta property="og:url" content="https://dsvega899-dotcom.github.io/aarambh/subjects/c12-computer-science/csv-files/">
+<meta property="og:image" content="https://dsvega899-dotcom.github.io/aarambh/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aarambh: free UPSC and college notes">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://dsvega899-dotcom.github.io/aarambh/assets/og.png">
+<meta name="theme-color" content="#060a14">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../../assets/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Aarambh">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="../../../assets/site.css?v=da087dc71c">
+<script src="../../../assets/boot.js?v=da087dc71c"></script>
+</head>
+<body class="is-entry is-chapter" data-root="../../../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <a class="mark" href="../../../" title="Go to the Aarambh home page" aria-label="Aarambh home"><span class="mark-glyph" aria-hidden="true">आ</span><span class="mark-name">Aarambh</span></a>
+  <nav class="topnav" aria-label="Main">
+    <button type="button" class="lvl-chip" data-open-level aria-label="Change what you are studying"><span data-lvl-label>📚 Choose level</span> ▾</button>
+    <a href="../../../departments/" data-nav="departments">Departments</a>
+    <a href="../../../boards/" data-nav="boards">🎯 Boards</a>
+    <a href="../../../pyq/" data-nav="pyq">PYQs</a>
+    <a href="../../../my-study/" data-nav="mystudy">📌 My study</a>
+    <a href="../../../search/?kind=question" data-nav="questions">Questions</a>
+    <a href="../../../quiz/" data-nav="quiz">Quiz</a>
+    <a href="../../../search/" data-nav="search">Search</a>
+    <a href="../../../feedback/" data-nav="feedback">Feedback</a>
+    <a href="../../../notices/" data-nav="notices" class="bell" aria-label="Notifications"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="bell-n" data-bell hidden></span></a>
+    <button class="install-btn" type="button" data-install hidden>Install app</button>
+  </nav>
+</header>
+<div class="ticker" data-ticker role="region" aria-label="Today's news and updates"><span class="tk-badge"><i></i>TODAY</span><div class="tk-view"><div class="tk-track" data-tk-track><a class="tk-item tk-soon" data-until="2027-01-01" href="../../../subjects/c12-informatics-practices/"><span class="tk-ico">🔜</span>Up next: Class 12 Informatics Practices · complete chapter-wise notes coming soon</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-01" href="../../../subjects/c12-maths/"><span class="tk-ico">🆕</span>Complete: Class 12 Mathematics · all 13 chapters live</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-01" href="../../../subjects/c12-biology/"><span class="tk-ico">🆕</span>Complete: Class 12 Biology · all 13 chapters live</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-04" href="../../../subjects/c12-computer-science/"><span class="tk-ico">🆕</span>New: Class 12 Computer Science complete · 11 chapters, every NCERT exercise solved, tested Python and SQL, 25 diagrams, video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-04" href="../../../subjects/c12-applied-mathematics/"><span class="tk-ico">🆕</span>New: Class 12 Applied Mathematics complete · 11 chapters, every syllabus topic with solved exercises, 27 diagrams, video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-03" href="../../../subjects/c12-business-studies/"><span class="tk-ico">🆕</span>New: Class 12 Business Studies complete · 12 chapters, every NCERT exercise solved, 32 diagrams, video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-03" href="../../../subjects/c12-accountancy/"><span class="tk-ico">🆕</span>New: Class 12 Accountancy complete · 10 chapters, every NCERT exercise solved, video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-03" href="../../../school/"><span class="tk-ico">🆕</span>New: Class 12 Biology and Mathematics complete · every NCERT exercise solved, 130 diagrams, video solutions + board practice papers</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-07" href="https://consortiumofnlus.ac.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CLAT 2027: UG counselling is on hold by Delhi High Court order · next hearing on 7 January · follow updates on the Consortium site</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-14" href="https://upsc.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>UPSC Civil Services 2027 notification on 13 January 2027 · Prelims on 23 May 2027</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-21" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE boards from 16 Feb 2027 · Class 10: Maths 17 Feb, Science 22 Feb, Social Science 8 Mar · Class 12: Physics 16 Feb, Chemistry 27 Feb, Maths 9 Mar</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-10" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE Class 10 and 12 practical exams start 1 January 2027 in regular schools · check your date with your school</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-20" href="https://jeemain.nta.nic.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>JEE Main 2027 Session 1 on 20–24 and 28 January · exam city slip due on 30 December on the NTA JEE Main site</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-28" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE Class 9 and 11 registration is open · schools register students by 1 February 2027 (fee ₹320) · check your details with your school</a><span class="tk-sep">◆</span><span class="tk-item tk-soon" data-until="2027-03-31"><span class="tk-ico">🔜</span>हिंदी संस्करण जल्द आ रहा है · Hindi version coming soon for School and UPSC</span><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-03-31" href="../../../departments/"><span class="tk-ico">🔜</span>New subjects with full chapters come every few hours on weekdays</a><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-01-31" href="../../../departments/"><span class="tk-ico">🔜</span>Coming: Class 12 by mid-Jan · Class 10 by end-Jan · Class 9 and 11 by mid-Feb · UPSC by mid-March · Law and MBBS by end-April</a><span class="tk-sep">◆</span></div></div><button type="button" class="tk-x" data-tk-x aria-label="Hide the news strip for today">✕</button></div>
+<main id="main">
+<article class="entry entry--note chapter" style="--c:#1971c2">
+  <div class="wrap entry-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a><span>/</span><a href="../../../subjects/c12-computer-science/">Class 12 Computer Science</a><span>/</span><span>Chapter 5</span></nav>
+    <p class="eyebrow"><span class="kind">Chapter 5 of 11</span> · Class 12 · CBSE</p>
+    <h1>Working with CSV Files</h1>
+    <p class="entry-meta"><span class="rt">41 min read</span> · Notes, diagrams and practice questions</p>
+    <div class="entry-actions">
+      <button class="btn" type="button" data-print>⬇ Download this chapter (PDF)</button>
+      <a class="btn btn--quiet" href="../../../subjects/c12-computer-science/all/">⬇ Whole subject (PDF)</a>
+      <button class="btn btn--quiet" type="button" data-save data-key="c12-computer-science/csv-files" data-title="Working with CSV Files" data-sub="Class 12 Computer Science">☆ Save</button>
+      <button class="btn btn--quiet" type="button" data-share>Copy link</button>
+      <a class="btn btn--quiet btn--wa" href="https://wa.me/?text=Working%20with%20CSV%20Files%20%28Class%2012%20Computer%20Science%29%3A%20free%20notes%20on%20Aarambh%20https%3A%2F%2Fdsvega899-dotcom.github.io%2Faarambh%2Fsubjects%2Fc12-computer-science%2Fcsv-files%2F" target="_blank" rel="noopener noreferrer">🟢 Share on WhatsApp</a>
+      <a class="btn btn--quiet btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Computer%20Science%20%2F%20Chapter%205%20Working%20with%20CSV%20Files.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a>
+    </div>
+  </div>
+  <div class="wrap entry-grid">
+    <nav class="toc" aria-label="In this chapter"><p>In this chapter</p><ol><li class="toc-2"><a href="#chapter-coverage">Chapter coverage</a></li><li class="toc-2"><a href="#5-1-what-is-a-csv-file">5.1 What is a CSV file?</a></li><li class="toc-2"><a href="#5-2-csv-compared-with-text-and-binary-files">5.2 CSV compared with text and binary files</a></li><li class="toc-2"><a href="#5-3-the-csv-module">5.3 The csv module</a></li><li class="toc-2"><a href="#5-4-opening-and-closing-a-csv-file">5.4 Opening and closing a CSV file</a></li><li class="toc-2"><a href="#5-5-the-newline-argument-and-why-it-is-needed">5.5 The newline=&#x27;&#x27; argument and why it is needed</a></li><li class="toc-2"><a href="#5-6-writing-to-a-csv-file">5.6 Writing to a CSV file</a></li><li class="toc-2"><a href="#5-7-reading-from-a-csv-file">5.7 Reading from a CSV file</a></li><li class="toc-2"><a href="#5-8-skipping-the-header-row-with-next">5.8 Skipping the header row with next()</a></li><li class="toc-2"><a href="#5-9-searching-and-counting-records">5.9 Searching and counting records</a></li><li class="toc-2"><a href="#5-10-appending-records">5.10 Appending records</a></li><li class="toc-2"><a href="#5-11-updating-and-deleting-records">5.11 Updating and deleting records</a></li><li class="toc-2"><a href="#5-12-copying-records-to-another-csv-file">5.12 Copying records to another CSV file</a></li><li class="toc-2"><a href="#5-13-common-board-programs">5.13 Common board programs</a></li><li class="toc-2"><a href="#5-14-beyond-syllabus-csv-dictwriter-and-csv-dictreader">5.14 Beyond syllabus: csv.DictWriter and csv.DictReader</a></li><li class="toc-2"><a href="#key-terms">Key terms</a></li><li class="toc-2"><a href="#summary-key-points-to-remember">Summary / Key points to remember</a></li><li class="toc-2"><a href="#common-mistakes-in-the-exam">Common mistakes in the exam</a></li><li class="toc-2"><a href="#exercise-solutions">Exercise solutions</a></li><li class="toc-2"><a href="#think-deeper-short-and-long-answers">Think deeper: short and long answers</a></li><li class="toc-2"><a href="#practice-questions">Practice questions</a></li></ol></nav>
+    <div class="sheet"><div class="prose">
+<h2 id="chapter-coverage">Chapter coverage</h2>
+<ul><li>✅ 5.1 What is a CSV file · records, fields, header row, delimiter, uses</li><li>✅ 5.2 CSV compared with text and binary files</li><li>✅ 5.3 The csv module · import csv</li><li>✅ 5.4 Opening and closing a CSV file · modes, with clause</li><li>✅ 5.5 The newline=&#x27;&#x27; argument · what goes wrong without it on Windows</li><li>✅ 5.6 Writing: csv.writer(), delimiter, writerow(), writerows(), quoting</li><li>✅ 5.7 Reading: csv.reader(), iterating rows, everything is a string, type conversion</li><li>✅ 5.8 Skipping the header with next()</li><li>✅ 5.9 Searching and counting records</li><li>✅ 5.10 Appending records</li><li>✅ 5.11 Updating and deleting records (read all, change, rewrite)</li><li>✅ 5.12 Copying records to another CSV file</li><li>✅ 5.13 Common board programs (employee records via input, conditions, counting)</li><li>✅ 5.14 Beyond syllabus: csv.DictWriter and csv.DictReader</li><li>✅ Exercise solutions (17 questions, theory and programs)</li></ul>
+<blockquote><p><strong>CBSE 2026-27:</strong> CSV files are part of the file handling topic in Unit 1, Computational Thinking and Programming-2 (40 marks). The syllabus lists: import csv, open/close a CSV file, write into a CSV file using writer(), writerow() and writerows(), and read from a CSV file using reader(). <strong>This topic is a CBSE syllabus addition: the NCERT Class XII Computer Science book does not have a chapter or section on CSV files</strong>, so this whole chapter is written from the CBSE syllabus and the standard Python <code>csv</code> module. Board papers regularly include a 4–5 mark CSV program (add records and display/count/search them), and case-based questions that ask you to complete missing statements in a CSV program.</p></blockquote>
+<h2 id="5-1-what-is-a-csv-file">5.1 What is a CSV file?</h2>
+<p><strong>CSV</strong> stands for <strong>Comma Separated Values</strong>. A CSV file is a <strong>plain text file</strong> that stores <strong>tabular data</strong> (data in rows and columns, like a table or a spreadsheet). Each line of the file is one row, and the values inside a row are separated by commas.</p>
+<p>Here is a small CSV file, <code>student.csv</code>:</p>
+<pre><code>RollNo,Name,Marks
+1,Aditi,88
+2,Bharat,72
+3,Chitra,95
+4,Dev,64</code></pre>
+<p>The vocabulary of CSV files:</p>
+<ul><li><strong>Record:</strong> one row of data, written as one line of the file. <code>2,Bharat,72</code> is a record.</li><li><strong>Field:</strong> one value inside a record. <code>Bharat</code> is the Name field of the second record.</li><li><strong>Header row:</strong> an optional first line that gives the field (column) names, here <code>RollNo,Name,Marks</code>. It is not data, so programs often skip it while processing.</li><li><strong>Delimiter (separator):</strong> the character that separates fields. In a CSV file it is a comma by default. Other characters such as a semicolon <code>;</code>, a pipe <code>|</code> or a tab <code>\t</code> can also be used; a file with tab delimiters is often called TSV (tab-separated values).</li></ul>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-computer-science/ch05-csv-structure.svg" alt="The same CSV file shown as stored plain text, with commas and a line ending after each record, and as a table in a spreadsheet, with labels for header row, record, field and delimiter" loading="lazy"><figcaption>The same CSV file shown as stored plain text, with commas and a line ending after each record, and as a table in a spreadsheet, with labels for header row, record, field and delimiter</figcaption></figure>
+<h3 id="why-csv-files-are-so-widely-used">Why CSV files are so widely used</h3>
+<ul><li>They are <strong>simple text</strong>, so they can be opened in any text editor and also in spreadsheet software such as MS Excel or LibreOffice Calc, which display them as a table.</li><li>Almost every database, spreadsheet and programming language can <strong>import and export</strong> CSV. It is a common way to move data between different programs, for example exporting a table from MySQL and opening it in a spreadsheet.</li><li>They are <strong>compact</strong>: no formatting, formulas or styles are stored, only the data.</li><li>Large amounts of data (results of a whole school, daily sales) can be stored and processed easily.</li></ul>
+<p>Limitations: a CSV file stores only text; it has no data types (a number is just a string of digits), no formatting, and only one table (sheet) per file.</p>
+<h3 id="what-if-a-value-itself-contains-a-comma">What if a value itself contains a comma?</h3>
+<p>A name such as <code>Pen, blue</code> contains the delimiter. The CSV format handles this by putting such a field in <strong>double quotes</strong>: <code>P01,&quot;Pen, blue&quot;,10</code>. The <code>csv</code> module adds and removes these quotes automatically (see 5.6), which is one big reason to use it instead of splitting lines yourself.</p>
+<h2 id="5-2-csv-compared-with-text-and-binary-files">5.2 CSV compared with text and binary files</h2>
+<p>A CSV file <strong>is a text file</strong>, opened in text mode (<code>&#x27;r&#x27;</code>, <code>&#x27;w&#x27;</code>, <code>&#x27;a&#x27;</code>, with <code>newline=&#x27;&#x27;</code>), but its contents follow a fixed structure of records and fields, and Python reads and writes it through the <code>csv</code> module.</p>
+<div class="table"><table><thead><tr><th>Point</th><th>Text file</th><th>Binary file</th><th>CSV file</th></tr></thead><tbody><tr><td>Stores</td><td>Free-form characters in lines</td><td>Raw bytes (e.g. pickled Python objects)</td><td>Tabular data: records in lines, fields separated by a delimiter</td></tr><tr><td>Human readable</td><td>Yes</td><td>No</td><td>Yes (text editor or spreadsheet)</td></tr><tr><td>Python module</td><td>None needed</td><td><code>pickle</code></td><td><code>csv</code></td></tr><tr><td>Open modes</td><td><code>r, w, a, r+, w+, a+</code></td><td><code>rb, wb, ab, rb+, wb+, ab+</code></td><td>Text modes, usually <code>r, w, a</code> with <code>newline=&#x27;&#x27;</code></td></tr><tr><td>Write with</td><td><code>write()</code>, <code>writelines()</code></td><td><code>pickle.dump()</code></td><td><code>writer.writerow()</code>, <code>writer.writerows()</code></td></tr><tr><td>Read with</td><td><code>read()</code>, <code>readline()</code>, <code>readlines()</code></td><td><code>pickle.load()</code></td><td>iterate over <code>csv.reader()</code></td></tr><tr><td>Data read back as</td><td>Strings</td><td>Original Python objects with types</td><td>A list of strings for each record</td></tr><tr><td>End of data</td><td>Empty string <code>&#x27;&#x27;</code></td><td><code>EOFError</code> raised</td><td>The <code>for</code> loop over the reader simply ends</td></tr><tr><td>Opens in spreadsheet</td><td>Not as a table</td><td>No</td><td>Yes, as a table</td></tr><tr><td>Typical extension</td><td><code>.txt</code></td><td><code>.dat</code>, <code>.bin</code></td><td><code>.csv</code></td></tr></tbody></table></div>
+<h2 id="5-3-the-csv-module">5.3 The csv module</h2>
+<p>Python comes with a built-in module named <code>csv</code> for reading and writing CSV files. Import it before use:</p>
+<pre><code>import csv</code></pre>
+<p>The module provides:</p>
+<div class="table"><table><thead><tr><th>Function / class</th><th>Purpose</th><th>Syllabus</th></tr></thead><tbody><tr><td><code>csv.writer(fileobj, delimiter=&#x27;,&#x27;)</code></td><td>Returns a writer object that converts lists into delimited lines</td><td>Yes</td></tr><tr><td><code>writer.writerow(row)</code></td><td>Writes one record</td><td>Yes</td></tr><tr><td><code>writer.writerows(rows)</code></td><td>Writes many records</td><td>Yes</td></tr><tr><td><code>csv.reader(fileobj, delimiter=&#x27;,&#x27;)</code></td><td>Returns a reader object that gives each line as a list of strings</td><td>Yes</td></tr><tr><td><code>csv.DictWriter</code>, <code>csv.DictReader</code></td><td>Work with records as dictionaries</td><td>Beyond syllabus (5.14)</td></tr></tbody></table></div>
+<h2 id="5-4-opening-and-closing-a-csv-file">5.4 Opening and closing a CSV file</h2>
+<p>A CSV file is opened with the same <code>open()</code> function as any text file, and closed with <code>close()</code> or automatically by a <code>with</code> block.</p>
+<pre><code>f = open(&quot;student.csv&quot;, &quot;w&quot;, newline=&quot;&quot;)     # to create/overwrite
+f = open(&quot;student.csv&quot;, &quot;a&quot;, newline=&quot;&quot;)     # to add records at the end
+f = open(&quot;student.csv&quot;, &quot;r&quot;, newline=&quot;&quot;)     # to read
+...
+f.close()</code></pre>
+<p>or, preferably:</p>
+<pre><code>with open(&quot;student.csv&quot;, &quot;r&quot;, newline=&quot;&quot;) as f:
+    ...                                      # closed automatically afterwards</code></pre>
+<p>The modes mean exactly what they meant for text files:</p>
+<div class="table"><table><thead><tr><th>Mode</th><th>Use with CSV</th></tr></thead><tbody><tr><td><code>&#x27;w&#x27;</code></td><td>Create a new CSV file, or erase an existing one and write fresh records</td></tr><tr><td><code>&#x27;a&#x27;</code></td><td>Add records at the end of an existing file (created if missing)</td></tr><tr><td><code>&#x27;r&#x27;</code></td><td>Read records (file must exist; <code>FileNotFoundError</code> otherwise)</td></tr><tr><td><code>&#x27;r+&#x27;</code>, <code>&#x27;w+&#x27;</code>, <code>&#x27;a+&#x27;</code></td><td>Allowed but rarely needed; CSV updates are done by rewriting the file (5.11)</td></tr></tbody></table></div>
+<p>Closing the file is as important as ever: the rows you write are held in a buffer, and <code>close()</code> flushes them to disk.</p>
+<h2 id="5-5-the-newline-argument-and-why-it-is-needed">5.5 The newline=&#x27;&#x27; argument and why it is needed</h2>
+<p>Every program in this chapter opens CSV files with <code>newline=&quot;&quot;</code>. This is what the Python documentation recommends for the <code>csv</code> module, and here is the reason.</p>
+<p><strong>Step 1: the csv writer ends every record with <code>\r\n</code>.</strong> By default the writer uses the two characters carriage return + line feed (<code>\r\n</code>) as the record terminator, because that is what the CSV standard and spreadsheet programs expect. Checked:</p>
+<pre><code>import csv
+print(repr(csv.excel.lineterminator), repr(csv.excel.delimiter))</code></pre>
+<p>Output:</p>
+<pre><code>&#x27;\r\n&#x27; &#x27;,&#x27;</code></pre>
+<p><strong>Step 2: text mode on Windows translates every <code>\n</code> you write into <code>\r\n</code>.</strong> This is the normal behaviour of text files on Windows (on Linux and macOS, <code>\n</code> is written unchanged).</p>
+<p><strong>Step 3: the two together give <code>\r\r\n</code>.</strong> Without <code>newline=&quot;&quot;</code> on Windows, the writer&#x27;s <code>\r\n</code> passes through the translation: <code>\r</code> is kept and <code>\n</code> becomes <code>\r\n</code>, so every record ends with <code>\r\r\n</code>. A spreadsheet or a reader then sees an extra line break, which shows up as a <strong>blank row after every record</strong>.</p>
+<p>We can reproduce exactly what Windows does on any computer by passing <code>newline=&quot;\r\n&quot;</code>, which tells Python to translate each <code>\n</code> into <code>\r\n</code> while writing, just like Windows text mode:</p>
+<pre><code>import csv
+rows = [[&quot;RollNo&quot;, &quot;Name&quot;], [1, &quot;Aditi&quot;], [2, &quot;Bharat&quot;]]
+# newline=&#x27;\r\n&#x27; makes Python translate every &#x27;\n&#x27; written into &#x27;\r\n&#x27;,
+# which is exactly what text mode does by default on Windows.
+with open(&quot;win_default.csv&quot;, &quot;w&quot;, newline=&quot;\r\n&quot;) as f:
+    csv.writer(f).writerows(rows)
+print(open(&quot;win_default.csv&quot;, &quot;rb&quot;).read())
+with open(&quot;win_default.csv&quot;) as f:       # read back, default newline handling
+    for row in csv.reader(f):
+        print(row)
+print(&quot;---- with newline=&#x27;&#x27;&quot;)
+with open(&quot;ok.csv&quot;, &quot;w&quot;, newline=&quot;&quot;) as f:
+    csv.writer(f).writerows(rows)
+print(open(&quot;ok.csv&quot;, &quot;rb&quot;).read())
+with open(&quot;ok.csv&quot;, newline=&quot;&quot;) as f:
+    for row in csv.reader(f):
+        print(row)</code></pre>
+<p>Output:</p>
+<pre><code>b&#x27;RollNo,Name\r\r\n1,Aditi\r\r\n2,Bharat\r\r\n&#x27;
+[&#x27;RollNo&#x27;, &#x27;Name&#x27;]
+[]
+[&#x27;1&#x27;, &#x27;Aditi&#x27;]
+[]
+[&#x27;2&#x27;, &#x27;Bharat&#x27;]
+[]
+---- with newline=&#x27;&#x27;
+b&#x27;RollNo,Name\r\n1,Aditi\r\n2,Bharat\r\n&#x27;
+[&#x27;RollNo&#x27;, &#x27;Name&#x27;]
+[&#x27;1&#x27;, &#x27;Aditi&#x27;]
+[&#x27;2&#x27;, &#x27;Bharat&#x27;]</code></pre>
+<p>The raw bytes show the doubled <code>\r\r\n</code>, and reading such a file produces an <strong>empty list <code>[]</code> after every record</strong>: the blank rows. With <code>newline=&quot;&quot;</code>, Python does no translation at all, the file contains exactly one <code>\r\n</code> per record, and reading gives clean rows.</p>
+<p>So what does <code>newline=&quot;&quot;</code> do? It switches <strong>off</strong> Python&#x27;s newline translation for that file, letting the <code>csv</code> module itself control line endings:</p>
+<ul><li><strong>While writing</strong>, the writer&#x27;s <code>\r\n</code> reaches the disk unchanged, on every operating system.</li><li><strong>While reading</strong>, the reader receives the line endings as they are, so it can also correctly read a field that contains a line break inside quotes (such as an address written on two lines).</li></ul>
+<p>On Linux or macOS, forgetting <code>newline=&quot;&quot;</code> happens not to produce blank rows (because <code>\n</code> is not translated there), but the program is then wrong on Windows. CBSE practicals are usually done on Windows, so <strong>always write <code>newline=&quot;&quot;</code></strong> for CSV files, in all modes.</p>
+<p>Blank rows in a file cause trouble in your own programs too: a reader loop that does <code>int(row[0])</code> will crash on an empty row <code>[]</code> with <code>IndexError</code>.</p>
+<h2 id="5-6-writing-to-a-csv-file">5.6 Writing to a CSV file</h2>
+<p>Writing takes three steps:</p>
+<ol><li>Open the file in <code>&#x27;w&#x27;</code> or <code>&#x27;a&#x27;</code> mode with <code>newline=&quot;&quot;</code>.</li><li>Create a <strong>writer object</strong> with <code>csv.writer(file_object)</code>.</li><li>Call <code>writerow()</code> or <code>writerows()</code> on the writer.</li></ol>
+<h3 id="csv-writer">csv.writer()</h3>
+<pre><code>writer_object = csv.writer(file_object, delimiter=&#x27;,&#x27;)</code></pre>
+<p><code>csv.writer()</code> takes the opened file object and returns a writer object. The writer&#x27;s job is to convert each record you give it (a list or tuple) into a single delimited line, with quotes where needed, and write it to the file. The optional <code>delimiter</code> argument chooses the separator (comma by default); it must be a single character.</p>
+<h3 id="writerow">writerow()</h3>
+<pre><code>writer_object.writerow(row)</code></pre>
+<p>Writes <strong>one record</strong>. <code>row</code> is a list or tuple of values; numbers are converted to strings automatically. (It returns the number of characters written, including the line ending, though programs rarely use this.)</p>
+<h3 id="writerows">writerows()</h3>
+<pre><code>writer_object.writerows(rows)</code></pre>
+<p>Writes <strong>many records</strong> in one call. <code>rows</code> is a nested list or tuple: a list of lists, list of tuples, etc. Each inner sequence becomes one line.</p>
+<h3 id="example-creating-student-csv">Example: creating student.csv</h3>
+<pre><code>import csv
+header = [&quot;RollNo&quot;, &quot;Name&quot;, &quot;Marks&quot;]
+rows = [[1, &quot;Aditi&quot;, 88], [2, &quot;Bharat&quot;, 72], [3, &quot;Chitra&quot;, 95], [4, &quot;Dev&quot;, 64]]
+f = open(&quot;student.csv&quot;, &quot;w&quot;, newline=&quot;&quot;)
+w = csv.writer(f)
+w.writerow(header)          # one row
+w.writerows(rows)           # many rows
+f.close()
+print(open(&quot;student.csv&quot;, newline=&quot;&quot;).read(), end=&quot;&quot;)
+print(open(&quot;student.csv&quot;, &quot;rb&quot;).read())</code></pre>
+<p>Output:</p>
+<pre><code>RollNo,Name,Marks
+1,Aditi,88
+2,Bharat,72
+3,Chitra,95
+4,Dev,64
+b&#x27;RollNo,Name,Marks\r\n1,Aditi,88\r\n2,Bharat,72\r\n3,Chitra,95\r\n4,Dev,64\r\n&#x27;</code></pre>
+<p>The raw bytes confirm one <code>\r\n</code> after each record.</p>
+<div class="table"><table><thead><tr><th>writerow()</th><th>writerows()</th></tr></thead><tbody><tr><td>Writes a single record</td><td>Writes several records</td></tr><tr><td>Argument: a one-level list/tuple, e.g. <code>[1, &quot;Aditi&quot;, 88]</code></td><td>Argument: a nested list/tuple, e.g. <code>[[1, &quot;Aditi&quot;, 88], [2, &quot;Bharat&quot;, 72]]</code></td></tr><tr><td>Usually called inside a loop for user input</td><td>Called once when all records are ready</td></tr></tbody></table></div>
+<h3 id="using-a-different-delimiter-and-automatic-quoting">Using a different delimiter, and automatic quoting</h3>
+<pre><code>import csv
+with open(&quot;items.csv&quot;, &quot;w&quot;, newline=&quot;&quot;) as f:
+    w = csv.writer(f, delimiter=&quot;|&quot;)
+    w.writerow([&quot;Code&quot;, &quot;Item&quot;, &quot;Price&quot;])
+    w.writerow([&quot;P01&quot;, &quot;Pen, blue&quot;, 10])
+    w.writerow([&quot;N02&quot;, &quot;Notebook&quot;, 45.5])
+print(open(&quot;items.csv&quot;).read(), end=&quot;&quot;)
+with open(&quot;items.csv&quot;, newline=&quot;&quot;) as f:
+    for row in csv.reader(f, delimiter=&quot;|&quot;):
+        print(row)
+print(&quot;--- read with wrong delimiter (default comma)&quot;)
+with open(&quot;items.csv&quot;, newline=&quot;&quot;) as f:
+    for row in csv.reader(f):
+        print(row)</code></pre>
+<p>Output:</p>
+<pre><code>Code|Item|Price
+P01|Pen, blue|10
+N02|Notebook|45.5
+[&#x27;Code&#x27;, &#x27;Item&#x27;, &#x27;Price&#x27;]
+[&#x27;P01&#x27;, &#x27;Pen, blue&#x27;, &#x27;10&#x27;]
+[&#x27;N02&#x27;, &#x27;Notebook&#x27;, &#x27;45.5&#x27;]
+--- read with wrong delimiter (default comma)
+[&#x27;Code|Item|Price&#x27;]
+[&#x27;P01|Pen&#x27;, &#x27; blue|10&#x27;]
+[&#x27;N02|Notebook|45.5&#x27;]</code></pre>
+<p>Lesson: <strong>read with the same delimiter used for writing</strong>. With the wrong delimiter the fields come out wrong. Note also that with <code>|</code> as delimiter, the comma inside <code>Pen, blue</code> is ordinary text and needs no quotes.</p>
+<p>With the default comma delimiter, a field containing a comma is quoted automatically, and a double quote inside a field is doubled:</p>
+<pre><code>import csv
+with open(&quot;quote.csv&quot;, &quot;w&quot;, newline=&quot;&quot;) as f:
+    csv.writer(f).writerow([&quot;P01&quot;, &quot;Pen, blue&quot;, &#x27;He said &quot;hi&quot;&#x27;])
+print(open(&quot;quote.csv&quot;).read(), end=&quot;&quot;)
+with open(&quot;quote.csv&quot;, newline=&quot;&quot;) as f:
+    print(next(csv.reader(f)))</code></pre>
+<p>Output:</p>
+<pre><code>P01,&quot;Pen, blue&quot;,&quot;He said &quot;&quot;hi&quot;&quot;&quot;
+[&#x27;P01&#x27;, &#x27;Pen, blue&#x27;, &#x27;He said &quot;hi&quot;&#x27;]</code></pre>
+<p>The reader removes the quotes again, giving back the original values. Splitting the line yourself with <code>line.split(&quot;,&quot;)</code> would break <code>&quot;Pen, blue&quot;</code> into two wrong pieces (<code>&#x27;&quot;Pen&#x27;</code> and <code>&#x27; blue&quot;&#x27;</code>); this is why the <code>csv</code> module is used.</p>
+<p>A tab-delimited file is written with <code>delimiter=&quot;\t&quot;</code>; its bytes look like <code>b&#x27;A\t1\r\nB\t2\r\n&#x27;</code>.</p>
+<h3 id="a-common-mistake-passing-a-string-to-writerow">A common mistake: passing a string to writerow()</h3>
+<p><code>writerow()</code> treats its argument as a sequence of fields. A string is a sequence of characters, so each character becomes a separate field:</p>
+<pre><code>import csv
+with open(&quot;bad.csv&quot;, &quot;w&quot;, newline=&quot;&quot;) as f:
+    w = csv.writer(f)
+    w.writerow(&quot;Aditi&quot;)          # a string, not a list!
+    w.writerow([&quot;Aditi&quot;])
+print(open(&quot;bad.csv&quot;).read(), end=&quot;&quot;)</code></pre>
+<p>Output:</p>
+<pre><code>A,d,i,t,i
+Aditi</code></pre>
+<p>Always put the values in a list (or tuple), even when there is only one.</p>
+<h2 id="5-7-reading-from-a-csv-file">5.7 Reading from a CSV file</h2>
+<p>Reading takes three steps:</p>
+<ol><li>Open the file in <code>&#x27;r&#x27;</code> mode with <code>newline=&quot;&quot;</code>.</li><li>Create a <strong>reader object</strong> with <code>csv.reader(file_object)</code>.</li><li>Iterate over the reader with a <code>for</code> loop: each iteration gives <strong>one record as a list of strings</strong>.</li></ol>
+<pre><code>reader_object = csv.reader(file_object, delimiter=&#x27;,&#x27;)</code></pre>
+<pre><code>import csv
+with open(&quot;student.csv&quot;, &quot;r&quot;, newline=&quot;&quot;) as f:
+    r = csv.reader(f)
+    print(type(r))
+    for row in r:
+        print(row)</code></pre>
+<p>Output:</p>
+<pre><code>&lt;class &#x27;_csv.reader&#x27;&gt;
+[&#x27;RollNo&#x27;, &#x27;Name&#x27;, &#x27;Marks&#x27;]
+[&#x27;1&#x27;, &#x27;Aditi&#x27;, &#x27;88&#x27;]
+[&#x27;2&#x27;, &#x27;Bharat&#x27;, &#x27;72&#x27;]
+[&#x27;3&#x27;, &#x27;Chitra&#x27;, &#x27;95&#x27;]
+[&#x27;4&#x27;, &#x27;Dev&#x27;, &#x27;64&#x27;]</code></pre>
+<p>Points to notice:</p>
+<ul><li>The header row comes out like any other row.</li><li><strong>Every value is a string</strong>, including the roll numbers and marks, even though we wrote them as integers. A CSV file is text; it does not remember data types.</li><li>The reader is an <strong>iterator</strong>: it can be traversed only once. After a complete loop, looping again gives nothing (we checked: <code>len(list(r))</code> gave 5 the first time and 0 the second time) unless you move the file back with <code>f.seek(0)</code>.</li><li>The reader reads from the open file, so the loop must be <strong>inside</strong> the <code>with</code> block. Looping after the block has closed the file fails:</li></ul>
+<pre><code>import csv
+with open(&quot;student.csv&quot;, newline=&quot;&quot;) as f:
+    r = csv.reader(f)
+for row in r:
+    print(row)</code></pre>
+<pre><code>Traceback (most recent call last):
+  File &quot;r3.py&quot;, line 4, in &lt;module&gt;
+    for row in r:
+               ^
+ValueError: I/O operation on closed file.</code></pre>
+<h3 id="all-values-are-strings-type-conversion">All values are strings: type conversion</h3>
+<p>Since fields are strings, arithmetic on them needs conversion with <code>int()</code> or <code>float()</code>. Without conversion you get an error or a wrong answer. Both cases, produced:</p>
+<pre><code>total = 0
+...
+    total = total + row[2]       # int + str</code></pre>
+<pre><code>TypeError: unsupported operand type(s) for +: &#x27;int&#x27; and &#x27;str&#x27;</code></pre>
+<p>and if <code>total</code> starts as <code>&quot;&quot;</code>, the <code>+</code> joins the strings instead of adding: the four marks 88, 72, 95, 64 give <code>88729564</code>.</p>
+<p><strong>To store all records in a list</strong> in one go, pass the reader to <code>list()</code>:</p>
+<pre><code>import csv
+with open(&#x27;student.csv&#x27;, newline=&#x27;&#x27;) as f:
+    data = list(csv.reader(f))
+print(data)
+print(len(data) - 1)            # number of records, excluding header</code></pre>
+<p>Output:</p>
+<pre><code>[[&#x27;RollNo&#x27;, &#x27;Name&#x27;, &#x27;Marks&#x27;], [&#x27;1&#x27;, &#x27;Aditi&#x27;, &#x27;88&#x27;], [&#x27;2&#x27;, &#x27;Bharat&#x27;, &#x27;72&#x27;], [&#x27;3&#x27;, &#x27;Chitra&#x27;, &#x27;95&#x27;], [&#x27;4&#x27;, &#x27;Dev&#x27;, &#x27;64&#x27;]]
+4</code></pre>
+<p>This &quot;list of lists&quot; is very useful for updating a file (5.11).</p>
+<h2 id="5-8-skipping-the-header-row-with-next">5.8 Skipping the header row with next()</h2>
+<p>The built-in function <code>next()</code> takes the next item from an iterator. Calling <code>next(reader)</code> once, before the loop, reads the header row and moves past it, so that the loop sees only data rows. It also lets you keep the header if you need it.</p>
+<pre><code>import csv
+with open(&quot;student.csv&quot;, &quot;r&quot;, newline=&quot;&quot;) as f:
+    r = csv.reader(f)
+    header = next(r)              # first row = column names, skipped
+    print(&quot;Header:&quot;, header)
+    total = 0
+    count = 0
+    for row in r:
+        marks = int(row[2])       # &#x27;88&#x27; -&gt; 88
+        total += marks
+        count += 1
+        print(row[0], row[1], marks, sep=&quot;\t&quot;)
+print(&quot;Records:&quot;, count, &quot;Average:&quot;, total / count)</code></pre>
+<p>Output:</p>
+<pre><code>Header: [&#x27;RollNo&#x27;, &#x27;Name&#x27;, &#x27;Marks&#x27;]
+1	Aditi	88
+2	Bharat	72
+3	Chitra	95
+4	Dev	64
+Records: 4 Average: 79.75</code></pre>
+<p>Without <code>next(r)</code>, the loop would try <code>int(&#x27;Marks&#x27;)</code> on the header row and crash with <code>ValueError</code>. If the file has no header (as in some board questions), do not call <code>next()</code>, or you will lose the first real record.</p>
+<h2 id="5-9-searching-and-counting-records">5.9 Searching and counting records</h2>
+<p>The examples in 5.9 to 5.13 use an employee file <code>emp.csv</code> with <strong>no header row</strong>, where each record is <code>[EmpID, Name, Department, Salary]</code>. It was created by the input program in 5.13 and contains:</p>
+<pre><code>101,Neha,Sales,38000
+102,Arjun,Accounts,52000
+103,Zoya,Sales,45000
+104,Manav,IT,61000</code></pre>
+<p><strong>Searching</strong> means reading records one by one and comparing a field with the value wanted; <strong>counting</strong> means adding 1 for each record that meets a condition. Remember to convert fields before numeric comparisons.</p>
+<pre><code>import csv
+
+def high_earners(limit):
+    &quot;&quot;&quot;Display employees earning more than limit.&quot;&quot;&quot;
+    with open(&quot;emp.csv&quot;, newline=&quot;&quot;) as f:
+        for eid, name, dept, salary in csv.reader(f):   # unpack the 4 fields
+            if int(salary) &gt; limit:
+                print(eid, name, dept, salary)
+
+def count_dept(d):
+    &quot;&quot;&quot;Count employees of one department.&quot;&quot;&quot;
+    n = 0
+    with open(&quot;emp.csv&quot;, newline=&quot;&quot;) as f:
+        for row in csv.reader(f):
+            if row[2].lower() == d.lower():
+                n += 1
+    return n
+
+def search(eid):
+    &quot;&quot;&quot;Return the record of an employee ID, or None.&quot;&quot;&quot;
+    with open(&quot;emp.csv&quot;, newline=&quot;&quot;) as f:
+        for row in csv.reader(f):
+            if int(row[0]) == eid:
+                return row
+    return None
+
+print(&quot;--- salary &gt; 40000&quot;); high_earners(40000)
+print(&quot;Sales staff:&quot;, count_dept(&quot;sales&quot;))
+print(&quot;Search 103:&quot;, search(103))
+print(&quot;Search 200:&quot;, search(200))</code></pre>
+<p>Output:</p>
+<pre><code>--- salary &gt; 40000
+102 Arjun Accounts 52000
+103 Zoya Sales 45000
+104 Manav IT 61000
+Sales staff: 2
+Search 103: [&#x27;103&#x27;, &#x27;Zoya&#x27;, &#x27;Sales&#x27;, &#x27;45000&#x27;]
+Search 200: None</code></pre>
+<p>Notes:</p>
+<ul><li><code>for eid, name, dept, salary in csv.reader(f)</code> unpacks each four-field list straight into variables. It works only if every record has exactly four fields.</li><li>Comparing <code>row[2].lower()</code> with <code>d.lower()</code> makes the search case-insensitive.</li><li>Returning from inside the <code>with</code> block is fine: the file is still closed automatically.</li><li>To <strong>count all records</strong>, add 1 for every row (and skip the header first if there is one):</li></ul>
+<pre><code>import csv
+def count_records(fname):
+    with open(fname, newline=&quot;&quot;) as f:
+        r = csv.reader(f)
+        next(r)                     # skip header
+        n = 0
+        for row in r:
+            n += 1
+    return n
+print(&quot;Number of records:&quot;, count_records(&quot;student.csv&quot;))</code></pre>
+<p>Output:</p>
+<pre><code>Number of records: 4</code></pre>
+<h2 id="5-10-appending-records">5.10 Appending records</h2>
+<p>Opening in <code>&#x27;a&#x27;</code> mode keeps all existing records and adds new ones at the end. This is the mode for &quot;add a record&quot; functions, so that every call adds to the file instead of wiping it.</p>
+<pre><code>import csv
+def append_student(row):
+    with open(&quot;student.csv&quot;, &quot;a&quot;, newline=&quot;&quot;) as f:   # &#x27;a&#x27; keeps old rows
+        csv.writer(f).writerow(row)
+
+append_student([5, &quot;Esha&quot;, 81])</code></pre>
+<p><code>student.csv</code> now ends with the line <code>5,Esha,81</code>. Opening in <code>&#x27;w&#x27;</code> mode here would have destroyed the header and all four earlier records.</p>
+<h2 id="5-11-updating-and-deleting-records">5.11 Updating and deleting records</h2>
+<p>A CSV file is plain text with records of different lengths, so we cannot safely change one record &quot;in place&quot; (the new line may be longer or shorter than the old one). The standard method has three steps:</p>
+<ol><li><strong>Read</strong> all records into a list with <code>list(csv.reader(f))</code>.</li><li><strong>Change</strong> the list in memory: modify a field, or leave out a record.</li><li><strong>Rewrite</strong> the whole file in <code>&#x27;w&#x27;</code> mode with <code>writerows()</code>.</li></ol>
+<pre><code>import csv
+
+def update_marks(roll, new_marks):
+    &quot;&quot;&quot;Read all rows, change the matching one, rewrite the file.&quot;&quot;&quot;
+    with open(&quot;student.csv&quot;, &quot;r&quot;, newline=&quot;&quot;) as f:
+        rows = list(csv.reader(f))
+    found = False
+    for row in rows[1:]:                 # rows[0] is the header
+        if int(row[0]) == roll:
+            row[2] = new_marks
+            found = True
+    with open(&quot;student.csv&quot;, &quot;w&quot;, newline=&quot;&quot;) as f:
+        csv.writer(f).writerows(rows)
+    return found
+
+def delete_student(roll):
+    &quot;&quot;&quot;Rewrite the file without the record of this roll number.&quot;&quot;&quot;
+    with open(&quot;student.csv&quot;, &quot;r&quot;, newline=&quot;&quot;) as f:
+        rows = list(csv.reader(f))
+    keep = [rows[0]] + [r for r in rows[1:] if int(r[0]) != roll]
+    with open(&quot;student.csv&quot;, &quot;w&quot;, newline=&quot;&quot;) as f:
+        csv.writer(f).writerows(keep)
+    return len(rows) - len(keep)
+
+print(&quot;Updated:&quot;, update_marks(2, 78))
+print(&quot;Updated:&quot;, update_marks(9, 50))
+print(&quot;Deleted:&quot;, delete_student(4))
+print(open(&quot;student.csv&quot;).read(), end=&quot;&quot;)</code></pre>
+<p>Output (run after appending Esha in 5.10):</p>
+<pre><code>Updated: True
+Updated: False
+Deleted: 1
+RollNo,Name,Marks
+1,Aditi,88
+2,Bharat,78
+3,Chitra,95
+5,Esha,81</code></pre>
+<p>Bharat&#x27;s marks changed from 72 to 78, roll number 9 did not exist, and Dev (roll 4) was removed.</p>
+<p>Why <code>rows[1:]</code>? Because <code>rows[0]</code> is the header, and <code>int(&#x27;RollNo&#x27;)</code> would raise <code>ValueError</code>. Note that the file must be closed after reading (the first <code>with</code> block ends) before it is reopened in <code>&#x27;w&#x27;</code> mode. For very large files, the same job can be done by writing the kept/changed records to a temporary file and renaming it, as with binary files in the previous chapter.</p>
+<p>Another update example, raising the salary of every employee of one department by a percentage in <code>emp.csv</code> (no header):</p>
+<pre><code>import csv
+def raise_salary(dept, percent):
+    with open(&quot;emp.csv&quot;, newline=&quot;&quot;) as f:
+        rows = list(csv.reader(f))
+    changed = 0
+    for row in rows:
+        if row[2] == dept:
+            row[3] = round(int(row[3]) * (100 + percent) / 100)
+            changed += 1
+    with open(&quot;emp.csv&quot;, &quot;w&quot;, newline=&quot;&quot;) as f:
+        csv.writer(f).writerows(rows)
+    return changed
+print(&quot;Changed:&quot;, raise_salary(&quot;Sales&quot;, 10))
+print(open(&quot;emp.csv&quot;).read(), end=&quot;&quot;)</code></pre>
+<p>Output:</p>
+<pre><code>Changed: 2
+101,Neha,Sales,41800
+102,Arjun,Accounts,52000
+103,Zoya,Sales,49500
+104,Manav,IT,61000</code></pre>
+<h2 id="5-12-copying-records-to-another-csv-file">5.12 Copying records to another CSV file</h2>
+<p>Open the source for reading and the target for writing in one <code>with</code> statement, copy the header, then write only the records that meet the condition.</p>
+<pre><code>import csv
+
+def copy_toppers(src, dst, cutoff):
+    &quot;&quot;&quot;Copy header + rows with marks &gt;= cutoff to another CSV file.&quot;&quot;&quot;
+    n = 0
+    with open(src, newline=&quot;&quot;) as fin, open(dst, &quot;w&quot;, newline=&quot;&quot;) as fout:
+        r = csv.reader(fin)
+        w = csv.writer(fout)
+        w.writerow(next(r))              # copy the header
+        for row in r:
+            if int(row[2]) &gt;= cutoff:
+                w.writerow(row)
+                n += 1
+    return n
+
+print(&quot;Copied:&quot;, copy_toppers(&quot;student.csv&quot;, &quot;toppers.csv&quot;, 80))
+print(open(&quot;toppers.csv&quot;).read(), end=&quot;&quot;)</code></pre>
+<p>Output (on the updated <code>student.csv</code> from 5.11):</p>
+<pre><code>Copied: 3
+RollNo,Name,Marks
+1,Aditi,88
+3,Chitra,95
+5,Esha,81</code></pre>
+<p>Each <code>row</code> read is a list, which is exactly what <code>writerow()</code> needs, so records can be copied without any conversion.</p>
+<h2 id="5-13-common-board-programs">5.13 Common board programs</h2>
+<h3 id="adding-employee-records-typed-by-the-user-then-processing-them">Adding employee records typed by the user, then processing them</h3>
+<p>This is the most typical board question: one function adds records using <code>input()</code>, others display or count records meeting a condition.</p>
+<pre><code>import csv
+
+def add_employees():
+    &quot;&quot;&quot;Append employee records typed by the user to emp.csv.&quot;&quot;&quot;
+    with open(&quot;emp.csv&quot;, &quot;a&quot;, newline=&quot;&quot;) as f:
+        w = csv.writer(f)
+        while True:
+            eid = int(input(&quot;Employee ID : &quot;))
+            name = input(&quot;Name        : &quot;)
+            dept = input(&quot;Department  : &quot;)
+            salary = int(input(&quot;Salary      : &quot;))
+            w.writerow([eid, name, dept, salary])
+            if input(&quot;More (y/n)? &quot;).lower() != &quot;y&quot;:
+                break
+
+def show_all():
+    &quot;&quot;&quot;Display every record.&quot;&quot;&quot;
+    with open(&quot;emp.csv&quot;, newline=&quot;&quot;) as f:
+        for row in csv.reader(f):
+            print(row)
+
+add_employees()
+print(&quot;--- all&quot;); show_all()</code></pre>
+<p>Sample run (starting with no <code>emp.csv</code>):</p>
+<pre><code>Employee ID : 101
+Name        : Neha
+Department  : Sales
+Salary      : 38000
+More (y/n)? y
+Employee ID : 102
+Name        : Arjun
+Department  : Accounts
+Salary      : 52000
+More (y/n)? y
+Employee ID : 103
+Name        : Zoya
+Department  : Sales
+Salary      : 45000
+More (y/n)? y
+Employee ID : 104
+Name        : Manav
+Department  : IT
+Salary      : 61000
+More (y/n)? n
+--- all
+[&#x27;101&#x27;, &#x27;Neha&#x27;, &#x27;Sales&#x27;, &#x27;38000&#x27;]
+[&#x27;102&#x27;, &#x27;Arjun&#x27;, &#x27;Accounts&#x27;, &#x27;52000&#x27;]
+[&#x27;103&#x27;, &#x27;Zoya&#x27;, &#x27;Sales&#x27;, &#x27;45000&#x27;]
+[&#x27;104&#x27;, &#x27;Manav&#x27;, &#x27;IT&#x27;, &#x27;61000&#x27;]</code></pre>
+<p>The functions <code>high_earners()</code>, <code>count_dept()</code> and <code>search()</code> from 5.9 were run on this same file.</p>
+<h3 id="finding-the-record-with-the-highest-value">Finding the record with the highest value</h3>
+<pre><code>import csv
+def topper():
+    with open(&quot;student.csv&quot;, newline=&quot;&quot;) as f:
+        r = csv.reader(f)
+        next(r)
+        best = None
+        for row in r:
+            if best is None or int(row[2]) &gt; int(best[2]):
+                best = row
+    print(&quot;Topper:&quot;, best[1], &quot;with&quot;, best[2], &quot;marks&quot;)
+topper()</code></pre>
+<p>Output (on the original four-student file):</p>
+<pre><code>Topper: Chitra with 95 marks</code></pre>
+<h3 id="a-checklist-for-any-csv-program">A checklist for any CSV program</h3>
+<ol><li><code>import csv</code> at the top.</li><li>Choose the mode: <code>&#x27;w&#x27;</code> to create, <code>&#x27;a&#x27;</code> to add, <code>&#x27;r&#x27;</code> to read. Always <code>newline=&quot;&quot;</code>.</li><li>Writing: <code>w = csv.writer(f)</code>, then <code>w.writerow(list)</code> or <code>w.writerows(list_of_lists)</code>.</li><li>Reading: <code>r = csv.reader(f)</code>, <code>next(r)</code> if there is a header, then <code>for row in r:</code>.</li><li>Convert with <code>int()</code>/<code>float()</code> before comparing or adding numbers.</li><li>Keep reading/writing inside the <code>with</code> block (or close the file at the end).</li></ol>
+<h2 id="5-14-beyond-syllabus-csv-dictwriter-and-csv-dictreader">5.14 Beyond syllabus: csv.DictWriter and csv.DictReader</h2>
+<p><em>This section is beyond the CBSE syllabus. Read it for understanding; board questions use writer() and reader().</em></p>
+<p><code>DictWriter</code> writes records given as <strong>dictionaries</strong>, and <code>DictReader</code> returns each record as a dictionary whose keys come from the header row. Fields are then accessed by name (<code>rec[&quot;Marks&quot;]</code>) instead of position (<code>row[2]</code>).</p>
+<pre><code>import csv
+fields = [&quot;RollNo&quot;, &quot;Name&quot;, &quot;Marks&quot;]
+with open(&quot;dstudent.csv&quot;, &quot;w&quot;, newline=&quot;&quot;) as f:
+    w = csv.DictWriter(f, fieldnames=fields)
+    w.writeheader()                                    # writes the header row
+    w.writerow({&quot;RollNo&quot;: 1, &quot;Name&quot;: &quot;Aditi&quot;, &quot;Marks&quot;: 88})
+    w.writerows([{&quot;RollNo&quot;: 2, &quot;Name&quot;: &quot;Bharat&quot;, &quot;Marks&quot;: 72},
+                 {&quot;Name&quot;: &quot;Chitra&quot;, &quot;RollNo&quot;: 3, &quot;Marks&quot;: 95}])
+print(open(&quot;dstudent.csv&quot;).read(), end=&quot;&quot;)
+with open(&quot;dstudent.csv&quot;, newline=&quot;&quot;) as f:
+    for rec in csv.DictReader(f):                      # header used as keys
+        print(rec[&quot;Name&quot;], int(rec[&quot;Marks&quot;]) + 2)
+with open(&quot;dstudent.csv&quot;, newline=&quot;&quot;) as f:
+    print(next(csv.DictReader(f)))</code></pre>
+<p>Output:</p>
+<pre><code>RollNo,Name,Marks
+1,Aditi,88
+2,Bharat,72
+3,Chitra,95
+Aditi 90
+Bharat 74
+Chitra 97
+{&#x27;RollNo&#x27;: &#x27;1&#x27;, &#x27;Name&#x27;: &#x27;Aditi&#x27;, &#x27;Marks&#x27;: &#x27;88&#x27;}</code></pre>
+<p>Notes: <code>fieldnames</code> fixes the column order, so the third dictionary, written with keys in a different order, still lands in the right columns. <code>DictReader</code> uses the first row as keys automatically, so no <code>next()</code> is needed to skip it. Values are still strings.</p>
+<h2 id="key-terms">Key terms</h2>
+<ul><li><strong>CSV (Comma Separated Values) file:</strong> a plain text file that stores tabular data, one record per line, with fields separated by a delimiter.</li><li><strong>Record:</strong> one row of data (one line of the file).</li><li><strong>Field:</strong> one value within a record.</li><li><strong>Header row:</strong> an optional first line holding the field names.</li><li><strong>Delimiter:</strong> the character separating fields; comma by default, set with the <code>delimiter</code> argument.</li><li><strong>csv module:</strong> Python&#x27;s built-in module for reading and writing CSV files.</li><li><strong>Writer object:</strong> returned by <code>csv.writer()</code>; converts lists/tuples into delimited lines using <code>writerow()</code> and <code>writerows()</code>.</li><li><strong>Reader object:</strong> returned by <code>csv.reader()</code>; an iterator that gives each line as a list of strings.</li><li><strong>newline=&quot;&quot;:</strong> argument to <code>open()</code> that switches off newline translation, so that the csv module controls line endings itself.</li><li><strong>Line terminator:</strong> the characters written at the end of each record; <code>\r\n</code> by default for csv.writer.</li></ul>
+<h2 id="summary-key-points-to-remember">Summary / Key points to remember</h2>
+<ul><li>A CSV file is a text file holding a table: records in lines, fields separated by commas (or another delimiter).</li><li>CSV files open in text editors and spreadsheets and are used to exchange data between programs.</li><li><code>import csv</code>; open the file with <code>open(name, mode, newline=&quot;&quot;)</code> in <code>&#x27;w&#x27;</code>, <code>&#x27;a&#x27;</code> or <code>&#x27;r&#x27;</code> mode; close it or use <code>with</code>.</li><li><code>newline=&quot;&quot;</code> prevents <code>\r\n</code> from becoming <code>\r\r\n</code> on Windows, which would show as blank rows (empty lists when read).</li><li><code>csv.writer(f, delimiter=&quot;,&quot;)</code> gives a writer; <code>writerow(list)</code> writes one record; <code>writerows(list_of_lists)</code> writes many.</li><li><code>csv.reader(f, delimiter=&quot;,&quot;)</code> gives a reader; a <code>for</code> loop over it gives each record as a <strong>list of strings</strong>.</li><li>Convert with <code>int()</code>/<code>float()</code> before calculations or numeric comparisons.</li><li><code>next(reader)</code> skips (and returns) the header row.</li><li>Search/count: loop over records with an <code>if</code>. Append: <code>&#x27;a&#x27;</code> mode. Update/delete: read all into a list, change it, rewrite in <code>&#x27;w&#x27;</code> mode. Copy: read from one file, write selected rows to another.</li><li>Read with the same delimiter you wrote with; let the csv module handle commas inside values (it adds quotes).</li></ul>
+<h2 id="common-mistakes-in-the-exam">Common mistakes in the exam</h2>
+<ul><li>Forgetting <code>import csv</code>, or writing <code>csv.Writer</code>/<code>csv.Reader</code> (the functions are lowercase: <code>csv.writer</code>, <code>csv.reader</code>).</li><li>Calling <code>writerow()</code> on the file object (<code>f.writerow(...)</code>); it is a method of the writer object (<code>w.writerow(...)</code>).</li><li>Passing a string to <code>writerow()</code>: <code>writerow(&quot;Aditi&quot;)</code> writes <code>A,d,i,t,i</code>.</li><li>Using <code>writerow()</code> with a nested list meant for <code>writerows()</code>, or vice versa.</li><li>Opening in <code>&#x27;w&#x27;</code> mode inside an &quot;add record&quot; function, so every call erases the earlier records. Use <code>&#x27;a&#x27;</code>.</li><li>Omitting <code>newline=&quot;&quot;</code>, giving blank rows on Windows.</li><li>Comparing <code>row[2] &gt; 50</code> without <code>int()</code>: in Python 3 comparing <code>str</code> with <code>int</code> raises <code>TypeError</code>.</li><li>Forgetting <code>next()</code> when the file has a header, so <code>int(&#x27;Marks&#x27;)</code> raises <code>ValueError</code>; or calling <code>next()</code> when there is no header, losing a record.</li><li>Iterating over the reader after the <code>with</code> block has closed the file (<code>ValueError: I/O operation on closed file.</code>).</li><li>Reading a <code>;</code> or <code>|</code> delimited file without passing the same <code>delimiter</code>.</li></ul>
+<h2 id="exercise-solutions">Exercise solutions</h2>
+<p><strong>1. What is a CSV file? Write any two advantages of storing data in CSV format.</strong></p>
+<p>A CSV (Comma Separated Values) file is a plain text file that stores tabular data. Each line of the file is one record (row), and the fields (columns) within a record are separated by a delimiter, which is a comma by default. Its extension is <code>.csv</code>.</p>
+<p>Advantages: (i) It is simple, human-readable text, and opens directly in spreadsheet software such as Excel, which shows it as a table. (ii) Almost all databases, spreadsheets and programming languages can import and export CSV, so it is convenient for transferring data between programs. (Also: it is compact, as it stores only data without formatting.)</p>
+<p><strong>2. What is a delimiter? What is the default delimiter used by csv.writer()? Write a statement to create a writer object that uses a semicolon as the delimiter for a file object <code>f</code>.</strong></p>
+<p>A delimiter is the character that separates one field from the next within a record of a CSV file. The default delimiter of <code>csv.writer()</code> (and <code>csv.reader()</code>) is the comma <code>,</code>. Statement:</p>
+<pre><code>w = csv.writer(f, delimiter=&quot;;&quot;)</code></pre>
+<p><strong>3. Is a CSV file a text file or a binary file? Justify your answer.</strong></p>
+<p>A CSV file is a <strong>text file</strong>. It contains only characters (letters, digits, commas and line endings) encoded in ASCII/Unicode, it is organised in lines, it can be opened and read in any text editor, and Python opens it in text mode (<code>&#x27;r&#x27;</code>, <code>&#x27;w&#x27;</code>, <code>&#x27;a&#x27;</code>), not in a binary mode. Unlike a pickled binary file, the values are stored as readable text and are read back as strings.</p>
+<p><strong>4. Differentiate between a text file, a binary file and a CSV file (any three points).</strong></p>
+<div class="table"><table><thead><tr><th>Text file</th><th>Binary file</th><th>CSV file</th></tr></thead><tbody><tr><td>Free-form characters in lines</td><td>Raw bytes, e.g. pickled objects</td><td>Tabular data: records in lines, fields separated by a delimiter</td></tr><tr><td>Human readable</td><td>Not human readable</td><td>Human readable; also opens as a table in a spreadsheet</td></tr><tr><td>Read/written with <code>read()</code>, <code>write()</code> etc.; no module needed</td><td>Uses the <code>pickle</code> module: <code>dump()</code>, <code>load()</code></td><td>Uses the <code>csv</code> module: <code>writer()</code>, <code>writerow()</code>, <code>writerows()</code>, <code>reader()</code></td></tr><tr><td>Modes <code>r, w, a</code></td><td>Modes <code>rb, wb, ab</code></td><td>Text modes with <code>newline=&quot;&quot;</code></td></tr></tbody></table></div>
+<p><strong>5. Why is the argument <code>newline=&quot;&quot;</code> used while opening a CSV file? What happens if it is omitted on Windows?</strong></p>
+<p><code>csv.writer</code> ends every record with <code>\r\n</code> itself. In text mode, Python normally translates each <code>\n</code> written into the operating system&#x27;s line ending; on Windows that is <code>\r\n</code>. If <code>newline=&quot;&quot;</code> is omitted, the writer&#x27;s <code>\r\n</code> becomes <code>\r\r\n</code> on disk. Spreadsheets and <code>csv.reader</code> then see an extra line break after every record, which appears as a <strong>blank row</strong> between records (an empty list <code>[]</code> when read in Python). Writing <code>newline=&quot;&quot;</code> turns off this translation so the csv module controls the line endings, giving exactly one <code>\r\n</code> per record; while reading, it also lets the reader correctly handle line breaks inside quoted fields.</p>
+<p><strong>6. Differentiate between writerow() and writerows() with an example.</strong></p>
+<div class="table"><table><thead><tr><th>writerow()</th><th>writerows()</th></tr></thead><tbody><tr><td>Writes one record</td><td>Writes multiple records in one call</td></tr><tr><td>Argument: a single list/tuple</td><td>Argument: a list/tuple of lists/tuples</td></tr><tr><td><code>w.writerow([1, &quot;Aditi&quot;, 88])</code></td><td><code>w.writerows([[2, &quot;Bharat&quot;, 72], [3, &quot;Chitra&quot;, 95]])</code></td></tr></tbody></table></div>
+<p>Both belong to the writer object returned by <code>csv.writer()</code>.</p>
+<p><strong>7. What does csv.reader() return? What is the data type of the values obtained when a CSV file is read? Explain with an example.</strong></p>
+<p><code>csv.reader(file_object)</code> returns a <strong>reader object</strong>, an iterator over the lines of the file. Each iteration of a <code>for</code> loop over it gives <strong>one record as a list</strong>, and <strong>every element of the list is a string</strong>, whatever was originally written. For example, the record written as <code>[1, &quot;Aditi&quot;, 88]</code> is read back as <code>[&#x27;1&#x27;, &#x27;Aditi&#x27;, &#x27;88&#x27;]</code>. To use the marks as a number we must write <code>int(row[2])</code>; <code>row[2] + 5</code> raises <code>TypeError: can only concatenate str (not &quot;int&quot;) to str</code>.</p>
+<p><strong>8. Write the contents of the file <code>marks.csv</code> and the output produced by the following code.</strong></p>
+<pre><code>import csv
+f = open(&quot;marks.csv&quot;, &quot;w&quot;, newline=&quot;&quot;)
+w = csv.writer(f, delimiter=&quot;;&quot;)
+w.writerow([&quot;Name&quot;, &quot;Maths&quot;, &quot;CS&quot;])
+w.writerows([(&quot;Ira&quot;, 90, 85), (&quot;Om&quot;, 76, 92)])
+w.writerow([&quot;Pia&quot;])
+f.close()
+f = open(&quot;marks.csv&quot;, newline=&quot;&quot;)
+r = csv.reader(f, delimiter=&quot;;&quot;)
+next(r)
+for row in r:
+    print(len(row), row)
+f.close()</code></pre>
+<p>Contents of <code>marks.csv</code>:</p>
+<pre><code>Name;Maths;CS
+Ira;90;85
+Om;76;92
+Pia</code></pre>
+<p>Output:</p>
+<pre><code>3 [&#x27;Ira&#x27;, &#x27;90&#x27;, &#x27;85&#x27;]
+3 [&#x27;Om&#x27;, &#x27;76&#x27;, &#x27;92&#x27;]
+1 [&#x27;Pia&#x27;]</code></pre>
+<p>The header is skipped by <code>next(r)</code>; tuples are accepted by <code>writerows()</code>; the numbers come back as strings; the last record has only one field.</p>
+<p><strong>9. Write a function <code>count_records(fname)</code> that returns the number of records in a CSV file that has a header row.</strong></p>
+<pre><code>import csv
+def count_records(fname):
+    with open(fname, newline=&quot;&quot;) as f:
+        r = csv.reader(f)
+        next(r)                     # skip header
+        n = 0
+        for row in r:
+            n += 1
+    return n
+print(&quot;Number of records:&quot;, count_records(&quot;student.csv&quot;))</code></pre>
+<p>Output for <code>student.csv</code> (header + 4 students):</p>
+<pre><code>Number of records: 4</code></pre>
+<p><strong>10. Write two functions for a file <code>product.csv</code> storing <code>[ProductID, Name, Price]</code> without a header: <code>add_record()</code> to input one product from the user and add it to the file, and <code>display_low()</code> to display products whose price is below 100.</strong></p>
+<pre><code>import csv
+
+def add_record():
+    pid = input(&quot;Product ID: &quot;)
+    pname = input(&quot;Name: &quot;)
+    price = float(input(&quot;Price: &quot;))
+    with open(&quot;product.csv&quot;, &quot;a&quot;, newline=&quot;&quot;) as f:
+        csv.writer(f).writerow([pid, pname, price])
+
+def display_low():
+    with open(&quot;product.csv&quot;, newline=&quot;&quot;) as f:
+        for pid, pname, price in csv.reader(f):
+            if float(price) &lt; 100:
+                print(pid, pname, price)
+
+for _ in range(3):
+    add_record()
+print(&quot;Products under 100:&quot;)
+display_low()</code></pre>
+<p>Sample run (inputs: P1 Pencil box 85; P2 Geometry set 140; P3 Glue stick 30), final output:</p>
+<pre><code>Products under 100:
+P1 Pencil box 85.0
+P3 Glue stick 30.0</code></pre>
+<p><code>product.csv</code> holds <code>P1,Pencil box,85.0</code>, <code>P2,Geometry set,140.0</code>, <code>P3,Glue stick,30.0</code>. Mode <code>&#x27;a&#x27;</code> ensures each call adds a product instead of erasing earlier ones.</p>
+<p><strong>11. A file <code>contacts.csv</code> has a header <code>Name,Phone</code>. Write a function <code>find_phone(name)</code> that displays the phone number of the given name (case-insensitive), or a &quot;not found&quot; message.</strong></p>
+<pre><code>import csv
+def find_phone(name):
+    found = False
+    with open(&quot;contacts.csv&quot;, newline=&quot;&quot;) as f:
+        r = csv.reader(f)
+        next(r)                                  # skip header
+        for row in r:
+            if row[0].lower() == name.lower():
+                print(row[0], &quot;:&quot;, row[1])
+                found = True
+    if not found:
+        print(name, &quot;not found&quot;)
+
+find_phone(&quot;kavya&quot;)
+find_phone(&quot;Meera&quot;)</code></pre>
+<p>Output, with records <code>Kavya,98100xxxx1</code>, <code>Rohan,98110xxxx2</code>, <code>Kavya Jain,98120xxxx3</code>:</p>
+<pre><code>Kavya : 98100xxxx1
+Meera not found</code></pre>
+<p>Only the exact name &quot;Kavya&quot; matches; &quot;Kavya Jain&quot; is a different value. Phone numbers are kept as strings, which is correct, since they are not used in calculations.</p>
+<p><strong>12. Write a function <code>make_merit()</code> that copies the header and the records of students scoring more than 90 from <code>student.csv</code> (<code>RollNo,Name,Marks</code>) into a new file <code>merit.csv</code>.</strong></p>
+<pre><code>import csv
+def make_merit():
+    n = 0
+    with open(&quot;student.csv&quot;, newline=&quot;&quot;) as fin, \
+         open(&quot;merit.csv&quot;, &quot;w&quot;, newline=&quot;&quot;) as fout:
+        r = csv.reader(fin)
+        w = csv.writer(fout)
+        w.writerow(next(r))            # header
+        for row in r:
+            if int(row[2]) &gt; 90:
+                w.writerow(row)
+                n += 1
+    print(n, &quot;record(s) copied&quot;)
+make_merit()
+print(open(&quot;merit.csv&quot;).read(), end=&quot;&quot;)</code></pre>
+<p>Output (original four students):</p>
+<pre><code>1 record(s) copied
+RollNo,Name,Marks
+3,Chitra,95</code></pre>
+<p><strong>13. Write a function <code>raise_salary(dept, percent)</code> that increases the salary of all employees of a given department in <code>emp.csv</code> (<code>[EmpID, Name, Department, Salary]</code>, no header) by the given percentage, and returns how many records were changed.</strong></p>
+<pre><code>import csv
+def raise_salary(dept, percent):
+    with open(&quot;emp.csv&quot;, newline=&quot;&quot;) as f:
+        rows = list(csv.reader(f))             # 1. read all
+    changed = 0
+    for row in rows:                           # 2. change in memory
+        if row[2] == dept:
+            row[3] = round(int(row[3]) * (100 + percent) / 100)
+            changed += 1
+    with open(&quot;emp.csv&quot;, &quot;w&quot;, newline=&quot;&quot;) as f:
+        csv.writer(f).writerows(rows)          # 3. rewrite
+    return changed
+print(&quot;Changed:&quot;, raise_salary(&quot;Sales&quot;, 10))</code></pre>
+<p>Output: <code>Changed: 2</code>. The Sales salaries 38000 and 45000 become 41800 and 49500; the other records are written back unchanged. The whole file is rewritten because a CSV line cannot be changed in place safely.</p>
+<p><strong>14. Write a program that asks how many books to enter, stores <code>BookID, Title, Price, Qty</code> with a header in <code>books.csv</code>, then reads the file and displays each book&#x27;s stock value (Price × Qty) and the total.</strong></p>
+<pre><code>import csv
+n = int(input(&quot;How many books? &quot;))
+with open(&quot;books.csv&quot;, &quot;w&quot;, newline=&quot;&quot;) as f:
+    w = csv.writer(f)
+    w.writerow([&quot;BookID&quot;, &quot;Title&quot;, &quot;Price&quot;, &quot;Qty&quot;])
+    for i in range(n):
+        bid = input(&quot;Book ID: &quot;)
+        title = input(&quot;Title: &quot;)
+        price = float(input(&quot;Price: &quot;))
+        qty = int(input(&quot;Qty: &quot;))
+        w.writerow([bid, title, price, qty])
+
+total = 0
+with open(&quot;books.csv&quot;, newline=&quot;&quot;) as f:
+    r = csv.reader(f)
+    next(r)
+    for bid, title, price, qty in r:
+        value = float(price) * int(qty)
+        print(bid, title, value)
+        total += value
+print(&quot;Total stock value:&quot;, total)</code></pre>
+<p>Sample run (inputs: 2 books; B1 Python Basics 250 4; B2 Data Stories 199.5 2), output after the prompts:</p>
+<pre><code>B1 Python Basics 1000.0
+B2 Data Stories 399.0
+Total stock value: 1399.0</code></pre>
+<p><strong>15. Write a function <code>topper()</code> that displays the name and marks of the student with the highest marks in <code>student.csv</code>.</strong></p>
+<pre><code>import csv
+def topper():
+    with open(&quot;student.csv&quot;, newline=&quot;&quot;) as f:
+        r = csv.reader(f)
+        next(r)
+        best = None
+        for row in r:
+            if best is None or int(row[2]) &gt; int(best[2]):
+                best = row
+    print(&quot;Topper:&quot;, best[1], &quot;with&quot;, best[2], &quot;marks&quot;)
+topper()</code></pre>
+<p>Output: <code>Topper: Chitra with 95 marks</code>. The marks are converted with <code>int()</code>; comparing them as strings would give wrong results in general (as strings, <code>&#x27;100&#x27; &lt; &#x27;95&#x27;</code>).</p>
+<p><strong>16. Write user-defined functions for a file <code>record.csv</code> storing <code>[EmpID, Name, Mobile]</code>: (i) <code>ADD()</code> to input a record from the user and add it to the file; (ii) <code>COUNTR()</code> to count and display the number of records.</strong></p>
+<pre><code>import csv
+def ADD():
+    with open(&quot;record.csv&quot;, &quot;a&quot;, newline=&quot;&quot;) as f:
+        w = csv.writer(f)
+        empid = input(&quot;Employee ID: &quot;)
+        name = input(&quot;Name: &quot;)
+        mobile = input(&quot;Mobile: &quot;)
+        w.writerow([empid, name, mobile])
+
+def COUNTR():
+    with open(&quot;record.csv&quot;, newline=&quot;&quot;) as f:
+        count = 0
+        for row in csv.reader(f):
+            count += 1
+    print(&quot;Number of records:&quot;, count)
+
+ADD()
+ADD()
+COUNTR()</code></pre>
+<p>Sample run (inputs: E1 Tanvi 90000xxxx1; E2 Yash 90000xxxx2), final output:</p>
+<pre><code>Number of records: 2</code></pre>
+<p><strong>17. Explain why a CSV record cannot normally be updated &quot;in place&quot;, and describe the method used to update a CSV file.</strong></p>
+<p>Records in a CSV file are lines of text of different lengths. If one field is changed, the line usually becomes longer or shorter, so writing it back at the same position would either overwrite the start of the next record or leave leftover characters. There is also no direct way to locate the start of record number n without reading all the lines before it. So the standard method is: (1) open the file in <code>&#x27;r&#x27;</code> mode and read all records into a list with <code>list(csv.reader(f))</code>; (2) change the required field(s) in that list, or remove a record to delete it; (3) reopen the file in <code>&#x27;w&#x27;</code> mode and write the whole list back with <code>writerows()</code>. For a very large file, the records can instead be streamed into a temporary file which then replaces the original.</p>
+<h2 id="think-deeper-short-and-long-answers">Think deeper: short and long answers</h2>
+<h3 id="short-answer-questions-3-marks-each">Short answer questions (3 marks each)</h3>
+<p><strong>Q1.</strong> Find the contents of <code>s.csv</code> and the output: a writer <code>w</code> (default comma) calls <code>w.writerow([&quot;CS&quot;])</code>, <code>w.writerow(&quot;CS&quot;)</code>, <code>w.writerows([[&quot;A&quot;, 1], (&quot;B&quot;, 2)])</code>; the file is closed and read with <code>rows = list(csv.reader(f))</code>; then <code>print(rows[2][0] + rows[3][1], len(rows))</code>.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">writerow([&quot;CS&quot;]) writes one record with one field, so the first line is CS.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">writerow(&quot;CS&quot;) treats the string as a sequence of characters, so it writes two fields and the line is C,S.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">writerows writes A,1 and B,2; the tuple is accepted like a list.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">Read back, rows is [[&#x27;CS&#x27;], [&#x27;C&#x27;, &#x27;S&#x27;], [&#x27;A&#x27;, &#x27;1&#x27;], [&#x27;B&#x27;, &#x27;2&#x27;]]; rows[2][0] is &#x27;A&#x27; and rows[3][1] is the string &#x27;2&#x27;.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>The file contains four lines: CS, then C,S, then A,1, then B,2. The second line splits into two fields because writerow() iterates over whatever it is given, and a string is iterated character by character. Reading with csv.reader gives every value as a string, so rows[2][0] + rows[3][1] is &#x27;A&#x27; + &#x27;2&#x27;, which is the string concatenation A2, and there are 4 records. The output is A2 4.</p></div></div>
+<p><strong>Q2.</strong> A student&#x27;s program reads <code>student.csv</code> (with header) and computes <code>total = total + row[2]</code> with <code>total = 0</code>. It crashes. When she changes the start to <code>total = &quot;&quot;</code> it runs but prints <code>88729564</code> instead of 319. Explain both behaviours and correct the code.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">csv.reader returns every field as a string, so row[2] is &#x27;88&#x27;, not 88.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">With total = 0 the expression is int + str, which Python does not allow, so TypeError is raised.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">With total = &quot;&quot; the + operator joins strings, so the four marks are concatenated into 88729564.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">The fix is total = 0 with total = total + int(row[2]), after skipping the header with next(r).</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>A CSV file stores only text, and csv.reader gives every field as a string. Starting with total = 0, the statement adds an int to a str and raises TypeError: unsupported operand type(s) for +: &#x27;int&#x27; and &#x27;str&#x27;. Starting with total = &quot;&quot;, the + operator performs string concatenation, so &#x27;88&#x27;, &#x27;72&#x27;, &#x27;95&#x27; and &#x27;64&#x27; are joined into 88729564. The correct code starts with total = 0, skips the header with next(r) and uses total = total + int(row[2]), which gives 319.</p></div></div>
+<p><strong>Q3.</strong> A program written on Windows creates a CSV file with <code>open(&quot;data.csv&quot;, &quot;w&quot;)</code> and <code>csv.writer</code>. When the file is opened in a spreadsheet, there is a blank row after every record, and reading it with <code>csv.reader</code> gives empty lists. Explain why and how to fix it.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">csv.writer ends each record with the two characters \r\n by default.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">In text mode on Windows, Python converts every \n written into \r\n.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">So each record ends with \r\r\n on disk, and the extra \r is seen as one more line break, producing a blank row.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">Opening the file with newline=&quot;&quot; turns off the translation, so exactly one \r\n is written per record.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>The csv writer already terminates every record with \r\n. Because the file was opened in text mode without newline=&quot;&quot;, Windows newline translation changed the \n into \r\n as well, so each record ended with \r\r\n. Spreadsheets and csv.reader treat the extra \r as an additional line ending, giving an empty row ([] in Python) after each record. The fix is to open the file with open(&quot;data.csv&quot;, &quot;w&quot;, newline=&quot;&quot;), which disables translation and lets the csv module control the line endings.</p></div></div>
+<h3 id="long-answer-question-5-marks">Long answer question (5 marks)</h3>
+<p><strong>Q4.</strong> A school stores results in <code>result.csv</code> with header <code>RollNo,Name,Marks</code>. Explain, with the steps of the code, how you would (a) display students with marks of 90 and above, (b) add a new student without losing old data, and (c) change the marks of a given roll number. Justify the file mode used in each case.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">For display, open the file in r mode with newline=&quot;&quot;, create r = csv.reader(f), skip the header using next(r), and loop over the rows.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">Convert the marks with int(row[2]) and print the row when the value is at least 90.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">To add a student, open in a mode, create w = csv.writer(f) and call w.writerow([roll, name, marks]).</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">To update, read all rows with list(csv.reader(f)) and change row[2] where int(row[0]) equals the roll number, skipping the header row.</span></li><li class="sv-step"><span class="sv-n">5</span><span class="sv-t">Reopen in w mode and write the whole list back with writerows(), then report whether the roll number was found.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>(a) Displaying needs only reading, so the file is opened in &quot;r&quot; mode with newline=&quot;&quot;, which also raises FileNotFoundError if the file is missing rather than silently creating an empty one. A reader object is created with csv.reader(f), and next(r) skips the header row so that int() is never applied to the word Marks. Inside the loop, int(row[2]) &gt;= 90 selects the students, because every field arrives as a string and must be converted for a numeric comparison.</p><p>(b) Adding a student uses &quot;a&quot; (append) mode with newline=&quot;&quot;. Append mode places the file pointer at the end and keeps every existing record, whereas &quot;w&quot; would erase the header and all earlier results. The new record is passed to writerow() as a list such as [21, &quot;Kiran&quot;, 84]; the writer converts the numbers to text and ends the line with \r\n.</p><p>(c) Updating cannot be done in place, because the edited line may be longer or shorter than before and would overwrite or leave behind characters of the next record. So the whole file is read into a list of lists in &quot;r&quot; mode, the matching record&#x27;s marks are changed in memory (starting from rows[1:] to skip the header), and the file is then opened in &quot;w&quot; mode, which empties it, and the complete list is written back with writerows(). The read block must finish, closing the file, before it is reopened for writing.</p></div></div>
+<h2 id="practice-questions">Practice questions</h2>
+<ol><li>(1 mark) What is the default delimiter used by <code>csv.writer()</code>?</li><li>(1 mark) Which built-in function is used to skip the header row while reading a CSV file with a reader object?</li><li>(1 mark) Name the writer method that writes several records in one call.</li><li>(2 marks) Differentiate between <code>csv.reader()</code> and <code>csv.writer()</code>.</li><li>(2 marks) Find the error and correct it: ``<code> import csv with open(&quot;student.csv&quot;, newline=&quot;&quot;) as f: r = csv.reader(f) for row in r: print(row) </code>``</li><li>(2 marks) What will be written in the file by <code>w.writerow(&quot;CS&quot;)</code>, where <code>w</code> is a csv writer with the default delimiter? Why?</li><li>(3 marks) Write a function <code>between()</code> that displays the names of students in <code>student.csv</code> (header <code>RollNo,Name,Marks</code>) whose marks are from 70 to 90, both inclusive.</li><li>(3 marks) Write a function <code>total_salary()</code> that returns the total salary of all employees in <code>emp.csv</code> (<code>[EmpID, Name, Department, Salary]</code>, no header).</li><li>(4 marks, case-based) Ritika is writing a program to store usernames and passwords in <code>users.csv</code> and display them. Fill in the blanks. ``<code> import ______                                  # Statement 1 def add_user(username, password): f = open(&quot;users.csv&quot;, ______, newline=&quot;&quot;)  # Statement 2: keep old data w = csv.______(f)                          # Statement 3 w.______([username, password])             # Statement 4 f.close() def read_users(): with open(&quot;users.csv&quot;, &quot;r&quot;, newline=&quot;&quot;) as f: r = csv.______(f)                      # Statement 5 for row in r: print(row[0], row[1]) </code>``</li><li>(5 marks) Write a menu-driven program for <code>flight.csv</code> storing <code>[FlightNo, Destination, Fare]</code> with functions to (1) add a flight, (2) display flights to a given destination (case-insensitive), (3) count flights with fare above 5000.</li></ol>
+<h3 id="answers">Answers</h3>
+<ol><li>The comma <code>,</code>.</li><li><code>next()</code>, e.g. <code>header = next(r)</code>.</li><li><code>writerows()</code>.</li><li><code>csv.reader(f)</code> returns a reader object used to read a CSV file opened in <code>&#x27;r&#x27;</code> mode; iterating over it gives each record as a list of strings. <code>csv.writer(f)</code> returns a writer object used to write to a file opened in <code>&#x27;w&#x27;</code> or <code>&#x27;a&#x27;</code> mode; its methods <code>writerow()</code> and <code>writerows()</code> convert lists/tuples into delimited lines.</li><li>The loop runs after the <code>with</code> block has closed the file, so it raises <code>ValueError: I/O operation on closed file.</code> Correct by indenting the loop inside the block: ``<code> import csv with open(&quot;student.csv&quot;, newline=&quot;&quot;) as f: r = csv.reader(f) for row in r: print(row) </code>``</li><li>The line <code>C,S</code> is written. <code>writerow()</code> treats its argument as a sequence of fields, and a string is a sequence of characters, so each character becomes a separate field. To write <code>CS</code> as one field, use <code>w.writerow([&quot;CS&quot;])</code>.</li><li> ``<code>python import csv def between(): with open(&quot;student.csv&quot;, newline=&quot;&quot;) as f: r = csv.reader(f) next(r) for roll, name, marks in r: if 70 &lt;= int(marks) &lt;= 90: print(name) </code>`<code> For the four-student file (88, 72, 95, 64) the output is: </code>`<code> Aditi Bharat </code>``</li><li> ``<code>python import csv def total_salary(): t = 0 with open(&quot;emp.csv&quot;, newline=&quot;&quot;) as f: for row in csv.reader(f): t += int(row[3]) return t print(&quot;Total salary:&quot;, total_salary()) </code>`<code> For the four employees in 5.9 the output is </code>Total salary: 196000`.</li><li>Statement 1: <code>csv</code>; Statement 2: <code>&quot;a&quot;</code>; Statement 3: <code>writer</code>; Statement 4: <code>writerow</code>; Statement 5: <code>reader</code>. After <code>add_user(&quot;arnav&quot;, &quot;Ar@123&quot;)</code> and <code>add_user(&quot;diya&quot;, &quot;Di#456&quot;)</code> on a new file, <code>read_users()</code> printed: ``<code> arnav Ar@123 diya Di#456 </code>``</li><li> ```python import csv</li></ol>
+<p>def add_flight(): fno = input(&quot;Flight No: &quot;) dest = input(&quot;Destination: &quot;) fare = int(input(&quot;Fare: &quot;)) with open(&quot;flight.csv&quot;, &quot;a&quot;, newline=&quot;&quot;) as f: csv.writer(f).writerow([fno, dest, fare])</p>
+<p>def show_destination(city): with open(&quot;flight.csv&quot;, newline=&quot;&quot;) as f: for fno, dest, fare in csv.reader(f): if dest.lower() == city.lower(): print(fno, dest, fare)</p>
+<p>def count_costly(): c = 0 with open(&quot;flight.csv&quot;, newline=&quot;&quot;) as f: for row in csv.reader(f): if int(row[2]) &gt; 5000: c += 1 return c</p>
+<p>while True: print(&quot;1. Add  2. Show by destination  3. Count fare &gt; 5000  4. Exit&quot;) ch = input(&quot;Choice: &quot;) if ch == &quot;1&quot;: add_flight() elif ch == &quot;2&quot;: show_destination(input(&quot;City: &quot;)) elif ch == &quot;3&quot;: print(&quot;Flights with fare above 5000:&quot;, count_costly()) elif ch == &quot;4&quot;: break ``<code> Tested by adding F101 Mumbai 4500, F202 Chennai 6200 and F303 Mumbai 7100, then choosing 2 with city </code>mumbai<code>, which displayed </code>F101 Mumbai 4500<code> and </code>F303 Mumbai 7100<code>, and choice 3, which displayed </code>Flights with fare above 5000: 2`.</p>
+    </div></div>
+  </div>
+  <div class="wrap"><aside class="safe" role="note" aria-label="Important: please read"><p class="safe-h">🛡️ Please read before you study</p><ul><li><span aria-hidden="true">📘</span> For study only. These notes are prepared with the help of AI and checked, but they can still contain mistakes. Confirm important facts with your textbook, official sources and teachers. Always check the current CBSE syllabus for your session and follow your NCERT textbook and teachers.</li><li><span aria-hidden="true">🏛️</span> Aarambh is an independent, free library. It is not connected with or approved by CBSE, NCERT, UPSC, NTA, NMC, BCI, any university or any exam board.</li></ul><p class="safe-f">Found an error? <a class="lnk btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Computer%20Science%20%2F%20Chapter%205%20Working%20with%20CSV%20Files.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a> · Read the full <a href="../../../terms/">Terms of use and disclaimer</a>.</p></aside></div>
+  <div class="wrap ch-end">
+    <button class="btn ch-done" type="button" data-done data-key="c12-computer-science/csv-files" data-subj="c12-computer-science" data-title="Working with CSV Files" data-sub="Class 12 Computer Science">✓ Mark this chapter as done</button>
+    <p class="ch-report">Spotted an error in this chapter? <a class="lnk btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Computer%20Science%20%2F%20Chapter%205%20Working%20with%20CSV%20Files.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a> and it will be checked and fixed.</p>
+  </div>
+  <div class="wrap"><nav class="pn" aria-label="Chapters"><a class="pn-prev" href="../../../subjects/c12-computer-science/file-handling-in-python/"><span>Chapter 4</span>File Handling in Python: Text and Binary Files</a><a class="pn-next" href="../../../subjects/c12-computer-science/stack/"><span>Chapter 6</span>Stack</a></nav></div>
+</article>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p class="foot-name">Aarambh</p>
+    <p>Notes for school, UPSC, law, MBBS and personality development. Free to read, download and share for study.</p>
+    <p class="foot-links"><a href="../../../about/">About</a><a href="../../../privacy/">Privacy policy</a><a href="../../../terms/">Terms and disclaimer</a><a href="../../../feedback/">Feedback</a></p>
+    <p class="foot-small">Aarambh is an independent study resource. It is not affiliated with the Union Public Service Commission (UPSC), any government body, or any university.</p>
+    <p class="foot-small">Notes are prepared for exam revision. Check figures, dates and sections against your standard textbooks and the current syllabus before relying on them. MBBS notes are for exam study, not medical advice.</p>
+  </div>
+</footer>
+<script src="../../../assets/site.js?v=da087dc71c" defer></script>
+<script src="../../../assets/quiz.js?v=da087dc71c" defer></script>
+<script src="../../../assets/anim.js?v=da087dc71c" defer></script>
+<script src="../../../assets/level.js?v=da087dc71c" defer></script>
+<script src="../../../assets/solve.js?v=da087dc71c" defer></script>
+<script src="../../../assets/progress.js?v=da087dc71c" defer></script>
+<script src="../../../assets/ticker.js?v=da087dc71c" defer></script>
+<script src="../../../assets/mindmap.js?v=da087dc71c" defer></script>
+<script src="../../../assets/scenes.js?v=da087dc71c" defer></script>
+
+</body>
+</html>

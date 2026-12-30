@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-palette="saffron">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://docs.google.com; frame-src 'none'; worker-src 'self'; manifest-src 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stack · Class 12 Computer Science · Aarambh</title>
+<meta name="description" content="Data structures and the stack (LIFO), PUSH and POP with overflow and underflow, a list-based stack in Python, infix/prefix/postfix notation, infix-to-postfix co">
+<link rel="canonical" href="https://dsvega899-dotcom.github.io/aarambh/subjects/c12-computer-science/stack/">
+<meta property="og:site_name" content="Aarambh">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Stack · Class 12 Computer Science">
+<meta property="og:description" content="Data structures and the stack (LIFO), PUSH and POP with overflow and underflow, a list-based stack in Python, infix/prefix/postfix notation, infix-to-postfix co">
+<meta property="og:url" content="https://dsvega899-dotcom.github.io/aarambh/subjects/c12-computer-science/stack/">
+<meta property="og:image" content="https://dsvega899-dotcom.github.io/aarambh/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aarambh: free UPSC and college notes">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://dsvega899-dotcom.github.io/aarambh/assets/og.png">
+<meta name="theme-color" content="#060a14">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../../assets/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Aarambh">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="../../../assets/site.css?v=da087dc71c">
+<script src="../../../assets/boot.js?v=da087dc71c"></script>
+</head>
+<body class="is-entry is-chapter" data-root="../../../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <a class="mark" href="../../../" title="Go to the Aarambh home page" aria-label="Aarambh home"><span class="mark-glyph" aria-hidden="true">आ</span><span class="mark-name">Aarambh</span></a>
+  <nav class="topnav" aria-label="Main">
+    <button type="button" class="lvl-chip" data-open-level aria-label="Change what you are studying"><span data-lvl-label>📚 Choose level</span> ▾</button>
+    <a href="../../../departments/" data-nav="departments">Departments</a>
+    <a href="../../../boards/" data-nav="boards">🎯 Boards</a>
+    <a href="../../../pyq/" data-nav="pyq">PYQs</a>
+    <a href="../../../my-study/" data-nav="mystudy">📌 My study</a>
+    <a href="../../../search/?kind=question" data-nav="questions">Questions</a>
+    <a href="../../../quiz/" data-nav="quiz">Quiz</a>
+    <a href="../../../search/" data-nav="search">Search</a>
+    <a href="../../../feedback/" data-nav="feedback">Feedback</a>
+    <a href="../../../notices/" data-nav="notices" class="bell" aria-label="Notifications"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="bell-n" data-bell hidden></span></a>
+    <button class="install-btn" type="button" data-install hidden>Install app</button>
+  </nav>
+</header>
+<div class="ticker" data-ticker role="region" aria-label="Today's news and updates"><span class="tk-badge"><i></i>TODAY</span><div class="tk-view"><div class="tk-track" data-tk-track><a class="tk-item tk-soon" data-until="2027-01-01" href="../../../subjects/c12-informatics-practices/"><span class="tk-ico">🔜</span>Up next: Class 12 Informatics Practices · complete chapter-wise notes coming soon</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-01" href="../../../subjects/c12-maths/"><span class="tk-ico">🆕</span>Complete: Class 12 Mathematics · all 13 chapters live</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-01" href="../../../subjects/c12-biology/"><span class="tk-ico">🆕</span>Complete: Class 12 Biology · all 13 chapters live</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-04" href="../../../subjects/c12-computer-science/"><span class="tk-ico">🆕</span>New: Class 12 Computer Science complete · 11 chapters, every NCERT exercise solved, tested Python and SQL, 25 diagrams, video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-04" href="../../../subjects/c12-applied-mathematics/"><span class="tk-ico">🆕</span>New: Class 12 Applied Mathematics complete · 11 chapters, every syllabus topic with solved exercises, 27 diagrams, video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-03" href="../../../subjects/c12-business-studies/"><span class="tk-ico">🆕</span>New: Class 12 Business Studies complete · 12 chapters, every NCERT exercise solved, 32 diagrams, video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-03" href="../../../subjects/c12-accountancy/"><span class="tk-ico">🆕</span>New: Class 12 Accountancy complete · 10 chapters, every NCERT exercise solved, video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-03" href="../../../school/"><span class="tk-ico">🆕</span>New: Class 12 Biology and Mathematics complete · every NCERT exercise solved, 130 diagrams, video solutions + board practice papers</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-07" href="https://consortiumofnlus.ac.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CLAT 2027: UG counselling is on hold by Delhi High Court order · next hearing on 7 January · follow updates on the Consortium site</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-14" href="https://upsc.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>UPSC Civil Services 2027 notification on 13 January 2027 · Prelims on 23 May 2027</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-21" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE boards from 16 Feb 2027 · Class 10: Maths 17 Feb, Science 22 Feb, Social Science 8 Mar · Class 12: Physics 16 Feb, Chemistry 27 Feb, Maths 9 Mar</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-10" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE Class 10 and 12 practical exams start 1 January 2027 in regular schools · check your date with your school</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-20" href="https://jeemain.nta.nic.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>JEE Main 2027 Session 1 on 20–24 and 28 January · exam city slip due on 30 December on the NTA JEE Main site</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-28" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE Class 9 and 11 registration is open · schools register students by 1 February 2027 (fee ₹320) · check your details with your school</a><span class="tk-sep">◆</span><span class="tk-item tk-soon" data-until="2027-03-31"><span class="tk-ico">🔜</span>हिंदी संस्करण जल्द आ रहा है · Hindi version coming soon for School and UPSC</span><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-03-31" href="../../../departments/"><span class="tk-ico">🔜</span>New subjects with full chapters come every few hours on weekdays</a><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-01-31" href="../../../departments/"><span class="tk-ico">🔜</span>Coming: Class 12 by mid-Jan · Class 10 by end-Jan · Class 9 and 11 by mid-Feb · UPSC by mid-March · Law and MBBS by end-April</a><span class="tk-sep">◆</span></div></div><button type="button" class="tk-x" data-tk-x aria-label="Hide the news strip for today">✕</button></div>
+<main id="main">
+<article class="entry entry--note chapter" style="--c:#1971c2">
+  <div class="wrap entry-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a><span>/</span><a href="../../../subjects/c12-computer-science/">Class 12 Computer Science</a><span>/</span><span>Chapter 6</span></nav>
+    <p class="eyebrow"><span class="kind">Chapter 6 of 11</span> · Class 12 · CBSE</p>
+    <h1>Stack</h1>
+    <p class="entry-meta"><span class="rt">49 min read</span> · Notes, diagrams and practice questions</p>
+    <div class="entry-actions">
+      <button class="btn" type="button" data-print>⬇ Download this chapter (PDF)</button>
+      <a class="btn btn--quiet" href="../../../subjects/c12-computer-science/all/">⬇ Whole subject (PDF)</a>
+      <button class="btn btn--quiet" type="button" data-save data-key="c12-computer-science/stack" data-title="Stack" data-sub="Class 12 Computer Science">☆ Save</button>
+      <button class="btn btn--quiet" type="button" data-share>Copy link</button>
+      <a class="btn btn--quiet btn--wa" href="https://wa.me/?text=Stack%20%28Class%2012%20Computer%20Science%29%3A%20free%20notes%20on%20Aarambh%20https%3A%2F%2Fdsvega899-dotcom.github.io%2Faarambh%2Fsubjects%2Fc12-computer-science%2Fstack%2F" target="_blank" rel="noopener noreferrer">🟢 Share on WhatsApp</a>
+      <a class="btn btn--quiet btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Computer%20Science%20%2F%20Chapter%206%20Stack.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a>
+    </div>
+  </div>
+  <div class="wrap entry-grid">
+    <nav class="toc" aria-label="In this chapter"><p>In this chapter</p><ol><li class="toc-2"><a href="#chapter-coverage">Chapter coverage</a></li><li class="toc-2"><a href="#3-1-introduction">3.1 Introduction</a></li><li class="toc-2"><a href="#3-2-stack">3.2 Stack</a></li><li class="toc-2"><a href="#3-3-operations-on-stack">3.3 Operations on Stack</a></li><li class="toc-2"><a href="#3-4-implementation-of-stack-in-python">3.4 Implementation of Stack in Python</a></li><li class="toc-2"><a href="#3-5-notations-for-arithmetic-expressions">3.5 Notations for Arithmetic Expressions</a></li><li class="toc-2"><a href="#3-6-conversion-from-infix-to-postfix-notation">3.6 Conversion from Infix to Postfix Notation</a></li><li class="toc-2"><a href="#3-7-evaluation-of-postfix-expression">3.7 Evaluation of Postfix Expression</a></li><li class="toc-2"><a href="#cbse-style-stack-programs-cbse-syllabus-addition">CBSE-style stack programs (CBSE syllabus addition)</a></li><li class="toc-2"><a href="#ncert-think-and-reflect-answered">NCERT Think and Reflect (answered)</a></li><li class="toc-2"><a href="#key-terms">Key terms</a></li><li class="toc-2"><a href="#summary-key-points-to-remember">Summary / Key points to remember</a></li><li class="toc-2"><a href="#common-mistakes-in-the-exam">Common mistakes in the exam</a></li><li class="toc-2"><a href="#ncert-exercise-solutions">NCERT exercise solutions</a></li><li class="toc-2"><a href="#think-deeper-short-and-long-answers">Think deeper: short and long answers</a></li><li class="toc-2"><a href="#practice-questions">Practice questions</a></li></ol></nav>
+    <div class="sheet"><div class="prose">
+<h2 id="chapter-coverage">Chapter coverage</h2>
+<ul><li>✅ 3.1 Introduction · what a data structure is, common data structures, linear and non-linear</li><li>✅ 3.2 Stack · LIFO principle, real-life examples · 3.2.1 Applications of stack</li><li>✅ 3.3 Operations on Stack · PUSH, POP, overflow, underflow, TOP/PEEK, isEmpty, size, display</li><li>✅ 3.4 Implementation of Stack in Python · every function of the NCERT program tested · full menu-driven version</li><li>✅ 3.5 Notations for Arithmetic Expressions · infix, prefix (Polish), postfix (reverse Polish), comparison table</li><li>✅ 3.6 Conversion from Infix to Postfix Notation · algorithm · fully traced tables for the NCERT example and two more · Python program</li><li>✅ 3.7 Evaluation of Postfix Expression · algorithm · traced tables · Python program</li><li>✅ CBSE syllabus addition · CBSE-style stack programs (5 tested programs: even numbers, long names, dictionary with marks &gt; 75, records with a condition, words starting with a vowel)</li><li>✅ NCERT exercise solutions (all 7 questions, every part)</li><li>✅ NCERT Think and Reflect boxes (function calls, memory, infix to prefix, prefix evaluation)</li></ul>
+<blockquote><p><strong>CBSE 2026-27:</strong> Stack is part of Unit 1, Computational Thinking and Programming-2 (40 marks). The syllabus says &quot;Data Structure: Stack, operations on stack (push and pop), implementation of stack using list&quot;. In the board paper this almost always appears as a 3-mark question asking you to write two user-defined functions, a PUSH function that pushes elements meeting a condition (from a list, a dictionary or a list of records) and a POP function that pops and displays them and prints a message when the stack is empty. Infix/postfix conversion and evaluation are in the NCERT chapter and are useful for understanding, but the board question is mainly the Python program.</p></blockquote>
+<h2 id="3-1-introduction">3.1 Introduction</h2>
+<p>In Class XI you stored data in lists, tuples, dictionaries and strings. Each of these is a way of <strong>organising</strong> data in memory. When data is organised in a particular way so that it can be stored, accessed and changed efficiently, that arrangement is called a <strong>data structure</strong>.</p>
+<p>A data structure is not only a way of storing values. It also defines:</p>
+<ul><li>how the elements are related to each other (one after another, in a hierarchy, in a network), and</li><li>which <strong>operations</strong> are allowed on them (insert, delete, search, traverse, sort) and how they behave.</li></ul>
+<p>Choosing the right data structure makes a program simpler and faster. A dictionary is perfect for looking up a phone number by name; it would be a poor choice for keeping the order in which customers arrived.</p>
+<p>Commonly used data structures:</p>
+<div class="table"><table><thead><tr><th>Data structure</th><th>Idea in one line</th></tr></thead><tbody><tr><td>Array / list</td><td>Elements stored in sequence and accessed by position (index)</td></tr><tr><td>Stack</td><td>Elements added and removed only at one end, the top</td></tr><tr><td>Queue</td><td>Elements added at one end (rear) and removed from the other (front)</td></tr><tr><td>Linked list</td><td>Elements (nodes) connected by links, each pointing to the next</td></tr><tr><td>Tree</td><td>Elements arranged in a hierarchy (parent and children)</td></tr><tr><td>Graph</td><td>Elements (vertices) connected by edges in any pattern</td></tr></tbody></table></div>
+<p><strong>Linear and non-linear data structures.</strong> In a <strong>linear</strong> data structure the elements form a sequence: every element (except the first and last) has exactly one element before it and one after it. Lists, stacks, queues and linked lists are linear. In a <strong>non-linear</strong> data structure an element can be connected to several others, as in trees and graphs.</p>
+<p>This chapter studies the stack. The queue is studied in the next NCERT chapter, but it is not part of the CBSE 083 exam syllabus.</p>
+<h2 id="3-2-stack">3.2 Stack</h2>
+<p>Think of a pile of plates in a school canteen. A washed plate is always placed on the top of the pile, and a student always takes the plate from the top. The plate placed last is the one taken first; the plate at the bottom was placed first and will be taken last. A stack in programming works in exactly this way.</p>
+<p>A <strong>stack</strong> is a linear data structure in which elements are inserted and deleted at <strong>only one end</strong>, called the <strong>top</strong> of the stack. The other end, the <strong>bottom</strong>, is never touched directly. Because the element inserted last is the first one to be removed, a stack follows the <strong>LIFO</strong> principle: <strong>Last In, First Out</strong>. (Some books say FILO: First In, Last Out. It means the same thing.)</p>
+<p>Everyday examples of the LIFO arrangement:</p>
+<ul><li>a pile of plates, books or folded clothes,</li><li>bangles worn on a wrist: the bangle put on last comes off first,</li><li>a stack of chairs or glasses kept one inside another,</li><li>a tube of tennis balls closed at one end.</li></ul>
+<p>In each case, to reach an item in the middle you must first remove everything above it.</p>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-computer-science/ch06-push-pop.svg" alt="Stack states during PUSH and POP: the element pushed last is popped first" loading="lazy"><figcaption>Stack states during PUSH and POP: the element pushed last is popped first</figcaption></figure>
+<p>The diagram shows a stack, starting empty, after PUSH 10, PUSH 20, PUSH 30, one POP and PUSH 40. Note how POP removes 30, the element pushed most recently, and how the top moves up and down with each operation.</p>
+<h3 id="3-2-1-applications-of-stack">3.2.1 Applications of Stack</h3>
+<p>Real-life situations that follow LIFO were listed above. In computing, stacks are used wherever the most recent item must be dealt with first:</p>
+<ul><li><strong>Reversing a string or a list.</strong> Push every character, then pop them all; they come out in reverse order (NCERT Exercise Q3).</li><li><strong>Undo and redo in editors.</strong> A text or image editor pushes every change onto a stack. Undo pops the most recent change and reverses it. A second stack holds undone changes so that redo can bring them back.</li><li><strong>Back button of a web browser.</strong> Each page you leave is pushed onto a history stack; pressing Back pops the most recently visited page.</li><li><strong>Matching parentheses.</strong> While a compiler or interpreter reads an expression such as <code>((2+3)*(4/2))+2</code>, it pushes every <code>(</code> and pops one for every <code>)</code>. If a <code>)</code> arrives when the stack is empty, or <code>(</code> symbols are left over at the end, the brackets are unbalanced (NCERT Exercise Q4).</li><li><strong>Converting and evaluating expressions.</strong> Infix expressions are converted to postfix, and postfix expressions are evaluated, using a stack (Sections 3.6 and 3.7).</li><li><strong>Function calls.</strong> When a function calls another, the details of the caller (where to return, its local variables) are pushed onto the <strong>call stack</strong>; when the called function finishes, they are popped so that the caller continues. You saw this call stack in the Exception Handling chapter, where Python searches it for an exception handler.</li></ul>
+<h2 id="3-3-operations-on-stack">3.3 Operations on Stack</h2>
+<p>Only two operations change a stack, and both work at the top.</p>
+<h3 id="push">PUSH</h3>
+<p><strong>PUSH</strong> inserts a new element at the top of the stack. The new element becomes the top; the previous top is now just below it.</p>
+<p>A stack built in a fixed-size memory area can become full. Trying to PUSH onto a <strong>full</strong> stack is an error called <strong>overflow</strong>. (A Python list grows automatically, so a list-based stack overflows only when the computer runs out of memory. In programs we may fix a maximum size, as in the menu-driven program below, to see overflow in action.)</p>
+<h3 id="pop">POP</h3>
+<p><strong>POP</strong> removes the element at the top of the stack and (usually) returns it. The element just below it becomes the new top.</p>
+<p>Trying to POP from an <strong>empty</strong> stack is an error called <strong>underflow</strong>. A program must therefore check whether the stack is empty before popping. (In Python, <code>[].pop()</code> raises <code>IndexError: pop from empty list</code>, which is exactly an underflow.)</p>
+<h3 id="supporting-operations">Supporting operations</h3>
+<div class="table"><table><thead><tr><th>Operation</th><th>What it does</th><th>Changes the stack?</th></tr></thead><tbody><tr><td><code>isEmpty</code></td><td>Returns True if the stack has no elements</td><td>No</td></tr><tr><td><code>TOP</code> / <code>PEEK</code></td><td>Returns the top element without removing it</td><td>No</td></tr><tr><td><code>size</code></td><td>Returns the number of elements</td><td>No</td></tr><tr><td><code>display</code></td><td>Shows all elements, usually from top to bottom</td><td>No</td></tr><tr><td><code>isFull</code></td><td>For a fixed-size stack, returns True if no more space</td><td>No</td></tr></tbody></table></div>
+<p><strong>Overflow vs underflow at a glance</strong></p>
+<div class="table"><table><thead><tr><th></th><th>Overflow</th><th>Underflow</th></tr></thead><tbody><tr><td>Happens during</td><td>PUSH</td><td>POP (or PEEK)</td></tr><tr><td>Condition</td><td>stack is full</td><td>stack is empty</td></tr><tr><td>How to avoid</td><td>check <code>isFull</code> (or size limit) before pushing</td><td>check <code>isEmpty</code> before popping</td></tr></tbody></table></div>
+<h2 id="3-4-implementation-of-stack-in-python">3.4 Implementation of Stack in Python</h2>
+<p>Python has no separate stack type, but a <strong>list</strong> makes an excellent stack:</p>
+<ul><li><code>append(x)</code> adds <code>x</code> at the end of the list → use the <strong>end of the list as the top</strong>, so <code>append()</code> is PUSH.</li><li><code>pop()</code> with no argument removes and returns the last element → it is POP.</li><li><code>L[-1]</code> (or <code>L[len(L)-1]</code>) is the top element → PEEK.</li><li><code>len(L)</code> is the size, and <code>len(L) == 0</code> (or <code>L == []</code>) tests for an empty stack.</li></ul>
+<p>Why use the end and not the beginning? <code>append()</code> and <code>pop()</code> at the end are fast, while <code>insert(0, x)</code> and <code>pop(0)</code> have to shift every other element. Also, the index of the top is simply <code>len(L) - 1</code>.</p>
+<p>The NCERT program builds a stack of glasses (each glass is just a string such as <code>&#x27;glass1&#x27;</code>). Each operation is written as a separate function that receives the list as a parameter. The logic below follows NCERT; the comments and minor wording are our own.</p>
+<pre><code># Stack of glasses implemented with a Python list (logic of the NCERT program)
+# The END of the list (highest index) is treated as the TOP of the stack.
+
+def isEmpty(glassStack):
+    # returns True when the stack has no elements
+    if len(glassStack) == 0:
+        return True
+    else:
+        return False
+
+def opPush(glassStack, element):
+    # PUSH: add element at the top
+    glassStack.append(element)
+
+def size(glassStack):
+    # number of elements currently in the stack
+    return len(glassStack)
+
+def top(glassStack):
+    # PEEK: read the top element without removing it
+    if isEmpty(glassStack):
+        print(&quot;Stack is empty&quot;)
+        return None
+    else:
+        x = len(glassStack)
+        element = glassStack[x - 1]
+        return element
+
+def opPop(glassStack):
+    # POP: remove and return the top element; report underflow if empty
+    if isEmpty(glassStack):
+        print(&quot;underflow&quot;)
+        return None
+    else:
+        return glassStack.pop()
+
+def display(glassStack):
+    # show elements from TOP to BOTTOM
+    x = len(glassStack)
+    print(&quot;Current elements in the stack are: &quot;)
+    for a in range(x - 1, -1, -1):
+        print(glassStack[a])
+
+# ---------------- main program ----------------
+glassStack = list()          # create an empty stack
+element = &#x27;glass1&#x27;
+print(&quot;Pushing element&quot;, element)
+opPush(glassStack, element)
+element = &#x27;glass2&#x27;
+print(&quot;Pushing element&quot;, element)
+opPush(glassStack, element)
+print(&quot;Current number of elements in stack is&quot;, size(glassStack))
+element = opPop(glassStack)
+print(&quot;Popped element is&quot;, element)
+element = &#x27;glass3&#x27;
+print(&quot;Pushing element&quot;, element)
+opPush(glassStack, element)
+print(&quot;top element is&quot;, top(glassStack))
+display(glassStack)
+# delete all the elements from the stack
+while True:
+    item = opPop(glassStack)
+    if item == None:
+        print(&quot;Stack is empty now&quot;)
+        break
+    else:
+        print(&quot;Popped element is&quot;, item)</code></pre>
+<p>Output:</p>
+<pre><code>Pushing element glass1
+Pushing element glass2
+Current number of elements in stack is 2
+Popped element is glass2
+Pushing element glass3
+top element is glass3
+Current elements in the stack are: 
+glass3
+glass1
+Popped element is glass3
+Popped element is glass1
+underflow
+Stack is empty now</code></pre>
+<h3 id="function-by-function-explanation">Function-by-function explanation</h3>
+<div class="table"><table><thead><tr><th>Function</th><th>Logic</th><th>Tested result in the run above</th></tr></thead><tbody><tr><td><code>isEmpty(glassStack)</code></td><td><code>len() == 0</code> means no element</td><td>Returned True at the very end, which triggered &quot;underflow&quot;</td></tr><tr><td><code>opPush(glassStack, element)</code></td><td><code>append()</code> puts the element at the end (top)</td><td>glass1, then glass2, then glass3 were pushed</td></tr><tr><td><code>size(glassStack)</code></td><td><code>len()</code> of the list</td><td>2 after two pushes</td></tr><tr><td><code>top(glassStack)</code></td><td>If not empty, return the element at index <code>len - 1</code>; does not remove it</td><td>glass3</td></tr><tr><td><code>opPop(glassStack)</code></td><td>If empty, print &quot;underflow&quot; and return None; else <code>pop()</code></td><td>glass2 popped first (LIFO), later glass3 and glass1</td></tr><tr><td><code>display(glassStack)</code></td><td>Loop index from <code>len-1</code> down to 0, so the top is printed first</td><td>glass3 above glass1</td></tr></tbody></table></div>
+<p>Trace of the list during the run:</p>
+<div class="table"><table><thead><tr><th>Statement</th><th><code>glassStack</code> after it</th><th>Top</th></tr></thead><tbody><tr><td><code>glassStack = list()</code></td><td><code>[]</code></td><td>none</td></tr><tr><td>push glass1</td><td><code>[&#x27;glass1&#x27;]</code></td><td>glass1</td></tr><tr><td>push glass2</td><td><code>[&#x27;glass1&#x27;, &#x27;glass2&#x27;]</code></td><td>glass2</td></tr><tr><td>pop</td><td><code>[&#x27;glass1&#x27;]</code></td><td>glass1</td></tr><tr><td>push glass3</td><td><code>[&#x27;glass1&#x27;, &#x27;glass3&#x27;]</code></td><td>glass3</td></tr><tr><td>pop</td><td><code>[&#x27;glass1&#x27;]</code></td><td>glass1</td></tr><tr><td>pop</td><td><code>[]</code></td><td>none</td></tr><tr><td>pop</td><td><code>[]</code> (underflow reported)</td><td>none</td></tr></tbody></table></div>
+<p>Two points students often miss:</p>
+<ul><li>The functions <strong>change the original list</strong> because a list is mutable and is passed by reference. That is why <code>opPush()</code> needs no <code>return</code>.</li><li><code>top()</code> and <code>display()</code> do not remove anything; only <code>opPop()</code> does.</li></ul>
+<h3 id="a-complete-menu-driven-stack-program">A complete menu-driven stack program</h3>
+<p>Board practicals and many board questions ask for a menu-driven program. This version stores integers, gives the stack a maximum size of 3 so that overflow can be demonstrated, and uses <code>is None</code> to check for a missing value.</p>
+<pre><code># Menu-driven stack of integers using a list
+MAXSIZE = 3                  # a fixed capacity, only to demonstrate OVERFLOW
+
+def isEmpty(stk):
+    return len(stk) == 0
+
+def isFull(stk):
+    return len(stk) == MAXSIZE
+
+def push(stk, item):
+    if isFull(stk):
+        print(&quot;Stack Overflow! Cannot push&quot;, item)
+    else:
+        stk.append(item)
+        print(item, &quot;pushed&quot;)
+
+def pop(stk):
+    if isEmpty(stk):
+        print(&quot;Stack Underflow! Nothing to pop&quot;)
+        return None
+    return stk.pop()
+
+def peek(stk):
+    if isEmpty(stk):
+        return None
+    return stk[-1]
+
+def display(stk):
+    if isEmpty(stk):
+        print(&quot;Stack is empty&quot;)
+    else:
+        print(&quot;TOP -&gt;&quot;, end=&quot; &quot;)
+        for i in range(len(stk) - 1, -1, -1):
+            print(stk[i], end=&quot;  &quot;)
+        print(&quot;&lt;- BOTTOM&quot;)
+
+stack = []
+while True:
+    print(&quot;1.Push 2.Pop 3.Peek 4.Display 5.Size 6.Exit&quot;)
+    choice = input(&quot;Enter choice: &quot;)
+    if choice == &quot;1&quot;:
+        item = int(input(&quot;Enter integer to push: &quot;))
+        push(stack, item)
+    elif choice == &quot;2&quot;:
+        item = pop(stack)
+        if item is not None:
+            print(&quot;Popped:&quot;, item)
+    elif choice == &quot;3&quot;:
+        item = peek(stack)
+        if item is None:
+            print(&quot;Stack is empty&quot;)
+        else:
+            print(&quot;Top element:&quot;, item)
+    elif choice == &quot;4&quot;:
+        display(stack)
+    elif choice == &quot;5&quot;:
+        print(&quot;Size:&quot;, len(stack))
+    elif choice == &quot;6&quot;:
+        print(&quot;Bye&quot;)
+        break
+    else:
+        print(&quot;Invalid choice&quot;)</code></pre>
+<p>Sample run (choices: pop on empty, push 10, 20, 30, try 40, display, peek, pop, display, size, exit):</p>
+<pre><code>1.Push 2.Pop 3.Peek 4.Display 5.Size 6.Exit
+Enter choice: 2
+Stack Underflow! Nothing to pop
+1.Push 2.Pop 3.Peek 4.Display 5.Size 6.Exit
+Enter choice: 1
+Enter integer to push: 10
+10 pushed
+1.Push 2.Pop 3.Peek 4.Display 5.Size 6.Exit
+Enter choice: 1
+Enter integer to push: 20
+20 pushed
+1.Push 2.Pop 3.Peek 4.Display 5.Size 6.Exit
+Enter choice: 1
+Enter integer to push: 30
+30 pushed
+1.Push 2.Pop 3.Peek 4.Display 5.Size 6.Exit
+Enter choice: 1
+Enter integer to push: 40
+Stack Overflow! Cannot push 40
+1.Push 2.Pop 3.Peek 4.Display 5.Size 6.Exit
+Enter choice: 4
+TOP -&gt; 30  20  10  &lt;- BOTTOM
+1.Push 2.Pop 3.Peek 4.Display 5.Size 6.Exit
+Enter choice: 3
+Top element: 30
+1.Push 2.Pop 3.Peek 4.Display 5.Size 6.Exit
+Enter choice: 2
+Popped: 30
+1.Push 2.Pop 3.Peek 4.Display 5.Size 6.Exit
+Enter choice: 4
+TOP -&gt; 20  10  &lt;- BOTTOM
+1.Push 2.Pop 3.Peek 4.Display 5.Size 6.Exit
+Enter choice: 5
+Size: 2
+1.Push 2.Pop 3.Peek 4.Display 5.Size 6.Exit
+Enter choice: 6
+Bye</code></pre>
+<p>Why <code>is None</code> rather than just <code>if item:</code>? If 0 were pushed, <code>if item:</code> would treat the popped 0 as &quot;nothing popped&quot;. Comparing with <code>None</code> avoids that bug. (Remove the <code>MAXSIZE</code> check if your question does not mention a size limit; an ordinary Python list stack never needs it.)</p>
+<h2 id="3-5-notations-for-arithmetic-expressions">3.5 Notations for Arithmetic Expressions</h2>
+<p>An arithmetic expression contains <strong>operands</strong> (values or variables such as <code>x</code>, <code>5</code>) and <strong>operators</strong> (<code>+</code>, <code>-</code>, <code>*</code>, <code>/</code>). The position of the operator relative to its two operands gives three notations.</p>
+<p><strong>Infix notation.</strong> The operator is written <strong>between</strong> its operands: <code>x + y</code>, <code>(x + y) * z</code>. This is the everyday notation. Its drawback: to know the order of evaluation we need precedence rules (<code>*</code> and <code>/</code> before <code>+</code> and <code>-</code>), associativity rules (left to right for operators of equal precedence) and parentheses to override them. <code>x + y * z</code> and <code>(x + y) * z</code> mean different things.</p>
+<p><strong>Prefix notation (Polish notation).</strong> The operator is written <strong>before</strong> its operands: <code>+xy</code>. It was introduced by the Polish mathematician Jan Łukasiewicz in the 1920s, which is why it is called Polish notation.</p>
+<p><strong>Postfix notation (Reverse Polish notation).</strong> The operator is written <strong>after</strong> its operands: <code>xy+</code>. It is the reverse arrangement of prefix, hence &quot;reverse Polish&quot;.</p>
+<p>The great advantage of prefix and postfix: <strong>they never need parentheses</strong>, and no precedence rules are needed to evaluate them. The order of evaluation is fixed by the order of the symbols themselves. This is why computers convert infix to postfix and then evaluate the postfix using a stack.</p>
+<div class="table"><table><thead><tr><th>Infix</th><th>Prefix</th><th>Postfix</th></tr></thead><tbody><tr><td><code>x + y</code></td><td><code>+xy</code></td><td><code>xy+</code></td></tr><tr><td><code>x + y * z</code></td><td><code>+x*yz</code></td><td><code>xyz*+</code></td></tr><tr><td><code>(x + y) * z</code></td><td><code>*+xyz</code></td><td><code>xy+z*</code></td></tr><tr><td><code>a + b - c</code></td><td><code>-+abc</code></td><td><code>ab+c-</code></td></tr><tr><td><code>a * b + c / d</code></td><td><code>+*ab/cd</code></td><td><code>ab*cd/+</code></td></tr><tr><td><code>(a + b) * (c - d)</code></td><td><code>*+ab-cd</code></td><td><code>ab+cd-*</code></td></tr><tr><td><code>(x + y)/(z*8)</code></td><td><code>/+xy*z8</code></td><td><code>xy+z8*/</code></td></tr></tbody></table></div>
+<p>(All prefix and postfix forms in this table were checked with a Python program that builds them from Python&#x27;s own reading of each infix expression.)</p>
+<p><strong>How to convert by hand (bracketing method).</strong> Fully bracket the infix expression according to precedence, then move each operator to the place of its closing bracket (for postfix) or opening bracket (for prefix), and drop the brackets. Example: <code>x + y * z</code> → <code>(x + (y * z))</code> → postfix: <code>x (y z *) +</code> = <code>xyz*+</code>; prefix: <code>+ x (* y z)</code> = <code>+x*yz</code>. Notice that the <strong>order of the operands never changes</strong> in any notation (x, y, z stay in that order); only the operators move.</p>
+<h2 id="3-6-conversion-from-infix-to-postfix-notation">3.6 Conversion from Infix to Postfix Notation</h2>
+<p>Converting by hand is easy for short expressions, but a computer needs a mechanical method. The method uses a <strong>stack to hold operators</strong> (and opening brackets) until it is the right time to write them into the output, which is a string we call the <strong>postfix string</strong>.</p>
+<p>Precedence used: <code>*</code>, <code>/</code>, <code>%</code> (higher) &gt; <code>+</code>, <code>-</code> (lower). Operators of equal precedence are evaluated left to right.</p>
+<h3 id="algorithm-infix-to-postfix">Algorithm: infix to postfix</h3>
+<ol><li>Create an empty stack for operators and an empty string <code>postExp</code> for the result.</li><li>Read the infix expression symbol by symbol, from left to right, ignoring spaces. For each symbol:</li></ol>
+<ul><li><strong>Operand</strong> (letter or digit): append it to <code>postExp</code>.</li><li><strong>Left parenthesis <code>(</code></strong>: push it onto the stack.</li><li><strong>Right parenthesis <code>)</code></strong>: pop operators from the stack and append them to <code>postExp</code> until a <code>(</code> is at the top. Pop that <code>(</code> and discard it (parentheses never appear in postfix).</li><li><strong>Operator</strong>: while the stack is not empty, the top is not <code>(</code>, and the operator on top has <strong>higher or equal precedence</strong> than the current operator, pop it and append it to <code>postExp</code>. Then push the current operator.</li></ul>
+<ol><li>After the whole expression is read, pop every remaining operator from the stack and append it to <code>postExp</code>.</li><li><code>postExp</code> is the postfix expression.</li></ol>
+<p>The rule &quot;pop while the top has higher <strong>or equal</strong> precedence&quot; makes equal-precedence operators come out left to right, matching how infix is evaluated.</p>
+<h3 id="example-1-ncert-example-x-y-z8">Example 1 (NCERT example): <code>(x + y)/(z*8)</code></h3>
+<div class="table"><table><thead><tr><th>Step</th><th>Symbol</th><th>Action</th><th>Stack (bottom → top)</th><th>Postfix string</th></tr></thead><tbody><tr><td>1</td><td><code>(</code></td><td>Push ( onto stack</td><td><code>(</code></td><td>(empty)</td></tr><tr><td>2</td><td><code>x</code></td><td>Operand: add to postfix</td><td><code>(</code></td><td><code>x</code></td></tr><tr><td>3</td><td><code>+</code></td><td>Top is (; push +</td><td><code>( +</code></td><td><code>x</code></td></tr><tr><td>4</td><td><code>y</code></td><td>Operand: add to postfix</td><td><code>( +</code></td><td><code>xy</code></td></tr><tr><td>5</td><td><code>)</code></td><td>Pop + to postfix; pop ( and discard</td><td>(empty)</td><td><code>xy+</code></td></tr><tr><td>6</td><td><code>/</code></td><td>Stack empty; push /</td><td><code>/</code></td><td><code>xy+</code></td></tr><tr><td>7</td><td><code>(</code></td><td>Push ( onto stack</td><td><code>/ (</code></td><td><code>xy+</code></td></tr><tr><td>8</td><td><code>z</code></td><td>Operand: add to postfix</td><td><code>/ (</code></td><td><code>xy+z</code></td></tr><tr><td>9</td><td><code>*</code></td><td>Top is (; push *</td><td><code>/ ( *</code></td><td><code>xy+z</code></td></tr><tr><td>10</td><td><code>8</code></td><td>Operand: add to postfix</td><td><code>/ ( *</code></td><td><code>xy+z8</code></td></tr><tr><td>11</td><td><code>)</code></td><td>Pop * to postfix; pop ( and discard</td><td><code>/</code></td><td><code>xy+z8*</code></td></tr><tr><td>end</td><td>–</td><td>Pop remaining: /</td><td>(empty)</td><td><code>xy+z8*/</code></td></tr></tbody></table></div>
+<p>Postfix: *<em>`xy+z8</em>/`**</p>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-computer-science/ch06-infix-postfix.svg" alt="Trace table of the stack and postfix string while converting (x + y)/(z*8) to postfix" loading="lazy"><figcaption>Trace table of the stack and postfix string while converting (x + y)/(z*8) to postfix</figcaption></figure>
+<h3 id="example-2-a-b-c-d-precedence-without-brackets">Example 2: <code>a + b * c - d</code> (precedence without brackets)</h3>
+<div class="table"><table><thead><tr><th>Step</th><th>Symbol</th><th>Action</th><th>Stack (bottom → top)</th><th>Postfix string</th></tr></thead><tbody><tr><td>1</td><td><code>a</code></td><td>Operand: add to postfix</td><td>(empty)</td><td><code>a</code></td></tr><tr><td>2</td><td><code>+</code></td><td>Stack empty; push +</td><td><code>+</code></td><td><code>a</code></td></tr><tr><td>3</td><td><code>b</code></td><td>Operand: add to postfix</td><td><code>+</code></td><td><code>ab</code></td></tr><tr><td>4</td><td><code>*</code></td><td>Top + has lower precedence; push *</td><td><code>+ *</code></td><td><code>ab</code></td></tr><tr><td>5</td><td><code>c</code></td><td>Operand: add to postfix</td><td><code>+ *</code></td><td><code>abc</code></td></tr><tr><td>6</td><td><code>-</code></td><td>Pop * and then + (both have precedence ≥ -); push -</td><td><code>-</code></td><td><code>abc*+</code></td></tr><tr><td>7</td><td><code>d</code></td><td>Operand: add to postfix</td><td><code>-</code></td><td><code>abc*+d</code></td></tr><tr><td>end</td><td>–</td><td>Pop remaining: -</td><td>(empty)</td><td><code>abc*+d-</code></td></tr></tbody></table></div>
+<p>Postfix: *<em>`abc</em>+d-<code>**. Step 6 is the key step: </code><em>` is popped because it has higher precedence, and `+` is popped because it has </em><em>equal</em>* precedence and came earlier (left-to-right rule).</p>
+<h3 id="example-3-p-q-r-s-t">Example 3: <code>(p + q) * (r - s) / t</code></h3>
+<div class="table"><table><thead><tr><th>Step</th><th>Symbol</th><th>Action</th><th>Stack (bottom → top)</th><th>Postfix string</th></tr></thead><tbody><tr><td>1</td><td><code>(</code></td><td>Push ( onto stack</td><td><code>(</code></td><td>(empty)</td></tr><tr><td>2</td><td><code>p</code></td><td>Operand: add to postfix</td><td><code>(</code></td><td><code>p</code></td></tr><tr><td>3</td><td><code>+</code></td><td>Top is (; push +</td><td><code>( +</code></td><td><code>p</code></td></tr><tr><td>4</td><td><code>q</code></td><td>Operand: add to postfix</td><td><code>( +</code></td><td><code>pq</code></td></tr><tr><td>5</td><td><code>)</code></td><td>Pop + to postfix; pop ( and discard</td><td>(empty)</td><td><code>pq+</code></td></tr><tr><td>6</td><td><code>*</code></td><td>Stack empty; push *</td><td><code>*</code></td><td><code>pq+</code></td></tr><tr><td>7</td><td><code>(</code></td><td>Push ( onto stack</td><td><code>* (</code></td><td><code>pq+</code></td></tr><tr><td>8</td><td><code>r</code></td><td>Operand: add to postfix</td><td><code>* (</code></td><td><code>pq+r</code></td></tr><tr><td>9</td><td><code>-</code></td><td>Top is (; push -</td><td><code>* ( -</code></td><td><code>pq+r</code></td></tr><tr><td>10</td><td><code>s</code></td><td>Operand: add to postfix</td><td><code>* ( -</code></td><td><code>pq+rs</code></td></tr><tr><td>11</td><td><code>)</code></td><td>Pop - to postfix; pop ( and discard</td><td><code>*</code></td><td><code>pq+rs-</code></td></tr><tr><td>12</td><td><code>/</code></td><td>Pop * (precedence ≥ /); push /</td><td><code>/</code></td><td><code>pq+rs-*</code></td></tr><tr><td>13</td><td><code>t</code></td><td>Operand: add to postfix</td><td><code>/</code></td><td><code>pq+rs-*t</code></td></tr><tr><td>end</td><td>–</td><td>Pop remaining: /</td><td>(empty)</td><td><code>pq+rs-*t/</code></td></tr></tbody></table></div>
+<p>Postfix: *<em>`pq+rs-</em>t/<code>**. At step 12, </code><em>` and `/` have equal precedence, so `</em><code> (which came first) is popped before </code>/` is pushed.</p>
+<h3 id="python-program-infix-to-postfix">Python program: infix to postfix</h3>
+<pre><code># Convert an infix expression to postfix using a stack
+def precedence(op):
+    if op in &quot;*/%&quot;:
+        return 2
+    if op in &quot;+-&quot;:
+        return 1
+    return 0                      # &#x27;(&#x27; has the lowest priority inside the stack
+
+def in_to_post(infix):
+    stack = []
+    postfix = &quot;&quot;
+    for ch in infix:
+        if ch == &quot; &quot;:
+            continue                          # ignore blanks
+        if ch == &quot;(&quot;:
+            stack.append(ch)
+        elif ch == &quot;)&quot;:
+            while stack[-1] != &quot;(&quot;:           # pop till the matching &#x27;(&#x27;
+                postfix = postfix + stack.pop()
+            stack.pop()                       # remove &#x27;(&#x27; itself
+        elif ch in &quot;+-*/%&quot;:
+            while stack and precedence(stack[-1]) &gt;= precedence(ch):
+                postfix = postfix + stack.pop()
+            stack.append(ch)
+        else:                                 # an operand (letter or digit)
+            postfix = postfix + ch
+    while stack:                              # empty whatever is left
+        postfix = postfix + stack.pop()
+    return postfix
+
+for e in [&quot;(x + y)/(z*8)&quot;, &quot;A + B - C * D&quot;, &quot;A * (( C + D)/E)&quot;,
+          &quot;a + b * c - d&quot;, &quot;(p + q) * (r - s) / t&quot;]:
+    print(e, &quot;  -&gt;  &quot;, in_to_post(e))</code></pre>
+<p>Output:</p>
+<pre><code>(x + y)/(z*8)   -&gt;   xy+z8*/
+A + B - C * D   -&gt;   AB+CD*-
+A * (( C + D)/E)   -&gt;   ACD+E/*
+a + b * c - d   -&gt;   abc*+d-
+(p + q) * (r - s) / t   -&gt;   pq+rs-*t/</code></pre>
+<p>Giving <code>(</code> precedence 0 means an operator never pops a <code>(</code>; that is how the rule &quot;stop at a left parenthesis&quot; is built in. <code>while stack</code> means &quot;while the stack is not empty&quot;. The program handles single-character operands only, which is enough for textbook expressions.</p>
+<h2 id="3-7-evaluation-of-postfix-expression">3.7 Evaluation of Postfix Expression</h2>
+<p>A postfix expression can be evaluated in a single left-to-right scan with a stack, this time a <strong>stack of operands (values)</strong>.</p>
+<h3 id="algorithm-evaluate-a-postfix-expression">Algorithm: evaluate a postfix expression</h3>
+<ol><li>Create an empty stack.</li><li>Read the postfix expression symbol by symbol from left to right. For each symbol:</li></ol>
+<ul><li><strong>Operand</strong>: push its value onto the stack.</li><li><strong>Binary operator</strong>: pop the top element (call it B), then pop the next element (call it A). Compute <strong>A operator B</strong> and push the result onto the stack.</li></ul>
+<ol><li>At the end, if the stack contains exactly <strong>one</strong> element, that element is the value of the expression. Otherwise (more than one element left, or too few operands for an operator) the expression is invalid.</li></ol>
+<p><strong>Order matters.</strong> The first value popped is the <strong>right</strong> operand, the second is the <strong>left</strong> operand. For <code>8 2 /</code> we pop 2, then 8, and compute 8 / 2 = 4, not 2 / 8. For <code>+</code> and <code>*</code> the order does not change the answer, but for <code>-</code> and <code>/</code> it does.</p>
+<h3 id="example-1-ncert-example-7-8-2-4">Example 1 (NCERT example): <code>7 8 2 * 4 / +</code></h3>
+<div class="table"><table><thead><tr><th>Step</th><th>Symbol</th><th>Action</th><th>Stack (bottom → top)</th></tr></thead><tbody><tr><td>1</td><td><code>7</code></td><td>Operand: push 7</td><td><code>7</code></td></tr><tr><td>2</td><td><code>8</code></td><td>Operand: push 8</td><td><code>7 8</code></td></tr><tr><td>3</td><td><code>2</code></td><td>Operand: push 2</td><td><code>7 8 2</code></td></tr><tr><td>4</td><td><code>*</code></td><td>Pop 2 and 8; compute 8 * 2 = 16; push 16</td><td><code>7 16</code></td></tr><tr><td>5</td><td><code>4</code></td><td>Operand: push 4</td><td><code>7 16 4</code></td></tr><tr><td>6</td><td><code>/</code></td><td>Pop 4 and 16; compute 16 / 4 = 4; push 4</td><td><code>7 4</code></td></tr><tr><td>7</td><td><code>+</code></td><td>Pop 4 and 7; compute 7 + 4 = 11; push 11</td><td><code>11</code></td></tr></tbody></table></div>
+<p>Only one element remains: the value is <strong>11</strong>. (In infix, this is <code>7 + 8 * 2 / 4</code>.)</p>
+<h3 id="example-2-5-6-2-12-4">Example 2: <code>5 6 2 + * 12 4 / -</code></h3>
+<div class="table"><table><thead><tr><th>Step</th><th>Symbol</th><th>Action</th><th>Stack (bottom → top)</th></tr></thead><tbody><tr><td>1</td><td><code>5</code></td><td>Operand: push 5</td><td><code>5</code></td></tr><tr><td>2</td><td><code>6</code></td><td>Operand: push 6</td><td><code>5 6</code></td></tr><tr><td>3</td><td><code>2</code></td><td>Operand: push 2</td><td><code>5 6 2</code></td></tr><tr><td>4</td><td><code>+</code></td><td>Pop 2 and 6; compute 6 + 2 = 8; push 8</td><td><code>5 8</code></td></tr><tr><td>5</td><td><code>*</code></td><td>Pop 8 and 5; compute 5 * 8 = 40; push 40</td><td><code>40</code></td></tr><tr><td>6</td><td><code>12</code></td><td>Operand: push 12</td><td><code>40 12</code></td></tr><tr><td>7</td><td><code>4</code></td><td>Operand: push 4</td><td><code>40 12 4</code></td></tr><tr><td>8</td><td><code>/</code></td><td>Pop 4 and 12; compute 12 / 4 = 3; push 3</td><td><code>40 3</code></td></tr><tr><td>9</td><td><code>-</code></td><td>Pop 3 and 40; compute 40 - 3 = 37; push 37</td><td><code>37</code></td></tr></tbody></table></div>
+<p>Value: <strong>37</strong>. (Infix: <code>5 * (6 + 2) - 12 / 4</code>.) Here 12 is a two-digit operand, which is why postfix expressions with numbers are written with spaces between symbols.</p>
+<h3 id="python-program-evaluating-postfix">Python program: evaluating postfix</h3>
+<pre><code># Evaluate a postfix expression (tokens separated by spaces) using a stack
+def evaluate_postfix(expr):
+    stack = []
+    for token in expr.split():
+        if token in &quot;+-*/&quot;:
+            if len(stack) &lt; 2:
+                return &quot;Invalid expression&quot;
+            b = stack.pop()          # first pop  = RIGHT operand
+            a = stack.pop()          # second pop = LEFT operand
+            if token == &quot;+&quot;:
+                stack.append(a + b)
+            elif token == &quot;-&quot;:
+                stack.append(a - b)
+            elif token == &quot;*&quot;:
+                stack.append(a * b)
+            else:
+                stack.append(a / b)
+        else:
+            stack.append(int(token))  # operand: push its value
+    if len(stack) == 1:
+        return stack.pop()
+    return &quot;Invalid expression&quot;
+
+print(evaluate_postfix(&quot;7 8 2 * 4 / +&quot;))
+print(evaluate_postfix(&quot;5 6 2 + * 12 4 / -&quot;))
+print(evaluate_postfix(&quot;3 5 + 1 *&quot;))
+print(evaluate_postfix(&quot;3 5 * 1 / 4 *&quot;))
+print(evaluate_postfix(&quot;4 +&quot;))
+print(evaluate_postfix(&quot;2 3 4 +&quot;))</code></pre>
+<p>Output:</p>
+<pre><code>11.0
+37.0
+8
+60.0
+Invalid expression
+Invalid expression</code></pre>
+<p>The results 11.0, 37.0 and 60.0 are floats because Python&#x27;s <code>/</code> always gives a float; mathematically they are 11, 37 and 60. <code>&quot;4 +&quot;</code> has too few operands for <code>+</code>, and <code>&quot;2 3 4 +&quot;</code> leaves two values on the stack, so both are invalid.</p>
+<h2 id="cbse-style-stack-programs-cbse-syllabus-addition">CBSE-style stack programs (CBSE syllabus addition)</h2>
+<p>The board&#x27;s favourite stack question: &quot;Write a function PUSH(...) that pushes the elements satisfying a condition onto a stack, and a function POP(...) that pops and displays them, also displaying a message when the stack is empty.&quot; The recipe is always the same:</p>
+<ul><li><strong>PUSH function:</strong> loop over the given list/dictionary/records, test the condition, <code>append()</code> the element (or the required part of it).</li><li><strong>POP function:</strong> check for an empty stack first (underflow); otherwise <code>pop()</code> and return or display. Popping &quot;all&quot; elements means a loop until the stack is empty, followed by the &quot;Stack Empty&quot; message.</li><li>Keep the stack as a list, either passed as a parameter or created as a global list (both are accepted; follow the question&#x27;s wording).</li></ul>
+<h3 id="program-1-push-even-numbers-from-a-list">Program 1: push even numbers from a list</h3>
+<pre><code># CBSE-style 1: push the even numbers of a list, then pop and display them
+def PushEven(N, stack):
+    for num in N:
+        if num % 2 == 0:
+            stack.append(num)
+
+def PopEven(stack):
+    if stack == []:
+        return None              # underflow
+    return stack.pop()
+
+EvenStack = []
+N = [12, 7, 25, 40, 18, 3, 66]
+PushEven(N, EvenStack)
+print(&quot;Stack after pushing:&quot;, EvenStack)
+while True:
+    x = PopEven(EvenStack)
+    if x is None:
+        print(&quot;Stack Empty&quot;)
+        break
+    print(x, end=&quot; &quot;)</code></pre>
+<p>Output:</p>
+<pre><code>Stack after pushing: [12, 40, 18, 66]
+66 18 40 12 Stack Empty</code></pre>
+<h3 id="program-2-push-names-longer-than-5-characters">Program 2: push names longer than 5 characters</h3>
+<pre><code># CBSE-style 2: push names having more than 5 characters
+def push_names(names, stk):
+    for nm in names:
+        if len(nm) &gt; 5:
+            stk.append(nm)
+
+def pop_name(stk):
+    if len(stk) == 0:
+        print(&quot;Underflow&quot;)
+        return None
+    return stk.pop()
+
+students = [&quot;Aman&quot;, &quot;Sanjana&quot;, &quot;Ishaan&quot;, &quot;Rohit&quot;, &quot;Gurpreet&quot;, &quot;Neha&quot;]
+NameStack = []
+push_names(students, NameStack)
+print(&quot;Stack:&quot;, NameStack)
+print(&quot;Popped:&quot;, pop_name(NameStack))
+print(&quot;Popped:&quot;, pop_name(NameStack))
+print(&quot;Stack now:&quot;, NameStack)</code></pre>
+<p>Output:</p>
+<pre><code>Stack: [&#x27;Sanjana&#x27;, &#x27;Ishaan&#x27;, &#x27;Gurpreet&#x27;]
+Popped: Gurpreet
+Popped: Ishaan
+Stack now: [&#x27;Sanjana&#x27;]</code></pre>
+<p>&quot;Rohit&quot; has exactly 5 letters, so <code>len(nm) &gt; 5</code> is False and it is not pushed.</p>
+<h3 id="program-3-dictionary-of-marks-push-names-scoring-more-than-75">Program 3: dictionary of marks, push names scoring more than 75</h3>
+<pre><code># CBSE-style 3: dictionary of {name: marks}; push names scoring more than 75
+def PUSH(R, stk):
+    for name in R:
+        if R[name] &gt; 75:
+            stk.append(name)
+
+def POP(stk):
+    if stk != []:
+        return stk.pop()
+    return None
+
+R = {&quot;Om&quot;: 76, &quot;Jai&quot;: 45, &quot;Bob&quot;: 89, &quot;Ali&quot;: 65, &quot;Anu&quot;: 90, &quot;Tom&quot;: 82}
+ST = []
+PUSH(R, ST)
+while True:
+    name = POP(ST)
+    if name is None:
+        break
+    print(name, end=&quot; &quot;)
+print()
+print(&quot;Stack is empty:&quot;, ST == [])</code></pre>
+<p>Output:</p>
+<pre><code>Tom Anu Bob Om 
+Stack is empty: True</code></pre>
+<p>Looping <code>for name in R</code> gives the keys in insertion order (Om, Jai, Bob, Ali, Anu, Tom). Om, Bob, Anu and Tom qualify and are pushed in that order, so they pop in the reverse order.</p>
+<h3 id="program-4-stack-of-records-with-a-condition">Program 4: stack of records with a condition</h3>
+<p>Each record is a list <code>[title, author, price]</code>. Push <code>[title, price]</code> of every book costing more than ₹500, then pop and display all of them, followed by &quot;Stack Empty&quot;.</p>
+<pre><code># CBSE-style 4: stack of records. Each book record is [title, author, price].
+# Push_book() pushes [title, price] of books costing more than 500;
+# Pop_book() pops and displays them, then shows &quot;Stack Empty&quot;.
+books = [[&quot;Python Basics&quot;, &quot;R. Mehta&quot;, 450],
+         [&quot;Data Structures&quot;, &quot;S. Rao&quot;, 720],
+         [&quot;Networks Made Easy&quot;, &quot;K. Das&quot;, 560],
+         [&quot;SQL Handbook&quot;, &quot;P. Iyer&quot;, 380],
+         [&quot;Algorithms&quot;, &quot;M. Khan&quot;, 899]]
+BookStack = []
+
+def Push_book(blist):
+    for rec in blist:
+        if rec[2] &gt; 500:
+            BookStack.append([rec[0], rec[2]])
+
+def Pop_book():
+    while len(BookStack) &gt; 0:
+        print(BookStack.pop())
+    print(&quot;Stack Empty&quot;)
+
+Push_book(books)
+print(&quot;Top record:&quot;, BookStack[-1])
+Pop_book()</code></pre>
+<p>Output:</p>
+<pre><code>Top record: [&#x27;Algorithms&#x27;, 899]
+[&#x27;Algorithms&#x27;, 899]
+[&#x27;Networks Made Easy&#x27;, 560]
+[&#x27;Data Structures&#x27;, 720]
+Stack Empty</code></pre>
+<p>Here the stack is a global list; the functions can change it without a <code>global</code> statement because they only call its methods (<code>append</code>, <code>pop</code>) and never assign a new value to the name <code>BookStack</code>.</p>
+<h3 id="program-5-push-words-that-begin-with-a-vowel-peek-and-count">Program 5: push words that begin with a vowel; peek and count</h3>
+<pre><code># CBSE-style 5: push words that begin with a vowel; also count and peek
+def push_vowel_words(sentence, stk):
+    for word in sentence.split():
+        if word[0].upper() in &quot;AEIOU&quot;:
+            stk.append(word)
+
+def peek(stk):
+    if stk == []:
+        return &quot;Stack Empty&quot;
+    return stk[-1]
+
+def pop_all(stk):
+    count = 0
+    while stk != []:
+        print(stk.pop())
+        count = count + 1
+    print(&quot;Words popped:&quot;, count)
+
+W = []
+push_vowel_words(&quot;An apple a day keeps the Doctor away in India&quot;, W)
+print(&quot;Stack:&quot;, W)
+print(&quot;Top:&quot;, peek(W))
+pop_all(W)
+print(&quot;Top:&quot;, peek(W))</code></pre>
+<p>Output:</p>
+<pre><code>Stack: [&#x27;An&#x27;, &#x27;apple&#x27;, &#x27;a&#x27;, &#x27;away&#x27;, &#x27;in&#x27;, &#x27;India&#x27;]
+Top: India
+India
+in
+away
+a
+apple
+An
+Words popped: 6
+Top: Stack Empty</code></pre>
+<p><code>word[0].upper()</code> makes the test work for both &quot;An&quot; and &quot;apple&quot;.</p>
+<h3 id="marking-scheme-hints-for-these-questions">Marking scheme hints for these questions</h3>
+<ul><li>Correct function header(s) with the parameters the question names.</li><li>Correct loop and condition (½–1 mark).</li><li><code>append()</code> for push, <code>pop()</code> for pop.</li><li>An empty-stack check before popping and the required message (&quot;Stack Empty&quot;, &quot;Underflow&quot;).</li><li>Popping happens from the end, so output is in reverse order of pushing; never use <code>pop(0)</code> (that would be a queue).</li></ul>
+<h2 id="ncert-think-and-reflect-answered">NCERT Think and Reflect (answered)</h2>
+<p><strong>How does a compiler or interpreter handle function calls?</strong> It uses a stack called the <strong>call stack</strong>. When a function is called, a record (frame) holding its return address, parameters and local variables is pushed on the stack. If that function calls another, a new frame is pushed on top. When a function finishes, its frame is popped and control returns to the address stored in the frame below it. So the function called last finishes first: LIFO. Very deep or endless recursion fills this stack, which is why Python stops with <code>RecursionError: maximum recursion depth exceeded</code>.</p>
+<p><strong>How does an operating system keep track of memory for programs?</strong> The memory each running function needs for its local data is given out and taken back in LIFO order on the program&#x27;s stack area: a call pushes (allocates) space, a return pops (frees) it, so the OS and run-time only need to move one pointer, the top of the stack. Memory that must live longer (objects, buffers) comes from a separate area, the heap, which the OS manages with tables or lists of free and used blocks.</p>
+<p><strong>Write an algorithm to convert an infix expression to prefix using a stack.</strong></p>
+<ol><li>Reverse the infix expression, and swap every <code>(</code> with <code>)</code> and every <code>)</code> with <code>(</code>.</li><li>Scan the reversed expression from left to right, using an empty stack and an empty output string.</li><li>Operand: add it to the output.</li><li><code>(</code>: push it. <code>)</code>: pop operators to the output until <code>(</code> is on top, then pop and discard the <code>(</code>.</li><li>Operator: while the top of the stack is an operator of <strong>strictly higher</strong> precedence, pop it to the output; then push the scanned operator.</li><li>At the end, pop all remaining operators to the output.</li><li>Reverse the output string: this is the prefix expression.</li></ol>
+<p>Example (tested with a Python version of these steps): <code>A*(B+C)/D</code> gives <code>/*A+BCD</code>; <code>A+B-C*D</code> gives <code>-+AB*CD</code>; <code>(A+B)*(C-D)</code> gives <code>*+AB-CD</code>.</p>
+<p><strong>Write an algorithm to evaluate a prefix expression using a stack.</strong></p>
+<ol><li>Scan the prefix expression from <strong>right to left</strong>.</li><li>Operand: push it on the stack.</li><li>Operator: pop the top element as <strong>operand 1</strong>, pop the next as <strong>operand 2</strong>, compute operand 1 <em>operator</em> operand 2, and push the result.</li><li>At the end the single value left on the stack is the answer.</li></ol>
+<p>Example: <code>- + 8 / 6 3 2</code>. Scanning from the right: push 2, push 3, push 6 → stack [2, 3, 6]; <code>/</code> pops 6 and 3 and pushes 6/3 = 2 → [2, 2]; push 8 → [2, 2, 8]; <code>+</code> pops 8 and 2 and pushes 10 → [2, 10]; <code>-</code> pops 10 and 2 and pushes 10 − 2 = 8 → [8]. Answer: <strong>8</strong>, the same as the infix form (8 + 6/3) − 2.</p>
+<h2 id="key-terms">Key terms</h2>
+<ul><li><strong>Data structure:</strong> a way of organising data in memory, together with the operations allowed on it.</li><li><strong>Linear data structure:</strong> elements form a sequence (list, stack, queue).</li><li><strong>Non-linear data structure:</strong> an element may be connected to many others (tree, graph).</li><li><strong>Stack:</strong> a linear data structure where insertion and deletion take place only at one end, the top.</li><li><strong>LIFO:</strong> Last In, First Out; the principle followed by a stack.</li><li><strong>Top:</strong> the end of the stack where PUSH and POP happen; in a Python list stack, the last element.</li><li><strong>PUSH:</strong> insert an element at the top.</li><li><strong>POP:</strong> remove (and return) the top element.</li><li><strong>PEEK / TOP:</strong> read the top element without removing it.</li><li><strong>Overflow:</strong> attempting PUSH on a full stack.</li><li><strong>Underflow:</strong> attempting POP on an empty stack.</li><li><strong>Operand / operator:</strong> the values, and the symbols that act on them, in an expression.</li><li><strong>Infix / prefix / postfix:</strong> operator between / before / after its operands.</li><li><strong>Polish notation:</strong> prefix notation; <strong>Reverse Polish notation:</strong> postfix notation.</li></ul>
+<h2 id="summary-key-points-to-remember">Summary / Key points to remember</h2>
+<ul><li>A data structure organises data so that it can be used efficiently; it defines both storage and operations.</li><li>A stack is linear and follows LIFO; all insertions and deletions happen at the top.</li><li>PUSH adds at the top; POP removes from the top. PUSH on a full stack is overflow; POP on an empty stack is underflow.</li><li>A Python list is used as a stack: <code>append()</code> = PUSH, <code>pop()</code> = POP, <code>L[-1]</code> = PEEK, <code>len(L)</code> = size, <code>L == []</code> = empty test. The end of the list is the top.</li><li>Stack applications: reversing data, undo/redo, browser back button, matching parentheses, expression conversion and evaluation, function call management.</li><li>Infix needs precedence rules and parentheses; prefix and postfix need neither, which makes them easy for a computer to evaluate.</li><li>Infix → postfix: operands go straight to the output; <code>(</code> is pushed; <code>)</code> pops till <code>(</code>; an operator first pops all stacked operators of higher or equal precedence, then is pushed; leftovers are popped at the end.</li><li>Postfix evaluation: operands are pushed; an operator pops B then A, pushes A op B; the single value left at the end is the answer.</li></ul>
+<h2 id="common-mistakes-in-the-exam">Common mistakes in the exam</h2>
+<ul><li>Popping with <code>pop(0)</code>: that removes the bottom (first) element, so the structure behaves as a queue, not a stack.</li><li>Forgetting the empty-stack check in the POP function. <code>[].pop()</code> raises <code>IndexError: pop from empty list</code>.</li><li>Writing <code>return</code> inside the loop of a PUSH function, so only the first qualifying element is pushed.</li><li>Displaying the stack from bottom to top when the question says &quot;display the stack&quot; (show the top first, or state the order clearly).</li><li>In postfix evaluation, computing B op A instead of A op B. The second popped value is the left operand.</li><li>In infix-to-postfix, forgetting to pop operators of <strong>equal</strong> precedence (giving <code>ABC-+</code> for <code>A + B - C</code> instead of the correct <code>AB+C-</code>).</li><li>Writing parentheses in the postfix answer; postfix never contains brackets.</li><li>Changing the order of operands while converting; only operators move.</li><li>In trace tables, skipping the final &quot;pop remaining operators&quot; step.</li></ul>
+<h2 id="ncert-exercise-solutions">NCERT exercise solutions</h2>
+<p><strong>1. State TRUE or FALSE for the following cases:</strong></p>
+<p>(a) Stack is a linear data structure. <strong>TRUE.</strong> Elements form a sequence from bottom to top, each element having one element above and one below it (except at the ends).</p>
+<p>(b) Stack does not follow the LIFO rule. <strong>FALSE.</strong> A stack follows LIFO: the last element pushed is the first one popped.</p>
+<p>(c) PUSH operation may result in underflow condition. <strong>FALSE.</strong> PUSH can cause <strong>overflow</strong> (pushing onto a full stack). Underflow is caused by POP on an empty stack.</p>
+<p>(d) In POSTFIX notation for expression, operators are placed after operands. <strong>TRUE.</strong> For example, <code>x + y</code> is written <code>xy+</code>.</p>
+<p><strong>2. Find the output of the following code:</strong></p>
+<p>(a)</p>
+<pre><code>result = 0
+numberList = [10, 20, 30]
+numberList.append(40)
+result = result + numberList.pop()
+result = result + numberList.pop()
+print(&quot;Result=&quot;, result)</code></pre>
+<p>Output:</p>
+<pre><code>Result= 70</code></pre>
+<p>Working: after <code>append(40)</code> the list (stack) is <code>[10, 20, 30, 40]</code>. The first <code>pop()</code> returns 40 (result = 40), the second returns 30 (result = 70).</p>
+<p>(b)</p>
+<pre><code>answer = []; output = &#x27;&#x27;
+answer.append(&#x27;T&#x27;)
+answer.append(&#x27;A&#x27;)
+answer.append(&#x27;M&#x27;)
+ch = answer.pop()
+output = output + ch
+ch = answer.pop()
+output = output + ch
+ch = answer.pop()
+output = output + ch
+print(&quot;Result=&quot;, output)</code></pre>
+<p>Output:</p>
+<pre><code>Result= MAT</code></pre>
+<p>Working: the stack becomes <code>[&#x27;T&#x27;, &#x27;A&#x27;, &#x27;M&#x27;]</code>. Pops return M, A, T in that order (LIFO), so <code>output</code> grows &quot;M&quot; → &quot;MA&quot; → &quot;MAT&quot;. The word is reversed.</p>
+<p><strong>3. Write a program to reverse a string using stack.</strong></p>
+<pre><code># Reverse a string using a stack
+def push(stk, item):
+    stk.append(item)
+
+def pop(stk):
+    if len(stk) == 0:
+        return None
+    return stk.pop()
+
+def reverse_string(text):
+    stk = []
+    for ch in text:              # push every character
+        push(stk, ch)
+    rev = &quot;&quot;
+    while len(stk) &gt; 0:          # pop till the stack is empty
+        rev = rev + pop(stk)
+    return rev
+
+s = input(&quot;Enter a string: &quot;)
+print(&quot;Reversed string:&quot;, reverse_string(s))</code></pre>
+<p>Output:</p>
+<pre><code>Enter a string: Hello world
+Reversed string: dlrow olleH</code></pre>
+<p>All characters are pushed in order; since the last one pushed comes out first, popping until empty gives the characters in reverse order.</p>
+<p>*<em>4. For the following arithmetic expression: `((2+3)</em>(4/2))+2`, show step-by-step process for matching parentheses using stack data structure.**</p>
+<p>Rule: scan from left to right; push every <code>(</code>; for every <code>)</code> pop one <code>(</code> (if the stack is empty at that moment, there is an unmatched <code>)</code>); ignore all other symbols. The parentheses are balanced if the stack is empty at the end and no <code>)</code> ever found it empty.</p>
+<div class="table"><table><thead><tr><th>Step</th><th>Symbol</th><th>Action</th><th>Stack (bottom → top)</th></tr></thead><tbody><tr><td>1</td><td><code>(</code></td><td>Push</td><td><code>(</code></td></tr><tr><td>2</td><td><code>(</code></td><td>Push</td><td><code>( (</code></td></tr><tr><td>3</td><td><code>2</code></td><td>Ignore</td><td><code>( (</code></td></tr><tr><td>4</td><td><code>+</code></td><td>Ignore</td><td><code>( (</code></td></tr><tr><td>5</td><td><code>3</code></td><td>Ignore</td><td><code>( (</code></td></tr><tr><td>6</td><td><code>)</code></td><td>Pop (matches step 2)</td><td><code>(</code></td></tr><tr><td>7</td><td><code>*</code></td><td>Ignore</td><td><code>(</code></td></tr><tr><td>8</td><td><code>(</code></td><td>Push</td><td><code>( (</code></td></tr><tr><td>9</td><td><code>4</code></td><td>Ignore</td><td><code>( (</code></td></tr><tr><td>10</td><td><code>/</code></td><td>Ignore</td><td><code>( (</code></td></tr><tr><td>11</td><td><code>2</code></td><td>Ignore</td><td><code>( (</code></td></tr><tr><td>12</td><td><code>)</code></td><td>Pop (matches step 8)</td><td><code>(</code></td></tr><tr><td>13</td><td><code>)</code></td><td>Pop (matches step 1)</td><td>(empty)</td></tr><tr><td>14</td><td><code>+</code></td><td>Ignore</td><td>(empty)</td></tr><tr><td>15</td><td><code>2</code></td><td>Ignore</td><td>(empty)</td></tr><tr><td>End</td><td>–</td><td>Stack is empty</td><td>(empty)</td></tr></tbody></table></div>
+<p>The stack is empty at the end and every <code>)</code> found a <code>(</code> to pop, so the parentheses are <strong>balanced (matched)</strong>.</p>
+<p>Program used to verify the trace, with two unbalanced cases as well:</p>
+<pre><code># Check matching parentheses using a stack, printing every step
+def check_parentheses(expr):
+    stk = []
+    for ch in expr:
+        if ch == &quot;(&quot;:
+            stk.append(ch)
+            print(repr(ch), &quot;push   -&gt;&quot;, stk)
+        elif ch == &quot;)&quot;:
+            if len(stk) == 0:
+                print(repr(ch), &quot;no &#x27;(&#x27; to match: UNBALANCED&quot;)
+                return False
+            stk.pop()
+            print(repr(ch), &quot;pop    -&gt;&quot;, stk)
+    if len(stk) == 0:
+        print(&quot;End: stack empty -&gt; parentheses are BALANCED&quot;)
+        return True
+    print(&quot;End: stack not empty -&gt; UNBALANCED&quot;)
+    return False
+
+check_parentheses(&quot;((2+3)*(4/2))+2&quot;)
+print()
+check_parentheses(&quot;((2+3)*(4/2&quot;)
+print()
+check_parentheses(&quot;(2+3))&quot;)</code></pre>
+<p>Output:</p>
+<pre><code>&#x27;(&#x27; push   -&gt; [&#x27;(&#x27;]
+&#x27;(&#x27; push   -&gt; [&#x27;(&#x27;, &#x27;(&#x27;]
+&#x27;)&#x27; pop    -&gt; [&#x27;(&#x27;]
+&#x27;(&#x27; push   -&gt; [&#x27;(&#x27;, &#x27;(&#x27;]
+&#x27;)&#x27; pop    -&gt; [&#x27;(&#x27;]
+&#x27;)&#x27; pop    -&gt; []
+End: stack empty -&gt; parentheses are BALANCED
+
+&#x27;(&#x27; push   -&gt; [&#x27;(&#x27;]
+&#x27;(&#x27; push   -&gt; [&#x27;(&#x27;, &#x27;(&#x27;]
+&#x27;)&#x27; pop    -&gt; [&#x27;(&#x27;]
+&#x27;(&#x27; push   -&gt; [&#x27;(&#x27;, &#x27;(&#x27;]
+End: stack not empty -&gt; UNBALANCED
+
+&#x27;(&#x27; push   -&gt; [&#x27;(&#x27;]
+&#x27;)&#x27; pop    -&gt; []
+&#x27;)&#x27; no &#x27;(&#x27; to match: UNBALANCED</code></pre>
+<p><strong>5. Evaluate the following postfix expressions while showing the status of the stack after each operation, given A = 3, B = 5, C = 1, D = 4.</strong></p>
+<p>(a) <code>A B + C *</code></p>
+<div class="table"><table><thead><tr><th>Step</th><th>Symbol</th><th>Action</th><th>Stack (bottom → top)</th></tr></thead><tbody><tr><td>1</td><td><code>A</code></td><td>Push 3</td><td><code>3</code></td></tr><tr><td>2</td><td><code>B</code></td><td>Push 5</td><td><code>3 5</code></td></tr><tr><td>3</td><td><code>+</code></td><td>Pop 5 and 3; compute 3 + 5 = 8; push 8</td><td><code>8</code></td></tr><tr><td>4</td><td><code>C</code></td><td>Push 1</td><td><code>8 1</code></td></tr><tr><td>5</td><td><code>*</code></td><td>Pop 1 and 8; compute 8 * 1 = 8; push 8</td><td><code>8</code></td></tr></tbody></table></div>
+<p>Result: <strong>8</strong> (infix form <code>(A + B) * C</code>).</p>
+<p>(b) <code>A B * C / D *</code></p>
+<div class="table"><table><thead><tr><th>Step</th><th>Symbol</th><th>Action</th><th>Stack (bottom → top)</th></tr></thead><tbody><tr><td>1</td><td><code>A</code></td><td>Push 3</td><td><code>3</code></td></tr><tr><td>2</td><td><code>B</code></td><td>Push 5</td><td><code>3 5</code></td></tr><tr><td>3</td><td><code>*</code></td><td>Pop 5 and 3; compute 3 * 5 = 15; push 15</td><td><code>15</code></td></tr><tr><td>4</td><td><code>C</code></td><td>Push 1</td><td><code>15 1</code></td></tr><tr><td>5</td><td><code>/</code></td><td>Pop 1 and 15; compute 15 / 1 = 15; push 15</td><td><code>15</code></td></tr><tr><td>6</td><td><code>D</code></td><td>Push 4</td><td><code>15 4</code></td></tr><tr><td>7</td><td><code>*</code></td><td>Pop 4 and 15; compute 15 * 4 = 60; push 60</td><td><code>60</code></td></tr></tbody></table></div>
+<p>Result: <strong>60</strong> (infix form <code>A * B / C * D</code>).</p>
+<p>Verification program (operands are variable names looked up in a dictionary):</p>
+<pre><code># Evaluate a postfix expression whose operands are variable names
+def eval_postfix(expr, values):
+    stack = []
+    for token in expr.split():
+        if token in &quot;+-*/&quot;:
+            b = stack.pop()
+            a = stack.pop()
+            if token == &quot;+&quot;:   stack.append(a + b)
+            elif token == &quot;-&quot;: stack.append(a - b)
+            elif token == &quot;*&quot;: stack.append(a * b)
+            else:              stack.append(a / b)
+        else:
+            stack.append(values[token])
+        print(token, &quot;-&gt;&quot;, stack)
+    return stack.pop()
+
+vals = {&quot;A&quot;: 3, &quot;B&quot;: 5, &quot;C&quot;: 1, &quot;D&quot;: 4}
+print(&quot;Result:&quot;, eval_postfix(&quot;A B + C *&quot;, vals))
+print()
+print(&quot;Result:&quot;, eval_postfix(&quot;A B * C / D *&quot;, vals))</code></pre>
+<p>Output:</p>
+<pre><code>A -&gt; [3]
+B -&gt; [3, 5]
++ -&gt; [8]
+C -&gt; [8, 1]
+* -&gt; [8]
+Result: 8
+
+A -&gt; [3]
+B -&gt; [3, 5]
+* -&gt; [15]
+C -&gt; [15, 1]
+/ -&gt; [15.0]
+D -&gt; [15.0, 4]
+* -&gt; [60.0]
+Result: 60.0</code></pre>
+<p>(15.0 and 60.0 appear because <code>/</code> gives a float in Python; the values are 15 and 60.)</p>
+<p><strong>6. Convert the following infix notations to postfix notations, showing stack and string contents at each step.</strong></p>
+<p>(a) <code>A + B - C * D</code></p>
+<div class="table"><table><thead><tr><th>Step</th><th>Symbol</th><th>Action</th><th>Stack (bottom → top)</th><th>Postfix string</th></tr></thead><tbody><tr><td>1</td><td><code>A</code></td><td>Operand: add to postfix</td><td>(empty)</td><td><code>A</code></td></tr><tr><td>2</td><td><code>+</code></td><td>Stack empty; push +</td><td><code>+</code></td><td><code>A</code></td></tr><tr><td>3</td><td><code>B</code></td><td>Operand: add to postfix</td><td><code>+</code></td><td><code>AB</code></td></tr><tr><td>4</td><td><code>-</code></td><td>Pop + (equal precedence); push -</td><td><code>-</code></td><td><code>AB+</code></td></tr><tr><td>5</td><td><code>C</code></td><td>Operand: add to postfix</td><td><code>-</code></td><td><code>AB+C</code></td></tr><tr><td>6</td><td><code>*</code></td><td>Top - has lower precedence; push *</td><td><code>- *</code></td><td><code>AB+C</code></td></tr><tr><td>7</td><td><code>D</code></td><td>Operand: add to postfix</td><td><code>- *</code></td><td><code>AB+CD</code></td></tr><tr><td>end</td><td>–</td><td>Pop remaining: * then -</td><td>(empty)</td><td><code>AB+CD*-</code></td></tr></tbody></table></div>
+<p>Postfix: *<em>`AB+CD</em>-`**</p>
+<p>(b) <code>A * (( C + D)/E)</code></p>
+<div class="table"><table><thead><tr><th>Step</th><th>Symbol</th><th>Action</th><th>Stack (bottom → top)</th><th>Postfix string</th></tr></thead><tbody><tr><td>1</td><td><code>A</code></td><td>Operand: add to postfix</td><td>(empty)</td><td><code>A</code></td></tr><tr><td>2</td><td><code>*</code></td><td>Stack empty; push *</td><td><code>*</code></td><td><code>A</code></td></tr><tr><td>3</td><td><code>(</code></td><td>Push (</td><td><code>* (</code></td><td><code>A</code></td></tr><tr><td>4</td><td><code>(</code></td><td>Push (</td><td><code>* ( (</code></td><td><code>A</code></td></tr><tr><td>5</td><td><code>C</code></td><td>Operand: add to postfix</td><td><code>* ( (</code></td><td><code>AC</code></td></tr><tr><td>6</td><td><code>+</code></td><td>Top is (; push +</td><td><code>* ( ( +</code></td><td><code>AC</code></td></tr><tr><td>7</td><td><code>D</code></td><td>Operand: add to postfix</td><td><code>* ( ( +</code></td><td><code>ACD</code></td></tr><tr><td>8</td><td><code>)</code></td><td>Pop + to postfix; pop ( and discard</td><td><code>* (</code></td><td><code>ACD+</code></td></tr><tr><td>9</td><td><code>/</code></td><td>Top is (; push /</td><td><code>* ( /</code></td><td><code>ACD+</code></td></tr><tr><td>10</td><td><code>E</code></td><td>Operand: add to postfix</td><td><code>* ( /</code></td><td><code>ACD+E</code></td></tr><tr><td>11</td><td><code>)</code></td><td>Pop / to postfix; pop ( and discard</td><td><code>*</code></td><td><code>ACD+E/</code></td></tr><tr><td>end</td><td>–</td><td>Pop remaining: *</td><td>(empty)</td><td><code>ACD+E/*</code></td></tr></tbody></table></div>
+<p>Postfix: *<em>`ACD+E/</em>`**</p>
+<p>Both answers were confirmed with the <code>in_to_post()</code> program in Section 3.6 (see its output).</p>
+<p><strong>7. Write a program to create a Stack for storing only odd numbers out of all the numbers entered by the user. Display the content of the Stack along with the largest odd number in the Stack. (Hint: Keep popping out the elements from the stack and maintain the largest element retrieved so far in a variable. Repeat till the Stack is empty.)</strong></p>
+<pre><code># Stack of odd numbers entered by the user; display it and the largest odd number
+def push(stk, item):
+    stk.append(item)
+
+def pop(stk):
+    if stk == []:
+        return None
+    return stk.pop()
+
+stack = []
+n = int(input(&quot;How many numbers? &quot;))
+for i in range(n):
+    num = int(input(&quot;Enter number: &quot;))
+    if num % 2 != 0:                 # store only odd numbers
+        push(stack, num)
+
+if stack == []:
+    print(&quot;No odd number was entered&quot;)
+else:
+    print(&quot;Stack of odd numbers (top to bottom):&quot;, stack[::-1])
+    largest = pop(stack)             # first popped element
+    while stack != []:               # keep popping, remember the largest
+        item = pop(stack)
+        if item &gt; largest:
+            largest = item
+    print(&quot;Largest odd number:&quot;, largest)</code></pre>
+<p>Sample run 1 (numbers 1 to 8):</p>
+<pre><code>How many numbers? 8
+Enter number: 1
+Enter number: 2
+Enter number: 3
+Enter number: 4
+Enter number: 5
+Enter number: 6
+Enter number: 7
+Enter number: 8
+Stack of odd numbers (top to bottom): [7, 5, 3, 1]
+Largest odd number: 7</code></pre>
+<p>Sample run 2 (largest not on top, negative odd number included):</p>
+<pre><code>How many numbers? 6
+Enter number: 21
+Enter number: -5
+Enter number: 8
+Enter number: 47
+Enter number: 13
+Enter number: 10
+Stack of odd numbers (top to bottom): [13, 47, -5, 21]
+Largest odd number: 47</code></pre>
+<p>Sample run 3 (no odd number):</p>
+<pre><code>How many numbers? 2
+Enter number: 4
+Enter number: 6
+No odd number was entered</code></pre>
+<p><code>num % 2 != 0</code> also works for negative numbers in Python (<code>-5 % 2</code> is 1). Starting <code>largest</code> with the first popped value (instead of 0) keeps the answer right even if every odd number is negative.</p>
+<h2 id="think-deeper-short-and-long-answers">Think deeper: short and long answers</h2>
+<h3 id="short-answer-questions-3-marks-each">Short answer questions (3 marks each)</h3>
+<p><strong>Q1.</strong> Find the output of the following code and explain it in terms of stack operations.</p>
+<pre><code>S = []
+for x in [5, 8, 3, 9]:
+    if x &gt; 4:
+        S.append(x)
+    else:
+        S.pop()
+print(S)
+print(S[-1], len(S))</code></pre>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">5 is greater than 4, so it is pushed: S = [5].</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">8 is pushed: S = [5, 8]. 3 is not greater than 4, so a pop removes the top, 8: S = [5].</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">9 is pushed: S = [5, 9].</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t"><code>S[-1]</code> is the top element 9 and <code>len(S)</code> is 2.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>The output is [5, 9] on the first line and 9 2 on the second. The list is used as a stack with append() as PUSH and pop() as POP. The values 5 and 8 are pushed; when 3 arrives, the else branch pops the most recent element, which is 8, because a stack removes from the top (LIFO). Then 9 is pushed. Finally S[-1] peeks at the top element, 9, without removing it, and len(S) gives the size, 2.</p></div></div>
+<p><strong>Q2.</strong> Convert <code>(A + B) * C - D / E</code> into postfix using a stack, and explain the steps where operators are popped.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t"><code>(</code> is pushed, A goes to the output, + is pushed above <code>(</code>, B goes to the output; <code>)</code> pops + and discards <code>(</code>, giving AB+.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">* is pushed onto the empty stack and C is output: AB+C.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">- arrives; <em> on top has higher precedence, so </em> is popped (AB+C*) and - is pushed. D is output.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">/ has higher precedence than - on top, so / is pushed; E is output. At the end / then - are popped.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>The postfix expression is AB+C<em>DE/-. Operators are popped at three moments: when the right parenthesis arrives, the + inside the brackets is popped till the left parenthesis; when - arrives, the </em> on top is popped because its precedence is higher than or equal to that of -; and at the end of the scan the remaining operators are popped from the top, first / and then -, so that division is done before subtraction.</p></div></div>
+<p><strong>Q3.</strong> A student evaluates the postfix expression <code>9 3 - 2 /</code> and gets -3. Find the mistake and give the correct value.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">Push 9 and 3. On <code>-</code>, the first popped value 3 is the right operand and the second popped value 9 is the left operand.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">The correct result of that step is 9 - 3 = 6, which is pushed. The student computed 3 - 9 = -6 instead.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">Push 2. On <code>/</code>, pop 2 then 6 and compute 6 / 2 = 3. The student&#x27;s -6 / 2 gave -3.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>The student reversed the operands. In postfix evaluation, when an operator is met, the first value popped is the right operand and the second value popped is the left operand, so the result pushed is second-popped operator first-popped. For 9 3 -, this is 9 - 3 = 6, not 3 - 9 = -6. Then 6 2 / gives 6 / 2 = 3. The correct value is 3 (Python prints 3.0 because / gives a float); the order matters only for - and /.</p></div></div>
+<h3 id="long-answer-question-5-marks">Long answer question (5 marks)</h3>
+<p><strong>Q4.</strong> Write a Python function <code>is_balanced(expr)</code> that uses a stack to check whether the brackets (), [] and {} in an expression are balanced and correctly nested. Explain how the stack helps, and show the results for <code>{a*[b+(c-d)]}</code>, <code>(a+b]</code>, <code>((a)</code> and <code>a+b)</code>.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">Keep a dictionary that maps each closing bracket to its opening bracket, and an empty list as the stack.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">For each opening bracket, push it. Other characters are ignored.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">For each closing bracket, if the stack is empty or the popped bracket is not its partner, return False.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">After the loop, return True only if the stack is empty; leftover openers mean unclosed brackets.</span></li><li class="sv-step"><span class="sv-n">5</span><span class="sv-t">Results: the first expression is balanced; (a+b] has a wrong pair; ((a) leaves one opener; a+b) finds an empty stack.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>Function: def is_balanced(expr): pairs = {&quot;)&quot;: &quot;(&quot;, &quot;]&quot;: &quot;[&quot;, &quot;}&quot;: &quot;{&quot;}; stk = []; for ch in expr: if ch in &quot;([{&quot;: stk.append(ch); elif ch in &quot;)]}&quot;: if stk == [] or stk.pop() != pairs[ch]: return False; after the loop, return stk == []. Each statement goes on its own line with proper indentation in the actual program.</p><p>The stack is the natural tool because brackets close in the reverse order in which they open: the bracket opened last must be closed first, which is exactly LIFO. Pushing every opener keeps the most recent unmatched opener on top, so every closer only needs to be compared with the top. An empty stack at a closer means there is nothing to match (underflow), and a non-empty stack at the end means some opener was never closed.</p><p>Tested output: {a*[b+(c-d)]} gives Balanced, since every closer pops its own partner and the stack ends empty. (a+b] gives Not balanced, because ] pops ( which is the wrong type. ((a) gives Not balanced, because one ( is left on the stack. a+b) gives Not balanced, because ) arrives when the stack is empty.</p></div></div>
+<h2 id="practice-questions">Practice questions</h2>
+<ol><li>(1 mark) Which principle does a stack follow?</li><li>(1 mark) Which list method is used to implement the POP operation of a stack in Python?</li><li>(1 mark) Write the postfix form of <code>A * B + C</code>.</li><li>(1 mark) What is underflow?</li><li>(2 marks) Find the output:</li></ol>
+<pre><code>stk = []
+for ch in &quot;STACK&quot;:
+    stk.append(ch)
+stk.pop()
+stk.pop()
+stk.append(&quot;R&quot;)
+print(stk)
+print(&quot;&quot;.join(stk[::-1]))</code></pre>
+<ol><li>(2 marks) Evaluate the postfix expression <code>6 3 / 2 4 * +</code> showing the stack after each step.</li><li>(3 marks) Convert <code>((A - B) * C + D) / E</code> to postfix, showing the stack and postfix string at each step.</li><li>(3 marks) Write functions <code>PushDiv3(T, stk)</code> that pushes the numbers of tuple <code>T</code> divisible by 3 onto <code>stk</code>, and <code>PopDiv3(stk)</code> that pops and returns the top element, or prints &quot;Stack Empty&quot; and returns None if the stack is empty. Show the result for <code>T = (10, 9, 21, 4, 30, 7)</code> when PopDiv3 is called four times.</li><li>(4 marks, case-based) An online shop keeps orders as lists <code>[order_id, item, amount]</code>. Orders worth ₹1000 or more are pushed onto a global stack <code>Orders</code> for special packing; the packer always packs the most recently pushed order first. (a) Why is a stack suitable here? (b) Write <code>push_order(order)</code> and <code>pop_order()</code>; <code>pop_order()</code> should print &quot;Packing order &lt;id&gt; - &lt;item&gt;&quot;, or &quot;No pending orders&quot; when the stack is empty. (c) Show the output when orders <code>[101, &quot;Shoes&quot;, 1800]</code>, <code>[102, &quot;Socks&quot;, 250]</code>, <code>[103, &quot;Watch&quot;, 3200]</code> are pushed and <code>pop_order()</code> is called three times.</li><li>(5 marks) Write a menu-driven program to maintain a stack of student records <code>[roll, name]</code> with options Push, Pop, Peek, Display (top to bottom) and Exit. Show a sample run.</li></ol>
+<h3 id="answers">Answers</h3>
+<ol><li>LIFO: Last In, First Out.</li><li><code>pop()</code> (with no argument, it removes and returns the last element, the top).</li><li><code>AB*C+</code></li><li>Underflow is the error condition that occurs when a POP (or PEEK) is attempted on an empty stack.</li><li>Output:</li></ol>
+<pre><code>[&#x27;S&#x27;, &#x27;T&#x27;, &#x27;A&#x27;, &#x27;R&#x27;]
+RATS</code></pre>
+<p>After pushing S, T, A, C, K, two pops remove K and C; R is pushed. Reading the stack from the top gives R, A, T, S.</p>
+<ol><li>Trace:</li></ol>
+<div class="table"><table><thead><tr><th>Step</th><th>Symbol</th><th>Action</th><th>Stack (bottom → top)</th></tr></thead><tbody><tr><td>1</td><td><code>6</code></td><td>Push 6</td><td><code>6</code></td></tr><tr><td>2</td><td><code>3</code></td><td>Push 3</td><td><code>6 3</code></td></tr><tr><td>3</td><td><code>/</code></td><td>Pop 3 and 6; 6 / 3 = 2; push 2</td><td><code>2</code></td></tr><tr><td>4</td><td><code>2</code></td><td>Push 2</td><td><code>2 2</code></td></tr><tr><td>5</td><td><code>4</code></td><td>Push 4</td><td><code>2 2 4</code></td></tr><tr><td>6</td><td><code>*</code></td><td>Pop 4 and 2; 2 * 4 = 8; push 8</td><td><code>2 8</code></td></tr><tr><td>7</td><td><code>+</code></td><td>Pop 8 and 2; 2 + 8 = 10; push 10</td><td><code>10</code></td></tr></tbody></table></div>
+<p>Value = 10.</p>
+<ol><li>Trace (verified with the <code>in_to_post()</code> program, which prints <code>AB-C*D+E/</code>):</li></ol>
+<div class="table"><table><thead><tr><th>Step</th><th>Symbol</th><th>Action</th><th>Stack (bottom → top)</th><th>Postfix string</th></tr></thead><tbody><tr><td>1</td><td><code>(</code></td><td>Push (</td><td><code>(</code></td><td>(empty)</td></tr><tr><td>2</td><td><code>(</code></td><td>Push (</td><td><code>( (</code></td><td>(empty)</td></tr><tr><td>3</td><td><code>A</code></td><td>Operand: add to postfix</td><td><code>( (</code></td><td><code>A</code></td></tr><tr><td>4</td><td><code>-</code></td><td>Top is (; push -</td><td><code>( ( -</code></td><td><code>A</code></td></tr><tr><td>5</td><td><code>B</code></td><td>Operand: add to postfix</td><td><code>( ( -</code></td><td><code>AB</code></td></tr><tr><td>6</td><td><code>)</code></td><td>Pop - to postfix; pop ( and discard</td><td><code>(</code></td><td><code>AB-</code></td></tr><tr><td>7</td><td><code>*</code></td><td>Top is (; push *</td><td><code>( *</code></td><td><code>AB-</code></td></tr><tr><td>8</td><td><code>C</code></td><td>Operand: add to postfix</td><td><code>( *</code></td><td><code>AB-C</code></td></tr><tr><td>9</td><td><code>+</code></td><td>Pop * (higher precedence); push +</td><td><code>( +</code></td><td><code>AB-C*</code></td></tr><tr><td>10</td><td><code>D</code></td><td>Operand: add to postfix</td><td><code>( +</code></td><td><code>AB-C*D</code></td></tr><tr><td>11</td><td><code>)</code></td><td>Pop + to postfix; pop ( and discard</td><td>(empty)</td><td><code>AB-C*D+</code></td></tr><tr><td>12</td><td><code>/</code></td><td>Stack empty; push /</td><td><code>/</code></td><td><code>AB-C*D+</code></td></tr><tr><td>13</td><td><code>E</code></td><td>Operand: add to postfix</td><td><code>/</code></td><td><code>AB-C*D+E</code></td></tr><tr><td>end</td><td>–</td><td>Pop remaining: /</td><td>(empty)</td><td><code>AB-C*D+E/</code></td></tr></tbody></table></div>
+<p>Postfix: <code>AB-C*D+E/</code></p>
+<ol><li>Program and output:</li></ol>
+<pre><code>def PushDiv3(T, stk):
+    for n in T:
+        if n % 3 == 0:
+            stk.append(n)
+
+def PopDiv3(stk):
+    if stk == []:
+        print(&quot;Stack Empty&quot;)
+        return None
+    return stk.pop()
+
+S = []
+PushDiv3((10, 9, 21, 4, 30, 7), S)
+print(S)
+print(PopDiv3(S), PopDiv3(S), PopDiv3(S))
+print(PopDiv3(S))</code></pre>
+<pre><code>[9, 21, 30]
+30 21 9
+Stack Empty
+None</code></pre>
+<p>The fourth call finds the stack empty, prints &quot;Stack Empty&quot; and returns None, which the outer <code>print()</code> then displays.</p>
+<ol><li>(a) The packer always handles the most recently added order first, which is exactly Last In, First Out, so a stack fits. (b) and (c):</li></ol>
+<pre><code># Case study: stack of orders as [order_id, item, amount]
+Orders = []
+
+def push_order(order):
+    if order[2] &gt;= 1000:          # only big orders are stacked for special packing
+        Orders.append(order)
+
+def pop_order():
+    if Orders == []:
+        print(&quot;No pending orders&quot;)
+    else:
+        rec = Orders.pop()
+        print(&quot;Packing order&quot;, rec[0], &quot;-&quot;, rec[1])
+
+for o in [[101, &quot;Shoes&quot;, 1800], [102, &quot;Socks&quot;, 250], [103, &quot;Watch&quot;, 3200]]:
+    push_order(o)
+print(Orders)
+pop_order()
+pop_order()
+pop_order()</code></pre>
+<pre><code>[[101, &#x27;Shoes&#x27;, 1800], [103, &#x27;Watch&#x27;, 3200]]
+Packing order 103 - Watch
+Packing order 101 - Shoes
+No pending orders</code></pre>
+<p>Order 102 (₹250) is not pushed. The third call finds the stack empty (underflow is avoided by the check).</p>
+<ol><li>Program and sample run:</li></ol>
+<pre><code># Menu-driven stack of student records [roll, name]
+def push(stk):
+    roll = int(input(&quot;Roll number: &quot;))
+    name = input(&quot;Name: &quot;)
+    stk.append([roll, name])
+
+def pop(stk):
+    if stk == []:
+        print(&quot;Underflow: stack is empty&quot;)
+    else:
+        print(&quot;Popped record:&quot;, stk.pop())
+
+def peek(stk):
+    if stk == []:
+        print(&quot;Stack is empty&quot;)
+    else:
+        print(&quot;Top record:&quot;, stk[-1])
+
+def display(stk):
+    if stk == []:
+        print(&quot;Stack is empty&quot;)
+    else:
+        for i in range(len(stk) - 1, -1, -1):
+            print(stk[i])
+
+students = []
+while True:
+    ch = input(&quot;1 Push 2 Pop 3 Peek 4 Display 5 Exit: &quot;)
+    if ch == &quot;1&quot;:
+        push(students)
+    elif ch == &quot;2&quot;:
+        pop(students)
+    elif ch == &quot;3&quot;:
+        peek(students)
+    elif ch == &quot;4&quot;:
+        display(students)
+    elif ch == &quot;5&quot;:
+        break
+    else:
+        print(&quot;Wrong choice&quot;)</code></pre>
+<pre><code>1 Push 2 Pop 3 Peek 4 Display 5 Exit: 1
+Roll number: 1
+Name: Kavya
+1 Push 2 Pop 3 Peek 4 Display 5 Exit: 1
+Roll number: 2
+Name: Arjun
+1 Push 2 Pop 3 Peek 4 Display 5 Exit: 4
+[2, &#x27;Arjun&#x27;]
+[1, &#x27;Kavya&#x27;]
+1 Push 2 Pop 3 Peek 4 Display 5 Exit: 3
+Top record: [2, &#x27;Arjun&#x27;]
+1 Push 2 Pop 3 Peek 4 Display 5 Exit: 2
+Popped record: [2, &#x27;Arjun&#x27;]
+1 Push 2 Pop 3 Peek 4 Display 5 Exit: 2
+Popped record: [1, &#x27;Kavya&#x27;]
+1 Push 2 Pop 3 Peek 4 Display 5 Exit: 2
+Underflow: stack is empty
+1 Push 2 Pop 3 Peek 4 Display 5 Exit: 5</code></pre>
+    </div></div>
+  </div>
+  <div class="wrap"><aside class="safe" role="note" aria-label="Important: please read"><p class="safe-h">🛡️ Please read before you study</p><ul><li><span aria-hidden="true">📘</span> For study only. These notes are prepared with the help of AI and checked, but they can still contain mistakes. Confirm important facts with your textbook, official sources and teachers. Always check the current CBSE syllabus for your session and follow your NCERT textbook and teachers.</li><li><span aria-hidden="true">🏛️</span> Aarambh is an independent, free library. It is not connected with or approved by CBSE, NCERT, UPSC, NTA, NMC, BCI, any university or any exam board.</li></ul><p class="safe-f">Found an error? <a class="lnk btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Computer%20Science%20%2F%20Chapter%206%20Stack.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a> · Read the full <a href="../../../terms/">Terms of use and disclaimer</a>.</p></aside></div>
+  <div class="wrap ch-end">
+    <button class="btn ch-done" type="button" data-done data-key="c12-computer-science/stack" data-subj="c12-computer-science" data-title="Stack" data-sub="Class 12 Computer Science">✓ Mark this chapter as done</button>
+    <p class="ch-report">Spotted an error in this chapter? <a class="lnk btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Computer%20Science%20%2F%20Chapter%206%20Stack.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a> and it will be checked and fixed.</p>
+  </div>
+  <div class="wrap"><nav class="pn" aria-label="Chapters"><a class="pn-prev" href="../../../subjects/c12-computer-science/csv-files/"><span>Chapter 5</span>Working with CSV Files</a><a class="pn-next" href="../../../subjects/c12-computer-science/computer-networks/"><span>Chapter 7</span>Computer Networks</a></nav></div>
+</article>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p class="foot-name">Aarambh</p>
+    <p>Notes for school, UPSC, law, MBBS and personality development. Free to read, download and share for study.</p>
+    <p class="foot-links"><a href="../../../about/">About</a><a href="../../../privacy/">Privacy policy</a><a href="../../../terms/">Terms and disclaimer</a><a href="../../../feedback/">Feedback</a></p>
+    <p class="foot-small">Aarambh is an independent study resource. It is not affiliated with the Union Public Service Commission (UPSC), any government body, or any university.</p>
+    <p class="foot-small">Notes are prepared for exam revision. Check figures, dates and sections against your standard textbooks and the current syllabus before relying on them. MBBS notes are for exam study, not medical advice.</p>
+  </div>
+</footer>
+<script src="../../../assets/site.js?v=da087dc71c" defer></script>
+<script src="../../../assets/quiz.js?v=da087dc71c" defer></script>
+<script src="../../../assets/anim.js?v=da087dc71c" defer></script>
+<script src="../../../assets/level.js?v=da087dc71c" defer></script>
+<script src="../../../assets/solve.js?v=da087dc71c" defer></script>
+<script src="../../../assets/progress.js?v=da087dc71c" defer></script>
+<script src="../../../assets/ticker.js?v=da087dc71c" defer></script>
+<script src="../../../assets/mindmap.js?v=da087dc71c" defer></script>
+<script src="../../../assets/scenes.js?v=da087dc71c" defer></script>
+
+</body>
+</html>

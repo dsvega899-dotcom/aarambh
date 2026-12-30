@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 290" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="290" fill="#fff"/>
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><polygon points="0,0 8,4 0,8" fill="#333"/></marker></defs>
+<text x="260" y="20" text-anchor="middle" font-size="10" font-family="Courier New, monospace">SELECT PaymentMode, COUNT(*), SUM(SalePrice) FROM SALE GROUP BY PaymentMode;</text>
+<text x="120" y="46" text-anchor="middle" font-size="12" font-weight="bold">SALE rows, grouped by PaymentMode</text>
+<text x="398" y="46" text-anchor="middle" font-size="12" font-weight="bold">one output row per group</text>
+<g font-size="12">
+<rect x="10" y="56" width="222" height="22" fill="#d9d9d9"/>
+<text x="16" y="71" font-weight="bold">InvoiceNo</text><text x="80" y="71" font-weight="bold">PaymentMode</text><text x="166" y="71" font-weight="bold">SalePrice</text>
+<rect x="10" y="80" width="222" height="44" fill="#e8f0fe" stroke="#1f3b73"/>
+<text x="16" y="96">I00004</text><text x="80" y="96">Bank Finance</text><text x="166" y="96">659982.00</text>
+<text x="16" y="118">I00006</text><text x="80" y="118">Bank Finance</text><text x="166" y="118">620214.00</text>
+<rect x="10" y="132" width="222" height="22" fill="#fde8e8" stroke="#a12b2b"/>
+<text x="16" y="148">I00003</text><text x="80" y="148">Cheque</text><text x="166" y="148">604000.00</text>
+<rect x="10" y="162" width="222" height="44" fill="#e6f4ea" stroke="#1e6b34"/>
+<text x="16" y="178">I00001</text><text x="80" y="178">Credit Card</text><text x="166" y="178">613248.00</text>
+<text x="16" y="200">I00005</text><text x="80" y="200">Credit Card</text><text x="166" y="200">369310.00</text>
+<rect x="10" y="214" width="222" height="22" fill="#fff4e0" stroke="#9a5b00"/>
+<text x="16" y="230">I00002</text><text x="80" y="230">Online</text><text x="166" y="230">590321.00</text>
+<rect x="280" y="56" width="234" height="22" fill="#d9d9d9"/>
+<text x="286" y="71" font-weight="bold">PaymentMode</text><text x="395" y="71" font-weight="bold" text-anchor="middle">COUNT(*)</text><text x="510" y="71" font-weight="bold" font-size="11" text-anchor="end">SUM(SalePrice)</text>
+<rect x="280" y="91" width="234" height="22" fill="#e8f0fe" stroke="#1f3b73"/>
+<text x="286" y="107">Bank Finance</text><text x="395" y="107" text-anchor="middle">2</text><text x="508" y="107" text-anchor="end">1280196.00</text>
+<rect x="280" y="132" width="234" height="22" fill="#fde8e8" stroke="#a12b2b"/>
+<text x="286" y="148">Cheque</text><text x="395" y="148" text-anchor="middle">1</text><text x="508" y="148" text-anchor="end">604000.00</text>
+<rect x="280" y="173" width="234" height="22" fill="#e6f4ea" stroke="#1e6b34"/>
+<text x="286" y="189">Credit Card</text><text x="395" y="189" text-anchor="middle">2</text><text x="508" y="189" text-anchor="end">982558.00</text>
+<rect x="280" y="214" width="234" height="22" fill="#fff4e0" stroke="#9a5b00"/>
+<text x="286" y="230">Online</text><text x="395" y="230" text-anchor="middle">1</text><text x="508" y="230" text-anchor="end">590321.00</text>
+</g>
+<line x1="234" y1="102" x2="276" y2="102" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="234" y1="143" x2="276" y2="143" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="234" y1="184" x2="276" y2="184" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="234" y1="225" x2="276" y2="225" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<text x="260" y="262" text-anchor="middle" font-size="12">6 rows form 4 groups; COUNT and SUM are found for each group.</text>
+<text x="260" y="280" text-anchor="middle" font-size="12">HAVING COUNT(*) &gt; 1 would keep only Bank Finance and Credit Card.</text>
+</svg>

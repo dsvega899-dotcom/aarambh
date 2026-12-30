@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 280" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="280" fill="#fff"/>
+<text x="260" y="24" text-anchor="middle" font-size="16" font-weight="bold">Pickling and unpickling with the pickle module</text>
+<rect x="10" y="60" width="140" height="80" rx="8" fill="#eaf2fb" stroke="#1f4e79"/>
+<text x="80" y="82" text-anchor="middle" font-weight="bold">Python object</text>
+<text x="80" y="104" text-anchor="middle" font-size="12" font-family="Courier New, monospace">[1, 'Meenakshi',</text>
+<text x="80" y="120" text-anchor="middle" font-size="12" font-family="Courier New, monospace">'F', 26]</text>
+<text x="80" y="156" text-anchor="middle" font-size="12" fill="#555">in RAM (memory)</text>
+<rect x="190" y="60" width="140" height="80" rx="8" fill="#fff6e0" stroke="#b7791f"/>
+<text x="260" y="82" text-anchor="middle" font-weight="bold">Byte stream</text>
+<text x="260" y="104" text-anchor="middle" font-size="12" font-family="Courier New, monospace">b'\x80\x04\x95</text>
+<text x="260" y="120" text-anchor="middle" font-size="12" font-family="Courier New, monospace">\x19\x00 ...'</text>
+<text x="260" y="156" text-anchor="middle" font-size="12" fill="#555">sequence of bytes</text>
+<rect x="370" y="60" width="140" height="80" rx="8" fill="#eef8ee" stroke="#2f7d32"/>
+<text x="440" y="82" text-anchor="middle" font-weight="bold">Binary file</text>
+<text x="440" y="104" text-anchor="middle" font-size="12" font-family="Courier New, monospace">mybinary.dat</text>
+<text x="440" y="120" text-anchor="middle" font-size="12">(36 bytes)</text>
+<text x="440" y="156" text-anchor="middle" font-size="12" fill="#555">on disk (permanent)</text>
+<line x1="150" y1="75" x2="182" y2="75" stroke="#1f4e79" stroke-width="2"/>
+<polygon points="190,75 180,70 180,80" fill="#1f4e79"/>
+<line x1="330" y1="75" x2="362" y2="75" stroke="#1f4e79" stroke-width="2"/>
+<polygon points="370,75 360,70 360,80" fill="#1f4e79"/>
+<line x1="338" y1="128" x2="370" y2="128" stroke="#2f7d32" stroke-width="2"/>
+<polygon points="330,128 340,123 340,133" fill="#2f7d32"/>
+<line x1="158" y1="128" x2="190" y2="128" stroke="#2f7d32" stroke-width="2"/>
+<polygon points="150,128 160,123 160,133" fill="#2f7d32"/>
+<rect x="10" y="180" width="245" height="88" rx="6" fill="#eaf2fb" stroke="#1f4e79"/>
+<text x="20" y="200" font-weight="bold" fill="#1f4e79">Pickling (serialisation)</text>
+<text x="20" y="220" font-size="13">object → bytes → file</text>
+<text x="20" y="240" font-size="12" font-family="Courier New, monospace">f = open(name, "wb")</text>
+<text x="20" y="258" font-size="12" font-family="Courier New, monospace">pickle.dump(obj, f)</text>
+<rect x="265" y="180" width="245" height="88" rx="6" fill="#eef8ee" stroke="#2f7d32"/>
+<text x="275" y="200" font-weight="bold" fill="#2f7d32">Unpickling (de-serialisation)</text>
+<text x="275" y="220" font-size="13">file → bytes → object</text>
+<text x="275" y="240" font-size="12" font-family="Courier New, monospace">f = open(name, "rb")</text>
+<text x="275" y="258" font-size="12" font-family="Courier New, monospace">obj = pickle.load(f)</text>
+<text x="260" y="48" text-anchor="middle" font-size="12"><tspan fill="#1f4e79">Blue arrows: dump() writes; </tspan><tspan fill="#2f7d32">Green arrows: load() reads</tspan></text>
+</svg>

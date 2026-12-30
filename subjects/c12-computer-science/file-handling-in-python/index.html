@@ -1,0 +1,1191 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-palette="saffron">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://docs.google.com; frame-src 'none'; worker-src 'self'; manifest-src 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>File Handling in Python: Text and Binary Files · Class 12 Computer Science · Aarambh</title>
+<meta name="description" content="Text and binary files, open modes, reading, writing, seek() and tell(), the pickle module, paths, and board-style text and binary file programs.">
+<link rel="canonical" href="https://dsvega899-dotcom.github.io/aarambh/subjects/c12-computer-science/file-handling-in-python/">
+<meta property="og:site_name" content="Aarambh">
+<meta property="og:type" content="article">
+<meta property="og:title" content="File Handling in Python: Text and Binary Files · Class 12 Computer Science">
+<meta property="og:description" content="Text and binary files, open modes, reading, writing, seek() and tell(), the pickle module, paths, and board-style text and binary file programs.">
+<meta property="og:url" content="https://dsvega899-dotcom.github.io/aarambh/subjects/c12-computer-science/file-handling-in-python/">
+<meta property="og:image" content="https://dsvega899-dotcom.github.io/aarambh/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aarambh: free UPSC and college notes">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://dsvega899-dotcom.github.io/aarambh/assets/og.png">
+<meta name="theme-color" content="#060a14">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../../assets/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Aarambh">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="../../../assets/site.css?v=da087dc71c">
+<script src="../../../assets/boot.js?v=da087dc71c"></script>
+</head>
+<body class="is-entry is-chapter" data-root="../../../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <a class="mark" href="../../../" title="Go to the Aarambh home page" aria-label="Aarambh home"><span class="mark-glyph" aria-hidden="true">आ</span><span class="mark-name">Aarambh</span></a>
+  <nav class="topnav" aria-label="Main">
+    <button type="button" class="lvl-chip" data-open-level aria-label="Change what you are studying"><span data-lvl-label>📚 Choose level</span> ▾</button>
+    <a href="../../../departments/" data-nav="departments">Departments</a>
+    <a href="../../../boards/" data-nav="boards">🎯 Boards</a>
+    <a href="../../../pyq/" data-nav="pyq">PYQs</a>
+    <a href="../../../my-study/" data-nav="mystudy">📌 My study</a>
+    <a href="../../../search/?kind=question" data-nav="questions">Questions</a>
+    <a href="../../../quiz/" data-nav="quiz">Quiz</a>
+    <a href="../../../search/" data-nav="search">Search</a>
+    <a href="../../../feedback/" data-nav="feedback">Feedback</a>
+    <a href="../../../notices/" data-nav="notices" class="bell" aria-label="Notifications"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="bell-n" data-bell hidden></span></a>
+    <button class="install-btn" type="button" data-install hidden>Install app</button>
+  </nav>
+</header>
+<div class="ticker" data-ticker role="region" aria-label="Today's news and updates"><span class="tk-badge"><i></i>TODAY</span><div class="tk-view"><div class="tk-track" data-tk-track><a class="tk-item tk-soon" data-until="2027-01-01" href="../../../subjects/c12-informatics-practices/"><span class="tk-ico">🔜</span>Up next: Class 12 Informatics Practices · complete chapter-wise notes coming soon</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-01" href="../../../subjects/c12-maths/"><span class="tk-ico">🆕</span>Complete: Class 12 Mathematics · all 13 chapters live</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-01" href="../../../subjects/c12-biology/"><span class="tk-ico">🆕</span>Complete: Class 12 Biology · all 13 chapters live</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-04" href="../../../subjects/c12-computer-science/"><span class="tk-ico">🆕</span>New: Class 12 Computer Science complete · 11 chapters, every NCERT exercise solved, tested Python and SQL, 25 diagrams, video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-04" href="../../../subjects/c12-applied-mathematics/"><span class="tk-ico">🆕</span>New: Class 12 Applied Mathematics complete · 11 chapters, every syllabus topic with solved exercises, 27 diagrams, video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-03" href="../../../subjects/c12-business-studies/"><span class="tk-ico">🆕</span>New: Class 12 Business Studies complete · 12 chapters, every NCERT exercise solved, 32 diagrams, video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-03" href="../../../subjects/c12-accountancy/"><span class="tk-ico">🆕</span>New: Class 12 Accountancy complete · 10 chapters, every NCERT exercise solved, video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-03" href="../../../school/"><span class="tk-ico">🆕</span>New: Class 12 Biology and Mathematics complete · every NCERT exercise solved, 130 diagrams, video solutions + board practice papers</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-07" href="https://consortiumofnlus.ac.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CLAT 2027: UG counselling is on hold by Delhi High Court order · next hearing on 7 January · follow updates on the Consortium site</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-14" href="https://upsc.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>UPSC Civil Services 2027 notification on 13 January 2027 · Prelims on 23 May 2027</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-21" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE boards from 16 Feb 2027 · Class 10: Maths 17 Feb, Science 22 Feb, Social Science 8 Mar · Class 12: Physics 16 Feb, Chemistry 27 Feb, Maths 9 Mar</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-10" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE Class 10 and 12 practical exams start 1 January 2027 in regular schools · check your date with your school</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-20" href="https://jeemain.nta.nic.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>JEE Main 2027 Session 1 on 20–24 and 28 January · exam city slip due on 30 December on the NTA JEE Main site</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-28" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE Class 9 and 11 registration is open · schools register students by 1 February 2027 (fee ₹320) · check your details with your school</a><span class="tk-sep">◆</span><span class="tk-item tk-soon" data-until="2027-03-31"><span class="tk-ico">🔜</span>हिंदी संस्करण जल्द आ रहा है · Hindi version coming soon for School and UPSC</span><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-03-31" href="../../../departments/"><span class="tk-ico">🔜</span>New subjects with full chapters come every few hours on weekdays</a><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-01-31" href="../../../departments/"><span class="tk-ico">🔜</span>Coming: Class 12 by mid-Jan · Class 10 by end-Jan · Class 9 and 11 by mid-Feb · UPSC by mid-March · Law and MBBS by end-April</a><span class="tk-sep">◆</span></div></div><button type="button" class="tk-x" data-tk-x aria-label="Hide the news strip for today">✕</button></div>
+<main id="main">
+<article class="entry entry--note chapter" style="--c:#1971c2">
+  <div class="wrap entry-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a><span>/</span><a href="../../../subjects/c12-computer-science/">Class 12 Computer Science</a><span>/</span><span>Chapter 4</span></nav>
+    <p class="eyebrow"><span class="kind">Chapter 4 of 11</span> · Class 12 · CBSE</p>
+    <h1>File Handling in Python: Text and Binary Files</h1>
+    <p class="entry-meta"><span class="rt">66 min read</span> · Notes, diagrams and practice questions</p>
+    <div class="entry-actions">
+      <button class="btn" type="button" data-print>⬇ Download this chapter (PDF)</button>
+      <a class="btn btn--quiet" href="../../../subjects/c12-computer-science/all/">⬇ Whole subject (PDF)</a>
+      <button class="btn btn--quiet" type="button" data-save data-key="c12-computer-science/file-handling-in-python" data-title="File Handling in Python: Text and Binary Files" data-sub="Class 12 Computer Science">☆ Save</button>
+      <button class="btn btn--quiet" type="button" data-share>Copy link</button>
+      <a class="btn btn--quiet btn--wa" href="https://wa.me/?text=File%20Handling%20in%20Python%3A%20Text%20and%20Binary%20Files%20%28Class%2012%20Computer%20Science%29%3A%20free%20notes%20on%20Aarambh%20https%3A%2F%2Fdsvega899-dotcom.github.io%2Faarambh%2Fsubjects%2Fc12-computer-science%2Ffile-handling-in-python%2F" target="_blank" rel="noopener noreferrer">🟢 Share on WhatsApp</a>
+      <a class="btn btn--quiet btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Computer%20Science%20%2F%20Chapter%204%20File%20Handling%20in%20Python%3A%20Text%20and%20Binary%20Files.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a>
+    </div>
+  </div>
+  <div class="wrap entry-grid">
+    <nav class="toc" aria-label="In this chapter"><p>In this chapter</p><ol><li class="toc-2"><a href="#chapter-coverage">Chapter coverage</a></li><li class="toc-2"><a href="#2-1-introduction-to-files">2.1 Introduction to Files</a></li><li class="toc-2"><a href="#2-2-types-of-files">2.2 Types of Files</a></li><li class="toc-2"><a href="#2-3-opening-and-closing-a-text-file">2.3 Opening and Closing a Text File</a></li><li class="toc-2"><a href="#2-4-writing-to-a-text-file">2.4 Writing to a Text File</a></li><li class="toc-2"><a href="#2-5-reading-from-a-text-file">2.5 Reading from a Text File</a></li><li class="toc-2"><a href="#2-6-setting-offsets-in-a-file">2.6 Setting Offsets in a File</a></li><li class="toc-2"><a href="#2-7-creating-and-traversing-a-text-file">2.7 Creating and Traversing a Text File</a></li><li class="toc-2"><a href="#2-8-the-pickle-module">2.8 The Pickle Module</a></li><li class="toc-2"><a href="#cbse-syllabus-addition-relative-and-absolute-paths">CBSE syllabus addition: Relative and absolute paths</a></li><li class="toc-2"><a href="#cbse-syllabus-addition-manipulating-data-in-a-text-file">CBSE syllabus addition: Manipulating data in a text file</a></li><li class="toc-2"><a href="#cbse-syllabus-addition-binary-file-operations-on-records">CBSE syllabus addition: Binary file operations on records</a></li><li class="toc-2"><a href="#ncert-activities-and-think-and-reflect-answered">NCERT activities and Think and Reflect (answered)</a></li><li class="toc-2"><a href="#key-terms">Key terms</a></li><li class="toc-2"><a href="#summary-key-points-to-remember">Summary / Key points to remember</a></li><li class="toc-2"><a href="#common-mistakes-in-the-exam">Common mistakes in the exam</a></li><li class="toc-2"><a href="#ncert-exercise-solutions">NCERT exercise solutions</a></li><li class="toc-2"><a href="#think-deeper-short-and-long-answers">Think deeper: short and long answers</a></li><li class="toc-2"><a href="#practice-questions">Practice questions</a></li></ol></nav>
+    <div class="sheet"><div class="prose">
+<h2 id="chapter-coverage">Chapter coverage</h2>
+<ul><li>✅ 2.1 Introduction to Files · why programs need files, secondary storage</li><li>✅ 2.2 Types of Files · text files, EOL character, binary files</li><li>✅ 2.3 Opening and Closing a Text File · open(), file object, attributes (closed, mode, name), file modes table, close(), the with clause</li><li>✅ 2.4 Writing to a Text File · write(), writelines(), flush()</li><li>✅ 2.5 Reading from a Text File · read(n), readline(n), readlines(), Program 2-1</li><li>✅ 2.6 Setting Offsets in a File · tell(), seek(offset, reference_point), text-mode restriction, Program 2-2</li><li>✅ 2.7 Creating and Traversing a Text File · Programs 2-3, 2-4, 2-5</li><li>✅ 2.8 The Pickle Module · serialisation, dump(), load(), EOFError, Programs 2-6, 2-7, 2-8</li><li>✅ CBSE syllabus addition: relative and absolute paths (Windows and Linux)</li><li>✅ CBSE syllabus addition: manipulating data in a text file (counting, filtering, copying, replacing)</li><li>✅ CBSE syllabus addition: binary file operations on records (create, display, search, append, update, delete)</li><li>✅ NCERT exercise solutions (all 10 questions)</li><li>✅ NCERT Activities 2.1–2.4, Think and Reflect boxes and the Note on \n</li></ul>
+<blockquote><p><strong>CBSE 2026-27:</strong> File handling is part of Unit 1, Computational Thinking and Programming-2 (40 marks), and it is one of the most heavily tested topics in the paper. The syllabus asks for: text, binary and CSV files; relative and absolute paths; text file modes r, r+, w, w+, a, a+; opening a file with and without the <code>with</code> clause; write(), writelines(), read(), readline(), readlines(); seek() and tell(); manipulation of data in a text file; binary file modes rb, rb+, wb, wb+, ab, ab+; pickle&#x27;s dump() and load(); and read, write/create, search, append and update operations on a binary file. CSV files are covered in the next chapter. This chapter follows NCERT Class XII Chapter 2 and adds the CBSE topics the book does not cover in detail.</p></blockquote>
+<h2 id="2-1-introduction-to-files">2.1 Introduction to Files</h2>
+<p>Every program you have written so far keeps its data in variables. Variables live in RAM (main memory), and RAM is <strong>volatile</strong>: the moment the program ends, or the computer is switched off, the values vanish. If a school&#x27;s result program asks a teacher to type the marks of 40 students, all 40 entries are lost when the program stops, and the teacher must type them again next time.</p>
+<p>To keep data for later use we store it on <strong>secondary storage</strong> such as a hard disk, SSD or pen drive. Data on secondary storage is organised into <strong>files</strong>.</p>
+<p><strong>Definition.</strong> A <em>file</em> is a named location on secondary storage where related data is stored permanently, so that it can be read again later.</p>
+<p>You have already used files without thinking about them: every Python program you save is a file with the extension <code>.py</code>. In this chapter we learn how a Python program itself can create files, write data into them, and read the data back. This lets a program:</p>
+<ul><li>save its output for later (results, reports, logs),</li><li>take large amounts of input from a file instead of the keyboard,</li><li>share data with other programs.</li></ul>
+<p><strong>Common mistake:</strong> saying files are stored &quot;in memory&quot;. Files are stored on secondary storage; only the part being worked on is brought into RAM.</p>
+<h2 id="2-2-types-of-files">2.2 Types of Files</h2>
+<p>At the lowest level every file, whatever it contains, is a sequence of bits (0s and 1s) grouped into bytes. What differs is how those bytes are meant to be interpreted. Python (and the CBSE syllabus) divides files into two broad types: <strong>text files</strong> and <strong>binary files</strong>.</p>
+<h3 id="2-2-1-text-file">2.2.1 Text file</h3>
+<p>A <strong>text file</strong> stores data as characters that a human can read. Each character is stored as a number using an encoding scheme such as ASCII or Unicode (UTF-8). For example, the word <code>Hello</code> is stored as the five byte values 72, 101, 108, 108, 111, because those are the ASCII codes of H, e, l, l, o:</p>
+<pre><code>print([ord(c) for c in &quot;Hello&quot;])
+print(list(&quot;Hello&quot;.encode()))</code></pre>
+<p>Output:</p>
+<pre><code>[72, 101, 108, 108, 111]
+[72, 101, 108, 108, 111]</code></pre>
+<p>When you open a text file in an editor such as Notepad, the editor converts these codes back into characters, so you see readable text. Examples: <code>.txt</code> files, Python source files <code>.py</code>, <code>.csv</code> files, <code>.html</code> files.</p>
+<p>A text file is organised as a sequence of <strong>lines</strong>. The end of each line is marked by a special <strong>End of Line (EOL)</strong> character. In Python the EOL character is the newline <code>&#x27;\n&#x27;</code>. (On disk, Windows actually stores a line ending as the two characters <code>\r\n</code>, but Python&#x27;s text mode converts this to and from <code>&#x27;\n&#x27;</code> for you, so inside your program a line always ends with <code>&#x27;\n&#x27;</code>.)</p>
+<h3 id="2-2-2-binary-file">2.2.2 Binary file</h3>
+<p>A <strong>binary file</strong> stores data in the same raw form in which it is held in memory, not as readable characters. Images (<code>.jpg</code>, <code>.png</code>), audio (<code>.mp3</code>), video (<code>.mp4</code>), executable programs (<code>.exe</code>), compressed archives (<code>.zip</code>) and Python&#x27;s own pickled data files (<code>.dat</code>, by convention) are binary files.</p>
+<p>If you open a binary file in a text editor you see strange symbols (&quot;garbage&quot;), because the editor tries to treat arbitrary bytes as character codes. A binary file can be used only by a program that knows its format: an image viewer for a <code>.jpg</code>, a media player for an <code>.mp3</code>. Binary files have no EOL characters and are not divided into lines. Because every byte matters, changing even one bit can corrupt a binary file so that it no longer opens.</p>
+<div class="table"><table><thead><tr><th>Point of comparison</th><th>Text file</th><th>Binary file</th></tr></thead><tbody><tr><td>Contents</td><td>Characters encoded in ASCII/Unicode</td><td>Raw bytes, same as in memory</td></tr><tr><td>Human readable?</td><td>Yes, in any text editor</td><td>No; needs the right program</td></tr><tr><td>Lines and EOL</td><td>Organised in lines ending with <code>&#x27;\n&#x27;</code></td><td>No lines, no EOL</td></tr><tr><td>Translation</td><td>Newline translation and encoding/decoding happen</td><td>No translation; bytes read exactly as stored</td></tr><tr><td>Speed and size</td><td>Slower, often larger (numbers stored as digits)</td><td>Faster, compact</td></tr><tr><td>Python data type read/written</td><td><code>str</code></td><td><code>bytes</code> (or Python objects via pickle)</td></tr><tr><td>Modes</td><td><code>r, w, a, r+, w+, a+</code></td><td><code>rb, wb, ab, rb+, wb+, ab+</code></td></tr><tr><td>Examples</td><td><code>.txt</code>, <code>.py</code>, <code>.csv</code></td><td><code>.jpg</code>, <code>.mp3</code>, <code>.exe</code>, <code>.dat</code></td></tr></tbody></table></div>
+<h2 id="2-3-opening-and-closing-a-text-file">2.3 Opening and Closing a Text File</h2>
+<p>Working with any file always follows three steps:</p>
+<ol><li><strong>Open</strong> the file. This connects the file on disk to a <em>file object</em> in your program.</li><li><strong>Process</strong> the file: read from it, write to it, or both.</li><li><strong>Close</strong> the file, so that all data is saved and the connection is released.</li></ol>
+<h3 id="2-3-1-opening-a-file">2.3.1 Opening a file</h3>
+<p>The built-in function <code>open()</code> opens a file and returns a <strong>file object</strong> (also called a <strong>file handle</strong>). All later reading and writing is done through this object.</p>
+<p>Syntax:</p>
+<pre><code>file_object = open(file_name, access_mode)</code></pre>
+<ul><li><code>file_name</code> is a string: the name of the file, for example <code>&quot;myfile.txt&quot;</code>. If the file is not in the current working directory, give its path as well (see the CBSE addition on paths below).</li><li><code>access_mode</code> is a string that says what you intend to do with the file: read, write, append, or a combination, and whether it is a text or binary file. It is <strong>optional</strong>; if you leave it out the file is opened in read mode <code>&#x27;r&#x27;</code> as a text file.</li></ul>
+<p>Example:</p>
+<pre><code>myObject = open(&quot;myfile.txt&quot;, &quot;a+&quot;)</code></pre>
+<p>This opens <code>myfile.txt</code> for appending and reading. If the file does not exist, it is created.</p>
+<p><strong>The file object and its attributes.</strong> A file object stores information about the open file. Three attributes are in the syllabus:</p>
+<div class="table"><table><thead><tr><th>Attribute</th><th>Meaning</th></tr></thead><tbody><tr><td><code>file.closed</code></td><td><code>True</code> if the file is closed, <code>False</code> if it is still open</td></tr><tr><td><code>file.mode</code></td><td>The access mode with which the file was opened</td></tr><tr><td><code>file.name</code></td><td>The name of the file</td></tr></tbody></table></div>
+<pre><code>f = open(&quot;t.txt&quot;, &quot;w&quot;)      # create a small file first
+f.write(&quot;HELLO WORLD\n&quot;)
+f.close()
+
+f = open(&quot;t.txt&quot;)           # no mode given: &#x27;r&#x27; is used
+print(f.closed, f.mode, f.name)
+f.close()
+print(f.closed)</code></pre>
+<p>Output:</p>
+<pre><code>False r t.txt
+True</code></pre>
+<p>Note that these are attributes, not methods: write <code>f.closed</code>, not <code>f.closed()</code>.</p>
+<p><strong>The file offset (file pointer).</strong> Every open file has a position called the <em>file offset</em> or <em>file pointer</em>. It marks where the next read or write will happen. Reading or writing moves it forward automatically. Where it starts depends on the mode: at the beginning of the file for read and write modes, and at the end for append modes.</p>
+<h3 id="file-open-modes">File open modes</h3>
+<p>The table below lists every mode in the syllabus. Each behaviour in it was checked by actually opening an existing six-byte file and a missing file in every mode and recording what happened.</p>
+<div class="table"><table><thead><tr><th>Mode</th><th>Description</th><th>If the file does not exist</th><th>If the file exists</th><th>Offset at opening</th></tr></thead><tbody><tr><td><code>r</code></td><td>Text, read only (default mode)</td><td><code>FileNotFoundError</code></td><td>Contents kept</td><td>Beginning</td></tr><tr><td><code>rb</code></td><td>Binary, read only</td><td><code>FileNotFoundError</code></td><td>Contents kept</td><td>Beginning</td></tr><tr><td><code>r+</code></td><td>Text, read <strong>and</strong> write</td><td><code>FileNotFoundError</code></td><td>Contents kept; writing overwrites from the current position</td><td>Beginning</td></tr><tr><td><code>rb+</code></td><td>Binary, read and write</td><td><code>FileNotFoundError</code></td><td>Contents kept</td><td>Beginning</td></tr><tr><td><code>w</code></td><td>Text, write only</td><td>New file created</td><td><strong>All contents erased</strong> (truncated to 0 bytes)</td><td>Beginning</td></tr><tr><td><code>wb</code></td><td>Binary, write only</td><td>New file created</td><td>All contents erased</td><td>Beginning</td></tr><tr><td><code>w+</code></td><td>Text, write and read</td><td>New file created</td><td>All contents erased</td><td>Beginning</td></tr><tr><td><code>wb+</code></td><td>Binary, write and read</td><td>New file created</td><td>All contents erased</td><td>Beginning</td></tr><tr><td><code>a</code></td><td>Text, append (write at end)</td><td>New file created</td><td>Contents kept; new data added at the end</td><td>End</td></tr><tr><td><code>ab</code></td><td>Binary, append</td><td>New file created</td><td>Contents kept</td><td>End</td></tr><tr><td><code>a+</code></td><td>Text, append and read</td><td>New file created</td><td>Contents kept</td><td>End</td></tr><tr><td><code>ab+</code></td><td>Binary, append and read</td><td>New file created</td><td>Contents kept</td><td>End</td></tr></tbody></table></div>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-computer-science/ch04-file-modes.svg" alt="Table of the twelve Python file modes showing for each whether it reads, writes, what happens when the file is missing, whether old contents survive, and where the offset starts" loading="lazy"><figcaption>Table of the twelve Python file modes showing for each whether it reads, writes, what happens when the file is missing, whether old contents survive, and where the offset starts</figcaption></figure>
+<p>How to remember the modes:</p>
+<ul><li>The first letter says the main purpose: <strong>r</strong> = read (file must exist), <strong>w</strong> = write (fresh file, old data destroyed), <strong>a</strong> = append (add at the end, old data safe).</li><li><strong>b</strong> means binary. Without <code>b</code> the file is treated as text.</li><li><strong>+</strong> adds the missing operation: <code>r+</code> can also write, <code>w+</code> and <code>a+</code> can also read.</li><li>The order of letters does not matter to Python: NCERT also writes <code>r+</code> as <code>+r</code>, <code>wb+</code> as <code>+wb</code>, and <code>a+</code> as <code>+a</code>. We tested <code>&#x27;+r&#x27;</code>, <code>&#x27;+wb&#x27;</code> and <code>&#x27;+a&#x27;</code> and they behave exactly like <code>&#x27;r+&#x27;</code>, <code>&#x27;wb+&#x27;</code> and <code>&#x27;a+&#x27;</code>. In exams, write the usual form (<code>r+</code>, <code>wb+</code>, <code>a+</code>).</li></ul>
+<p>Some behaviours that are easy to get wrong, all verified:</p>
+<pre><code>with open(&#x27;t.txt&#x27;, &#x27;w&#x27;) as f:
+    f.write(&#x27;HELLO WORLD\n&#x27;)
+
+f = open(&#x27;t.txt&#x27;, &#x27;a+&#x27;)
+print(repr(f.read()))     # offset is at the END, so nothing is left to read
+f.seek(0)
+print(repr(f.read()))     # after moving to the start we can read
+f.seek(0)
+f.write(&#x27;XY&#x27;)             # append mode: written at the end anyway
+f.seek(0)
+print(repr(f.read()))
+f.close()
+
+f = open(&#x27;t.txt&#x27;, &#x27;r+&#x27;)   # r+: offset at start, writing overwrites
+f.write(&#x27;ab&#x27;)
+f.seek(0)
+print(repr(f.read()))
+f.close()</code></pre>
+<p>Output:</p>
+<pre><code>&#x27;&#x27;
+&#x27;HELLO WORLD\n&#x27;
+&#x27;HELLO WORLD\nXY&#x27;
+&#x27;abLLO WORLD\nXY&#x27;</code></pre>
+<p>So: in any append mode, <strong>writes always go to the end of the file</strong>, even after <code>seek(0)</code>. In <code>r+</code>, writing at the start <strong>overwrites</strong> existing characters; it does not insert.</p>
+<p>Using a mode for the wrong operation raises an error:</p>
+<pre><code>f = open(&quot;t.txt&quot;, &quot;r&quot;)
+f.write(&quot;x&quot;)</code></pre>
+<pre><code>Traceback (most recent call last):
+  File &quot;e6.py&quot;, line 2, in &lt;module&gt;
+    f.write(&quot;x&quot;)
+    ~~~~~~~^^^^^
+io.UnsupportedOperation: not writable</code></pre>
+<p>Similarly, calling <code>read()</code> on a file opened in <code>&#x27;w&#x27;</code> mode gives <code>io.UnsupportedOperation: not readable</code>, and opening a missing file in <code>&#x27;r&#x27;</code> mode gives:</p>
+<pre><code>FileNotFoundError: [Errno 2] No such file or directory: &#x27;nofile.txt&#x27;</code></pre>
+<h3 id="2-3-2-closing-a-file">2.3.2 Closing a file</h3>
+<p>When you have finished with a file, close it with the <code>close()</code> method:</p>
+<pre><code>file_object.close()</code></pre>
+<p>Why closing matters:</p>
+<ul><li><strong>Data is saved.</strong> Python does not write each piece of data to the disk immediately; it collects it in a memory area called a <strong>buffer</strong> and writes it in larger chunks. <code>close()</code> <strong>flushes</strong> (writes out) anything left in the buffer. If a program crashes before closing, data in the buffer can be lost.</li><li><strong>Resources are released.</strong> The operating system allows a program only a limited number of open files. Closing frees the file so that other programs (and your own program, in another mode) can use it.</li><li><strong>The file object is no longer usable.</strong> After closing, any read or write on it raises <code>ValueError: I/O operation on closed file.</code></li></ul>
+<p>Python does close files automatically in some situations, for example when the program ends normally, or when the same file-object variable is reassigned to another opened file (the old object is then discarded and its file closed). But relying on this is poor practice; close files explicitly or use <code>with</code>.</p>
+<h3 id="2-3-3-opening-a-file-using-the-with-clause">2.3.3 Opening a file using the with clause</h3>
+<p>The <code>with</code> statement opens a file and <strong>closes it automatically</strong> when the indented block ends, even if an error (exception) occurs inside the block.</p>
+<p>Syntax:</p>
+<pre><code>with open(file_name, access_mode) as file_object:
+    statements that use file_object</code></pre>
+<p>Example:</p>
+<pre><code>with open(&quot;with_demo.txt&quot;, &quot;w&quot;) as f:
+    f.write(&quot;abc&quot;)
+    print(f.closed)        # still inside the block
+print(f.closed)            # block over: closed automatically
+
+try:
+    with open(&quot;with_demo.txt&quot;) as g:
+        x = 1 / 0          # an error inside the block
+except ZeroDivisionError:
+    print(&quot;error caught; closed =&quot;, g.closed)</code></pre>
+<p>Output:</p>
+<pre><code>False
+True
+error caught; closed = True</code></pre>
+<p>Advantages of <code>with</code>: no need to call <code>close()</code>, the file cannot be left open by mistake, and it is closed safely even when an exception interrupts the program. One <code>with</code> can open several files, separated by commas:</p>
+<pre><code>with open(&quot;a.txt&quot;) as fin, open(&quot;b.txt&quot;, &quot;w&quot;) as fout:
+    ...</code></pre>
+<h2 id="2-4-writing-to-a-text-file">2.4 Writing to a Text File</h2>
+<p>To write into a text file, open it in a mode that allows writing: <code>w</code>, <code>a</code>, <code>r+</code>, <code>w+</code> or <code>a+</code>.</p>
+<ul><li>With <code>w</code> (or <code>w+</code>), any existing contents are <strong>erased first</strong>, and writing starts at the beginning.</li><li>With <code>a</code> (or <code>a+</code>), existing contents are <strong>kept</strong> and new data is added at the end.</li></ul>
+<p>Python provides two methods for writing: <code>write()</code> and <code>writelines()</code>.</p>
+<h3 id="2-4-1-the-write-method">2.4.1 The write() method</h3>
+<p><code>write()</code> takes <strong>one string</strong> as argument, writes it to the file and <strong>returns the number of characters written</strong>.</p>
+<pre><code>myobject = open(&quot;myfile.txt&quot;, &#x27;w&#x27;)
+n = myobject.write(&quot;Hey I have started using files in Python\n&quot;)
+print(n)
+marks = 58
+print(myobject.write(str(marks)))    # numbers must be converted to str
+myobject.close()
+print(repr(open(&quot;myfile.txt&quot;).read()))</code></pre>
+<p>Output:</p>
+<pre><code>41
+2
+&#x27;Hey I have started using files in Python\n58&#x27;</code></pre>
+<p>Points to note:</p>
+<ul><li>The sentence has 40 visible characters plus the newline <code>&#x27;\n&#x27;</code>, so <code>write()</code> returns 41. In the Python shell (interactive mode) this number is displayed automatically after the call.</li><li><code>write()</code> does <strong>not</strong> add a newline by itself. If you want the next data on a new line you must include <code>&#x27;\n&#x27;</code> yourself.</li><li><code>write()</code> accepts only a string. Passing a number is an error:</li></ul>
+<pre><code>Traceback (most recent call last):
+  File &quot;e4.py&quot;, line 2, in &lt;module&gt;
+    f.write(58)
+    ~~~~~~~^^^^
+TypeError: write() argument must be str, not int</code></pre>
+<p>So convert numbers with <code>str()</code> first, as in <code>myobject.write(str(marks))</code>.</p>
+<ul><li><code>write()</code> actually places the data in the buffer. The data reaches the disk when the buffer fills, when the file is closed, or when you call <strong><code>flush()</code></strong>. <code>file_object.flush()</code> forces the buffer to be written to disk immediately without closing the file; this is useful in long-running programs.</li></ul>
+<h3 id="2-4-2-the-writelines-method">2.4.2 The writelines() method</h3>
+<p><code>writelines()</code> writes <strong>several strings at once</strong>. It takes an iterable of strings, usually a list or tuple, and writes them one after another. It does <strong>not</strong> return the number of characters (it returns <code>None</code>), and like <code>write()</code> it does <strong>not</strong> add newlines between the strings.</p>
+<pre><code>myobject = open(&quot;myfile.txt&quot;, &#x27;w&#x27;)
+lines = [&quot;Hello everyone\n&quot;, &quot;Writing multiline strings\n&quot;, &quot;This is the third line&quot;]
+r = myobject.writelines(lines)
+print(r)
+myobject.close()
+print(repr(open(&quot;myfile.txt&quot;).read()))</code></pre>
+<p>Output:</p>
+<pre><code>None
+&#x27;Hello everyone\nWriting multiline strings\nThis is the third line&#x27;</code></pre>
+<p>Opening <code>myfile.txt</code> in a text editor now shows three lines:</p>
+<pre><code>Hello everyone
+Writing multiline strings
+This is the third line</code></pre>
+<p><strong>Think and reflect: can we pass a tuple of numbers to writelines()?</strong> A tuple is allowed as the container, but every item inside must be a string. A tuple of numbers gives an error, produced here:</p>
+<pre><code>f = open(&quot;t.txt&quot;, &quot;w&quot;)
+f.writelines((1, 2, 3))</code></pre>
+<pre><code>Traceback (most recent call last):
+  File &quot;e3.py&quot;, line 2, in &lt;module&gt;
+    f.writelines((1,2,3))
+    ~~~~~~~~~~~~^^^^^^^^^
+TypeError: write() argument must be str, not int</code></pre>
+<p>A tuple of strings such as <code>(&quot;1\n&quot;, &quot;2\n&quot;, &quot;3\n&quot;)</code> works fine.</p>
+<div class="table"><table><thead><tr><th>write()</th><th>writelines()</th></tr></thead><tbody><tr><td>Argument: a single string</td><td>Argument: an iterable (list/tuple) of strings</td></tr><tr><td>Returns the number of characters written</td><td>Returns <code>None</code></td></tr><tr><td>Writes one string per call</td><td>Writes many strings in one call</td></tr></tbody></table></div>
+<h2 id="2-5-reading-from-a-text-file">2.5 Reading from a Text File</h2>
+<p>To read a file, open it in a mode that allows reading: <code>r</code>, <code>r+</code>, <code>w+</code> or <code>a+</code>. (Remember that <code>w+</code> erases the file first, and <code>a+</code> starts at the end, so you must <code>seek(0)</code> before reading in <code>a+</code>.) Python offers three methods for reading. For the examples below, <code>myfile.txt</code> contains the three lines written by <code>writelines()</code> above.</p>
+<h3 id="2-5-1-the-read-method">2.5.1 The read() method</h3>
+<pre><code>file_object.read(n)</code></pre>
+<p><code>read(n)</code> reads and returns <strong>n characters</strong> (n bytes in a binary file) starting from the current position, and moves the offset forward by n. If <code>n</code> is omitted or negative, it reads <strong>everything from the current position to the end</strong> of the file and returns it as one string. At the end of the file it returns an empty string <code>&#x27;&#x27;</code>.</p>
+<pre><code>myobject = open(&quot;myfile.txt&quot;, &#x27;r&#x27;)
+print(repr(myobject.read(10)))
+print(repr(myobject.read(5)))
+print(repr(myobject.read()))
+print(repr(myobject.read()))      # already at end of file
+myobject.close()</code></pre>
+<p>Output:</p>
+<pre><code>&#x27;Hello ever&#x27;
+&#x27;yone\n&#x27;
+&#x27;Writing multiline strings\nThis is the third line&#x27;
+&#x27;&#x27;</code></pre>
+<p>Notice that the second <code>read(5)</code> continued from where the first one stopped. The newline counts as one character.</p>
+<h3 id="2-5-2-the-readline-n-method">2.5.2 The readline([n]) method</h3>
+<pre><code>file_object.readline(n)</code></pre>
+<p><code>readline()</code> reads <strong>one complete line</strong>, up to and including the newline character <code>&#x27;\n&#x27;</code>, and returns it as a string. If <code>n</code> is given, it reads at most <code>n</code> characters, but it never goes past the end of the current line. At the end of the file it returns <code>&#x27;&#x27;</code>.</p>
+<pre><code>myobject = open(&quot;myfile.txt&quot;, &#x27;r&#x27;)
+print(repr(myobject.readline(10)))
+print(repr(myobject.readline()))     # rest of line 1
+print(repr(myobject.readline()))
+print(repr(myobject.readline()))     # last line has no &#x27;\n&#x27;
+print(repr(myobject.readline()))     # end of file
+myobject.close()</code></pre>
+<p>Output:</p>
+<pre><code>&#x27;Hello ever&#x27;
+&#x27;yone\n&#x27;
+&#x27;Writing multiline strings\n&#x27;
+&#x27;This is the third line&#x27;
+&#x27;&#x27;</code></pre>
+<p><strong>Reading a whole file line by line with readline().</strong> Since <code>readline()</code> returns <code>&#x27;&#x27;</code> at the end, and an empty string is false, a <code>while</code> loop can keep reading until the file is finished:</p>
+<pre><code>myobject = open(&quot;myfile.txt&quot;, &#x27;r&#x27;)
+line = myobject.readline()
+while line:                  # &#x27;&#x27; is False, so the loop stops at end of file
+    print(line)
+    line = myobject.readline()
+myobject.close()</code></pre>
+<p>Output:</p>
+<pre><code>Hello everyone
+
+Writing multiline strings
+
+This is the third line</code></pre>
+<p>Why the blank lines? Each <code>line</code> already ends with <code>&#x27;\n&#x27;</code>, and <code>print()</code> adds a second newline of its own. Use <code>print(line, end=&#x27;&#x27;)</code> to avoid the extra blank lines. (The last line has no <code>&#x27;\n&#x27;</code> in our file, so no blank line follows it.)</p>
+<p>A file object is also <strong>iterable</strong>: a <code>for</code> loop gives one line per iteration, which is the simplest way to traverse a file:</p>
+<pre><code>with open(&quot;myfile.txt&quot;) as f:
+    for line in f:
+        print(line, end=&#x27;&#x27;)</code></pre>
+<p>Output:</p>
+<pre><code>Hello everyone
+Writing multiline strings
+This is the third line</code></pre>
+<h3 id="2-5-3-the-readlines-method">2.5.3 The readlines() method</h3>
+<p><code>readlines()</code> reads <strong>all the remaining lines</strong> and returns them as a <strong>list of strings</strong>, one element per line. Each element keeps its <code>&#x27;\n&#x27;</code> (except possibly the last line).</p>
+<pre><code>myobject = open(&quot;myfile.txt&quot;, &#x27;r&#x27;)
+print(myobject.readlines())
+myobject.close()</code></pre>
+<p>Output:</p>
+<pre><code>[&#x27;Hello everyone\n&#x27;, &#x27;Writing multiline strings\n&#x27;, &#x27;This is the third line&#x27;]</code></pre>
+<p>Once you have the list, normal string methods help. <code>split()</code> breaks each line into words; <code>splitlines()</code> removes the line ending:</p>
+<pre><code>myobject = open(&quot;myfile.txt&quot;, &#x27;r&#x27;)
+d = myobject.readlines()
+for line in d:
+    words = line.split()
+    print(words)
+for line in d:
+    words = line.splitlines()
+    print(words)
+myobject.close()</code></pre>
+<p>Output:</p>
+<pre><code>[&#x27;Hello&#x27;, &#x27;everyone&#x27;]
+[&#x27;Writing&#x27;, &#x27;multiline&#x27;, &#x27;strings&#x27;]
+[&#x27;This&#x27;, &#x27;is&#x27;, &#x27;the&#x27;, &#x27;third&#x27;, &#x27;line&#x27;]
+[&#x27;Hello everyone&#x27;]
+[&#x27;Writing multiline strings&#x27;]
+[&#x27;This is the third line&#x27;]</code></pre>
+<div class="table"><table><thead><tr><th>Method</th><th>Reads</th><th>Returns</th><th>At end of file</th></tr></thead><tbody><tr><td><code>read()</code></td><td>Whole remaining file</td><td>One string</td><td><code>&#x27;&#x27;</code></td></tr><tr><td><code>read(n)</code></td><td>n characters</td><td>String of up to n characters</td><td><code>&#x27;&#x27;</code></td></tr><tr><td><code>readline()</code></td><td>One line (including <code>&#x27;\n&#x27;</code>)</td><td>String</td><td><code>&#x27;&#x27;</code></td></tr><tr><td><code>readline(n)</code></td><td>At most n characters of the current line</td><td>String</td><td><code>&#x27;&#x27;</code></td></tr><tr><td><code>readlines()</code></td><td>All remaining lines</td><td>List of strings</td><td><code>[]</code></td></tr></tbody></table></div>
+<h3 id="program-2-1-writing-and-reading-to-a-text-file">Program 2-1: Writing and reading to a text file</h3>
+<p>This program takes a sentence from the user, writes it into <code>testfile.txt</code>, closes the file, then reopens it in read mode and displays it.</p>
+<pre><code># Program 2-1: write a line typed by the user, then read it back
+fobject = open(&quot;testfile.txt&quot;, &quot;w&quot;)          # create / overwrite the file
+sentence = input(&quot;Enter the contents to be written in the file: &quot;)
+fobject.write(sentence)                      # write the string
+fobject.close()                              # flush and close
+
+print(&quot;Now reading the contents of the file: &quot;)
+fobject = open(&quot;testfile.txt&quot;, &quot;r&quot;)          # reopen for reading
+for line in fobject:                         # a file object is iterable
+    print(line)
+fobject.close()</code></pre>
+<p>Output (user input shown after the prompt):</p>
+<pre><code>Enter the contents to be written in the file: I am interested to learn about Computer Science
+Now reading the contents of the file: 
+I am interested to learn about Computer Science</code></pre>
+<p>The file had to be closed and reopened because mode <code>&#x27;w&#x27;</code> does not allow reading. (With <code>&#x27;w+&#x27;</code> we could write and read using one file object, as Program 2-5 shows.)</p>
+<h2 id="2-6-setting-offsets-in-a-file">2.6 Setting Offsets in a File</h2>
+<p>So far we have read and written <strong>sequentially</strong>: from the start, moving forward. Sometimes we need <strong>random access</strong>: to jump to a particular position, re-read something, or go back to the start. Python gives two methods for this.</p>
+<h3 id="2-6-1-the-tell-method">2.6.1 The tell() method</h3>
+<pre><code>file_object.tell()</code></pre>
+<p><code>tell()</code> returns an integer: the <strong>current position of the file offset</strong>, counted in bytes from the beginning of the file (position 0). For plain ASCII text this equals the number of characters before the offset.</p>
+<h3 id="2-6-2-the-seek-method">2.6.2 The seek() method</h3>
+<pre><code>file_object.seek(offset, reference_point)</code></pre>
+<p><code>seek()</code> moves the file offset to a new position.</p>
+<ul><li><code>offset</code> is the number of bytes to move.</li><li><code>reference_point</code> says where to count from:</li><li><code>0</code> the beginning of the file (default, if omitted),</li><li><code>1</code> the current position,</li><li><code>2</code> the end of the file.</li></ul>
+<p>For example, <code>fileobject.seek(5, 0)</code> (or just <code>seek(5)</code>) places the offset at byte 5, so the next read starts with the sixth character. <code>seek()</code> returns the new position.</p>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-computer-science/ch04-file-offset.svg" alt="Bytes of the text HELLO WORLD numbered 0 to 10, with arrows showing where the file offset is after seek(0), after read(5), after seek(6) and after seek(0, 2)" loading="lazy"><figcaption>Bytes of the text HELLO WORLD numbered 0 to 10, with arrows showing where the file offset is after seek(0), after read(5), after seek(6) and after seek(0, 2)</figcaption></figure>
+<p>The positions in the diagram were checked by running:</p>
+<pre><code>f = open(&#x27;hw.txt&#x27;, &#x27;w&#x27;); f.write(&#x27;HELLO WORLD&#x27;); f.close()
+f = open(&#x27;hw.txt&#x27;)
+f.seek(0); print(f.tell())
+f.read(5); print(f.tell())
+f.seek(6); print(f.tell(), f.read(5))
+print(f.seek(0, 2), f.tell())
+f.close()</code></pre>
+<p>Output:</p>
+<pre><code>0
+5
+6 WORLD
+11 11</code></pre>
+<p>The offset always sits <em>between</em> bytes: offset 6 means &quot;the next byte read will be byte 6&quot;, which is <code>W</code>.</p>
+<p><strong>Text-mode restriction (important).</strong> In a file opened in <strong>text mode</strong>, Python allows only these seeks:</p>
+<ul><li><code>seek(n)</code> or <code>seek(n, 0)</code>: an absolute position from the start (use a value from <code>tell()</code> or a known byte count),</li><li><code>seek(0, 1)</code>: stay where you are,</li><li><code>seek(0, 2)</code>: go to the end.</li></ul>
+<p>A <strong>nonzero</strong> offset relative to the current position or the end is refused. These are the real errors:</p>
+<pre><code>f = open(&quot;t.txt&quot;)      # text mode
+f.seek(5, 1)</code></pre>
+<pre><code>Traceback (most recent call last):
+  File &quot;e1.py&quot;, line 2, in &lt;module&gt;
+    f.seek(5,1)
+    ~~~~~~^^^^^
+io.UnsupportedOperation: can&#x27;t do nonzero cur-relative seeks</code></pre>
+<p>and <code>f.seek(-3, 2)</code> in text mode gives <code>io.UnsupportedOperation: can&#x27;t do nonzero end-relative seeks</code>. The reason is that in text mode a character may occupy more than one byte (UTF-8) and line endings may be translated, so Python cannot safely count backwards or forwards by bytes. In <strong>binary mode</strong> all three reference points work with any offset:</p>
+<pre><code>f = open(&#x27;t.txt&#x27;, &#x27;rb&#x27;)        # t.txt contains HELLO WORLD\n
+f.seek(-3, 2)                  # 3 bytes before the end
+print(f.tell(), f.read())
+f.seek(2, 0)
+f.seek(3, 1)                   # 3 bytes ahead of current position
+print(f.tell(), f.read(3))
+f.close()</code></pre>
+<p>Output:</p>
+<pre><code>9 b&#x27;LD\n&#x27;
+5 b&#x27; WO&#x27;</code></pre>
+<h3 id="program-2-2-application-of-seek-and-tell">Program 2-2: Application of seek() and tell()</h3>
+<p>Here <code>testfile.txt</code> contains the sentence written in Program 2-1.</p>
+<pre><code># Program 2-2: application of seek() and tell()
+print(&quot;Learning to move the file object&quot;)
+fileobject = open(&quot;testfile.txt&quot;, &quot;r+&quot;)
+text = fileobject.read()
+print(text)
+print(&quot;Initially, the position of the file object is: &quot;, fileobject.tell())
+fileobject.seek(0)
+print(&quot;Now the file object is at the beginning of the file: &quot;, fileobject.tell())
+fileobject.seek(10)
+print(&quot;We are moving to 10th byte position from the beginning of file&quot;)
+print(&quot;The position of the file object is at&quot;, fileobject.tell())
+text = fileobject.read()
+print(text)
+fileobject.close()</code></pre>
+<p>Output:</p>
+<pre><code>Learning to move the file object
+I am interested to learn about Computer Science
+Initially, the position of the file object is:  47
+Now the file object is at the beginning of the file:  0
+We are moving to 10th byte position from the beginning of file
+The position of the file object is at 10
+ested to learn about Computer Science</code></pre>
+<p>After reading the whole 47-character sentence the offset is at 47 (the end). <code>seek(0)</code> brings it back to 0; <code>seek(10)</code> moves it to byte 10, so the last <code>read()</code> starts from the 11th character, <code>e</code>.</p>
+<p>(NCERT uses <code>str</code> as a variable name in its programs. We use <code>text</code> and <code>line</code> instead, because naming a variable <code>str</code> hides Python&#x27;s built-in <code>str()</code> function for the rest of the program.)</p>
+<h2 id="2-7-creating-and-traversing-a-text-file">2.7 Creating and Traversing a Text File</h2>
+<p>Now we put the methods together into complete programs: one to create a file from user input, one to traverse (read through) it, and one that does both.</p>
+<h3 id="2-7-1-creating-a-file-and-writing-data">2.7.1 Creating a file and writing data</h3>
+<p>Opening a file in <code>&#x27;w&#x27;</code> mode creates it (or empties it if it already exists). The program below keeps accepting data until the user says no.</p>
+<pre><code># Program 2-3: create a text file and write data typed by the user
+fileobject = open(&quot;practice.txt&quot;, &quot;w&quot;)
+while True:
+    data = input(&quot;Enter data to save in the text file: &quot;)
+    fileobject.write(data + &quot;\n&quot;)            # one entry per line
+    ans = input(&quot;Do you wish to enter more data?(y/n): &quot;)
+    if ans == &#x27;n&#x27;:
+        break
+fileobject.close()</code></pre>
+<p>Sample run:</p>
+<pre><code>Enter data to save in the text file: I am interested to learn about Computer Science
+Do you wish to enter more data?(y/n): y
+Enter data to save in the text file: Python is easy to learn
+Do you wish to enter more data?(y/n): n</code></pre>
+<p>Contents of <code>practice.txt</code> afterwards:</p>
+<pre><code>I am interested to learn about Computer Science
+Python is easy to learn</code></pre>
+<p>We add <code>&quot;\n&quot;</code> after each entry so that every entry is on its own line. Without it, both entries would be joined into one long line.</p>
+<h3 id="2-7-2-traversing-a-file-and-displaying-data">2.7.2 Traversing a file and displaying data</h3>
+<p>To traverse a file means to visit its contents from beginning to end. The program below reads <code>practice.txt</code> line by line with <code>readline()</code> until the empty string signals the end.</p>
+<pre><code># Program 2-4: display data from a text file, line by line
+fileobject = open(&quot;practice.txt&quot;, &quot;r&quot;)
+line = fileobject.readline()                 # read the first line
+while line:                                  # &#x27;&#x27; (empty string) means end of file
+    print(line)
+    line = fileobject.readline()
+fileobject.close()</code></pre>
+<p>Output:</p>
+<pre><code>I am interested to learn about Computer Science
+
+Python is easy to learn
+</code></pre>
+<p>(The blank lines come from the <code>&#x27;\n&#x27;</code> in each line plus print&#x27;s own newline.)</p>
+<h3 id="program-2-5-reading-and-writing-in-the-same-program">Program 2-5: Reading and writing in the same program</h3>
+<p>Mode <code>&#x27;w+&#x27;</code> lets one file object both write and read. After writing, the offset is at the end of the file, so we must <code>seek(0)</code> before reading, otherwise <code>read()</code> returns nothing.</p>
+<pre><code># Program 2-5: write and read in the same program using w+ mode
+fileobject = open(&quot;report.txt&quot;, &quot;w+&quot;)
+print(&quot;WRITING DATA IN THE FILE&quot;)
+print()
+while True:
+    line = input(&quot;Enter a sentence &quot;)
+    fileobject.write(line)
+    fileobject.write(&#x27;\n&#x27;)
+    choice = input(&quot;Do you wish to enter more data? (y/n): &quot;)
+    if choice in (&#x27;n&#x27;, &#x27;N&#x27;):
+        break
+print(&quot;The byte position of the file object is &quot;, fileobject.tell())
+fileobject.seek(0)                           # go back to the start before reading
+print()
+print(&quot;READING DATA FROM THE FILE&quot;)
+text = fileobject.read()
+print(text)
+fileobject.close()</code></pre>
+<p>Sample run:</p>
+<pre><code>WRITING DATA IN THE FILE
+
+Enter a sentence I am a student of class XII
+Do you wish to enter more data? (y/n): y
+Enter a sentence my school contact number is 4390xxx8
+Do you wish to enter more data? (y/n): n
+The byte position of the file object is  65
+
+READING DATA FROM THE FILE
+I am a student of class XII
+my school contact number is 4390xxx8
+</code></pre>
+<p>Check: the first sentence has 27 characters + 1 newline = 28; the second has 36 + 1 = 37; 28 + 37 = 65. (On Windows each <code>&#x27;\n&#x27;</code> is stored as two bytes <code>\r\n</code>, so <code>tell()</code> there would report 67.)</p>
+<h2 id="2-8-the-pickle-module">2.8 The Pickle Module</h2>
+<p>Text files store only strings. Suppose a program has a list such as <code>[1, &quot;Meenakshi&quot;, &#x27;F&#x27;, 26]</code> or a dictionary of student records. We could convert it to a string and write it, but reading it back would give a string, not a list, and we would have to rebuild the list ourselves. Python&#x27;s <strong>pickle</strong> module solves this: it can store almost any Python object (numbers, strings, lists, tuples, dictionaries, sets, nested combinations) in a binary file and later give back <strong>the same object with the same type</strong>.</p>
+<ul><li><strong>Serialisation (pickling)</strong> is the process of converting a Python object in memory into a <strong>stream of bytes</strong> that can be stored in a file or sent over a network.</li><li><strong>De-serialisation (unpickling)</strong> is the reverse: converting the byte stream back into the original Python object.</li></ul>
+<p>To use it, first import the module:</p>
+<pre><code>import pickle</code></pre>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-computer-science/ch04-pickle-flow.svg" alt="Pickling turns a Python object in memory into a byte stream that dump() writes to a binary file opened with wb; unpickling reads the bytes with load() from a file opened with rb and rebuilds the object" loading="lazy"><figcaption>Pickling turns a Python object in memory into a byte stream that dump() writes to a binary file opened with wb; unpickling reads the bytes with load() from a file opened with rb and rebuilds the object</figcaption></figure>
+<p>Pickled data is binary, so the file must be opened in a <strong>binary mode</strong> (<code>wb</code>, <code>ab</code>, <code>rb</code>, <code>rb+</code>, <code>wb+</code>, <code>ab+</code>). By convention such files are often given the extension <code>.dat</code>, but any name works.</p>
+<h3 id="2-8-1-the-dump-method">2.8.1 The dump() method</h3>
+<pre><code>pickle.dump(data_object, file_object)</code></pre>
+<p><code>dump()</code> pickles <code>data_object</code> and writes the bytes into the file connected to <code>file_object</code>, which must be open in a binary write or append mode.</p>
+<pre><code># Program 2-6: pickling (serialising) a list into a binary file
+import pickle
+listvalues = [1, &quot;Meenakshi&quot;, &#x27;F&#x27;, 26]
+fileobject = open(&quot;mybinary.dat&quot;, &quot;wb&quot;)      # binary write mode
+pickle.dump(listvalues, fileobject)          # object -&gt; bytes -&gt; file
+fileobject.close()</code></pre>
+<p>The program prints nothing, but <code>mybinary.dat</code> now exists. Its raw contents, displayed as a bytes value, are:</p>
+<pre><code>b&#x27;\x80\x04\x95\x19\x00\x00\x00\x00\x00\x00\x00]\x94(K\x01\x8c\tMeenakshi\x94\x8c\x01F\x94K\x1ae.&#x27;</code></pre>
+<p>The file is 36 bytes long. You can spot the text &quot;Meenakshi&quot; in it, but the rest is pickle&#x27;s internal format, which is why a binary file is not meant to be read in a text editor.</p>
+<p>Writing a string into a binary file directly with <code>write()</code> is not allowed; binary files take bytes:</p>
+<pre><code>TypeError: a bytes-like object is required, not &#x27;str&#x27;</code></pre>
+<h3 id="2-8-2-the-load-method">2.8.2 The load() method</h3>
+<pre><code>store_object = pickle.load(file_object)</code></pre>
+<p><code>load()</code> reads <strong>one pickled object</strong> from the file (open in a binary read mode), rebuilds it and returns it.</p>
+<pre><code># Program 2-7: unpickling (de-serialising) the list back
+import pickle
+print(&quot;The data that were stored in file are: &quot;)
+fileobject = open(&quot;mybinary.dat&quot;, &quot;rb&quot;)      # binary read mode
+objectvar = pickle.load(fileobject)          # file -&gt; bytes -&gt; object
+fileobject.close()
+print(objectvar)
+print(type(objectvar))</code></pre>
+<p>Output:</p>
+<pre><code>The data that were stored in file are: 
+[1, &#x27;Meenakshi&#x27;, &#x27;F&#x27;, 26]
+&lt;class &#x27;list&#x27;&gt;</code></pre>
+<p>The object comes back as a real list, with 1 and 26 still integers.</p>
+<p><strong>EOFError.</strong> Each call to <code>load()</code> reads exactly one object. If a file contains several objects (because <code>dump()</code> was called several times), we call <code>load()</code> repeatedly in a loop. When there is nothing left, <code>load()</code> does not return <code>&#x27;&#x27;</code> the way <code>read()</code> does; it <strong>raises <code>EOFError</code></strong>. Produced on an empty binary file:</p>
+<pre><code>Traceback (most recent call last):
+  File &quot;e5.py&quot;, line 4, in &lt;module&gt;
+    pickle.load(f)
+    ~~~~~~~~~~~^^^
+EOFError: Ran out of input</code></pre>
+<p>So the standard pattern for reading all records is an infinite loop inside <code>try</code>, with <code>except EOFError</code> to stop:</p>
+<pre><code>try:
+    while True:
+        rec = pickle.load(f)
+        ... process rec ...
+except EOFError:
+    pass          # end of file reached</code></pre>
+<p>This uses the exception handling you learnt in the previous chapter.</p>
+<h3 id="2-8-3-file-handling-using-the-pickle-module">2.8.3 File handling using the pickle module</h3>
+<p>Program 2-8 puts it all together: it accepts employee records from the user, stores each record as a list with <code>dump()</code>, shows the size of the file using <code>tell()</code>, and then reads all records back with <code>load()</code> until <code>EOFError</code>.</p>
+<pre><code># Program 2-8: basic operations on a binary file using pickle
+import pickle
+print(&quot;WORKING WITH BINARY FILES&quot;)
+bfile = open(&quot;empfile.dat&quot;, &quot;ab&quot;)            # append; file created if absent
+recno = 1
+print(&quot;Enter Records of Employees&quot;)
+print()
+# take data from the user and dump each record as a list
+while True:
+    print(&quot;RECORD No.&quot;, recno)
+    eno = int(input(&quot;\tEmployee number : &quot;))
+    ename = input(&quot;\tEmployee Name : &quot;)
+    ebasic = int(input(&quot;\tBasic Salary : &quot;))
+    allow = int(input(&quot;\tAllowances : &quot;))
+    totsal = ebasic + allow
+    print(&quot;\tTOTAL SALARY : &quot;, totsal)
+    edata = [eno, ename, ebasic, allow, totsal]
+    pickle.dump(edata, bfile)                # one dump() per record
+    ans = input(&quot;Do you wish to enter more records (y/n)? &quot;)
+    recno = recno + 1
+    if ans.lower() == &#x27;n&#x27;:
+        print(&quot;Record entry OVER &quot;)
+        print()
+        break
+# tell() at the end of the file = size of the file in bytes
+print(&quot;Size of binary file (in bytes):&quot;, bfile.tell())
+bfile.close()
+
+# read the records back with load() until the file runs out
+print(&quot;Now reading the employee records from the file&quot;)
+print()
+readrec = 1
+try:
+    with open(&quot;empfile.dat&quot;, &quot;rb&quot;) as bfile:
+        while True:
+            edata = pickle.load(bfile)       # raises EOFError at the end
+            print(&quot;Record Number : &quot;, readrec)
+            print(edata)
+            readrec = readrec + 1
+except EOFError:
+    pass                                     # end of file reached: stop quietly</code></pre>
+<p>Sample run (starting with no <code>empfile.dat</code>):</p>
+<pre><code>WORKING WITH BINARY FILES
+Enter Records of Employees
+
+RECORD No. 1
+	Employee number : 11
+	Employee Name : Ravi Kumar
+	Basic Salary : 32600
+	Allowances : 4400
+	TOTAL SALARY :  37000
+Do you wish to enter more records (y/n)? y
+RECORD No. 2
+	Employee number : 12
+	Employee Name : Farida Khan
+	Basic Salary : 12500
+	Allowances : 2300
+	TOTAL SALARY :  14800
+Do you wish to enter more records (y/n)? n
+Record entry OVER 
+
+Size of binary file (in bytes): 81
+Now reading the employee records from the file
+
+Record Number :  1
+[11, &#x27;Ravi Kumar&#x27;, 32600, 4400, 37000]
+Record Number :  2
+[12, &#x27;Farida Khan&#x27;, 12500, 2300, 14800]</code></pre>
+<p>Notes on this program:</p>
+<ul><li>Mode <code>&#x27;ab&#x27;</code> is used so that running the program again adds to the old records instead of erasing them. Run it a second time and the &quot;size&quot; and the list of records grow.</li><li>After the last <code>dump()</code> the offset is at the end of the file, so <code>tell()</code> gives the file size in bytes (81 here; the exact number depends on the data).</li><li>Since the <code>with</code> block closes the file, no separate <code>close()</code> is needed for the reading part.</li></ul>
+<h2 id="cbse-syllabus-addition-relative-and-absolute-paths">CBSE syllabus addition: Relative and absolute paths</h2>
+<p>The NCERT chapter only mentions that a file outside the current folder needs its path. The CBSE syllabus names relative and absolute paths explicitly.</p>
+<p>Files are arranged in <strong>folders (directories)</strong> inside one another, forming a tree. The <strong>path</strong> of a file is the route through this tree to reach it.</p>
+<ul><li>The <strong>current working directory (CWD)</strong> is the folder from which your program is running. A bare file name like <code>&quot;marks.txt&quot;</code> means &quot;the file <code>marks.txt</code> in the CWD&quot;. You can see it with <code>os.getcwd()</code> after <code>import os</code>.</li></ul>
+<h3 id="absolute-path">Absolute path</h3>
+<p>An <strong>absolute path</strong> gives the complete location of a file starting from the <strong>root</strong> of the file system. It does not depend on the CWD; it works from anywhere.</p>
+<ul><li>Windows: begins with a drive letter, folders separated by backslash <code>\</code>: <code>C:\Users\Asha\Documents\cs\notes.txt</code></li><li>Linux/macOS: begins at the root <code>/</code>, folders separated by forward slash <code>/</code>: <code>/home/asha/cs/notes.txt</code></li></ul>
+<h3 id="relative-path">Relative path</h3>
+<p>A <strong>relative path</strong> gives the location <strong>relative to the current working directory</strong>. It does not start with a drive letter or <code>/</code>.</p>
+<div class="table"><table><thead><tr><th>Relative path</th><th>Meaning</th></tr></thead><tbody><tr><td><code>notes.txt</code></td><td><code>notes.txt</code> in the current folder</td></tr><tr><td><code>data/marks.txt</code> (Windows: <code>data\marks.txt</code>)</td><td><code>marks.txt</code> inside the sub-folder <code>data</code> of the current folder</td></tr><tr><td><code>./notes.txt</code></td><td><code>.</code> means the current folder, so same as <code>notes.txt</code></td></tr><tr><td><code>../marks.txt</code> (Windows: <code>..\marks.txt</code>)</td><td><code>..</code> means the parent folder (one level up)</td></tr><tr><td><code>../../report.txt</code></td><td>two levels up</td></tr></tbody></table></div>
+<p>Example: if the CWD is <code>C:\School\Class12\project</code>, then the relative path <code>..\results.txt</code> refers to the absolute path <code>C:\School\Class12\results.txt</code>, and <code>data\marks.txt</code> refers to <code>C:\School\Class12\project\data\marks.txt</code>.</p>
+<p>The program below was run from a folder named <code>project</code> containing a sub-folder <code>data</code>:</p>
+<pre><code>import os
+print(os.path.basename(os.getcwd()))
+with open(&quot;data/marks.txt&quot;, &quot;w&quot;) as f:      # relative: inside sub-folder data
+    f.write(&quot;Asha 91\n&quot;)
+with open(&quot;../up.txt&quot;, &quot;w&quot;) as f:           # relative: one folder up (parent)
+    f.write(&quot;parent folder\n&quot;)
+print(os.path.exists(&quot;data/marks.txt&quot;), os.path.exists(&quot;../up.txt&quot;))
+p = os.path.abspath(&quot;data/marks.txt&quot;)       # convert relative to absolute
+print(os.path.isabs(&quot;data/marks.txt&quot;), os.path.isabs(p))</code></pre>
+<p>Output:</p>
+<pre><code>project
+True True
+False True</code></pre>
+<p>Note: opening a file for writing creates the <strong>file</strong>, not missing <strong>folders</strong>. <code>open(&#x27;data/nothere/x.txt&#x27;, &#x27;w&#x27;)</code> fails with <code>FileNotFoundError: [Errno 2] No such file or directory: &#x27;data/nothere/x.txt&#x27;</code> when the folder <code>nothere</code> does not exist.</p>
+<h3 id="writing-windows-paths-in-python-strings">Writing Windows paths in Python strings</h3>
+<p>In a Python string the backslash starts an <strong>escape sequence</strong>: <code>\n</code> is newline and <code>\t</code> is tab. So a Windows path typed carelessly may silently change:</p>
+<pre><code>s = &quot;C:\new\test.txt&quot;
+print(len(s))           # 13, not 15: \n and \t became single characters</code></pre>
+<p>Worse, <code>&quot;C:\Users\Asha\notes.txt&quot;</code> is not even valid, because <code>\U</code> starts a Unicode escape:</p>
+<pre><code>SyntaxError: (unicode error) &#x27;unicodeescape&#x27; codec can&#x27;t decode bytes in position 2-3: truncated \UXXXXXXXX escape</code></pre>
+<p>Three safe ways to write a Windows path:</p>
+<pre><code>f = open(r&quot;C:\Users\Asha\notes.txt&quot;)      # raw string: backslashes kept as they are
+f = open(&quot;C:\\Users\\Asha\\notes.txt&quot;)    # each backslash doubled
+f = open(&quot;C:/Users/Asha/notes.txt&quot;)       # forward slashes also work on Windows</code></pre>
+<h2 id="cbse-syllabus-addition-manipulating-data-in-a-text-file">CBSE syllabus addition: Manipulating data in a text file</h2>
+<p>&quot;Manipulation of data in a text file&quot; in the CBSE syllabus means writing functions that read a text file and count, filter, copy or change its contents. These are the commonest 3-mark questions in the board paper. All programs below use this file, <code>story.txt</code>:</p>
+<pre><code>The sun rose over the hills of Shimla.
+Asha opened the window and smiled.
+A cool breeze carried the smell of pine.
+She picked up her bag and ran to school.
+The bell rang at eight sharp.</code></pre>
+<p>General plan for any such question:</p>
+<ol><li>Open the file in <code>&#x27;r&#x27;</code> mode (preferably with <code>with</code>).</li><li>Choose the unit: whole text (<code>read()</code>), lines (loop over the file or <code>readlines()</code>), words (<code>split()</code>), or characters (loop over the string).</li><li>Test each unit with an <code>if</code>, count or print it.</li><li>Print/return the result.</li></ol>
+<h3 id="count-lines-words-and-characters">Count lines, words and characters</h3>
+<pre><code>def count_all(fname):
+    with open(fname, &quot;r&quot;) as f:
+        data = f.read()
+    lines = data.splitlines()
+    words = data.split()
+    print(&quot;Lines      :&quot;, len(lines))
+    print(&quot;Words      :&quot;, len(words))
+    print(&quot;Characters :&quot;, len(data))
+
+count_all(&quot;story.txt&quot;)</code></pre>
+<p>Output:</p>
+<pre><code>Lines      : 5
+Words      : 37
+Characters : 186</code></pre>
+<p><code>len(data)</code> counts every character, including spaces and the five newline characters.</p>
+<h3 id="count-vowels-consonants-uppercase-and-lowercase-letters-digits">Count vowels, consonants, uppercase and lowercase letters, digits</h3>
+<pre><code>def count_chars(fname):
+    v = c = up = lo = dg = 0
+    with open(fname) as f:
+        for ch in f.read():
+            if ch.isalpha():
+                if ch in &quot;aeiouAEIOU&quot;:
+                    v += 1
+                else:
+                    c += 1
+                if ch.isupper():
+                    up += 1
+                else:
+                    lo += 1
+            elif ch.isdigit():
+                dg += 1
+    print(&quot;Vowels:&quot;, v, &quot;Consonants:&quot;, c)
+    print(&quot;Uppercase:&quot;, up, &quot;Lowercase:&quot;, lo, &quot;Digits:&quot;, dg)
+
+count_chars(&quot;story.txt&quot;)</code></pre>
+<p>Output:</p>
+<pre><code>Vowels: 54 Consonants: 90
+Uppercase: 6 Lowercase: 138 Digits: 0</code></pre>
+<p>Testing <code>isalpha()</code> first is essential: otherwise spaces, full stops and newlines would be counted as consonants.</p>
+<h3 id="count-occurrences-of-a-word">Count occurrences of a word</h3>
+<pre><code>def count_the(fname):
+    count = 0
+    with open(fname) as f:
+        for line in f:
+            for word in line.split():
+                if word.strip(&quot;.,!?&quot;).lower() == &quot;the&quot;:
+                    count += 1
+    return count
+
+print(&quot;Number of &#x27;the&#x27;:&quot;, count_the(&quot;story.txt&quot;))</code></pre>
+<p>Output:</p>
+<pre><code>Number of &#x27;the&#x27;: 5</code></pre>
+<p>Two details matter: <code>strip(&quot;.,!?&quot;)</code> removes punctuation stuck to a word, and <code>lower()</code> makes &quot;The&quot; and &quot;the&quot; both count. Using <code>data.count(&quot;the&quot;)</code> instead would be wrong, because it also counts &quot;the&quot; inside other words such as &quot;there&quot; or &quot;other&quot;.</p>
+<h3 id="display-lines-starting-with-a-given-letter">Display lines starting with a given letter</h3>
+<pre><code>def lines_T_or_A(fname):
+    n = 0
+    with open(fname) as f:
+        for line in f:
+            if line[0] in &quot;TtAa&quot;:     # safe here: no blank lines in the file
+                print(line, end=&quot;&quot;)
+                n += 1
+    print(&quot;Count:&quot;, n)
+
+lines_T_or_A(&quot;story.txt&quot;)</code></pre>
+<p>Output:</p>
+<pre><code>The sun rose over the hills of Shimla.
+Asha opened the window and smiled.
+A cool breeze carried the smell of pine.
+The bell rang at eight sharp.
+Count: 4</code></pre>
+<p><code>line.startswith(&quot;T&quot;)</code> is an equally good test. Note that an empty line in the middle of a file is <code>&quot;\n&quot;</code>, whose <code>line[0]</code> is <code>&quot;\n&quot;</code>, so it is never selected; only a completely empty string would make <code>line[0]</code> fail, and the loop never produces one.</p>
+<h3 id="display-short-words">Display short words</h3>
+<pre><code>def short_words(fname):
+    with open(fname) as f:
+        for word in f.read().split():
+            word = word.strip(&quot;.,&quot;)
+            if len(word) &lt; 4:
+                print(word, end=&quot; &quot;)
+    print()
+
+short_words(&quot;story.txt&quot;)</code></pre>
+<p>Output:</p>
+<pre><code>The sun the of the and A the of She up her bag and ran to The at </code></pre>
+<h3 id="copy-selected-lines-to-another-file">Copy selected lines to another file</h3>
+<p>Open the source in <code>&#x27;r&#x27;</code> and the target in <code>&#x27;w&#x27;</code> together, and write only the lines that pass the test.</p>
+<pre><code>def copy_short_lines(src, dst):
+    copied = 0
+    with open(src, &quot;r&quot;) as fin, open(dst, &quot;w&quot;) as fout:
+        for line in fin:
+            if len(line.split()) &lt; 7:      # lines with fewer than 7 words
+                fout.write(line)
+                copied += 1
+    print(copied, &quot;line(s) copied&quot;)
+
+copy_short_lines(&quot;story.txt&quot;, &quot;short.txt&quot;)
+with open(&quot;short.txt&quot;) as f:
+    print(f.read(), end=&quot;&quot;)</code></pre>
+<p>Output:</p>
+<pre><code>2 line(s) copied
+Asha opened the window and smiled.
+The bell rang at eight sharp.</code></pre>
+<p>The same pattern copies lines starting with a letter, lines containing a word, and so on; only the <code>if</code> changes. Because each <code>line</code> already ends with <code>&#x27;\n&#x27;</code>, <code>write(line)</code> keeps the line structure.</p>
+<h3 id="replace-a-word-in-a-file">Replace a word in a file</h3>
+<p>A text file cannot be edited &quot;in the middle&quot; easily, because the new text may be longer or shorter than the old. The standard method is: read everything, change it in memory, write it all back.</p>
+<pre><code>def replace_word(fname, old, new):
+    with open(fname, &quot;r&quot;) as f:          # 1. read everything into memory
+        data = f.read()
+    count = data.count(old)
+    data = data.replace(old, new)        # 2. change the string
+    with open(fname, &quot;w&quot;) as f:          # 3. overwrite the file
+        f.write(data)
+    print(count, &quot;replacement(s) made&quot;)
+
+replace_word(&quot;story.txt&quot;, &quot;school&quot;, &quot;college&quot;)
+print(open(&quot;story.txt&quot;).read(), end=&quot;&quot;)</code></pre>
+<p>Output:</p>
+<pre><code>1 replacement(s) made
+The sun rose over the hills of Shimla.
+Asha opened the window and smiled.
+A cool breeze carried the smell of pine.
+She picked up her bag and ran to college.
+The bell rang at eight sharp.</code></pre>
+<h3 id="delete-lines-containing-a-word">Delete lines containing a word</h3>
+<p>Same idea: read the lines, keep the ones you want, rewrite the file.</p>
+<pre><code>def delete_lines(fname, word):
+    with open(fname) as f:
+        lines = f.readlines()
+    keep = [ln for ln in lines if word not in ln.split()]
+    with open(fname, &quot;w&quot;) as f:
+        f.writelines(keep)
+    print(len(lines) - len(keep), &quot;line(s) removed&quot;)
+
+delete_lines(&quot;story.txt&quot;, &quot;bell&quot;)</code></pre>
+<p>Output (on the original <code>story.txt</code>):</p>
+<pre><code>1 line(s) removed</code></pre>
+<p>The file now has the first four lines only. For very large files, write the kept lines to a temporary file and rename it, as shown for binary files below.</p>
+<h3 id="display-the-file-s-lines-in-reverse-order">Display the file&#x27;s lines in reverse order</h3>
+<pre><code>with open(&quot;story.txt&quot;) as f:
+    lines = f.readlines()
+for line in reversed(lines):
+    print(line, end=&quot;&quot;)</code></pre>
+<p>Output:</p>
+<pre><code>The bell rang at eight sharp.
+She picked up her bag and ran to school.
+A cool breeze carried the smell of pine.
+Asha opened the window and smiled.
+The sun rose over the hills of Shimla.</code></pre>
+<h2 id="cbse-syllabus-addition-binary-file-operations-on-records">CBSE syllabus addition: Binary file operations on records</h2>
+<p>The CBSE syllabus asks for <strong>read, write/create, search, append and update</strong> operations on a binary file; deleting a record is also a standard board question. A <strong>record</strong> is one unit of related data, usually stored as a list (<code>[101, &quot;Aman&quot;, 78.5]</code>) or a dictionary (<code>{&quot;roll&quot;: 101, &quot;name&quot;: &quot;Aman&quot;, &quot;marks&quot;: 78.5}</code>). Each record is written with its own <code>dump()</code> call and read back with its own <code>load()</code> call.</p>
+<p>The complete menu of operations on <code>students.dat</code>, where each record is a dictionary:</p>
+<pre><code>import pickle, os
+
+FILE = &quot;students.dat&quot;
+
+def create():
+    &quot;&quot;&quot;Write fresh records (wb erases any old file).&quot;&quot;&quot;
+    with open(FILE, &quot;wb&quot;) as f:
+        n = int(input(&quot;How many students? &quot;))
+        for i in range(n):
+            roll = int(input(&quot;Roll no: &quot;))
+            name = input(&quot;Name: &quot;)
+            marks = float(input(&quot;Marks: &quot;))
+            rec = {&quot;roll&quot;: roll, &quot;name&quot;: name, &quot;marks&quot;: marks}
+            pickle.dump(rec, f)
+
+def display():
+    &quot;&quot;&quot;Read and print every record until EOFError.&quot;&quot;&quot;
+    try:
+        with open(FILE, &quot;rb&quot;) as f:
+            while True:
+                rec = pickle.load(f)
+                print(rec[&quot;roll&quot;], rec[&quot;name&quot;], rec[&quot;marks&quot;], sep=&quot;\t&quot;)
+    except EOFError:
+        pass
+    except FileNotFoundError:
+        print(&quot;File does not exist yet&quot;)
+
+def search(roll):
+    &quot;&quot;&quot;Print the record whose roll number matches.&quot;&quot;&quot;
+    found = False
+    with open(FILE, &quot;rb&quot;) as f:
+        try:
+            while True:
+                rec = pickle.load(f)
+                if rec[&quot;roll&quot;] == roll:
+                    print(&quot;Found:&quot;, rec)
+                    found = True
+                    break
+        except EOFError:
+            pass
+    if not found:
+        print(&quot;Roll no&quot;, roll, &quot;not found&quot;)
+
+def append():
+    &quot;&quot;&quot;Add one record at the end (ab keeps old data).&quot;&quot;&quot;
+    with open(FILE, &quot;ab&quot;) as f:
+        roll = int(input(&quot;Roll no: &quot;))
+        name = input(&quot;Name: &quot;)
+        marks = float(input(&quot;Marks: &quot;))
+        pickle.dump({&quot;roll&quot;: roll, &quot;name&quot;: name, &quot;marks&quot;: marks}, f)
+
+def update(roll, new_marks):
+    &quot;&quot;&quot;Copy every record to a temp file, changing the matching one.&quot;&quot;&quot;
+    found = False
+    with open(FILE, &quot;rb&quot;) as fin, open(&quot;temp.dat&quot;, &quot;wb&quot;) as fout:
+        try:
+            while True:
+                rec = pickle.load(fin)
+                if rec[&quot;roll&quot;] == roll:
+                    rec[&quot;marks&quot;] = new_marks
+                    found = True
+                pickle.dump(rec, fout)
+        except EOFError:
+            pass
+    os.remove(FILE)                 # delete the old file
+    os.rename(&quot;temp.dat&quot;, FILE)     # temp file takes its name
+    print(&quot;Updated&quot; if found else &quot;Not found&quot;)
+
+def delete(roll):
+    &quot;&quot;&quot;Copy every record EXCEPT the matching one to a temp file.&quot;&quot;&quot;
+    found = False
+    with open(FILE, &quot;rb&quot;) as fin, open(&quot;temp.dat&quot;, &quot;wb&quot;) as fout:
+        try:
+            while True:
+                rec = pickle.load(fin)
+                if rec[&quot;roll&quot;] == roll:
+                    found = True        # skip it: do not dump
+                else:
+                    pickle.dump(rec, fout)
+        except EOFError:
+            pass
+    os.remove(FILE)
+    os.rename(&quot;temp.dat&quot;, FILE)
+    print(&quot;Deleted&quot; if found else &quot;Not found&quot;)
+
+def count_above(limit):
+    &quot;&quot;&quot;Count records with marks above a limit.&quot;&quot;&quot;
+    c = 0
+    with open(FILE, &quot;rb&quot;) as f:
+        try:
+            while True:
+                if pickle.load(f)[&quot;marks&quot;] &gt; limit:
+                    c += 1
+        except EOFError:
+            pass
+    return c
+
+create()
+print(&quot;--- all records&quot;); display()
+search(102); search(110)
+append()
+print(&quot;--- after append&quot;); display()
+update(103, 91.0)
+print(&quot;--- after update&quot;); display()
+delete(101)
+print(&quot;--- after delete&quot;); display()
+print(&quot;Students above 80:&quot;, count_above(80))</code></pre>
+<p>Sample run (input: 3 students 101 Aman 78.5, 102 Bhavya 88, 103 Chetan 67; then appended 104 Diya 95):</p>
+<pre><code>How many students? 3
+Roll no: 101
+Name: Aman
+Marks: 78.5
+Roll no: 102
+Name: Bhavya
+Marks: 88
+Roll no: 103
+Name: Chetan
+Marks: 67
+--- all records
+101	Aman	78.5
+102	Bhavya	88.0
+103	Chetan	67.0
+Found: {&#x27;roll&#x27;: 102, &#x27;name&#x27;: &#x27;Bhavya&#x27;, &#x27;marks&#x27;: 88.0}
+Roll no 110 not found
+Roll no: 104
+Name: Diya
+Marks: 95
+--- after append
+101	Aman	78.5
+102	Bhavya	88.0
+103	Chetan	67.0
+104	Diya	95.0
+Updated
+--- after update
+101	Aman	78.5
+102	Bhavya	88.0
+103	Chetan	91.0
+104	Diya	95.0
+Deleted
+--- after delete
+102	Bhavya	88.0
+103	Chetan	91.0
+104	Diya	95.0
+Students above 80: 3</code></pre>
+<p>How each operation works:</p>
+<div class="table"><table><thead><tr><th>Operation</th><th>Mode</th><th>Idea</th></tr></thead><tbody><tr><td>Create (write)</td><td><code>wb</code></td><td><code>dump()</code> each record; old file erased</td></tr><tr><td>Read / display</td><td><code>rb</code></td><td><code>load()</code> in a <code>while True</code> loop; stop at <code>EOFError</code></td></tr><tr><td>Search</td><td><code>rb</code></td><td>Load each record, compare the key field, set a <code>found</code> flag</td></tr><tr><td>Append</td><td><code>ab</code></td><td><code>dump()</code> new records at the end; old records kept</td></tr><tr><td>Update</td><td><code>rb</code> + <code>wb</code> (temp file) or <code>rb+</code></td><td>Copy all records, modified one changed; or overwrite in place</td></tr><tr><td>Delete</td><td><code>rb</code> + <code>wb</code> (temp file)</td><td>Copy all records <strong>except</strong> the one to delete; rename temp file</td></tr></tbody></table></div>
+<p><strong>Why a temporary file?</strong> A binary file of pickled records is a chain of objects of different sizes. We cannot remove an object from the middle or make one longer without disturbing all the bytes after it. Copying the records we want into a new file and then replacing the old file with it (<code>os.remove()</code> followed by <code>os.rename()</code>) is safe and always works. Both files must be <strong>closed</strong> before <code>os.remove()</code>/<code>os.rename()</code>; using <code>with</code> ensures this, because the <code>with</code> block has ended by then.</p>
+<h3 id="update-in-place-using-seek-and-tell-rb-mode">Update in place using seek() and tell() (rb+ mode)</h3>
+<p>When the changed record occupies <strong>exactly the same number of bytes</strong> as before (for example, a float mark replaced by another float, with the name unchanged), we can overwrite it where it sits. Before each <code>load()</code>, remember the record&#x27;s starting position with <code>tell()</code>; on finding the match, <code>seek()</code> back there and <code>dump()</code> the modified record.</p>
+<pre><code>import pickle
+
+def update_in_place(fname, roll, new_marks):
+    &quot;&quot;&quot;Overwrite one record where it sits (rb+). Safe only if its
+    pickled size does not change (here: float marks -&gt; float marks).&quot;&quot;&quot;
+    found = False
+    with open(fname, &quot;rb+&quot;) as f:
+        try:
+            while True:
+                pos = f.tell()                # remember where this record starts
+                rec = pickle.load(f)
+                if rec[&quot;roll&quot;] == roll:
+                    rec[&quot;marks&quot;] = new_marks
+                    f.seek(pos)               # go back to the record&#x27;s start
+                    pickle.dump(rec, f)       # overwrite it in place
+                    found = True
+                    break
+        except EOFError:
+            pass
+    print(&quot;Updated in place&quot; if found else &quot;Not found&quot;)
+
+def show(fname):
+    with open(fname, &quot;rb&quot;) as f:
+        try:
+            while True:
+                print(pickle.load(f))
+        except EOFError:
+            pass
+
+update_in_place(&quot;students.dat&quot;, 102, 99.5)
+show(&quot;students.dat&quot;)</code></pre>
+<p>Output (on the file left by the previous program):</p>
+<pre><code>Updated in place
+{&#x27;roll&#x27;: 102, &#x27;name&#x27;: &#x27;Bhavya&#x27;, &#x27;marks&#x27;: 99.5}
+{&#x27;roll&#x27;: 103, &#x27;name&#x27;: &#x27;Chetan&#x27;, &#x27;marks&#x27;: 91.0}
+{&#x27;roll&#x27;: 104, &#x27;name&#x27;: &#x27;Diya&#x27;, &#x27;marks&#x27;: 95.0}</code></pre>
+<p><strong>Caution:</strong> if the new record is a different size, this method damages the file. For example, the pickle of <code>{&quot;roll&quot;:102,&quot;name&quot;:&quot;Bhavya&quot;,&quot;marks&quot;:88.0}</code> is 58 bytes but with the name <code>&quot;Bhavya Sharma&quot;</code> it is 65 bytes; writing it in place would overwrite the first 7 bytes of the next record. When in doubt, use the temporary-file method. (The <code>seek()</code> with a nonzero offset here is fine because the file is in binary mode.)</p>
+<h3 id="another-method-the-whole-file-as-one-object">Another method: the whole file as one object</h3>
+<p>Some board questions store all records as <strong>one list</strong> dumped once. Then a single <code>load()</code> gives the whole list; you change the list in memory and <code>dump()</code> it back in <code>wb</code> mode.</p>
+<pre><code>import pickle
+books = [[1, &quot;Godaan&quot;, 250], [2, &quot;Gitanjali&quot;, 180]]
+with open(&quot;books.dat&quot;, &quot;wb&quot;) as f:
+    pickle.dump(books, f)
+
+with open(&quot;books.dat&quot;, &quot;rb&quot;) as f:
+    books = pickle.load(f)          # one load gives the whole list
+for b in books:
+    if b[0] == 2:
+        b[2] = 200                  # change price of book 2
+books.append([3, &quot;Malgudi Days&quot;, 320])
+with open(&quot;books.dat&quot;, &quot;wb&quot;) as f:
+    pickle.dump(books, f)           # write the whole list back
+
+with open(&quot;books.dat&quot;, &quot;rb&quot;) as f:
+    print(pickle.load(f))</code></pre>
+<p>Output:</p>
+<pre><code>[[1, &#x27;Godaan&#x27;, 250], [2, &#x27;Gitanjali&#x27;, 200], [3, &#x27;Malgudi Days&#x27;, 320]]</code></pre>
+<p>Read the question carefully: if it says &quot;each record is a list&quot;, use one <code>dump()</code> per record and the <code>EOFError</code> loop; if the file &quot;contains a list of records&quot;, one <code>load()</code> is enough.</p>
+<h2 id="ncert-activities-and-think-and-reflect-answered">NCERT activities and Think and Reflect (answered)</h2>
+<p><strong>Activity 2.1: save the same name in a .txt file and a .docx file and compare their sizes.</strong> The .txt file is tiny: it holds only the characters you typed. In a plain ASCII/UTF-8 text file each English letter takes 1 byte, so a 12-letter name takes about 12 bytes (13 if a newline is saved). The .docx file is many kilobytes, even for one word. A .docx is really a compressed package of several files that also store fonts, styles, page layout, author and date details. Lesson: a text file stores only human-readable characters, while a word-processor file stores a lot of extra formatting data in a binary form that only the right software can open.</p>
+<p><strong>Activity 2.2: the other access modes and where the file offset starts.</strong></p>
+<div class="table"><table><thead><tr><th>Mode</th><th>Meaning</th><th>File must exist?</th><th>Existing contents</th><th>Offset at start</th></tr></thead><tbody><tr><td><code>rb+</code></td><td>read and write, binary</td><td>yes (else <code>FileNotFoundError</code>)</td><td>kept</td><td>beginning</td></tr><tr><td><code>w+</code></td><td>write and read, text</td><td>no (created)</td><td>erased (truncated)</td><td>beginning</td></tr><tr><td><code>wb+</code></td><td>write and read, binary</td><td>no (created)</td><td>erased</td><td>beginning</td></tr><tr><td><code>ab+</code></td><td>append and read, binary</td><td>no (created)</td><td>kept</td><td>end of file</td></tr></tbody></table></div>
+<p>In <code>a</code>/<code>a+</code>/<code>ab</code>/<code>ab+</code> modes every write goes to the end of the file, even if you move the offset with <code>seek()</code> before writing.</p>
+<p><strong>Activity 2.3: replace writelines() with write() in the example.</strong> <code>writelines()</code> takes a list (any iterable) of strings, but <code>write()</code> takes exactly one string. Passing the list to <code>write()</code> raises <code>TypeError: write() argument must be str, not list</code>. To use <code>write()</code> you must join the lines first, for example <code>f.write(&quot;&quot;.join(lines))</code>, or call <code>write()</code> once for each line in a loop.</p>
+<p><strong>Activity 2.4: read a multiline file line by line.</strong> Two ways, both tested:</p>
+<pre><code>f = open(&quot;poem.txt&quot;)
+line = f.readline()          # way 1: readline() in a while loop
+while line:                  # an empty string &#x27;&#x27; means end of file
+    print(line, end=&quot;&quot;)
+    line = f.readline()
+f.close()
+
+with open(&quot;poem.txt&quot;) as f:  # way 2: the file object is an iterator
+    for line in f:
+        print(line, end=&quot;&quot;)</code></pre>
+<p><code>end=&quot;&quot;</code> stops <code>print()</code> from adding a second newline, because each line read from the file already ends with <code>&#x27;\n&#x27;</code>.</p>
+<p><strong>Think and Reflect: is there a difference between w mode and a mode when the file does not exist?</strong> No. Both create a new, empty file and start writing at the beginning. The difference appears only when the file already exists: <code>w</code> erases the old contents first, while <code>a</code> keeps them and adds the new data at the end.</p>
+<p><strong>Think and Reflect: can writelines() take a tuple of numbers?</strong> It accepts a tuple as the container, but every item must be a string. A tuple of numbers gives <code>TypeError: write() argument must be str, not int</code> (worked above in 2.4.2). Convert first: <code>f.writelines(str(n) + &quot;\n&quot; for n in nums)</code>.</p>
+<p><strong>Think and Reflect: does seek() work the same way for text and binary files?</strong> No. In binary mode <code>seek(offset, whence)</code> works with every reference point: 0 (start), 1 (current position) and 2 (end), with any offset, including negative offsets from 1 or 2. In text mode Python allows only offsets counted from the beginning (<code>seek(n)</code> or <code>seek(n, 0)</code>, with n taken from <code>tell()</code>) and <code>seek(0, 2)</code> (jump to the end). A nonzero offset from 1 or 2 raises <code>io.UnsupportedOperation: can&#x27;t do nonzero cur-relative seeks</code> (or <code>end-relative seeks</code>). Tested: in a text file <code>f.seek(2, 1)</code> and <code>f.seek(-2, 2)</code> both fail, while the same calls on the file opened in <code>&quot;rb&quot;</code> mode work.</p>
+<p><strong>Note: <code>&#x27;\n&#x27;</code> counts as one character.</strong> When you <code>write(&quot;Hello\n&quot;)</code> Python reports 6 characters written. On Windows the newline is stored on disk as two bytes (<code>\r\n</code>), but Python&#x27;s text mode turns it back into the single character <code>&#x27;\n&#x27;</code> when reading.</p>
+<h2 id="key-terms">Key terms</h2>
+<ul><li><strong>File:</strong> a named location on secondary storage that stores related data permanently.</li><li><strong>Text file:</strong> a file of human-readable characters (ASCII/Unicode), organised in lines ending with the EOL character <code>&#x27;\n&#x27;</code>.</li><li><strong>Binary file:</strong> a file of raw bytes, not human readable, with no lines; needs a suitable program to interpret it.</li><li><strong>EOL (End of Line):</strong> the character marking the end of a line in a text file; <code>&#x27;\n&#x27;</code> in Python.</li><li><strong>File object / file handle:</strong> the object returned by <code>open()</code>, through which a program reads and writes a file.</li><li><strong>Access mode:</strong> the string passed to <code>open()</code> that fixes the allowed operations (read/write/append, text/binary).</li><li><strong>File offset / file pointer:</strong> the position in the file where the next read or write happens.</li><li><strong>Buffer:</strong> memory area where written data is collected before being saved to disk; emptied by <code>flush()</code> or <code>close()</code>.</li><li><strong>Sequential access:</strong> processing a file from start to end in order. <strong>Random access:</strong> jumping to any position using <code>seek()</code>.</li><li><strong>Absolute path:</strong> full location of a file from the root (<code>C:\...</code> or <code>/...</code>). <strong>Relative path:</strong> location relative to the current working directory.</li><li><strong>Pickling (serialisation):</strong> converting a Python object into a byte stream. <strong>Unpickling (de-serialisation):</strong> rebuilding the object from the byte stream.</li><li><strong>EOFError:</strong> exception raised by <code>pickle.load()</code> when there is no more data in the file.</li></ul>
+<h2 id="summary-key-points-to-remember">Summary / Key points to remember</h2>
+<ul><li>Files give <strong>permanent</strong> storage; variables in RAM are lost when the program ends.</li><li>Text files hold characters in lines ending with <code>&#x27;\n&#x27;</code>; binary files hold raw bytes and are not human readable.</li><li><code>open(name, mode)</code> returns a file object; default mode is <code>&#x27;r&#x27;</code>. Attributes: <code>closed</code>, <code>mode</code>, <code>name</code>.</li><li><code>r</code> modes need an existing file; <code>w</code> modes create or <strong>erase</strong>; <code>a</code> modes create or <strong>keep</strong> and always write at the end. <code>+</code> adds the other operation; <code>b</code> means binary.</li><li>Always <code>close()</code> files, or better, use <code>with</code>, which closes automatically even after an exception.</li><li><code>write(str)</code> returns the number of characters written; <code>writelines(list_of_str)</code> returns <code>None</code>. Neither adds <code>&#x27;\n&#x27;</code> automatically; neither accepts numbers.</li><li><code>read(n)</code> reads n characters, <code>read()</code> the rest of the file; <code>readline()</code> one line; <code>readlines()</code> a list of lines. All return empty (<code>&#x27;&#x27;</code> or <code>[]</code>) at end of file.</li><li><code>tell()</code> gives the current offset; <code>seek(offset, ref)</code> moves it, with <code>ref</code> 0 (start, default), 1 (current), 2 (end). In text mode only zero offsets are allowed with references 1 and 2.</li><li><code>pickle.dump(obj, f)</code> writes an object; <code>pickle.load(f)</code> reads one object; files must be in binary mode; reading all records needs a loop ended by <code>except EOFError</code>.</li><li>Updating or deleting records in a binary file: copy to a temporary file and rename, or overwrite in place with <code>tell()</code>/<code>seek()</code> in <code>rb+</code> mode only when the record size does not change.</li></ul>
+<h2 id="common-mistakes-in-the-exam">Common mistakes in the exam</h2>
+<ul><li>Opening a file in <code>&#x27;w&#x27;</code> mode &quot;to add data&quot;: this erases the old data. Use <code>&#x27;a&#x27;</code>.</li><li>Forgetting <code>&#x27;\n&#x27;</code> in <code>write()</code>, so all entries run together on one line.</li><li>Passing an integer to <code>write()</code>: write <code>f.write(str(marks))</code>.</li><li>Reading in <code>a+</code> mode without <code>seek(0)</code> first, and getting an empty string.</li><li>Writing <code>f.closed()</code> instead of <code>f.closed</code>, or <code>f.tell</code> instead of <code>f.tell()</code>.</li><li>Using <code>pickle.load()</code> in a loop without <code>try ... except EOFError</code>, so the program crashes at the end of the file.</li><li>Opening a pickled file in text mode (<code>&#x27;r&#x27;</code>/<code>&#x27;w&#x27;</code>) instead of <code>&#x27;rb&#x27;</code>/<code>&#x27;wb&#x27;</code>.</li><li>Using <code>seek(-5, 2)</code> or <code>seek(3, 1)</code> on a text file: this raises <code>io.UnsupportedOperation</code>.</li><li>Counting a word with <code>data.count(&quot;the&quot;)</code>, which also counts it inside &quot;there&quot; and &quot;other&quot;. Split into words first.</li><li>Calling <code>os.rename()</code> on the temporary file before closing it.</li><li>Writing Windows paths like <code>&quot;C:\new\data.txt&quot;</code> without <code>r</code> or doubled backslashes.</li></ul>
+<h2 id="ncert-exercise-solutions">NCERT exercise solutions</h2>
+<p><strong>1. Differentiate between:</strong></p>
+<p><strong>(a) text file and binary file</strong></p>
+<div class="table"><table><thead><tr><th>Text file</th><th>Binary file</th></tr></thead><tbody><tr><td>Stores data as characters encoded in ASCII/Unicode</td><td>Stores data as raw bytes, the same as in memory</td></tr><tr><td>Human readable; can be opened in any text editor</td><td>Not human readable; needs a specific program</td></tr><tr><td>Organised into lines, each ending with the EOL character <code>&#x27;\n&#x27;</code></td><td>No lines or EOL character</td></tr><tr><td>Newline translation and encoding/decoding take place, so it is slower</td><td>No translation, so it is faster</td></tr><tr><td>A small change is easy to see and fix</td><td>Even a one-bit change can corrupt the file</td></tr><tr><td>Opened with modes such as <code>r</code>, <code>w</code>, <code>a</code></td><td>Opened with modes such as <code>rb</code>, <code>wb</code>, <code>ab</code></td></tr><tr><td>Examples: <code>.txt</code>, <code>.py</code>, <code>.csv</code></td><td>Examples: <code>.jpg</code>, <code>.mp3</code>, <code>.exe</code>, <code>.dat</code></td></tr></tbody></table></div>
+<p><strong>(b) readline() and readlines()</strong></p>
+<div class="table"><table><thead><tr><th>readline()</th><th>readlines()</th></tr></thead><tbody><tr><td>Reads one line (up to and including <code>&#x27;\n&#x27;</code>)</td><td>Reads all remaining lines</td></tr><tr><td>Returns a string</td><td>Returns a list of strings, one per line</td></tr><tr><td><code>readline(n)</code> reads at most n characters of the line</td><td>Normally used without an argument</td></tr><tr><td>Returns <code>&#x27;&#x27;</code> at end of file; used in a loop to read a whole file</td><td>Returns <code>[]</code> at end of file; one call reads everything</td></tr></tbody></table></div>
+<p>Example: for a file with lines <code>&quot;Hi\n&quot;</code> and <code>&quot;Bye&quot;</code>, <code>readline()</code> returns <code>&#x27;Hi\n&#x27;</code>, while <code>readlines()</code> returns <code>[&#x27;Hi\n&#x27;, &#x27;Bye&#x27;]</code>.</p>
+<p><strong>(c) write() and writelines()</strong></p>
+<div class="table"><table><thead><tr><th>write()</th><th>writelines()</th></tr></thead><tbody><tr><td>Takes a single string as argument</td><td>Takes an iterable (list/tuple) of strings</td></tr><tr><td>Writes one string</td><td>Writes all the strings one after another</td></tr><tr><td>Returns the number of characters written</td><td>Returns <code>None</code></td></tr><tr><td>Example: <code>f.write(&quot;Hello\n&quot;)</code></td><td>Example: <code>f.writelines([&quot;Hello\n&quot;, &quot;World\n&quot;])</code></td></tr></tbody></table></div>
+<p>Neither adds a newline automatically, and both raise <code>TypeError</code> if given a non-string.</p>
+<p><strong>2. Write the use and syntax for the following methods:</strong></p>
+<p><strong>(a) open()</strong>: opens a file and returns a file object through which the file can be read or written. Syntax: <code>file_object = open(file_name, access_mode)</code>. <code>access_mode</code> is optional (default <code>&#x27;r&#x27;</code>). Example: <code>f = open(&quot;notes.txt&quot;, &quot;r&quot;)</code>.</p>
+<p><strong>(b) read()</strong>: reads data from a file opened in a readable mode and returns it as a string (bytes in binary mode). Syntax: <code>file_object.read(n)</code>. With <code>n</code>, it reads n characters/bytes; without <code>n</code> (or with a negative n) it reads the whole remaining file. Example: <code>f.read(10)</code>.</p>
+<p><strong>(c) seek()</strong>: moves the file offset (file pointer) to a given position for random access. Syntax: <code>file_object.seek(offset, reference_point)</code>, where <code>reference_point</code> is 0 (beginning, default), 1 (current position) or 2 (end). Example: <code>f.seek(0)</code> moves to the beginning. In text mode, references 1 and 2 are allowed only with offset 0.</p>
+<p><strong>(d) dump()</strong>: a function of the <code>pickle</code> module that serialises (pickles) a Python object and writes it to a binary file opened in a write or append binary mode. Syntax: <code>pickle.dump(data_object, file_object)</code>. Example: <code>pickle.dump([1, &quot;Aman&quot;, 78.5], f)</code> after <code>f = open(&quot;stu.dat&quot;, &quot;wb&quot;)</code>.</p>
+<p><strong>3. Write the file mode that will be used for opening the following files. Also, write the Python statements to open the following files:</strong></p>
+<div class="table"><table><thead><tr><th>File</th><th>Mode</th><th>Statement</th></tr></thead><tbody><tr><td>(a) a text file &quot;example.txt&quot; in both read and write mode</td><td><code>r+</code> (file must exist, contents kept)</td><td><code>f = open(&quot;example.txt&quot;, &quot;r+&quot;)</code></td></tr><tr><td>(b) a binary file &quot;bfile.dat&quot; in write mode</td><td><code>wb</code></td><td><code>f = open(&quot;bfile.dat&quot;, &quot;wb&quot;)</code></td></tr><tr><td>(c) a text file &quot;try.txt&quot; in append and read mode</td><td><code>a+</code></td><td><code>f = open(&quot;try.txt&quot;, &quot;a+&quot;)</code></td></tr><tr><td>(d) a binary file &quot;btry.dat&quot; in read only mode</td><td><code>rb</code></td><td><code>f = open(&quot;btry.dat&quot;, &quot;rb&quot;)</code></td></tr></tbody></table></div>
+<p>(For (a), <code>w+</code> also allows reading and writing, but it erases the existing file, so <code>r+</code> is the usual answer.)</p>
+<p><strong>4. Why is it advised to close a file after we are done with the read and write operations? What will happen if we do not close it? Will some error message be flashed?</strong></p>
+<p>Data written to a file is first stored in a buffer in memory and is written to the disk in chunks. Closing the file flushes the buffer, so all data is saved. Closing also frees the operating system resources linked to the file and makes it safely available to other programs.</p>
+<p>If we do not close a file, some written data may remain in the buffer and be lost if the program crashes or the system shuts down; the file may stay locked or unavailable to other programs; and too many open files can exhaust system limits. When a program ends normally, Python usually closes its files itself.</p>
+<p>No error message is shown for forgetting to close a file; Python silently allows it. That is exactly why it is dangerous: the problem shows up later as missing data. Using the <code>with</code> statement removes the risk because it closes the file automatically.</p>
+<p><strong>5. What is the difference between the following set of statements (a) and (b):</strong></p>
+<pre><code>(a) P = open(&quot;practice.txt&quot;, &quot;r&quot;)
+    P.read(10)
+
+(b) with open(&quot;practice.txt&quot;, &quot;r&quot;) as P:
+        x = P.read()</code></pre>
+<ul><li>(a) opens the file and reads only the <strong>first 10 characters</strong>. The file is <strong>not closed</strong>; it stays open until <code>P.close()</code> is called or the program ends.</li><li>(b) reads the <strong>entire contents</strong> of the file into <code>x</code>. Because the <code>with</code> clause is used, the file is <strong>closed automatically</strong> as soon as the indented block ends, even if an error occurs.</li></ul>
+<p><strong>6. Write a command(s) to write the following lines to the text file named hello.txt. Assume that the file is opened in append mode.</strong> &quot;Welcome my class&quot;, &quot;It is a fun place&quot;, &quot;You will learn and play&quot;</p>
+<pre><code>fobj = open(&quot;hello.txt&quot;, &quot;a&quot;)       # append mode: created if missing
+fobj.write(&quot;Welcome my class\n&quot;)
+fobj.write(&quot;It is a fun place\n&quot;)
+fobj.write(&quot;You will learn and play\n&quot;)
+fobj.close()</code></pre>
+<p>Alternatively, with one call:</p>
+<pre><code>lines = [&quot;Welcome my class\n&quot;, &quot;It is a fun place\n&quot;, &quot;You will learn and play\n&quot;]
+with open(&quot;hello.txt&quot;, &quot;a&quot;) as fobj:
+    fobj.writelines(lines)</code></pre>
+<p><strong>7. Write a Python program to open the file hello.txt used in question no 6 in read mode to display its contents. What will be the difference if the file was opened in write mode instead of append mode?</strong></p>
+<pre><code>fobj = open(&quot;hello.txt&quot;, &quot;r&quot;)
+print(fobj.read())
+fobj.close()</code></pre>
+<p>Output after the program of question 6 has been run once:</p>
+<pre><code>Welcome my class
+It is a fun place
+You will learn and play
+</code></pre>
+<p>Difference between write mode and append mode: in <strong>append mode</strong> (<code>&#x27;a&#x27;</code>) each run of question 6&#x27;s program adds the three lines at the end, keeping old contents. We ran it twice and the file then showed the three lines <strong>twice</strong> (six lines). In <strong>write mode</strong> (<code>&#x27;w&#x27;</code>) the file is emptied every time it is opened, so whatever happened before, only the latest three lines remain; running the <code>&#x27;w&#x27;</code> version twice still left exactly three lines. In both modes the file is created if it does not exist.</p>
+<p><strong>8. Write a program that accepts strings/sentences from the user until the user enters &quot;END&quot;. Save the data in a text file and then display only those sentences which begin with an uppercase alphabet.</strong></p>
+<pre><code># store sentences until END, then show those starting with an uppercase letter
+with open(&quot;sentences.txt&quot;, &quot;w&quot;) as f:
+    while True:
+        s = input(&quot;Enter a sentence (END to stop): &quot;)
+        if s == &quot;END&quot;:
+            break
+        f.write(s + &quot;\n&quot;)
+
+print(&quot;Sentences starting with an uppercase letter:&quot;)
+with open(&quot;sentences.txt&quot;, &quot;r&quot;) as f:
+    for line in f:
+        if line[0].isupper():
+            print(line, end=&quot;&quot;)</code></pre>
+<p>Sample run (inputs: <code>Python is fun</code>, <code>files store data permanently</code>, <code>Delhi is the capital of India</code>, an empty line, <code>my name is Riya</code>, <code>The exam is near</code>, <code>END</code>):</p>
+<pre><code>Sentences starting with an uppercase letter:
+Python is fun
+Delhi is the capital of India
+The exam is near</code></pre>
+<p>The word <code>END</code> itself is not saved. An empty input is stored as <code>&quot;\n&quot;</code>; its first character is <code>&#x27;\n&#x27;</code>, for which <code>isupper()</code> is <code>False</code>, so the program does not crash on it.</p>
+<p><strong>9. Define pickling in Python. Explain serialization and deserialization of Python object.</strong></p>
+<p><strong>Pickling</strong> is the process, provided by Python&#x27;s <code>pickle</code> module, of converting a Python object (such as a list, dictionary or tuple) into a stream of bytes so that it can be stored in a binary file (or sent over a network) and recreated later. The reverse process is called <strong>unpickling</strong>.</p>
+<p><strong>Serialisation</strong> means converting an object held in memory into a sequence of bytes that preserves its type and structure. In Python it is done with <code>pickle.dump(object, file_object)</code>, where the file is opened in a binary write/append mode (<code>wb</code>/<code>ab</code>).</p>
+<p><strong>De-serialisation</strong> means reading that byte stream back and reconstructing the original object, with the same type and values, in memory. It is done with <code>object = pickle.load(file_object)</code>, where the file is opened in binary read mode (<code>rb</code>). Each <code>load()</code> returns one object, and <code>EOFError</code> is raised when no objects remain.</p>
+<p>Example: <code>pickle.dump([1, &quot;Meenakshi&quot;, &#x27;F&#x27;, 26], f)</code> stores the list; <code>pickle.load(f)</code> later returns <code>[1, &#x27;Meenakshi&#x27;, &#x27;F&#x27;, 26]</code> as a list.</p>
+<p><strong>10. Write a program to enter the following records in a binary file: Item No (integer), Item_Name (string), Qty (integer), Price (float). Number of records to be entered should be accepted from the user. Read the file to display the records in the following format: Item No, Item Name, Quantity, Price per item, Amount (to be calculated as Price × Qty).</strong></p>
+<pre><code>import pickle
+
+# Part 1: write the records
+n = int(input(&quot;How many items? &quot;))
+with open(&quot;items.dat&quot;, &quot;wb&quot;) as f:
+    for i in range(n):
+        print(&quot;Item&quot;, i + 1)
+        item_no = int(input(&quot;  Item No   : &quot;))
+        item_name = input(&quot;  Item Name : &quot;)
+        qty = int(input(&quot;  Quantity  : &quot;))
+        price = float(input(&quot;  Price     : &quot;))
+        pickle.dump([item_no, item_name, qty, price], f)
+
+# Part 2: read and display with amount
+print()
+print(&quot;ItemNo&quot;, &quot;Name&quot;, &quot;Qty&quot;, &quot;Price&quot;, &quot;Amount&quot;, sep=&quot;\t&quot;)
+with open(&quot;items.dat&quot;, &quot;rb&quot;) as f:
+    try:
+        while True:
+            item_no, item_name, qty, price = pickle.load(f)
+            amount = price * qty
+            print(item_no, item_name, qty, price, amount, sep=&quot;\t&quot;)
+    except EOFError:
+        pass</code></pre>
+<p>Sample run (inputs: 3 items: 1 Pen 10 12.5; 2 Notebook 5 45; 3 Eraser 20 5.0), display part:</p>
+<pre><code>ItemNo	Name	Qty	Price	Amount
+1	Pen	10	12.5	125.0
+2	Notebook	5	45.0	225.0
+3	Eraser	20	5.0	100.0</code></pre>
+<p>Each record is a list; unpacking <code>item_no, item_name, qty, price = pickle.load(f)</code> gives the four fields directly.</p>
+<h2 id="think-deeper-short-and-long-answers">Think deeper: short and long answers</h2>
+<h3 id="short-answer-questions-3-marks-each">Short answer questions (3 marks each)</h3>
+<p><strong>Q1.</strong> A file <code>letters.txt</code> is created by <code>f.write(&quot;ABCDEFGHIJ&quot;)</code> and closed. Find the output of: <code>f = open(&quot;letters.txt&quot;)</code>, <code>print(f.read(3))</code>, <code>f.seek(6)</code>, <code>print(f.read(2))</code>, <code>print(f.tell())</code>.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">The file holds ten characters, A at position 0 up to J at position 9; the offset starts at 0 in read mode.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">read(3) returns the characters at positions 0, 1, 2, that is ABC, and leaves the offset at 3.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">seek(6) jumps to position 6 measured from the beginning, which is the letter G.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">read(2) returns G and H and moves the offset to 8, so tell() prints 8.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>The output is three lines: ABC, then GH, then 8. Opening in read mode places the offset at 0, so read(3) returns the first three characters ABC and leaves the offset at 3. seek(6) moves the offset to byte 6 from the start (reference point 0 by default), where the character G is stored. read(2) then returns GH and advances the offset by two, so tell(), which reports the current position in bytes from the beginning, prints 8.</p></div></div>
+<p><strong>Q2.</strong> A student writes a loop <code>while True: rec = pickle.load(f); print(rec)</code> to display all records of a binary file. All records are printed, but then the program crashes. Explain why, and how to fix it.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">Each call of pickle.load() reads exactly one pickled object from the file.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">After the last record, there is nothing left, and load() raises EOFError instead of returning an empty value.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">The while True loop has no exit, so the unhandled EOFError stops the program with a traceback.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">Wrap the loop in try and catch EOFError with except EOFError: pass, which ends reading cleanly.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>pickle.load() reads one object per call. Unlike read() or readline(), which return an empty string at the end of a file, load() raises the exception EOFError (&quot;Ran out of input&quot;) when no object remains. Since the loop is while True and the exception is not handled, the program crashes after printing the last record. The fix is to place the loop inside a try block and add except EOFError: pass (or break), so that reaching the end of the file simply ends the loop.</p></div></div>
+<p><strong>Q3.</strong> A file <code>poem.txt</code> contains two lines. A program opens it with <code>open(&quot;poem.txt&quot;, &quot;a+&quot;)</code> and immediately calls <code>read()</code>, which returns an empty string. Explain why, and what the program must do to read the file.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">Mode a+ allows appending and reading, and it keeps the existing contents of the file.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">In every append mode the file offset is placed at the end of the file when it is opened.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">read() reads from the current offset to the end, and here nothing lies after the offset, so it returns an empty string.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">Calling seek(0) first moves the offset to the beginning, after which read() returns both lines.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>In a+ mode the existing contents are kept, but the file offset starts at the end of the file so that new data is appended. read() always starts at the current offset, and since the offset is already at the end, there is nothing to read and it returns the empty string &#x27;&#x27;. To read the file the program must first call seek(0) to move the offset to the beginning. Writes in a+ mode still go to the end even after seek(0), so appending is not affected.</p></div></div>
+<h3 id="long-answer-question-5-marks">Long answer question (5 marks)</h3>
+<p><strong>Q4.</strong> A shop keeps its stock in a binary file <code>STOCK.DAT</code>, each record a list <code>[item_no, item_name, qty]</code> written with a separate <code>dump()</code>. Write a function <code>remove_out_of_stock()</code> that deletes all records whose quantity is 0 and returns how many were removed. Explain why a temporary file is used and why the files must be closed before renaming.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">Open STOCK.DAT in rb mode and a new file TEMP.DAT in wb mode together using a with statement.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">In a while True loop inside try, load each record; if rec[2] is 0, add 1 to a counter, else dump it into TEMP.DAT.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">Catch EOFError to end the loop once every record has been read.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">After the with block closes both files, call os.remove(&quot;STOCK.DAT&quot;) and then os.rename(&quot;TEMP.DAT&quot;, &quot;STOCK.DAT&quot;).</span></li><li class="sv-step"><span class="sv-n">5</span><span class="sv-t">Return the counter; with records Soap 40, Oil 0, Rice 12, Salt 0 the function returns 2.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>The function imports pickle and os and sets removed = 0. Inside with open(&quot;STOCK.DAT&quot;, &quot;rb&quot;) as fin, open(&quot;TEMP.DAT&quot;, &quot;wb&quot;) as fout, a try block runs while True: rec = pickle.load(fin); if rec[2] == 0 the counter is increased, otherwise pickle.dump(rec, fout) copies the record. except EOFError: pass ends the loop. After the with block, os.remove(&quot;STOCK.DAT&quot;) and os.rename(&quot;TEMP.DAT&quot;, &quot;STOCK.DAT&quot;) replace the old file, and the function returns removed. In the answer sheet each statement is written on its own, correctly indented line.</p><p>A temporary file is needed because the records in a pickled file are stored one after another as byte sequences of different lengths. There is no way to cut one object out of the middle of the file without shifting every byte that follows it. Copying only the wanted records into a new file produces a clean file without the deleted ones, and replacing the old file with it completes the deletion. The same copy-and-rename idea is used for updating a record whose size may change.</p><p>Both files must be closed before os.remove() and os.rename(), because data dumped into TEMP.DAT may still be in the buffer until the file is closed, and on Windows an open file cannot be deleted or renamed. Placing the copying inside a with statement guarantees both files are closed when the block ends. Testing with four records, two of them with quantity 0, the function returned 2 and the file kept only [1, &#x27;Soap&#x27;, 40] and [3, &#x27;Rice&#x27;, 12].</p></div></div>
+<h2 id="practice-questions">Practice questions</h2>
+<ol><li>(1 mark) Which file mode opens an existing binary file for both reading and writing without erasing its contents?</li><li>(1 mark) What does <code>readlines()</code> return?</li><li>(1 mark) Name the exception raised when <code>pickle.load()</code> reaches the end of a file.</li><li>(2 marks) Differentiate between <code>&#x27;w&#x27;</code> and <code>&#x27;a&#x27;</code> modes with an example.</li><li>(2 marks) A file <code>data.txt</code> contains the three lines <code>Python</code>, <code>File</code>, <code>Handling</code>. Find the output: <code>f = open(&quot;data.txt&quot;)</code>, <code>a = f.readline()</code>, <code>b = f.readline(2)</code>, <code>print(a.strip(), b, f.tell())</code>, <code>print(f.readlines())</code></li><li>(2 marks) What is the difference between an absolute path and a relative path? Give one example of each for a Windows computer.</li><li>(3 marks) Write a function <code>COUNT_ME()</code> that counts and displays how many times the words &quot;Me&quot; or &quot;My&quot; (exactly in this case) occur in the text file <code>STORY.TXT</code>.</li><li>(3 marks) Write a function that displays every word of <code>STORY.TXT</code> followed by the symbol <code>#</code>, keeping the original lines.</li><li>(3 marks) Write a function to count the lines of <code>STORY.TXT</code> that do not start with the letter <code>A</code>.</li><li>(4 marks, case-based) A company stores employee records <code>[eno, name, salary]</code> in a binary file <code>EMP.DAT</code>, one <code>dump()</code> per record. (a) Which module must be imported? (b) In which mode should the file be opened to add new records without losing old ones? (c) Write a function <code>high_salary()</code> that displays employees with salary above 50000. (d) Write the statement that moves the file pointer to the beginning of an open file <code>f</code>.</li><li>(5 marks) A binary file <code>BOOK.DAT</code> has records <code>[BookNo, Book_Name, Author, Price]</code>. (a) Write <code>CreateFile()</code> to input one record from the user and add it to the file. (b) Write <code>CountRec(Author)</code> that returns the number of books by the given author.</li></ol>
+<h3 id="answers">Answers</h3>
+<ol><li><code>rb+</code> (the file must already exist; contents are kept and the offset starts at the beginning).</li><li>A list of strings, each string being one line of the file including its <code>&#x27;\n&#x27;</code> (an empty list at end of file).</li><li><code>EOFError</code>.</li><li><code>&#x27;w&#x27;</code> creates a new file or <strong>erases</strong> an existing one and writes from the beginning; <code>&#x27;a&#x27;</code> creates a new file or <strong>keeps</strong> the existing contents and writes at the end. Example: if <code>log.txt</code> contains <code>Day 1</code>, then <code>open(&quot;log.txt&quot;, &quot;w&quot;).write(&quot;Day 2&quot;)</code> leaves only <code>Day 2</code>, while doing the same with <code>&quot;a&quot;</code> leaves <code>Day 1</code> followed by <code>Day 2</code>.</li><li>Output (tested): ``<code> Python Fi 9 [&#x27;le\n&#x27;, &#x27;Handling\n&#x27;] </code>`<code> </code>readline()<code> gives </code>&#x27;Python\n&#x27;<code> (7 characters, offset 7); </code>strip()<code> removes the newline. </code>readline(2)<code> gives </code>&#x27;Fi&#x27;<code>, offset 9. </code>readlines()` gives the rest of line 2 and line 3.</li><li>An absolute path gives the full location from the root/drive, independent of the current folder, e.g. <code>C:\School\CS\marks.txt</code>. A relative path gives the location relative to the current working directory, e.g. <code>data\marks.txt</code> (sub-folder <code>data</code>) or <code>..\marks.txt</code> (parent folder).</li><li> ``<code>python def COUNT_ME(): count = 0 with open(&quot;STORY.TXT&quot;) as f: for word in f.read().split(): if word.strip(&quot;.,&quot;) in (&quot;Me&quot;, &quot;My&quot;): count += 1 print(&quot;Count of Me/My:&quot;, count) </code>`<code> With </code>STORY.TXT<code> containing </code>My friend told me a story.<code> / </code>Me and my sister loved it.<code> / </code>All of us laughed.<code> / </code>My mother smiled at me<code>, the output is </code>Count of Me/My: 3` (lowercase &quot;me&quot; and &quot;my&quot; are not counted).</li><li> ``<code>python def hash_words(): with open(&quot;STORY.TXT&quot;) as f: for line in f: for w in line.split(): print(w, end=&quot;#&quot;) print() </code>`<code> Output for the same file: </code>`<code> My#friend#told#me#a#story.# Me#and#my#sister#loved#it.# All#of#us#laughed.# My#mother#smiled#at#me# </code>``</li><li> ``<code>python def not_A(): c = 0 with open(&quot;STORY.TXT&quot;) as f: for line in f: if not line.startswith(&quot;A&quot;): c += 1 print(&quot;Lines not starting with A:&quot;, c) </code>`<code> Output for the same file: </code>Lines not starting with A: 3`.</li><li>(a) <code>pickle</code>. (b) <code>&#x27;ab&#x27;</code> (append binary). (c) ``<code>python import pickle def high_salary(): with open(&quot;EMP.DAT&quot;, &quot;rb&quot;) as f: try: while True: eno, name, sal = pickle.load(f) if sal &gt; 50000: print(eno, name, sal) except EOFError: pass </code>`<code> With records </code>[1, &quot;Isha&quot;, 62000]<code>, </code>[2, &quot;Kabir&quot;, 41000]<code>, </code>[3, &quot;Lata&quot;, 75000]<code> the output is: </code>`<code> 1 Isha 62000 3 Lata 75000 </code>`<code> (d) </code>f.seek(0)`.</li><li> ```python import pickle</li></ol>
+<p>def CreateFile(): with open(&quot;BOOK.DAT&quot;, &quot;ab&quot;) as f: bno = int(input(&quot;Book No: &quot;)) bname = input(&quot;Book Name: &quot;) author = input(&quot;Author: &quot;) price = float(input(&quot;Price: &quot;)) pickle.dump([bno, bname, author, price], f)</p>
+<p>def CountRec(author): count = 0 with open(&quot;BOOK.DAT&quot;, &quot;rb&quot;) as f: try: while True: rec = pickle.load(f) if rec[2] == author: count += 1 except EOFError: pass return count ``<code> Tested by calling </code>CreateFile()<code> three times with </code>1 River Tales Anita Rao 150<code>, </code>2 Sky High Vikram Sen 300<code>, </code>3 Hill Songs Anita Rao 199<code>; then </code>CountRec(&quot;Anita Rao&quot;)<code> returned </code>2<code>. Mode </code>&#x27;ab&#x27;<code> is used in </code>CreateFile()` so that earlier books are not erased.</p>
+    </div></div>
+  </div>
+  <div class="wrap"><aside class="safe" role="note" aria-label="Important: please read"><p class="safe-h">🛡️ Please read before you study</p><ul><li><span aria-hidden="true">📘</span> For study only. These notes are prepared with the help of AI and checked, but they can still contain mistakes. Confirm important facts with your textbook, official sources and teachers. Always check the current CBSE syllabus for your session and follow your NCERT textbook and teachers.</li><li><span aria-hidden="true">🏛️</span> Aarambh is an independent, free library. It is not connected with or approved by CBSE, NCERT, UPSC, NTA, NMC, BCI, any university or any exam board.</li></ul><p class="safe-f">Found an error? <a class="lnk btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Computer%20Science%20%2F%20Chapter%204%20File%20Handling%20in%20Python%3A%20Text%20and%20Binary%20Files.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a> · Read the full <a href="../../../terms/">Terms of use and disclaimer</a>.</p></aside></div>
+  <div class="wrap ch-end">
+    <button class="btn ch-done" type="button" data-done data-key="c12-computer-science/file-handling-in-python" data-subj="c12-computer-science" data-title="File Handling in Python: Text and Binary Files" data-sub="Class 12 Computer Science">✓ Mark this chapter as done</button>
+    <p class="ch-report">Spotted an error in this chapter? <a class="lnk btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Computer%20Science%20%2F%20Chapter%204%20File%20Handling%20in%20Python%3A%20Text%20and%20Binary%20Files.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a> and it will be checked and fixed.</p>
+  </div>
+  <div class="wrap"><nav class="pn" aria-label="Chapters"><a class="pn-prev" href="../../../subjects/c12-computer-science/exception-handling-in-python/"><span>Chapter 3</span>Exception Handling in Python</a><a class="pn-next" href="../../../subjects/c12-computer-science/csv-files/"><span>Chapter 5</span>Working with CSV Files</a></nav></div>
+</article>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p class="foot-name">Aarambh</p>
+    <p>Notes for school, UPSC, law, MBBS and personality development. Free to read, download and share for study.</p>
+    <p class="foot-links"><a href="../../../about/">About</a><a href="../../../privacy/">Privacy policy</a><a href="../../../terms/">Terms and disclaimer</a><a href="../../../feedback/">Feedback</a></p>
+    <p class="foot-small">Aarambh is an independent study resource. It is not affiliated with the Union Public Service Commission (UPSC), any government body, or any university.</p>
+    <p class="foot-small">Notes are prepared for exam revision. Check figures, dates and sections against your standard textbooks and the current syllabus before relying on them. MBBS notes are for exam study, not medical advice.</p>
+  </div>
+</footer>
+<script src="../../../assets/site.js?v=da087dc71c" defer></script>
+<script src="../../../assets/quiz.js?v=da087dc71c" defer></script>
+<script src="../../../assets/anim.js?v=da087dc71c" defer></script>
+<script src="../../../assets/level.js?v=da087dc71c" defer></script>
+<script src="../../../assets/solve.js?v=da087dc71c" defer></script>
+<script src="../../../assets/progress.js?v=da087dc71c" defer></script>
+<script src="../../../assets/ticker.js?v=da087dc71c" defer></script>
+<script src="../../../assets/mindmap.js?v=da087dc71c" defer></script>
+<script src="../../../assets/scenes.js?v=da087dc71c" defer></script>
+
+</body>
+</html>

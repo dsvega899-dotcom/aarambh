@@ -1,0 +1,1113 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-palette="saffron">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://docs.google.com; frame-src 'none'; worker-src 'self'; manifest-src 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exception Handling in Python · Class 12 Computer Science · Aarambh</title>
+<meta name="description" content="Syntax errors versus exceptions, Python&#x27;s built-in exceptions, raising them with raise and assert, and handling them with try, except, else and finally.">
+<link rel="canonical" href="https://dsvega899-dotcom.github.io/aarambh/subjects/c12-computer-science/exception-handling-in-python/">
+<meta property="og:site_name" content="Aarambh">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Exception Handling in Python · Class 12 Computer Science">
+<meta property="og:description" content="Syntax errors versus exceptions, Python&#x27;s built-in exceptions, raising them with raise and assert, and handling them with try, except, else and finally.">
+<meta property="og:url" content="https://dsvega899-dotcom.github.io/aarambh/subjects/c12-computer-science/exception-handling-in-python/">
+<meta property="og:image" content="https://dsvega899-dotcom.github.io/aarambh/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aarambh: free UPSC and college notes">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://dsvega899-dotcom.github.io/aarambh/assets/og.png">
+<meta name="theme-color" content="#060a14">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../../assets/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Aarambh">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="../../../assets/site.css?v=da087dc71c">
+<script src="../../../assets/boot.js?v=da087dc71c"></script>
+</head>
+<body class="is-entry is-chapter" data-root="../../../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <a class="mark" href="../../../" title="Go to the Aarambh home page" aria-label="Aarambh home"><span class="mark-glyph" aria-hidden="true">आ</span><span class="mark-name">Aarambh</span></a>
+  <nav class="topnav" aria-label="Main">
+    <button type="button" class="lvl-chip" data-open-level aria-label="Change what you are studying"><span data-lvl-label>📚 Choose level</span> ▾</button>
+    <a href="../../../departments/" data-nav="departments">Departments</a>
+    <a href="../../../boards/" data-nav="boards">🎯 Boards</a>
+    <a href="../../../pyq/" data-nav="pyq">PYQs</a>
+    <a href="../../../my-study/" data-nav="mystudy">📌 My study</a>
+    <a href="../../../search/?kind=question" data-nav="questions">Questions</a>
+    <a href="../../../quiz/" data-nav="quiz">Quiz</a>
+    <a href="../../../search/" data-nav="search">Search</a>
+    <a href="../../../feedback/" data-nav="feedback">Feedback</a>
+    <a href="../../../notices/" data-nav="notices" class="bell" aria-label="Notifications"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="bell-n" data-bell hidden></span></a>
+    <button class="install-btn" type="button" data-install hidden>Install app</button>
+  </nav>
+</header>
+<div class="ticker" data-ticker role="region" aria-label="Today's news and updates"><span class="tk-badge"><i></i>TODAY</span><div class="tk-view"><div class="tk-track" data-tk-track><a class="tk-item tk-soon" data-until="2027-01-01" href="../../../subjects/c12-informatics-practices/"><span class="tk-ico">🔜</span>Up next: Class 12 Informatics Practices · complete chapter-wise notes coming soon</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-01" href="../../../subjects/c12-maths/"><span class="tk-ico">🆕</span>Complete: Class 12 Mathematics · all 13 chapters live</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-01" href="../../../subjects/c12-biology/"><span class="tk-ico">🆕</span>Complete: Class 12 Biology · all 13 chapters live</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-04" href="../../../subjects/c12-computer-science/"><span class="tk-ico">🆕</span>New: Class 12 Computer Science complete · 11 chapters, every NCERT exercise solved, tested Python and SQL, 25 diagrams, video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-04" href="../../../subjects/c12-applied-mathematics/"><span class="tk-ico">🆕</span>New: Class 12 Applied Mathematics complete · 11 chapters, every syllabus topic with solved exercises, 27 diagrams, video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-03" href="../../../subjects/c12-business-studies/"><span class="tk-ico">🆕</span>New: Class 12 Business Studies complete · 12 chapters, every NCERT exercise solved, 32 diagrams, video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-03" href="../../../subjects/c12-accountancy/"><span class="tk-ico">🆕</span>New: Class 12 Accountancy complete · 10 chapters, every NCERT exercise solved, video solutions + board practice paper</a><span class="tk-sep">◆</span><a class="tk-item tk-new" data-until="2027-01-03" href="../../../school/"><span class="tk-ico">🆕</span>New: Class 12 Biology and Mathematics complete · every NCERT exercise solved, 130 diagrams, video solutions + board practice papers</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-07" href="https://consortiumofnlus.ac.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CLAT 2027: UG counselling is on hold by Delhi High Court order · next hearing on 7 January · follow updates on the Consortium site</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-14" href="https://upsc.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>UPSC Civil Services 2027 notification on 13 January 2027 · Prelims on 23 May 2027</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-21" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE boards from 16 Feb 2027 · Class 10: Maths 17 Feb, Science 22 Feb, Social Science 8 Mar · Class 12: Physics 16 Feb, Chemistry 27 Feb, Maths 9 Mar</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-10" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE Class 10 and 12 practical exams start 1 January 2027 in regular schools · check your date with your school</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-20" href="https://jeemain.nta.nic.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>JEE Main 2027 Session 1 on 20–24 and 28 January · exam city slip due on 30 December on the NTA JEE Main site</a><span class="tk-sep">◆</span><a class="tk-item tk-news" data-until="2027-01-28" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer"><span class="tk-ico">📢</span>CBSE Class 9 and 11 registration is open · schools register students by 1 February 2027 (fee ₹320) · check your details with your school</a><span class="tk-sep">◆</span><span class="tk-item tk-soon" data-until="2027-03-31"><span class="tk-ico">🔜</span>हिंदी संस्करण जल्द आ रहा है · Hindi version coming soon for School and UPSC</span><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-03-31" href="../../../departments/"><span class="tk-ico">🔜</span>New subjects with full chapters come every few hours on weekdays</a><span class="tk-sep">◆</span><a class="tk-item tk-soon" data-until="2027-01-31" href="../../../departments/"><span class="tk-ico">🔜</span>Coming: Class 12 by mid-Jan · Class 10 by end-Jan · Class 9 and 11 by mid-Feb · UPSC by mid-March · Law and MBBS by end-April</a><span class="tk-sep">◆</span></div></div><button type="button" class="tk-x" data-tk-x aria-label="Hide the news strip for today">✕</button></div>
+<main id="main">
+<article class="entry entry--note chapter" style="--c:#1971c2">
+  <div class="wrap entry-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a><span>/</span><a href="../../../subjects/c12-computer-science/">Class 12 Computer Science</a><span>/</span><span>Chapter 3</span></nav>
+    <p class="eyebrow"><span class="kind">Chapter 3 of 11</span> · Class 12 · CBSE</p>
+    <h1>Exception Handling in Python</h1>
+    <p class="entry-meta"><span class="rt">55 min read</span> · Notes, diagrams and practice questions</p>
+    <div class="entry-actions">
+      <button class="btn" type="button" data-print>⬇ Download this chapter (PDF)</button>
+      <a class="btn btn--quiet" href="../../../subjects/c12-computer-science/all/">⬇ Whole subject (PDF)</a>
+      <button class="btn btn--quiet" type="button" data-save data-key="c12-computer-science/exception-handling-in-python" data-title="Exception Handling in Python" data-sub="Class 12 Computer Science">☆ Save</button>
+      <button class="btn btn--quiet" type="button" data-share>Copy link</button>
+      <a class="btn btn--quiet btn--wa" href="https://wa.me/?text=Exception%20Handling%20in%20Python%20%28Class%2012%20Computer%20Science%29%3A%20free%20notes%20on%20Aarambh%20https%3A%2F%2Fdsvega899-dotcom.github.io%2Faarambh%2Fsubjects%2Fc12-computer-science%2Fexception-handling-in-python%2F" target="_blank" rel="noopener noreferrer">🟢 Share on WhatsApp</a>
+      <a class="btn btn--quiet btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Computer%20Science%20%2F%20Chapter%203%20Exception%20Handling%20in%20Python.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a>
+    </div>
+  </div>
+  <div class="wrap entry-grid">
+    <nav class="toc" aria-label="In this chapter"><p>In this chapter</p><ol><li class="toc-2"><a href="#chapter-coverage">Chapter coverage</a></li><li class="toc-2"><a href="#1-1-introduction">1.1 Introduction</a></li><li class="toc-2"><a href="#1-2-syntax-errors">1.2 Syntax Errors</a></li><li class="toc-2"><a href="#1-3-exceptions">1.3 Exceptions</a></li><li class="toc-2"><a href="#1-4-built-in-exceptions">1.4 Built-in Exceptions</a></li><li class="toc-2"><a href="#1-5-raising-exceptions">1.5 Raising Exceptions</a></li><li class="toc-2"><a href="#1-6-handling-exceptions">1.6 Handling Exceptions</a></li><li class="toc-2"><a href="#1-7-finally-clause">1.7 Finally Clause</a></li><li class="toc-2"><a href="#the-try-except-finally-statement-in-full-cbse-syllabus-addition">The try-except-finally statement in full (CBSE syllabus addition)</a></li><li class="toc-2"><a href="#key-terms">Key terms</a></li><li class="toc-2"><a href="#summary-key-points-to-remember">Summary / Key points to remember</a></li><li class="toc-2"><a href="#common-mistakes-in-the-exam">Common mistakes in the exam</a></li><li class="toc-2"><a href="#ncert-exercise-solutions">NCERT exercise solutions</a></li><li class="toc-2"><a href="#think-deeper-short-and-long-answers">Think deeper: short and long answers</a></li><li class="toc-2"><a href="#practice-questions">Practice questions</a></li></ol></nav>
+    <div class="sheet"><div class="prose">
+<h2 id="chapter-coverage">Chapter coverage</h2>
+<ul><li>✅ 1.1 Introduction · three kinds of errors (syntax, runtime, logical)</li><li>✅ 1.2 Syntax Errors · shell mode and script mode, how Python reports them</li><li>✅ 1.3 Exceptions · runtime errors, the exception object, why a program stops</li><li>✅ 1.4 Built-in Exceptions · all 12 exceptions in NCERT Table 1.1, each with a real example and traceback, how to read a traceback</li><li>✅ 1.5 Raising Exceptions · 1.5.1 the raise statement · 1.5.2 the assert statement (Program 1-1)</li><li>✅ 1.6 Handling Exceptions · 1.6.1 need · 1.6.2 process (exception object, throwing, call stack, catching) · 1.6.3 catching exceptions with try...except, multiple except clauses, except without an exception name (Programs 1-2 to 1-4) · 1.6.4 try...except...else (Program 1-5)</li><li>✅ 1.7 Finally Clause · Program 1-6 · 1.7.1 recovering and continuing with finally (Program 1-7)</li><li>✅ CBSE syllabus addition · the complete try-except-finally statement: rules, order, four flow cases, <code>except ... as</code>, tuples of exceptions, finally with files and with return</li><li>✅ NCERT exercise solutions (all 9 questions)</li></ul>
+<blockquote><p><strong>CBSE 2026-27:</strong> This chapter belongs to Unit 1, Computational Thinking and Programming-2 (40 marks). The syllabus lists &quot;Exception Handling: Introduction, handling exceptions using try-except-finally blocks&quot;. Expect 1-mark questions on the name of an exception or the block that always runs, 2–3 mark questions on the difference between a syntax error and an exception or on finding the output of a try...except...finally program, and exception handling inside longer file-handling programs (for example, catching <code>EOFError</code> while reading a binary file with pickle).</p></blockquote>
+<h2 id="1-1-introduction">1.1 Introduction</h2>
+<p>Even a carefully written program can go wrong. When it does, the cause is almost always one of three kinds of error.</p>
+<div class="table"><table><thead><tr><th>Kind of error</th><th>When it is found</th><th>Example</th><th>What happens</th></tr></thead><tbody><tr><td>Syntax error</td><td>Before the program starts running (while Python reads the code)</td><td><code>if marks &gt; 33 print(&quot;Pass&quot;)</code> (colon missing)</td><td>Python refuses to run the program at all</td></tr><tr><td>Runtime error (exception)</td><td>While the program is running</td><td><code>50 / 0</code>, <code>int(&quot;abc&quot;)</code>, opening a file that does not exist</td><td>The program stops at that line unless the error is handled</td></tr><tr><td>Logical error</td><td>Never reported by Python; found by testing</td><td><code>avg = a + b / 2</code> instead of <code>(a + b) / 2</code></td><td>The program runs but gives a wrong answer</td></tr></tbody></table></div>
+<p>A logical error is the hardest to find, because Python sees nothing wrong. For marks 40 and 60, <code>40 + 60 / 2</code> gives <code>70.0</code> instead of the correct average <code>50.0</code>. Only careful testing with known answers reveals it.</p>
+<p>This chapter is about the first two kinds. Python has a uniform way of dealing with them: whenever something goes wrong, it creates an <strong>exception</strong>. Python raises exceptions automatically, the programmer can raise them on purpose, and, most importantly, the programmer can write code that <strong>handles</strong> an exception so that the program does not crash. That last idea, exception handling, is what keeps real software (a banking app, a railway reservation site, an exam portal) running even when a user types something unexpected.</p>
+<h2 id="1-2-syntax-errors">1.2 Syntax Errors</h2>
+<p>A <strong>syntax error</strong> happens when a statement breaks the grammar rules of Python: a missing colon, a bracket that is never closed, a misspelt keyword, wrong indentation. Syntax errors are also called <strong>parsing errors</strong>, because they are detected while Python is parsing (reading and analysing) the code, before a single statement is executed.</p>
+<p>When Python meets a syntax error, it shows the name of the error, the line number and a small marker (<code>^</code>) pointing near the place where it got confused. The programmer must correct the code and run it again; a program with a syntax error never runs.</p>
+<h3 id="syntax-error-in-shell-interactive-mode">Syntax error in shell (interactive) mode</h3>
+<p>In the Python shell, each statement is checked as soon as you press Enter. Here a bracket is left open and the next line is not a valid continuation:</p>
+<pre><code>&gt;&gt;&gt; print(&quot;Hello&quot;
+... if marks &gt; 33 print(&quot;Pass&quot;)
+  File &quot;&lt;stdin&gt;&quot;, line 1
+    print(&quot;Hello&quot;
+          ^^^^^^^
+SyntaxError: expected &#x27;else&#x27; after &#x27;if&#x27; expression</code></pre>
+<p>Notice that the message is not perfectly &quot;about&quot; the real mistake: Python tried to read the second line as part of the first one, because the <code>(</code> was still open. The lesson: look at the line shown, <strong>and the line just before it</strong>.</p>
+<h3 id="syntax-error-in-script-mode">Syntax error in script mode</h3>
+<p>In script mode (a <code>.py</code> file run from IDLE or the terminal), the whole file is checked first. If any line has a syntax error, <strong>no line runs</strong>, not even the correct ones above it. IDLE shows the message in a small dialog box and highlights the place in red; the terminal prints it as text.</p>
+<pre><code># syn1.py
+print(&quot;Welcome to the exam portal&quot;)
+print(&quot;Hello&quot;</code></pre>
+<p>Output when the file is run:</p>
+<pre><code>  File &quot;syn1.py&quot;, line 2
+    print(&quot;Hello&quot;
+         ^
+SyntaxError: &#x27;(&#x27; was never closed</code></pre>
+<p>&quot;Welcome to the exam portal&quot; is never printed, which proves that the error was caught before execution began.</p>
+<p>A second file with a missing colon:</p>
+<pre><code># syn2.py
+marks = 45
+if marks &gt; 33 print(&quot;Pass&quot;)</code></pre>
+<pre><code>  File &quot;syn2.py&quot;, line 2
+    if marks &gt; 33 print(&quot;Pass&quot;)
+                  ^^^^^
+SyntaxError: invalid syntax</code></pre>
+<p>(In every script output in these notes, Python actually prints the full path of your file, such as <code>C:\Users\...\syn2.py</code>. Only the file name is shown here to save space.)</p>
+<h3 id="common-syntax-errors-in-board-programs">Common syntax errors in board programs</h3>
+<ul><li>Missing <code>:</code> after <code>if</code>, <code>elif</code>, <code>else</code>, <code>for</code>, <code>while</code>, <code>def</code>, <code>try</code>, <code>except</code>, <code>finally</code>.</li><li>Unclosed brackets or quotes.</li><li>Using <code>=</code> instead of <code>==</code> in a condition (<code>if x = 5:</code>).</li><li>Using a keyword as a variable name (<code>class = 12</code>).</li><li>Wrong indentation (this gives <code>IndentationError</code>, which is a special kind of <code>SyntaxError</code>).</li></ul>
+<h2 id="1-3-exceptions">1.3 Exceptions</h2>
+<p>A program can be perfectly correct in grammar and still fail while running. Dividing by zero, converting the text <code>&quot;abc&quot;</code> into an integer, opening a file that is not on the disk, using an index that is past the end of a list: none of these can be noticed while the code is being read, because they depend on the data at run time. Such run-time errors are called <strong>exceptions</strong>.</p>
+<p>In Python, an <strong>exception is an object</strong> that represents an error. When something goes wrong at run time, Python:</p>
+<ol><li>stops the normal execution at the faulty statement,</li><li>creates an exception object that stores the type of error (for example <code>ZeroDivisionError</code>), a message and the location (file name and line number),</li><li>looks for code that can handle this exception (Section 1.6),</li><li>if no such code exists, prints a <strong>traceback</strong> and terminates the program.</li></ol>
+<p>Because the error is now an object with a type, the programmer can decide in advance: &quot;if a <code>ValueError</code> happens here, do this; if a <code>ZeroDivisionError</code> happens, do that&quot;. This is the heart of exception handling.</p>
+<p><strong>Is a syntax error an exception?</strong> Yes. When Python finds a syntax error it too raises an exception object of class <code>SyntaxError</code>. So every syntax error is an exception, but most exceptions (division by zero, wrong index, missing file) are not syntax errors; they happen in code that is grammatically correct. A syntax error, however, cannot be handled by a <code>try</code> block in the same program, because the program never starts running.</p>
+<p>An exception that is not handled is said to be <strong>unhandled</strong> or <strong>uncaught</strong>, and it ends the program abnormally. The programmer&#x27;s job is to anticipate likely exceptions and handle them, so that the user sees a helpful message instead of a crash.</p>
+<h2 id="1-4-built-in-exceptions">1.4 Built-in Exceptions</h2>
+<p>Python comes with a large set of ready-made exception classes for errors that occur commonly. These are called <strong>built-in exceptions</strong>. When one of these situations arises, Python automatically raises the matching exception and shows its name together with a message. Programmers can also define their own exceptions (user-defined exceptions), but the built-in ones cover almost every situation at school level.</p>
+<p>NCERT Table 1.1 lists twelve of them:</p>
+<div class="table"><table><thead><tr><th>S.No</th><th>Built-in exception</th><th>Raised when</th></tr></thead><tbody><tr><td>1</td><td><code>SyntaxError</code></td><td>The code breaks the grammar (syntax) of Python</td></tr><tr><td>2</td><td><code>ValueError</code></td><td>A function receives an argument of the right type but an unacceptable value, e.g. <code>int(&quot;abc&quot;)</code>, <code>math.sqrt(-4)</code></td></tr><tr><td>3</td><td><code>IOError</code></td><td>An input/output operation fails, e.g. a file to be opened cannot be found (in Python 3 <code>IOError</code> is another name for <code>OSError</code>; a missing file actually shows <code>FileNotFoundError</code>, a sub-type of it)</td></tr><tr><td>4</td><td><code>KeyboardInterrupt</code></td><td>The user interrupts the running program, usually by pressing Ctrl+C</td></tr><tr><td>5</td><td><code>ImportError</code></td><td>An <code>import</code> fails: the module cannot be found (shown as <code>ModuleNotFoundError</code>, a sub-type) or a name cannot be imported from it</td></tr><tr><td>6</td><td><code>EOFError</code></td><td><code>input()</code> reaches the end of the input (end-of-file) without reading any data</td></tr><tr><td>7</td><td><code>ZeroDivisionError</code></td><td>The second operand of <code>/</code>, <code>//</code> or <code>%</code> is zero</td></tr><tr><td>8</td><td><code>IndexError</code></td><td>A sequence index is out of range</td></tr><tr><td>9</td><td><code>NameError</code></td><td>A local or global name (variable, function) is used before it is defined</td></tr><tr><td>10</td><td><code>IndentationError</code></td><td>The indentation of a statement is wrong (a sub-type of <code>SyntaxError</code>)</td></tr><tr><td>11</td><td><code>TypeError</code></td><td>An operation or function is applied to a value of the wrong type, or a function gets the wrong number of arguments</td></tr><tr><td>12</td><td><code>OverflowError</code></td><td>The result of a numeric calculation is too large to be represented</td></tr></tbody></table></div>
+<h3 id="how-to-read-a-traceback">How to read a traceback</h3>
+<p>When an exception is not handled, Python prints a <strong>traceback</strong>. Take this one:</p>
+<pre><code>Traceback (most recent call last):
+  File &quot;&lt;stdin&gt;&quot;, line 1, in &lt;module&gt;
+    10/0
+    ~~^~
+ZeroDivisionError: division by zero</code></pre>
+<ul><li><code>Traceback (most recent call last):</code> means the list of calls that follows ends with the call that failed.</li><li><code>File &quot;&lt;stdin&gt;&quot;, line 1, in &lt;module&gt;</code> gives the file (<code>&lt;stdin&gt;</code> means typed in the shell), the line number and the function in which the error happened (<code>&lt;module&gt;</code> means the main program, not inside any function).</li><li>The next line repeats the faulty statement; the <code>~</code> and <code>^</code> marks underline the part that failed (Python 3.11 and later).</li><li>The <strong>last line</strong> is the most important: the exception&#x27;s name, a colon, and a message.</li></ul>
+<p>All the shell examples below were produced with Python 3.13. Older versions print the same exception name and almost the same message, but may not show the <code>~~^~</code> markers or the &quot;Did you mean&quot; hint.</p>
+<h3 id="syntaxerror">SyntaxError</h3>
+<p>Already seen in Section 1.2. One more point: <code>SyntaxError</code> is the only exception in the table that is raised before the program runs.</p>
+<h3 id="valueerror">ValueError</h3>
+<p>The type of the argument is right (a string is a perfectly good argument for <code>int()</code>), but its value cannot be used.</p>
+<pre><code>&gt;&gt;&gt; int(&quot;abc&quot;)
+Traceback (most recent call last):
+  File &quot;&lt;stdin&gt;&quot;, line 1, in &lt;module&gt;
+    int(&quot;abc&quot;)
+    ~~~^^^^^^^
+ValueError: invalid literal for int() with base 10: &#x27;abc&#x27;</code></pre>
+<p>This is the exception you will meet most often, because <code>int(input(...))</code> raises it whenever the user types something that is not a whole number (<code>&quot;12.5&quot;</code>, <code>&quot;twelve&quot;</code>, an empty line).</p>
+<h3 id="ioerror">IOError</h3>
+<p>Opening a file in read mode when it does not exist is the classic input/output failure.</p>
+<pre><code>&gt;&gt;&gt; open(&quot;marks.txt&quot;)
+Traceback (most recent call last):
+  File &quot;&lt;stdin&gt;&quot;, line 1, in &lt;module&gt;
+    open(&quot;marks.txt&quot;)
+    ~~~~^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: &#x27;marks.txt&#x27;
+&gt;&gt;&gt; IOError is OSError
+True</code></pre>
+<p>In Python 3, <code>IOError</code> and <code>OSError</code> are the same class, and <code>FileNotFoundError</code> is one of its sub-types. So <code>except IOError:</code> (as written in NCERT) still catches a missing file, as this tested program shows:</p>
+<pre><code>try:
+    f = open(&quot;marks.txt&quot;, &quot;r&quot;)
+except IOError:
+    print(&quot;Could not open marks.txt - check the file name&quot;)</code></pre>
+<p>Output:</p>
+<pre><code>Could not open marks.txt - check the file name</code></pre>
+<h3 id="keyboardinterrupt">KeyboardInterrupt</h3>
+<p>Raised when the user presses the interrupt key (Ctrl+C) while the program is running, for example to stop an endless loop:</p>
+<pre><code># kbd.py
+count = 0
+while True:
+    count = count + 1</code></pre>
+<p>Output after pressing Ctrl+C:</p>
+<pre><code>^CTraceback (most recent call last):
+  File &quot;kbd.py&quot;, line 2, in &lt;module&gt;
+    while True:
+          ^^^^
+KeyboardInterrupt</code></pre>
+<p>The same happens if Ctrl+C is pressed while <code>input()</code> is waiting for the user. <code>KeyboardInterrupt</code> has no message. Interestingly it is not a sub-class of <code>Exception</code> (<code>issubclass(KeyboardInterrupt, Exception)</code> gives <code>False</code>), so <code>except Exception:</code> does not catch it, but a bare <code>except:</code> does.</p>
+<h3 id="importerror">ImportError</h3>
+<p>Raised when an <code>import</code> statement fails.</p>
+<pre><code>&gt;&gt;&gt; from math import squareroot
+Traceback (most recent call last):
+  File &quot;&lt;stdin&gt;&quot;, line 1, in &lt;module&gt;
+    from math import squareroot
+ImportError: cannot import name &#x27;squareroot&#x27; from &#x27;math&#x27; (unknown location)
+&gt;&gt;&gt; import maths
+Traceback (most recent call last):
+  File &quot;&lt;stdin&gt;&quot;, line 1, in &lt;module&gt;
+    import maths
+ModuleNotFoundError: No module named &#x27;maths&#x27;</code></pre>
+<p><code>ModuleNotFoundError</code> (a misspelt or uninstalled module) is a sub-type of <code>ImportError</code>, so <code>except ImportError:</code> catches both.</p>
+<h3 id="eoferror">EOFError</h3>
+<p><code>input()</code> reads one line. If the input stream ends before any line arrives (the user presses Ctrl+D on Linux/macOS or Ctrl+Z then Enter on Windows, or a program&#x27;s input is redirected from an empty file), <code>input()</code> raises <code>EOFError</code>.</p>
+<pre><code># eof1.py
+name = input(&quot;Enter your name: &quot;)
+print(&quot;Hello&quot;, name)</code></pre>
+<p>Run with empty input:</p>
+<pre><code>Enter your name: Traceback (most recent call last):
+  File &quot;eof1.py&quot;, line 1, in &lt;module&gt;
+    name = input(&quot;Enter your name: &quot;)
+EOFError: EOF when reading a line</code></pre>
+<p>The same name is used by <code>pickle.load()</code> when it reaches the end of a binary file. That is why CBSE binary-file programs read records in a loop inside <code>try ... except EOFError:</code> (you will use this in the File Handling chapter).</p>
+<h3 id="zerodivisionerror">ZeroDivisionError</h3>
+<pre><code>&gt;&gt;&gt; 10/0
+Traceback (most recent call last):
+  File &quot;&lt;stdin&gt;&quot;, line 1, in &lt;module&gt;
+    10/0
+    ~~^~
+ZeroDivisionError: division by zero</code></pre>
+<p><code>10 // 0</code> and <code>10 % 0</code> raise the same exception (with the messages <code>integer division or modulo by zero</code> and <code>integer modulo by zero</code> in Python 3.13).</p>
+<h3 id="indexerror">IndexError</h3>
+<pre><code>&gt;&gt;&gt; marks = [40, 50, 60]
+&gt;&gt;&gt; marks[3]
+Traceback (most recent call last):
+  File &quot;&lt;stdin&gt;&quot;, line 1, in &lt;module&gt;
+    marks[3]
+    ~~~~~^^^
+IndexError: list index out of range</code></pre>
+<p>The list has three elements, so the valid indices are 0, 1, 2 (and -1, -2, -3). Index 3 is out of range. Strings and tuples raise the same exception (<code>string index out of range</code>, <code>tuple index out of range</code>). Note that <code>pop()</code> on an empty list also raises <code>IndexError</code> (<code>pop from empty list</code>); this matters in the Stack chapter.</p>
+<h3 id="nameerror">NameError</h3>
+<pre><code>&gt;&gt;&gt; print(var + 40)
+Traceback (most recent call last):
+  File &quot;&lt;stdin&gt;&quot;, line 1, in &lt;module&gt;
+    print(var + 40)
+          ^^^
+NameError: name &#x27;var&#x27; is not defined. Did you mean: &#x27;vars&#x27;?</code></pre>
+<p><code>var</code> was never assigned a value. Typing mistakes in variable names (<code>Total</code> vs <code>total</code>) are the usual cause. The &quot;Did you mean&quot; hint is added by newer Python versions.</p>
+<h3 id="indentationerror">IndentationError</h3>
+<p>Python uses indentation to mark blocks. Three common messages, each produced by a small file:</p>
+<pre><code># ind1.py : body of if not indented
+marks = 45
+if marks &gt; 33:
+print(&quot;Pass&quot;)</code></pre>
+<pre><code>  File &quot;ind1.py&quot;, line 3
+    print(&quot;Pass&quot;)
+    ^^^^^
+IndentationError: expected an indented block after &#x27;if&#x27; statement on line 2</code></pre>
+<pre><code># ind2.py : indentation where no block starts
+marks = 45
+print(&quot;Marks:&quot;, marks)
+    print(&quot;Checked&quot;)</code></pre>
+<pre><code>  File &quot;ind2.py&quot;, line 3
+    print(&quot;Checked&quot;)
+IndentationError: unexpected indent</code></pre>
+<pre><code># ind3.py : the line goes back to a level that never existed
+total = 0
+for i in range(3):
+    total = total + i
+  print(total)</code></pre>
+<pre><code>  File &quot;ind3.py&quot;, line 4
+    print(total)
+                ^
+IndentationError: unindent does not match any outer indentation level</code></pre>
+<p><code>issubclass(IndentationError, SyntaxError)</code> is <code>True</code>: an indentation error is a particular kind of syntax error, so it too is detected before the program runs.</p>
+<h3 id="typeerror">TypeError</h3>
+<pre><code>&gt;&gt;&gt; 10 + &#x27;5&#x27;
+Traceback (most recent call last):
+  File &quot;&lt;stdin&gt;&quot;, line 1, in &lt;module&gt;
+    10 + &#x27;5&#x27;
+    ~~~^~~~~
+TypeError: unsupported operand type(s) for +: &#x27;int&#x27; and &#x27;str&#x27;</code></pre>
+<p>An integer cannot be added to a string. Calling a function with the wrong number of arguments also raises <code>TypeError</code> (for example <code>math.sqrt(16, 2)</code> gives <code>TypeError: math.sqrt() takes exactly one argument (2 given)</code>).</p>
+<p><strong>ValueError or TypeError?</strong> Ask: &quot;Is it the wrong kind of thing, or the right kind with a bad value?&quot; <code>int([1, 2])</code> is the wrong kind (a list) → <code>TypeError</code>. <code>int(&quot;abc&quot;)</code> is the right kind (a string) with a bad value → <code>ValueError</code>.</p>
+<h3 id="overflowerror">OverflowError</h3>
+<p>Python integers can grow as large as memory allows, so integer arithmetic does not overflow. Floating-point numbers have a limit (about 1.8 × 10³⁰⁸), and exceeding it in some operations raises <code>OverflowError</code>:</p>
+<pre><code>&gt;&gt;&gt; import math
+&gt;&gt;&gt; math.exp(1000)
+Traceback (most recent call last):
+  File &quot;&lt;stdin&gt;&quot;, line 1, in &lt;module&gt;
+    math.exp(1000)
+    ~~~~~~~~^^^^^^
+OverflowError: math range error
+&gt;&gt;&gt; 2.0 ** 10000
+Traceback (most recent call last):
+  File &quot;&lt;stdin&gt;&quot;, line 1, in &lt;module&gt;
+    2.0 ** 10000
+    ~~~~^^~~~~~~
+OverflowError: (34, &#x27;Numerical result out of range&#x27;)</code></pre>
+<h3 id="a-few-more-built-in-exceptions-you-will-meet-beyond-ncert-table-1-1">A few more built-in exceptions you will meet (beyond NCERT Table 1.1)</h3>
+<pre><code>&gt;&gt;&gt; student = {&quot;name&quot;: &quot;Riya&quot;, &quot;marks&quot;: 91}
+&gt;&gt;&gt; student[&quot;grade&quot;]
+Traceback (most recent call last):
+  File &quot;&lt;stdin&gt;&quot;, line 1, in &lt;module&gt;
+    student[&quot;grade&quot;]
+    ~~~~~~~^^^^^^^^^
+KeyError: &#x27;grade&#x27;
+&gt;&gt;&gt; &quot;cbse&quot;.push(&quot;x&quot;)
+Traceback (most recent call last):
+  File &quot;&lt;stdin&gt;&quot;, line 1, in &lt;module&gt;
+    &quot;cbse&quot;.push(&quot;x&quot;)
+    ^^^^^^^^^^^
+AttributeError: &#x27;str&#x27; object has no attribute &#x27;push&#x27;</code></pre>
+<div class="table"><table><thead><tr><th>Exception</th><th>Raised when</th></tr></thead><tbody><tr><td><code>KeyError</code></td><td>A dictionary key that does not exist is looked up with <code>d[key]</code></td></tr><tr><td><code>AttributeError</code></td><td>A method or attribute that the object does not have is used</td></tr><tr><td><code>AssertionError</code></td><td>The condition in an <code>assert</code> statement is false (Section 1.5.2)</td></tr><tr><td><code>FileNotFoundError</code></td><td>A file opened for reading does not exist (sub-type of <code>OSError</code>/<code>IOError</code>)</td></tr><tr><td><code>ModuleNotFoundError</code></td><td>The module named in <code>import</code> cannot be found (sub-type of <code>ImportError</code>)</td></tr></tbody></table></div>
+<h3 id="exceptions-form-a-family">Exceptions form a family</h3>
+<p>Exception classes are arranged in a hierarchy. A handler for a parent class also catches its children. The relationships useful at this level (all checked with <code>issubclass()</code> in Python 3.13):</p>
+<div class="table"><table><thead><tr><th>Child</th><th>Parent</th></tr></thead><tbody><tr><td><code>IndentationError</code></td><td><code>SyntaxError</code></td></tr><tr><td><code>ZeroDivisionError</code>, <code>OverflowError</code></td><td><code>ArithmeticError</code></td></tr><tr><td><code>FileNotFoundError</code></td><td><code>OSError</code> (same as <code>IOError</code>)</td></tr><tr><td><code>ModuleNotFoundError</code></td><td><code>ImportError</code></td></tr><tr><td>almost all of the above</td><td><code>Exception</code></td></tr><tr><td><code>KeyboardInterrupt</code>, <code>Exception</code></td><td><code>BaseException</code></td></tr></tbody></table></div>
+<h2 id="1-5-raising-exceptions">1.5 Raising Exceptions</h2>
+<p>So far Python raised the exceptions on its own. A program can also raise an exception deliberately when it detects a situation that should not be allowed, even if Python itself sees nothing wrong (a negative age, marks above 100, an empty name). Raising an exception is also called <strong>throwing</strong> an exception. Once an exception is raised, the normal flow stops at that point and control jumps to the exception handler, if there is one. Python gives two statements for this: <code>raise</code> and <code>assert</code>.</p>
+<h3 id="1-5-1-the-raise-statement">1.5.1 The raise Statement</h3>
+<p>Syntax:</p>
+<pre><code>raise exception-name[(optional argument)]</code></pre>
+<p>The exception name is a built-in (or user-defined) exception class. The optional argument is usually a string message, which is shown when the exception is displayed.</p>
+<p>Raising the general <code>Exception</code> class with a custom message in the shell:</p>
+<pre><code>&gt;&gt;&gt; raise Exception(&quot;OOPS : An Exception has occurred&quot;)
+Traceback (most recent call last):
+  File &quot;&lt;stdin&gt;&quot;, line 1, in &lt;module&gt;
+    raise Exception(&quot;OOPS : An Exception has occurred&quot;)
+Exception: OOPS : An Exception has occurred</code></pre>
+<p>Raising a built-in exception from a program when a position is beyond the end of a list:</p>
+<pre><code># raise1.py : raising a built-in exception on purpose
+scores = [40, 50, 60, 70]
+position = 10
+if position &gt; len(scores):
+    raise IndexError(&quot;position is beyond the end of the list&quot;)
+print(&quot;NO EXECUTION&quot;)     # never reached when the exception is raised</code></pre>
+<p>Output:</p>
+<pre><code>Traceback (most recent call last):
+  File &quot;raise1.py&quot;, line 5, in &lt;module&gt;
+    raise IndexError(&quot;position is beyond the end of the list&quot;)
+IndexError: position is beyond the end of the list</code></pre>
+<p>&quot;NO EXECUTION&quot; is not printed: the statement after <code>raise</code> is skipped because the program stops (no handler exists). If you write just <code>raise IndexError</code> without brackets, the last line is only <code>IndexError</code> with no message.</p>
+<p>A practical use: refusing invalid data that Python itself would happily accept.</p>
+<pre><code># raise2.py : reject an invalid age
+age = int(input(&quot;Enter age of the student: &quot;))
+if age &lt; 0:
+    raise ValueError(&quot;age cannot be negative&quot;)
+print(&quot;Age accepted:&quot;, age)</code></pre>
+<p>Two sample runs:</p>
+<pre><code>Enter age of the student: 15
+Age accepted: 15</code></pre>
+<pre><code>Enter age of the student: -4
+Traceback (most recent call last):
+  File &quot;raise2.py&quot;, line 4, in &lt;module&gt;
+    raise ValueError(&quot;age cannot be negative&quot;)
+ValueError: age cannot be negative</code></pre>
+<p>Points to remember about <code>raise</code>:</p>
+<ul><li>The exception named must be an exception class (or object); <code>raise &quot;error&quot;</code> with a plain string is itself a <code>TypeError</code>.</li><li>The message should explain the problem to the user.</li><li>A raised exception can be handled by <code>try...except</code> exactly like one raised by Python (see Exercise Q3).</li></ul>
+<h3 id="1-5-2-the-assert-statement">1.5.2 The assert Statement</h3>
+<p>An <strong>assertion</strong> is a check that the programmer expects to be true at a certain point in the program. If it is true, nothing happens and execution continues. If it is false, Python raises <code>AssertionError</code>. Assertions are typically placed at the start of a function to check that its inputs are valid, or after a calculation to check that the result makes sense.</p>
+<p>Syntax:</p>
+<pre><code>assert Expression[, arguments]</code></pre>
+<p>The optional argument (usually a message string) becomes the message of the <code>AssertionError</code>.</p>
+<pre><code>&gt;&gt;&gt; x = 7
+&gt;&gt;&gt; assert x % 2 == 0, &quot;x must be even&quot;
+Traceback (most recent call last):
+  File &quot;&lt;stdin&gt;&quot;, line 1, in &lt;module&gt;
+    assert x % 2 == 0, &quot;x must be even&quot;
+           ^^^^^^^^^^
+AssertionError: x must be even
+&gt;&gt;&gt; assert x &gt; 0
+&gt;&gt;&gt;</code></pre>
+<p>The second assertion is true, so it does nothing.</p>
+<h4 id="program-1-1-use-of-the-assert-statement">Program 1-1: Use of the assert statement</h4>
+<pre><code># Program 1-1: using the assert statement
+def negative_check(number):
+    # stop the function if number is negative
+    assert number &gt;= 0, &quot;OOPS... Negative Number&quot;
+    print(number * number)
+
+print(negative_check(100))
+print(negative_check(-350))</code></pre>
+<p>Output:</p>
+<pre><code>10000
+None
+Traceback (most recent call last):
+  File &quot;p1_1.py&quot;, line 8, in &lt;module&gt;
+    print(negative_check(-350))
+          ~~~~~~~~~~~~~~^^^^^^
+  File &quot;p1_1.py&quot;, line 4, in negative_check
+    assert number &gt;= 0, &quot;OOPS... Negative Number&quot;
+           ^^^^^^^^^^^
+AssertionError: OOPS... Negative Number</code></pre>
+<p>Explanation:</p>
+<ul><li><code>negative_check(100)</code>: the assertion <code>100 &gt;= 0</code> is true, so <code>10000</code> is printed. The function has no <code>return</code>, so it returns <code>None</code>, and the outer <code>print()</code> prints <code>None</code>.</li><li><code>negative_check(-350)</code>: the assertion is false, so <code>AssertionError</code> is raised with the given message. <code>print(number * number)</code> is never executed. The traceback shows two levels: the call in the main program (line 8) and the failing line inside the function (line 4).</li></ul>
+<p><strong>raise vs assert</strong></p>
+<div class="table"><table><thead><tr><th><code>raise</code></th><th><code>assert</code></th></tr></thead><tbody><tr><td>Raises any exception you name</td><td>Always raises <code>AssertionError</code></td></tr><tr><td>Needs an <code>if</code> to decide when to raise</td><td>The condition is part of the statement</td></tr><tr><td>Used for errors the program must always check (invalid user data)</td><td>Used mainly as a debugging check of conditions that &quot;should never be false&quot;</td></tr><tr><td>Always active</td><td>Skipped completely if Python is run with the <code>-O</code> (optimise) option</td></tr></tbody></table></div>
+<h2 id="1-6-handling-exceptions">1.6 Handling Exceptions</h2>
+<p>Every exception has to be dealt with somewhere, or the program stops. Writing extra code that detects the exception, shows a suitable message to the user and lets the program carry on (or end gracefully) is called <strong>exception handling</strong>.</p>
+<h3 id="1-6-1-need-for-exception-handling">1.6.1 Need for Exception Handling</h3>
+<p>Exception handling is useful (and in real software, essential) for these reasons:</p>
+<ul><li><strong>Separate handling for each type of error.</strong> Python classifies errors into named types. You can write one block for <code>ValueError</code>, another for <code>ZeroDivisionError</code>, and so on, and give the user a precise message for each.</li><li><strong>Main logic stays clean.</strong> The statements that might fail are written together in one block (<code>try</code>), and the recovery code is written separately (<code>except</code>). Earlier languages mixed error checks into every line; separating them makes programs easier to read and change.</li><li><strong>Exact location is known.</strong> When an error occurs, Python records where it happened, so the right handler can be chosen and, if needed, the location can be reported for debugging.</li><li><strong>Works for every kind of exception.</strong> The same mechanism handles built-in exceptions and exceptions that programmers define for their own applications.</li><li><strong>The program does not crash.</strong> Instead of an alarming traceback and lost data, the user gets a helpful message and a chance to try again; open files can be closed properly.</li></ul>
+<h3 id="1-6-2-process-of-handling-exception">1.6.2 Process of Handling Exception</h3>
+<p>When an error occurs at run time, the following happens:</p>
+<ol><li><strong>Exception object.</strong> Python creates an object containing information about the error: its type, the file name and the position in the program where it occurred.</li><li><strong>Throwing (raising) the exception.</strong> This object is handed over to the Python runtime system. Throwing is just another word for raising.</li><li><strong>Searching the call stack.</strong> The runtime now looks for a piece of code that can deal with this type of exception. Such code is called an <strong>exception handler</strong>. To search, it uses the <strong>call stack</strong>: the list of functions that have been called, in order, to reach the point where the error happened. The search starts in the function where the exception was raised. If no suitable handler is found there, the runtime moves to the function that called it, then to the caller of that function, and so on, in the reverse order of the calls.</li><li><strong>Catching the exception.</strong> As soon as a suitable handler is found, it is executed. Executing a handler for a raised exception is called <strong>catching</strong> the exception. Execution then continues after that handler&#x27;s try statement; the functions that were &quot;passed through&quot; are abandoned.</li><li><strong>No handler anywhere.</strong> If the search reaches the main program and still finds no handler, the program terminates and Python prints the traceback.</li></ol>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-computer-science/ch03-call-stack-search.svg" alt="Call stack being searched for a handler: the exception is raised in average(), report() has no handler, and main() catches it" loading="lazy"><figcaption>Call stack being searched for a handler: the exception is raised in average(), report() has no handler, and main() catches it</figcaption></figure>
+<p>The following program shows the search in action. <code>main()</code> calls <code>report()</code>, which calls <code>average()</code>, where the division fails.</p>
+<pre><code># The runtime searches the call stack for a handler
+def average(total, count):
+    print(&quot;average() started&quot;)
+    result = total / count          # exception is raised HERE
+    print(&quot;average() finished&quot;)    # skipped
+    return result
+
+def report(total, count):
+    print(&quot;report() started&quot;)
+    avg = average(total, count)     # no handler in report()
+    print(&quot;report() finished&quot;)      # skipped
+    return avg
+
+def main():
+    try:
+        print(&quot;Average =&quot;, report(450, 0))
+    except ZeroDivisionError:
+        print(&quot;main() caught it: number of students cannot be zero&quot;)
+    print(&quot;main() continues normally&quot;)
+
+main()</code></pre>
+<p>Output:</p>
+<pre><code>report() started
+average() started
+main() caught it: number of students cannot be zero
+main() continues normally</code></pre>
+<p>The two &quot;finished&quot; lines never print: once the exception was thrown in <code>average()</code>, the rest of <code>average()</code> and <code>report()</code> was skipped, and control jumped straight to the handler in <code>main()</code>.</p>
+<p>Now remove the handler:</p>
+<pre><code># Same chain of calls, but nobody handles the exception
+def average(total, count):
+    return total / count
+
+def report(total, count):
+    return average(total, count)
+
+def main():
+    print(&quot;Average =&quot;, report(450, 0))
+
+main()
+print(&quot;This line is never reached&quot;)</code></pre>
+<p>Output:</p>
+<pre><code>Traceback (most recent call last):
+  File &quot;stack2.py&quot;, line 11, in &lt;module&gt;
+    main()
+    ~~~~^^
+  File &quot;stack2.py&quot;, line 9, in main
+    print(&quot;Average =&quot;, report(450, 0))
+                       ~~~~~~^^^^^^^^
+  File &quot;stack2.py&quot;, line 6, in report
+    return average(total, count)
+  File &quot;stack2.py&quot;, line 3, in average
+    return total / count
+           ~~~~~~^~~~~~~
+ZeroDivisionError: division by zero</code></pre>
+<p>The traceback is a printout of the call stack at the moment of the error: main program → <code>main()</code> → <code>report()</code> → <code>average()</code>. This is why it says &quot;most recent call last&quot;.</p>
+<p>NCERT Figure 1.8 summarises the steps: an error occurs → an exception object is created → it is thrown to the runtime → the runtime searches the call stack for a handler → if found, the handler runs (exception caught) and the program continues; if not found, the program stops.</p>
+<h3 id="1-6-3-catching-exceptions">1.6.3 Catching Exceptions</h3>
+<p>An exception is <strong>caught</strong> when the code written to handle it runs. In Python this is done with the <code>try...except</code> statement.</p>
+<ul><li>The <strong>try block</strong> contains the statements that might raise an exception (the &quot;suspicious&quot; code).</li><li>Each <strong>except block</strong> contains the code to run if a particular exception occurs in the try block.</li></ul>
+<p>Syntax:</p>
+<pre><code>try:
+    [ statements that may raise an exception ]
+except [exception-name]:
+    [ code to run if that exception is raised ]</code></pre>
+<p>How it works:</p>
+<ol><li>The statements in the try block are executed one by one.</li><li>If none raises an exception, all except blocks are skipped, and execution continues after the whole try...except statement.</li><li>If a statement raises an exception, the remaining statements of the try block are <strong>skipped</strong> immediately. Python checks the except clauses from top to bottom; the first one whose name matches the exception (or a parent of it) is executed. Then execution continues after the whole try...except statement.</li><li>If no except clause matches, the exception is passed on (up the call stack). If nobody handles it, the program stops with a traceback.</li></ol>
+<h4 id="program-1-2-using-try-except-block">Program 1-2: Using try...except block</h4>
+<pre><code># Program 1-2: a single try...except block
+print(&quot;Practising the try block&quot;)
+try:
+    numerator = 50
+    denom = int(input(&quot;Enter the denominator: &quot;))
+    quotient = numerator / denom
+    print(&quot;Division performed successfully&quot;)
+except ZeroDivisionError:
+    print(&quot;Denominator as ZERO.... not allowed&quot;)
+print(&quot;OUTSIDE try..except block&quot;)</code></pre>
+<p>Sample run 1 (valid input):</p>
+<pre><code>Practising the try block
+Enter the denominator: 5
+Division performed successfully
+OUTSIDE try..except block</code></pre>
+<p>Sample run 2 (zero):</p>
+<pre><code>Practising the try block
+Enter the denominator: 0
+Denominator as ZERO.... not allowed
+OUTSIDE try..except block</code></pre>
+<p>In run 2, <code>numerator / denom</code> raised <code>ZeroDivisionError</code>, so &quot;Division performed successfully&quot; was skipped and the except block ran. The program did not crash: the last line still printed.</p>
+<p>Sample run 3 (text instead of a number):</p>
+<pre><code>Practising the try block
+Enter the denominator: abc
+Traceback (most recent call last):
+  File &quot;p1_2.py&quot;, line 5, in &lt;module&gt;
+    denom = int(input(&quot;Enter the denominator: &quot;))
+ValueError: invalid literal for int() with base 10: &#x27;abc&#x27;</code></pre>
+<p>The only handler is for <code>ZeroDivisionError</code>; it does not match a <code>ValueError</code>, so the exception is unhandled and the program stops. This leads to the next idea.</p>
+<h4 id="multiple-except-clauses">Multiple except clauses</h4>
+<p>A single try block can be followed by several except clauses, one for each kind of exception you expect. Only one of them runs: the first that matches.</p>
+<h4 id="program-1-3-use-of-multiple-except-clauses">Program 1-3: Use of multiple except clauses</h4>
+<pre><code># Program 1-3: one try block with two except clauses
+print(&quot;Handling multiple exceptions&quot;)
+try:
+    numerator = 50
+    denom = int(input(&quot;Enter the denominator: &quot;))
+    print(numerator / denom)
+    print(&quot;Division performed successfully&quot;)
+except ZeroDivisionError:
+    print(&quot;Denominator as ZERO is not allowed&quot;)
+except ValueError:
+    print(&quot;Only INTEGERS should be entered&quot;)</code></pre>
+<p>Outputs for three inputs:</p>
+<pre><code>Handling multiple exceptions
+Enter the denominator: 5
+10.0
+Division performed successfully</code></pre>
+<pre><code>Handling multiple exceptions
+Enter the denominator: 0
+Denominator as ZERO is not allowed</code></pre>
+<pre><code>Handling multiple exceptions
+Enter the denominator: abc
+Only INTEGERS should be entered</code></pre>
+<h4 id="except-without-specifying-an-exception">except without specifying an exception</h4>
+<p>Sometimes you cannot predict every exception. An <code>except:</code> clause with no exception name catches <strong>any</strong> exception that the earlier clauses did not catch. Rules:</p>
+<ul><li>It must be the <strong>last</strong> except clause. Putting it earlier is a syntax error (shown below).</li><li>Use it as a safety net, after the specific clauses. Because it hides the type of error, it should not replace specific handlers.</li></ul>
+<h4 id="program-1-4-use-of-except-without-specifying-an-exception">Program 1-4: Use of except without specifying an exception</h4>
+<pre><code># Program 1-4: except clause without naming an exception (catch-all)
+print(&quot;Handling exceptions without naming them&quot;)
+try:
+    numerator = 50
+    denom = int(input(&quot;Enter the denominator: &quot;))
+    quotient = numerator / denom
+    print(&quot;Division performed successfully&quot;)
+except ValueError:
+    print(&quot;Only INTEGERS should be entered&quot;)
+except:
+    print(&quot;OOPS.....SOME EXCEPTION RAISED&quot;)</code></pre>
+<p>Outputs:</p>
+<pre><code>Handling exceptions without naming them
+Enter the denominator: 5
+Division performed successfully</code></pre>
+<pre><code>Handling exceptions without naming them
+Enter the denominator: 0
+OOPS.....SOME EXCEPTION RAISED</code></pre>
+<pre><code>Handling exceptions without naming them
+Enter the denominator: abc
+Only INTEGERS should be entered</code></pre>
+<p>With input 0, <code>ZeroDivisionError</code> does not match <code>ValueError</code>, so the general <code>except:</code> caught it.</p>
+<p>What happens if the catch-all is not last?</p>
+<pre><code>try:
+    n = int(input(&quot;Enter n: &quot;))
+except:
+    print(&quot;Some error&quot;)
+except ValueError:
+    print(&quot;Not a number&quot;)</code></pre>
+<pre><code>  File &quot;td2.py&quot;, line 3
+    except:
+    ^^^^^^^
+SyntaxError: default &#x27;except:&#x27; must be last</code></pre>
+<h4 id="one-except-clause-for-several-exceptions-and-except-as-cbse-syllabus-addition">One except clause for several exceptions, and <code>except ... as</code> (CBSE syllabus addition)</h4>
+<p>Two useful forms that appear in board papers and sample papers:</p>
+<ul><li><code>except (ValueError, ZeroDivisionError):</code> handles any exception listed in the tuple with the same code.</li><li><code>except ValueError as err:</code> stores the exception object in the variable <code>err</code>, so its message can be printed. <code>type(err).__name__</code> gives its class name.</li></ul>
+<pre><code># One except clause for several exceptions, and &#x27;as&#x27; to see the message
+values = [&quot;12&quot;, &quot;0&quot;, &quot;seven&quot;]
+for v in values:
+    try:
+        n = int(v)
+        print(v, &quot;-&gt;&quot;, 100 / n)
+    except (ValueError, ZeroDivisionError) as err:
+        print(v, &quot;-&gt; problem:&quot;, type(err).__name__, &quot;-&quot;, err)</code></pre>
+<p>Output:</p>
+<pre><code>12 -&gt; 8.333333333333334
+0 -&gt; problem: ZeroDivisionError - division by zero
+seven -&gt; problem: ValueError - invalid literal for int() with base 10: &#x27;seven&#x27;</code></pre>
+<p>Notice that the loop continued after each exception: the try statement is inside the loop, so one bad value does not stop the processing of the others.</p>
+<h3 id="1-6-4-try-except-else-clause">1.6.4 try...except...else Clause</h3>
+<p>An optional <code>else</code> clause may follow the last except clause. Its block runs <strong>only when the try block finished without any exception</strong>. If an exception occurred (handled or not), the else block is skipped.</p>
+<p>Why not just put those statements at the end of the try block? Because then an exception raised by them would also be caught by the except clauses, possibly by mistake. The else block keeps the &quot;risky&quot; statements (in try) separate from the &quot;what to do after success&quot; statements.</p>
+<h4 id="program-1-5-use-of-else-clause">Program 1-5: Use of else clause</h4>
+<pre><code># Program 1-5: try...except...else
+print(&quot;Handling exception using try...except...else&quot;)
+try:
+    numerator = 50
+    denom = int(input(&quot;Enter the denominator: &quot;))
+    quotient = numerator / denom
+    print(&quot;Division performed successfully&quot;)
+except ZeroDivisionError:
+    print(&quot;Denominator as ZERO is not allowed&quot;)
+except ValueError:
+    print(&quot;Only INTEGERS should be entered&quot;)
+else:
+    print(&quot;The result of division operation is&quot;, quotient)</code></pre>
+<p>Outputs:</p>
+<pre><code>Handling exception using try...except...else
+Enter the denominator: 5
+Division performed successfully
+The result of division operation is 10.0</code></pre>
+<pre><code>Handling exception using try...except...else
+Enter the denominator: 0
+Denominator as ZERO is not allowed</code></pre>
+<pre><code>Handling exception using try...except...else
+Enter the denominator: abc
+Only INTEGERS should be entered</code></pre>
+<p>The result line appears only in the first run, where no exception occurred.</p>
+<h2 id="1-7-finally-clause">1.7 Finally Clause</h2>
+<p>The <code>try</code> statement can end with a <code>finally</code> clause. The statements in the finally block are executed <strong>always</strong>: whether the try block raised an exception or not, whether that exception was handled or not, and even if the try block contains a <code>return</code> or <code>break</code>. Because of this guarantee, finally is the right place for clean-up work: closing a file, closing a database connection, printing a closing message.</p>
+<p>If present, finally must be written <strong>after</strong> all except clauses and after the else clause.</p>
+<h4 id="program-1-6-use-of-finally-clause">Program 1-6: Use of finally clause</h4>
+<pre><code># Program 1-6: try...except...else...finally
+print(&quot;Handling exception using try...except...else...finally&quot;)
+try:
+    numerator = 50
+    denom = int(input(&quot;Enter the denominator: &quot;))
+    quotient = numerator / denom
+    print(&quot;Division performed successfully&quot;)
+except ZeroDivisionError:
+    print(&quot;Denominator as ZERO is not allowed&quot;)
+except ValueError:
+    print(&quot;Only INTEGERS should be entered&quot;)
+else:
+    print(&quot;The result of division operation is&quot;, quotient)
+finally:
+    print(&quot;OVER AND OUT&quot;)</code></pre>
+<p>Outputs:</p>
+<pre><code>Handling exception using try...except...else...finally
+Enter the denominator: 5
+Division performed successfully
+The result of division operation is 10.0
+OVER AND OUT</code></pre>
+<pre><code>Handling exception using try...except...else...finally
+Enter the denominator: 0
+Denominator as ZERO is not allowed
+OVER AND OUT</code></pre>
+<pre><code>Handling exception using try...except...else...finally
+Enter the denominator: abc
+Only INTEGERS should be entered
+OVER AND OUT</code></pre>
+<p>&quot;OVER AND OUT&quot; appears in all three runs.</p>
+<h3 id="1-7-1-recovering-and-continuing-with-finally-clause">1.7.1 Recovering and continuing with finally clause</h3>
+<p>What if the exception raised in the try block has <strong>no matching except clause</strong>? Python does the following:</p>
+<ol><li>It runs the finally block anyway.</li><li>Then it <strong>raises the same exception again</strong> (re-raises it), passing it up to the enclosing try statement or the calling function.</li><li>If nothing up the call stack handles it, the program stops with the traceback, which appears <strong>after</strong> the output of finally.</li></ol>
+<p>So, unlike except, finally does not stop an exception; it only guarantees that its own statements run before the exception continues on its way.</p>
+<h4 id="program-1-7-recovering-through-finally-clause">Program 1-7: Recovering through finally clause</h4>
+<pre><code># Program 1-7: finally runs even when the exception is NOT handled
+print(&quot;Practising for try block&quot;)
+try:
+    numerator = 50
+    denom = int(input(&quot;Enter the denominator: &quot;))
+    quotient = numerator / denom
+    print(&quot;Division performed successfully&quot;)
+except ZeroDivisionError:
+    print(&quot;Denominator as ZERO is not allowed&quot;)
+else:
+    print(&quot;The result of division operation is&quot;, quotient)
+finally:
+    print(&quot;OVER AND OUT&quot;)</code></pre>
+<p>Outputs:</p>
+<pre><code>Practising for try block
+Enter the denominator: 5
+Division performed successfully
+The result of division operation is 10.0
+OVER AND OUT</code></pre>
+<pre><code>Practising for try block
+Enter the denominator: 0
+Denominator as ZERO is not allowed
+OVER AND OUT</code></pre>
+<pre><code>Practising for try block
+Enter the denominator: abc
+OVER AND OUT
+Traceback (most recent call last):
+  File &quot;p1_7.py&quot;, line 5, in &lt;module&gt;
+    denom = int(input(&quot;Enter the denominator: &quot;))
+ValueError: invalid literal for int() with base 10: &#x27;abc&#x27;</code></pre>
+<p>In the third run there is no handler for <code>ValueError</code>. &quot;OVER AND OUT&quot; is printed first (finally ran), and only then does the unhandled <code>ValueError</code> end the program.</p>
+<h4 id="recovering-and-continuing-ask-again-until-the-input-is-valid">Recovering and continuing: ask again until the input is valid</h4>
+<p>The real power of handling exceptions is that the program can <strong>recover</strong>: correct the situation and carry on. The usual pattern is a loop that repeats the try statement until it succeeds.</p>
+<pre><code># Recovering and continuing: keep asking until the input is valid
+while True:
+    try:
+        marks = int(input(&quot;Enter marks out of 100: &quot;))
+        if marks &lt; 0 or marks &gt; 100:
+            raise ValueError(&quot;marks must be between 0 and 100&quot;)
+    except ValueError as err:
+        print(&quot;Invalid input:&quot;, err)
+        print(&quot;Please try again.&quot;)
+    else:
+        print(&quot;Marks recorded:&quot;, marks)
+        break
+    finally:
+        print(&quot;-- one attempt over --&quot;)
+print(&quot;Program continues after recovery&quot;)</code></pre>
+<p>Sample run with inputs <code>abc</code>, <code>150</code>, <code>78</code>:</p>
+<pre><code>Enter marks out of 100: abc
+Invalid input: invalid literal for int() with base 10: &#x27;abc&#x27;
+Please try again.
+-- one attempt over --
+Enter marks out of 100: 150
+Invalid input: marks must be between 0 and 100
+Please try again.
+-- one attempt over --
+Enter marks out of 100: 78
+Marks recorded: 78
+-- one attempt over --
+Program continues after recovery</code></pre>
+<p>Observe that in the last attempt <code>break</code> is executed inside else, yet finally still prints &quot;-- one attempt over --&quot; before the loop ends.</p>
+<h2 id="the-try-except-finally-statement-in-full-cbse-syllabus-addition">The try-except-finally statement in full (CBSE syllabus addition)</h2>
+<p>The CBSE syllabus names the topic &quot;handling exceptions using try-except-finally blocks&quot;. Here is everything about the complete statement in one place.</p>
+<h3 id="general-form">General form</h3>
+<pre><code>try:
+    statements that may raise exceptions
+except ExceptionType1:
+    handler for ExceptionType1
+except (ExceptionType2, ExceptionType3) as e:
+    handler for either of these, e is the exception object
+except:
+    handler for any other exception (must be the last except)
+else:
+    runs only if the try block raised no exception
+finally:
+    runs in every case</code></pre>
+<h3 id="rules-of-combination">Rules of combination</h3>
+<div class="table"><table><thead><tr><th>Rule</th><th>Detail</th></tr></thead><tbody><tr><td><code>try</code> cannot stand alone</td><td>It must have at least one <code>except</code> or a <code>finally</code>. <code>try</code> with nothing after it gives <code>SyntaxError: expected &#x27;except&#x27; or &#x27;finally&#x27; block</code></td></tr><tr><td>Order is fixed</td><td>try → except clause(s) → else → finally</td></tr><tr><td><code>else</code> needs <code>except</code></td><td>An else clause is allowed only if there is at least one except clause</td></tr><tr><td>Bare <code>except:</code> is last</td><td>Otherwise <code>SyntaxError: default &#x27;except:&#x27; must be last</code></td></tr><tr><td>Only one handler runs</td><td>The first matching except clause; the rest are skipped</td></tr><tr><td><code>try...finally</code> is valid</td><td>With no except, the exception is not handled, but the clean-up still happens</td></tr></tbody></table></div>
+<figure class="diagram"><img src="../../../assets/diagrams/c12-computer-science/ch03-try-except-flow.svg" alt="Flow of control through try, except, else and finally" loading="lazy"><figcaption>Flow of control through try, except, else and finally</figcaption></figure>
+<h3 id="the-four-possible-paths">The four possible paths</h3>
+<div class="table"><table><thead><tr><th>Situation in the try block</th><th>try block</th><th>matching except</th><th>else</th><th>finally</th><th>after the statement</th></tr></thead><tbody><tr><td>No exception</td><td>runs completely</td><td>skipped</td><td>runs</td><td>runs</td><td>program continues</td></tr><tr><td>Exception, matching except exists</td><td>stops at the faulty line</td><td>that one runs</td><td>skipped</td><td>runs</td><td>program continues</td></tr><tr><td>Exception, no matching except</td><td>stops at the faulty line</td><td>none</td><td>skipped</td><td>runs</td><td>exception passes to the caller; program stops if nobody handles it</td></tr><tr><td>Exception raised inside an except or else block</td><td>(already over)</td><td>(current handler stops)</td><td>–</td><td>runs</td><td>the new exception passes to the caller</td></tr></tbody></table></div>
+<h3 id="finally-for-closing-a-file">finally for closing a file</h3>
+<p>The most important practical use of finally in the CBSE syllabus is with files: a file should be closed whether or not the reading succeeded.</p>
+<pre><code># finally is the right place to release a resource such as a file
+f = open(&quot;notes.txt&quot;, &quot;w&quot;)
+f.write(&quot;Exception handling\n&quot;)
+f.close()
+
+f = None
+try:
+    f = open(&quot;notes.txt&quot;, &quot;r&quot;)
+    line = f.readline()
+    value = int(line)            # the line is text, so ValueError is raised
+    print(&quot;Value:&quot;, value)
+except ValueError:
+    print(&quot;The file does not contain a number&quot;)
+finally:
+    if f is not None:
+        f.close()
+        print(&quot;File closed:&quot;, f.closed)</code></pre>
+<p>Output:</p>
+<pre><code>The file does not contain a number
+File closed: True</code></pre>
+<p>(<code>f</code> is first set to <code>None</code> so that, if <code>open()</code> itself fails, finally does not try to close a file that never opened. The <code>with open(...)</code> statement, covered in File Handling, closes the file automatically and is the modern alternative.)</p>
+<h3 id="finally-even-beats-return">finally even beats return</h3>
+<pre><code># finally runs even when try contains a return statement
+def divide(a, b):
+    try:
+        return a / b
+    except ZeroDivisionError:
+        print(&quot;Cannot divide by zero&quot;)
+        return None
+    finally:
+        print(&quot;finally block of divide() executed&quot;)
+
+print(&quot;Result:&quot;, divide(9, 3))
+print(&quot;Result:&quot;, divide(9, 0))</code></pre>
+<p>Output:</p>
+<pre><code>finally block of divide() executed
+Result: 3.0
+Cannot divide by zero
+finally block of divide() executed
+Result: None</code></pre>
+<p>Even though <code>return</code> is reached inside try (and inside except), the finally block runs before the function actually returns. That is why its message is printed before &quot;Result: ...&quot;.</p>
+<h3 id="handling-eoferror-while-reading-a-binary-file-preview">Handling EOFError while reading a binary file (preview)</h3>
+<p>In the File Handling chapter, binary files are read with <code>pickle.load()</code> in a loop. When no records are left, <code>pickle.load()</code> raises <code>EOFError</code>, and the loop is ended by catching it:</p>
+<pre><code>try:
+    while True:
+        record = pickle.load(f)
+        print(record)
+except EOFError:
+    f.close()</code></pre>
+<p>This is exception handling used as a normal end-of-data signal, and it is asked in board programs every year.</p>
+<h2 id="key-terms">Key terms</h2>
+<ul><li><strong>Syntax error (parsing error):</strong> violation of Python&#x27;s grammar rules, detected before the program runs.</li><li><strong>Exception:</strong> an error that occurs during execution; in Python, an object representing that error.</li><li><strong>Logical error:</strong> a mistake in the logic, giving wrong output without any error message.</li><li><strong>Built-in exception:</strong> an exception class already defined in Python, e.g. <code>ValueError</code>, <code>IndexError</code>.</li><li><strong>Traceback:</strong> the report Python prints for an unhandled exception, listing the calls that led to it and ending with the exception name and message.</li><li><strong>Raising / throwing an exception:</strong> creating an exception object and handing it to the runtime system (automatically, or with <code>raise</code>/<code>assert</code>).</li><li><strong>Assertion:</strong> a condition checked by <code>assert</code>; if false, <code>AssertionError</code> is raised.</li><li><strong>Exception handler:</strong> the code (an except block) written to deal with an exception.</li><li><strong>Call stack:</strong> the ordered list of functions called to reach the current point; searched in reverse to find a handler.</li><li><strong>Catching an exception:</strong> executing a suitable handler for a raised exception.</li><li><strong>try block:</strong> the block of statements that may raise an exception.</li><li><strong>except clause:</strong> a block that runs when a matching exception is raised in the try block.</li><li><strong>else clause:</strong> a block that runs only if the try block raised no exception.</li><li><strong>finally clause:</strong> a block that always runs, used for clean-up.</li><li><strong>Unhandled exception:</strong> an exception for which no handler is found; it terminates the program.</li></ul>
+<h2 id="summary-key-points-to-remember">Summary / Key points to remember</h2>
+<ul><li>Errors are of three kinds: syntax errors (found before running), runtime errors or exceptions (found while running) and logical errors (wrong output, never reported).</li><li>A syntax error stops the whole program from running; Python shows the error name, line and a <code>^</code> marker.</li><li>An exception is a Python object representing a run-time error. Every syntax error is also an exception (<code>SyntaxError</code>), but most exceptions are not syntax errors.</li><li>NCERT&#x27;s built-in exceptions: <code>SyntaxError</code>, <code>ValueError</code>, <code>IOError</code>, <code>KeyboardInterrupt</code>, <code>ImportError</code>, <code>EOFError</code>, <code>ZeroDivisionError</code>, <code>IndexError</code>, <code>NameError</code>, <code>IndentationError</code>, <code>TypeError</code>, <code>OverflowError</code>.</li><li><code>raise ExceptionName(&quot;message&quot;)</code> throws an exception deliberately; statements after it in the same block do not run.</li><li><code>assert condition, &quot;message&quot;</code> raises <code>AssertionError</code> if the condition is false.</li><li>When an exception is thrown, the runtime searches the call stack, starting from the current function and moving to its callers, for a handler. If found, the exception is caught; if not, the program stops.</li><li><code>try</code> holds risky code; <code>except</code> handles a named exception; several except clauses may follow one try; a bare <code>except:</code> catches anything and must be last.</li><li><code>else</code> runs only when no exception occurred in try.</li><li><code>finally</code> always runs. If the exception was not handled, it is re-raised after finally.</li><li>Exception handling lets a program recover (for example, ask the user again) and continue instead of crashing.</li></ul>
+<h2 id="common-mistakes-in-the-exam">Common mistakes in the exam</h2>
+<ul><li>Writing that a syntax error can be &quot;handled with try...except&quot; in the same program. It cannot; the program never starts.</li><li>Calling <code>int(&quot;abc&quot;)</code> a <code>TypeError</code>. It is a <code>ValueError</code> (right type, wrong value). <code>10 + &quot;5&quot;</code> is the <code>TypeError</code>.</li><li>Expecting the statements after the faulty line in a try block to run. They are skipped.</li><li>Thinking more than one except clause runs. Only the first matching one runs.</li><li>Writing a bare <code>except:</code> before a specific one, or <code>else</code> before <code>except</code>. Both are syntax errors.</li><li>Writing that finally runs &quot;only when there is an exception&quot; or &quot;only when there is no exception&quot;. It runs in every case.</li><li>Forgetting that, for an unhandled exception, finally&#x27;s output appears <strong>before</strong> the traceback.</li><li>In output questions, forgetting the <code>None</code> printed by <code>print(f())</code> when <code>f()</code> has no return statement (as in Program 1-1).</li><li>Spelling: it is <code>ZeroDivisionError</code> (not <code>DivideByZero</code>), <code>IndexError</code> (not <code>IndexOutOfRange</code>), <code>OverflowError</code> (lower-case f).</li></ul>
+<h2 id="ncert-exercise-solutions">NCERT exercise solutions</h2>
+<p><strong>1. &quot;Every syntax error is an exception but every exception cannot be a syntax error.&quot; Justify the statement.</strong></p>
+<p>An exception is any error that Python reports by raising an exception object. When Python finds a mistake in the grammar of a program, it too raises an exception object, of class <code>SyntaxError</code> (or its sub-class <code>IndentationError</code>). Hence every syntax error is an exception. However, many exceptions occur in programs whose syntax is completely correct: <code>50/0</code> raises <code>ZeroDivisionError</code>, <code>int(&quot;abc&quot;)</code> raises <code>ValueError</code>, <code>L[10]</code> on a 3-element list raises <code>IndexError</code>, opening a missing file raises <code>FileNotFoundError</code>. These depend on data available only at run time and have nothing to do with grammar. So not every exception is a syntax error. Also, syntax errors are detected before execution starts, while these other exceptions are raised during execution.</p>
+<p><strong>2. When are the following built-in exceptions raised? Give examples to support your answers. (a) ImportError (b) IOError (c) NameError (d) ZeroDivisionError</strong></p>
+<p>(a) <strong>ImportError</strong> is raised when an <code>import</code> statement fails: either the module cannot be found or the name asked for does not exist in the module.</p>
+<pre><code>&gt;&gt;&gt; from math import squareroot
+ImportError: cannot import name &#x27;squareroot&#x27; from &#x27;math&#x27; (unknown location)
+&gt;&gt;&gt; import maths
+ModuleNotFoundError: No module named &#x27;maths&#x27;</code></pre>
+<p>(<code>ModuleNotFoundError</code> is a sub-class of <code>ImportError</code>; the traceback lines before the last line are omitted here.)</p>
+<p>(b) <strong>IOError</strong> is raised when an input/output operation fails, for example opening a non-existent file in read mode. In Python 3, <code>IOError</code> is the same as <code>OSError</code>, and the specific error shown is <code>FileNotFoundError</code>:</p>
+<pre><code>&gt;&gt;&gt; open(&quot;marks.txt&quot;)
+FileNotFoundError: [Errno 2] No such file or directory: &#x27;marks.txt&#x27;</code></pre>
+<p>(c) <strong>NameError</strong> is raised when a variable or function name is used that has not been defined:</p>
+<pre><code>&gt;&gt;&gt; print(var + 40)
+NameError: name &#x27;var&#x27; is not defined. Did you mean: &#x27;vars&#x27;?</code></pre>
+<p>(d) <strong>ZeroDivisionError</strong> is raised when the second operand of a division or modulo operation is zero:</p>
+<pre><code>&gt;&gt;&gt; 10/0
+ZeroDivisionError: division by zero</code></pre>
+<p><strong>3. What is the use of a raise statement? Write a code to accept two numbers and display the quotient. Appropriate exception should be raised if the user enters the second number (denominator) as zero (0).</strong></p>
+<p>The <code>raise</code> statement is used to throw an exception deliberately when the program detects an unacceptable situation. Its syntax is <code>raise ExceptionName(&quot;message&quot;)</code>. Once it is executed, the remaining statements of the block are skipped and control goes to a matching handler; if there is none, the program stops and displays the exception with the message.</p>
+<pre><code># Exercise Q3: use raise when the denominator is zero
+num1 = float(input(&quot;Enter the numerator: &quot;))
+num2 = float(input(&quot;Enter the denominator: &quot;))
+if num2 == 0:
+    raise ZeroDivisionError(&quot;denominator must not be zero&quot;)
+print(&quot;Quotient =&quot;, num1 / num2)</code></pre>
+<p>Output:</p>
+<pre><code>Enter the numerator: 10
+Enter the denominator: 4
+Quotient = 2.5</code></pre>
+<pre><code>Enter the numerator: 10
+Enter the denominator: 0
+Traceback (most recent call last):
+  File &quot;q3.py&quot;, line 5, in &lt;module&gt;
+    raise ZeroDivisionError(&quot;denominator must not be zero&quot;)
+ZeroDivisionError: denominator must not be zero</code></pre>
+<p>A more user-friendly version raises the exception inside try and catches it:</p>
+<pre><code>try:
+    num1 = float(input(&quot;Enter the numerator: &quot;))
+    num2 = float(input(&quot;Enter the denominator: &quot;))
+    if num2 == 0:
+        raise ZeroDivisionError(&quot;denominator must not be zero&quot;)
+    print(&quot;Quotient =&quot;, num1 / num2)
+except ZeroDivisionError as err:
+    print(&quot;Error:&quot;, err)
+except ValueError:
+    print(&quot;Error: please enter numbers only&quot;)</code></pre>
+<pre><code>Enter the numerator: 10
+Enter the denominator: 0
+Error: denominator must not be zero</code></pre>
+<pre><code>Enter the numerator: ten
+Error: please enter numbers only</code></pre>
+<p><strong>4. Use assert statement in Question No. 3 to test the division expression in the program.</strong></p>
+<pre><code># Exercise Q4: use assert to test the denominator
+num1 = float(input(&quot;Enter the numerator: &quot;))
+num2 = float(input(&quot;Enter the denominator: &quot;))
+assert num2 != 0, &quot;denominator must not be zero&quot;
+print(&quot;Quotient =&quot;, num1 / num2)</code></pre>
+<p>Output:</p>
+<pre><code>Enter the numerator: 9
+Enter the denominator: 2
+Quotient = 4.5</code></pre>
+<pre><code>Enter the numerator: 9
+Enter the denominator: 0
+Traceback (most recent call last):
+  File &quot;q4.py&quot;, line 4, in &lt;module&gt;
+    assert num2 != 0, &quot;denominator must not be zero&quot;
+           ^^^^^^^^^
+AssertionError: denominator must not be zero</code></pre>
+<p>When the condition <code>num2 != 0</code> is false, <code>AssertionError</code> is raised with the message, and the division is never attempted.</p>
+<p><strong>5. Define the following: (a) Exception Handling (b) Throwing an exception (c) Catching an exception</strong></p>
+<p>(a) <strong>Exception handling</strong> is the process of writing additional code that detects run-time errors (exceptions), takes suitable action such as showing a message or asking for input again, and lets the program continue or end gracefully instead of crashing. In Python it is done with <code>try</code>, <code>except</code>, <code>else</code> and <code>finally</code>.</p>
+<p>(b) <strong>Throwing an exception</strong>: when an error occurs, Python creates an exception object containing the error type, message and location, and hands it over to the runtime system to find a handler. This handing over is called throwing (or raising) the exception. A programmer can throw one deliberately with <code>raise</code> or <code>assert</code>.</p>
+<p>(c) <strong>Catching an exception</strong>: when the runtime finds an exception handler (an except block) suitable for the thrown exception, searching from the current function back through its callers in the call stack, and executes it, the exception is said to be caught.</p>
+<p><strong>6. Explain catching exceptions using try and except block.</strong></p>
+<p>The statements that might raise an exception are placed in a <code>try</code> block. Immediately after it, one or more <code>except</code> blocks are written, each naming an exception it handles:</p>
+<pre><code>try:
+    statements that may raise an exception
+except ExceptionName:
+    statements to handle it</code></pre>
+<p>Python executes the try block. If no exception occurs, the except blocks are skipped. If an exception occurs, the rest of the try block is skipped and Python looks at the except clauses in order; the first whose exception name matches is executed, and the program continues after the whole try...except statement. An <code>except:</code> without a name catches any remaining exception and must be the last. If no clause matches, the exception goes to the caller, and the program stops if no handler is found. Example (Program 1-2 above): entering 0 as the denominator prints &quot;Denominator as ZERO.... not allowed&quot; instead of crashing, and the program continues to &quot;OUTSIDE try..except block&quot;.</p>
+<p><strong>7. Consider the code given below and fill in the blanks.</strong></p>
+<pre><code>print(&quot;Learning Exceptions...&quot;)
+try:
+    num1 = int(input(&quot;Enter the first number&quot;))
+    num2 = int(input(&quot;Enter the second number&quot;))
+    quotient = (num1/num2)
+    print(&quot;Both the numbers entered were correct&quot;)
+except _____________: # to enter only integers
+    print(&quot;Please enter only numbers&quot;)
+except ____________: # Denominator should not be zero
+    print(&quot;Number 2 should not be zero&quot;)
+else:
+    print(&quot;Great .. you are a good programmer&quot;)
+___________: # to be executed at the end
+    print(&quot;JOB OVER... GO GET SOME REST&quot;)</code></pre>
+<p>Blanks: (i) <code>ValueError</code> (ii) <code>ZeroDivisionError</code> (iii) <code>finally</code></p>
+<p>Completed and tested program:</p>
+<pre><code>print(&quot;Learning Exceptions...&quot;)
+try:
+    num1 = int(input(&quot;Enter the first number: &quot;))
+    num2 = int(input(&quot;Enter the second number: &quot;))
+    quotient = num1 / num2
+    print(&quot;Both the numbers entered were correct&quot;)
+except ValueError:              # to enter only integers
+    print(&quot;Please enter only numbers&quot;)
+except ZeroDivisionError:       # denominator should not be zero
+    print(&quot;Number 2 should not be zero&quot;)
+else:
+    print(&quot;Great .. you are a good programmer&quot;)
+finally:                        # to be executed at the end
+    print(&quot;JOB OVER... GO GET SOME REST&quot;)</code></pre>
+<p>Outputs:</p>
+<pre><code>Learning Exceptions...
+Enter the first number: 20
+Enter the second number: 5
+Both the numbers entered were correct
+Great .. you are a good programmer
+JOB OVER... GO GET SOME REST</code></pre>
+<pre><code>Learning Exceptions...
+Enter the first number: 20
+Enter the second number: 0
+Number 2 should not be zero
+JOB OVER... GO GET SOME REST</code></pre>
+<pre><code>Learning Exceptions...
+Enter the first number: twenty
+Please enter only numbers
+JOB OVER... GO GET SOME REST</code></pre>
+<p><strong>8. You have learnt how to use the math module in Class XI. Write a code where you use the wrong number of arguments for a method (say sqrt() or pow()). Use the exception handling process to catch the ValueError exception.</strong></p>
+<p>An important correction first: when a function is called with the <strong>wrong number of arguments</strong>, Python raises <code>TypeError</code>, not <code>ValueError</code>. <code>ValueError</code> is raised when the number of arguments is right but a <strong>value</strong> is unacceptable, such as the square root of a negative number. The program below shows both, catching each one correctly:</p>
+<pre><code># Exercise Q8: calling math functions wrongly
+import math
+
+# Case 1: wrong number of arguments -&gt; Python raises TypeError
+try:
+    print(math.sqrt(16, 2))
+except TypeError as err:
+    print(&quot;TypeError caught:&quot;, err)
+
+try:
+    print(math.pow(2))
+except TypeError as err:
+    print(&quot;TypeError caught:&quot;, err)
+
+# Case 2: correct number of arguments, but an unacceptable value -&gt; ValueError
+try:
+    print(math.sqrt(-16))
+except ValueError as err:
+    print(&quot;ValueError caught:&quot;, err)
+
+try:
+    print(math.pow(-8, 0.5))
+except ValueError as err:
+    print(&quot;ValueError caught:&quot;, err)
+
+# A correct call for comparison
+print(&quot;math.pow(2, 5) =&quot;, math.pow(2, 5))</code></pre>
+<p>Output:</p>
+<pre><code>TypeError caught: math.sqrt() takes exactly one argument (2 given)
+TypeError caught: pow expected 2 arguments, got 1
+ValueError caught: math domain error
+ValueError caught: math domain error
+math.pow(2, 5) = 32.0</code></pre>
+<p>A short program that catches <code>ValueError</code> from <code>sqrt()</code> with user input:</p>
+<pre><code>import math
+try:
+    x = float(input(&quot;Enter a number: &quot;))
+    print(&quot;Square root is&quot;, math.sqrt(x))
+except ValueError:
+    print(&quot;ValueError caught: square root of a negative number is not defined&quot;)</code></pre>
+<pre><code>Enter a number: 25
+Square root is 5.0</code></pre>
+<pre><code>Enter a number: -25
+ValueError caught: square root of a negative number is not defined</code></pre>
+<p>(Here <code>float()</code> also raises <code>ValueError</code> if the user types letters, and the same handler catches it.)</p>
+<p><strong>9. What is the use of finally clause? Use finally clause in the problem given in Question No. 7.</strong></p>
+<p>The finally clause is written at the end of a try statement. Its block is executed every time the try statement finishes: when no exception occurs, when an exception occurs and is handled, and even when an exception occurs that is not handled (in that case finally runs first and then the exception is passed on). It is therefore used for statements that must run in all cases, such as closing files or connections, releasing resources or printing a final message.</p>
+<p>The program in Question 7, completed with finally, is shown in the answer to Q7 above. The three sample runs show that &quot;JOB OVER... GO GET SOME REST&quot; is printed whether the input was correct (20, 5), caused <code>ZeroDivisionError</code> (20, 0) or caused <code>ValueError</code> (twenty). If an unexpected exception occurred that matched neither clause, the finally message would still appear, followed by the traceback.</p>
+<h2 id="think-deeper-short-and-long-answers">Think deeper: short and long answers</h2>
+<h3 id="short-answer-questions-3-marks-each">Short answer questions (3 marks each)</h3>
+<p><strong>Q1.</strong> Find the output of the following program and explain it.</p>
+<pre><code>def f(x):
+    try:
+        print(10 // x)
+    except ZeroDivisionError:
+        print(&quot;Z&quot;)
+    else:
+        print(&quot;E&quot;)
+    finally:
+        print(&quot;F&quot;)
+f(5)
+f(0)</code></pre>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">For <code>f(5)</code>, the try block computes <code>10 // 5</code>, which is 2, and prints it without any exception.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">Because no exception occurred, the except block is skipped, the else block prints E, and finally prints F.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">For <code>f(0)</code>, <code>10 // 0</code> raises ZeroDivisionError, so print inside try never completes.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">The matching except prints Z, else is skipped, and finally still prints F.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>The output is five lines: 2, E, F, Z, F. In the call <code>f(5)</code> the try block runs completely and prints 2; since there was no exception the else clause runs and prints E, and then finally prints F. In the call <code>f(0)</code> the floor division by zero raises ZeroDivisionError, so the matching except clause prints Z; the else clause is skipped because an exception occurred, but the finally clause runs in every case and prints F again.</p></div></div>
+<p><strong>Q2.</strong> A student wrote the following code. Python refuses to run it. Identify the error, explain why Python treats it as an error and correct the code.</p>
+<pre><code>try:
+    n = int(input(&quot;Enter n: &quot;))
+except:
+    print(&quot;Some error&quot;)
+except ValueError:
+    print(&quot;Not a number&quot;)</code></pre>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">Running it gives <code>SyntaxError: default &#x27;except:&#x27; must be last</code>, before any input is asked.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">A bare <code>except:</code> catches every exception, so any clause written after it could never be reached.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">Python therefore insists that the bare except is the last except clause.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">Fix: move <code>except ValueError:</code> above the bare <code>except:</code>.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>The code has a syntax error: the default (bare) except clause appears before <code>except ValueError</code>. A bare except matches every exception, so if it came first the ValueError clause would be unreachable; Python reports this as SyntaxError: default &#x27;except:&#x27; must be last, and the program does not run at all. The correction is to write <code>except ValueError:</code> with its message first and the bare <code>except:</code> last, so that a non-numeric input prints &quot;Not a number&quot; and any other unexpected exception prints &quot;Some error&quot;.</p></div></div>
+<p><strong>Q3.</strong> A program asks the user for a number with <code>int(input())</code> and has only <code>except ZeroDivisionError:</code> and a finally block. Explain exactly what the user sees if they type &quot;abc&quot;, and why.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t"><code>int(&quot;abc&quot;)</code> raises ValueError inside the try block, so the rest of the try block is skipped.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">Python checks the except clauses; ZeroDivisionError does not match ValueError, so no handler runs.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">The finally block runs anyway, so its message is printed first.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">Then the ValueError is re-raised; with no handler further up, the program stops and the traceback is printed.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>The user first sees the message from the finally block and then a traceback ending in ValueError: invalid literal for int() with base 10: &#x27;abc&#x27;. The conversion fails inside try, and since the only except clause handles ZeroDivisionError, the exception is unhandled. A finally block runs whether or not an exception is handled, so its output appears; but finally does not stop the exception. After finally completes, the ValueError continues up the call stack, finds no handler, and terminates the program, exactly as in Program 1-7.</p></div></div>
+<h3 id="long-answer-question-5-marks">Long answer question (5 marks)</h3>
+<p><strong>Q4.</strong> Write a program that reads the total amount of a bill and the number of items, and prints the average price per item. It must handle non-numeric input and zero items, print the average only when there is no error, and always print &quot;Billing check complete&quot;. Show the output for the inputs (900, 4), (900, 0) and (&quot;nine&quot;), and explain the role of each block.</p>
+<div class="solve" data-solve><p class="sv-head">🎬 Video solution</p><ol class="sv-steps"><li class="sv-step"><span class="sv-n">1</span><span class="sv-t">Put both input conversions and the division in the try block, because each of them can raise an exception.</span></li><li class="sv-step"><span class="sv-n">2</span><span class="sv-t">Add <code>except ValueError</code> for non-numeric input and <code>except ZeroDivisionError</code> for zero items.</span></li><li class="sv-step"><span class="sv-n">3</span><span class="sv-t">Print the average in the else block so it appears only when the try block succeeded.</span></li><li class="sv-step"><span class="sv-n">4</span><span class="sv-t">Print &quot;Billing check complete&quot; in the finally block so it appears in every run.</span></li><li class="sv-step"><span class="sv-n">5</span><span class="sv-t">Trace the three inputs: 225.0 then the message; zero-items message then the message; numeric-only message then the message.</span></li></ol><div class="sv-ans"><p class="sv-ans-h">✍️ Model answer (write it like this)</p><p>Program: <code>try:</code> total = float(input(&quot;Enter total bill amount: &quot;)), items = int(input(&quot;Enter number of items: &quot;)), average = total / items; <code>except ValueError:</code> print(&quot;Please enter numeric values only&quot;); <code>except ZeroDivisionError:</code> print(&quot;Number of items cannot be zero&quot;); <code>else:</code> print(&quot;Average price per item:&quot;, round(average, 2)); <code>finally:</code> print(&quot;Billing check complete&quot;).</p><p>For 900 and 4 the try block finishes normally, so the except clauses are skipped, else prints &quot;Average price per item: 225.0&quot; and finally prints &quot;Billing check complete&quot;. For 900 and 0 the division raises ZeroDivisionError, the second except prints &quot;Number of items cannot be zero&quot;, else is skipped, and finally prints its message. For &quot;nine&quot;, float() raises ValueError at once, the second input is never asked, the first except prints &quot;Please enter numeric values only&quot;, and finally prints its message.</p><p>The try block isolates the risky statements; each except block gives a precise message for one kind of error, and only the first matching one runs; the else block holds the work to be done only after success, so a wrong average is never printed; and the finally block holds the closing step that must happen in every case. Together they make the program recover from bad input instead of crashing with a traceback.</p></div></div>
+<h2 id="practice-questions">Practice questions</h2>
+<ol><li>(1 mark) Name the exception raised by <code>int(&quot;12a&quot;)</code>.</li><li>(1 mark) Which clause of a try statement is executed whether or not an exception occurs?</li><li>(1 mark) Which exception is raised when the condition in an <code>assert</code> statement is false?</li><li>(1 mark) Name the exception raised when <code>input()</code> reaches end-of-file, and also when <code>pickle.load()</code> finds no more data.</li><li>(2 marks) Differentiate between a syntax error and an exception, with one example of each.</li><li>(2 marks) Find the output:</li></ol>
+<pre><code>try:
+    L = [1, 2, 3]
+    print(L[3])
+except IndexError:
+    print(&quot;Index&quot;)
+except:
+    print(&quot;Other&quot;)
+finally:
+    print(&quot;Done&quot;)</code></pre>
+<ol><li>(2 marks) What error does Python report for the code below, and why?</li></ol>
+<pre><code>try:
+    x = 5
+print(x)</code></pre>
+<ol><li>(3 marks) Find the output:</li></ol>
+<pre><code>def check(n):
+    assert n &gt; 0, &quot;non-positive&quot;
+    return n * 2
+for v in [3, -1, 4]:
+    try:
+        print(check(v))
+    except AssertionError as e:
+        print(&quot;Caught:&quot;, e)</code></pre>
+<ol><li>(3 marks) Write a function <code>safe_divide(a, b)</code> that returns <code>a / b</code>, prints a message and returns <code>None</code> if <code>b</code> is zero, and prints a message and returns <code>None</code> if either value is not a number. Show the output for <code>(20, 4)</code>, <code>(20, 0)</code> and <code>(20, &quot;4&quot;)</code>.</li><li>(4 marks, case-based) Meera stores the prices of items, one per line, in a text file <code>prices.txt</code>. She wants a function <code>total_price(filename)</code> that prints the total of all prices, prints &quot;File ... not found&quot; if the file is missing, prints a message if any line is not a number, and in all cases closes the file (if it was opened) and prints &quot;Check over&quot;. (a) Which exceptions should she handle? (b) Write the function. (c) Show the output when the file is missing, when it contains 120, 80, 45, and when it contains 120 and &quot;fifty&quot;.</li><li>(5 marks) Write a program that reads 5 integers from the user into a list. If the user types something that is not an integer, it should print a message and ask again for the same number, so that exactly 5 valid integers are stored. Then print the list and their average, and finally print &quot;Thank you&quot;. Show a sample run.</li></ol>
+<h3 id="answers">Answers</h3>
+<ol><li><code>ValueError</code> (the argument is a string, the right type, but &quot;12a&quot; is not a valid integer literal).</li><li>The <code>finally</code> clause.</li><li><code>AssertionError</code>.</li><li><code>EOFError</code> in both cases.</li><li>A syntax error breaks the grammar of Python and is detected before the program runs, so no statement executes; e.g. <code>if x &gt; 5 print(x)</code> (missing colon). An exception occurs while a syntactically correct program is running, because of the data or situation at that time; e.g. <code>a = 10 / b</code> when <code>b</code> is 0 raises <code>ZeroDivisionError</code>. Syntax errors must be corrected in the code; exceptions can be handled with try...except.</li><li>Output:</li></ol>
+<pre><code>Index
+Done</code></pre>
+<p><code>L[3]</code> raises <code>IndexError</code> (valid indices are 0 to 2), the first except clause matches and prints Index, the bare except is skipped, and finally prints Done.</p>
+<ol><li>Python reports <code>SyntaxError: expected &#x27;except&#x27; or &#x27;finally&#x27; block</code> at the line <code>print(x)</code>. A try block cannot stand alone; it must be followed by at least one except clause or a finally clause. Adding, for example, <code>except:</code> with a handler (or <code>finally:</code>) after the try block removes the error.</li><li>Output:</li></ol>
+<pre><code>6
+Caught: non-positive
+8</code></pre>
+<p>For 3 the assertion is true and 6 is printed. For -1 the assertion fails, <code>AssertionError</code> with the message &quot;non-positive&quot; is caught and printed. The loop continues and 4 gives 8.</p>
+<ol><li>Program and output:</li></ol>
+<pre><code>def safe_divide(a, b):
+    try:
+        result = a / b
+    except ZeroDivisionError:
+        print(&quot;Cannot divide&quot;, a, &quot;by zero&quot;)
+        result = None
+    except TypeError:
+        print(&quot;Both values must be numbers&quot;)
+        result = None
+    return result
+
+print(safe_divide(20, 4))
+print(safe_divide(20, 0))
+print(safe_divide(20, &quot;4&quot;))</code></pre>
+<pre><code>5.0
+Cannot divide 20 by zero
+None
+Both values must be numbers
+None</code></pre>
+<ol><li>(a) <code>FileNotFoundError</code> (or <code>IOError</code>) for the missing file and <code>ValueError</code> for a line that is not a number. (b) and (c):</li></ol>
+<pre><code>def total_price(filename):
+    f = None
+    total = 0
+    try:
+        f = open(filename, &quot;r&quot;)
+        for line in f:
+            total = total + int(line)
+        print(&quot;Total =&quot;, total)
+    except FileNotFoundError:
+        print(&quot;File&quot;, filename, &quot;not found&quot;)
+    except ValueError:
+        print(&quot;File has a non-numeric line&quot;)
+    finally:
+        if f is not None:
+            f.close()
+        print(&quot;Check over&quot;)
+
+total_price(&quot;prices.txt&quot;)</code></pre>
+<p>File missing:</p>
+<pre><code>File prices.txt not found
+Check over</code></pre>
+<p>File containing 120, 80, 45:</p>
+<pre><code>Total = 245
+Check over</code></pre>
+<p>File containing 120 and fifty:</p>
+<pre><code>File has a non-numeric line
+Check over</code></pre>
+<p>(<code>int(line)</code> accepts a line such as <code>&quot;80\n&quot;</code> because <code>int()</code> ignores surrounding whitespace, including the newline.)</p>
+<ol><li>Program and a sample run (inputs 4, x, 7, 2.5, 10, 3, 6):</li></ol>
+<pre><code># Read 5 valid integers into a list, then show the average
+numbers = []
+while len(numbers) &lt; 5:
+    try:
+        n = int(input(&quot;Enter integer &quot; + str(len(numbers) + 1) + &quot;: &quot;))
+        numbers.append(n)
+    except ValueError:
+        print(&quot;That was not an integer, try again&quot;)
+try:
+    print(&quot;List:&quot;, numbers)
+    print(&quot;Average:&quot;, sum(numbers) / len(numbers))
+finally:
+    print(&quot;Thank you&quot;)</code></pre>
+<pre><code>Enter integer 1: 4
+Enter integer 2: x
+That was not an integer, try again
+Enter integer 2: 7
+Enter integer 3: 2.5
+That was not an integer, try again
+Enter integer 3: 10
+Enter integer 4: 3
+Enter integer 5: 6
+List: [4, 7, 10, 3, 6]
+Average: 6.0
+Thank you</code></pre>
+<p>Because <code>append()</code> comes after the conversion in the try block, an invalid entry is never added, and the loop asks again for the same position.</p>
+    </div></div>
+  </div>
+  <div class="wrap"><aside class="safe" role="note" aria-label="Important: please read"><p class="safe-h">🛡️ Please read before you study</p><ul><li><span aria-hidden="true">📘</span> For study only. These notes are prepared with the help of AI and checked, but they can still contain mistakes. Confirm important facts with your textbook, official sources and teachers. Always check the current CBSE syllabus for your session and follow your NCERT textbook and teachers.</li><li><span aria-hidden="true">🏛️</span> Aarambh is an independent, free library. It is not connected with or approved by CBSE, NCERT, UPSC, NTA, NMC, BCI, any university or any exam board.</li></ul><p class="safe-f">Found an error? <a class="lnk btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Computer%20Science%20%2F%20Chapter%203%20Exception%20Handling%20in%20Python.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a> · Read the full <a href="../../../terms/">Terms of use and disclaimer</a>.</p></aside></div>
+  <div class="wrap ch-end">
+    <button class="btn ch-done" type="button" data-done data-key="c12-computer-science/exception-handling-in-python" data-subj="c12-computer-science" data-title="Exception Handling in Python" data-sub="Class 12 Computer Science">✓ Mark this chapter as done</button>
+    <p class="ch-report">Spotted an error in this chapter? <a class="lnk btn--report" href="https://docs.google.com/forms/d/e/1FAIpQLSewDu-ofGHyS-bN3UBDmR1t9Okw2YTuu3mx8j4gvae9mz6i0g/viewform?usp=pp_url&amp;entry.874955627=%5BMISTAKE%5D%20Class%2012%20Computer%20Science%20%2F%20Chapter%203%20Exception%20Handling%20in%20Python.%20What%20is%20wrong%3A%20" target="_blank" rel="noopener noreferrer">⚠ Report a mistake</a> and it will be checked and fixed.</p>
+  </div>
+  <div class="wrap"><nav class="pn" aria-label="Chapters"><a class="pn-prev" href="../../../subjects/c12-computer-science/functions/"><span>Chapter 2</span>Functions</a><a class="pn-next" href="../../../subjects/c12-computer-science/file-handling-in-python/"><span>Chapter 4</span>File Handling in Python: Text and Binary Files</a></nav></div>
+</article>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p class="foot-name">Aarambh</p>
+    <p>Notes for school, UPSC, law, MBBS and personality development. Free to read, download and share for study.</p>
+    <p class="foot-links"><a href="../../../about/">About</a><a href="../../../privacy/">Privacy policy</a><a href="../../../terms/">Terms and disclaimer</a><a href="../../../feedback/">Feedback</a></p>
+    <p class="foot-small">Aarambh is an independent study resource. It is not affiliated with the Union Public Service Commission (UPSC), any government body, or any university.</p>
+    <p class="foot-small">Notes are prepared for exam revision. Check figures, dates and sections against your standard textbooks and the current syllabus before relying on them. MBBS notes are for exam study, not medical advice.</p>
+  </div>
+</footer>
+<script src="../../../assets/site.js?v=da087dc71c" defer></script>
+<script src="../../../assets/quiz.js?v=da087dc71c" defer></script>
+<script src="../../../assets/anim.js?v=da087dc71c" defer></script>
+<script src="../../../assets/level.js?v=da087dc71c" defer></script>
+<script src="../../../assets/solve.js?v=da087dc71c" defer></script>
+<script src="../../../assets/progress.js?v=da087dc71c" defer></script>
+<script src="../../../assets/ticker.js?v=da087dc71c" defer></script>
+<script src="../../../assets/mindmap.js?v=da087dc71c" defer></script>
+<script src="../../../assets/scenes.js?v=da087dc71c" defer></script>
+
+</body>
+</html>
