@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="300" fill="#fff"/>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+</defs>
+<text x="150" y="22" text-anchor="middle" font-weight="bold">Call stack (top = latest call)</text>
+<rect x="20" y="35" width="260" height="50" fill="#ffebee" stroke="#c62828"/>
+<text x="150" y="56" text-anchor="middle">average(450, 0)</text>
+<text x="150" y="75" text-anchor="middle" font-size="12">total / count raises ZeroDivisionError</text>
+<rect x="20" y="85" width="260" height="50" fill="#fafafa" stroke="#555"/>
+<text x="150" y="106" text-anchor="middle">report(450, 0)</text>
+<text x="150" y="125" text-anchor="middle" font-size="12">no try...except here</text>
+<rect x="20" y="135" width="260" height="50" fill="#e8f5e9" stroke="#2e7d32"/>
+<text x="150" y="156" text-anchor="middle">main()</text>
+<text x="150" y="175" text-anchor="middle" font-size="12">try ... except ZeroDivisionError</text>
+<rect x="20" y="185" width="260" height="50" fill="#fafafa" stroke="#555"/>
+<text x="150" y="206" text-anchor="middle">&lt;module&gt; (main program)</text>
+<text x="150" y="225" text-anchor="middle" font-size="12">calls main()</text>
+<line x1="295" y1="60" x2="295" y2="155" stroke="#c62828" stroke-width="2" marker-end="url(#ah)"/>
+<text x="305" y="55" font-size="13">1. Exception object created</text>
+<text x="305" y="71" font-size="13">   and thrown in average()</text>
+<text x="305" y="106" font-size="13">2. No handler: search moves</text>
+<text x="305" y="122" font-size="13">   down to report()</text>
+<text x="305" y="156" font-size="13">3. Handler found in main():</text>
+<text x="305" y="172" font-size="13">   exception is caught</text>
+<text x="20" y="265" font-size="13">If no frame down to &lt;module&gt; had a handler, the program would stop</text>
+<text x="20" y="283" font-size="13">and Python would print the traceback of all these calls.</text>
+</svg>
