@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 250" font-family="Arial, sans-serif" font-size="13">
+<rect width="520" height="250" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<text x="260.0" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">Managing e-waste: the 3 Rs</text>
+<rect x="20" y="55" width="140" height="80" rx="6" fill="#e8f0fe" stroke="#1f4e79"/>
+<text x="90.0" y="84.2" text-anchor="middle" font-size="12" font-weight="bold" fill="#222">REDUCE</text>
+<text x="90.0" y="99.2" text-anchor="middle" font-size="12" fill="#222">buy only when needed;</text>
+<text x="90.0" y="114.2" text-anchor="middle" font-size="12" fill="#222">repair, use longer</text>
+<line x1="162" y1="95" x2="188" y2="95" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="190" y="55" width="140" height="80" rx="6" fill="#e6f4ea" stroke="#2f7d32"/>
+<text x="260.0" y="84.2" text-anchor="middle" font-size="12" font-weight="bold" fill="#222">REUSE</text>
+<text x="260.0" y="99.2" text-anchor="middle" font-size="12" fill="#222">donate, sell,</text>
+<text x="260.0" y="114.2" text-anchor="middle" font-size="12" fill="#222">refurbish</text>
+<line x1="332" y1="95" x2="358" y2="95" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="360" y="55" width="140" height="80" rx="6" fill="#fff4e5" stroke="#a04000"/>
+<text x="430.0" y="84.2" text-anchor="middle" font-size="12" font-weight="bold" fill="#222">RECYCLE</text>
+<text x="430.0" y="99.2" text-anchor="middle" font-size="12" fill="#222">authorised recycler,</text>
+<text x="430.0" y="114.2" text-anchor="middle" font-size="12" fill="#222">take-back scheme</text>
+<rect x="20" y="160" width="480" height="70" rx="6" fill="#fdecea" stroke="#b00020"/>
+<text x="260.0" y="184.2" text-anchor="middle" font-size="12" fill="#222">Never burn or dump: lead, mercury, cadmium, beryllium and PVC</text>
+<text x="260.0" y="199.2" text-anchor="middle" font-size="12" fill="#222">poison soil, water and air and harm kidneys, nerves and lungs.</text>
+<text x="260.0" y="214.2" text-anchor="middle" font-size="12" fill="#222">India: polluter pays · Extended Producer Responsibility (E-Waste Rules, 2022)</text>
+</svg>
