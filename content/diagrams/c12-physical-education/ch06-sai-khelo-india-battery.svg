@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 310" font-family="Arial, sans-serif">
+<rect width="540" height="310" fill="#fff"/>
+<text x="270" y="24" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">SAI Khelo India Fitness Test in schools</text>
+<rect x="15" y="40" width="200" height="28" fill="#2b8a3e"/><text x="115" y="59" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">Age 5–8 yrs (Classes 1–3)</text>
+<rect x="235" y="40" width="290" height="28" fill="#1f4e79"/><text x="380" y="59" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">Age 9–18 yrs (Classes 4–12)</text>
+<rect x="15" y="74" width="200" height="32" fill="#e6f4ea" stroke="#bbb"/>
+<text x="25" y="88" font-size="11.5" font-weight="bold" fill="#222">BMI</text><text x="25" y="101" font-size="10.5" fill="#444">body composition</text>
+<rect x="15" y="110" width="200" height="32" fill="#e6f4ea" stroke="#bbb"/>
+<text x="25" y="124" font-size="11.5" font-weight="bold" fill="#222">Flamingo balance</text><text x="25" y="137" font-size="10.5" fill="#444">static balance</text>
+<rect x="15" y="146" width="200" height="32" fill="#e6f4ea" stroke="#bbb"/>
+<text x="25" y="160" font-size="11.5" font-weight="bold" fill="#222">Plate tapping</text><text x="25" y="173" font-size="10.5" fill="#444">speed + coordination of limbs</text>
+<rect x="235" y="74" width="290" height="32" fill="#e8f0fe" stroke="#bbb"/>
+<text x="245" y="88" font-size="11.5" font-weight="bold" fill="#222">BMI</text><text x="245" y="101" font-size="10.5" fill="#444">body composition</text>
+<rect x="235" y="110" width="290" height="32" fill="#e8f0fe" stroke="#bbb"/>
+<text x="245" y="124" font-size="11.5" font-weight="bold" fill="#222">50 m dash</text><text x="245" y="137" font-size="10.5" fill="#444">speed / acceleration</text>
+<rect x="235" y="146" width="290" height="32" fill="#e8f0fe" stroke="#bbb"/>
+<text x="245" y="160" font-size="11.5" font-weight="bold" fill="#222">600 m run/walk</text><text x="245" y="173" font-size="10.5" fill="#444">cardiovascular endurance</text>
+<rect x="235" y="182" width="290" height="32" fill="#e8f0fe" stroke="#bbb"/>
+<text x="245" y="196" font-size="11.5" font-weight="bold" fill="#222">Sit and reach</text><text x="245" y="209" font-size="10.5" fill="#444">flexibility (low back, hamstrings)</text>
+<rect x="235" y="218" width="290" height="32" fill="#e8f0fe" stroke="#bbb"/>
+<text x="245" y="232" font-size="11.5" font-weight="bold" fill="#222">Partial curl-up (30 s)</text><text x="245" y="245" font-size="10.5" fill="#444">abdominal strength + endurance</text>
+<rect x="235" y="254" width="290" height="32" fill="#e8f0fe" stroke="#bbb"/>
+<text x="245" y="268" font-size="11.5" font-weight="bold" fill="#222">Push-ups (boys) / modified push-ups (girls)</text><text x="245" y="281" font-size="10.5" fill="#444">upper-body strength and endurance</text>
+<text x="270" y="300" text-anchor="middle" font-size="10.5" fill="#555">BMI is the only item common to both age groups.</text>
+</svg>
