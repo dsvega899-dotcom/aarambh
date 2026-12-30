@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 240" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="240" fill="#fff"/>
+<text x="260" y="26" text-anchor="middle" font-size="16" font-weight="bold">subject = "COMPUTER"</text>
+<text x="20" y="70" font-size="12" fill="#1a5fb4">Positive</text>
+<text x="20" y="84" font-size="12" fill="#1a5fb4">index</text>
+<text x="20" y="168" font-size="12" fill="#c01c28">Negative</text>
+<text x="20" y="182" font-size="12" fill="#c01c28">index</text>
+<text x="115" y="80" text-anchor="middle" fill="#1a5fb4" font-weight="bold">0</text>
+<rect x="90" y="95" width="50" height="50" fill="#f1f5fb" stroke="#333" stroke-width="1.5"/>
+<text x="115" y="127" text-anchor="middle" font-size="20" font-weight="bold">C</text>
+<text x="115" y="175" text-anchor="middle" fill="#c01c28" font-weight="bold">-8</text>
+<text x="165" y="80" text-anchor="middle" fill="#1a5fb4" font-weight="bold">1</text>
+<rect x="140" y="95" width="50" height="50" fill="#f1f5fb" stroke="#333" stroke-width="1.5"/>
+<text x="165" y="127" text-anchor="middle" font-size="20" font-weight="bold">O</text>
+<text x="165" y="175" text-anchor="middle" fill="#c01c28" font-weight="bold">-7</text>
+<text x="215" y="80" text-anchor="middle" fill="#1a5fb4" font-weight="bold">2</text>
+<rect x="190" y="95" width="50" height="50" fill="#f1f5fb" stroke="#333" stroke-width="1.5"/>
+<text x="215" y="127" text-anchor="middle" font-size="20" font-weight="bold">M</text>
+<text x="215" y="175" text-anchor="middle" fill="#c01c28" font-weight="bold">-6</text>
+<text x="265" y="80" text-anchor="middle" fill="#1a5fb4" font-weight="bold">3</text>
+<rect x="240" y="95" width="50" height="50" fill="#f1f5fb" stroke="#333" stroke-width="1.5"/>
+<text x="265" y="127" text-anchor="middle" font-size="20" font-weight="bold">P</text>
+<text x="265" y="175" text-anchor="middle" fill="#c01c28" font-weight="bold">-5</text>
+<text x="315" y="80" text-anchor="middle" fill="#1a5fb4" font-weight="bold">4</text>
+<rect x="290" y="95" width="50" height="50" fill="#f1f5fb" stroke="#333" stroke-width="1.5"/>
+<text x="315" y="127" text-anchor="middle" font-size="20" font-weight="bold">U</text>
+<text x="315" y="175" text-anchor="middle" fill="#c01c28" font-weight="bold">-4</text>
+<text x="365" y="80" text-anchor="middle" fill="#1a5fb4" font-weight="bold">5</text>
+<rect x="340" y="95" width="50" height="50" fill="#f1f5fb" stroke="#333" stroke-width="1.5"/>
+<text x="365" y="127" text-anchor="middle" font-size="20" font-weight="bold">T</text>
+<text x="365" y="175" text-anchor="middle" fill="#c01c28" font-weight="bold">-3</text>
+<text x="415" y="80" text-anchor="middle" fill="#1a5fb4" font-weight="bold">6</text>
+<rect x="390" y="95" width="50" height="50" fill="#f1f5fb" stroke="#333" stroke-width="1.5"/>
+<text x="415" y="127" text-anchor="middle" font-size="20" font-weight="bold">E</text>
+<text x="415" y="175" text-anchor="middle" fill="#c01c28" font-weight="bold">-2</text>
+<text x="465" y="80" text-anchor="middle" fill="#1a5fb4" font-weight="bold">7</text>
+<rect x="440" y="95" width="50" height="50" fill="#f1f5fb" stroke="#333" stroke-width="1.5"/>
+<text x="465" y="127" text-anchor="middle" font-size="20" font-weight="bold">R</text>
+<text x="465" y="175" text-anchor="middle" fill="#c01c28" font-weight="bold">-1</text>
+<text x="140" y="210" text-anchor="middle" font-size="13">subject[0] = subject[-8] = 'C'</text><text x="380" y="210" text-anchor="middle" font-size="13">subject[7] = subject[-1] = 'R'</text>
+<text x="180" y="230" text-anchor="middle" font-size="13">subject[2:5] = 'MPU' (index 5 is not included)</text><text x="420" y="230" text-anchor="middle" font-size="13">len(subject) = 8</text>
+</svg>
