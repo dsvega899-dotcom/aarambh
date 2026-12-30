@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 290" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="290" fill="#fff"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#444"/></marker></defs>
+<text x="260" y="20" text-anchor="middle" font-size="13" font-weight="bold">Peaceful settlement of disputes (UN Charter Arts. 2(3), 33)</text>
+<rect x="15" y="34" width="240" height="20" fill="#fff8e1" stroke="#f9a825"/>
+<text x="135" y="48" text-anchor="middle" font-weight="bold">Diplomatic methods (non-binding)</text>
+<rect x="265" y="34" width="240" height="20" fill="#e3f2fd" stroke="#1565c0"/>
+<text x="385" y="48" text-anchor="middle" font-weight="bold">Legal methods (binding)</text>
+<g>
+<rect x="15" y="60" width="240" height="30" rx="4" fill="#fffde7" stroke="#f9a825"/>
+<text x="22" y="73" font-weight="bold">Negotiation</text><text x="22" y="85">parties talk directly (Simla 1972)</text>
+<rect x="15" y="94" width="240" height="30" rx="4" fill="#fffde7" stroke="#f9a825"/>
+<text x="22" y="107" font-weight="bold">Good offices</text><text x="22" y="119">third party only brings them together</text>
+<rect x="15" y="128" width="240" height="30" rx="4" fill="#fffde7" stroke="#f9a825"/>
+<text x="22" y="141" font-weight="bold">Mediation</text><text x="22" y="153">third party proposes terms (Tashkent 1966)</text>
+<rect x="15" y="162" width="240" height="30" rx="4" fill="#fffde7" stroke="#f9a825"/>
+<text x="22" y="175" font-weight="bold">Inquiry</text><text x="22" y="187">impartial fact-finding</text>
+<rect x="15" y="196" width="240" height="30" rx="4" fill="#fffde7" stroke="#f9a825"/>
+<text x="22" y="209" font-weight="bold">Conciliation</text><text x="22" y="221">commission makes non-binding proposals</text>
+</g>
+<g>
+<rect x="265" y="60" width="240" height="44" rx="4" fill="#e8f0fe" stroke="#1565c0"/>
+<text x="272" y="73" font-weight="bold">Arbitration - PCA (1899, The Hague)</text>
+<text x="272" y="86">parties pick arbitrators; binding award</text>
+<text x="272" y="98">(Kishenganga 2013, Enrica Lexie 2020)</text>
+<rect x="265" y="108" width="240" height="56" rx="4" fill="#e8f0fe" stroke="#1565c0"/>
+<text x="272" y="121" font-weight="bold">ICJ - UN's principal judicial organ</text>
+<text x="272" y="134">states only; needs consent; 15 judges</text>
+<text x="272" y="147">judgment final, binds parties (Art. 59)</text>
+<text x="272" y="159">advisory opinions not binding</text>
+<rect x="265" y="168" width="240" height="58" rx="4" fill="#ede7f6" stroke="#5e35b1"/>
+<text x="272" y="181" font-weight="bold">ICC - Rome Statute 1998 (in force 2002)</text>
+<text x="272" y="194">tries INDIVIDUALS: genocide, crimes against</text>
+<text x="272" y="207">humanity, war crimes, aggression</text>
+<text x="272" y="220">complementary; India not a party</text>
+</g>
+<line x1="135" y1="232" x2="135" y2="246" stroke="#444" marker-end="url(#a)"/>
+<line x1="385" y1="232" x2="385" y2="246" stroke="#444" marker-end="url(#a)"/>
+<rect x="15" y="250" width="240" height="32" rx="4" fill="#f5f5f5" stroke="#9e9e9e"/>
+<text x="135" y="263" text-anchor="middle">Flexible and keeps relations friendly,</text>
+<text x="135" y="276" text-anchor="middle">but no duty to accept the outcome</text>
+<rect x="265" y="250" width="240" height="32" rx="4" fill="#f5f5f5" stroke="#9e9e9e"/>
+<text x="385" y="263" text-anchor="middle">Binding, but needs consent; Art. 94 via UNSC</text>
+<text x="385" y="276" text-anchor="middle">Also: WTO DSB, ITLOS, ICSID</text>
+</svg>

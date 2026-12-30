@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 320" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="320" fill="#fff"/>
+<text x="260" y="22" text-anchor="middle" font-size="13" font-weight="bold">How international law evolved</text>
+<line x1="15" y1="160" x2="505" y2="160" stroke="#37474f" stroke-width="3"/>
+<circle cx="45" cy="160" r="5" fill="#1565c0"/>
+<line x1="45" y1="155" x2="45" y2="78" stroke="#90a4ae"/>
+<text x="45" y="48" text-anchor="middle" font-weight="bold" fill="#1565c0">c.1259 BCE</text>
+<text x="45" y="60" text-anchor="middle" font-size="9">Egypt-Hittite</text><text x="45" y="71" text-anchor="middle" font-size="9">peace treaty</text>
+<circle cx="88" cy="160" r="5" fill="#1565c0"/>
+<line x1="88" y1="165" x2="88" y2="216" stroke="#90a4ae"/>
+<text x="88" y="228" text-anchor="middle" font-weight="bold" fill="#1565c0">1625</text>
+<text x="88" y="240" text-anchor="middle" font-size="9">Grotius: On the</text><text x="88" y="251" text-anchor="middle" font-size="9">Law of War and Peace</text>
+<circle cx="131" cy="160" r="5" fill="#1565c0"/>
+<line x1="131" y1="155" x2="131" y2="128" stroke="#90a4ae"/>
+<text x="131" y="98" text-anchor="middle" font-weight="bold" fill="#1565c0">1648</text>
+<text x="131" y="110" text-anchor="middle" font-size="9">Peace of</text><text x="131" y="121" text-anchor="middle" font-size="9">Westphalia</text>
+<circle cx="174" cy="160" r="5" fill="#1565c0"/>
+<line x1="174" y1="165" x2="174" y2="166" stroke="#90a4ae"/>
+<text x="174" y="178" text-anchor="middle" font-weight="bold" fill="#1565c0">1780</text>
+<text x="174" y="190" text-anchor="middle" font-size="9">Bentham coins</text><text x="174" y="201" text-anchor="middle" font-size="9">'international law'</text>
+<circle cx="217" cy="160" r="5" fill="#1565c0"/>
+<line x1="217" y1="155" x2="217" y2="78" stroke="#90a4ae"/>
+<text x="217" y="48" text-anchor="middle" font-weight="bold" fill="#1565c0">1899</text>
+<text x="217" y="60" text-anchor="middle" font-size="9">Hague Conference;</text><text x="217" y="71" text-anchor="middle" font-size="9">PCA set up</text>
+<circle cx="260" cy="160" r="5" fill="#1565c0"/>
+<line x1="260" y1="165" x2="260" y2="216" stroke="#90a4ae"/>
+<text x="260" y="228" text-anchor="middle" font-weight="bold" fill="#1565c0">1919-20</text>
+<text x="260" y="240" text-anchor="middle" font-size="9">League of</text><text x="260" y="251" text-anchor="middle" font-size="9">Nations</text>
+<circle cx="303" cy="160" r="5" fill="#1565c0"/>
+<line x1="303" y1="155" x2="303" y2="128" stroke="#90a4ae"/>
+<text x="303" y="98" text-anchor="middle" font-weight="bold" fill="#1565c0">1945</text>
+<text x="303" y="110" text-anchor="middle" font-size="9">UN Charter;</text><text x="303" y="121" text-anchor="middle" font-size="9">ICJ (1946)</text>
+<circle cx="346" cy="160" r="5" fill="#1565c0"/>
+<line x1="346" y1="165" x2="346" y2="166" stroke="#90a4ae"/>
+<text x="346" y="178" text-anchor="middle" font-weight="bold" fill="#1565c0">1948</text>
+<text x="346" y="190" text-anchor="middle" font-size="9">UDHR;</text><text x="346" y="201" text-anchor="middle" font-size="9">Genocide Conv.</text>
+<circle cx="389" cy="160" r="5" fill="#1565c0"/>
+<line x1="389" y1="155" x2="389" y2="78" stroke="#90a4ae"/>
+<text x="389" y="48" text-anchor="middle" font-weight="bold" fill="#1565c0">1966</text>
+<text x="389" y="60" text-anchor="middle" font-size="9">ICCPR &amp; ICESCR</text><text x="389" y="71" text-anchor="middle" font-size="9">(in force 1976)</text>
+<circle cx="432" cy="160" r="5" fill="#1565c0"/>
+<line x1="432" y1="165" x2="432" y2="216" stroke="#90a4ae"/>
+<text x="432" y="228" text-anchor="middle" font-weight="bold" fill="#1565c0">1969</text>
+<text x="432" y="240" text-anchor="middle" font-size="9">Vienna Conv. on</text><text x="432" y="251" text-anchor="middle" font-size="9">Law of Treaties</text>
+<circle cx="475" cy="160" r="5" fill="#1565c0"/>
+<line x1="475" y1="155" x2="475" y2="128" stroke="#90a4ae"/>
+<text x="475" y="98" text-anchor="middle" font-weight="bold" fill="#1565c0">1998</text>
+<text x="475" y="110" text-anchor="middle" font-size="9">Rome Statute</text><text x="475" y="121" text-anchor="middle" font-size="9">(ICC from 2002)</text>
+<text x="260" y="300" text-anchor="middle" font-style="italic">Grotius (1583-1645) is the father of modern international law; Bentham gave it its name.</text>
+</svg>

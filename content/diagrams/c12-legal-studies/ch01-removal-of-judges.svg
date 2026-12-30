@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 310" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="310" fill="#fff"/>
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#555"/></marker></defs>
+<text x="260" y="16" text-anchor="middle" font-size="12" font-weight="bold">Removal of a Supreme Court or High Court judge</text>
+<text x="260" y="30" text-anchor="middle" fill="#555">Art 124(4); Art 217(1)(b) with Art 218; Judges (Inquiry) Act, 1968 · grounds: proved misbehaviour or incapacity</text>
+<rect x="20" y="42" width="300" height="46" rx="6" fill="#ddebf7" stroke="#2e75b6"/>
+<text x="30" y="58" font-weight="bold">Step 1 · Notice of motion</text>
+<text x="30" y="72">signed by 100+ Lok Sabha MPs (to the Speaker) or</text>
+<text x="30" y="84">50+ Rajya Sabha MPs (to the Chairman)</text>
+<rect x="20" y="104" width="300" height="46" rx="6" fill="#ddebf7" stroke="#2e75b6"/>
+<text x="30" y="120" font-weight="bold">Step 2 · Inquiry Committee (s.3(2) of the 1968 Act)</text>
+<text x="30" y="134">a Supreme Court judge + a High Court Chief Justice</text>
+<text x="30" y="146">+ a distinguished jurist</text>
+<rect x="20" y="166" width="300" height="58" rx="6" fill="#ddebf7" stroke="#2e75b6"/>
+<text x="30" y="182" font-weight="bold">Step 3 · Report and vote in each House</text>
+<text x="30" y="196">if the judge is found guilty: motion passed by a majority</text>
+<text x="30" y="208">of total membership AND two-thirds of members</text>
+<text x="30" y="220">present and voting, in the same session</text>
+<rect x="20" y="240" width="300" height="34" rx="6" fill="#1f4e79"/>
+<text x="30" y="256" font-weight="bold" fill="#fff">Step 4 · Address to the President</text>
+<text x="30" y="268" fill="#fff">the President orders the judge's removal</text>
+<line x1="170" y1="88" x2="170" y2="101" stroke="#555" marker-end="url(#ar)"/>
+<line x1="170" y1="150" x2="170" y2="163" stroke="#555" marker-end="url(#ar)"/>
+<line x1="170" y1="224" x2="170" y2="237" stroke="#555" marker-end="url(#ar)"/>
+<rect x="340" y="42" width="165" height="46" rx="6" fill="#fff" stroke="#c55a11" stroke-dasharray="4,3"/>
+<text x="348" y="58" fill="#c55a11">Presiding officer may admit</text>
+<text x="348" y="72" fill="#c55a11">or refuse the notice; if</text>
+<text x="348" y="84" fill="#c55a11">refused, the matter ends</text>
+<rect x="340" y="104" width="165" height="46" rx="6" fill="#fff" stroke="#c55a11" stroke-dasharray="4,3"/>
+<text x="348" y="120" fill="#c55a11">If the committee finds the</text>
+<text x="348" y="134" fill="#c55a11">judge not guilty, the motion</text>
+<text x="348" y="146" fill="#c55a11">is not taken further</text>
+<rect x="340" y="166" width="165" height="108" rx="6" fill="#f2f2f2" stroke="#7f7f7f"/>
+<text x="348" y="182" font-weight="bold">Record so far</text>
+<text x="348" y="197">No judge has ever been</text>
+<text x="348" y="210">removed. V. Ramaswami (1993)</text>
+<text x="348" y="223">survived the Lok Sabha vote;</text>
+<text x="348" y="236">Soumitra Sen (2011) resigned</text>
+<text x="348" y="249">after the Rajya Sabha voted;</text>
+<text x="348" y="262">others resigned or lapsed.</text>
+<text x="260" y="298" text-anchor="middle" fill="#555">District judges: removed by the State (Governor) in consultation with the High Court (control under Art 235).</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="360" fill="#fff"/>
+<defs><marker id="up" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#555"/></marker></defs>
+<text x="260" y="16" text-anchor="middle" font-size="12" font-weight="bold">Hierarchy of courts in India (appeals go upwards)</text>
+<rect x="150" y="26" width="220" height="40" rx="6" fill="#1f4e79"/>
+<text x="260" y="43" text-anchor="middle" fill="#fff" font-weight="bold" font-size="11">Supreme Court of India</text>
+<text x="260" y="58" text-anchor="middle" fill="#fff">Arts 124–147 · CJI + up to 37 judges (2026 Act)</text>
+<rect x="135" y="90" width="240" height="40" rx="6" fill="#2e75b6"/>
+<text x="260" y="107" text-anchor="middle" fill="#fff" font-weight="bold" font-size="11">High Courts (25)</text>
+<text x="260" y="122" text-anchor="middle" fill="#fff">Arts 214–231 · writs Art 226 · control Art 227</text>
+<rect x="385" y="90" width="125" height="40" rx="6" fill="#fff" stroke="#c55a11" stroke-dasharray="4,3"/>
+<text x="447" y="106" text-anchor="middle" fill="#c55a11" font-weight="bold">Tribunals</text>
+<text x="447" y="121" text-anchor="middle" fill="#c55a11">Arts 323A / 323B</text>
+<line x1="385" y1="110" x2="377" y2="110" stroke="#c55a11" marker-end="url(#up)"/>
+<line x1="260" y1="90" x2="260" y2="69" stroke="#555" marker-end="url(#up)"/>
+<text x="20" y="160" font-weight="bold" fill="#1f4e79">CIVIL SIDE</text>
+<text x="340" y="160" font-weight="bold" fill="#1f4e79">CRIMINAL SIDE (BNSS 2023)</text>
+<rect x="20" y="168" width="220" height="34" rx="5" fill="#ddebf7" stroke="#2e75b6"/>
+<text x="130" y="183" text-anchor="middle" font-weight="bold">District Court — District Judge</text>
+<text x="130" y="196" text-anchor="middle">Arts 233–237 (appointed by Governor)</text>
+<rect x="280" y="168" width="220" height="34" rx="5" fill="#ddebf7" stroke="#2e75b6"/>
+<text x="390" y="183" text-anchor="middle" font-weight="bold">Court of Session — Sessions Judge</text>
+<text x="390" y="196" text-anchor="middle">same person as District Judge</text>
+<line x1="200" y1="168" x2="215" y2="133" stroke="#555" marker-end="url(#up)"/>
+<line x1="320" y1="168" x2="305" y2="133" stroke="#555" marker-end="url(#up)"/>
+<rect x="20" y="222" width="220" height="28" rx="5" fill="#f2f2f2" stroke="#7f7f7f"/>
+<text x="130" y="240" text-anchor="middle">Senior Civil Judge (Sub-Court)</text>
+<rect x="20" y="266" width="220" height="28" rx="5" fill="#f2f2f2" stroke="#7f7f7f"/>
+<text x="130" y="284" text-anchor="middle">Principal Junior Civil Judge</text>
+<rect x="20" y="310" width="220" height="28" rx="5" fill="#f2f2f2" stroke="#7f7f7f"/>
+<text x="130" y="328" text-anchor="middle">Junior Civil Judge / District Munsiff</text>
+<rect x="280" y="222" width="220" height="28" rx="5" fill="#f2f2f2" stroke="#7f7f7f"/>
+<text x="390" y="240" text-anchor="middle">Chief Judicial Magistrate (up to 7 yrs)</text>
+<rect x="280" y="266" width="220" height="28" rx="5" fill="#f2f2f2" stroke="#7f7f7f"/>
+<text x="390" y="284" text-anchor="middle">Judicial Magistrate First Class (3 yrs)</text>
+<rect x="280" y="310" width="220" height="28" rx="5" fill="#f2f2f2" stroke="#7f7f7f"/>
+<text x="390" y="328" text-anchor="middle">Judicial Magistrate Second Class (1 yr)</text>
+<line x1="130" y1="222" x2="130" y2="205" stroke="#555" marker-end="url(#up)"/>
+<line x1="130" y1="266" x2="130" y2="253" stroke="#555" marker-end="url(#up)"/>
+<line x1="130" y1="310" x2="130" y2="297" stroke="#555" marker-end="url(#up)"/>
+<line x1="390" y1="222" x2="390" y2="205" stroke="#555" marker-end="url(#up)"/>
+<line x1="390" y1="266" x2="390" y2="253" stroke="#555" marker-end="url(#up)"/>
+<line x1="390" y1="310" x2="390" y2="297" stroke="#555" marker-end="url(#up)"/>
+<text x="260" y="352" text-anchor="middle" fill="#555">Lower courts mainly find the facts; higher courts mainly settle questions of law.</text>
+</svg>

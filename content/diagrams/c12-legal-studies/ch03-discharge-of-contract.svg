@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="300" fill="#fff"/>
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#444"/></marker></defs>
+<text x="260" y="20" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">Six modes of discharge of a contract</text>
+<rect x="190" y="32" width="140" height="28" rx="6" fill="#fff4e0" stroke="#c98a1a"/>
+<text x="260" y="50" text-anchor="middle" font-weight="bold">Discharge of contract</text>
+<line x1="260" y1="60" x2="260" y2="72" stroke="#444"/>
+<line x1="45" y1="72" x2="475" y2="72" stroke="#444"/>
+<line x1="45" y1="72" x2="45" y2="86" stroke="#444" marker-end="url(#ar)"/>
+<line x1="131" y1="72" x2="131" y2="86" stroke="#444" marker-end="url(#ar)"/>
+<line x1="217" y1="72" x2="217" y2="86" stroke="#444" marker-end="url(#ar)"/>
+<line x1="303" y1="72" x2="303" y2="86" stroke="#444" marker-end="url(#ar)"/>
+<line x1="389" y1="72" x2="389" y2="86" stroke="#444" marker-end="url(#ar)"/>
+<line x1="475" y1="72" x2="475" y2="86" stroke="#444" marker-end="url(#ar)"/>
+<rect x="5" y="88" width="80" height="46" rx="5" fill="#e3f4e6" stroke="#2f8a43"/>
+<text x="45" y="106" text-anchor="middle" font-weight="bold">1. Performance</text>
+<text x="45" y="119" text-anchor="middle">s.37: both sides</text>
+<text x="45" y="129" text-anchor="middle">perform</text>
+<rect x="91" y="88" width="80" height="46" rx="5" fill="#e8f0fb" stroke="#3a6fb0"/>
+<text x="131" y="106" text-anchor="middle" font-weight="bold">2. Agreement</text>
+<text x="131" y="121" text-anchor="middle">ss.62–63</text>
+<rect x="177" y="88" width="80" height="46" rx="5" fill="#f3f3f3" stroke="#777"/>
+<text x="217" y="106" text-anchor="middle" font-weight="bold">3. Impossibility</text>
+<text x="217" y="119" text-anchor="middle">s.56</text>
+<text x="217" y="129" text-anchor="middle">(frustration)</text>
+<rect x="263" y="88" width="80" height="46" rx="5" fill="#f3f3f3" stroke="#777"/>
+<text x="303" y="106" text-anchor="middle" font-weight="bold">4. Lapse of time</text>
+<text x="303" y="119" text-anchor="middle">Limitation</text>
+<text x="303" y="129" text-anchor="middle">Act, 1963</text>
+<rect x="349" y="88" width="80" height="46" rx="5" fill="#f3f3f3" stroke="#777"/>
+<text x="389" y="106" text-anchor="middle" font-weight="bold">5. Operation</text>
+<text x="389" y="121" text-anchor="middle">of law</text>
+<rect x="435" y="88" width="80" height="46" rx="5" fill="#fdeaea" stroke="#b03a3a"/>
+<text x="475" y="106" text-anchor="middle" font-weight="bold">6. Breach</text>
+<text x="475" y="119" text-anchor="middle">actual or</text>
+<text x="475" y="129" text-anchor="middle">anticipatory</text>
+<line x1="131" y1="132" x2="131" y2="150" stroke="#444" marker-end="url(#ar)"/>
+<rect x="5" y="152" width="250" height="138" rx="5" fill="#f7faff" stroke="#3a6fb0"/>
+<text x="15" y="168" font-weight="bold">By agreement (consent of parties)</text>
+<text x="15" y="184">Novation: new contract replaces old (s.62)</text>
+<text x="15" y="199">Rescission: contract cancelled (s.62)</text>
+<text x="15" y="214">Alteration: terms changed, same parties (s.62)</text>
+<text x="15" y="229">Remission: less accepted in full (s.63)</text>
+<text x="15" y="244">Waiver: promisee gives up rights (s.63)</text>
+<text x="15" y="259">Merger: inferior right merges into</text>
+<text x="15" y="273">a superior right of the same party</text>
+<line x1="217" y1="132" x2="300" y2="150" stroke="#444" marker-end="url(#ar)"/>
+<line x1="389" y1="132" x2="389" y2="150" stroke="#444" marker-end="url(#ar)"/>
+<line x1="475" y1="132" x2="475" y2="150" stroke="#444" marker-end="url(#ar)"/>
+<rect x="263" y="152" width="252" height="138" rx="5" fill="#fafafa" stroke="#777"/>
+<text x="273" y="168" font-weight="bold">Examples of the other modes</text>
+<text x="273" y="184">Impossibility: subject matter destroyed, death</text>
+<text x="273" y="198">or incapacity, war, change in law</text>
+<text x="273" y="214">Operation of law: death (personal contracts),</text>
+<text x="273" y="228">insolvency, merger, unauthorised alteration</text>
+<text x="273" y="244">Breach: refusal before the due date</text>
+<text x="273" y="258">(anticipatory, s.39) or failure on the date</text>
+<text x="273" y="272">(actual); remedy: damages (s.73) or</text>
+<text x="273" y="285">specific performance (Specific Relief Act)</text>
+</svg>

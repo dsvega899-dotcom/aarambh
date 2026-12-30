@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="300" fill="#fff"/>
+<text x="260" y="18" text-anchor="middle" font-size="12" font-weight="bold">Six forms of legal entity at a glance</text>
+<rect x="10" y="28" width="500" height="26" fill="#1f4e79"/>
+<g fill="#fff" font-weight="bold" text-anchor="middle">
+<text x="62" y="45">Form (law)</text><text x="172" y="45">Members</text><text x="262" y="45">Liability</text>
+<text x="352" y="45">Separate entity?</text><text x="452" y="45">Can invite public?</text>
+</g>
+<g stroke="#999" fill="none">
+<rect x="10" y="54" width="500" height="216"/>
+<line x1="114" y1="28" x2="114" y2="270"/><line x1="230" y1="28" x2="230" y2="270"/><line x1="296" y1="28" x2="296" y2="270"/><line x1="404" y1="28" x2="404" y2="270"/>
+<line x1="10" y1="90" x2="510" y2="90"/><line x1="10" y1="126" x2="510" y2="126"/><line x1="10" y1="162" x2="510" y2="162"/>
+<line x1="10" y1="198" x2="510" y2="198"/><line x1="10" y1="234" x2="510" y2="234"/>
+</g>
+<rect x="11" y="55" width="103" height="35" fill="#f4cccc"/><rect x="11" y="91" width="103" height="35" fill="#f4cccc"/>
+<rect x="11" y="127" width="103" height="35" fill="#fff2cc"/><rect x="11" y="163" width="103" height="35" fill="#d9ead3"/>
+<rect x="11" y="199" width="103" height="35" fill="#d9ead3"/><rect x="11" y="235" width="103" height="35" fill="#d9ead3"/>
+<g text-anchor="middle">
+<text x="62" y="70" font-weight="bold">Sole proprietorship</text><text x="62" y="83">(no special Act)</text>
+<text x="62" y="106" font-weight="bold">Partnership firm</text><text x="62" y="119">(Partnership Act 1932)</text>
+<text x="62" y="142" font-weight="bold">LLP</text><text x="62" y="155">(LLP Act 2008)</text>
+<text x="62" y="178" font-weight="bold" font-size="9.5">One Person Co. (OPC)</text><text x="62" y="191">(Cos Act s.2(62))</text>
+<text x="62" y="214" font-weight="bold">Private company</text><text x="62" y="227">(Cos Act s.2(68))</text>
+<text x="62" y="250" font-weight="bold">Public company</text><text x="62" y="263">(Cos Act s.2(71))</text>
+<text x="172" y="76">exactly 1</text>
+<text x="172" y="106">2 to 50</text><text x="172" y="119">(s.464 + rule 10)</text>
+<text x="172" y="142">min 2, no max</text><text x="172" y="155">(2 designated partners)</text>
+<text x="172" y="178">exactly 1 member</text><text x="172" y="191">+ a nominee</text>
+<text x="172" y="214">2 to 200</text><text x="172" y="227">(min 2 directors)</text>
+<text x="172" y="250">min 7, no max</text><text x="172" y="263">(min 3 directors)</text>
+<text x="263" y="76">Unlimited</text>
+<text x="263" y="100">Unlimited,</text><text x="263" y="112">joint and</text><text x="263" y="124">several</text>
+<text x="263" y="142">Limited to</text><text x="263" y="155">contribution</text>
+<text x="263" y="182">Limited</text><text x="263" y="218">Limited</text><text x="263" y="254">Limited</text>
+<text x="350" y="76">No</text>
+<text x="350" y="106">No (firm = partners</text><text x="350" y="119">collectively)</text>
+<text x="350" y="142">Yes, body corporate,</text><text x="350" y="155">perpetual succession</text>
+<text x="350" y="182">Yes</text><text x="350" y="218">Yes</text><text x="350" y="254">Yes (listed or unlisted)</text>
+<text x="457" y="76">No</text><text x="457" y="112">No</text>
+<text x="457" y="142">No (private funds</text><text x="457" y="155">and partners only)</text>
+<text x="457" y="182">No</text>
+<text x="457" y="214">No, barred by</text><text x="457" y="227">its articles</text>
+<text x="457" y="250" font-weight="bold">Yes, by</text><text x="457" y="263" font-weight="bold">prospectus</text>
+</g>
+<text x="260" y="290" text-anchor="middle" fill="#444">Red: owners personally liable · Yellow: hybrid · Green: companies under the Companies Act 2013</text>
+</svg>

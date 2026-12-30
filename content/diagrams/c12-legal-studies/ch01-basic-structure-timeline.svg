@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#fff"/>
+<text x="260" y="18" text-anchor="middle" font-size="12" font-weight="bold">How the basic structure doctrine evolved</text>
+<line x1="20" y1="130" x2="500" y2="130" stroke="#1f4e79" stroke-width="3"/>
+<g>
+<circle cx="40" cy="130" r="6" fill="#1f4e79"/>
+<text x="40" y="118" text-anchor="middle" font-weight="bold">1951</text>
+<rect x="8" y="34" width="108" height="72" rx="5" fill="#ddebf7" stroke="#2e75b6"/>
+<text x="62" y="49" text-anchor="middle" font-weight="bold">Shankari Prasad</text>
+<text x="62" y="64" text-anchor="middle">Art 368 power covers</text>
+<text x="62" y="77" text-anchor="middle">Fundamental Rights</text>
+<text x="62" y="92" text-anchor="middle">too</text>
+</g>
+<g>
+<circle cx="135" cy="130" r="6" fill="#1f4e79"/>
+<text x="135" y="152" text-anchor="middle" font-weight="bold">1967</text>
+<rect x="80" y="160" width="110" height="72" rx="5" fill="#fce4d6" stroke="#c55a11"/>
+<text x="135" y="175" text-anchor="middle" font-weight="bold">Golaknath</text>
+<text x="135" y="190" text-anchor="middle">FRs cannot be taken</text>
+<text x="135" y="203" text-anchor="middle">away or abridged</text>
+<text x="135" y="216" text-anchor="middle">by amendment</text>
+</g>
+<g>
+<circle cx="230" cy="130" r="6" fill="#1f4e79"/>
+<text x="230" y="118" text-anchor="middle" font-weight="bold">1973</text>
+<rect x="126" y="34" width="118" height="72" rx="5" fill="#1f4e79"/>
+<text x="185" y="49" text-anchor="middle" font-weight="bold" fill="#fff">Kesavananda Bharati</text>
+<text x="185" y="64" text-anchor="middle" fill="#fff">Parliament may amend</text>
+<text x="185" y="77" text-anchor="middle" fill="#fff">any part, but not the</text>
+<text x="185" y="92" text-anchor="middle" fill="#fff">basic structure (7:6)</text>
+</g>
+<g>
+<circle cx="300" cy="130" r="6" fill="#1f4e79"/>
+<text x="300" y="152" text-anchor="middle" font-weight="bold">1975</text>
+<rect x="196" y="160" width="138" height="72" rx="5" fill="#ddebf7" stroke="#2e75b6"/>
+<text x="265" y="175" text-anchor="middle" font-weight="bold">Indira Gandhi v Raj Narain</text>
+<text x="265" y="190" text-anchor="middle">struck down Art 329A(4)</text>
+<text x="265" y="203" text-anchor="middle">(39th Amdt): free and fair</text>
+<text x="265" y="216" text-anchor="middle">elections are basic</text>
+</g>
+<g>
+<circle cx="365" cy="130" r="6" fill="#1f4e79"/>
+<text x="365" y="118" text-anchor="middle" font-weight="bold">1980</text>
+<rect x="254" y="34" width="128" height="72" rx="5" fill="#ddebf7" stroke="#2e75b6"/>
+<text x="318" y="49" text-anchor="middle" font-weight="bold">Minerva Mills</text>
+<text x="318" y="64" text-anchor="middle">struck down parts of the</text>
+<text x="318" y="77" text-anchor="middle">42nd Amdt; limited power</text>
+<text x="318" y="92" text-anchor="middle">and judicial review basic</text>
+</g>
+<g>
+<circle cx="425" cy="130" r="6" fill="#1f4e79"/>
+<text x="425" y="152" text-anchor="middle" font-weight="bold">1992</text>
+<rect x="340" y="160" width="100" height="72" rx="5" fill="#ddebf7" stroke="#2e75b6"/>
+<text x="390" y="175" text-anchor="middle" font-weight="bold">Indra Sawhney</text>
+<text x="390" y="190" text-anchor="middle">OBC quota upheld;</text>
+<text x="390" y="203" text-anchor="middle">50% ceiling;</text>
+<text x="390" y="216" text-anchor="middle">creamy layer out</text>
+</g>
+<g>
+<circle cx="480" cy="130" r="6" fill="#1f4e79"/>
+<text x="480" y="118" text-anchor="middle" font-weight="bold">1994</text>
+<rect x="392" y="34" width="120" height="72" rx="5" fill="#ddebf7" stroke="#2e75b6"/>
+<text x="452" y="49" text-anchor="middle" font-weight="bold">S.R. Bommai</text>
+<text x="452" y="64" text-anchor="middle">curbs on Art 356;</text>
+<text x="452" y="77" text-anchor="middle">secularism and</text>
+<text x="452" y="92" text-anchor="middle">federalism are basic</text>
+</g>
+<text x="260" y="252" text-anchor="middle" fill="#555">Orange: the high point of protecting Fundamental Rights; dark blue: the turning point that settled the law.</text>
+</svg>

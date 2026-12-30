@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="300" fill="#fff"/>
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#555"/></marker></defs>
+<text x="260" y="16" text-anchor="middle" font-size="12" font-weight="bold">Arbitration step by step (Arbitration and Conciliation Act, 1996)</text>
+<g>
+<rect x="10" y="30" width="155" height="52" rx="6" fill="#ddebf7" stroke="#2e75b6"/>
+<text x="87" y="46" text-anchor="middle" font-weight="bold">1. Arbitration agreement</text>
+<text x="87" y="60" text-anchor="middle">clause or separate deal,</text>
+<text x="87" y="73" text-anchor="middle">in writing (s.7)</text>
+<rect x="183" y="30" width="155" height="52" rx="6" fill="#ddebf7" stroke="#2e75b6"/>
+<text x="260" y="46" text-anchor="middle" font-weight="bold">2. Notice of arbitration</text>
+<text x="260" y="60" text-anchor="middle">claimant asks for the</text>
+<text x="260" y="73" text-anchor="middle">dispute to be referred</text>
+<rect x="356" y="30" width="155" height="52" rx="6" fill="#ddebf7" stroke="#2e75b6"/>
+<text x="433" y="46" text-anchor="middle" font-weight="bold">3. Appoint arbitrator(s)</text>
+<text x="433" y="60" text-anchor="middle">odd number (s.10); court</text>
+<text x="433" y="73" text-anchor="middle">steps in if stuck (s.11)</text>
+</g>
+<line x1="165" y1="56" x2="180" y2="56" stroke="#555" marker-end="url(#ar)"/>
+<line x1="338" y1="56" x2="353" y2="56" stroke="#555" marker-end="url(#ar)"/>
+<line x1="433" y1="82" x2="433" y2="101" stroke="#555" marker-end="url(#ar)"/>
+<g>
+<rect x="356" y="104" width="155" height="52" rx="6" fill="#ddebf7" stroke="#2e75b6"/>
+<text x="433" y="120" text-anchor="middle" font-weight="bold">4. Claim and defence</text>
+<text x="433" y="134" text-anchor="middle">statement of claim; reply</text>
+<text x="433" y="147" text-anchor="middle">and any counter-claim</text>
+<rect x="183" y="104" width="155" height="52" rx="6" fill="#ddebf7" stroke="#2e75b6"/>
+<text x="260" y="120" text-anchor="middle" font-weight="bold">5. Private hearings</text>
+<text x="260" y="134" text-anchor="middle">confidential; time and</text>
+<text x="260" y="147" text-anchor="middle">place chosen by parties</text>
+<rect x="10" y="104" width="155" height="52" rx="6" fill="#1f4e79"/>
+<text x="87" y="120" text-anchor="middle" font-weight="bold" fill="#fff">6. Arbitral award</text>
+<text x="87" y="134" text-anchor="middle" fill="#fff">in writing, signed,</text>
+<text x="87" y="147" text-anchor="middle" fill="#fff">with reasons (s.31)</text>
+</g>
+<line x1="356" y1="130" x2="341" y2="130" stroke="#555" marker-end="url(#ar)"/>
+<line x1="183" y1="130" x2="168" y2="130" stroke="#555" marker-end="url(#ar)"/>
+<line x1="60" y1="156" x2="60" y2="175" stroke="#555" marker-end="url(#ar)"/>
+<rect x="10" y="178" width="240" height="64" rx="6" fill="#fce4d6" stroke="#c55a11"/>
+<text x="20" y="194" font-weight="bold" fill="#c55a11">7a. Challenge (s.34)</text>
+<text x="20" y="208">within 3 months (+30 days) on limited grounds:</text>
+<text x="20" y="221">incapacity, invalid agreement, no notice, beyond</text>
+<text x="20" y="234">scope, wrong tribunal, public policy, bias</text>
+<rect x="270" y="178" width="240" height="64" rx="6" fill="#e2f0d9" stroke="#548235"/>
+<text x="280" y="194" font-weight="bold" fill="#548235">7b. Enforcement (s.36)</text>
+<text x="280" y="208">if not challenged, or challenge fails, the</text>
+<text x="280" y="221">award is enforced like a civil court decree</text>
+<text x="280" y="234">(foreign awards: Part II, ss.44–60)</text>
+<line x1="140" y1="156" x2="300" y2="175" stroke="#555" marker-end="url(#ar)"/>
+<text x="260" y="262" text-anchor="middle" fill="#555">Interim protection: court under s.9 (before, during or after) or the tribunal itself under s.17.</text>
+<text x="260" y="278" text-anchor="middle" fill="#555">Time limit: award within 12 months of completion of pleadings (s.29A); fast track in 6 months (s.29B).</text>
+</svg>

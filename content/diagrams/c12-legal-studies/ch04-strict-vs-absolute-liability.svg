@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="300" fill="#fff"/>
+<text x="260" y="20" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">Strict liability vs absolute liability</text>
+<rect x="10" y="32" width="110" height="28" fill="#555"/>
+<rect x="120" y="32" width="195" height="28" fill="#c98a1a"/>
+<rect x="315" y="32" width="195" height="28" fill="#b03a3a"/>
+<text x="65" y="50" text-anchor="middle" fill="#fff" font-weight="bold">Basis</text>
+<text x="217" y="50" text-anchor="middle" fill="#fff" font-weight="bold">Strict liability</text>
+<text x="412" y="50" text-anchor="middle" fill="#fff" font-weight="bold">Absolute liability</text>
+<g stroke="#bbb" fill="none">
+<rect x="10" y="60" width="500" height="34"/>
+<rect x="10" y="94" width="500" height="34"/>
+<rect x="10" y="128" width="500" height="34"/>
+<rect x="10" y="162" width="500" height="34"/>
+<rect x="10" y="196" width="500" height="34"/>
+<rect x="10" y="230" width="500" height="34"/>
+<rect x="10" y="264" width="500" height="30"/>
+<line x1="120" y1="60" x2="120" y2="294"/>
+<line x1="315" y1="60" x2="315" y2="294"/>
+</g>
+<text x="18" y="81" font-weight="bold">Origin</text>
+<text x="128" y="74">Rylands v Fletcher (England, 1868)</text>
+<text x="128" y="87">House of Lords</text>
+<text x="323" y="74">M.C. Mehta v Union of India</text>
+<text x="323" y="87">(Supreme Court of India, 1986/1987)</text>
+<text x="18" y="115" font-weight="bold">Applies to</text>
+<text x="128" y="108">A person who brings a dangerous</text>
+<text x="128" y="121">thing onto land (non-natural use)</text>
+<text x="323" y="108">An enterprise carrying on a hazardous</text>
+<text x="323" y="121">or inherently dangerous activity</text>
+<text x="18" y="149" font-weight="bold">Escape</text>
+<text x="128" y="149">Necessary: the thing must escape</text>
+<text x="323" y="142">Not necessary: harm to workers inside</text>
+<text x="323" y="155">the premises is also covered</text>
+<text x="18" y="183" font-weight="bold">Exceptions</text>
+<text x="128" y="176">Allowed: plaintiff's fault, act of God,</text>
+<text x="128" y="189">consent, act of stranger, statute</text>
+<text x="323" y="183">None: duty is absolute, non-delegable</text>
+<text x="18" y="217" font-weight="bold">Damages</text>
+<text x="128" y="210">Compensatory: measured by the</text>
+<text x="128" y="223">nature and quantum of the loss</text>
+<text x="323" y="210">Can be exemplary; larger and more</text>
+<text x="323" y="223">prosperous the enterprise, larger the sum</text>
+<text x="18" y="251" font-weight="bold">Reasonable care</text>
+<text x="128" y="244">No defence (liability is without</text>
+<text x="128" y="257">fault), but exceptions may apply</text>
+<text x="323" y="251">No defence at all</text>
+<text x="18" y="283" font-weight="bold">Background</text>
+<text x="128" y="283">Reservoir water flooded a mine</text>
+<text x="323" y="283">Delhi oleum leak, after Bhopal (1984)</text>
+</svg>

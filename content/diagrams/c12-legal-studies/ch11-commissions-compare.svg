@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="300" fill="#fff"/>
+<text x="260" y="20" text-anchor="middle" font-size="13" font-weight="bold">India's six national human rights commissions</text>
+<g font-weight="bold" fill="#fff">
+<rect x="10" y="32" width="500" height="22" fill="#37474f"/>
+<text x="18" y="47">Commission</text><text x="100" y="47">Created by</text><text x="250" y="47">Protects</text><text x="380" y="47">Complaint / website</text>
+</g>
+<g>
+<rect x="10" y="54" width="500" height="38" fill="#e3f2fd"/>
+<text x="18" y="70" font-weight="bold">NHRC</text>
+<text x="100" y="70">Protection of Human</text><text x="100" y="84">Rights Act 1993 (2019 amd)</text>
+<text x="250" y="70">Everyone, against acts</text><text x="250" y="84">of public servants</text>
+<text x="380" y="70">nhrc.nic.in; within 1 yr</text><text x="380" y="84">(s.36); no fee</text>
+<rect x="10" y="92" width="500" height="38" fill="#fff"/>
+<text x="18" y="108" font-weight="bold">NCM</text>
+<text x="100" y="108">NCM Act 1992</text>
+<text x="250" y="106" font-size="9.5">Muslims, Christians, Sikhs,</text><text x="250" y="119" font-size="9.5">Buddhists, Parsis, Jains</text>
+<text x="380" y="108">ncm.nic.in; to Secretary;</text><text x="380" y="122">within 1 yr; no fee</text>
+<rect x="10" y="130" width="500" height="38" fill="#fce4ec"/>
+<text x="18" y="146" font-weight="bold">NCW</text>
+<text x="100" y="146">NCW Act 1990</text><text x="100" y="160">(set up 1992)</text>
+<text x="250" y="146">Women</text>
+<text x="380" y="146">ncw.nic.in; online, post</text><text x="380" y="160">or helpline</text>
+<rect x="10" y="168" width="500" height="38" fill="#fff"/>
+<text x="18" y="184" font-weight="bold">NCSC</text>
+<text x="100" y="184">Constitution, Art. 338</text><text x="100" y="198">(89th Amendment 2003)</text>
+<text x="250" y="184">Scheduled Castes</text>
+<text x="380" y="184">ncsc.nic.in</text>
+<rect x="10" y="206" width="500" height="38" fill="#e8f5e9"/>
+<text x="18" y="222" font-weight="bold">NCST</text>
+<text x="100" y="222">Constitution, Art. 338A</text><text x="100" y="236">(89th Amendment 2003)</text>
+<text x="250" y="222">Scheduled Tribes</text>
+<text x="380" y="222">ncst.nic.in</text>
+<rect x="10" y="244" width="500" height="38" fill="#fff"/>
+<text x="18" y="260" font-weight="bold">NCPCR</text>
+<text x="100" y="260">CPCR Act 2005</text><text x="100" y="274">(set up 2007)</text>
+<text x="250" y="260">Children aged 0-18</text>
+<text x="380" y="260">e-Baal Nidan portal;</text><text x="380" y="274">any 8th Sch. language</text>
+</g>
+<rect x="10" y="32" width="500" height="250" fill="none" stroke="#37474f"/>
+<line x1="92" y1="32" x2="92" y2="282" stroke="#b0bec5"/><line x1="242" y1="32" x2="242" y2="282" stroke="#b0bec5"/><line x1="372" y1="32" x2="372" y2="282" stroke="#b0bec5"/>
+<text x="260" y="295" text-anchor="middle" font-style="italic">All have civil-court powers to inquire, can act suo motu, and avoid sub judice matters.</text>
+</svg>

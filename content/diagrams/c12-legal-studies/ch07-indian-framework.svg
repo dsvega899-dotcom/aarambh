@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="300" fill="#fff"/>
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#333"/></marker></defs>
+<text x="260" y="18" text-anchor="middle" font-size="12" font-weight="bold">India's legal framework for environment protection</text>
+<rect x="20" y="30" width="480" height="58" rx="5" fill="#cfe2f3" stroke="#333"/>
+<text x="260" y="45" text-anchor="middle" font-weight="bold">Constitution of India</text>
+<text x="260" y="60" text-anchor="middle">Art. 21 right to life (incl. clean environment) · Art. 47 public health · Art. 48A State duty</text>
+<text x="260" y="74" text-anchor="middle">Art. 51A(g) citizens' duty · Art. 253 laws to carry out international agreements</text>
+<line x1="260" y1="88" x2="260" y2="104" stroke="#333" marker-end="url(#ar)"/>
+<rect x="20" y="106" width="480" height="58" rx="5" fill="#d9ead3" stroke="#333"/>
+<text x="260" y="121" text-anchor="middle" font-weight="bold">Acts of Parliament (and rules under them)</text>
+<text x="260" y="136" text-anchor="middle">Water Act 1974 · Air Act 1981 · Environment (Protection) Act 1986 (umbrella law)</text>
+<text x="260" y="150" text-anchor="middle">Noise Pollution Rules 2000 · Energy Conservation Act 2001 · National Green Tribunal Act 2010</text>
+<line x1="95" y1="164" x2="95" y2="182" stroke="#333" marker-end="url(#ar)"/>
+<line x1="260" y1="164" x2="260" y2="182" stroke="#333" marker-end="url(#ar)"/>
+<line x1="425" y1="164" x2="425" y2="182" stroke="#333" marker-end="url(#ar)"/>
+<rect x="20" y="184" width="150" height="70" rx="5" fill="#fff2cc" stroke="#333"/>
+<text x="95" y="200" text-anchor="middle" font-weight="bold">Central Government</text>
+<text x="95" y="215" text-anchor="middle">EPA s.3 measures,</text>
+<text x="95" y="228" text-anchor="middle">standards, s.5 directions</text>
+<text x="95" y="241" text-anchor="middle">(closure, cut power/water)</text>
+<rect x="185" y="184" width="150" height="70" rx="5" fill="#fff2cc" stroke="#333"/>
+<text x="260" y="200" text-anchor="middle" font-weight="bold">Pollution Control Boards</text>
+<text x="260" y="215" text-anchor="middle">CPCB (national) and</text>
+<text x="260" y="228" text-anchor="middle">SPCBs (each State):</text>
+<text x="260" y="241" text-anchor="middle">standards, consents, data</text>
+<rect x="350" y="184" width="150" height="70" rx="5" fill="#fff2cc" stroke="#333"/>
+<text x="425" y="200" text-anchor="middle" font-weight="bold">Courts and NGT</text>
+<text x="425" y="215" text-anchor="middle">Supreme Court, High Courts</text>
+<text x="425" y="228" text-anchor="middle">(PIL); NGT applies sustainable</text>
+<text x="425" y="241" text-anchor="middle">dev., precaution, polluter pays</text>
+<text x="260" y="280" text-anchor="middle" fill="#444">Constitution sets the duty → Parliament makes the laws → government, boards and courts enforce them.</text>
+</svg>

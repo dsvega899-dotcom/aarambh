@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="300" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs>
+<text x="260" y="18" text-anchor="middle" font-size="13" font-weight="bold">The family of intellectual property rights in India</text>
+<rect x="185" y="28" width="150" height="26" rx="5" fill="#e8eefc" stroke="#3b5bdb"/>
+<text x="260" y="45" text-anchor="middle" font-weight="bold">INTELLECTUAL PROPERTY</text>
+<line x1="230" y1="54" x2="190" y2="78" stroke="#555" marker-end="url(#a)"/>
+<line x1="300" y1="54" x2="440" y2="78" stroke="#555" marker-end="url(#a)"/>
+<rect x="10" y="80" width="360" height="26" rx="5" fill="#fff4e6" stroke="#e8590c"/>
+<text x="190" y="97" text-anchor="middle" font-weight="bold">INDUSTRIAL PROPERTY (Paris Convention, 1883)</text>
+<rect x="380" y="80" width="130" height="26" rx="5" fill="#ebfbee" stroke="#2f9e44"/>
+<text x="445" y="97" text-anchor="middle" font-weight="bold">COPYRIGHT (Berne, 1886)</text>
+<g stroke="#555">
+<line x1="45" y1="106" x2="45" y2="122" marker-end="url(#a)"/>
+<line x1="117" y1="106" x2="117" y2="122" marker-end="url(#a)"/>
+<line x1="190" y1="106" x2="190" y2="122" marker-end="url(#a)"/>
+<line x1="263" y1="106" x2="263" y2="122" marker-end="url(#a)"/>
+<line x1="335" y1="106" x2="335" y2="122" marker-end="url(#a)"/>
+<line x1="445" y1="106" x2="445" y2="122" marker-end="url(#a)"/>
+</g>
+<g fill="#fff" stroke="#e8590c">
+<rect x="10" y="124" width="70" height="166" rx="5"/>
+<rect x="82" y="124" width="70" height="166" rx="5"/>
+<rect x="155" y="124" width="70" height="166" rx="5"/>
+<rect x="228" y="124" width="70" height="166" rx="5"/>
+<rect x="300" y="124" width="70" height="166" rx="5"/>
+</g>
+<rect x="380" y="124" width="130" height="166" rx="5" fill="#fff" stroke="#2f9e44"/>
+<g text-anchor="middle">
+<text x="45" y="140" font-weight="bold">Patent</text>
+<text x="45" y="158">new invention:</text><text x="45" y="170">product or</text><text x="45" y="182">process</text>
+<text x="45" y="204" font-style="italic">Patents Act</text><text x="45" y="216" font-style="italic">1970</text>
+<text x="45" y="240" font-weight="bold">20 years</text><text x="45" y="252">from filing;</text><text x="45" y="264">no renewal</text><text x="45" y="276">beyond that</text>
+<text x="117" y="140" font-weight="bold">Trade mark</text>
+<text x="117" y="158">brand: word,</text><text x="117" y="170">logo, shape,</text><text x="117" y="182">colours, sound</text>
+<text x="117" y="204" font-style="italic">Trade Marks</text><text x="117" y="216" font-style="italic">Act 1999</text>
+<text x="117" y="240" font-weight="bold">10 years,</text><text x="117" y="252">renewable</text><text x="117" y="264">again and</text><text x="117" y="276">again</text>
+<text x="190" y="140" font-weight="bold">Design</text>
+<text x="190" y="158">look of an</text><text x="190" y="170">article: shape,</text><text x="190" y="182">pattern, colour</text>
+<text x="190" y="204" font-style="italic">Designs Act</text><text x="190" y="216" font-style="italic">2000</text>
+<text x="190" y="240" font-weight="bold">10 years</text><text x="190" y="252">+ 5 years</text><text x="190" y="264">(max 15)</text>
+<text x="263" y="140" font-weight="bold">GI</text>
+<text x="263" y="158">product tied</text><text x="263" y="170">to a place:</text><text x="263" y="182">Darjeeling Tea</text>
+<text x="263" y="204" font-style="italic">GI of Goods</text><text x="263" y="216" font-style="italic">Act 1999</text>
+<text x="263" y="240" font-weight="bold">10 years,</text><text x="263" y="252">renewable</text><text x="263" y="264">again and</text><text x="263" y="276">again</text>
+<text x="335" y="140" font-weight="bold">Trade secret</text>
+<text x="335" y="158">confidential</text><text x="335" y="170">formula, data,</text><text x="335" y="182">know-how</text>
+<text x="335" y="204" font-style="italic">no statute:</text><text x="335" y="216" font-style="italic">contract law</text>
+<text x="335" y="240" font-weight="bold">as long as</text><text x="335" y="252">it stays</text><text x="335" y="264">secret</text>
+<text x="445" y="140" font-weight="bold">Copyright</text>
+<text x="445" y="158">literary, dramatic, musical,</text><text x="445" y="170">artistic works, films,</text><text x="445" y="182">sound recordings</text>
+<text x="445" y="204" font-style="italic">Copyright Act 1957</text><text x="445" y="216" font-style="italic">(registration optional)</text>
+<text x="445" y="240" font-weight="bold">author's life + 60 years</text><text x="445" y="252">(films, sound recordings:</text><text x="445" y="264">60 years from</text><text x="445" y="276">publication)</text>
+</g>
+</svg>

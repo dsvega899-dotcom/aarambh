@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="300" fill="#fff"/>
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#444"/></marker></defs>
+<text x="260" y="20" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">From proposal to contract (Indian Contract Act, 1872)</text>
+<rect x="15" y="40" width="110" height="56" rx="6" fill="#e8f0fb" stroke="#3a6fb0"/>
+<text x="70" y="58" text-anchor="middle" font-weight="bold">Proposal / Offer</text>
+<text x="70" y="73" text-anchor="middle">s.2(a): willingness to</text>
+<text x="70" y="86" text-anchor="middle">do or abstain</text>
+<text x="140" y="73" text-anchor="middle" font-size="16" font-weight="bold">+</text>
+<rect x="155" y="40" width="110" height="56" rx="6" fill="#e8f0fb" stroke="#3a6fb0"/>
+<text x="210" y="58" text-anchor="middle" font-weight="bold">Acceptance</text>
+<text x="210" y="73" text-anchor="middle">s.2(b): assent;</text>
+<text x="210" y="86" text-anchor="middle">becomes a promise</text>
+<text x="280" y="73" text-anchor="middle" font-size="16" font-weight="bold">=</text>
+<rect x="295" y="40" width="100" height="56" rx="6" fill="#fff4e0" stroke="#c98a1a"/>
+<text x="345" y="58" text-anchor="middle" font-weight="bold">Agreement</text>
+<text x="345" y="73" text-anchor="middle">s.2(e): promises</text>
+<text x="345" y="86" text-anchor="middle">for each other</text>
+<line x1="395" y1="68" x2="420" y2="68" stroke="#444" marker-end="url(#ar)"/>
+<rect x="422" y="40" width="88" height="56" rx="6" fill="#e3f4e6" stroke="#2f8a43"/>
+<text x="466" y="58" text-anchor="middle" font-weight="bold">Contract</text>
+<text x="466" y="73" text-anchor="middle">s.2(h): agreement</text>
+<text x="466" y="86" text-anchor="middle">enforceable by law</text>
+<text x="260" y="125" text-anchor="middle" font-size="11" font-weight="bold" fill="#222">An agreement becomes a contract only if it also has (s.10):</text>
+<line x1="345" y1="96" x2="345" y2="112" stroke="#444" marker-end="url(#ar)"/>
+<rect x="15" y="138" width="118" height="68" rx="6" fill="#f3f3f3" stroke="#777"/>
+<text x="74" y="156" text-anchor="middle" font-weight="bold">Competent parties</text>
+<text x="74" y="171" text-anchor="middle">s.11: major (18+),</text>
+<text x="74" y="184" text-anchor="middle">sound mind, not</text>
+<text x="74" y="196" text-anchor="middle">disqualified by law</text>
+<rect x="141" y="138" width="118" height="68" rx="6" fill="#f3f3f3" stroke="#777"/>
+<text x="200" y="156" text-anchor="middle" font-weight="bold">Free consent</text>
+<text x="200" y="169" text-anchor="middle">s.13–14: no coercion,</text>
+<text x="200" y="180" text-anchor="middle">undue influence, fraud,</text>
+<text x="200" y="191" text-anchor="middle">misrepresentation</text>
+<text x="200" y="202" text-anchor="middle">or mistake</text>
+<rect x="267" y="138" width="118" height="68" rx="6" fill="#f3f3f3" stroke="#777"/>
+<text x="326" y="156" text-anchor="middle" font-weight="bold">Lawful consideration</text>
+<text x="326" y="171" text-anchor="middle">and lawful object</text>
+<text x="326" y="184" text-anchor="middle">ss.2(d), 23, 25</text>
+<rect x="393" y="138" width="117" height="68" rx="6" fill="#f3f3f3" stroke="#777"/>
+<text x="451" y="156" text-anchor="middle" font-weight="bold">Not expressly</text>
+<text x="451" y="171" text-anchor="middle">declared void</text>
+<text x="451" y="184" text-anchor="middle">e.g. wagers (s.30),</text>
+<text x="451" y="196" text-anchor="middle">restraint of trade (s.27)</text>
+<rect x="15" y="218" width="495" height="34" rx="6" fill="#fdeaea" stroke="#b03a3a"/>
+<text x="262" y="233" text-anchor="middle">Plus (from case law): an intention to create legal relations (Balfour v Balfour, 1919),</text>
+<text x="262" y="246" text-anchor="middle">and terms that are certain (s.29). Social and domestic promises are usually not contracts.</text>
+<text x="260" y="278" text-anchor="middle" font-size="12" font-weight="bold" fill="#2f8a43">All contracts are agreements, but all agreements are not contracts.</text>
+</svg>

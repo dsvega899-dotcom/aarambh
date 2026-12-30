@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 280" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="280" fill="#fff"/>
+<text x="260" y="20" text-anchor="middle" font-size="13" font-weight="bold">Sources of international law: Article 38(1), ICJ Statute</text>
+<rect x="110" y="32" width="300" height="38" rx="6" fill="#ffebee" stroke="#c62828"/>
+<text x="260" y="48" text-anchor="middle" font-weight="bold">Jus cogens (peremptory norms)</text>
+<text x="260" y="62" text-anchor="middle">No derogation; conflicting treaty void (VCLT Art. 53)</text>
+<text x="20" y="92" font-weight="bold" fill="#1565c0">PRIMARY SOURCES</text>
+<rect x="15" y="98" width="158" height="92" rx="6" fill="#e3f2fd" stroke="#1565c0"/>
+<text x="94" y="114" text-anchor="middle" font-weight="bold">(a) Treaties</text>
+<text x="22" y="130">Written, binding agreements</text>
+<text x="22" y="144">Bind only consenting states</text>
+<text x="22" y="158">Pacta sunt servanda</text>
+<text x="22" y="172">Signature, ratification,</text>
+<text x="22" y="184">accession</text>
+<rect x="181" y="98" width="158" height="92" rx="6" fill="#e3f2fd" stroke="#1565c0"/>
+<text x="260" y="114" text-anchor="middle" font-weight="bold">(b) Custom</text>
+<text x="188" y="130">General practice accepted</text>
+<text x="188" y="144">as law: state practice +</text>
+<text x="188" y="158">opinio juris (North Sea, 1969)</text>
+<text x="188" y="172">Binds all states, except</text>
+<text x="188" y="184">a persistent objector</text>
+<rect x="347" y="98" width="158" height="92" rx="6" fill="#e3f2fd" stroke="#1565c0"/>
+<text x="426" y="114" text-anchor="middle" font-weight="bold">(c) General principles</text>
+<text x="354" y="130">Recognised by civilised</text>
+<text x="354" y="144">nations; fill gaps</text>
+<text x="354" y="158">e.g. good faith, res</text>
+<text x="354" y="172">judicata, reparation</text>
+<text x="20" y="210" font-weight="bold" fill="#2e7d32">SUBSIDIARY MEANS</text>
+<rect x="15" y="216" width="490" height="52" rx="6" fill="#e8f5e9" stroke="#2e7d32"/>
+<text x="260" y="232" text-anchor="middle" font-weight="bold">(d) Judicial decisions and teachings of the most highly qualified publicists</text>
+<text x="260" y="247" text-anchor="middle">ICJ judgments bind only the parties to that case (Art. 59); advisory opinions not binding (Arts. 65-68)</text>
+<text x="260" y="261" text-anchor="middle">Evidence of custom also from UN declarations and unsigned treaties</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="300" fill="#fff"/>
+<text x="260" y="18" text-anchor="middle" font-size="13" font-weight="bold">Four modes of transfer under the Transfer of Property Act, 1882</text>
+<rect x="10.5" y="30.5" width="499" height="25" fill="#e8eefc"/>
+<g stroke="#868e96" fill="none">
+<rect x="10" y="30" width="500" height="262"/>
+<line x1="10" y1="56" x2="510" y2="56"/>
+<line x1="10" y1="104" x2="510" y2="104"/>
+<line x1="10" y1="152" x2="510" y2="152"/>
+<line x1="10" y1="196" x2="510" y2="196"/>
+<line x1="10" y1="244" x2="510" y2="244"/>
+<line x1="90" y1="30" x2="90" y2="292"/>
+<line x1="195" y1="30" x2="195" y2="292"/>
+<line x1="300" y1="30" x2="300" y2="292"/>
+<line x1="405" y1="30" x2="405" y2="292"/>
+</g>
+<g font-weight="bold" text-anchor="middle">
+<text x="50" y="47">Basis</text><text x="142" y="47">SALE (s.54)</text><text x="247" y="47">LEASE (s.105)</text><text x="352" y="47">EXCHANGE (s.118)</text><text x="457" y="47">GIFT (s.122)</text>
+</g>
+<g text-anchor="middle">
+<text x="50" y="84" font-weight="bold">What passes</text>
+<text x="142" y="77">full ownership</text><text x="142" y="91">(absolute)</text>
+<text x="247" y="70">only a right to</text><text x="247" y="84">enjoy for a time;</text><text x="247" y="98">owner keeps title</text>
+<text x="352" y="70">ownership of one</text><text x="352" y="84">thing for ownership</text><text x="352" y="98">of another thing</text>
+<text x="457" y="77">full ownership,</text><text x="457" y="91">voluntarily</text>
+<text x="50" y="132" font-weight="bold">Consideration</text>
+<text x="142" y="118">price: money paid,</text><text x="142" y="132">promised, or part</text><text x="142" y="146">paid/part promised</text>
+<text x="247" y="125">premium and/or</text><text x="247" y="139">rent, periodically</text>
+<text x="352" y="125">another thing</text><text x="352" y="139">(not money only)</text>
+<text x="457" y="125">none</text><text x="457" y="139">(love, affection)</text>
+<text x="50" y="178" font-weight="bold">Parties</text>
+<text x="142" y="178">seller, buyer</text>
+<text x="247" y="178">lessor, lessee</text>
+<text x="352" y="171">each is seller and</text><text x="352" y="185">buyer at once</text>
+<text x="457" y="178">donor, donee</text>
+<text x="50" y="216" font-weight="bold">Immovable</text><text x="50" y="230" font-weight="bold">property</text>
+<text x="142" y="216">registered deed if</text><text x="142" y="230">Rs 100 or more</text>
+<text x="247" y="210">registered deed if</text><text x="247" y="224">over 1 year or</text><text x="247" y="238">yearly rent (s.107)</text>
+<text x="352" y="216">same mode as</text><text x="352" y="230">sale (s.118)</text>
+<text x="457" y="210">always registered</text><text x="457" y="224">deed + 2 attesting</text><text x="457" y="238">witnesses (s.123)</text>
+<text x="50" y="264" font-weight="bold">Extra rule</text><text x="50" y="278" font-weight="bold">to remember</text>
+<text x="142" y="264">under Rs 100: deed</text><text x="142" y="278">or delivery</text>
+<text x="247" y="264">duties of both</text><text x="247" y="278">sides: s.108</text>
+<text x="352" y="264">buyer/seller rights</text><text x="352" y="278">apply (s.120)</text>
+<text x="457" y="264">accept in donor's</text><text x="457" y="278">lifetime, else void</text>
+</g>
+</svg>
