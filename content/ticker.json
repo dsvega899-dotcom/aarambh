@@ -1,6 +1,12 @@
 [
  {
   "kind": "new",
+  "text": "New: Class 12 Legal Studies complete · 14 chapters, every textbook exercise solved, updated to BNS/BNSS/BSA, 31 diagrams, video solutions + board practice paper",
+  "url": "subjects/c12-legal-studies/",
+  "until": "2027-01-04"
+ },
+ {
+  "kind": "new",
   "text": "New: Class 12 Physical Education complete · 10 units, every textbook exercise solved, 31 diagrams, video solutions + board practice paper",
   "url": "subjects/c12-physical-education/",
   "until": "2027-01-04"
@@ -27,12 +33,6 @@
   "kind": "new",
   "text": "New: Class 12 Business Studies complete · 12 chapters, every NCERT exercise solved, 32 diagrams, video solutions + board practice paper",
   "url": "subjects/c12-business-studies/",
-  "until": "2027-01-03"
- },
- {
-  "kind": "new",
-  "text": "New: Class 12 Accountancy complete · 10 chapters, every NCERT exercise solved, video solutions + board practice paper",
-  "url": "subjects/c12-accountancy/",
   "until": "2027-01-03"
  },
  {
