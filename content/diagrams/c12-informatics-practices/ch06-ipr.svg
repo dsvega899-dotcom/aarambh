@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 250" font-family="Arial, sans-serif" font-size="13">
+<rect width="520" height="250" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<text x="260.0" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">Intellectual property rights</text>
+<rect x="15" y="45" width="155" height="150" rx="6" fill="#e8f0fe" stroke="#1f4e79"/>
+<text x="92.5" y="94.2" text-anchor="middle" font-size="12" font-weight="bold" fill="#222">Copyright</text>
+<text x="92.5" y="109.2" text-anchor="middle" font-size="12" fill="#222">creative works</text>
+<text x="92.5" y="124.2" text-anchor="middle" font-size="12" fill="#222">books, music, films,</text>
+<text x="92.5" y="139.2" text-anchor="middle" font-size="12" fill="#222">photos, software code</text>
+<text x="92.5" y="154.2" text-anchor="middle" font-size="12" fill="#222">automatic on creation</text>
+<rect x="183" y="45" width="155" height="150" rx="6" fill="#e6f4ea" stroke="#2f7d32"/>
+<text x="260.5" y="94.2" text-anchor="middle" font-size="12" font-weight="bold" fill="#222">Patent</text>
+<text x="260.5" y="109.2" text-anchor="middle" font-size="12" fill="#222">inventions</text>
+<text x="260.5" y="124.2" text-anchor="middle" font-size="12" fill="#222">new product or process</text>
+<text x="260.5" y="139.2" text-anchor="middle" font-size="12" fill="#222">must be applied for</text>
+<text x="260.5" y="154.2" text-anchor="middle" font-size="12" fill="#222">about 20 years</text>
+<rect x="351" y="45" width="155" height="150" rx="6" fill="#fff4e5" stroke="#a04000"/>
+<text x="428.5" y="94.2" text-anchor="middle" font-size="12" font-weight="bold" fill="#222">Trademark</text>
+<text x="428.5" y="109.2" text-anchor="middle" font-size="12" fill="#222">brand identity</text>
+<text x="428.5" y="124.2" text-anchor="middle" font-size="12" fill="#222">name, logo, symbol,</text>
+<text x="428.5" y="139.2" text-anchor="middle" font-size="12" fill="#222">slogan of a company</text>
+<text x="428.5" y="154.2" text-anchor="middle" font-size="12" fill="#222">renewable</text>
+<rect x="15" y="205" width="490" height="36" rx="6" fill="#f7f7f7" stroke="#999"/>
+<text x="260.0" y="227.2" text-anchor="middle" font-size="12" fill="#222">Software: code → copyright · working idea → patent · name and logo → trademark</text>
+</svg>
