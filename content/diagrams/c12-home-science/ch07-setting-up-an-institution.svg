@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#ffffff"/>
+<text x="260" y="22" text-anchor="middle" font-size="12" font-weight="bold" fill="#222222">Setting up your own institution: the decisions to make</text>
+<rect x="12" y="44" width="88" height="40" rx="4" fill="#ede9fe" stroke="#6d28d9"/>
+<text x="56" y="60" text-anchor="middle" font-weight="bold" fill="#3b0764">1 Vision</text>
+<text x="56" y="75" text-anchor="middle" font-size="9" fill="#333333">what to achieve</text>
+<rect x="114" y="44" width="88" height="40" rx="4" fill="#ede9fe" stroke="#6d28d9"/>
+<text x="158" y="60" text-anchor="middle" font-weight="bold" fill="#3b0764">2 Target group</text>
+<text x="158" y="75" text-anchor="middle" font-size="9" fill="#333333">whom to serve</text>
+<rect x="216" y="44" width="88" height="40" rx="4" fill="#ede9fe" stroke="#6d28d9"/>
+<text x="260" y="60" text-anchor="middle" font-weight="bold" fill="#3b0764">3 Location</text>
+<text x="260" y="75" text-anchor="middle" font-size="9" fill="#333333">where to set up</text>
+<rect x="318" y="44" width="88" height="40" rx="4" fill="#ede9fe" stroke="#6d28d9"/>
+<text x="362" y="60" text-anchor="middle" font-weight="bold" fill="#3b0764">4 Services</text>
+<text x="362" y="75" text-anchor="middle" font-size="9" fill="#333333">which to offer</text>
+<rect x="420" y="44" width="88" height="40" rx="4" fill="#ede9fe" stroke="#6d28d9"/>
+<text x="464" y="60" text-anchor="middle" font-weight="bold" fill="#3b0764">5 Finances</text>
+<text x="464" y="75" text-anchor="middle" font-size="9" fill="#333333">how to fund it</text>
+<path d="M100 64 L110 64" stroke="#555555" fill="none"/>
+<path d="M108 60 L114 64 L108 68 Z" fill="#555555"/>
+<path d="M202 64 L212 64" stroke="#555555" fill="none"/>
+<path d="M210 60 L216 64 L210 68 Z" fill="#555555"/>
+<path d="M304 64 L314 64" stroke="#555555" fill="none"/>
+<path d="M312 60 L318 64 L312 68 Z" fill="#555555"/>
+<path d="M406 64 L416 64" stroke="#555555" fill="none"/>
+<path d="M414 60 L420 64 L414 68 Z" fill="#555555"/>
+<path d="M464 84 L464 138" stroke="#555555" fill="none"/>
+<path d="M460 136 L464 142 L468 136 Z" fill="#555555"/>
+<rect x="420" y="142" width="88" height="40" rx="4" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="464" y="158" text-anchor="middle" font-weight="bold" fill="#0c4a6e">6 Staff</text>
+<text x="464" y="173" text-anchor="middle" font-size="9" fill="#333333">skilled people</text>
+<rect x="318" y="142" width="88" height="40" rx="4" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="362" y="158" text-anchor="middle" font-weight="bold" fill="#0c4a6e">7 Registration</text>
+<text x="362" y="173" text-anchor="middle" font-size="9" fill="#333333">formalities</text>
+<rect x="216" y="142" width="88" height="40" rx="4" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="260" y="158" text-anchor="middle" font-weight="bold" fill="#0c4a6e">8 Implement</text>
+<text x="260" y="173" text-anchor="middle" font-size="9" fill="#333333">run programme</text>
+<rect x="114" y="142" width="88" height="40" rx="4" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="158" y="158" text-anchor="middle" font-weight="bold" fill="#0c4a6e">9 Evaluate</text>
+<text x="158" y="173" text-anchor="middle" font-size="9" fill="#333333">periodic review</text>
+<rect x="12" y="142" width="88" height="40" rx="4" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="56" y="158" text-anchor="middle" font-weight="bold" fill="#0c4a6e">10 Improve</text>
+<text x="56" y="173" text-anchor="middle" font-size="9" fill="#333333">use feedback</text>
+<path d="M420 162 L410 162" stroke="#555555" fill="none"/>
+<path d="M412 158 L406 162 L412 166 Z" fill="#555555"/>
+<path d="M318 162 L308 162" stroke="#555555" fill="none"/>
+<path d="M310 158 L304 162 L310 166 Z" fill="#555555"/>
+<path d="M216 162 L206 162" stroke="#555555" fill="none"/>
+<path d="M208 158 L202 162 L208 166 Z" fill="#555555"/>
+<path d="M114 162 L104 162" stroke="#555555" fill="none"/>
+<path d="M106 158 L100 162 L106 166 Z" fill="#555555"/>
+<path d="M56 182 L56 206 L260 206 L260 188" stroke="#6d28d9" stroke-dasharray="4 3" fill="none"/>
+<path d="M256 190 L260 183 L264 190 Z" fill="#6d28d9"/>
+<text x="158" y="220" text-anchor="middle" font-size="9" fill="#3b0764">feedback loop: refine activities</text>
+<text x="260" y="246" text-anchor="middle" fill="#444444">People skills, administrative skills and commitment support every step</text>
+</svg>
