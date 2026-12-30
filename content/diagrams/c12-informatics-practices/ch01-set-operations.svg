@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 268" font-family="Arial, sans-serif" font-size="13">
+<rect width="520" height="268" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<text x="260.0" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">Set operations on DANCE and MUSIC</text>
+<circle cx="195" cy="132" r="88" fill="#4a90d9" fill-opacity="0.25" stroke="#1f4e79"/>
+<circle cx="325" cy="132" r="88" fill="#e07b39" fill-opacity="0.25" stroke="#a04000"/>
+<text x="140" y="58" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f4e79">DANCE</text>
+<text x="380" y="58" text-anchor="middle" font-size="13" font-weight="bold" fill="#a04000">MUSIC</text>
+<text x="145" y="130" text-anchor="middle" font-size="13" fill="#222">Aastha</text>
+<text x="145" y="155" text-anchor="middle" font-size="13" fill="#222">Mohit</text>
+<text x="260" y="130" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">Mahira</text>
+<text x="260" y="155" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">Sanjay</text>
+<text x="375" y="118" text-anchor="middle" font-size="13" fill="#222">Mehak</text>
+<text x="375" y="143" text-anchor="middle" font-size="13" fill="#222">Lavanya</text>
+<text x="375" y="168" text-anchor="middle" font-size="13" fill="#222">Abhay</text>
+<text x="260" y="242" text-anchor="middle" font-size="12" fill="#222">UNION = all 7 names (Mahira, Sanjay once) · INTERSECT = Mahira, Sanjay</text>
+<text x="260" y="258" text-anchor="middle" font-size="12" fill="#222">DANCE − MUSIC = Aastha, Mohit · MUSIC − DANCE = Mehak, Lavanya, Abhay</text>
+</svg>

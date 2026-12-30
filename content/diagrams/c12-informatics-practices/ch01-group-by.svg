@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 280" font-family="Arial, sans-serif" font-size="13">
+<rect width="520" height="280" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<text x="260.0" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">GROUP BY CustId with COUNT(*), then HAVING COUNT(*) &gt; 1</text>
+<text x="85" y="48" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">SALE rows</text>
+<rect x="20" y="56" width="70" height="22" fill="#1f4e79" stroke="#fff"/>
+<text x="55.0" y="71.4" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">InvoiceNo</text>
+<rect x="90" y="56" width="60" height="22" fill="#1f4e79" stroke="#fff"/>
+<text x="120.0" y="71.4" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">CustId</text>
+<rect x="20" y="78" width="70" height="22" fill="#e8f0fe" stroke="#bbb"/>
+<text x="55.0" y="93.4" text-anchor="middle" font-size="12" fill="#222">I00001</text>
+<rect x="90" y="78" width="60" height="22" fill="#e8f0fe" stroke="#bbb"/>
+<text x="120.0" y="93.4" text-anchor="middle" font-size="12" fill="#222">C0001</text>
+<rect x="20" y="100" width="70" height="22" fill="#e8f0fe" stroke="#bbb"/>
+<text x="55.0" y="115.4" text-anchor="middle" font-size="12" fill="#222">I00004</text>
+<rect x="90" y="100" width="60" height="22" fill="#e8f0fe" stroke="#bbb"/>
+<text x="120.0" y="115.4" text-anchor="middle" font-size="12" fill="#222">C0001</text>
+<rect x="20" y="122" width="70" height="22" fill="#e6f4ea" stroke="#bbb"/>
+<text x="55.0" y="137.4" text-anchor="middle" font-size="12" fill="#222">I00002</text>
+<rect x="90" y="122" width="60" height="22" fill="#e6f4ea" stroke="#bbb"/>
+<text x="120.0" y="137.4" text-anchor="middle" font-size="12" fill="#222">C0002</text>
+<rect x="20" y="144" width="70" height="22" fill="#e6f4ea" stroke="#bbb"/>
+<text x="55.0" y="159.4" text-anchor="middle" font-size="12" fill="#222">I00006</text>
+<rect x="90" y="144" width="60" height="22" fill="#e6f4ea" stroke="#bbb"/>
+<text x="120.0" y="159.4" text-anchor="middle" font-size="12" fill="#222">C0002</text>
+<rect x="20" y="166" width="70" height="22" fill="#fff4e5" stroke="#bbb"/>
+<text x="55.0" y="181.4" text-anchor="middle" font-size="12" fill="#222">I00005</text>
+<rect x="90" y="166" width="60" height="22" fill="#fff4e5" stroke="#bbb"/>
+<text x="120.0" y="181.4" text-anchor="middle" font-size="12" fill="#222">C0003</text>
+<rect x="20" y="188" width="70" height="22" fill="#fdecea" stroke="#bbb"/>
+<text x="55.0" y="203.4" text-anchor="middle" font-size="12" fill="#222">I00003</text>
+<rect x="90" y="188" width="60" height="22" fill="#fdecea" stroke="#bbb"/>
+<text x="120.0" y="203.4" text-anchor="middle" font-size="12" fill="#222">C0004</text>
+<text x="275" y="48" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">groups → COUNT(*)</text>
+<rect x="215" y="78" width="120" height="34" rx="6" fill="#e8f0fe" stroke="#1f4e79"/>
+<text x="275.0" y="99.55" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">C0001 : 2</text>
+<line x1="150" y1="89" x2="213" y2="95" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="215" y="122" width="120" height="34" rx="6" fill="#e6f4ea" stroke="#1f4e79"/>
+<text x="275.0" y="143.55" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">C0002 : 2</text>
+<line x1="150" y1="133" x2="213" y2="139" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="215" y="166" width="120" height="34" rx="6" fill="#fff4e5" stroke="#1f4e79"/>
+<text x="275.0" y="187.55" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">C0003 : 1</text>
+<line x1="150" y1="177" x2="213" y2="183" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="215" y="210" width="120" height="34" rx="6" fill="#fdecea" stroke="#1f4e79"/>
+<text x="275.0" y="231.55" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">C0004 : 1</text>
+<line x1="150" y1="199" x2="213" y2="227" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<text x="440" y="48" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">HAVING COUNT(*) &gt; 1</text>
+<rect x="380" y="100" width="120" height="34" rx="6" fill="#e8f0fe" stroke="#1f4e79"/>
+<text x="440.0" y="121.55" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">C0001   2</text>
+<rect x="380" y="144" width="120" height="34" rx="6" fill="#e6f4ea" stroke="#1f4e79"/>
+<text x="440.0" y="165.55" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">C0002   2</text>
+<line x1="337" y1="95" x2="378" y2="117" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="337" y1="139" x2="378" y2="161" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<text x="440" y="206" text-anchor="middle" font-size="12" fill="#b00020">C0003, C0004 dropped</text>
+<text x="260" y="268" text-anchor="middle" font-size="12" font-style="italic" fill="#222">WHERE filters rows before grouping · HAVING filters groups after grouping</text>
+</svg>
