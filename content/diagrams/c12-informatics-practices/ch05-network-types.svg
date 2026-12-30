@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="13">
+<rect width="520" height="260" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<text x="260.0" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">Types of networks by area</text>
+<circle cx="140" cy="150" r="105" fill="#fdecea" fill-opacity="1" stroke="#b00020"/>
+<circle cx="140" cy="165" r="78" fill="#fff4e5" fill-opacity="1" stroke="#a04000"/>
+<circle cx="140" cy="180" r="52" fill="#e6f4ea" fill-opacity="1" stroke="#2f7d32"/>
+<circle cx="140" cy="195" r="25" fill="#e8f0fe" fill-opacity="1" stroke="#1f4e79"/>
+<text x="140" y="199" text-anchor="middle" font-size="12" font-weight="bold" fill="#222">PAN</text>
+<text x="140" y="150" text-anchor="middle" font-size="12" font-weight="bold" fill="#222">LAN</text>
+<text x="140" y="108" text-anchor="middle" font-size="12" font-weight="bold" fill="#222">MAN</text>
+<text x="140" y="64" text-anchor="middle" font-size="12" font-weight="bold" fill="#222">WAN</text>
+<text x="272" y="219" text-anchor="start" font-size="11" font-weight="bold" fill="#1f4e79">PAN: ~10 m, around one person</text>
+<text x="272" y="233" text-anchor="start" font-size="10" fill="#222">phone + earbuds, smartwatch</text>
+<line x1="268" y1="225" x2="165" y2="225" stroke="#1f4e79" stroke-width="1"/>
+<text x="272" y="174" text-anchor="start" font-size="11" font-weight="bold" fill="#2f7d32">LAN: up to ~1 km, building/campus</text>
+<text x="272" y="188" text-anchor="start" font-size="10" fill="#222">school computer lab, Wi-Fi at home</text>
+<line x1="268" y1="180" x2="192" y2="180" stroke="#2f7d32" stroke-width="1"/>
+<text x="272" y="119" text-anchor="start" font-size="11" font-weight="bold" fill="#a04000">MAN: a city, ~30–40 km</text>
+<text x="272" y="133" text-anchor="start" font-size="10" fill="#222">cable TV network, bank branches in a city</text>
+<line x1="268" y1="125" x2="210" y2="125" stroke="#a04000" stroke-width="1"/>
+<text x="272" y="69" text-anchor="start" font-size="11" font-weight="bold" fill="#b00020">WAN: countries, continents</text>
+<text x="272" y="83" text-anchor="start" font-size="10" fill="#222">the Internet (largest WAN)</text>
+<line x1="268" y1="75" x2="225" y2="75" stroke="#b00020" stroke-width="1"/>
+<text x="390" y="250" text-anchor="middle" font-size="11" font-style="italic" fill="#222">bigger area → usually lower speed</text>
+</svg>
