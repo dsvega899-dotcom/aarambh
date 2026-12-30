@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#ffffff"/>
+<text x="260" y="20" text-anchor="middle" font-size="12" font-weight="bold" fill="#1f2937">Consumer Protection Act 2019: redressal machinery</text>
+<rect x="15" y="35" width="280" height="50" rx="6" fill="#dbeafe" stroke="#1d4ed8"/>
+<text x="155" y="55" text-anchor="middle" fill="#1e3a8a">National Consumer Disputes Redressal Commission</text>
+<text x="155" y="72" text-anchor="middle" fill="#1f2937">Consideration paid above Rs 2 crore</text>
+<rect x="15" y="110" width="280" height="50" rx="6" fill="#dcfce7" stroke="#15803d"/>
+<text x="155" y="130" text-anchor="middle" fill="#14532d">State Consumer Disputes Redressal Commission</text>
+<text x="155" y="147" text-anchor="middle" fill="#1f2937">Above Rs 50 lakh, up to Rs 2 crore</text>
+<rect x="15" y="185" width="280" height="50" rx="6" fill="#fef9c3" stroke="#a16207"/>
+<text x="155" y="205" text-anchor="middle" fill="#713f12">District Consumer Disputes Redressal Commission</text>
+<text x="155" y="222" text-anchor="middle" fill="#1f2937">Consideration paid up to Rs 50 lakh</text>
+<line x1="155" y1="185" x2="155" y2="168" stroke="#374151" stroke-width="1.5"/>
+<path d="M150 168 L155 160 L160 168 Z" fill="#374151"/>
+<text x="163" y="177" fill="#374151" font-size="9">appeal within 45 days</text>
+<line x1="155" y1="110" x2="155" y2="93" stroke="#374151" stroke-width="1.5"/>
+<path d="M150 93 L155 85 L160 93 Z" fill="#374151"/>
+<text x="163" y="102" fill="#374151" font-size="9">appeal within 30 days</text>
+<rect x="320" y="35" width="185" height="50" rx="6" fill="#f3f4f6" stroke="#374151"/>
+<text x="412" y="55" text-anchor="middle" font-weight="bold" fill="#111827">Supreme Court</text>
+<text x="412" y="72" text-anchor="middle" fill="#1f2937">appeal within 30 days</text>
+<line x1="295" y1="60" x2="312" y2="60" stroke="#374151" stroke-width="1.5"/>
+<path d="M312 55 L320 60 L312 65 Z" fill="#374151"/>
+<rect x="320" y="100" width="185" height="65" rx="6" fill="#fce7f3" stroke="#be185d"/>
+<text x="412" y="118" text-anchor="middle" font-weight="bold" fill="#831843">Central Consumer</text>
+<text x="412" y="131" text-anchor="middle" font-weight="bold" fill="#831843">Protection Authority (CCPA)</text>
+<text x="412" y="146" text-anchor="middle" fill="#1f2937">Acts for consumers as a class:</text>
+<text x="412" y="158" text-anchor="middle" fill="#1f2937">recalls, misleading ads</text>
+<rect x="320" y="185" width="185" height="50" rx="6" fill="#ede9fe" stroke="#6d28d9"/>
+<text x="412" y="204" text-anchor="middle" fill="#4c1d95">Complaint by consumer: e-filing,</text>
+<text x="412" y="221" text-anchor="middle" fill="#4c1d95">nil fee up to Rs 5 lakh</text>
+<line x1="320" y1="210" x2="303" y2="210" stroke="#374151" stroke-width="1.5"/>
+<path d="M303 205 L295 210 L303 215 Z" fill="#374151"/>
+<text x="260" y="252" text-anchor="middle" fill="#4b5563" font-size="9">Pecuniary limits under the Consumer Protection (Jurisdiction) Rules 2021</text>
+</svg>
