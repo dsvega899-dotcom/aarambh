@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#ffffff"/>
+<text x="260" y="18" text-anchor="middle" font-size="12" font-weight="bold" fill="#1f2937">Early childhood: birth to 8 years, its stages and care settings</text>
+<line x1="40" y1="40" x2="480" y2="40" stroke="#374151" stroke-width="1.5"/>
+<line x1="40" y1="35" x2="40" y2="45" stroke="#374151"/>
+<line x1="95" y1="35" x2="95" y2="45" stroke="#374151"/>
+<line x1="150" y1="35" x2="150" y2="45" stroke="#374151"/>
+<line x1="205" y1="35" x2="205" y2="45" stroke="#374151"/>
+<line x1="260" y1="35" x2="260" y2="45" stroke="#374151"/>
+<line x1="315" y1="35" x2="315" y2="45" stroke="#374151"/>
+<line x1="370" y1="35" x2="370" y2="45" stroke="#374151"/>
+<line x1="425" y1="35" x2="425" y2="45" stroke="#374151"/>
+<line x1="480" y1="35" x2="480" y2="45" stroke="#374151"/>
+<text x="40" y="56" text-anchor="middle" fill="#374151">0</text>
+<text x="95" y="56" text-anchor="middle" fill="#374151">1</text>
+<text x="150" y="56" text-anchor="middle" fill="#374151">2</text>
+<text x="205" y="56" text-anchor="middle" fill="#374151">3</text>
+<text x="260" y="56" text-anchor="middle" fill="#374151">4</text>
+<text x="315" y="56" text-anchor="middle" fill="#374151">5</text>
+<text x="370" y="56" text-anchor="middle" fill="#374151">6</text>
+<text x="425" y="56" text-anchor="middle" fill="#374151">7</text>
+<text x="480" y="56" text-anchor="middle" fill="#374151">8</text>
+<text x="500" y="44" text-anchor="middle" font-size="9" fill="#374151">years</text>
+<rect x="40" y="62" width="55" height="34" fill="#dbeafe" stroke="#1e40af"/>
+<text x="67" y="76" text-anchor="middle" fill="#1e3a8a">Infancy</text>
+<text x="67" y="89" text-anchor="middle" font-size="9" fill="#1e3a8a">0 to 1</text>
+<rect x="95" y="62" width="55" height="34" fill="#eff6ff" stroke="#1e40af" stroke-dasharray="4 3"/>
+<text x="122" y="76" text-anchor="middle" font-size="9" fill="#1e3a8a">some say</text>
+<text x="122" y="89" text-anchor="middle" font-size="9" fill="#1e3a8a">up to 2</text>
+<rect x="150" y="62" width="55" height="34" fill="#dcfce7" stroke="#166534"/>
+<text x="177" y="76" text-anchor="middle" fill="#14532d">Toddler</text>
+<text x="177" y="89" text-anchor="middle" font-size="9" fill="#14532d">2 to 3</text>
+<rect x="205" y="62" width="165" height="34" fill="#fef3c7" stroke="#92400e"/>
+<text x="287" y="76" text-anchor="middle" fill="#78350f">Preschool years</text>
+<text x="287" y="89" text-anchor="middle" font-size="9" fill="#78350f">from about 3 years</text>
+<rect x="370" y="62" width="110" height="34" fill="#fce7f3" stroke="#9d174d"/>
+<text x="425" y="76" text-anchor="middle" fill="#831843">Early school</text>
+<text x="425" y="89" text-anchor="middle" font-size="9" fill="#831843">first classes</text>
+<rect x="40" y="104" width="165" height="22" fill="#f3f4f6" stroke="#4b5563"/>
+<text x="122" y="119" text-anchor="middle" font-weight="bold" fill="#111827">Birth to 3 years</text>
+<rect x="205" y="104" width="275" height="22" fill="#f3f4f6" stroke="#4b5563"/>
+<text x="342" y="119" text-anchor="middle" font-weight="bold" fill="#111827">3 to 8 years</text>
+<rect x="40" y="134" width="165" height="22" fill="#ffffff" stroke="#1e40af"/>
+<text x="122" y="149" text-anchor="middle" font-size="9" fill="#1e3a8a">Crèche: infants, young children</text>
+<rect x="40" y="162" width="330" height="22" fill="#ffffff" stroke="#166534"/>
+<text x="205" y="177" text-anchor="middle" fill="#14532d">Day care: preschool-age children, may include infants</text>
+<rect x="205" y="190" width="165" height="22" fill="#ffffff" stroke="#92400e"/>
+<text x="287" y="205" text-anchor="middle" font-size="9" fill="#78350f">Nursery, Montessori, anganwadi</text>
+<rect x="370" y="190" width="110" height="22" fill="#ffffff" stroke="#9d174d"/>
+<text x="425" y="205" text-anchor="middle" fill="#831843">Formal school</text>
+<text x="260" y="234" text-anchor="middle" font-size="9" fill="#374151">Crèches and day care centres usually run all day with specially trained staff.</text>
+<text x="260" y="248" text-anchor="middle" font-size="9" fill="#374151">Update: NEP 2020 calls ages 3 to 8 the Foundational Stage (3 years preschool + Classes 1 and 2).</text>
+</svg>
