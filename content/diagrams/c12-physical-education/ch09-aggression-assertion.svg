@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 290" font-family="Arial, sans-serif" font-size="13">
+<rect width="520" height="290" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<text x="260.0" y="24" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">Hostile vs instrumental aggression vs assertive behaviour</text>
+<rect x="20" y="42" width="150" height="200" rx="6" fill="#fde8e8" stroke="#555"/>
+<text x="95" y="64" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">Hostile (reactive)</text>
+<text x="95" y="92" text-anchor="middle" font-size="11.5" fill="#222">Main aim: to harm</text>
+<text x="95" y="118" text-anchor="middle" font-size="11.5" fill="#222">Angry, emotional</text>
+<text x="95" y="144" text-anchor="middle" font-size="11.5" fill="#222">Often breaks rules</text>
+<text x="95" y="170" text-anchor="middle" font-size="11.5" fill="#222">e.g. punching a rival</text>
+<text x="95" y="196" text-anchor="middle" font-size="11.5" fill="#222">after a hard tackle</text>
+<rect x="185" y="42" width="150" height="200" rx="6" fill="#fff4e5" stroke="#555"/>
+<text x="260" y="64" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">Instrumental</text>
+<text x="260" y="92" text-anchor="middle" font-size="11.5" fill="#222">Aim: to win; harm is a</text>
+<text x="260" y="118" text-anchor="middle" font-size="11.5" fill="#222">means to that goal</text>
+<text x="260" y="144" text-anchor="middle" font-size="11.5" fill="#222">Usually not angry</text>
+<text x="260" y="170" text-anchor="middle" font-size="11.5" fill="#222">e.g. hard legal tackle</text>
+<text x="260" y="196" text-anchor="middle" font-size="11.5" fill="#222">to stop a striker</text>
+<rect x="350" y="42" width="150" height="200" rx="6" fill="#e6f4ea" stroke="#555"/>
+<text x="425" y="64" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">Assertive</text>
+<text x="425" y="92" text-anchor="middle" font-size="11.5" fill="#222">No intent to harm</text>
+<text x="425" y="118" text-anchor="middle" font-size="11.5" fill="#222">Legitimate force,</text>
+<text x="425" y="144" text-anchor="middle" font-size="11.5" fill="#222">within the rules</text>
+<text x="425" y="170" text-anchor="middle" font-size="11.5" fill="#222">Extra effort and energy</text>
+<text x="425" y="196" text-anchor="middle" font-size="11.5" fill="#222">e.g. strong rebound</text>
+<line x1="40" y1="262" x2="480" y2="262" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="60" y="282" text-anchor="start" font-size="11" fill="#222">more intent to harm</text>
+<text x="480" y="282" text-anchor="end" font-size="11" fill="#222">no intent to harm</text>
+</svg>
