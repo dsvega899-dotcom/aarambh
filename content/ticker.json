@@ -1,6 +1,12 @@
 [
  {
   "kind": "new",
+  "text": "New: Class 12 Home Science complete · 13 chapters, every NCERT review question solved, 26 diagrams, video solutions + board practice paper",
+  "url": "subjects/c12-home-science/",
+  "until": "2027-01-04"
+ },
+ {
+  "kind": "new",
   "text": "New: Class 12 Entrepreneurship complete · 6 units, every textbook exercise solved, worked BEP/EOQ/ROI numericals, 16 diagrams, video solutions + board practice paper",
   "url": "subjects/c12-entrepreneurship/",
   "until": "2027-01-04"
@@ -27,12 +33,6 @@
   "kind": "new",
   "text": "New: Class 12 Computer Science complete · 11 chapters, every NCERT exercise solved, tested Python and SQL, 25 diagrams, video solutions + board practice paper",
   "url": "subjects/c12-computer-science/",
-  "until": "2027-01-04"
- },
- {
-  "kind": "new",
-  "text": "New: Class 12 Applied Mathematics complete · 11 chapters, every syllabus topic with solved exercises, 27 diagrams, video solutions + board practice paper",
-  "url": "subjects/c12-applied-mathematics/",
   "until": "2027-01-04"
  },
  {
