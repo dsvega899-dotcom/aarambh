@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="Arial, sans-serif" font-size="13">
+<rect width="520" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<text x="270" y="24" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">Monthly Sales (title)</text>
+<rect x="90" y="45" width="330" height="190" fill="#fbfbfb" stroke="#333"/>
+<line x1="90" y1="180.71428571428572" x2="420" y2="180.71428571428572" stroke="#ddd" stroke-width="1"/>
+<line x1="90" y1="126.42857142857143" x2="420" y2="126.42857142857143" stroke="#ddd" stroke-width="1"/>
+<line x1="90" y1="72.14285714285714" x2="420" y2="72.14285714285714" stroke="#ddd" stroke-width="1"/>
+<polyline points="115.0,169.9 171.0,137.3 227.0,153.6 283.0,110.1 339.0,72.1 395.0,83.0" fill="none" stroke="#1f4e79" stroke-width="2"/>
+<circle cx="115.0" cy="169.85714285714286" r="3.5" fill="#1f4e79" fill-opacity="1" stroke="#1f4e79"/>
+<circle cx="171.0" cy="137.28571428571428" r="3.5" fill="#1f4e79" fill-opacity="1" stroke="#1f4e79"/>
+<circle cx="227.0" cy="153.57142857142856" r="3.5" fill="#1f4e79" fill-opacity="1" stroke="#1f4e79"/>
+<circle cx="283.0" cy="110.14285714285714" r="3.5" fill="#1f4e79" fill-opacity="1" stroke="#1f4e79"/>
+<circle cx="339.0" cy="72.14285714285714" r="3.5" fill="#1f4e79" fill-opacity="1" stroke="#1f4e79"/>
+<circle cx="395.0" cy="83.0" r="3.5" fill="#1f4e79" fill-opacity="1" stroke="#1f4e79"/>
+<polyline points="115.0,191.6 171.0,180.7 227.0,142.7 283.0,126.4 339.0,131.9 395.0,99.3" fill="none" stroke="#c0392b" stroke-width="2"/>
+<circle cx="115.0" cy="191.57142857142856" r="3.5" fill="#c0392b" fill-opacity="1" stroke="#c0392b"/>
+<circle cx="171.0" cy="180.71428571428572" r="3.5" fill="#c0392b" fill-opacity="1" stroke="#c0392b"/>
+<circle cx="227.0" cy="142.71428571428572" r="3.5" fill="#c0392b" fill-opacity="1" stroke="#c0392b"/>
+<circle cx="283.0" cy="126.42857142857143" r="3.5" fill="#c0392b" fill-opacity="1" stroke="#c0392b"/>
+<circle cx="339.0" cy="131.85714285714286" r="3.5" fill="#c0392b" fill-opacity="1" stroke="#c0392b"/>
+<circle cx="395.0" cy="99.28571428571428" r="3.5" fill="#c0392b" fill-opacity="1" stroke="#c0392b"/>
+<line x1="115.0" y1="235" x2="115.0" y2="240" stroke="#333" stroke-width="1.5"/>
+<text x="115.0" y="253" text-anchor="middle" font-size="11" fill="#222">Jan</text>
+<line x1="171.0" y1="235" x2="171.0" y2="240" stroke="#333" stroke-width="1.5"/>
+<text x="171.0" y="253" text-anchor="middle" font-size="11" fill="#222">Feb</text>
+<line x1="227.0" y1="235" x2="227.0" y2="240" stroke="#333" stroke-width="1.5"/>
+<text x="227.0" y="253" text-anchor="middle" font-size="11" fill="#222">Mar</text>
+<line x1="283.0" y1="235" x2="283.0" y2="240" stroke="#333" stroke-width="1.5"/>
+<text x="283.0" y="253" text-anchor="middle" font-size="11" fill="#222">Apr</text>
+<line x1="339.0" y1="235" x2="339.0" y2="240" stroke="#333" stroke-width="1.5"/>
+<text x="339.0" y="253" text-anchor="middle" font-size="11" fill="#222">May</text>
+<line x1="395.0" y1="235" x2="395.0" y2="240" stroke="#333" stroke-width="1.5"/>
+<text x="395.0" y="253" text-anchor="middle" font-size="11" fill="#222">Jun</text>
+<line x1="85" y1="235.0" x2="90" y2="235.0" stroke="#333" stroke-width="1.5"/>
+<text x="82" y="239.0" text-anchor="end" font-size="11" fill="#222">30</text>
+<line x1="85" y1="180.71428571428572" x2="90" y2="180.71428571428572" stroke="#333" stroke-width="1.5"/>
+<text x="82" y="184.71428571428572" text-anchor="end" font-size="11" fill="#222">40</text>
+<line x1="85" y1="126.42857142857143" x2="90" y2="126.42857142857143" stroke="#333" stroke-width="1.5"/>
+<text x="82" y="130.42857142857144" text-anchor="end" font-size="11" fill="#222">50</text>
+<line x1="85" y1="72.14285714285714" x2="90" y2="72.14285714285714" stroke="#333" stroke-width="1.5"/>
+<text x="82" y="76.14285714285714" text-anchor="end" font-size="11" fill="#222">60</text>
+<text x="255" y="273" text-anchor="middle" font-size="12" fill="#222">Month (x-axis label)</text>
+<text x="28" y="140.0" font-size="12" text-anchor="middle" transform="rotate(-90 28 140.0)">Sales (y-axis label)</text>
+<rect x="100" y="52" width="92" height="40" fill="#fff" stroke="#999"/>
+<line x1="106" y1="64" x2="124" y2="64" stroke="#1f4e79" stroke-width="2"/>
+<text x="128" y="68" text-anchor="start" font-size="11" fill="#222">Shop A</text>
+<line x1="106" y1="82" x2="124" y2="82" stroke="#c0392b" stroke-width="2"/>
+<text x="128" y="86" text-anchor="start" font-size="11" fill="#222">Shop B</text>
+<line x1="437" y1="66" x2="192" y2="72" stroke="#888" stroke-width="1" marker-end="url(#ar)"/>
+<text x="440" y="70" text-anchor="start" font-size="11" fill="#a04000">legend</text>
+<line x1="437" y1="96" x2="420" y2="126.42857142857143" stroke="#888" stroke-width="1" marker-end="url(#ar)"/>
+<text x="440" y="100" text-anchor="start" font-size="11" fill="#a04000">grid line</text>
+<line x1="437" y1="126" x2="343.0" y2="72.14285714285714" stroke="#888" stroke-width="1" marker-end="url(#ar)"/>
+<text x="440" y="130" text-anchor="start" font-size="11" fill="#a04000">marker</text>
+<line x1="437" y1="186" x2="420" y2="190" stroke="#888" stroke-width="1" marker-end="url(#ar)"/>
+<text x="440" y="190" text-anchor="start" font-size="11" fill="#a04000">plotting area</text>
+<line x1="437" y1="246" x2="395.0" y2="249" stroke="#888" stroke-width="1" marker-end="url(#ar)"/>
+<text x="440" y="250" text-anchor="start" font-size="11" fill="#a04000">tick label</text>
+</svg>
