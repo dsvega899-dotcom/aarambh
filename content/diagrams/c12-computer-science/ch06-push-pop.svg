@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 240" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="240" fill="#fff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs>
+<text x="45" y="34" text-anchor="middle" font-size="12" font-weight="bold">Empty</text>
+<path d="M18,48 L18,162 L72,162 L72,48" fill="none" stroke="#333" stroke-width="2"/>
+<text x="45" y="182" text-anchor="middle" font-size="12">top: none</text>
+<text x="45" y="198" text-anchor="middle" font-size="12">size: 0</text>
+<line x1="75" y1="105" x2="101" y2="105" stroke="#555" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="131" y="34" text-anchor="middle" font-size="12" font-weight="bold">PUSH 10</text>
+<path d="M104,48 L104,162 L158,162 L158,48" fill="none" stroke="#333" stroke-width="2"/>
+<rect x="108" y="137" width="46" height="23" fill="#ffe0b2" stroke="#e65100"/>
+<text x="131" y="153" text-anchor="middle">10</text>
+<text x="131" y="182" text-anchor="middle" font-size="12">top: 10</text>
+<text x="131" y="198" text-anchor="middle" font-size="12">size: 1</text>
+<line x1="161" y1="105" x2="187" y2="105" stroke="#555" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="217" y="34" text-anchor="middle" font-size="12" font-weight="bold">PUSH 20</text>
+<path d="M190,48 L190,162 L244,162 L244,48" fill="none" stroke="#333" stroke-width="2"/>
+<rect x="194" y="137" width="46" height="23" fill="#e3f2fd" stroke="#1565c0"/>
+<text x="217" y="153" text-anchor="middle">10</text>
+<rect x="194" y="110" width="46" height="23" fill="#ffe0b2" stroke="#e65100"/>
+<text x="217" y="126" text-anchor="middle">20</text>
+<text x="217" y="182" text-anchor="middle" font-size="12">top: 20</text>
+<text x="217" y="198" text-anchor="middle" font-size="12">size: 2</text>
+<line x1="247" y1="105" x2="273" y2="105" stroke="#555" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="303" y="34" text-anchor="middle" font-size="12" font-weight="bold">PUSH 30</text>
+<path d="M276,48 L276,162 L330,162 L330,48" fill="none" stroke="#333" stroke-width="2"/>
+<rect x="280" y="137" width="46" height="23" fill="#e3f2fd" stroke="#1565c0"/>
+<text x="303" y="153" text-anchor="middle">10</text>
+<rect x="280" y="110" width="46" height="23" fill="#e3f2fd" stroke="#1565c0"/>
+<text x="303" y="126" text-anchor="middle">20</text>
+<rect x="280" y="83" width="46" height="23" fill="#ffe0b2" stroke="#e65100"/>
+<text x="303" y="99" text-anchor="middle">30</text>
+<text x="303" y="182" text-anchor="middle" font-size="12">top: 30</text>
+<text x="303" y="198" text-anchor="middle" font-size="12">size: 3</text>
+<line x1="333" y1="105" x2="359" y2="105" stroke="#555" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="389" y="34" text-anchor="middle" font-size="12" font-weight="bold">POP gives 30</text>
+<path d="M362,48 L362,162 L416,162 L416,48" fill="none" stroke="#333" stroke-width="2"/>
+<rect x="366" y="137" width="46" height="23" fill="#e3f2fd" stroke="#1565c0"/>
+<text x="389" y="153" text-anchor="middle">10</text>
+<rect x="366" y="110" width="46" height="23" fill="#ffe0b2" stroke="#e65100"/>
+<text x="389" y="126" text-anchor="middle">20</text>
+<text x="389" y="182" text-anchor="middle" font-size="12">top: 20</text>
+<text x="389" y="198" text-anchor="middle" font-size="12">size: 2</text>
+<line x1="419" y1="105" x2="445" y2="105" stroke="#555" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="475" y="34" text-anchor="middle" font-size="12" font-weight="bold">PUSH 40</text>
+<path d="M448,48 L448,162 L502,162 L502,48" fill="none" stroke="#333" stroke-width="2"/>
+<rect x="452" y="137" width="46" height="23" fill="#e3f2fd" stroke="#1565c0"/>
+<text x="475" y="153" text-anchor="middle">10</text>
+<rect x="452" y="110" width="46" height="23" fill="#e3f2fd" stroke="#1565c0"/>
+<text x="475" y="126" text-anchor="middle">20</text>
+<rect x="452" y="83" width="46" height="23" fill="#ffe0b2" stroke="#e65100"/>
+<text x="475" y="99" text-anchor="middle">40</text>
+<text x="475" y="182" text-anchor="middle" font-size="12">top: 40</text>
+<text x="475" y="198" text-anchor="middle" font-size="12">size: 3</text>
+<text x="260" y="226" text-anchor="middle" font-size="13">Orange = top element. The last element pushed (30) is the first one popped (LIFO).</text>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 370" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="370" fill="#fff"/>
+<text x="260" y="24" text-anchor="middle" font-weight="bold">Infix (x + y)/(z*8) to postfix</text>
+<rect x="20" y="40" width="480" height="28" fill="#1565c0"/>
+<text x="45" y="59" text-anchor="middle" fill="#fff" font-weight="bold">Step</text>
+<text x="120" y="59" text-anchor="middle" fill="#fff" font-weight="bold">Symbol</text>
+<text x="250" y="59" text-anchor="middle" fill="#fff" font-weight="bold">Stack (bottom to top)</text>
+<text x="415" y="59" text-anchor="middle" fill="#fff" font-weight="bold">Postfix string</text>
+<rect x="20" y="68" width="480" height="24" fill="#f5f9ff" stroke="#cfd8dc"/>
+<text x="45" y="85" text-anchor="middle">1</text>
+<text x="120" y="85" text-anchor="middle" font-family="Courier New, monospace">(</text>
+<text x="250" y="85" text-anchor="middle" font-family="Courier New, monospace">(</text>
+<text x="415" y="85" text-anchor="middle">(empty)</text>
+<rect x="20" y="92" width="480" height="24" fill="#ffffff" stroke="#cfd8dc"/>
+<text x="45" y="109" text-anchor="middle">2</text>
+<text x="120" y="109" text-anchor="middle" font-family="Courier New, monospace">x</text>
+<text x="250" y="109" text-anchor="middle" font-family="Courier New, monospace">(</text>
+<text x="415" y="109" text-anchor="middle" font-family="Courier New, monospace">x</text>
+<rect x="20" y="116" width="480" height="24" fill="#f5f9ff" stroke="#cfd8dc"/>
+<text x="45" y="133" text-anchor="middle">3</text>
+<text x="120" y="133" text-anchor="middle" font-family="Courier New, monospace">+</text>
+<text x="250" y="133" text-anchor="middle" font-family="Courier New, monospace">( +</text>
+<text x="415" y="133" text-anchor="middle" font-family="Courier New, monospace">x</text>
+<rect x="20" y="140" width="480" height="24" fill="#ffffff" stroke="#cfd8dc"/>
+<text x="45" y="157" text-anchor="middle">4</text>
+<text x="120" y="157" text-anchor="middle" font-family="Courier New, monospace">y</text>
+<text x="250" y="157" text-anchor="middle" font-family="Courier New, monospace">( +</text>
+<text x="415" y="157" text-anchor="middle" font-family="Courier New, monospace">xy</text>
+<rect x="20" y="164" width="480" height="24" fill="#f5f9ff" stroke="#cfd8dc"/>
+<text x="45" y="181" text-anchor="middle">5</text>
+<text x="120" y="181" text-anchor="middle" font-family="Courier New, monospace">)</text>
+<text x="250" y="181" text-anchor="middle">empty</text>
+<text x="415" y="181" text-anchor="middle" font-family="Courier New, monospace">xy+</text>
+<rect x="20" y="188" width="480" height="24" fill="#ffffff" stroke="#cfd8dc"/>
+<text x="45" y="205" text-anchor="middle">6</text>
+<text x="120" y="205" text-anchor="middle" font-family="Courier New, monospace">/</text>
+<text x="250" y="205" text-anchor="middle" font-family="Courier New, monospace">/</text>
+<text x="415" y="205" text-anchor="middle" font-family="Courier New, monospace">xy+</text>
+<rect x="20" y="212" width="480" height="24" fill="#f5f9ff" stroke="#cfd8dc"/>
+<text x="45" y="229" text-anchor="middle">7</text>
+<text x="120" y="229" text-anchor="middle" font-family="Courier New, monospace">(</text>
+<text x="250" y="229" text-anchor="middle" font-family="Courier New, monospace">/ (</text>
+<text x="415" y="229" text-anchor="middle" font-family="Courier New, monospace">xy+</text>
+<rect x="20" y="236" width="480" height="24" fill="#ffffff" stroke="#cfd8dc"/>
+<text x="45" y="253" text-anchor="middle">8</text>
+<text x="120" y="253" text-anchor="middle" font-family="Courier New, monospace">z</text>
+<text x="250" y="253" text-anchor="middle" font-family="Courier New, monospace">/ (</text>
+<text x="415" y="253" text-anchor="middle" font-family="Courier New, monospace">xy+z</text>
+<rect x="20" y="260" width="480" height="24" fill="#f5f9ff" stroke="#cfd8dc"/>
+<text x="45" y="277" text-anchor="middle">9</text>
+<text x="120" y="277" text-anchor="middle" font-family="Courier New, monospace">*</text>
+<text x="250" y="277" text-anchor="middle" font-family="Courier New, monospace">/ ( *</text>
+<text x="415" y="277" text-anchor="middle" font-family="Courier New, monospace">xy+z</text>
+<rect x="20" y="284" width="480" height="24" fill="#ffffff" stroke="#cfd8dc"/>
+<text x="45" y="301" text-anchor="middle">10</text>
+<text x="120" y="301" text-anchor="middle">8</text>
+<text x="250" y="301" text-anchor="middle" font-family="Courier New, monospace">/ ( *</text>
+<text x="415" y="301" text-anchor="middle" font-family="Courier New, monospace">xy+z8</text>
+<rect x="20" y="308" width="480" height="24" fill="#f5f9ff" stroke="#cfd8dc"/>
+<text x="45" y="325" text-anchor="middle">11</text>
+<text x="120" y="325" text-anchor="middle" font-family="Courier New, monospace">)</text>
+<text x="250" y="325" text-anchor="middle" font-family="Courier New, monospace">/</text>
+<text x="415" y="325" text-anchor="middle" font-family="Courier New, monospace">xy+z8*</text>
+<rect x="20" y="332" width="480" height="24" fill="#e8f5e9" stroke="#cfd8dc"/>
+<text x="45" y="349" text-anchor="middle">end</text>
+<text x="120" y="349" text-anchor="middle">(none)</text>
+<text x="250" y="349" text-anchor="middle">empty</text>
+<text x="415" y="349" text-anchor="middle" font-family="Courier New, monospace">xy+z8*/</text>
+<line x1="70" y1="40" x2="70" y2="356" stroke="#cfd8dc"/>
+<line x1="170" y1="40" x2="170" y2="356" stroke="#cfd8dc"/>
+<line x1="330" y1="40" x2="330" y2="356" stroke="#cfd8dc"/>
+</svg>
