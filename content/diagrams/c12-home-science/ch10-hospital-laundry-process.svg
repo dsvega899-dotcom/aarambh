@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#ffffff"/>
+<text x="260" y="22" text-anchor="middle" font-size="13" font-weight="bold" fill="#1a1a1a">Laundry process in a hospital: ten steps</text>
+<rect x="12" y="40" width="88" height="70" rx="5" fill="#eef4fb" stroke="#2b5d8a" stroke-width="1.2"/>
+<text x="56.0" y="66.5" text-anchor="middle" font-weight="bold" fill="#1a1a1a">1. Collect</text>
+<text x="56.0" y="78.5" text-anchor="middle" fill="#1a1a1a">OT, OPD, wards,</text>
+<text x="56.0" y="90.5" text-anchor="middle" fill="#1a1a1a">emergency</text>
+<line x1="100" y1="75" x2="108" y2="75" stroke="#444" stroke-width="1.4"/>
+<path d="M114 75 L108 71 L108 79 Z" fill="#444"/>
+<rect x="114" y="40" width="88" height="70" rx="5" fill="#eef4fb" stroke="#2b5d8a" stroke-width="1.2"/>
+<text x="158.0" y="66.5" text-anchor="middle" font-weight="bold" fill="#1a1a1a">2. Transport</text>
+<text x="158.0" y="78.5" text-anchor="middle" fill="#1a1a1a">linen bank or</text>
+<text x="158.0" y="90.5" text-anchor="middle" fill="#1a1a1a">ward to plant</text>
+<line x1="202" y1="75" x2="210" y2="75" stroke="#444" stroke-width="1.4"/>
+<path d="M216 75 L210 71 L210 79 Z" fill="#444"/>
+<rect x="216" y="40" width="88" height="70" rx="5" fill="#eef4fb" stroke="#2b5d8a" stroke-width="1.2"/>
+<text x="260.0" y="60.5" text-anchor="middle" font-weight="bold" fill="#1a1a1a">3. Unload, sort</text>
+<text x="260.0" y="72.5" text-anchor="middle" fill="#1a1a1a">bed linen (by</text>
+<text x="260.0" y="84.5" text-anchor="middle" fill="#1a1a1a">soil), dresses,</text>
+<text x="260.0" y="96.5" text-anchor="middle" fill="#1a1a1a">blankets</text>
+<line x1="304" y1="75" x2="312" y2="75" stroke="#444" stroke-width="1.4"/>
+<path d="M318 75 L312 71 L312 79 Z" fill="#444"/>
+<rect x="318" y="40" width="88" height="70" rx="5" fill="#eef4fb" stroke="#2b5d8a" stroke-width="1.2"/>
+<text x="362.0" y="60.5" text-anchor="middle" font-weight="bold" fill="#1a1a1a">4. Wash</text>
+<text x="362.0" y="72.5" text-anchor="middle" fill="#1a1a1a">big machines,</text>
+<text x="362.0" y="84.5" text-anchor="middle" fill="#1a1a1a">about 100 kg</text>
+<text x="362.0" y="96.5" text-anchor="middle" fill="#1a1a1a">per load</text>
+<line x1="406" y1="75" x2="414" y2="75" stroke="#444" stroke-width="1.4"/>
+<path d="M420 75 L414 71 L414 79 Z" fill="#444"/>
+<rect x="420" y="40" width="88" height="70" rx="5" fill="#eef4fb" stroke="#2b5d8a" stroke-width="1.2"/>
+<text x="464.0" y="60.5" text-anchor="middle" font-weight="bold" fill="#1a1a1a">5. Hydro-</text>
+<text x="464.0" y="72.5" text-anchor="middle" fill="#1a1a1a">extraction</text>
+<text x="464.0" y="84.5" text-anchor="middle" fill="#1a1a1a">removes 60–70%</text>
+<text x="464.0" y="96.5" text-anchor="middle" fill="#1a1a1a">of moisture</text>
+<line x1="464.0" y1="110" x2="464.0" y2="144" stroke="#444" stroke-width="1.4"/>
+<path d="M464.0 150 L460.0 144 L468.0 144 Z" fill="#444"/>
+<rect x="420" y="150" width="88" height="70" rx="5" fill="#eef8ef" stroke="#3a7d44" stroke-width="1.2"/>
+<text x="464.0" y="182.5" text-anchor="middle" font-weight="bold" fill="#1a1a1a">6. Dry</text>
+<text x="464.0" y="194.5" text-anchor="middle" fill="#1a1a1a">in driers</text>
+<line x1="420" y1="185" x2="412" y2="185" stroke="#444" stroke-width="1.4"/>
+<path d="M406 185 L412 181 L412 189 Z" fill="#444"/>
+<rect x="318" y="150" width="88" height="70" rx="5" fill="#eef8ef" stroke="#3a7d44" stroke-width="1.2"/>
+<text x="362.0" y="182.5" text-anchor="middle" font-weight="bold" fill="#1a1a1a">7. Press, iron,</text>
+<text x="362.0" y="194.5" text-anchor="middle" fill="#1a1a1a">fold and stack</text>
+<line x1="318" y1="185" x2="310" y2="185" stroke="#444" stroke-width="1.4"/>
+<path d="M304 185 L310 181 L310 189 Z" fill="#444"/>
+<rect x="216" y="150" width="88" height="70" rx="5" fill="#eef8ef" stroke="#3a7d44" stroke-width="1.2"/>
+<text x="260.0" y="176.5" text-anchor="middle" font-weight="bold" fill="#1a1a1a">8. Mend</text>
+<text x="260.0" y="188.5" text-anchor="middle" fill="#1a1a1a">set aside</text>
+<text x="260.0" y="200.5" text-anchor="middle" fill="#1a1a1a">condemned ones</text>
+<line x1="216" y1="185" x2="208" y2="185" stroke="#444" stroke-width="1.4"/>
+<path d="M202 185 L208 181 L208 189 Z" fill="#444"/>
+<rect x="114" y="150" width="88" height="70" rx="5" fill="#eef8ef" stroke="#3a7d44" stroke-width="1.2"/>
+<text x="158.0" y="188.5" text-anchor="middle" font-weight="bold" fill="#1a1a1a">9. Pack</text>
+<line x1="114" y1="185" x2="106" y2="185" stroke="#444" stroke-width="1.4"/>
+<path d="M100 185 L106 181 L106 189 Z" fill="#444"/>
+<rect x="12" y="150" width="88" height="70" rx="5" fill="#eef8ef" stroke="#3a7d44" stroke-width="1.2"/>
+<text x="56.0" y="176.5" text-anchor="middle" font-weight="bold" fill="#1a1a1a">10. Distribute</text>
+<text x="56.0" y="188.5" text-anchor="middle" fill="#1a1a1a">to wards and</text>
+<text x="56.0" y="200.5" text-anchor="middle" fill="#1a1a1a">departments</text>
+<text x="260" y="244" text-anchor="middle" fill="#333">Records: a receipt for washable linen lists the items from each department.</text>
+</svg>
