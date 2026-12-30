@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="Arial, sans-serif" font-size="13">
+<rect width="520" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<text x="260.0" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">Network topologies</text>
+<text x="85" y="48" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">Bus</text>
+<line x1="20" y1="90" x2="150" y2="90" stroke="#333" stroke-width="3"/>
+<line x1="35" y1="90" x2="35" y2="70" stroke="#333" stroke-width="1.5"/>
+<circle cx="35" cy="65" r="7" fill="#cfe2f3" fill-opacity="1" stroke="#1f4e79"/>
+<line x1="75" y1="90" x2="75" y2="70" stroke="#333" stroke-width="1.5"/>
+<circle cx="75" cy="65" r="7" fill="#cfe2f3" fill-opacity="1" stroke="#1f4e79"/>
+<line x1="115" y1="90" x2="115" y2="70" stroke="#333" stroke-width="1.5"/>
+<circle cx="115" cy="65" r="7" fill="#cfe2f3" fill-opacity="1" stroke="#1f4e79"/>
+<line x1="55" y1="90" x2="55" y2="110" stroke="#333" stroke-width="1.5"/>
+<circle cx="55" cy="115" r="7" fill="#cfe2f3" fill-opacity="1" stroke="#1f4e79"/>
+<line x1="95" y1="90" x2="95" y2="110" stroke="#333" stroke-width="1.5"/>
+<circle cx="95" cy="115" r="7" fill="#cfe2f3" fill-opacity="1" stroke="#1f4e79"/>
+<line x1="135" y1="90" x2="135" y2="110" stroke="#333" stroke-width="1.5"/>
+<circle cx="135" cy="115" r="7" fill="#cfe2f3" fill-opacity="1" stroke="#1f4e79"/>
+<text x="260" y="48" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">Star</text>
+<line x1="260" y1="95" x2="302.0" y2="95.0" stroke="#333" stroke-width="1.5"/>
+<circle cx="302.0" cy="95.0" r="7" fill="#cfe2f3" fill-opacity="1" stroke="#1f4e79"/>
+<line x1="260" y1="95" x2="281.0" y2="122.71281292110203" stroke="#333" stroke-width="1.5"/>
+<circle cx="281.0" cy="122.71281292110203" r="7" fill="#cfe2f3" fill-opacity="1" stroke="#1f4e79"/>
+<line x1="260" y1="95" x2="239.0" y2="122.71281292110204" stroke="#333" stroke-width="1.5"/>
+<circle cx="239.0" cy="122.71281292110204" r="7" fill="#cfe2f3" fill-opacity="1" stroke="#1f4e79"/>
+<line x1="260" y1="95" x2="218.0" y2="95.0" stroke="#333" stroke-width="1.5"/>
+<circle cx="218.0" cy="95.0" r="7" fill="#cfe2f3" fill-opacity="1" stroke="#1f4e79"/>
+<line x1="260" y1="95" x2="238.99999999999997" y2="67.28718707889797" stroke="#333" stroke-width="1.5"/>
+<circle cx="238.99999999999997" cy="67.28718707889797" r="7" fill="#cfe2f3" fill-opacity="1" stroke="#1f4e79"/>
+<line x1="260" y1="95" x2="281.0" y2="67.28718707889797" stroke="#333" stroke-width="1.5"/>
+<circle cx="281.0" cy="67.28718707889797" r="7" fill="#cfe2f3" fill-opacity="1" stroke="#1f4e79"/>
+<rect x="246" y="86" width="28" height="18" fill="#e6f4ea" stroke="#2f7d32"/>
+<text x="260" y="99" text-anchor="middle" font-size="9" font-weight="bold" fill="#222">SW</text>
+<text x="430" y="48" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">Ring</text>
+<line x1="470.0" y1="95.0" x2="450.0" y2="122.71281292110203" stroke="#333" stroke-width="1.5"/>
+<line x1="450.0" y1="122.71281292110203" x2="410.0" y2="122.71281292110204" stroke="#333" stroke-width="1.5"/>
+<line x1="410.0" y1="122.71281292110204" x2="390.0" y2="95.0" stroke="#333" stroke-width="1.5"/>
+<line x1="390.0" y1="95.0" x2="410.0" y2="67.28718707889797" stroke="#333" stroke-width="1.5"/>
+<line x1="410.0" y1="67.28718707889797" x2="450.0" y2="67.28718707889797" stroke="#333" stroke-width="1.5"/>
+<line x1="450.0" y1="67.28718707889797" x2="470.0" y2="95.0" stroke="#333" stroke-width="1.5"/>
+<circle cx="470.0" cy="95.0" r="7" fill="#cfe2f3" fill-opacity="1" stroke="#1f4e79"/>
+<circle cx="450.0" cy="122.71281292110203" r="7" fill="#cfe2f3" fill-opacity="1" stroke="#1f4e79"/>
+<circle cx="410.0" cy="122.71281292110204" r="7" fill="#cfe2f3" fill-opacity="1" stroke="#1f4e79"/>
+<circle cx="390.0" cy="95.0" r="7" fill="#cfe2f3" fill-opacity="1" stroke="#1f4e79"/>
+<circle cx="410.0" cy="67.28718707889797" r="7" fill="#cfe2f3" fill-opacity="1" stroke="#1f4e79"/>
+<circle cx="450.0" cy="67.28718707889797" r="7" fill="#cfe2f3" fill-opacity="1" stroke="#1f4e79"/>
+<text x="430" y="145" text-anchor="middle" font-size="10" fill="#222">data flows one way</text>
+<text x="130" y="175" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">Mesh (5 nodes → 10 links)</text>
+<line x1="130.0" y1="197.0" x2="168.04226065180615" y2="223.257354213752" stroke="#333" stroke-width="1"/>
+<line x1="130.0" y1="197.0" x2="153.51141009169893" y2="265.742645786248" stroke="#333" stroke-width="1"/>
+<line x1="130.0" y1="197.0" x2="106.48858990830108" y2="265.742645786248" stroke="#333" stroke-width="1"/>
+<line x1="130.0" y1="197.0" x2="91.95773934819385" y2="223.257354213752" stroke="#333" stroke-width="1"/>
+<line x1="168.04226065180615" y1="223.257354213752" x2="153.51141009169893" y2="265.742645786248" stroke="#333" stroke-width="1"/>
+<line x1="168.04226065180615" y1="223.257354213752" x2="106.48858990830108" y2="265.742645786248" stroke="#333" stroke-width="1"/>
+<line x1="168.04226065180615" y1="223.257354213752" x2="91.95773934819385" y2="223.257354213752" stroke="#333" stroke-width="1"/>
+<line x1="153.51141009169893" y1="265.742645786248" x2="106.48858990830108" y2="265.742645786248" stroke="#333" stroke-width="1"/>
+<line x1="153.51141009169893" y1="265.742645786248" x2="91.95773934819385" y2="223.257354213752" stroke="#333" stroke-width="1"/>
+<line x1="106.48858990830108" y1="265.742645786248" x2="91.95773934819385" y2="223.257354213752" stroke="#333" stroke-width="1"/>
+<circle cx="130.0" cy="197.0" r="7" fill="#cfe2f3" fill-opacity="1" stroke="#1f4e79"/>
+<circle cx="168.04226065180615" cy="223.257354213752" r="7" fill="#cfe2f3" fill-opacity="1" stroke="#1f4e79"/>
+<circle cx="153.51141009169893" cy="265.742645786248" r="7" fill="#cfe2f3" fill-opacity="1" stroke="#1f4e79"/>
+<circle cx="106.48858990830108" cy="265.742645786248" r="7" fill="#cfe2f3" fill-opacity="1" stroke="#1f4e79"/>
+<circle cx="91.95773934819385" cy="223.257354213752" r="7" fill="#cfe2f3" fill-opacity="1" stroke="#1f4e79"/>
+<text x="380" y="175" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">Tree (hierarchy)</text>
+<rect x="366" y="188" width="28" height="16" fill="#e6f4ea" stroke="#2f7d32"/>
+<line x1="380" y1="204" x2="320" y2="225" stroke="#333" stroke-width="1.5"/>
+<rect x="308" y="225" width="24" height="14" fill="#e6f4ea" stroke="#2f7d32"/>
+<line x1="320" y1="239" x2="295" y2="262" stroke="#333" stroke-width="1.5"/>
+<circle cx="295" cy="267" r="7" fill="#cfe2f3" fill-opacity="1" stroke="#1f4e79"/>
+<line x1="320" y1="239" x2="320" y2="262" stroke="#333" stroke-width="1.5"/>
+<circle cx="320" cy="267" r="7" fill="#cfe2f3" fill-opacity="1" stroke="#1f4e79"/>
+<line x1="320" y1="239" x2="345" y2="262" stroke="#333" stroke-width="1.5"/>
+<circle cx="345" cy="267" r="7" fill="#cfe2f3" fill-opacity="1" stroke="#1f4e79"/>
+<line x1="380" y1="204" x2="440" y2="225" stroke="#333" stroke-width="1.5"/>
+<rect x="428" y="225" width="24" height="14" fill="#e6f4ea" stroke="#2f7d32"/>
+<line x1="440" y1="239" x2="415" y2="262" stroke="#333" stroke-width="1.5"/>
+<circle cx="415" cy="267" r="7" fill="#cfe2f3" fill-opacity="1" stroke="#1f4e79"/>
+<line x1="440" y1="239" x2="440" y2="262" stroke="#333" stroke-width="1.5"/>
+<circle cx="440" cy="267" r="7" fill="#cfe2f3" fill-opacity="1" stroke="#1f4e79"/>
+<line x1="440" y1="239" x2="465" y2="262" stroke="#333" stroke-width="1.5"/>
+<circle cx="465" cy="267" r="7" fill="#cfe2f3" fill-opacity="1" stroke="#1f4e79"/>
+</svg>

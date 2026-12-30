@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="13">
+<rect width="520" height="260" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<text x="260.0" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">Devices in a small network</text>
+<rect x="15" y="60" width="70" height="34" rx="6" fill="#e8f0fe" stroke="#1f4e79"/>
+<text x="50.0" y="73.85" text-anchor="middle" font-size="11" font-weight="bold" fill="#222">PC 1</text>
+<text x="50.0" y="87.85" text-anchor="middle" font-size="11" fill="#222">(NIC)</text>
+<line x1="85" y1="77" x2="148" y2="135" stroke="#333" stroke-width="1.5"/>
+<rect x="15" y="115" width="70" height="34" rx="6" fill="#e8f0fe" stroke="#1f4e79"/>
+<text x="50.0" y="128.85" text-anchor="middle" font-size="11" font-weight="bold" fill="#222">PC 2</text>
+<text x="50.0" y="142.85" text-anchor="middle" font-size="11" fill="#222">(NIC)</text>
+<line x1="85" y1="132" x2="148" y2="135" stroke="#333" stroke-width="1.5"/>
+<rect x="15" y="170" width="70" height="34" rx="6" fill="#e8f0fe" stroke="#1f4e79"/>
+<text x="50.0" y="183.85" text-anchor="middle" font-size="11" font-weight="bold" fill="#222">PC 3</text>
+<text x="50.0" y="197.85" text-anchor="middle" font-size="11" fill="#222">(NIC)</text>
+<line x1="85" y1="187" x2="148" y2="135" stroke="#333" stroke-width="1.5"/>
+<rect x="150" y="115" width="80" height="40" rx="6" fill="#e6f4ea" stroke="#2f7d32"/>
+<text x="190.0" y="139.55" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">Switch</text>
+<line x1="230" y1="135" x2="268" y2="135" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="270" y="115" width="75" height="40" rx="6" fill="#fff4e5" stroke="#a04000"/>
+<text x="307.5" y="139.55" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">Router</text>
+<line x1="345" y1="135" x2="378" y2="135" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="380" y="115" width="60" height="40" rx="6" fill="#fdecea" stroke="#b00020"/>
+<text x="410.0" y="139.55" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">Modem</text>
+<line x1="440" y1="135" x2="470" y2="135" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="472" y="108" width="44" height="54" rx="6" fill="#f7f7f7" stroke="#555"/>
+<text x="494.0" y="126.15" text-anchor="middle" font-size="9" fill="#222">ISP</text>
+<text x="494.0" y="138.15" text-anchor="middle" font-size="9" fill="#222">Inter-</text>
+<text x="494.0" y="150.15" text-anchor="middle" font-size="9" fill="#222">net</text>
+<text x="190" y="94" text-anchor="middle" font-size="10" fill="#222">sends each packet only</text>
+<text x="190" y="105" text-anchor="middle" font-size="10" fill="#222">to the right port</text>
+<text x="307" y="94" text-anchor="middle" font-size="10" fill="#222">chooses route,</text>
+<text x="307" y="105" text-anchor="middle" font-size="10" fill="#222">links networks</text>
+<text x="410" y="105" text-anchor="middle" font-size="10" fill="#222">digital↔analog</text>
+<line x1="190" y1="155" x2="190" y2="200" stroke="#333" stroke-width="1.5" stroke-dasharray="5,4"/>
+<rect x="150" y="200" width="80" height="32" rx="6" fill="#fff" stroke="#555"/>
+<text x="190.0" y="219.85" text-anchor="middle" font-size="11" fill="#222">Repeater</text>
+<line x1="230" y1="216" x2="330" y2="216" stroke="#333" stroke-width="1.5" stroke-dasharray="5,4"/>
+<rect x="330" y="200" width="110" height="32" rx="6" fill="#e8f0fe" stroke="#1f4e79"/>
+<text x="385.0" y="219.85" text-anchor="middle" font-size="11" fill="#222">PC in far block</text>
+<text x="285" y="248" text-anchor="middle" font-size="10" font-style="italic" fill="#222">cable over ~100 m: repeater regenerates the signal · gateway = the network&#x27;s entry/exit point</text>
+</svg>
