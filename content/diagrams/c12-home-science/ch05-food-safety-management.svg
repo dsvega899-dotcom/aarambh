@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#ffffff"/>
+<text x="260" y="16" text-anchor="middle" font-size="12" font-weight="bold">Keeping food safe from farm to consumer</text>
+<rect x="8" y="26" width="74" height="28" rx="3" fill="#dbe9f6" stroke="#1f4e79"/>
+<text x="45" y="44" text-anchor="middle">Farm</text>
+<rect x="94" y="26" width="74" height="28" rx="3" fill="#dbe9f6" stroke="#1f4e79"/>
+<text x="131" y="44" text-anchor="middle">Storage</text>
+<rect x="180" y="26" width="74" height="28" rx="3" fill="#dbe9f6" stroke="#1f4e79"/>
+<text x="217" y="44" text-anchor="middle">Processing</text>
+<rect x="266" y="26" width="74" height="28" rx="3" fill="#dbe9f6" stroke="#1f4e79"/>
+<text x="303" y="44" text-anchor="middle">Transport</text>
+<rect x="352" y="26" width="74" height="28" rx="3" fill="#dbe9f6" stroke="#1f4e79"/>
+<text x="389" y="44" text-anchor="middle">Shop / eatery</text>
+<rect x="438" y="26" width="74" height="28" rx="3" fill="#dbe9f6" stroke="#1f4e79"/>
+<text x="475" y="44" text-anchor="middle">Consumer</text>
+<line x1="82" y1="40" x2="90" y2="40" stroke="#333333"/><path d="M94,40 L89,37 L89,43 Z" fill="#333333"/>
+<line x1="168" y1="40" x2="176" y2="40" stroke="#333333"/><path d="M180,40 L175,37 L175,43 Z" fill="#333333"/>
+<line x1="254" y1="40" x2="262" y2="40" stroke="#333333"/><path d="M266,40 L261,37 L261,43 Z" fill="#333333"/>
+<line x1="340" y1="40" x2="348" y2="40" stroke="#333333"/><path d="M352,40 L347,37 L347,43 Z" fill="#333333"/>
+<line x1="426" y1="40" x2="434" y2="40" stroke="#333333"/><path d="M438,40 L433,37 L433,43 Z" fill="#333333"/>
+<rect x="8" y="68" width="504" height="24" rx="3" fill="#fde9d9" stroke="#a0522d"/>
+<text x="260" y="84" text-anchor="middle">HACCP: find hazards at every step and control them where they arise (prevention)</text>
+<rect x="8" y="100" width="504" height="24" rx="3" fill="#e2f0d9" stroke="#38761d"/>
+<text x="260" y="116" text-anchor="middle">GHP: everyone who handles food follows good hygiene, from farm to store or consumer</text>
+<rect x="105" y="132" width="250" height="34" rx="3" fill="#fff2cc" stroke="#b8860b"/>
+<text x="230" y="146" text-anchor="middle" font-weight="bold">GMP (manufacturers and processors)</text>
+<text x="230" y="159" text-anchor="middle">prevent contamination and false labelling</text>
+<text x="260" y="186" text-anchor="middle" font-weight="bold">Rules and standards are set by</text>
+<rect x="8" y="194" width="164" height="30" rx="3" fill="#ffffff" stroke="#1f4e79"/>
+<text x="90" y="213" text-anchor="middle">National: FSSAI (FSSA 2006)</text>
+<rect x="178" y="194" width="164" height="30" rx="3" fill="#ffffff" stroke="#1f4e79"/>
+<text x="260" y="213" text-anchor="middle">International: Codex, ISO</text>
+<rect x="348" y="194" width="164" height="30" rx="3" fill="#ffffff" stroke="#1f4e79"/>
+<text x="430" y="213" text-anchor="middle">Trade: WTO (1995)</text>
+<text x="260" y="246" text-anchor="middle" font-style="italic">Safety comes first: it is the base on which food quality is built.</text>
+</svg>

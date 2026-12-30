@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#ffffff"/>
+<rect x="195" y="6" width="130" height="26" rx="4" fill="#1f4e79" stroke="#1f4e79"/>
+<text x="260" y="23" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">Food hazards</text>
+<line x1="260" y1="32" x2="89" y2="50" stroke="#555555" stroke-width="1.2"/>
+<line x1="260" y1="32" x2="260" y2="50" stroke="#555555" stroke-width="1.2"/>
+<line x1="260" y1="32" x2="431" y2="50" stroke="#555555" stroke-width="1.2"/>
+<rect x="10" y="50" width="158" height="22" rx="3" fill="#dbe9f6" stroke="#1f4e79"/>
+<text x="89" y="65" text-anchor="middle" font-weight="bold">1. Physical hazards</text>
+<rect x="181" y="50" width="158" height="22" rx="3" fill="#fde9d9" stroke="#a0522d"/>
+<text x="260" y="65" text-anchor="middle" font-weight="bold">2. Chemical hazards</text>
+<rect x="352" y="50" width="158" height="22" rx="3" fill="#e2f0d9" stroke="#38761d"/>
+<text x="431" y="65" text-anchor="middle" font-weight="bold">3. Biological hazards</text>
+<line x1="89" y1="72" x2="89" y2="80" stroke="#555555"/>
+<line x1="260" y1="72" x2="260" y2="80" stroke="#555555"/>
+<line x1="431" y1="72" x2="431" y2="80" stroke="#555555"/>
+<rect x="10" y="80" width="158" height="118" rx="3" fill="#ffffff" stroke="#1f4e79"/>
+<text x="16" y="96">Foreign material not</text>
+<text x="16" y="109">normally found in food;</text>
+<text x="16" y="122">can injure or cause illness</text>
+<text x="16" y="145" font-weight="bold">Examples:</text>
+<text x="16" y="158">pieces of wood, stones,</text>
+<text x="16" y="171">parts of pests, hair</text>
+<rect x="181" y="80" width="158" height="118" rx="3" fill="#ffffff" stroke="#a0522d"/>
+<text x="187" y="96">Harmful chemicals that get</text>
+<text x="187" y="109">into food on purpose or</text>
+<text x="187" y="122">by accident</text>
+<text x="187" y="145" font-weight="bold">Examples:</text>
+<text x="187" y="158">pesticides, chemical</text>
+<text x="187" y="171">residues, toxic metals,</text>
+<text x="187" y="184">PCBs, preservatives,</text>
+<text x="187" y="197">food colours, additives</text>
+<rect x="352" y="80" width="158" height="26" rx="3" fill="#ffffff" stroke="#38761d"/>
+<text x="358" y="91">Microbes (invisible):</text>
+<text x="358" y="102">food-borne pathogens</text>
+<rect x="352" y="112" width="158" height="26" rx="3" fill="#ffffff" stroke="#38761d"/>
+<text x="358" y="129">Parasites, e.g. tapeworm</text>
+<rect x="352" y="144" width="158" height="26" rx="3" fill="#ffffff" stroke="#38761d"/>
+<text x="358" y="161">Pests, insects: infestation</text>
+<rect x="352" y="176" width="158" height="22" rx="3" fill="#ffffff" stroke="#38761d"/>
+<text x="358" y="191">Visible biological matter</text>
+<path d="M352,93 H345 V214" fill="none" stroke="#38761d" stroke-width="1.2"/>
+<path d="M345,207 H132 V214" fill="none" stroke="#38761d" stroke-width="1.2"/>
+<rect x="10" y="214" width="245" height="42" rx="3" fill="#e2f0d9" stroke="#38761d"/>
+<text x="16" y="226" font-weight="bold">Food infection (food poisoning)</text>
+<text x="16" y="238">Live pathogens eaten; multiply in body</text>
+<text x="16" y="250">e.g. Salmonella (raw milk, eggs)</text>
+<rect x="265" y="214" width="245" height="42" rx="3" fill="#e2f0d9" stroke="#38761d"/>
+<text x="271" y="226" font-weight="bold">Food intoxication</text>
+<text x="271" y="238">Toxin in food survives death of bacteria</text>
+<text x="271" y="250">e.g. Staphylococcus aureus</text>
+</svg>
