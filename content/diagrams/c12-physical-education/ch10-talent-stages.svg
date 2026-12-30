@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 230" font-family="Arial, sans-serif" font-size="13">
+<rect width="520" height="230" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<text x="260.0" y="24" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">Five stages of talent identification and development</text>
+<rect x="12" y="60" width="90" height="96" rx="6" fill="#e8f0fe" stroke="#555"/>
+<text x="57" y="84" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f4e79">1</text>
+<text x="57" y="104" text-anchor="middle" font-size="12" font-weight="bold" fill="#222">Detection</text>
+<text x="57" y="124" text-anchor="middle" font-size="10.5" fill="#222">find potential</text>
+<text x="57" y="140" text-anchor="middle" font-size="10.5" fill="#222">outside the sport</text>
+<line x1="103" y1="108" x2="113" y2="108" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="114" y="60" width="90" height="96" rx="6" fill="#e6f4ea" stroke="#555"/>
+<text x="159" y="84" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f4e79">2</text>
+<text x="159" y="104" text-anchor="middle" font-size="12" font-weight="bold" fill="#222">Identification</text>
+<text x="159" y="124" text-anchor="middle" font-size="10.5" fill="#222">spot future</text>
+<text x="159" y="140" text-anchor="middle" font-size="10.5" fill="#222">elite early</text>
+<line x1="205" y1="108" x2="215" y2="108" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="216" y="60" width="90" height="96" rx="6" fill="#fff4e5" stroke="#555"/>
+<text x="261" y="84" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f4e79">3</text>
+<text x="261" y="104" text-anchor="middle" font-size="12" font-weight="bold" fill="#222">Development</text>
+<text x="261" y="124" text-anchor="middle" font-size="10.5" fill="#222">right training</text>
+<text x="261" y="140" text-anchor="middle" font-size="10.5" fill="#222">environment</text>
+<line x1="307" y1="108" x2="317" y2="108" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="318" y="60" width="90" height="96" rx="6" fill="#f3e8fd" stroke="#555"/>
+<text x="363" y="84" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f4e79">4</text>
+<text x="363" y="104" text-anchor="middle" font-size="12" font-weight="bold" fill="#222">Selection</text>
+<text x="363" y="124" text-anchor="middle" font-size="10.5" fill="#222">choose who meets</text>
+<text x="363" y="140" text-anchor="middle" font-size="10.5" fill="#222">each level</text>
+<line x1="409" y1="108" x2="419" y2="108" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="420" y="60" width="90" height="96" rx="6" fill="#fde8e8" stroke="#555"/>
+<text x="465" y="84" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f4e79">5</text>
+<text x="465" y="104" text-anchor="middle" font-size="12" font-weight="bold" fill="#222">Transfer</text>
+<text x="465" y="124" text-anchor="middle" font-size="10.5" fill="#222">move to a better-</text>
+<text x="465" y="140" text-anchor="middle" font-size="10.5" fill="#222">suited sport</text>
+<text x="260" y="186" text-anchor="middle" font-size="11.5" fill="#222">Testing: stage 1 about 10–12 years (simple field tests in schools);</text>
+<text x="260" y="204" text-anchor="middle" font-size="11.5" fill="#222">stage 2 about 13–16 years (more detailed physiological and psychological tests).</text>
+</svg>

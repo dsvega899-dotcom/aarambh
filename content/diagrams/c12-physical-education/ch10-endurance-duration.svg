@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 240" font-family="Arial, sans-serif" font-size="13">
+<rect width="520" height="240" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<text x="260.0" y="24" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">Endurance by duration of activity (cyclic sports)</text>
+<rect x="20" y="60" width="120" height="70" rx="0" fill="#fde8e8" stroke="#555"/>
+<text x="80.0" y="84" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#222">Speed endurance</text>
+<text x="80.0" y="102" text-anchor="middle" font-size="11" fill="#222">up to 45 s</text>
+<text x="80.0" y="120" text-anchor="middle" font-size="10.5" fill="#222">e.g. 400 m</text>
+<rect x="140" y="60" width="110" height="70" rx="0" fill="#fff4e5" stroke="#555"/>
+<text x="195.0" y="84" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#222">Short-term</text>
+<text x="195.0" y="102" text-anchor="middle" font-size="11" fill="#222">45 s – 2 min</text>
+<text x="195.0" y="120" text-anchor="middle" font-size="10.5" fill="#222">e.g. 800 m</text>
+<rect x="250" y="60" width="115" height="70" rx="0" fill="#e6f4ea" stroke="#555"/>
+<text x="307.5" y="84" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#222">Medium-term</text>
+<text x="307.5" y="102" text-anchor="middle" font-size="11" fill="#222">2 – 11 min</text>
+<text x="307.5" y="120" text-anchor="middle" font-size="10.5" fill="#222">e.g. 1500 m, 3000 m</text>
+<rect x="365" y="60" width="135" height="70" rx="0" fill="#e8f0fe" stroke="#555"/>
+<text x="432.5" y="84" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#222">Long-term</text>
+<text x="432.5" y="102" text-anchor="middle" font-size="11" fill="#222">over 11 min</text>
+<text x="432.5" y="120" text-anchor="middle" font-size="10.5" fill="#222">e.g. 5000 m, marathon</text>
+<line x1="20" y1="150" x2="500" y2="150" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="260" y="170" text-anchor="middle" font-size="11.5" fill="#222">duration of the event increases →</text>
+<text x="260" y="200" text-anchor="middle" font-size="11.5" fill="#444">Energy source shifts from anaerobic (short, intense) to aerobic (long, steady).</text>
+</svg>
