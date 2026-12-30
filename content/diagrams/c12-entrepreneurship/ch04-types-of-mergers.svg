@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#fff"/>
+<text x="260" y="18" text-anchor="middle" font-size="12" font-weight="bold">Five types of mergers: how the two firms are related</text>
+<rect x="10" y="30" width="500" height="22" fill="#e67700"/>
+<text x="20" y="45" fill="#fff" font-weight="bold">Type</text>
+<text x="130" y="45" fill="#fff" font-weight="bold">Relation between the two firms</text>
+<text x="360" y="45" fill="#fff" font-weight="bold">Example (illustrative)</text>
+<rect x="10" y="52" width="500" height="40" fill="#fde9d9"/>
+<text x="20" y="76" font-weight="bold">Horizontal</text>
+<text x="130" y="70">same industry, same stage,</text>
+<text x="130" y="83">usually competitors</text>
+<text x="360" y="70">two telecom operators</text>
+<text x="360" y="83">join (Vodafone + Idea)</text>
+<rect x="10" y="92" width="500" height="40" fill="#fff"/>
+<text x="20" y="116" font-weight="bold">Vertical</text>
+<text x="130" y="110">different stages of the same</text>
+<text x="130" y="123">supply chain (supplier/buyer)</text>
+<text x="360" y="110">car maker joins a</text>
+<text x="360" y="123">tyre maker</text>
+<rect x="10" y="132" width="500" height="40" fill="#fde9d9"/>
+<text x="20" y="156" font-weight="bold">Conglomerate</text>
+<text x="130" y="150">totally unrelated businesses</text>
+<text x="130" y="163">(pure or mixed)</text>
+<text x="360" y="150">a cement firm joins</text>
+<text x="360" y="163">a hotel chain</text>
+<rect x="10" y="172" width="500" height="40" fill="#fff"/>
+<text x="20" y="196" font-weight="bold">Market extension</text>
+<text x="130" y="190">same products, but sold in</text>
+<text x="130" y="203">different markets</text>
+<text x="360" y="190">a Delhi bank joins</text>
+<text x="360" y="203">a Kerala bank</text>
+<rect x="10" y="212" width="500" height="40" fill="#fde9d9"/>
+<text x="20" y="236" font-weight="bold">Product extension</text>
+<text x="130" y="230">related (not same) products</text>
+<text x="130" y="243">sold in the same market</text>
+<text x="360" y="230">a toothpaste maker joins</text>
+<text x="360" y="243">a toothbrush maker</text>
+<line x1="125" y1="52" x2="125" y2="252" stroke="#c55a11"/>
+<line x1="355" y1="52" x2="355" y2="252" stroke="#c55a11"/>
+<rect x="10" y="30" width="500" height="222" fill="none" stroke="#c55a11"/>
+</svg>

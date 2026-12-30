@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#fff"/>
+<text x="260" y="16" text-anchor="middle" font-size="12" font-weight="bold">Porter's generic value chain (1985)</text>
+<text x="14" y="72" font-weight="bold" fill="#2e75b6" transform="rotate(-90 14 72)" text-anchor="middle">Support</text>
+<rect x="24" y="26" width="400" height="22" fill="#ddebf7" stroke="#2e75b6"/>
+<text x="224" y="41" text-anchor="middle">Firm infrastructure (general management, planning, finance, legal)</text>
+<rect x="24" y="50" width="400" height="22" fill="#ddebf7" stroke="#2e75b6"/>
+<text x="224" y="65" text-anchor="middle">Human resource management (recruit, train, reward)</text>
+<rect x="24" y="74" width="400" height="22" fill="#ddebf7" stroke="#2e75b6"/>
+<text x="224" y="89" text-anchor="middle">Technology development (R&amp;D, process and product design)</text>
+<rect x="24" y="98" width="400" height="22" fill="#ddebf7" stroke="#2e75b6"/>
+<text x="224" y="113" text-anchor="middle">Procurement (buying inputs, machines, services)</text>
+<text x="14" y="185" font-weight="bold" fill="#c55a11" transform="rotate(-90 14 185)" text-anchor="middle">Primary</text>
+<rect x="24" y="126" width="78" height="110" fill="#fde9d9" stroke="#c55a11"/>
+<text x="63" y="160" text-anchor="middle" font-weight="bold">Inbound</text>
+<text x="63" y="174" text-anchor="middle" font-weight="bold">logistics</text>
+<text x="63" y="194" text-anchor="middle">receive, store</text>
+<text x="63" y="207" text-anchor="middle">inputs</text>
+<rect x="104" y="126" width="78" height="110" fill="#fde9d9" stroke="#c55a11"/>
+<text x="143" y="167" text-anchor="middle" font-weight="bold">Operations</text>
+<text x="143" y="194" text-anchor="middle">turn inputs</text>
+<text x="143" y="207" text-anchor="middle">into products</text>
+<rect x="184" y="126" width="78" height="110" fill="#fde9d9" stroke="#c55a11"/>
+<text x="223" y="160" text-anchor="middle" font-weight="bold">Outbound</text>
+<text x="223" y="174" text-anchor="middle" font-weight="bold">logistics</text>
+<text x="223" y="194" text-anchor="middle">store, deliver</text>
+<text x="223" y="207" text-anchor="middle">to buyers</text>
+<rect x="264" y="126" width="78" height="110" fill="#fde9d9" stroke="#c55a11"/>
+<text x="303" y="160" text-anchor="middle" font-weight="bold">Marketing</text>
+<text x="303" y="174" text-anchor="middle" font-weight="bold">and sales</text>
+<text x="303" y="194" text-anchor="middle">price, promote,</text>
+<text x="303" y="207" text-anchor="middle">sell</text>
+<rect x="344" y="126" width="80" height="110" fill="#fde9d9" stroke="#c55a11"/>
+<text x="384" y="167" text-anchor="middle" font-weight="bold">Service</text>
+<text x="384" y="194" text-anchor="middle">install, repair,</text>
+<text x="384" y="207" text-anchor="middle">after-sales</text>
+<polygon points="426,26 510,131 426,236" fill="#e2efda" stroke="#548235"/>
+<text x="458" y="127" text-anchor="middle" font-weight="bold">MARGIN</text>
+<text x="458" y="141" text-anchor="middle">value − cost</text>
+<text x="260" y="252" text-anchor="middle" fill="#555">Support activities run across all five primary activities</text>
+</svg>

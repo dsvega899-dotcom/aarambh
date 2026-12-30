@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#fff"/>
+<text x="260" y="18" text-anchor="middle" font-size="12" font-weight="bold">Routes of enterprise growth</text>
+<rect x="190" y="28" width="140" height="30" rx="5" fill="#fde9d9" stroke="#e67700"/>
+<text x="260" y="47" text-anchor="middle" font-weight="bold">Enterprise growth</text>
+<line x1="260" y1="58" x2="260" y2="70" stroke="#555"/>
+<line x1="110" y1="70" x2="390" y2="70" stroke="#555"/>
+<line x1="110" y1="70" x2="110" y2="82" stroke="#555"/>
+<line x1="390" y1="70" x2="390" y2="82" stroke="#555"/>
+<rect x="20" y="82" width="180" height="40" rx="5" fill="#ddebf7" stroke="#2e75b6"/>
+<text x="110" y="98" text-anchor="middle" font-weight="bold">Internal expansion</text>
+<text x="110" y="112" text-anchor="middle">own resources, gradual</text>
+<rect x="300" y="82" width="180" height="40" rx="5" fill="#e2efda" stroke="#548235"/>
+<text x="390" y="98" text-anchor="middle" font-weight="bold">External expansion</text>
+<text x="390" y="112" text-anchor="middle">joining with other firms, quick</text>
+<rect x="20" y="140" width="180" height="104" rx="5" fill="#f7fbff" stroke="#2e75b6"/>
+<text x="30" y="158">• more machines, bigger plant</text>
+<text x="30" y="175">• new products or new branches</text>
+<text x="30" y="192">• new markets with own effort</text>
+<text x="30" y="209">• funded by retained profits,</text>
+<text x="40" y="223">new shares or loans</text>
+<text x="30" y="238">• slow but full control</text>
+<line x1="390" y1="122" x2="390" y2="134" stroke="#555"/>
+<line x1="270" y1="134" x2="470" y2="134" stroke="#555"/>
+<line x1="270" y1="134" x2="270" y2="146" stroke="#555"/>
+<line x1="370" y1="134" x2="370" y2="146" stroke="#555"/>
+<line x1="470" y1="134" x2="470" y2="146" stroke="#555"/>
+<rect x="225" y="146" width="90" height="98" rx="5" fill="#f4fbef" stroke="#548235"/>
+<text x="270" y="163" text-anchor="middle" font-weight="bold">Franchising</text>
+<text x="270" y="181" text-anchor="middle">brand and system</text>
+<text x="270" y="195" text-anchor="middle">licensed to</text>
+<text x="270" y="209" text-anchor="middle">franchisees for</text>
+<text x="270" y="223" text-anchor="middle">fees and royalty</text>
+<rect x="325" y="146" width="90" height="98" rx="5" fill="#f4fbef" stroke="#548235"/>
+<text x="370" y="163" text-anchor="middle" font-weight="bold">Merger</text>
+<text x="370" y="181" text-anchor="middle">absorption:</text>
+<text x="370" y="195" text-anchor="middle">A + B = A</text>
+<text x="370" y="213" text-anchor="middle">consolidation:</text>
+<text x="370" y="227" text-anchor="middle">A + B = C</text>
+<rect x="425" y="146" width="90" height="98" rx="5" fill="#f4fbef" stroke="#548235"/>
+<text x="470" y="163" text-anchor="middle" font-weight="bold">Acquisition</text>
+<text x="470" y="181" text-anchor="middle">A buys control</text>
+<text x="470" y="195" text-anchor="middle">of B; B may</text>
+<text x="470" y="209" text-anchor="middle">continue as a</text>
+<text x="470" y="223" text-anchor="middle">subsidiary</text>
+</svg>
