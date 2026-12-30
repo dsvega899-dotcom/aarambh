@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 326" font-family="Arial, sans-serif" font-size="11">
+<rect width="520" height="326" fill="#fff"/>
+<text x="260" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">Postural deformities: what happens and how to correct</text>
+<rect x="8" y="34" width="100" height="22" fill="#1f4e79"/><text x="58" y="49" text-anchor="middle" fill="#fff" font-weight="bold">Deformity</text>
+<rect x="108" y="34" width="150" height="22" fill="#1f4e79"/><text x="183" y="49" text-anchor="middle" fill="#fff" font-weight="bold">What happens</text>
+<rect x="258" y="34" width="254" height="22" fill="#1f4e79"/><text x="385" y="49" text-anchor="middle" fill="#fff" font-weight="bold">Corrective measures (examples)</text>
+<rect x="8" y="58" width="100" height="32" fill="#e6f4ea" stroke="#ccc"/><text x="14" y="78" font-weight="bold" fill="#1e5631">Knock knees</text>
+<rect x="108" y="58" width="150" height="32" fill="#e6f4ea" stroke="#ccc"/><text x="114" y="78" fill="#222">knees touch, ankles apart</text>
+<rect x="258" y="58" width="254" height="32" fill="#e6f4ea" stroke="#ccc"/><text x="264" y="72" fill="#222">horse riding, pillow between knees,</text><text x="264" y="85" fill="#222">Gomukhasana, Padmasana</text>
+<rect x="8" y="92" width="100" height="32" fill="#f3faf5" stroke="#ccc"/><text x="14" y="112" font-weight="bold" fill="#1e5631">Bow legs</text>
+<rect x="108" y="92" width="150" height="32" fill="#f3faf5" stroke="#ccc"/><text x="114" y="112" fill="#222">knees apart, ankles touch</text>
+<rect x="258" y="92" width="254" height="32" fill="#f3faf5" stroke="#ccc"/><text x="264" y="106" fill="#222">walking on inner edges of feet, Garudasana,</text><text x="264" y="119" fill="#222">Ardha Chakrasana</text>
+<rect x="8" y="126" width="100" height="32" fill="#e6f4ea" stroke="#ccc"/><text x="14" y="146" font-weight="bold" fill="#1e5631">Flat foot</text>
+<rect x="108" y="126" width="150" height="32" fill="#e6f4ea" stroke="#ccc"/><text x="114" y="146" fill="#222">arch of foot collapsed</text>
+<rect x="258" y="126" width="254" height="32" fill="#e6f4ea" stroke="#ccc"/><text x="264" y="140" fill="#222">walking on toes/heels, rope skipping,</text><text x="264" y="153" fill="#222">picking marbles with toes, Tadasana</text>
+<rect x="8" y="160" width="100" height="32" fill="#f3faf5" stroke="#ccc"/><text x="14" y="180" font-weight="bold" fill="#1e5631">Round shoulders</text>
+<rect x="108" y="160" width="150" height="32" fill="#f3faf5" stroke="#ccc"/><text x="114" y="180" fill="#222">shoulders drawn forward</text>
+<rect x="258" y="160" width="254" height="32" fill="#f3faf5" stroke="#ccc"/><text x="264" y="174" fill="#222">Dhanurasana, Chakrasana, Ushtrasana,</text><text x="264" y="187" fill="#222">hanging, chest-opening drills</text>
+<rect x="8" y="194" width="100" height="32" fill="#e6f4ea" stroke="#ccc"/><text x="14" y="214" font-weight="bold" fill="#1e5631">Kyphosis</text>
+<rect x="108" y="194" width="150" height="32" fill="#e6f4ea" stroke="#ccc"/><text x="114" y="214" fill="#222">upper back rounded (hump)</text>
+<rect x="258" y="194" width="254" height="32" fill="#e6f4ea" stroke="#ccc"/><text x="264" y="208" fill="#222">Dhanurasana, Chakrasana, Bhujangasana,</text><text x="264" y="221" fill="#222">Ushtrasana, chin-up posture</text>
+<rect x="8" y="228" width="100" height="32" fill="#f3faf5" stroke="#ccc"/><text x="14" y="248" font-weight="bold" fill="#1e5631">Lordosis</text>
+<rect x="108" y="228" width="150" height="32" fill="#f3faf5" stroke="#ccc"/><text x="114" y="248" fill="#222">lower back too hollow</text>
+<rect x="258" y="228" width="254" height="32" fill="#f3faf5" stroke="#ccc"/><text x="264" y="242" fill="#222">Halasana, Paschimottanasana, Pada</text><text x="264" y="255" fill="#222">Hastasana, curl-ups</text>
+<rect x="8" y="262" width="100" height="32" fill="#e6f4ea" stroke="#ccc"/><text x="14" y="282" font-weight="bold" fill="#1e5631">Scoliosis</text>
+<rect x="108" y="262" width="150" height="32" fill="#e6f4ea" stroke="#ccc"/><text x="114" y="282" fill="#222">spine curves sideways (C/S)</text>
+<rect x="258" y="262" width="254" height="32" fill="#e6f4ea" stroke="#ccc"/><text x="264" y="276" fill="#222">Trikonasana, Ardha Chakrasana, hanging,</text><text x="264" y="289" fill="#222">breaststroke, bend to opposite side</text>
+<text x="260" y="317" text-anchor="middle" font-size="11" fill="#555">Severe or painful deformities need a doctor/physiotherapist; exercises help mild, functional cases.</text>
+</svg>

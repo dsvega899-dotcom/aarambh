@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 250" font-family="Arial, sans-serif" font-size="12">
+<rect width="540" height="250" fill="#fff"/>
+<text x="270" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">Fracture types (schematic long bones)</text>
+<g fill="#f5e6c8" stroke="#8a6d3b" stroke-width="1.5">
+<rect x="35" y="45" width="26" height="150" rx="10"/>
+<rect x="125" y="45" width="26" height="150" rx="10"/>
+<rect x="215" y="45" width="26" height="150" rx="10"/>
+<rect x="305" y="45" width="26" height="150" rx="10"/>
+<rect x="395" y="45" width="26" height="150" rx="10"/>
+<rect x="485" y="45" width="26" height="150" rx="10"/>
+</g>
+<g stroke="#c0392b" stroke-width="2.5" fill="none">
+<path d="M48,110 L44,118 L50,126"/>
+<path d="M125,120 L141,112"/>
+<line x1="215" y1="120" x2="241" y2="120"/>
+<line x1="305" y1="135" x2="331" y2="105"/>
+<path d="M395,105 L408,118 L395,130 M421,108 L408,118 L421,132 M400,112 L416,126"/>
+<path d="M485,120 L491,114 L497,124 L503,114 L511,120"/>
+</g>
+<g stroke="#555" stroke-width="1.5"><line x1="498" y1="70" x2="498" y2="100"/><path d="M493,94 L498,104 L503,94" fill="#555"/><line x1="498" y1="170" x2="498" y2="140"/><path d="M493,146 L498,136 L503,146" fill="#555"/></g>
+<text x="48" y="215" text-anchor="middle" font-weight="bold" fill="#222">Stress</text>
+<text x="48" y="232" text-anchor="middle" fill="#444">hairline crack</text>
+<text x="138" y="215" text-anchor="middle" font-weight="bold" fill="#222">Greenstick</text>
+<text x="138" y="232" text-anchor="middle" fill="#444">one side cracks</text>
+<text x="228" y="215" text-anchor="middle" font-weight="bold" fill="#222">Transverse</text>
+<text x="228" y="232" text-anchor="middle" fill="#444">straight across</text>
+<text x="318" y="215" text-anchor="middle" font-weight="bold" fill="#222">Oblique</text>
+<text x="318" y="232" text-anchor="middle" fill="#444">diagonal line</text>
+<text x="408" y="215" text-anchor="middle" font-weight="bold" fill="#222">Comminuted</text>
+<text x="408" y="232" text-anchor="middle" fill="#444">3+ pieces</text>
+<text x="498" y="215" text-anchor="middle" font-weight="bold" fill="#222">Impacted</text>
+<text x="498" y="232" text-anchor="middle" fill="#444">ends driven in</text>
+</svg>

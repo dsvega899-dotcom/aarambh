@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 270" font-family="Arial, sans-serif" font-size="12">
+<rect width="520" height="270" fill="#fff"/>
+<text x="260" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">Stability: low centre of gravity, wide base, line of gravity inside the base</text>
+<line x1="20" y1="210" x2="500" y2="210" stroke="#333" stroke-width="2"/>
+<rect x="95" y="70" width="40" height="140" fill="#d6eaf8" stroke="#2e86c1"/>
+<circle cx="115" cy="120" r="7" fill="#c0392b"/>
+<line x1="115" y1="127" x2="115" y2="210" stroke="#c0392b" stroke-dasharray="5,4" stroke-width="2"/>
+<rect x="95" y="212" width="40" height="8" fill="#f39c12"/>
+<text x="115" y="238" text-anchor="middle" font-weight="bold" fill="#222">Less stable</text>
+<text x="115" y="254" text-anchor="middle" fill="#444">high CG, narrow base</text>
+<path d="M210,210 L310,210 L285,150 L235,150 z" fill="#d5f5e3" stroke="#27ae60"/>
+<circle cx="260" cy="185" r="7" fill="#c0392b"/>
+<line x1="260" y1="192" x2="260" y2="210" stroke="#c0392b" stroke-dasharray="5,4" stroke-width="2"/>
+<rect x="210" y="212" width="100" height="8" fill="#f39c12"/>
+<text x="260" y="238" text-anchor="middle" font-weight="bold" fill="#222">More stable</text>
+<text x="260" y="254" text-anchor="middle" fill="#444">low CG, wide base</text>
+<rect x="390" y="70" width="40" height="140" fill="#fdebd0" stroke="#e67e22" transform="rotate(18 430 210)"/>
+<circle cx="433" cy="137" r="7" fill="#c0392b"/>
+<line x1="433" y1="144" x2="433" y2="210" stroke="#c0392b" stroke-dasharray="5,4" stroke-width="2"/>
+<circle cx="430" cy="210" r="3" fill="#f39c12"/>
+<text x="425" y="238" text-anchor="middle" font-weight="bold" fill="#222">Topples</text>
+<text x="425" y="254" text-anchor="middle" fill="#444">line of gravity outside base</text>
+<circle cx="186" cy="56" r="6" fill="#c0392b"/><text x="198" y="60" fill="#222">centre of gravity (CG)</text>
+<rect x="180" y="74" width="12" height="6" fill="#f39c12"/><text x="198" y="81" fill="#222">base of support</text>
+<line x1="180" y1="98" x2="192" y2="98" stroke="#c0392b" stroke-dasharray="4,3" stroke-width="2"/><text x="198" y="102" fill="#222">line of gravity</text>
+</svg>

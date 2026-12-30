@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 270" font-family="Arial, sans-serif" font-size="13">
+<rect width="520" height="270" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<text x="260.0" y="24" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">Training cycles fit inside one another</text>
+<rect x="20" y="40" width="480" height="210" rx="6" fill="#e8f0fe" stroke="#555"/>
+<text x="260" y="60" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#222">MACRO cycle: 3–12 months (preparatory → competition → transition)</text>
+<rect x="34" y="72" width="148" height="166" rx="6" fill="#e6f4ea" stroke="#555"/>
+<text x="108" y="92" text-anchor="middle" font-size="12" font-weight="bold" fill="#222">MESO cycle 1</text>
+<text x="108" y="108" text-anchor="middle" font-size="11" fill="#222">3–6 weeks (best: 4)</text>
+<rect x="44" y="118" width="128" height="24" rx="4" fill="#fff4e5" stroke="#555"/>
+<text x="108" y="134" text-anchor="middle" font-size="10.5" fill="#222">micro cycle (3–10 days)</text>
+<rect x="44" y="147" width="128" height="24" rx="4" fill="#fff4e5" stroke="#555"/>
+<text x="108" y="163" text-anchor="middle" font-size="10.5" fill="#222">micro cycle (3–10 days)</text>
+<rect x="44" y="176" width="128" height="24" rx="4" fill="#fff4e5" stroke="#555"/>
+<text x="108" y="192" text-anchor="middle" font-size="10.5" fill="#222">micro cycle (3–10 days)</text>
+<rect x="44" y="205" width="128" height="24" rx="4" fill="#fff4e5" stroke="#555"/>
+<text x="108" y="221" text-anchor="middle" font-size="10.5" fill="#222">micro cycle (3–10 days)</text>
+<rect x="191" y="72" width="148" height="166" rx="6" fill="#e6f4ea" stroke="#555"/>
+<text x="265" y="92" text-anchor="middle" font-size="12" font-weight="bold" fill="#222">MESO cycle 2</text>
+<text x="265" y="108" text-anchor="middle" font-size="11" fill="#222">3–6 weeks (best: 4)</text>
+<rect x="201" y="118" width="128" height="24" rx="4" fill="#fff4e5" stroke="#555"/>
+<text x="265" y="134" text-anchor="middle" font-size="10.5" fill="#222">micro cycle (3–10 days)</text>
+<rect x="201" y="147" width="128" height="24" rx="4" fill="#fff4e5" stroke="#555"/>
+<text x="265" y="163" text-anchor="middle" font-size="10.5" fill="#222">micro cycle (3–10 days)</text>
+<rect x="201" y="176" width="128" height="24" rx="4" fill="#fff4e5" stroke="#555"/>
+<text x="265" y="192" text-anchor="middle" font-size="10.5" fill="#222">micro cycle (3–10 days)</text>
+<rect x="201" y="205" width="128" height="24" rx="4" fill="#fff4e5" stroke="#555"/>
+<text x="265" y="221" text-anchor="middle" font-size="10.5" fill="#222">micro cycle (3–10 days)</text>
+<rect x="348" y="72" width="148" height="166" rx="6" fill="#e6f4ea" stroke="#555"/>
+<text x="422" y="92" text-anchor="middle" font-size="12" font-weight="bold" fill="#222">MESO cycle 3</text>
+<text x="422" y="108" text-anchor="middle" font-size="11" fill="#222">3–6 weeks (best: 4)</text>
+<rect x="358" y="118" width="128" height="24" rx="4" fill="#fff4e5" stroke="#555"/>
+<text x="422" y="134" text-anchor="middle" font-size="10.5" fill="#222">micro cycle (3–10 days)</text>
+<rect x="358" y="147" width="128" height="24" rx="4" fill="#fff4e5" stroke="#555"/>
+<text x="422" y="163" text-anchor="middle" font-size="10.5" fill="#222">micro cycle (3–10 days)</text>
+<rect x="358" y="176" width="128" height="24" rx="4" fill="#fff4e5" stroke="#555"/>
+<text x="422" y="192" text-anchor="middle" font-size="10.5" fill="#222">micro cycle (3–10 days)</text>
+<rect x="358" y="205" width="128" height="24" rx="4" fill="#fff4e5" stroke="#555"/>
+<text x="422" y="221" text-anchor="middle" font-size="10.5" fill="#222">micro cycle (3–10 days)</text>
+</svg>

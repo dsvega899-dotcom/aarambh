@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 270" font-family="Arial, sans-serif" font-size="12">
+<rect width="520" height="270" fill="#fff"/>
+<text x="260" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">Which energy system leads? It depends on duration and intensity</text>
+<line x1="40" y1="200" x2="500" y2="200" stroke="#333" stroke-width="1.5"/>
+<text x="40" y="218" text-anchor="middle" fill="#333">0 s</text>
+<text x="150" y="218" text-anchor="middle" fill="#333">≈10 s</text>
+<text x="300" y="218" text-anchor="middle" fill="#333">≈2 min</text>
+<text x="490" y="218" text-anchor="end" fill="#333">hours</text>
+<line x1="150" y1="195" x2="150" y2="205" stroke="#333"/>
+<line x1="300" y1="195" x2="300" y2="205" stroke="#333"/>
+<rect x="40" y="50" width="110" height="140" fill="#c0392b" opacity="0.85"/>
+<text x="95" y="80" text-anchor="middle" font-weight="bold" fill="#fff">ATP–CP</text>
+<text x="95" y="98" text-anchor="middle" fill="#fff">(phosphagen)</text>
+<text x="95" y="122" text-anchor="middle" fill="#fff">anaerobic,</text>
+<text x="95" y="138" text-anchor="middle" fill="#fff">no lactic acid</text>
+<text x="95" y="166" text-anchor="middle" fill="#fff">100 m, jumps,</text>
+<text x="95" y="182" text-anchor="middle" fill="#fff">throws, lifts</text>
+<rect x="150" y="70" width="150" height="120" fill="#e67e22" opacity="0.9"/>
+<text x="225" y="98" text-anchor="middle" font-weight="bold" fill="#fff">Anaerobic glycolysis</text>
+<text x="225" y="118" text-anchor="middle" fill="#fff">(lactic acid system)</text>
+<text x="225" y="142" text-anchor="middle" fill="#fff">glycogen → ATP fast,</text>
+<text x="225" y="158" text-anchor="middle" fill="#fff">lactate builds up</text>
+<text x="225" y="180" text-anchor="middle" fill="#fff">200 m, 400 m</text>
+<rect x="300" y="90" width="200" height="100" fill="#27ae60" opacity="0.9"/>
+<text x="400" y="116" text-anchor="middle" font-weight="bold" fill="#fff">Aerobic (oxygen) system</text>
+<text x="400" y="138" text-anchor="middle" fill="#fff">carbohydrate + fat + O₂ → ATP,</text>
+<text x="400" y="154" text-anchor="middle" fill="#fff">slow but almost unlimited</text>
+<text x="400" y="178" text-anchor="middle" fill="#fff">marathon, football, hockey</text>
+<text x="260" y="245" text-anchor="middle" fill="#444">All three always work together; the bar shows which one supplies most of the ATP.</text>
+<text x="20" y="125" text-anchor="middle" fill="#444" transform="rotate(-90 20 125)">intensity ↑</text>
+</svg>

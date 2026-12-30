@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif">
+<rect width="520" height="260" fill="#fff"/>
+<text x="260" y="24" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">Johnson–Metheny test mat (schematic, not to scale)</text>
+<rect x="20" y="80" width="480" height="64" fill="#f1f3f5" stroke="#222" stroke-width="1.5"/>
+<rect x="64.0" y="80" width="8" height="64" fill="#1f4e79"/>
+<rect x="115.0" y="80" width="2" height="64" fill="#1f4e79"/>
+<rect x="160.0" y="80" width="8" height="64" fill="#1f4e79"/>
+<rect x="211.0" y="80" width="2" height="64" fill="#1f4e79"/>
+<rect x="256.0" y="80" width="8" height="64" fill="#1f4e79"/>
+<rect x="307.0" y="80" width="2" height="64" fill="#1f4e79"/>
+<rect x="352.0" y="80" width="8" height="64" fill="#1f4e79"/>
+<rect x="403.0" y="80" width="2" height="64" fill="#1f4e79"/>
+<rect x="448.0" y="80" width="8" height="64" fill="#1f4e79"/>
+<line x1="20" y1="112" x2="500" y2="112" stroke="#1f4e79" stroke-width="2"/>
+<text x="44" y="72" text-anchor="middle" font-size="10" fill="#555">1</text>
+<text x="92" y="72" text-anchor="middle" font-size="10" fill="#555">2</text>
+<text x="140" y="72" text-anchor="middle" font-size="10" fill="#555">3</text>
+<text x="188" y="72" text-anchor="middle" font-size="10" fill="#555">4</text>
+<text x="236" y="72" text-anchor="middle" font-size="10" fill="#555">5</text>
+<text x="284" y="72" text-anchor="middle" font-size="10" fill="#555">6</text>
+<text x="332" y="72" text-anchor="middle" font-size="10" fill="#555">7</text>
+<text x="380" y="72" text-anchor="middle" font-size="10" fill="#555">8</text>
+<text x="428" y="72" text-anchor="middle" font-size="10" fill="#555">9</text>
+<text x="476" y="72" text-anchor="middle" font-size="10" fill="#555">10</text>
+<line x1="20" y1="160" x2="500" y2="160" stroke="#333"/><text x="260" y="176" text-anchor="middle" font-size="12" fill="#222">15 ft long · ten sections of 18 in each</text>
+<line x1="15" y1="80" x2="15" y2="144" stroke="#333"/><text x="3" y="100" font-size="10" fill="#222" transform="rotate(90 3 100)">2 ft</text>
+<line x1="260" y1="44" x2="260" y2="80" stroke="#e8590c" stroke-dasharray="3 3"/><text x="266" y="54" font-size="10.5" fill="#e8590c">mat halves (7½ ft each)</text>
+<rect x="40" y="194" width="22" height="8" fill="#1f4e79"/><text x="68" y="202" font-size="11" fill="#222">3-inch line (alternate lines)</text>
+<rect x="250" y="194" width="22" height="2" fill="#1f4e79"/><text x="278" y="202" font-size="11" fill="#222">¾-inch line · ¾-inch centre line along the mat</text>
+<text x="260" y="232" text-anchor="middle" font-size="11" fill="#444">Front roll and back roll: one roll in each half, inside the 2-ft lane.</text>
+<text x="260" y="248" text-anchor="middle" font-size="11" fill="#444">Jumping half-turns: land on successive 3-inch lines. Full-turns: land in alternate squares.</text>
+</svg>

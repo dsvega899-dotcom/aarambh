@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="Arial, sans-serif" font-size="12">
+<rect width="520" height="300" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs>
+<rect x="185" y="12" width="150" height="30" rx="6" fill="#1f4e79"/>
+<text x="260" y="32" text-anchor="middle" font-weight="bold" fill="#fff">Sports injuries</text>
+<line x1="260" y1="42" x2="100" y2="72" stroke="#555" marker-end="url(#a)"/>
+<line x1="260" y1="42" x2="260" y2="72" stroke="#555" marker-end="url(#a)"/>
+<line x1="260" y1="42" x2="420" y2="72" stroke="#555" marker-end="url(#a)"/>
+<rect x="20" y="74" width="160" height="30" rx="6" fill="#2e86c1"/>
+<text x="100" y="94" text-anchor="middle" font-weight="bold" fill="#fff">Soft-tissue injuries</text>
+<rect x="190" y="74" width="140" height="30" rx="6" fill="#8e44ad"/>
+<text x="260" y="94" text-anchor="middle" font-weight="bold" fill="#fff">Joint injury</text>
+<rect x="340" y="74" width="160" height="30" rx="6" fill="#c0392b"/>
+<text x="420" y="94" text-anchor="middle" font-weight="bold" fill="#fff">Bone (hard tissue)</text>
+<rect x="20" y="114" width="160" height="150" rx="6" fill="#eaf2fb" stroke="#2e86c1"/>
+<text x="30" y="134" fill="#222"><tspan font-weight="bold">Skin:</tspan> abrasion (scrape)</text>
+<text x="30" y="152" fill="#222">laceration (irregular tear)</text>
+<text x="30" y="170" fill="#222">incision (clean cut)</text>
+<text x="30" y="194" fill="#222"><tspan font-weight="bold">Muscle/tissue:</tspan></text>
+<text x="30" y="212" fill="#222">contusion (bruise)</text>
+<text x="30" y="230" fill="#222">strain (muscle/tendon)</text>
+<text x="30" y="248" fill="#222">sprain (ligament)</text>
+<rect x="190" y="114" width="140" height="150" rx="6" fill="#f4ecf7" stroke="#8e44ad"/>
+<text x="200" y="134" fill="#222"><tspan font-weight="bold">Dislocation</tspan></text>
+<text x="200" y="152" fill="#222">bone ends displaced</text>
+<text x="200" y="170" fill="#222">at a joint</text>
+<text x="200" y="194" fill="#222">partial = subluxation</text>
+<text x="200" y="218" fill="#222">e.g. shoulder, finger,</text>
+<text x="200" y="236" fill="#222">elbow, knee cap</text>
+<rect x="340" y="114" width="160" height="150" rx="6" fill="#fdedec" stroke="#c0392b"/>
+<text x="350" y="134" fill="#222"><tspan font-weight="bold">Fractures:</tspan></text>
+<text x="350" y="152" fill="#222">stress (overuse crack)</text>
+<text x="350" y="170" fill="#222">greenstick (children)</text>
+<text x="350" y="188" fill="#222">comminuted (many pieces)</text>
+<text x="350" y="206" fill="#222">transverse (straight across)</text>
+<text x="350" y="224" fill="#222">oblique (diagonal)</text>
+<text x="350" y="242" fill="#222">impacted (ends jammed)</text>
+<text x="260" y="288" text-anchor="middle" fill="#444">By cause: direct (blow at the point of contact) · indirect · overuse (repeated stress)</text>
+</svg>

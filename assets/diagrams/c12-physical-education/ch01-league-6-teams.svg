@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="Arial, sans-serif" font-size="13">
+<rect width="520" height="300" fill="#fff"/>
+<text x="260" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">Single league for 6 teams: 6×5/2 = 15 matches in 5 rounds</text>
+<text x="140" y="46" text-anchor="middle" font-weight="bold" fill="#1f4e79">Cyclic method (team 1 fixed)</text>
+<text x="395" y="46" text-anchor="middle" font-weight="bold" fill="#1f4e79">Staircase method</text>
+<rect x="14" y="58" width="48" height="22" fill="#1f4e79"/><text x="38" y="73" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">R1</text>
+<rect x="14" y="84" width="48" height="22" fill="#e8f0fe" stroke="#bbb"/><text x="38" y="99" text-anchor="middle" fill="#222">1 v 6</text>
+<rect x="14" y="110" width="48" height="22" fill="#e8f0fe" stroke="#bbb"/><text x="38" y="125" text-anchor="middle" fill="#222">2 v 5</text>
+<rect x="14" y="136" width="48" height="22" fill="#e8f0fe" stroke="#bbb"/><text x="38" y="151" text-anchor="middle" fill="#222">3 v 4</text>
+<rect x="66" y="58" width="48" height="22" fill="#1f4e79"/><text x="90" y="73" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">R2</text>
+<rect x="66" y="84" width="48" height="22" fill="#e8f0fe" stroke="#bbb"/><text x="90" y="99" text-anchor="middle" fill="#222">1 v 5</text>
+<rect x="66" y="110" width="48" height="22" fill="#e8f0fe" stroke="#bbb"/><text x="90" y="125" text-anchor="middle" fill="#222">6 v 4</text>
+<rect x="66" y="136" width="48" height="22" fill="#e8f0fe" stroke="#bbb"/><text x="90" y="151" text-anchor="middle" fill="#222">2 v 3</text>
+<rect x="118" y="58" width="48" height="22" fill="#1f4e79"/><text x="142" y="73" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">R3</text>
+<rect x="118" y="84" width="48" height="22" fill="#e8f0fe" stroke="#bbb"/><text x="142" y="99" text-anchor="middle" fill="#222">1 v 4</text>
+<rect x="118" y="110" width="48" height="22" fill="#e8f0fe" stroke="#bbb"/><text x="142" y="125" text-anchor="middle" fill="#222">5 v 3</text>
+<rect x="118" y="136" width="48" height="22" fill="#e8f0fe" stroke="#bbb"/><text x="142" y="151" text-anchor="middle" fill="#222">6 v 2</text>
+<rect x="170" y="58" width="48" height="22" fill="#1f4e79"/><text x="194" y="73" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">R4</text>
+<rect x="170" y="84" width="48" height="22" fill="#e8f0fe" stroke="#bbb"/><text x="194" y="99" text-anchor="middle" fill="#222">1 v 3</text>
+<rect x="170" y="110" width="48" height="22" fill="#e8f0fe" stroke="#bbb"/><text x="194" y="125" text-anchor="middle" fill="#222">4 v 2</text>
+<rect x="170" y="136" width="48" height="22" fill="#e8f0fe" stroke="#bbb"/><text x="194" y="151" text-anchor="middle" fill="#222">5 v 6</text>
+<rect x="222" y="58" width="48" height="22" fill="#1f4e79"/><text x="246" y="73" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">R5</text>
+<rect x="222" y="84" width="48" height="22" fill="#e8f0fe" stroke="#bbb"/><text x="246" y="99" text-anchor="middle" fill="#222">1 v 2</text>
+<rect x="222" y="110" width="48" height="22" fill="#e8f0fe" stroke="#bbb"/><text x="246" y="125" text-anchor="middle" fill="#222">3 v 6</text>
+<rect x="222" y="136" width="48" height="22" fill="#e8f0fe" stroke="#bbb"/><text x="246" y="151" text-anchor="middle" fill="#222">4 v 5</text>
+<text x="140" y="186" text-anchor="middle" font-size="11" fill="#555">Write 1–3 down the left, 6–4 down the right;</text>
+<text x="140" y="201" text-anchor="middle" font-size="11" fill="#555">keep 1 fixed, move the others one place</text>
+<text x="140" y="216" text-anchor="middle" font-size="11" fill="#555">anticlockwise for each new round.</text>
+<line x1="275" y1="52" x2="275" y2="280" stroke="#ccc"/>
+<rect x="290" y="58" width="40" height="24" fill="#e6f4ea" stroke="#bbb"/><text x="310" y="74" text-anchor="middle" fill="#222">1-2</text>
+<rect x="334" y="58" width="40" height="24" fill="#e6f4ea" stroke="#bbb"/><text x="354" y="74" text-anchor="middle" fill="#222">1-3</text>
+<rect x="378" y="58" width="40" height="24" fill="#e6f4ea" stroke="#bbb"/><text x="398" y="74" text-anchor="middle" fill="#222">1-4</text>
+<rect x="422" y="58" width="40" height="24" fill="#e6f4ea" stroke="#bbb"/><text x="442" y="74" text-anchor="middle" fill="#222">1-5</text>
+<rect x="466" y="58" width="40" height="24" fill="#e6f4ea" stroke="#bbb"/><text x="486" y="74" text-anchor="middle" fill="#222">1-6</text>
+<rect x="334" y="88" width="40" height="24" fill="#e6f4ea" stroke="#bbb"/><text x="354" y="104" text-anchor="middle" fill="#222">2-3</text>
+<rect x="378" y="88" width="40" height="24" fill="#e6f4ea" stroke="#bbb"/><text x="398" y="104" text-anchor="middle" fill="#222">2-4</text>
+<rect x="422" y="88" width="40" height="24" fill="#e6f4ea" stroke="#bbb"/><text x="442" y="104" text-anchor="middle" fill="#222">2-5</text>
+<rect x="466" y="88" width="40" height="24" fill="#e6f4ea" stroke="#bbb"/><text x="486" y="104" text-anchor="middle" fill="#222">2-6</text>
+<rect x="378" y="118" width="40" height="24" fill="#e6f4ea" stroke="#bbb"/><text x="398" y="134" text-anchor="middle" fill="#222">3-4</text>
+<rect x="422" y="118" width="40" height="24" fill="#e6f4ea" stroke="#bbb"/><text x="442" y="134" text-anchor="middle" fill="#222">3-5</text>
+<rect x="466" y="118" width="40" height="24" fill="#e6f4ea" stroke="#bbb"/><text x="486" y="134" text-anchor="middle" fill="#222">3-6</text>
+<rect x="422" y="148" width="40" height="24" fill="#e6f4ea" stroke="#bbb"/><text x="442" y="164" text-anchor="middle" fill="#222">4-5</text>
+<rect x="466" y="148" width="40" height="24" fill="#e6f4ea" stroke="#bbb"/><text x="486" y="164" text-anchor="middle" fill="#222">4-6</text>
+<rect x="466" y="178" width="40" height="24" fill="#e6f4ea" stroke="#bbb"/><text x="486" y="194" text-anchor="middle" fill="#222">5-6</text>
+<text x="395" y="230" text-anchor="middle" font-size="11" fill="#555">Rows: 5 + 4 + 3 + 2 + 1 = 15 matches</text>
+<text x="260" y="288" text-anchor="middle" font-size="11" fill="#555">Odd number of teams: add a "Bye" as a dummy team (fixed in the cyclic method).</text>
+</svg>

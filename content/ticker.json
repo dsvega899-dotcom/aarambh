@@ -1,6 +1,12 @@
 [
  {
   "kind": "new",
+  "text": "New: Class 12 Physical Education complete · 10 units, every textbook exercise solved, 31 diagrams, video solutions + board practice paper",
+  "url": "subjects/c12-physical-education/",
+  "until": "2027-01-04"
+ },
+ {
+  "kind": "new",
   "text": "New: Class 12 Informatics Practices complete · 7 chapters, every NCERT exercise solved, tested Pandas and SQL, 19 diagrams, video solutions + board practice paper",
   "url": "subjects/c12-informatics-practices/",
   "until": "2027-01-04"
@@ -27,12 +33,6 @@
   "kind": "new",
   "text": "New: Class 12 Accountancy complete · 10 chapters, every NCERT exercise solved, video solutions + board practice paper",
   "url": "subjects/c12-accountancy/",
-  "until": "2027-01-03"
- },
- {
-  "kind": "new",
-  "text": "New: Class 12 Biology and Mathematics complete · every NCERT exercise solved, 130 diagrams, video solutions + board practice papers",
-  "url": "school/",
   "until": "2027-01-03"
  },
  {
