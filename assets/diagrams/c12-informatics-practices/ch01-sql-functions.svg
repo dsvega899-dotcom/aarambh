@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 270" font-family="Arial, sans-serif" font-size="13">
+<rect width="520" height="270" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<text x="260.0" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">SQL functions: two families</text>
+<rect x="185" y="38" width="150" height="34" rx="6" fill="#1f4e79" stroke="#1f4e79"/>
+<text x="260.0" y="59.55" text-anchor="middle" font-size="13" font-weight="bold" fill="#fff">SQL functions</text>
+<line x1="230" y1="72" x2="120" y2="100" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="290" y1="72" x2="400" y2="100" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="20" y="100" width="200" height="46" rx="6" fill="#e8f0fe" stroke="#1f4e79"/>
+<text x="120.0" y="119.55" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">Single-row (scalar)</text>
+<text x="120.0" y="135.55" text-anchor="middle" font-size="13" fill="#222">one result for EACH row</text>
+<rect x="300" y="100" width="200" height="46" rx="6" fill="#fdecea" stroke="#b00020"/>
+<text x="400.0" y="119.55" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">Aggregate (multiple-row)</text>
+<text x="400.0" y="135.55" text-anchor="middle" font-size="13" fill="#222">one result for a GROUP</text>
+<rect x="6" y="165" width="64" height="90" rx="6" fill="#fff" stroke="#1f4e79"/>
+<text x="38.0" y="192.85" text-anchor="middle" font-size="11" font-weight="bold" fill="#222">Numeric</text>
+<text x="38.0" y="206.85" text-anchor="middle" font-size="11" fill="#222">POWER</text>
+<text x="38.0" y="220.85" text-anchor="middle" font-size="11" fill="#222">ROUND</text>
+<text x="38.0" y="234.85" text-anchor="middle" font-size="11" fill="#222">MOD</text>
+<rect x="74" y="165" width="90" height="90" rx="6" fill="#fff" stroke="#1f4e79"/>
+<text x="119.0" y="187.5" text-anchor="middle" font-size="10" font-weight="bold" fill="#222">String</text>
+<text x="119.0" y="200.5" text-anchor="middle" font-size="10" fill="#222">UPPER LOWER</text>
+<text x="119.0" y="213.5" text-anchor="middle" font-size="10" fill="#222">MID LENGTH</text>
+<text x="119.0" y="226.5" text-anchor="middle" font-size="10" fill="#222">LEFT RIGHT</text>
+<text x="119.0" y="239.5" text-anchor="middle" font-size="10" fill="#222">INSTR TRIM</text>
+<rect x="168" y="165" width="72" height="90" rx="6" fill="#fff" stroke="#1f4e79"/>
+<text x="204.0" y="187.5" text-anchor="middle" font-size="10" font-weight="bold" fill="#222">Date</text>
+<text x="204.0" y="200.5" text-anchor="middle" font-size="10" fill="#222">NOW DATE</text>
+<text x="204.0" y="213.5" text-anchor="middle" font-size="10" fill="#222">DAY MONTH</text>
+<text x="204.0" y="226.5" text-anchor="middle" font-size="10" fill="#222">YEAR</text>
+<text x="204.0" y="239.5" text-anchor="middle" font-size="10" fill="#222">DAYNAME</text>
+<line x1="60" y1="146" x2="40" y2="165" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="120" y1="146" x2="119" y2="165" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="180" y1="146" x2="202" y2="165" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="300" y="165" width="200" height="90" rx="6" fill="#fff" stroke="#b00020"/>
+<text x="400.0" y="185.85" text-anchor="middle" font-size="11" fill="#222">MAX( )  MIN( )</text>
+<text x="400.0" y="199.85" text-anchor="middle" font-size="11" fill="#222">AVG( )  SUM( )</text>
+<text x="400.0" y="213.85" text-anchor="middle" font-size="11" fill="#222">COUNT(col)  COUNT(*)</text>
+<text x="400.0" y="227.85" text-anchor="middle" font-size="11" fill="#222">ignore NULL (except COUNT(*))</text>
+<text x="400.0" y="241.85" text-anchor="middle" font-size="11" fill="#222">used in SELECT and HAVING</text>
+<line x1="400" y1="146" x2="400" y2="165" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+</svg>
