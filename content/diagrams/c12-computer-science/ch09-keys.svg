@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 290" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="290" fill="#fff"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><polygon points="0,0 8,4 0,8" fill="#c33"/></marker></defs>
+<text x="260" y="26" text-anchor="middle" font-weight="bold">StudentAttendance: primary and foreign keys</text>
+<rect x="10" y="50" width="150" height="110" fill="#fff" stroke="#335"/>
+<rect x="10" y="50" width="150" height="24" fill="#dde7f7" stroke="#335"/>
+<text x="85" y="67" text-anchor="middle" font-size="13" font-weight="bold">ATTENDANCE</text>
+<text x="18" y="94" font-size="12" font-weight="bold">AttendanceDate (PK)</text>
+<text x="18" y="118" font-size="12" font-weight="bold">RollNumber (PK, FK)</text>
+<text x="18" y="142" font-size="12">AttendanceStatus</text>
+<rect x="185" y="50" width="150" height="130" fill="#fff" stroke="#335"/>
+<rect x="185" y="50" width="150" height="24" fill="#dde7f7" stroke="#335"/>
+<text x="260" y="67" text-anchor="middle" font-size="13" font-weight="bold">STUDENT</text>
+<text x="193" y="94" font-size="12" font-weight="bold">RollNumber (PK)</text>
+<text x="193" y="118" font-size="12">SName</text>
+<text x="193" y="142" font-size="12">SDateofBirth</text>
+<text x="193" y="166" font-size="12">GUID (FK)</text>
+<rect x="360" y="50" width="150" height="130" fill="#fff" stroke="#335"/>
+<rect x="360" y="50" width="150" height="24" fill="#dde7f7" stroke="#335"/>
+<text x="435" y="67" text-anchor="middle" font-size="13" font-weight="bold">GUARDIAN</text>
+<text x="368" y="94" font-size="12" font-weight="bold">GUID (PK)</text>
+<text x="368" y="118" font-size="12">GName</text>
+<text x="368" y="142" font-size="12">GPhone (alternate key)</text>
+<text x="368" y="166" font-size="12">GAddress</text>
+<path d="M160,114 L172,114 L172,90 L183,90" fill="none" stroke="#c33" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M335,162 L347,162 L347,90 L358,90" fill="none" stroke="#c33" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="10" y="210" font-size="12">Red arrow: foreign key points to the primary key it refers to.</text>
+<text x="10" y="230" font-size="12">ATTENDANCE key = {AttendanceDate, RollNumber}: a composite primary key.</text>
+<text x="10" y="250" font-size="12">GUID repeats in STUDENT (twins share a guardian) and may be NULL.</text>
+<text x="10" y="270" font-size="12">GUARDIAN and STUDENT are master relations for these foreign keys.</text>
+</svg>
