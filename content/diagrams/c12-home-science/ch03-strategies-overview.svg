@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#ffffff"/>
+<text x="260" y="16" text-anchor="middle" font-size="12" font-weight="bold" fill="#222222">Tackling nutritional problems in India</text>
+<rect x="10" y="26" width="245" height="124" rx="6" fill="#e6f0fb" stroke="#2b6cb0"/>
+<text x="132" y="42" text-anchor="middle" font-weight="bold" fill="#1a365d">Direct, short-term interventions</text>
+<text x="20" y="60" fill="#222222">ICDS: children 0-6 years, pregnant</text>
+<text x="20" y="74" fill="#222222">and lactating mothers</text>
+<text x="20" y="90" fill="#222222">Fortification, e.g. iodised salt</text>
+<text x="20" y="106" fill="#222222">Low-cost nutritious foods from local</text>
+<text x="20" y="120" fill="#222222">raw materials, made by women</text>
+<text x="20" y="136" fill="#222222">Iron, folic acid, vitamin A, iodine</text>
+<rect x="265" y="26" width="245" height="124" rx="6" fill="#fff4d6" stroke="#b7791f"/>
+<text x="387" y="42" text-anchor="middle" font-weight="bold" fill="#744210">Indirect, long-term policy measures</text>
+<text x="275" y="58" fill="#222222">Food security; better dietary patterns</text>
+<text x="275" y="72" fill="#222222">Poverty alleviation: jobs, PDS</text>
+<text x="275" y="86" fill="#222222">Land reforms; health, family welfare</text>
+<text x="275" y="100" fill="#222222">Stop adulteration; use the media</text>
+<text x="275" y="114" fill="#222222">Nutrition education; monitoring</text>
+<text x="275" y="128" fill="#222222">Women's status; education, literacy</text>
+<text x="275" y="142" fill="#222222">Community participation</text>
+<rect x="10" y="160" width="245" height="92" rx="6" fill="#e8f5e9" stroke="#2f855a"/>
+<text x="132" y="176" text-anchor="middle" font-weight="bold" fill="#22543d">Food or diet-based (preventive)</text>
+<text x="20" y="194" fill="#222222">Diet diversification, home gardens,</text>
+<text x="20" y="208" fill="#222222">nutrition education, fortification</text>
+<text x="20" y="226" fill="#222222">Cost-effective, wide coverage,</text>
+<text x="20" y="240" fill="#222222">sustainable, no overdose risk</text>
+<rect x="265" y="160" width="245" height="92" rx="6" fill="#fde8e8" stroke="#c53030"/>
+<text x="387" y="176" text-anchor="middle" font-weight="bold" fill="#742a2a">Nutrient-based or medicinal</text>
+<text x="275" y="194" fill="#222222">Supplements for at-risk or deficient</text>
+<text x="275" y="208" fill="#222222">groups: vitamin A, iron, folic acid</text>
+<text x="275" y="226" fill="#222222">Quick (timely) but short-term,</text>
+<text x="275" y="240" fill="#222222">costly, narrow coverage</text>
+</svg>
