@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 280" font-family="Arial, sans-serif" font-size="13">
+<rect width="520" height="280" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<text x="260.0" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">Split – apply – combine: df.groupby(&#x27;UT&#x27;).Maths.mean()</text>
+<text x="70" y="48" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f4e79">SPLIT by UT</text>
+<rect x="15" y="62" width="120" height="48" rx="6" fill="#e8f0fe" stroke="#1f4e79"/>
+<text x="75.0" y="82.55" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">UT 1</text>
+<text x="75.0" y="98.55" text-anchor="middle" font-size="13" fill="#222">22 20 23 15</text>
+<line x1="137" y1="86" x2="200" y2="86" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="202" y="70" width="110" height="32" rx="6" fill="#fff" stroke="#555"/>
+<text x="257.0" y="90.55" text-anchor="middle" font-size="13" fill="#222">mean( )</text>
+<line x1="314" y1="86" x2="378" y2="129" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="15" y="124" width="120" height="48" rx="6" fill="#e6f4ea" stroke="#1f4e79"/>
+<text x="75.0" y="144.55" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">UT 2</text>
+<text x="75.0" y="160.55" text-anchor="middle" font-size="13" fill="#222">21 23 24 18</text>
+<line x1="137" y1="148" x2="200" y2="148" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="202" y="132" width="110" height="32" rx="6" fill="#fff" stroke="#555"/>
+<text x="257.0" y="152.55" text-anchor="middle" font-size="13" fill="#222">mean( )</text>
+<line x1="314" y1="148" x2="378" y2="155" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="15" y="186" width="120" height="48" rx="6" fill="#fff4e5" stroke="#1f4e79"/>
+<text x="75.0" y="206.55" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">UT 3</text>
+<text x="75.0" y="222.55" text-anchor="middle" font-size="13" fill="#222">14 22 12 17</text>
+<line x1="137" y1="210" x2="200" y2="210" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="202" y="194" width="110" height="32" rx="6" fill="#fff" stroke="#555"/>
+<text x="257.0" y="214.55" text-anchor="middle" font-size="13" fill="#222">mean( )</text>
+<line x1="314" y1="210" x2="378" y2="181" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<text x="257" y="48" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f4e79">APPLY</text>
+<text x="445" y="48" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f4e79">COMBINE</text>
+<rect x="380" y="90" width="50" height="26" fill="#1f4e79" stroke="#fff"/>
+<text x="405.0" y="108.2" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">UT</text>
+<rect x="430" y="90" width="70" height="26" fill="#1f4e79" stroke="#fff"/>
+<text x="465.0" y="108.2" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">Maths</text>
+<rect x="380" y="116" width="50" height="26" fill="#fff" stroke="#bbb"/>
+<text x="405.0" y="134.2" text-anchor="middle" font-size="12" fill="#222">1</text>
+<rect x="430" y="116" width="70" height="26" fill="#fff" stroke="#bbb"/>
+<text x="465.0" y="134.2" text-anchor="middle" font-size="12" fill="#222">20.00</text>
+<rect x="380" y="142" width="50" height="26" fill="#f7f7f7" stroke="#bbb"/>
+<text x="405.0" y="160.2" text-anchor="middle" font-size="12" fill="#222">2</text>
+<rect x="430" y="142" width="70" height="26" fill="#f7f7f7" stroke="#bbb"/>
+<text x="465.0" y="160.2" text-anchor="middle" font-size="12" fill="#222">21.50</text>
+<rect x="380" y="168" width="50" height="26" fill="#fff" stroke="#bbb"/>
+<text x="405.0" y="186.2" text-anchor="middle" font-size="12" fill="#222">3</text>
+<rect x="430" y="168" width="70" height="26" fill="#fff" stroke="#bbb"/>
+<text x="465.0" y="186.2" text-anchor="middle" font-size="12" fill="#222">16.25</text>
+<text x="260" y="268" text-anchor="middle" font-size="12" font-style="italic" fill="#222">UT1: (22+20+23+15)/4 = 20 · UT2: 86/4 = 21.5 · UT3: 65/4 = 16.25</text>
+</svg>

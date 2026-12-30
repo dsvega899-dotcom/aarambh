@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 250" font-family="Arial, sans-serif" font-size="13">
+<rect width="520" height="250" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<text x="260.0" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">axis=0 works down columns, axis=1 works across rows</text>
+<rect x="30" y="50" width="70" height="24" fill="#1f4e79" stroke="#fff"/>
+<text x="65.0" y="66.8" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">Name</text>
+<rect x="100" y="50" width="55" height="24" fill="#1f4e79" stroke="#fff"/>
+<text x="127.5" y="66.8" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">Maths</text>
+<rect x="155" y="50" width="55" height="24" fill="#1f4e79" stroke="#fff"/>
+<text x="182.5" y="66.8" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">Sci</text>
+<rect x="210" y="50" width="55" height="24" fill="#1f4e79" stroke="#fff"/>
+<text x="237.5" y="66.8" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">Eng</text>
+<rect x="30" y="74" width="70" height="24" fill="#fff" stroke="#bbb"/>
+<text x="65.0" y="90.8" text-anchor="middle" font-size="12" fill="#222">Raman</text>
+<rect x="100" y="74" width="55" height="24" fill="#fff" stroke="#bbb"/>
+<text x="127.5" y="90.8" text-anchor="middle" font-size="12" fill="#222">22</text>
+<rect x="155" y="74" width="55" height="24" fill="#fff" stroke="#bbb"/>
+<text x="182.5" y="90.8" text-anchor="middle" font-size="12" fill="#222">21</text>
+<rect x="210" y="74" width="55" height="24" fill="#fff" stroke="#bbb"/>
+<text x="237.5" y="90.8" text-anchor="middle" font-size="12" fill="#222">21</text>
+<rect x="30" y="98" width="70" height="24" fill="#f7f7f7" stroke="#bbb"/>
+<text x="65.0" y="114.8" text-anchor="middle" font-size="12" fill="#222">Zuhaire</text>
+<rect x="100" y="98" width="55" height="24" fill="#f7f7f7" stroke="#bbb"/>
+<text x="127.5" y="114.8" text-anchor="middle" font-size="12" fill="#222">20</text>
+<rect x="155" y="98" width="55" height="24" fill="#f7f7f7" stroke="#bbb"/>
+<text x="182.5" y="114.8" text-anchor="middle" font-size="12" fill="#222">17</text>
+<rect x="210" y="98" width="55" height="24" fill="#f7f7f7" stroke="#bbb"/>
+<text x="237.5" y="114.8" text-anchor="middle" font-size="12" fill="#222">19</text>
+<rect x="30" y="122" width="70" height="24" fill="#fff" stroke="#bbb"/>
+<text x="65.0" y="138.8" text-anchor="middle" font-size="12" fill="#222">Mishti</text>
+<rect x="100" y="122" width="55" height="24" fill="#fff" stroke="#bbb"/>
+<text x="127.5" y="138.8" text-anchor="middle" font-size="12" fill="#222">15</text>
+<rect x="155" y="122" width="55" height="24" fill="#fff" stroke="#bbb"/>
+<text x="182.5" y="138.8" text-anchor="middle" font-size="12" fill="#222">22</text>
+<rect x="210" y="122" width="55" height="24" fill="#fff" stroke="#bbb"/>
+<text x="237.5" y="138.8" text-anchor="middle" font-size="12" fill="#222">22</text>
+<line x1="140" y1="150" x2="140" y2="176" stroke="#1f4e79" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="140" y="192" text-anchor="middle" font-size="12" fill="#1f4e79">df.max() → per column</text>
+<text x="140" y="208" text-anchor="middle" font-size="11" fill="#1f4e79">Maths 22 · Sci 22 · Eng 22</text>
+<line x1="268" y1="86" x2="330" y2="86" stroke="#a04000" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="340" y="90" text-anchor="start" font-size="12" fill="#a04000">df.sum(axis=1)</text>
+<text x="340" y="112" text-anchor="start" font-size="11" fill="#a04000">Raman 64 · Zuhaire 56</text>
+<text x="340" y="128" text-anchor="start" font-size="11" fill="#a04000">Mishti 59 (per row)</text>
+<rect x="20" y="215" width="480" height="28" rx="6" fill="#f7f7f7" stroke="#999"/>
+<text x="260.0" y="233.2" text-anchor="middle" font-size="12" fill="#222">numeric_only=True skips text columns such as Name</text>
+</svg>
