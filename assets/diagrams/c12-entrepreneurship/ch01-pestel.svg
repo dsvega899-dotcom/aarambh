@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#ffffff"/>
+<text x="260" y="20" text-anchor="middle" font-size="13" font-weight="bold">PESTEL: six external forces an entrepreneur scans</text>
+<circle cx="260" cy="140" r="44" fill="#e67700"/>
+<text x="260" y="136" text-anchor="middle" fill="#ffffff" font-weight="bold">The</text>
+<text x="260" y="150" text-anchor="middle" fill="#ffffff" font-weight="bold">enterprise</text>
+<rect x="12" y="38" width="160" height="56" rx="6" fill="#ddebf7" stroke="#2e75b6"/>
+<text x="92" y="55" text-anchor="middle" font-weight="bold">P · Political</text>
+<text x="92" y="70" text-anchor="middle">Government stability, tax</text>
+<text x="92" y="83" text-anchor="middle">policy, foreign-trade rules</text>
+<rect x="180" y="38" width="160" height="50" rx="6" fill="#fff2cc" stroke="#bf9000"/>
+<text x="260" y="55" text-anchor="middle" font-weight="bold">E · Economic</text>
+<text x="260" y="70" text-anchor="middle">Interest rates, inflation,</text>
+<text x="260" y="83" text-anchor="middle">incomes, business cycles</text>
+<rect x="348" y="38" width="160" height="56" rx="6" fill="#e2efda" stroke="#548235"/>
+<text x="428" y="55" text-anchor="middle" font-weight="bold">S · Social</text>
+<text x="428" y="70" text-anchor="middle">Population, lifestyle,</text>
+<text x="428" y="83" text-anchor="middle">education, attitudes</text>
+<rect x="12" y="186" width="160" height="56" rx="6" fill="#fde9d9" stroke="#c55a11"/>
+<text x="92" y="203" text-anchor="middle" font-weight="bold">T · Technological</text>
+<text x="92" y="218" text-anchor="middle">R&amp;D, new discoveries,</text>
+<text x="92" y="231" text-anchor="middle">speed of change, obsolescence</text>
+<rect x="180" y="192" width="160" height="50" rx="6" fill="#e2efda" stroke="#375623"/>
+<text x="260" y="209" text-anchor="middle" font-weight="bold">E · Ecological</text>
+<text x="260" y="224" text-anchor="middle">Producing with the least</text>
+<text x="260" y="237" text-anchor="middle">harm to the environment</text>
+<rect x="348" y="186" width="160" height="56" rx="6" fill="#ededed" stroke="#7f7f7f"/>
+<text x="428" y="203" text-anchor="middle" font-weight="bold">L · Legal</text>
+<text x="428" y="218" text-anchor="middle">Tax, labour, competition</text>
+<text x="428" y="231" text-anchor="middle">and environment laws</text>
+<line x1="172" y1="90" x2="226" y2="116" stroke="#666"/>
+<line x1="260" y1="88" x2="260" y2="96" stroke="#666"/>
+<line x1="348" y1="90" x2="294" y2="116" stroke="#666"/>
+<line x1="172" y1="190" x2="226" y2="166" stroke="#666"/>
+<line x1="260" y1="184" x2="260" y2="192" stroke="#666"/>
+<line x1="348" y1="190" x2="294" y2="166" stroke="#666"/>
+</svg>

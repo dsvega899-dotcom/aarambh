@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#ffffff"/>
+<defs>
+<marker id="a2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#444"/></marker>
+</defs>
+<text x="260" y="20" text-anchor="middle" font-size="13" font-weight="bold">From creativity to innovation</text>
+<text x="10" y="42" font-weight="bold" fill="#bf9000">Creative process (five stages)</text>
+<rect x="10" y="50" width="90" height="46" rx="5" fill="#fff2cc" stroke="#bf9000"/>
+<text x="55" y="69" text-anchor="middle" font-weight="bold">1 Idea</text>
+<text x="55" y="83" text-anchor="middle" font-weight="bold">germination</text>
+<rect x="112" y="50" width="90" height="46" rx="5" fill="#fff2cc" stroke="#bf9000"/>
+<text x="157" y="76" text-anchor="middle" font-weight="bold">2 Preparation</text>
+<rect x="214" y="50" width="90" height="46" rx="5" fill="#fff2cc" stroke="#bf9000"/>
+<text x="259" y="76" text-anchor="middle" font-weight="bold">3 Incubation</text>
+<rect x="316" y="50" width="90" height="46" rx="5" fill="#fff2cc" stroke="#bf9000"/>
+<text x="361" y="76" text-anchor="middle" font-weight="bold">4 Illumination</text>
+<rect x="418" y="50" width="92" height="46" rx="5" fill="#fff2cc" stroke="#bf9000"/>
+<text x="464" y="76" text-anchor="middle" font-weight="bold">5 Verification</text>
+<line x1="100" y1="73" x2="110" y2="73" stroke="#444" marker-end="url(#a2)"/>
+<line x1="202" y1="73" x2="212" y2="73" stroke="#444" marker-end="url(#a2)"/>
+<line x1="304" y1="73" x2="314" y2="73" stroke="#444" marker-end="url(#a2)"/>
+<line x1="406" y1="73" x2="416" y2="73" stroke="#444" marker-end="url(#a2)"/>
+<line x1="464" y1="96" x2="464" y2="124" stroke="#444" stroke-width="1.5" marker-end="url(#a2)"/>
+<text x="456" y="114" text-anchor="end" fill="#444">verified idea goes on to innovation</text>
+<text x="10" y="138" font-weight="bold" fill="#548235">Innovation: creativity is the first stage, then four elements</text>
+<rect x="10" y="150" width="90" height="52" rx="5" fill="#fde9d9" stroke="#e67700"/>
+<text x="55" y="172" text-anchor="middle" font-weight="bold">Creativity</text>
+<text x="55" y="186" text-anchor="middle">(the new idea)</text>
+<rect x="112" y="150" width="90" height="52" rx="5" fill="#e2efda" stroke="#548235"/>
+<text x="157" y="172" text-anchor="middle" font-weight="bold">1 Analytical</text>
+<text x="157" y="186" text-anchor="middle" font-weight="bold">planning</text>
+<rect x="214" y="150" width="90" height="52" rx="5" fill="#e2efda" stroke="#548235"/>
+<text x="259" y="172" text-anchor="middle" font-weight="bold">2 Resource</text>
+<text x="259" y="186" text-anchor="middle" font-weight="bold">organisation</text>
+<rect x="316" y="150" width="90" height="52" rx="5" fill="#e2efda" stroke="#548235"/>
+<text x="361" y="172" text-anchor="middle" font-weight="bold">3 Implemen-</text><text x="361" y="186" text-anchor="middle" font-weight="bold">tation</text>
+<rect x="418" y="150" width="92" height="52" rx="5" fill="#e2efda" stroke="#548235"/>
+<text x="464" y="172" text-anchor="middle" font-weight="bold">4 Commercial</text>
+<text x="464" y="186" text-anchor="middle" font-weight="bold">application</text>
+<line x1="100" y1="176" x2="110" y2="176" stroke="#444" marker-end="url(#a2)"/>
+<line x1="202" y1="176" x2="212" y2="176" stroke="#444" marker-end="url(#a2)"/>
+<line x1="304" y1="176" x2="314" y2="176" stroke="#444" marker-end="url(#a2)"/>
+<line x1="406" y1="176" x2="416" y2="176" stroke="#444" marker-end="url(#a2)"/>
+<text x="260" y="226" text-anchor="middle">Creativity produces a new idea; innovation turns that idea into something people use and pay for.</text>
+<text x="260" y="242" text-anchor="middle">Exam tip: the third ELEMENT of innovation is implementation.</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#fff"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#555"/></marker></defs>
+<text x="260" y="18" text-anchor="middle" font-size="12" font-weight="bold">Channels of distribution: zero to three levels</text>
+<g font-weight="bold" fill="#1f4e79">
+<text x="10" y="56">Zero level</text>
+<text x="10" y="68" font-weight="normal" fill="#333">(direct)</text>
+<text x="10" y="106">One level</text>
+<text x="10" y="156">Two level</text>
+<text x="10" y="206">Three level</text>
+</g>
+<g stroke="#2e75b6" fill="#ddebf7">
+<rect x="90" y="42" width="80" height="24" rx="4"/>
+<rect x="420" y="42" width="80" height="24" rx="4"/>
+<rect x="90" y="92" width="80" height="24" rx="4"/>
+<rect x="310" y="92" width="80" height="24" rx="4"/>
+<rect x="420" y="92" width="80" height="24" rx="4"/>
+<rect x="90" y="142" width="80" height="24" rx="4"/>
+<rect x="200" y="142" width="80" height="24" rx="4"/>
+<rect x="310" y="142" width="80" height="24" rx="4"/>
+<rect x="420" y="142" width="80" height="24" rx="4"/>
+<rect x="90" y="192" width="70" height="24" rx="4"/>
+<rect x="180" y="192" width="70" height="24" rx="4"/>
+<rect x="270" y="192" width="70" height="24" rx="4"/>
+<rect x="355" y="192" width="65" height="24" rx="4"/>
+<rect x="435" y="192" width="70" height="24" rx="4"/>
+</g>
+<g text-anchor="middle" fill="#000">
+<text x="130" y="58">Manufacturer</text><text x="460" y="58">Consumer</text>
+<text x="130" y="108">Manufacturer</text><text x="350" y="108">Retailer</text><text x="460" y="108">Consumer</text>
+<text x="130" y="158">Manufacturer</text><text x="240" y="158">Wholesaler</text><text x="350" y="158">Retailer</text><text x="460" y="158">Consumer</text>
+<text x="125" y="208">Manufacturer</text><text x="215" y="208">Agent</text><text x="305" y="208">Wholesaler</text><text x="387" y="208">Retailer</text><text x="470" y="208">Consumer</text>
+</g>
+<g stroke="#555" stroke-width="1.5" marker-end="url(#a)">
+<line x1="170" y1="54" x2="418" y2="54"/>
+<line x1="170" y1="104" x2="308" y2="104"/>
+<line x1="390" y1="104" x2="418" y2="104"/>
+<line x1="170" y1="154" x2="198" y2="154"/>
+<line x1="280" y1="154" x2="308" y2="154"/>
+<line x1="390" y1="154" x2="418" y2="154"/>
+<line x1="160" y1="204" x2="178" y2="204"/>
+<line x1="250" y1="204" x2="268" y2="204"/>
+<line x1="340" y1="204" x2="353" y2="204"/>
+<line x1="420" y1="204" x2="433" y2="204"/>
+</g>
+<text x="260" y="242" text-anchor="middle" fill="#333">Level = number of middlemen. Goods flow right, payment flows back left, information flows both ways.</text>
+</svg>

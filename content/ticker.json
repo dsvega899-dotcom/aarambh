@@ -1,6 +1,12 @@
 [
  {
   "kind": "new",
+  "text": "New: Class 12 Entrepreneurship complete · 6 units, every textbook exercise solved, worked BEP/EOQ/ROI numericals, 16 diagrams, video solutions + board practice paper",
+  "url": "subjects/c12-entrepreneurship/",
+  "until": "2027-01-04"
+ },
+ {
+  "kind": "new",
   "text": "New: Class 12 Legal Studies complete · 14 chapters, every textbook exercise solved, updated to BNS/BNSS/BSA, 31 diagrams, video solutions + board practice paper",
   "url": "subjects/c12-legal-studies/",
   "until": "2027-01-04"
@@ -28,12 +34,6 @@
   "text": "New: Class 12 Applied Mathematics complete · 11 chapters, every syllabus topic with solved exercises, 27 diagrams, video solutions + board practice paper",
   "url": "subjects/c12-applied-mathematics/",
   "until": "2027-01-04"
- },
- {
-  "kind": "new",
-  "text": "New: Class 12 Business Studies complete · 12 chapters, every NCERT exercise solved, 32 diagrams, video solutions + board practice paper",
-  "url": "subjects/c12-business-studies/",
-  "until": "2027-01-03"
  },
  {
   "kind": "news",
