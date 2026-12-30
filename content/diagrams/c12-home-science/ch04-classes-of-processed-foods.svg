@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#ffffff"/>
+<rect x="110" y="12" width="300" height="30" rx="4" fill="#e8f0fe" stroke="#2b5797"/>
+<text x="260" y="31" text-anchor="middle" font-weight="bold">Processed foods: classes by extent of processing</text>
+<line x1="261" y1="42" x2="261" y2="152" stroke="#555555"/>
+<line x1="69" y1="56" x2="453" y2="56" stroke="#555555"/>
+<line x1="69" y1="56" x2="69" y2="70" stroke="#555555"/>
+<line x1="197" y1="56" x2="197" y2="70" stroke="#555555"/>
+<line x1="325" y1="56" x2="325" y2="70" stroke="#555555"/>
+<line x1="453" y1="56" x2="453" y2="70" stroke="#555555"/>
+<line x1="102" y1="152" x2="432" y2="152" stroke="#555555"/>
+<line x1="102" y1="152" x2="102" y2="165" stroke="#555555"/>
+<line x1="267" y1="152" x2="267" y2="165" stroke="#555555"/>
+<line x1="432" y1="152" x2="432" y2="165" stroke="#555555"/>
+<rect x="8" y="70" width="122" height="70" rx="4" fill="#f1f8e9" stroke="#558b2f"/>
+<text x="69" y="86" text-anchor="middle" font-weight="bold" font-size="9.5">1 Minimally processed</text>
+<text x="69" y="102" text-anchor="middle">cleaned, trimmed,</text>
+<text x="69" y="115" text-anchor="middle">shelled, cut, sliced,</text>
+<text x="69" y="128" text-anchor="middle">kept cold</text>
+<rect x="136" y="70" width="122" height="70" rx="4" fill="#f1f8e9" stroke="#558b2f"/>
+<text x="197" y="86" text-anchor="middle" font-weight="bold">2 Preserved</text>
+<text x="197" y="102" text-anchor="middle">frozen or dehydrated</text>
+<text x="197" y="115" text-anchor="middle">peas and vegetables,</text>
+<text x="197" y="128" text-anchor="middle">canned fruits, veg</text>
+<rect x="264" y="70" width="122" height="70" rx="4" fill="#fff8e1" stroke="#b28704"/>
+<text x="325" y="86" text-anchor="middle" font-weight="bold">3 Manufactured</text>
+<text x="325" y="102" text-anchor="middle">salt, sugar, oil or</text>
+<text x="325" y="115" text-anchor="middle">preservatives used:</text>
+<text x="325" y="128" text-anchor="middle">pickles, jams, papads</text>
+<rect x="392" y="70" width="122" height="70" rx="4" fill="#fff8e1" stroke="#b28704"/>
+<text x="453" y="86" text-anchor="middle" font-weight="bold">4 Formulated</text>
+<text x="453" y="102" text-anchor="middle">bread, biscuits,</text>
+<text x="453" y="115" text-anchor="middle">cakes, ice cream,</text>
+<text x="453" y="128" text-anchor="middle">kulfi</text>
+<rect x="27" y="165" width="150" height="68" rx="4" fill="#fce4ec" stroke="#ad1457"/>
+<text x="102" y="181" text-anchor="middle" font-weight="bold">5 Food derivatives</text>
+<text x="102" y="197" text-anchor="middle">purified from raw food:</text>
+<text x="102" y="210" text-anchor="middle">sugar, oil, vanaspati</text>
+<rect x="192" y="165" width="150" height="68" rx="4" fill="#fce4ec" stroke="#ad1457"/>
+<text x="267" y="181" text-anchor="middle" font-weight="bold">6 Functional foods</text>
+<text x="267" y="197" text-anchor="middle">beneficial to health:</text>
+<text x="267" y="210" text-anchor="middle">probiotics</text>
+<rect x="357" y="165" width="150" height="68" rx="4" fill="#fce4ec" stroke="#ad1457"/>
+<text x="432" y="181" text-anchor="middle" font-weight="bold">7 Medical foods</text>
+<text x="432" y="197" text-anchor="middle">diet in disease:</text>
+<text x="432" y="210" text-anchor="middle">low-sodium salt,</text>
+<text x="432" y="223" text-anchor="middle">lactose-free milk</text>
+<text x="260" y="250" text-anchor="middle" font-size="9">By perishability: perishable 1-2 days | semi-perishable 1-2 weeks | non-perishable about 1 year</text>
+</svg>
