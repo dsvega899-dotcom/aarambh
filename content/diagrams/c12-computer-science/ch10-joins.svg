@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 380" font-family="Arial, sans-serif" font-size="14">
+<rect width="520" height="380" fill="#fff"/>
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><polygon points="0,0 8,4 0,8" fill="#333"/></marker></defs>
+<g font-size="12">
+<text x="95" y="18" text-anchor="middle" font-weight="bold">UNIFORM (3 rows)</text>
+<rect x="15" y="26" width="160" height="20" fill="#d9d9d9"/>
+<text x="22" y="40" font-weight="bold">UCode</text><text x="70" y="40" font-weight="bold">UName</text><text x="122" y="40" font-weight="bold">UColor</text>
+<rect x="15" y="46" width="160" height="60" fill="#e8f0fe" stroke="#1f3b73"/>
+<text x="22" y="61">1</text><text x="70" y="61">Shirt</text><text x="122" y="61">White</text>
+<text x="22" y="81">2</text><text x="70" y="81">Pant</text><text x="122" y="81">Grey</text>
+<text x="22" y="101">3</text><text x="70" y="101">Tie</text><text x="122" y="101">Blue</text>
+<text x="197" y="72" text-anchor="middle" font-size="22" font-weight="bold">×</text>
+<text x="280" y="18" text-anchor="middle" font-weight="bold">COST (4 rows)</text>
+<rect x="220" y="26" width="120" height="20" fill="#d9d9d9"/>
+<text x="227" y="40" font-weight="bold">UCode</text><text x="272" y="40" font-weight="bold">Size</text><text x="305" y="40" font-weight="bold">Price</text>
+<rect x="220" y="46" width="120" height="80" fill="#e6f4ea" stroke="#1e6b34"/>
+<text x="227" y="61">1</text><text x="272" y="61">L</text><text x="305" y="61">580</text>
+<text x="227" y="81">1</text><text x="272" y="81">M</text><text x="305" y="81">500</text>
+<text x="227" y="101">2</text><text x="272" y="101">L</text><text x="305" y="101">890</text>
+<text x="227" y="121">2</text><text x="272" y="121">M</text><text x="305" y="121">810</text>
+</g>
+<rect x="360" y="26" width="150" height="100" rx="6" fill="#fff4e0" stroke="#9a5b00"/>
+<text x="435" y="46" text-anchor="middle" font-size="13" font-weight="bold">Cartesian product</text>
+<text x="435" y="66" text-anchor="middle" font-size="12">FROM UNIFORM, COST</text>
+<text x="435" y="86" text-anchor="middle" font-size="12">every row paired with</text>
+<text x="435" y="102" text-anchor="middle" font-size="12">every row: 3 × 4 = 12</text>
+<text x="435" y="118" text-anchor="middle" font-size="12">rows, 3 + 3 = 6 columns</text>
+<line x1="435" y1="126" x2="435" y2="166" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<text x="425" y="150" text-anchor="end" font-size="12">keep only rows with U.UCode = C.UCode</text>
+<text x="260" y="186" text-anchor="middle" font-size="13" font-weight="bold">Equi-join result: 4 rows, 6 columns (UCode appears twice)</text>
+<g font-size="12">
+<rect x="60" y="196" width="400" height="20" fill="#d9d9d9"/>
+<text x="68" y="210" font-weight="bold">U.UCode</text><text x="138" y="210" font-weight="bold">UName</text><text x="198" y="210" font-weight="bold">UColor</text><text x="262" y="210" font-weight="bold">C.UCode</text><text x="332" y="210" font-weight="bold">Size</text><text x="392" y="210" font-weight="bold">Price</text>
+<rect x="60" y="216" width="400" height="80" fill="#fff" stroke="#333"/>
+<text x="68" y="231">1</text><text x="138" y="231">Shirt</text><text x="198" y="231">White</text><text x="262" y="231">1</text><text x="332" y="231">L</text><text x="392" y="231">580</text>
+<text x="68" y="251">1</text><text x="138" y="251">Shirt</text><text x="198" y="251">White</text><text x="262" y="251">1</text><text x="332" y="251">M</text><text x="392" y="251">500</text>
+<text x="68" y="271">2</text><text x="138" y="271">Pant</text><text x="198" y="271">Grey</text><text x="262" y="271">2</text><text x="332" y="271">L</text><text x="392" y="271">890</text>
+<text x="68" y="291">2</text><text x="138" y="291">Pant</text><text x="198" y="291">Grey</text><text x="262" y="291">2</text><text x="332" y="291">M</text><text x="392" y="291">810</text>
+</g>
+<text x="260" y="322" text-anchor="middle" font-size="12">The other 8 pairs (e.g. Shirt with a Pant price) are dropped.</text>
+<text x="260" y="342" text-anchor="middle" font-size="12">Tie (UCode 3) has no row in COST, so it appears in no join result.</text>
+<text x="260" y="362" text-anchor="middle" font-size="12">NATURAL JOIN gives the same 4 rows but shows UCode only once (5 columns).</text>
+</svg>
