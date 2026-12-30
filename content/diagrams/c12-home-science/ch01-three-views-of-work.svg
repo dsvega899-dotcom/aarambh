@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#ffffff"/>
+<text x="260" y="20" text-anchor="middle" font-size="13" font-weight="bold">Three ways of looking at work (NCERT)</text>
+<rect x="10" y="34" width="160" height="176" rx="6" fill="#ddebf7" stroke="#2e75b6"/>
+<text x="90" y="52" text-anchor="middle" font-weight="bold">1. Job and livelihood</text>
+<line x1="20" y1="60" x2="160" y2="60" stroke="#2e75b6"/>
+<text x="90" y="76" text-anchor="middle">Work is a source of income</text>
+<text x="90" y="91" text-anchor="middle">for wanted ends, such as</text>
+<text x="90" y="106" text-anchor="middle">supporting the family</text>
+<text x="90" y="126" text-anchor="middle" font-weight="bold">Satisfaction from:</text>
+<text x="90" y="141" text-anchor="middle">the money earned</text>
+<text x="90" y="166" text-anchor="middle" font-style="italic">Stone-breakers 1 and 2:</text>
+<text x="90" y="181" text-anchor="middle" font-style="italic">"It is my job" and</text>
+<text x="90" y="196" text-anchor="middle" font-style="italic">"I earn to feed my family"</text>
+<rect x="180" y="34" width="160" height="176" rx="6" fill="#fff2cc" stroke="#bf9000"/>
+<text x="260" y="52" text-anchor="middle" font-weight="bold">2. Career</text>
+<line x1="190" y1="60" x2="330" y2="60" stroke="#bf9000"/>
+<text x="260" y="76" text-anchor="middle">Work is a path to rise to</text>
+<text x="260" y="91" text-anchor="middle">higher posts, status, pay</text>
+<text x="260" y="106" text-anchor="middle">and responsibility</text>
+<text x="260" y="126" text-anchor="middle" font-weight="bold">Satisfaction from:</text>
+<text x="260" y="141" text-anchor="middle">advancement, achievement</text>
+<text x="260" y="166" text-anchor="middle" font-style="italic">Stone-breaker 3:</text>
+<text x="260" y="181" text-anchor="middle" font-style="italic">"I am carving a statue;</text>
+<text x="260" y="196" text-anchor="middle" font-style="italic">I will be a sculptor"</text>
+<rect x="350" y="34" width="160" height="176" rx="6" fill="#e2efda" stroke="#548235"/>
+<text x="430" y="52" text-anchor="middle" font-weight="bold">3. Calling</text>
+<line x1="360" y1="60" x2="500" y2="60" stroke="#548235"/>
+<text x="430" y="76" text-anchor="middle">Work is valued for its</text>
+<text x="430" y="91" text-anchor="middle">own sake; the person is</text>
+<text x="430" y="106" text-anchor="middle">drawn by an inner drive</text>
+<text x="430" y="126" text-anchor="middle" font-weight="bold">Satisfaction from:</text>
+<text x="430" y="141" text-anchor="middle">the work itself, a sense</text>
+<text x="430" y="156" text-anchor="middle">of higher purpose</text>
+<text x="430" y="181" text-anchor="middle" font-style="italic">e.g. a person who would</text>
+<text x="430" y="196" text-anchor="middle" font-style="italic">do the work even unpaid</text>
+<rect x="10" y="220" width="500" height="30" rx="6" fill="#f2f2f2" stroke="#7f7f7f"/>
+<text x="260" y="239" text-anchor="middle">Work need not be paid: home-making, caring for family and volunteering are work too.</text>
+</svg>
