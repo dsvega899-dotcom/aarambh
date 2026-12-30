@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" font-family="Arial, sans-serif" font-size="10">
+<rect width="520" height="260" fill="#ffffff"/>
+<text x="260" y="20" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">The Guest Cycle (four stages)</text>
+<rect x="180" y="34" width="160" height="50" rx="8" fill="#dbeafe" stroke="#1d4ed8"/>
+<text x="260" y="52" text-anchor="middle" font-weight="bold" fill="#1e3a8a">1. Pre-arrival</text>
+<text x="260" y="66" text-anchor="middle" fill="#1f2937">Rates quoted, room reserved</text>
+<text x="260" y="78" text-anchor="middle" fill="#1f2937">(reservations / CRS)</text>
+<rect x="350" y="105" width="160" height="50" rx="8" fill="#dcfce7" stroke="#15803d"/>
+<text x="430" y="123" text-anchor="middle" font-weight="bold" fill="#14532d">2. Arrival</text>
+<text x="430" y="137" text-anchor="middle" fill="#1f2937">Guest welcomed,</text>
+<text x="430" y="149" text-anchor="middle" fill="#1f2937">registers, checks in</text>
+<rect x="180" y="176" width="160" height="56" rx="8" fill="#fef3c7" stroke="#b45309"/>
+<text x="260" y="193" text-anchor="middle" font-weight="bold" fill="#78350f">3. Occupancy</text>
+<text x="260" y="207" text-anchor="middle" fill="#1f2937">Services, security, guest</text>
+<text x="260" y="219" text-anchor="middle" fill="#1f2937">satisfaction, loyalty</text>
+<rect x="10" y="105" width="160" height="50" rx="8" fill="#fce7f3" stroke="#be185d"/>
+<text x="90" y="123" text-anchor="middle" font-weight="bold" fill="#831843">4. Departure</text>
+<text x="90" y="137" text-anchor="middle" fill="#1f2937">Bill settled, check-out,</text>
+<text x="90" y="149" text-anchor="middle" fill="#1f2937">records and feedback</text>
+<path d="M340 62 L428 62 L428 101" fill="none" stroke="#374151" stroke-width="1.5"/>
+<path d="M423 94 L428 104 L433 94 Z" fill="#374151"/>
+<path d="M428 155 L428 204 L344 204" fill="none" stroke="#374151" stroke-width="1.5"/>
+<path d="M351 199 L341 204 L351 209 Z" fill="#374151"/>
+<path d="M180 204 L92 204 L92 159" fill="none" stroke="#374151" stroke-width="1.5"/>
+<path d="M87 166 L92 156 L97 166 Z" fill="#374151"/>
+<path d="M92 105 L92 62 L176 62" fill="none" stroke="#374151" stroke-width="1.5"/>
+<path d="M169 57 L179 62 L169 67 Z" fill="#374151"/>
+<text x="260" y="128" text-anchor="middle" font-weight="bold" fill="#374151">Handled mainly by</text>
+<text x="260" y="142" text-anchor="middle" font-weight="bold" fill="#374151">the FRONT OFFICE</text>
+<text x="100" y="80" font-size="9" fill="#6b7280">repeat visit</text>
+<text x="260" y="250" text-anchor="middle" font-size="9" fill="#6b7280">The cycle starts before the guest reaches the hotel and ends after check-out.</text>
+</svg>
